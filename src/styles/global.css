@@ -274,5 +274,3 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .stedenlijst-kort li { padding: .35rem 0; }
 /* FitX: tegel, bovenkant aanbiederpagina en opzegpagina = gewichtenruimte, tweede foto op /de/fitx/ = spinningstudio; persfoto's van FitX (honorarfrei, credit "FitX") */
 .foto-fitx-pagina { --foto: url(/img/foto/fitx-pagina.jpg); }
-.fotokop.foto-fitx { position: relative; }
-.fotokop.foto-fitx::after { content: "Foto: FitX"; position: absolute; top: .5rem; right: .75rem; font-size: .68rem; font-weight: 400; letter-spacing: 0; opacity: .85; }
