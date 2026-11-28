@@ -281,3 +281,6 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-mcfit-pagina { --foto: url(/img/foto/mcfit-pagina.jpg); }
 /* Mrs.Sporty: tegel en bovenkant pagina's = clubruimte, tweede foto op de aanbiederpagina = groepsles (persfoto's Mrs.Sporty, credit "Mrs.Sporty") */
 .foto-mrs-sporty-pagina { --foto: url(/img/foto/mrs-sporty-pagina.jpg); }
+/* all inclusive Fitness: tegel en bovenkant pagina's = sledebaan, tweede foto op de aanbiederpagina = lounge (foto's all inclusive Fitness, credit alleen op de pagina's) */
+.foto-all-inclusive-fitness { --foto: url(/img/foto/all-inclusive-fitness.jpg); }
+.foto-all-inclusive-fitness-pagina { --foto: url(/img/foto/all-inclusive-fitness-pagina.jpg); }
