@@ -44,11 +44,11 @@ Ein Abo mit Credits für Yoga, Pilates, Boxen, Spinning und Gym-Besuche in Studi
 
 ### Fitness First
 
-Eine Mitgliedschaft bei einer Kette mit Gym und Kursen. Zum Beispiel Fitness First mit 217 Clubs in Deutschland und 12 in Österreich.
+Fitnesskette mit Gym und Kursen: 217 Clubs in Deutschland und 12 in Österreich.
 
 <div class="infoblok">
 <ul>
-<li>Gut, wenn du dreimal pro Woche oder öfter trainierst</li>
+<li>Gut ab dreimal Training pro Woche</li>
 <li>Gut, wenn du einen festen Ort willst</li>
 <li>Meist nur in Deutschland</li>
 </ul>
@@ -56,10 +56,10 @@ Eine Mitgliedschaft bei einer Kette mit Gym und Kursen. Zum Beispiel Fitness Fir
 
 <div data-ff-actie></div>
 
-<div class="knoppen">
+<div class="knoppen knoppen-compact">
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-land">Mitgliedschaft abschließen</a>
 <a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-land-probe">Kostenloses Probetraining buchen</a>
-<a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
+<a class="kaartlink" href="/de/fitness-first/">Alles über Fitness First →</a>
 </div>
 
 </div>

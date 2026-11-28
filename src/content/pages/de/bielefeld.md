@@ -41,10 +41,10 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Bielefeld machen unter a
 
 <div data-ff-actie></div>
 
-<div class="knoppen">
+<div class="knoppen knoppen-compact">
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-bielefeld">Mitgliedschaft abschließen</a>
 <a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-bielefeld-probe">Kostenloses Probetraining buchen</a>
-<a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
+<a class="kaartlink" href="/de/fitness-first/">Alles über Fitness First →</a>
 </div>
 
 </div>
@@ -180,10 +180,10 @@ Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 2 Clubs in Bi
 
 <div data-ff-actie></div>
 
-<div class="knoppen">
+<div class="knoppen knoppen-compact">
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-bielefeld">Mitgliedschaft abschließen</a>
 <a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-bielefeld-probe">Kostenloses Probetraining buchen</a>
-<a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
+<a class="kaartlink" href="/de/fitness-first/">Alles über Fitness First →</a>
 </div>
 
 <h2 id="andere">Weitere Fitnessstudios in Bielefeld</h2>
