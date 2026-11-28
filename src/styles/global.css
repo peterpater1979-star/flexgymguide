@@ -328,3 +328,9 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-classpass-gym_07 { --foto: url(/img/foto/classpass-gym_07.jpg); }
 .foto-classpass-hiit_07 { --foto: url(/img/foto/classpass-hiit_07.jpg); }
 .foto-classpass-gym_08 { --foto: url(/img/foto/classpass-gym_08.jpg); }
+/* ClassPass-landpagina's: fotoblok met 6 sporten (foto's ClassPass) */
+.sportfotos { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; margin: 1rem 0 .5rem; max-width: 72ch; }
+.sportfotos figure { margin: 0; }
+.sportfotos img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; }
+.sportfotos figcaption { margin-top: .3rem; font-size: .9rem; font-weight: 600; }
+@media (max-width: 640px) { .sportfotos { grid-template-columns: repeat(2, 1fr); } }

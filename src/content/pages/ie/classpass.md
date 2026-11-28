@@ -60,6 +60,18 @@ ClassPass is a fitness pass: you pay a monthly fee and get credits in return. Yo
 
 </div>
 
+<p>A few examples of what you can book with ClassPass:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/reformer_05.jpg" alt="Reformer Pilates" width="640" height="427" loading="lazy"><figcaption>Reformer Pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_02.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/boxing_05.jpg" alt="Boxing" width="640" height="427" loading="lazy"><figcaption>Boxing</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_07.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_01.jpg" alt="Mat Pilates" width="640" height="427" loading="lazy"><figcaption>Mat Pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/gym_02.jpg" alt="Gym" width="640" height="427" loading="lazy"><figcaption>Gym</figcaption></figure>
+</div>
+<p class="klein">Photos: ClassPass</p>
+
 <h2 id="cities">Where you can use it in Ireland</h2>
 
 These are the cities where you get the most choice with ClassPass:

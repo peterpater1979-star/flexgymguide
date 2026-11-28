@@ -60,6 +60,18 @@ ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credi
 
 </div>
 
+<p>Een paar voorbeelden van wat je met ClassPass kunt boeken:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_02.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_04.jpg" alt="Reformer pilates" width="640" height="427" loading="lazy"><figcaption>Reformer pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_05.jpg" alt="Spinning" width="640" height="427" loading="lazy"><figcaption>Spinning</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/boxing_01.jpg" alt="Boksen" width="640" height="427" loading="lazy"><figcaption>Boksen</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_02.jpg" alt="Matpilates" width="640" height="427" loading="lazy"><figcaption>Matpilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/gym_01.jpg" alt="Gym" width="640" height="427" loading="lazy"><figcaption>Gym</figcaption></figure>
+</div>
+<p class="klein">Foto's: ClassPass</p>
+
 <h2 id="steden">Waar je ClassPass in België kunt gebruiken</h2>
 
 In deze steden heb je met ClassPass de meeste keuze:

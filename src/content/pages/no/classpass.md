@@ -61,6 +61,18 @@ ClassPass er et treningspass: Du betaler en månedspris og får kreditter i bytt
 
 </div>
 
+<p>Noen eksempler på hva du kan booke med ClassPass:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_02.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_02.jpg" alt="Reformer pilates" width="640" height="427" loading="lazy"><figcaption>Reformer pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_01.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_04.jpg" alt="Spinning" width="640" height="427" loading="lazy"><figcaption>Spinning</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_01.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_04.jpg" alt="Mattepilates" width="640" height="427" loading="lazy"><figcaption>Mattepilates</figcaption></figure>
+</div>
+<p class="klein">Foto: ClassPass</p>
+
 <h2 id="steden">Her kan du bruke det i Norge</h2>
 
 Med ClassPass har du mest å velge mellom i og rundt:

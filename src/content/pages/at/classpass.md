@@ -61,6 +61,18 @@ ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür C
 
 </div>
 
+<p>Ein paar Beispiele, was du mit ClassPass buchen kannst:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/reformer_01.jpg" alt="Reformer Pilates" width="640" height="427" loading="lazy"><figcaption>Reformer Pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_02.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/boxing_05.jpg" alt="Boxen" width="640" height="427" loading="lazy"><figcaption>Boxen</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_04.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_01.jpg" alt="Mat Pilates" width="640" height="427" loading="lazy"><figcaption>Mat Pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/gym_08.jpg" alt="Gym" width="640" height="427" loading="lazy"><figcaption>Gym</figcaption></figure>
+</div>
+<p class="klein">Fotos: ClassPass</p>
+
 <h2 id="staedte">Wo du ClassPass in Österreich nutzen kannst</h2>
 
 In Österreich findest du die Studios von ClassPass in:

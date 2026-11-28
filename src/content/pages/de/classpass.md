@@ -64,6 +64,18 @@ ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür C
 
 </div>
 
+<p>Ein paar Beispiele, was du mit ClassPass buchen kannst:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_01.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_03.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_01.jpg" alt="Indoor Cycling" width="640" height="427" loading="lazy"><figcaption>Indoor Cycling</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/boxing_05.jpg" alt="Boxen" width="640" height="427" loading="lazy"><figcaption>Boxen</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_01.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/gym_05.jpg" alt="Gym" width="640" height="427" loading="lazy"><figcaption>Gym</figcaption></figure>
+</div>
+<p class="klein">Fotos: ClassPass</p>
+
 <h2 id="kosten">Was kostet ClassPass in Deutschland?</h2>
 
 Es gibt sechs Abos. Sie unterscheiden sich nur in der Zahl der Credits: Mit jedem Abo kannst du alle Studios und Gyms auf ClassPass buchen.

@@ -61,6 +61,18 @@ ClassPass är ett träningspass: du betalar en månadsavgift och får krediter i
 
 </div>
 
+<p>Några exempel på vad du kan boka med ClassPass:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/reformer_04.jpg" alt="Reformerpilates" width="640" height="427" loading="lazy"><figcaption>Reformerpilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_02.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/boxing_05.jpg" alt="Boxning" width="640" height="427" loading="lazy"><figcaption>Boxning</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_02.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_01.jpg" alt="Mattpilates" width="640" height="427" loading="lazy"><figcaption>Mattpilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/gym_06.jpg" alt="Gym" width="640" height="427" loading="lazy"><figcaption>Gym</figcaption></figure>
+</div>
+<p class="klein">Foton: ClassPass</p>
+
 <h2 id="steden">Här kan du använda det i Sverige</h2>
 
 Det är i de här städerna du har störst utbud med ClassPass:

@@ -61,6 +61,18 @@ ClassPass on treenipassi: maksat kuukausimaksun ja saat sen vastineeksi krediitt
 
 </div>
 
+<p>Muutama esimerkki siitä, mitä voit varata ClassPassilla:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_01.jpg" alt="Jooga" width="640" height="427" loading="lazy"><figcaption>Jooga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_04.jpg" alt="Reformer-pilates" width="640" height="427" loading="lazy"><figcaption>Reformer-pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_01.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_05.jpg" alt="Spinning" width="640" height="427" loading="lazy"><figcaption>Spinning</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_04.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_04.jpg" alt="Mattopilates" width="640" height="427" loading="lazy"><figcaption>Mattopilates</figcaption></figure>
+</div>
+<p class="klein">Kuvat: ClassPass</p>
+
 <h2 id="steden">Missä sitä voi käyttää Suomessa</h2>
 
 Näissä kaupungeissa sinulla on ClassPassin kanssa eniten valinnanvaraa:

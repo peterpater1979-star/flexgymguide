@@ -65,6 +65,18 @@ ClassPass es un pase deportivo: pagas una cuota mensual y recibes créditos. Los
 <a href="/go/classpass-es-banner/?epi=fgg-es-classpass-banner" rel="sponsored nofollow noopener" target="_blank"><img src="https://imp.tradedoubler.com/imp?type(img)g(25960034)a(3504160)" width="300" height="250" loading="lazy" onerror="this.closest('figure').hidden=true" alt="ClassPass"></a>
 </figure>
 
+<p>Algunos ejemplos de lo que puedes reservar con ClassPass:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_03.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_02.jpg" alt="Pilates reformer" width="640" height="427" loading="lazy"><figcaption>Pilates reformer</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_03.jpg" alt="Ciclo indoor" width="640" height="427" loading="lazy"><figcaption>Ciclo indoor</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/boxing_01.jpg" alt="Boxeo" width="640" height="427" loading="lazy"><figcaption>Boxeo</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_02.jpg" alt="Pilates mat" width="640" height="427" loading="lazy"><figcaption>Pilates mat</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/gym_07.jpg" alt="Gimnasio" width="640" height="427" loading="lazy"><figcaption>Gimnasio</figcaption></figure>
+</div>
+<p class="klein">Fotos: ClassPass</p>
+
 <h2 id="ciudades">Dónde usar ClassPass en España</h2>
 
 Donde más opciones tienes con ClassPass es en estas ciudades:

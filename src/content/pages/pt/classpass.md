@@ -61,6 +61,18 @@ O ClassPass é um passe desportivo: pagas uma mensalidade e recebes créditos. U
 
 </div>
 
+<p>Alguns exemplos do que podes reservar com o ClassPass:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_03.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_01.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_04.jpg" alt="Cycling" width="640" height="427" loading="lazy"><figcaption>Cycling</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/boxing_05.jpg" alt="Boxe" width="640" height="427" loading="lazy"><figcaption>Boxe</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_02.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/gym_07.jpg" alt="Ginásio" width="640" height="427" loading="lazy"><figcaption>Ginásio</figcaption></figure>
+</div>
+<p class="klein">Fotos: ClassPass</p>
+
 <h2 id="cidades">Onde usar o ClassPass em Portugal</h2>
 
 É nestas cidades que tens mais escolha com o ClassPass:

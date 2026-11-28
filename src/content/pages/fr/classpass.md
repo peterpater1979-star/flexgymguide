@@ -61,6 +61,18 @@ ClassPass est un pass sport : tu paies un abonnement mensuel et tu reçois des c
 
 </div>
 
+<p>Quelques exemples de ce que tu peux réserver avec ClassPass :</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_02.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_01.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_05.jpg" alt="Cycling" width="640" height="427" loading="lazy"><figcaption>Cycling</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/boxing_05.jpg" alt="Boxe" width="640" height="427" loading="lazy"><figcaption>Boxe</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_07.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/gym_01.jpg" alt="Salle de sport" width="640" height="427" loading="lazy"><figcaption>Salle de sport</figcaption></figure>
+</div>
+<p class="klein">Photos : ClassPass</p>
+
 <h2 id="essai">Essai gratuit de 14 jours</h2>
 
 Nouveau sur ClassPass ? En France, tu commences actuellement par un essai gratuit de 14 jours avec 10 séances. Voici comment ça marche :

@@ -38,6 +38,18 @@ You don't need a separate account or payment details at each studio. You simply 
 
 <div id="credits">
 
+<p>A few examples of what you can book with ClassPass:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_03.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_01.jpg" alt="Reformer Pilates" width="640" height="427" loading="lazy"><figcaption>Reformer Pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_01.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_02.jpg" alt="Indoor cycling" width="640" height="427" loading="lazy"><figcaption>Indoor cycling</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_05.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_04.jpg" alt="Mat Pilates" width="640" height="427" loading="lazy"><figcaption>Mat Pilates</figcaption></figure>
+</div>
+<p class="klein">Photos: ClassPass</p>
+
 ## How credits work
 
 <div class="kolommen">
