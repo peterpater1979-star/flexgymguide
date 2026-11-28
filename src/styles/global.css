@@ -277,3 +277,5 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-basic-fit-pagina-2 { --foto: url(/img/foto/basic-fit-pagina-2.jpg); }
 /* FitX: tegel, bovenkant aanbiederpagina en opzegpagina = gewichtenruimte, tweede foto op /de/fitx/ = spinningstudio; persfoto's van FitX (honorarfrei, credit "FitX") */
 .foto-fitx-pagina { --foto: url(/img/foto/fitx-pagina.jpg); }
+/* McFIT: tegel en opzegpagina = sledebaan, aanbiederpagina: sledebaan eerst, dan krachtruimte (persfoto's RSG Group, credit "RSG Group") */
+.foto-mcfit-pagina { --foto: url(/img/foto/mcfit-pagina.jpg); }
