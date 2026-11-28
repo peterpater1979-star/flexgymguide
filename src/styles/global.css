@@ -283,3 +283,6 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-mrs-sporty-pagina { --foto: url(/img/foto/mrs-sporty-pagina.jpg); }
 /* JOHN REED: tegel en bovenkant pagina's = clubhal, tweede foto op de aanbiederpagina = gang met street art (persfoto's JOHN REED / RSG Group, credit "JOHN REED" alleen op de pagina's) */
 .foto-john-reed-pagina { --foto: url(/img/foto/john-reed-pagina.jpg); }
+/* all inclusive Fitness: tegel en bovenkant pagina's = sledebaan, tweede foto op de aanbiederpagina = lounge (foto's all inclusive Fitness, credit alleen op de pagina's) */
+.foto-all-inclusive-fitness { --foto: url(/img/foto/all-inclusive-fitness.jpg); }
+.foto-all-inclusive-fitness-pagina { --foto: url(/img/foto/all-inclusive-fitness-pagina.jpg); }
