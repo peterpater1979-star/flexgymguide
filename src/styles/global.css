@@ -275,3 +275,5 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 /* Basic-Fit: tegel = foto 1, aanbiederpagina's = foto 3 en 4 (officiële Basic-Fit-persfoto's) */
 .foto-basic-fit-pagina { --foto: url(/img/foto/basic-fit-pagina.jpg); }
 .foto-basic-fit-pagina-2 { --foto: url(/img/foto/basic-fit-pagina-2.jpg); }
+/* FitX: tegel, bovenkant aanbiederpagina en opzegpagina = gewichtenruimte, tweede foto op /de/fitx/ = spinningstudio; persfoto's van FitX (honorarfrei, credit "FitX") */
+.foto-fitx-pagina { --foto: url(/img/foto/fitx-pagina.jpg); }
