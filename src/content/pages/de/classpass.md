@@ -11,7 +11,8 @@ crumb: "ClassPass"
 kicker: "Anbieter: Sportpass"
 ---
 
-<div class="fotobanner smal foto-classpass" role="img" aria-label="Gruppenkurs"></div>
+<div class="fotobanner smal foto-classpass-barre_02" role="img" aria-label="Gruppenkurs"></div>
+<p class="klein">Foto: ClassPass</p>
 
 ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür Credits. Die löst du für Kurse und Gym-Besuche in Studios und Fitnessstudios ein, die bei ClassPass mitmachen. So bist du nicht an einen Ort oder eine Sportart gebunden. Neu bei ClassPass? In Deutschland testest du derzeit 1 Monat gratis mit 10 Workouts.
 

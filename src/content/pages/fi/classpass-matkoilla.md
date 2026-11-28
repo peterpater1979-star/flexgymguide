@@ -10,7 +10,8 @@ crumb: "ClassPass matkoilla"
 kicker: "Opas"
 ---
 
-<div class="fotobanner smal foto-classpass" role="img" aria-label="Ryhmäliikuntatunti"></div>
+<div class="fotobanner smal foto-classpass-reformer_02" role="img" aria-label="Ryhmäliikuntatunti"></div>
+<p class="klein">Kuva: ClassPass</p>
 
 ClassPass-jäsenyytesi ei toimi vain omassa kaupungissasi. Lomalla, työmatkalla tai sukulaisten luona treenaat samoilla krediiteillä kaikissa maissa, joissa ClassPass toimii. Mitään ei tarvitse vaihtaa: haet vain siellä, missä olet.
 

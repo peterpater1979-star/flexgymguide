@@ -10,7 +10,8 @@ crumb: "ClassPass-Credits"
 kicker: "Ratgeber"
 ---
 
-<div class="fotobanner smal foto-classpass" role="img" aria-label="Gruppenkurs"></div>
+<div class="fotobanner smal foto-classpass-boxing_05" role="img" aria-label="Gruppenkurs"></div>
+<p class="klein">Foto: ClassPass</p>
 
 Bei ClassPass zahlst du nicht pro Kurs, sondern mit Credits. Das ist flexibel, am Anfang aber auch verwirrend: Derselbe Yogakurs kann am Montagmorgen eine andere Zahl an Credits kosten als am Donnerstagabend. So funktioniert es.
 

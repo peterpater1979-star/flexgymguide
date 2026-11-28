@@ -11,7 +11,8 @@ crumb: "ClassPass"
 kicker: "Provider: fitness pass"
 ---
 
-<div class="fotobanner smal foto-classpass" role="img" aria-label="Group class"></div>
+<div class="fotobanner smal foto-classpass-reformer_04" role="img" aria-label="Group class"></div>
+<p class="klein">Photo: ClassPass</p>
 
 ClassPass is a fitness pass: you pay one monthly fee and get credits in return. You spend them on classes and gym visits at studios and gyms that partner with ClassPass. So you are not tied to one place or one type of workout.
 
