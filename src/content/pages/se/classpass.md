@@ -11,7 +11,7 @@ crumb: "ClassPass"
 kicker: "Träningspass"
 ---
 
-<div class="fotobanner smal foto-classpass" role="img" aria-label="Gruppträning"></div>
+<div class="fotobanner smal foto-classpass-gym_05" role="img" aria-label="Gruppträning"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass är ett träningspass: du betalar en månadsavgift och får krediter i gengäld. Dem använder du för pass och gymbesök hos partnerstudior och gym. På så sätt är du inte bunden till ett ställe eller en sport.
 
@@ -58,6 +58,17 @@ ClassPass är ett träningspass: du betalar en månadsavgift och får krediter i
 
 </div>
 
+</div>
+
+<p>Några exempel på vad du kan boka med ClassPass:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/reformer_04.jpg" alt="Reformerpilates" width="640" height="427" loading="lazy"><figcaption>Reformerpilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_02.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/boxing_05.jpg" alt="Boxning" width="640" height="427" loading="lazy"><figcaption>Boxning</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_02.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_01.jpg" alt="Mattpilates" width="640" height="427" loading="lazy"><figcaption>Mattpilates</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_06.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Foton: ClassPass</span></span><figcaption>Gym</figcaption></figure>
 </div>
 
 <h2 id="steden">Här kan du använda det i Sverige</h2>

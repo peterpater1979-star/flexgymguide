@@ -11,7 +11,7 @@ crumb: "ClassPass"
 kicker: "Anbieter: Sportpass"
 ---
 
-<div class="fotobanner smal foto-classpass" role="img" aria-label="Gruppenkurs"></div>
+<div class="fotobanner smal foto-classpass-barre_02" role="img" aria-label="Gruppenkurs"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür Credits. Die löst du für Kurse und Gym-Besuche in Studios und Fitnessstudios ein, die bei ClassPass mitmachen. So bist du nicht an einen Ort oder eine Sportart gebunden. Neu bei ClassPass? In Deutschland testest du derzeit 1 Monat gratis mit 10 Workouts.
 
@@ -61,6 +61,17 @@ ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür C
 
 </div>
 
+</div>
+
+<p>Ein paar Beispiele, was du mit ClassPass buchen kannst:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_01.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_03.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_01.jpg" alt="Indoor Cycling" width="640" height="427" loading="lazy"><figcaption>Indoor Cycling</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/boxing_05.jpg" alt="Boxen" width="640" height="427" loading="lazy"><figcaption>Boxen</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_01.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_05.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Fotos: ClassPass</span></span><figcaption>Gym</figcaption></figure>
 </div>
 
 <h2 id="kosten">Was kostet ClassPass in Deutschland?</h2>

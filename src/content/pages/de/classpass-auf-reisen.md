@@ -10,7 +10,7 @@ crumb: "ClassPass auf Reisen"
 kicker: "Ratgeber"
 ---
 
-<div class="fotobanner smal foto-classpass" role="img" aria-label="Gruppenkurs"></div>
+<div class="fotobanner smal foto-classpass-mat-pilates_01" role="img" aria-label="Gruppenkurs"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Dein ClassPass-Abo funktioniert nicht nur in deiner eigenen Stadt. Im Urlaub, auf Geschäftsreise oder bei der Familie trainierst du mit denselben Credits in jedem Land, in dem es ClassPass gibt. Du musst nichts umstellen: Du suchst einfach dort, wo du bist.
 

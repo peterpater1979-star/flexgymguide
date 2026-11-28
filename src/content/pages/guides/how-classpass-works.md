@@ -11,7 +11,7 @@ crumb: "How ClassPass works"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass" role="img" aria-label="Group class"></div>
+<div class="fotobanner smal foto-classpass-cycling_04" role="img" aria-label="Group class"><span class="fotocredit">Photo: ClassPass</span></div>
 
 ClassPass gives you one membership for fitness classes and gym visits at thousands of studios. Here's how credits work, what to watch out for, and how to use it when you travel.
 
@@ -36,6 +36,17 @@ You don't need a separate account or payment details at each studio. You simply 
 </div>
 
 <div id="credits">
+
+<p>A few examples of what you can book with ClassPass:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_03.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_01.jpg" alt="Reformer Pilates" width="640" height="427" loading="lazy"><figcaption>Reformer Pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_01.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_02.jpg" alt="Indoor cycling" width="640" height="427" loading="lazy"><figcaption>Indoor cycling</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_05.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/mat-pilates_04.jpg" alt="Mat Pilates" width="640" height="427" loading="lazy"><span class="fotocredit">Photos: ClassPass</span></span><figcaption>Mat Pilates</figcaption></figure>
+</div>
 
 ## How credits work
 

@@ -10,8 +10,7 @@ crumb: "JOHN REED kündigen"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-john-reed" role="img" aria-label="Fitnessstudio"></div>
-<p class="klein">Foto: JOHN REED</p>
+<div class="fotobanner smal foto-john-reed" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: JOHN REED</span></div>
 
 Bei JOHN REED kündigst du über das Kündigungsformular im Hilfebereich auf der Website. Mit Flex gilt ein Monat Frist zum Ende des Trainingszeitraums. Mit 12 oder 24 Monaten bist du bis zum Ende der Laufzeit gebunden.
 
