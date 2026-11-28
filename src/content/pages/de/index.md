@@ -47,7 +47,6 @@ Ein Abo mit Credits für Yoga, Pilates, Boxen, Spinning und Gym-Besuche in Studi
 Eine Mitgliedschaft bei einer Kette mit Gym und Kursen. Zum Beispiel Fitness First mit 217 Clubs in Deutschland und 12 in Österreich.
 
 <div class="infoblok">
-<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
 <ul>
 <li>Gut, wenn du dreimal pro Woche oder öfter trainierst</li>
 <li>Gut, wenn du einen festen Ort willst</li>

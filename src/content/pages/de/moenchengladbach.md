@@ -40,7 +40,6 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Mönchengladbach ist das
 217 Clubs in Deutschland, davon 3 Clubs in Mönchengladbach. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
 
 <div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
 </div>
 
 <div data-ff-actie></div>
