@@ -58,7 +58,7 @@ Low-cost gyms without a contract, most of them open 24/7.
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-fitness-first-uk"><span>For regular gym-goers</span></div>
+<div class="fotokop foto-fitness-first-de"><span>For regular gym-goers</span></div>
 
 ### Fitness First
 
