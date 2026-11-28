@@ -41,9 +41,6 @@ Ein Abo auf Credit-Basis für Yoga, Reformer-Pilates und Aerial in der Region, u
 
 217 Clubs in Deutschland, 10 in Darmstadt. Kurse und Sauna, BLACK oft mit Pool. Laufzeit 1, 12 oder 24 Monate.
 
-<div class="infoblok kort">
-</div>
-
 <div data-ff-actie></div>
 
 <div class="knoppen">

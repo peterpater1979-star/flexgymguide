@@ -39,9 +39,6 @@ Ein Abo auf Credit-Basis für Yoga, Pilates, Lagree und Outdoor-Bootcamp, auch i
 
 217 Clubs in Deutschland, 1 in Dortmund. Kurse und Sauna, BLACK oft mit Pool. Laufzeit 1, 12 oder 24 Monate.
 
-<div class="infoblok kort">
-</div>
-
 <div data-ff-actie></div>
 
 <div class="knoppen">

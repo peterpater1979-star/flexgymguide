@@ -39,9 +39,6 @@ Ein Abo auf Credit-Basis für Reformer-Pilates, Indoor-Cycling und Yoga, vor all
 
 217 Clubs in Deutschland, 8 in München. Kurse und Sauna, BLACK oft mit Pool. Laufzeit 1, 12 oder 24 Monate.
 
-<div class="infoblok kort">
-</div>
-
 <div data-ff-actie></div>
 
 <div class="knoppen">

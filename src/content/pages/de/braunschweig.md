@@ -24,9 +24,6 @@ In Braunschweig trainierst du bei Fitness First in 1 Club. Außerdem findest du 
 
 217 Clubs in Deutschland, davon 1 Club in Braunschweig. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
 
-<div class="infoblok kort">
-</div>
-
 <div data-ff-actie></div>
 
 <div class="knoppen">

@@ -39,9 +39,6 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Bonn ist das Angebot noc
 
 217 Clubs in Deutschland, davon 1 Club in Bonn. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
 
-<div class="infoblok kort">
-</div>
-
 <div data-ff-actie></div>
 
 <div class="knoppen">
