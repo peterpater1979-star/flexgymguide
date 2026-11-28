@@ -272,3 +272,12 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .prose h3.steden-kop { margin: 1.25rem 0 .25rem; font-size: 1rem; }
 .stedenlijst-kort { grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); }
 .stedenlijst-kort li { padding: .35rem 0; }
+/* Basic-Fit: tegel = foto 1, aanbiederpagina's = foto 3 en 4 (officiële Basic-Fit-persfoto's) */
+.foto-basic-fit-pagina { --foto: url(/img/foto/basic-fit-pagina.jpg); }
+.foto-basic-fit-pagina-2 { --foto: url(/img/foto/basic-fit-pagina-2.jpg); }
+/* FitX: tegel, bovenkant aanbiederpagina en opzegpagina = gewichtenruimte, tweede foto op /de/fitx/ = spinningstudio; persfoto's van FitX (honorarfrei, credit "FitX") */
+.foto-fitx-pagina { --foto: url(/img/foto/fitx-pagina.jpg); }
+/* McFIT: tegel en opzegpagina = sledebaan, aanbiederpagina: sledebaan eerst, dan krachtruimte (persfoto's RSG Group, credit "RSG Group") */
+.foto-mcfit-pagina { --foto: url(/img/foto/mcfit-pagina.jpg); }
+/* Mrs.Sporty: tegel en bovenkant pagina's = clubruimte, tweede foto op de aanbiederpagina = groepsles (persfoto's Mrs.Sporty, credit "Mrs.Sporty") */
+.foto-mrs-sporty-pagina { --foto: url(/img/foto/mrs-sporty-pagina.jpg); }
