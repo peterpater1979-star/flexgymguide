@@ -39,10 +39,6 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Mannheim ist das Angebot
 
 217 Clubs in Deutschland, davon 3 Clubs in Mannheim. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
 
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
-</div>
-
 <div data-ff-actie></div>
 
 <div class="knoppen">
@@ -67,20 +63,20 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Mannheim ein, 
 
 </div>
 
-<div id="clever-fit" class="kolom kaart aanbiederkaart">
+<div id="john-reed" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
+<div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
 
-<h3>clever fit</h3>
+<h3>JOHN REED</h3>
 
-clever fit hat in Mannheim 1 Studio. Preise je nach Studio, oft auch monatlich kündbar.
+JOHN REED hat in Mannheim einen Club (Innenstadt), mit Design, Musik und Kursen. Flex 60 bis 80 € im Monat je nach Club, McFit-Studios inklusive.
 
 <div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+<p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
 </div>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/clever-fit/">Alles über clever fit</a>
+<a class="knop knop-rand" href="/de/john-reed/">Alles über JOHN REED</a>
 </div>
 
 </div>
@@ -117,24 +113,6 @@ FitX hat in Mannheim ein Studio im Almenhof, 24 Stunden geöffnet. Ein zweites S
 
 </div>
 
-<div id="john-reed" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
-
-<h3>JOHN REED</h3>
-
-JOHN REED hat in Mannheim einen Club (Innenstadt), mit Design, Musik und Kursen. Flex 60 bis 80 € im Monat je nach Club, McFit-Studios inklusive.
-
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/john-reed/">Alles über JOHN REED</a>
-</div>
-
-</div>
-
 <div id="kieser-training" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-kieser"><span>Krafttraining</span></div>
@@ -149,6 +127,24 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Mannheim:
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/kieser-training/">Alles über Kieser</a>
+</div>
+
+</div>
+
+<div id="clever-fit" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
+
+<h3>clever fit</h3>
+
+clever fit hat in Mannheim 1 Studio. Preise je nach Studio, oft auch monatlich kündbar.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/clever-fit/">Alles über clever fit</a>
 </div>
 
 </div>
@@ -177,11 +173,11 @@ Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 3 Clubs in Ma
 
 | Anbieter | Preis pro Monat | Laufzeit | In Mannheim |
 | --- | --- | --- | --- |
-| **[clever fit](/de/clever-fit/)** | Je nach Studio | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio: Neckarstadt |
+| **[JOHN REED](/de/john-reed/)** | Flex 60 bis 80 € je nach Club | Flex, 12 oder 24 Monate | 1 Club: Innenstadt |
 | **[McFit](/de/mcfit/)** | Flex 49,90 €, mit 24 Monaten 24,90 € | Flex, 12 oder 24 Monate | 2 Studios: Almenhof und Käfertal |
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 1 Studio: Almenhof, Käfertal in Planung |
-| **[JOHN REED](/de/john-reed/)** | Flex 60 bis 80 € je nach Club | Flex, 12 oder 24 Monate | 1 Club: Innenstadt |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 1 Studio |
+| **[clever fit](/de/clever-fit/)** | Je nach Studio | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio: Neckarstadt |
 
 <p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 

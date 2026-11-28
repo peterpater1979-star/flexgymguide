@@ -25,8 +25,7 @@ Don't want to be tied to one gym for a year? In Luxembourg several gym chains of
 
 ### Basic-Fit
 
-<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Gym"></div>
-<p class="klein">Photo: Basic-Fit</p>
+<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Gym"><span class="fotocredit">Photo: Basic-Fit</span></div>
 
 The biggest budget chain in Luxembourg, with clubs in and around the city: Luxembourg City, Gasperich, Strassen, Windhof, Bereldange, Sandweiler, Foetz, Bettembourg, Belvaux and Ettelbruck. Most clubs open early and close late. Basic-Fit also has clubs in the Netherlands, Belgium, France, Spain and Germany.
 

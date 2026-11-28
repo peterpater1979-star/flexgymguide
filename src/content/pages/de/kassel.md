@@ -39,16 +39,26 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Kassel ist das Angebot n
 
 217 Clubs in Deutschland, davon 1 Club in Kassel. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
 
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
-</div>
-
 <div data-ff-actie></div>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-kassel">Mitgliedschaft abschließen</a>
 <a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-kassel-probe">Kostenloses Probetraining buchen</a>
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
+</div>
+
+</div>
+
+<div id="urban-sports-club" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-urban-sports"><span>Sportpass mit Festpreis</span></div>
+
+<h3>Urban Sports Club</h3>
+
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Kassel ein, vom Gym bis zum Yoga. Monatlich kündbar.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
 </div>
 
 </div>
@@ -67,20 +77,6 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
-</div>
-
-</div>
-
-<div id="urban-sports-club" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-urban-sports"><span>Sportpass mit Festpreis</span></div>
-
-<h3>Urban Sports Club</h3>
-
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Kassel ein, vom Gym bis zum Yoga. Monatlich kündbar.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
 </div>
 
 </div>

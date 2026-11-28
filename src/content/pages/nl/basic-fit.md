@@ -10,8 +10,7 @@ crumb: "Basic-Fit"
 kicker: "Aanbieder: sportschoolketen"
 ---
 
-<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Sportschool"></div>
-<p class="klein">Foto: Basic-Fit</p>
+<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Basic-Fit is een voordelige sportschoolketen met clubs in heel Nederland en in België, Luxemburg, Frankrijk, Spanje en Duitsland. Veel clubs zijn dag en nacht open. Je kiest een formule (Basic-Fit noemt het een lidmaatschap): Comfort, Premium of Ultimate. Daarna kies je of je een jaar vastzit of met Flex elke maand kunt stoppen.
 
@@ -38,8 +37,7 @@ Basic-Fit is een voordelige sportschoolketen met clubs in heel Nederland en in B
 
 Prijzen per 4 weken. Je betaalt elke 4 weken vooraf, dus 13 keer per jaar. Bij elke formule horen de Basic-Fit-app met workouts, video-workouts in de club en live groepslessen in clubs die ze geven.
 
-<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Sportschool"></div>
-<p class="klein">Foto: Basic-Fit</p>
+<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="jaar-of-flex">Jaarabonnement of Flex</h2>
 
@@ -83,8 +81,7 @@ Je traint vaak met een vriend(in), wilt sportwater erbij of verwacht soms te pau
 
 </div>
 
-<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Sportschool"></div>
-<p class="klein">Foto: Basic-Fit</p>
+<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="extras">Extra's en dagpas</h2>
 

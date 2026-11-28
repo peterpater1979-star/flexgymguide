@@ -31,20 +31,6 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Karlsruhe gibt es vor al
 
 </div>
 
-<div id="mrs-sporty" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-mrs-sporty"><span>Nur für Frauen</span></div>
-
-<h3>Mrs.Sporty</h3>
-
-Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit einem Club in Karlsruhe (Weststadt). 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
-</div>
-
-</div>
-
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-urban-sports"><span>Sportpass mit Festpreis</span></div>
@@ -59,20 +45,16 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Karlsruhe ein,
 
 </div>
 
-<div id="clever-fit" class="kolom kaart aanbiederkaart">
+<div id="mrs-sporty" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
+<div class="fotokop foto-mrs-sporty"><span>Nur für Frauen</span></div>
 
-<h3>clever fit</h3>
+<h3>Mrs.Sporty</h3>
 
-clever fit hat in Karlsruhe 1 Studio. Preise je nach Studio, oft auch monatlich kündbar.
-
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
-</div>
+Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit einem Club in Karlsruhe (Weststadt). 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/clever-fit/">Alles über clever fit</a>
+<a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
 </div>
 
 </div>
@@ -113,6 +95,24 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Karlsruhe
 
 </div>
 
+<div id="clever-fit" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
+
+<h3>clever fit</h3>
+
+clever fit hat in Karlsruhe 1 Studio. Preise je nach Studio, oft auch monatlich kündbar.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/clever-fit/">Alles über clever fit</a>
+</div>
+
+</div>
+
 </div>
 
 <p class="klein">Preise von Oktober und November 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
@@ -122,9 +122,9 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Karlsruhe
 | Anbieter | Preis pro Monat | Laufzeit | In Karlsruhe |
 | --- | --- | --- | --- |
 | **[Mrs.Sporty](/de/mrs-sporty/)** | Je nach Club | Je nach Club | 1 Club: Weststadt |
-| **[clever fit](/de/clever-fit/)** | Je nach Studio | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio: Zeppelinstraße |
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 1 Studio: Oststadt |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 1 Studio |
+| **[clever fit](/de/clever-fit/)** | Je nach Studio | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio: Zeppelinstraße |
 
 <p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 

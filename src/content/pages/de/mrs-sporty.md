@@ -10,8 +10,7 @@ crumb: "Mrs.Sporty"
 kicker: "Anbieter: Fitnessclub für Frauen"
 ---
 
-<div class="fotobanner smal foto-mrs-sporty" role="img" aria-label="Fitnessstudio"></div>
-<p class="klein">Foto: Mrs.Sporty</p>
+<div class="fotobanner smal foto-mrs-sporty" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: Mrs.Sporty</span></div>
 
 Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit über 250 Clubs in Europa. Das Training dauert 30 Minuten und ist für zwei- bis dreimal pro Woche gedacht. Die Clubs werden von Franchisepartnerinnen und -partnern geführt, deshalb hat jeder Club eigene Preise.
 
@@ -40,8 +39,7 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit über 250 Clubs in Europa.
 
 Mrs.Sporty passt zu dir, wenn du lieber unter Frauen trainierst und kurze, feste Einheiten magst.
 
-<div class="fotobanner smal foto-mrs-sporty-pagina" role="img" aria-label="Fitnessstudio"></div>
-<p class="klein">Foto: Mrs.Sporty</p>
+<div class="fotobanner smal foto-mrs-sporty-pagina" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: Mrs.Sporty</span></div>
 
 <h2 id="preise">Was kostet Mrs.Sporty?</h2>
 

@@ -11,7 +11,7 @@ crumb: "ClassPass"
 kicker: "Provider: fitness pass"
 ---
 
-<div class="fotobanner smal foto-classpass" role="img" aria-label="Group class"></div>
+<div class="fotobanner smal foto-classpass-reformer_04" role="img" aria-label="Group class"><span class="fotocredit">Photo: ClassPass</span></div>
 
 ClassPass is a fitness pass: you pay one monthly fee and get credits in return. You spend them on classes and gym visits at studios and gyms that partner with ClassPass. So you are not tied to one place or one type of workout.
 
@@ -60,6 +60,17 @@ ClassPass is a fitness pass: you pay one monthly fee and get credits in return. 
 
 </div>
 
+</div>
+
+<p>A few examples of what you can book with ClassPass:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_02.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_05.jpg" alt="Reformer Pilates" width="640" height="427" loading="lazy"><figcaption>Reformer Pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_01.jpg" alt="Indoor cycling" width="640" height="427" loading="lazy"><figcaption>Indoor cycling</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/boxing_01.jpg" alt="Boxing" width="640" height="427" loading="lazy"><figcaption>Boxing</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_02.jpg" alt="Mat Pilates" width="640" height="427" loading="lazy"><figcaption>Mat Pilates</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_01.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Photos: ClassPass</span></span><figcaption>Gym</figcaption></figure>
 </div>
 
 <h2 id="who-for">Who is ClassPass for?</h2>

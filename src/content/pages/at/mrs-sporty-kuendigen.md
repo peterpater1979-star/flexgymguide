@@ -10,8 +10,7 @@ crumb: "Mrs.Sporty kündigen"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-mrs-sporty" role="img" aria-label="Fitnessstudio"></div>
-<p class="klein">Foto: Mrs.Sporty</p>
+<div class="fotobanner smal foto-mrs-sporty" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: Mrs.Sporty</span></div>
 
 Bei Mrs.Sporty wählst du Laufzeit und Preis im Club. Deshalb kündigst du auch bei deinem eigenen Club, mit der Frist aus deinem Vertrag.
 

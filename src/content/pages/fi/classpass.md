@@ -11,7 +11,7 @@ crumb: "ClassPass"
 kicker: "Treenipassi"
 ---
 
-<div class="fotobanner smal foto-classpass" role="img" aria-label="Ryhmäliikuntatunti"></div>
+<div class="fotobanner smal foto-classpass-aerial-yoga_03" role="img" aria-label="Ryhmäliikuntatunti"><span class="fotocredit">Kuva: ClassPass</span></div>
 
 ClassPass on treenipassi: maksat kuukausimaksun ja saat sen vastineeksi krediittejä. Niillä varaat tunteja ja kuntosalikäyntejä yhteistyöstudioissa ja -kuntosaleilla. Näin et ole sidottu yhteen paikkaan tai lajiin.
 
@@ -58,6 +58,17 @@ ClassPass on treenipassi: maksat kuukausimaksun ja saat sen vastineeksi krediitt
 
 </div>
 
+</div>
+
+<p>Muutama esimerkki siitä, mitä voit varata ClassPassilla:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_01.jpg" alt="Jooga" width="640" height="427" loading="lazy"><figcaption>Jooga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_04.jpg" alt="Reformer-pilates" width="640" height="427" loading="lazy"><figcaption>Reformer-pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/barre_01.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_05.jpg" alt="Spinning" width="640" height="427" loading="lazy"><figcaption>Spinning</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_04.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/mat-pilates_04.jpg" alt="Mattopilates" width="640" height="427" loading="lazy"><span class="fotocredit">Kuvat: ClassPass</span></span><figcaption>Mattopilates</figcaption></figure>
 </div>
 
 <h2 id="steden">Missä sitä voi käyttää Suomessa</h2>

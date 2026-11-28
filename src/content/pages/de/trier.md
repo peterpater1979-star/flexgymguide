@@ -24,10 +24,6 @@ In Trier trainierst du bei Fitness First in 3 Clubs. Außerdem findest du hier U
 
 217 Clubs in Deutschland, davon 3 Clubs in Trier. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
 
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
-</div>
-
 <div data-ff-actie></div>
 
 <div class="knoppen">
