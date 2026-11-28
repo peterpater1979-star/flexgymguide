@@ -281,3 +281,5 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-mcfit-pagina { --foto: url(/img/foto/mcfit-pagina.jpg); }
 /* Mrs.Sporty: tegel en bovenkant pagina's = clubruimte, tweede foto op de aanbiederpagina = groepsles (persfoto's Mrs.Sporty, credit "Mrs.Sporty") */
 .foto-mrs-sporty-pagina { --foto: url(/img/foto/mrs-sporty-pagina.jpg); }
+/* JOHN REED: tegel en bovenkant pagina's = clubhal, tweede foto op de aanbiederpagina = gang met street art (persfoto's JOHN REED / RSG Group, credit "JOHN REED" alleen op de pagina's) */
+.foto-john-reed-pagina { --foto: url(/img/foto/john-reed-pagina.jpg); }

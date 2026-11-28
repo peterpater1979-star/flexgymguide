@@ -11,6 +11,7 @@ kicker: "Guide"
 ---
 
 <div class="fotobanner smal foto-john-reed" role="img" aria-label="Fitnessstudio"></div>
+<p class="klein">Foto: JOHN REED</p>
 
 Bei JOHN REED in Österreich kündigst du mit Flex mit einem Monat Frist zum Ende der laufenden Trainingsperiode. Hast du online abgeschlossen, hast du 14 Tage Widerrufsrecht.
 
