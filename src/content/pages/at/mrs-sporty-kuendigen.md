@@ -11,6 +11,7 @@ kicker: "Guide"
 ---
 
 <div class="fotobanner smal foto-mrs-sporty" role="img" aria-label="Fitnessstudio"></div>
+<p class="klein">Foto: Mrs.Sporty</p>
 
 Bei Mrs.Sporty wählst du Laufzeit und Preis im Club. Deshalb kündigst du auch bei deinem eigenen Club, mit der Frist aus deinem Vertrag.
 

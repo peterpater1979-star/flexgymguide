@@ -11,6 +11,7 @@ kicker: "Anbieter: Fitnessclub für Frauen"
 ---
 
 <div class="fotobanner smal foto-mrs-sporty" role="img" aria-label="Fitnessstudio"></div>
+<p class="klein">Foto: Mrs.Sporty</p>
 
 Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit rund 50 Clubs in Österreich, davon viele in Wien. Das Training dauert 30 Minuten und ist für zwei- bis dreimal pro Woche gedacht. Jeder Club wird von einer Franchisepartnerin oder einem Franchisepartner geführt und hat eigene Preise.
 
@@ -37,6 +38,9 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit rund 50 Clubs in Österrei
 - **Online-Training:** auch von zu Hause
 
 Zum Probetraining brauchst du nur Sportkleidung und Sportschuhe. Schließt du eine Mitgliedschaft ab, ist der Gesundheitscheck zu Beginn kostenlos.
+
+<div class="fotobanner smal foto-mrs-sporty-pagina" role="img" aria-label="Fitnessstudio"></div>
+<p class="klein">Foto: Mrs.Sporty</p>
 
 <h2 id="preise">Was kostet Mrs.Sporty?</h2>
 

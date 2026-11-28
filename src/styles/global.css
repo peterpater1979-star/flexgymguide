@@ -279,3 +279,5 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-fitx-pagina { --foto: url(/img/foto/fitx-pagina.jpg); }
 /* McFIT: tegel en opzegpagina = sledebaan, aanbiederpagina: sledebaan eerst, dan krachtruimte (persfoto's RSG Group, credit "RSG Group") */
 .foto-mcfit-pagina { --foto: url(/img/foto/mcfit-pagina.jpg); }
+/* Mrs.Sporty: tegel en bovenkant pagina's = clubruimte, tweede foto op de aanbiederpagina = groepsles (persfoto's Mrs.Sporty, credit "Mrs.Sporty") */
+.foto-mrs-sporty-pagina { --foto: url(/img/foto/mrs-sporty-pagina.jpg); }
