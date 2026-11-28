@@ -87,7 +87,7 @@ Low-cost gyms without a contract, most of them open 24/7. Over 260 gyms across t
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-fitness-first-uk"><span>Gym chain</span></div>
+<div class="fotokop foto-fitness-first-de"><span>Gym chain</span></div>
 
 ### Fitness First
 

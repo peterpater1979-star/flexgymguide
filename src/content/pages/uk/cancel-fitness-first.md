@@ -9,7 +9,7 @@ crumb: "Cancel Fitness First"
 kicker: "Guide"
 ---
 
-<div class="fotobanner foto-fitness-first-uk" role="img" aria-label="Gym"></div>
+<div class="fotobanner foto-fitness-first-de" role="img" aria-label="Gym"></div>
 
 You cancel Fitness First online, in the "My Membership" section of the website. You give one calendar month's notice. During your minimum term your membership ends at the end of that term; once it has renewed, you can leave at any time with a month's notice.
 
