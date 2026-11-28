@@ -11,7 +11,7 @@ kicker: "Proveedor: gimnasio económico"
 zoekwoorden: "basic fit sin permanencia, basic fit flex, mcfit españa"
 ---
 
-<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Gimnasio"></div>
+<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Gimnasio"></div>
 <p class="klein">Foto: Basic-Fit</p>
 
 Basic-Fit es una cadena de gimnasios económica con clubes en toda España. Basic-Fit también tiene clubes en Francia, Bélgica, Países Bajos, Luxemburgo y Alemania. Eliges una cuota (Comfort, Premium o Ultimate), con contrato anual o con Flex, sin permanencia.
@@ -43,7 +43,7 @@ Precios cada 4 semanas. El contrato anual dura al menos 52 semanas; después te 
 
 **¿Basic-Fit sin permanencia o con contrato anual?** Con Flex pagas unos 5 € más cada 4 semanas, unos 65 € más al año, pero puedes dejarlo cuando quieras con 4 semanas de preaviso. Si vas a entrenar menos de un año, o no sabes cuánto tiempo te quedas en la ciudad, Flex suele salir mejor.
 
-<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Gimnasio"></div>
+<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Gimnasio"></div>
 <p class="klein">Foto: Basic-Fit</p>
 
 <h2 id="pausar">Pausar y darse de baja</h2>
@@ -54,6 +54,9 @@ Precios cada 4 semanas. El contrato anual dura al menos 52 semanas; después te 
 <h2 id="ciudades">Basic-Fit en tu ciudad</h2>
 
 Lee nuestras guías de ciudad: [Madrid](/es/madrid/), [Barcelona](/es/barcelona/), [Valencia](/es/valencia/), [Sevilla](/es/sevilla/), [Málaga](/es/malaga/), [Alicante](/es/alicante/), [Bilbao](/es/bilbao/), [Palma de Mallorca](/es/palma-de-mallorca/), [Murcia](/es/murcia/) y [Zaragoza](/es/zaragoza/).
+
+<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Gimnasio"></div>
+<p class="klein">Foto: Basic-Fit</p>
 
 <h2 id="eleccion">¿Basic-Fit, Fitness Park o ClassPass?</h2>
 
