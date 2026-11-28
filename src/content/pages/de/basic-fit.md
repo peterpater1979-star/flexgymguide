@@ -10,8 +10,7 @@ crumb: "Basic-Fit"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Fitnessstudio"></div>
-<p class="klein">Foto: Basic-Fit</p>
+<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Basic-Fit ist eine günstige Fitnesskette aus den Niederlanden mit fast 100 Clubs in Deutschland und über 1.700 in Europa. Neben Deutschland gibt es Clubs in den Niederlanden, Belgien, Luxemburg, Frankreich und Spanien. Viele Clubs sind rund um die Uhr geöffnet. Du wählst eine Mitgliedschaft (Comfort, Premium oder Ultimate) und dann, ob du dich für ein Jahr bindest oder mit Flex jederzeit aufhören kannst.
 
@@ -55,8 +54,7 @@ Preise pro 4 Wochen. Du zahlst alle vier Wochen im Voraus, also 13 Mal im Jahr.
 
 Bei allen Mitgliedschaften sind die Basic-Fit-App mit Workouts, Video-Workouts im Club und Live-Kurse in den Clubs dabei, die sie anbieten. Die Angaben auf der Preisseite von Basic-Fit sind nicht überall gleich; im Zweifel gelten die AGB.
 
-<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Fitnessstudio"></div>
-<p class="klein">Foto: Basic-Fit</p>
+<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="jahr-oder-flex">Jahresvertrag oder Flex</h2>
 
@@ -81,8 +79,7 @@ Bist du unsicher, ob du dranbleibst, ist Flex die sichere Wahl: Du zahlst etwas 
 
 <p class="klein">Quelle: <a href="https://www.basic-fit.com/de-de/faq">basic-fit.com/de-de/faq</a> und AGB von Basic-Fit Deutschland (November 2026).</p>
 
-<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Fitnessstudio"></div>
-<p class="klein">Foto: Basic-Fit</p>
+<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="staedte">Basic-Fit in deiner Stadt</h2>
 

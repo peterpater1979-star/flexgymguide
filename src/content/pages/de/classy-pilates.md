@@ -64,9 +64,7 @@ Dazu gibt es Mat Pilates in Sachsenhausen. Im Studio Bahnhofsviertel Ladies (2nd
 
 Aktuelle Zeiten siehst du bei der Buchung auf der Website von Classy Pilates. Mehr zu den Stadtteilen findest du unter [Flexibel trainieren in Frankfurt](/de/frankfurt/).
 
-<div class="fotobanner smal foto-classy-pilates-3" role="img" aria-label="Beinübung am Reformer"></div>
-
-<p class="klein">Foto: Roxana Popovici</p>
+<div class="fotobanner smal foto-classy-pilates-3" role="img" aria-label="Beinübung am Reformer"><span class="fotocredit">Foto: Roxana Popovici</span></div>
 
 <h2 id="preise">Karten und Mitgliedschaft</h2>
 

@@ -10,8 +10,7 @@ crumb: "Basic-Fit"
 kicker: "Fournisseur : salle à petit prix"
 ---
 
-<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Salle de sport"></div>
-<p class="klein">Photo: Basic-Fit</p>
+<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Salle de sport"><span class="fotocredit">Photo: Basic-Fit</span></div>
 
 Basic-Fit est une chaîne de salles à petit prix, avec plus de 300 clubs en France, souvent ouverts 24h/24. Basic-Fit a aussi des clubs en Belgique, au Luxembourg, aux Pays-Bas, en Espagne et en Allemagne. Tu choisis une formule (Comfort, Premium ou Ultimate), avec un engagement d’un an ou en Flex, sans engagement.
 
@@ -39,8 +38,7 @@ Basic-Fit est une chaîne de salles à petit prix, avec plus de 300 clubs en Fra
 
 Prix toutes les 4 semaines. L’abonnement d’un an t’engage pour 52 semaines, puis tu résilies avec 4 semaines de préavis. Les offres de bienvenue ne s’appliquent pas à Flex.
 
-<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Salle de sport"></div>
-<p class="klein">Photo: Basic-Fit</p>
+<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Salle de sport"><span class="fotocredit">Photo: Basic-Fit</span></div>
 
 <h2 id="pause">Mettre en pause et résilier</h2>
 
@@ -51,8 +49,7 @@ Prix toutes les 4 semaines. L’abonnement d’un an t’engage pour 52 semaines
 
 Lis nos guides ville : [Paris](/fr/paris/), [Lyon](/fr/lyon/), [Marseille](/fr/marseille/), [Bordeaux](/fr/bordeaux/), [Nice](/fr/nice/), [Toulouse](/fr/toulouse/), [Nantes](/fr/nantes/), [Lille](/fr/lille/), [Strasbourg](/fr/strasbourg/), [Montpellier](/fr/montpellier/), [Rennes](/fr/rennes/), [Aix-en-Provence](/fr/aix-en-provence/) et [Cannes](/fr/cannes/).
 
-<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Salle de sport"></div>
-<p class="klein">Photo: Basic-Fit</p>
+<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Salle de sport"><span class="fotocredit">Photo: Basic-Fit</span></div>
 
 <h2 id="choix">Basic-Fit, Fitness Park ou ClassPass ?</h2>
 

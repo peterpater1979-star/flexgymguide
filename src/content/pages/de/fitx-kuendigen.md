@@ -10,8 +10,7 @@ crumb: "FitX kündigen"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-fitx" role="img" aria-label="Fitnessstudio"></div>
-<p class="klein">Foto: FitX</p>
+<div class="fotobanner smal foto-fitx" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: FitX</span></div>
 
 Du kündigst FitX in Textform oder in der FitX-App. Neue Verträge haben keine Mindestlaufzeit von 12 Monaten: Du kannst jederzeit mit einem Monat Frist kündigen.
 

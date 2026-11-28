@@ -10,8 +10,7 @@ crumb: "Mrs.Sporty kündigen"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-mrs-sporty" role="img" aria-label="Fitnessstudio"></div>
-<p class="klein">Foto: Mrs.Sporty</p>
+<div class="fotobanner smal foto-mrs-sporty" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: Mrs.Sporty</span></div>
 
 Mrs.Sporty ist ein Fitnessclub nur für Frauen, mit kurzen Trainings von 30 Minuten. Jeder Club gehört einer Franchisepartnerin oder einem Franchisepartner und hat eigene Preise und Laufzeiten. Deine Kündigung geht deshalb nicht an eine Zentrale, sondern an den Club, in dem du deinen Vertrag abgeschlossen hast.
 
