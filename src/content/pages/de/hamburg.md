@@ -53,20 +53,6 @@ Ein Abo auf Credit-Basis für Pilates, Barre, Yoga und Bootcamp, vor allem in Ep
 
 </div>
 
-<div id="mrs-sporty" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-mrs-sporty"><span>Nur für Frauen</span></div>
-
-<h3>Mrs.Sporty</h3>
-
-Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit mehreren Clubs in Hamburg. 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
-</div>
-
-</div>
-
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-urban-sports"><span>Sportpass mit Festpreis</span></div>
@@ -83,48 +69,34 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Hamburg ein. M
 
 </div>
 
-<div id="clever-fit" class="kolom kaart aanbiederkaart">
+<div id="john-reed" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
+<div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
 
-<h3>clever fit</h3>
+<h3>JOHN REED</h3>
 
-clever fit hat in Hamburg ein Studio in Finkenwerder, mit Sauna und Les-Mills-Kursen. Preise je nach Studio, zum Beispiel 44,90 € alle 4 Wochen mit 12 Monaten Laufzeit; in den meisten Studios gibt es auch einen monatlich kündbaren Tarif.
+JOHN REED hat in Hamburg Clubs in Harburg und Wandsbek, mit Design, Musik und Kursen. Flex ist monatlich kündbar und kostet je nach Club-Kategorie 60 bis 80 € im Monat; McFit-Studios sind inklusive.
 
 <div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+<p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
 </div>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/clever-fit/">Alles über clever fit</a>
+<a class="knop knop-rand" href="/de/john-reed/">Alles über JOHN REED</a>
 </div>
 
 </div>
 
-<div id="rostudios" class="kolom kaart aanbiederkaart">
+<div id="mrs-sporty" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique-Studio</span></div>
+<div class="fotokop foto-mrs-sporty"><span>Nur für Frauen</span></div>
 
-<h3>Rostudios</h3>
+<h3>Mrs.Sporty</h3>
 
-Rostudios hat in Hamburg Roform (Reformer) in Altona und Rocycle (Indoor-Cycling) in Hoheluft. Unlimited kostet 79 € pro Monat bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit mehreren Clubs in Hamburg. 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
-</div>
-
-</div>
-
-<div id="easyfitness" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-easyfitness"><span>Fitnesskette</span></div>
-
-<h3>EASYFITNESS</h3>
-
-EASYFITNESS hat in Hamburg Studios in Altona, Rahlstedt, Wandsbek und Jenfeld. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
+<a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
 </div>
 
 </div>
@@ -179,20 +151,44 @@ Basic-Fit hat in Hamburg einen Club in der Fuhlsbüttler Straße in Barmbek. Ab 
 
 </div>
 
-<div id="john-reed" class="kolom kaart aanbiederkaart">
+<div id="drops-barre" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
+<div class="fotokop foto-drops-barre-2"><span>Boutique-Studio</span></div>
 
-<h3>JOHN REED</h3>
+<h3>Drops Barre</h3>
 
-JOHN REED hat in Hamburg Clubs in Harburg und Wandsbek, mit Design, Musik und Kursen. Flex ist monatlich kündbar und kostet je nach Club-Kategorie 60 bis 80 € im Monat; McFit-Studios sind inklusive.
-
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
-</div>
+Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Hamburg: 1 Studio (Barre).
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/john-reed/">Alles über JOHN REED</a>
+<a class="knop knop-rand" href="/de/drops-barre/">Alles über Drops Barre</a>
+</div>
+
+</div>
+
+<div id="rostudios" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-rostudios"><span>Boutique-Studio</span></div>
+
+<h3>Rostudios</h3>
+
+Rostudios hat in Hamburg Roform (Reformer) in Altona und Rocycle (Indoor-Cycling) in Hoheluft. Unlimited kostet 79 € pro Monat bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
+</div>
+
+</div>
+
+<div id="yttp" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-yttp-2"><span>Boutique-Studio</span></div>
+
+<h3>YTTP</h3>
+
+Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Hamburg: 2 Reformer-Studios (Neustadt, Ottensen).
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>
 </div>
 
 </div>
@@ -229,30 +225,34 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Hamburg: 
 
 </div>
 
-<div id="yttp" class="kolom kaart aanbiederkaart">
+<div id="clever-fit" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-yttp-2"><span>Boutique-Studio</span></div>
+<div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
 
-<h3>YTTP</h3>
+<h3>clever fit</h3>
 
-Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Hamburg: 2 Reformer-Studios (Neustadt, Ottensen).
+clever fit hat in Hamburg ein Studio in Finkenwerder, mit Sauna und Les-Mills-Kursen. Preise je nach Studio, zum Beispiel 44,90 € alle 4 Wochen mit 12 Monaten Laufzeit; in den meisten Studios gibt es auch einen monatlich kündbaren Tarif.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+</div>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>
+<a class="knop knop-rand" href="/de/clever-fit/">Alles über clever fit</a>
 </div>
 
 </div>
 
-<div id="drops-barre" class="kolom kaart aanbiederkaart">
+<div id="easyfitness" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-drops-barre-2"><span>Boutique-Studio</span></div>
+<div class="fotokop foto-easyfitness"><span>Fitnesskette</span></div>
 
-<h3>Drops Barre</h3>
+<h3>EASYFITNESS</h3>
 
-Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Hamburg: 1 Studio (Barre).
+EASYFITNESS hat in Hamburg Studios in Altona, Rahlstedt, Wandsbek und Jenfeld. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/drops-barre/">Alles über Drops Barre</a>
+<a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
 </div>
 
 </div>
@@ -425,16 +425,16 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 
 | Anbieter | Preis pro Monat | Laufzeit | In Hamburg |
 | --- | --- | --- | --- |
+| **[JOHN REED](/de/john-reed/)** | Flex 60 bis 80 € je nach Club | Flex, 12 oder 24 Monate | 2 Clubs (Harburg, Wandsbek) |
 | **[Mrs.Sporty](/de/mrs-sporty/)** | Je nach Club | Je nach Club | Mehrere Clubs |
-| **[clever fit](/de/clever-fit/)** | Je nach Studio, zum Beispiel 44,90 € pro 4 Wochen | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio (Finkenwerder) |
-| **[Rostudios](/de/rostudios/)** | Unlimited 79 €, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 2 Studios (Rocycle und Roform) |
-| **[EASYFITNESS](/de/easyfitness/)** | Ab 27,99 € | Flex, 12 oder 24 Monate | 4 Studios |
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 4 Studios |
 | **[Basic-Fit](/de/basic-fit/)** | Ab 24,99 € pro 4 Wochen, Flex 9,99 € mehr | 52 Wochen oder Flex | 1 Club (Barmbek) |
-| **[JOHN REED](/de/john-reed/)** | Flex 60 bis 80 € je nach Club | Flex, 12 oder 24 Monate | 2 Clubs (Harburg, Wandsbek) |
-| **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 6 Studios |
-| **[YTTP](/de/yttp/)** | Memberships ab 65 €, oder pro Kurs | Monatlich kündbar, oder pro Kurs ohne Vertrag | 2 Reformer-Studios (Neustadt, Ottensen) |
 | **[Drops Barre](/de/drops-barre/)** | Unlimited ab 89 €, Einzelstunde 20 € | 6 oder 12 Monate, oder pro Kurs ohne Vertrag | 1 Studio (Barre) |
+| **[Rostudios](/de/rostudios/)** | Unlimited 79 €, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 2 Studios (Rocycle und Roform) |
+| **[YTTP](/de/yttp/)** | Memberships ab 65 €, oder pro Kurs | Monatlich kündbar, oder pro Kurs ohne Vertrag | 2 Reformer-Studios (Neustadt, Ottensen) |
+| **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 6 Studios |
+| **[clever fit](/de/clever-fit/)** | Je nach Studio, zum Beispiel 44,90 € pro 4 Wochen | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio (Finkenwerder) |
+| **[EASYFITNESS](/de/easyfitness/)** | Ab 27,99 € | Flex, 12 oder 24 Monate | 4 Studios |
 | **[YOUPILA](/de/youpila/)** | ONE Abo 120 €, oder Karten ab 25 € pro Kurs | Abo mindestens 12 Monate. Karten ohne Vertrag | 1 Reformer-Studio (Hoheluft) |
 | **[BEAT81](/de/beat81/)** | Ab 49 € pro Monat (4 Workouts) | Monatlich abgerechnet, Kündigung 1 Monat vorher | Studios in Uhlenhorst, Schanze und Neustadt |
 

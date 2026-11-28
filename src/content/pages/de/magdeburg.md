@@ -53,20 +53,6 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Magdeburg ist das Angebo
 
 </div>
 
-<div id="mrs-sporty" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-mrs-sporty"><span>Nur für Frauen</span></div>
-
-<h3>Mrs.Sporty</h3>
-
-Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit einem Club in Magdeburg (Stadtfeld). 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
-</div>
-
-</div>
-
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-urban-sports"><span>Sportpass mit Festpreis</span></div>
@@ -81,16 +67,16 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Magdeburg ein,
 
 </div>
 
-<div id="easyfitness" class="kolom kaart aanbiederkaart">
+<div id="mrs-sporty" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-easyfitness"><span>Fitnesskette</span></div>
+<div class="fotokop foto-mrs-sporty"><span>Nur für Frauen</span></div>
 
-<h3>EASYFITNESS</h3>
+<h3>Mrs.Sporty</h3>
 
-EASYFITNESS hat in Magdeburg ein Studio in der Otto-von-Guericke-Straße. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
+Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit einem Club in Magdeburg (Stadtfeld). 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
+<a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
 </div>
 
 </div>
@@ -145,6 +131,20 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein 
 
 </div>
 
+<div id="easyfitness" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-easyfitness"><span>Fitnesskette</span></div>
+
+<h3>EASYFITNESS</h3>
+
+EASYFITNESS hat in Magdeburg ein Studio in der Otto-von-Guericke-Straße. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
+</div>
+
+</div>
+
 </div>
 
 <p class="klein">Preise von Oktober und November 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
@@ -173,10 +173,10 @@ Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 2 Clubs in Ma
 | Anbieter | Preis pro Monat | Laufzeit | In Magdeburg |
 | --- | --- | --- | --- |
 | **[Mrs.Sporty](/de/mrs-sporty/)** | Je nach Club | Je nach Club | 1 Club: Stadtfeld |
-| **[EASYFITNESS](/de/easyfitness/)** | Ab 27,99 € | Flex, 12 oder 24 Monate | 1 Studio: Otto-von-Guericke-Straße |
 | **[McFit](/de/mcfit/)** | Flex 49,90 €, mit 24 Monaten 24,90 € | Flex, 12 oder 24 Monate | 2 Studios: Magdeburg und Magdeburg Altstadt |
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 1 Studio: Sudenburg |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 1 Studio: Breiter Weg |
+| **[EASYFITNESS](/de/easyfitness/)** | Ab 27,99 € | Flex, 12 oder 24 Monate | 1 Studio: Otto-von-Guericke-Straße |
 
 <p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 

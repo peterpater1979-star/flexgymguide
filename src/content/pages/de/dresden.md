@@ -67,20 +67,20 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Dresden ein, v
 
 </div>
 
-<div id="clever-fit" class="kolom kaart aanbiederkaart">
+<div id="john-reed" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
+<div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
 
-<h3>clever fit</h3>
+<h3>JOHN REED</h3>
 
-clever fit hat in Dresden 2 Studios. Preise je nach Studio, oft auch monatlich kündbar.
+JOHN REED hat in Dresden einen Club (Altstadt, gegenüber dem Zwinger), mit Design, Musik und Kursen. Flex 60 bis 80 € im Monat je nach Club, McFit-Studios inklusive.
 
 <div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+<p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
 </div>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/clever-fit/">Alles über clever fit</a>
+<a class="knop knop-rand" href="/de/john-reed/">Alles über JOHN REED</a>
 </div>
 
 </div>
@@ -117,24 +117,6 @@ FitX hat in Dresden 1 Studio: Freiberger Straße, alle 24 Stunden geöffnet. 29 
 
 </div>
 
-<div id="john-reed" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
-
-<h3>JOHN REED</h3>
-
-JOHN REED hat in Dresden einen Club (Altstadt, gegenüber dem Zwinger), mit Design, Musik und Kursen. Flex 60 bis 80 € im Monat je nach Club, McFit-Studios inklusive.
-
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/john-reed/">Alles über JOHN REED</a>
-</div>
-
-</div>
-
 <div id="kieser-training" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-kieser"><span>Krafttraining</span></div>
@@ -149,6 +131,24 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Dresden: 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/kieser-training/">Alles über Kieser</a>
+</div>
+
+</div>
+
+<div id="clever-fit" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
+
+<h3>clever fit</h3>
+
+clever fit hat in Dresden 2 Studios. Preise je nach Studio, oft auch monatlich kündbar.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/clever-fit/">Alles über clever fit</a>
 </div>
 
 </div>
@@ -177,11 +177,11 @@ Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 3 Clubs in Dr
 
 | Anbieter | Preis pro Monat | Laufzeit | In Dresden |
 | --- | --- | --- | --- |
-| **[clever fit](/de/clever-fit/)** | Je nach Studio | Meist monatlich kündbar oder 6 bis 24 Monate | 2 Studios: Löbtau und Waldschlösschen |
+| **[JOHN REED](/de/john-reed/)** | Flex 60 bis 80 € je nach Club | Flex, 12 oder 24 Monate | 1 Club: Altstadt, gegenüber dem Zwinger |
 | **[McFit](/de/mcfit/)** | Flex 49,90 €, mit 24 Monaten 24,90 € | Flex, 12 oder 24 Monate | 2 Studios, u. a. Seidnitz |
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 1 Studio: Freiberger Straße |
-| **[JOHN REED](/de/john-reed/)** | Flex 60 bis 80 € je nach Club | Flex, 12 oder 24 Monate | 1 Club: Altstadt, gegenüber dem Zwinger |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 2 Studios: Gruna und Neustadt |
+| **[clever fit](/de/clever-fit/)** | Je nach Studio | Meist monatlich kündbar oder 6 bis 24 Monate | 2 Studios: Löbtau und Waldschlösschen |
 
 <p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 

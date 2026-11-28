@@ -67,38 +67,6 @@ Eine Mitgliedschaft bei einer Kette mit Gym und Kursen. Zum Beispiel Fitness Fir
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Fitnesskette</span></div>
-
-### all inclusive Fitness
-
-Über 200 Studios in Deutschland, Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €.
-
-<div class="infoblok">
-<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-mrs-sporty"><span>Nur für Frauen</span></div>
-
-### Mrs.Sporty
-
-Fitnessstudio nur für Frauen mit über 250 Clubs. 30 Minuten Training in einer kleinen Gruppe, zwei- bis dreimal pro Woche. Preise je nach Club.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
 <div class="fotokop foto-urban-sports"><span>Sportpass mit Festpreis</span></div>
 
 ### Urban Sports Club
@@ -123,46 +91,50 @@ Ein fester Preis pro Monat für Check-ins an über 17.200 Partnerstandorten.
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
+<div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
 
-### clever fit
+### JOHN REED
 
-Nach Zahl der Studios die größte Fitnesskette Deutschlands, mit über 500 Studios. Preise je nach Studio, oft auch monatlich kündbar.
+47 Fitnessclubs in 8 Ländern, mit Design, Musik und Kursen, McFit-Studios inklusive. Flex monatlich kündbar, 60 bis 80 € im Monat je nach Club.
+
+<div class="infoblok">
+<p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/john-reed/">Alles über JOHN REED</a>
+</div>
+
+</div>
+
+<div class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-mrs-sporty"><span>Nur für Frauen</span></div>
+
+### Mrs.Sporty
+
+Fitnessstudio nur für Frauen mit über 250 Clubs. 30 Minuten Training in einer kleinen Gruppe, zwei- bis dreimal pro Woche. Preise je nach Club.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
+</div>
+
+</div>
+
+<div class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-all-inclusive-fitness"><span>Fitnesskette</span></div>
+
+### all inclusive Fitness
+
+Über 200 Studios in Deutschland, Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €.
 
 <div class="infoblok">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
 </div>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/clever-fit/">Alles über clever fit</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-rostudios"><span>Boutique-Studio</span></div>
-
-### Rostudios
-
-Boutique-Studio für Indoor-Cycling (Rocycle) und Reformer (Roform), in Berlin, Köln, Hamburg, Düsseldorf, Frankfurt und München. Unlimited 79 € pro Monat.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-easyfitness"><span>Fitnesskette</span></div>
-
-### EASYFITNESS
-
-Über 200 Studios, vor allem in Norddeutschland, mit Geräten, Cardio und Functional-Bereich. Ab 27,99 € im Monat, mit Flex-Tarif monatlich kündbar.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
+<a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
 </div>
 
 </div>
@@ -227,18 +199,42 @@ Fast 100 Clubs in Deutschland und über 1.700 in Europa. Ab 24,99 € pro 4 Woch
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
+<div class="fotokop foto-drops-barre-2"><span>Boutique-Studio</span></div>
 
-### JOHN REED
+### Drops Barre
 
-47 Fitnessclubs in 8 Ländern, mit Design, Musik und Kursen, McFit-Studios inklusive. Flex monatlich kündbar, 60 bis 80 € im Monat je nach Club.
-
-<div class="infoblok">
-<p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
-</div>
+Boutique-Studio für Barre-Kurse, in München, Frankfurt, Köln und Hamburg. Unlimited ab 89 € pro Monat.
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/john-reed/">Alles über JOHN REED</a>
+<a class="knop knop-rand" href="/de/drops-barre/">Alles über Drops Barre</a>
+</div>
+
+</div>
+
+<div class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-rostudios"><span>Boutique-Studio</span></div>
+
+### Rostudios
+
+Boutique-Studio für Indoor-Cycling (Rocycle) und Reformer (Roform), in Berlin, Köln, Hamburg, Düsseldorf, Frankfurt und München. Unlimited 79 € pro Monat.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
+</div>
+
+</div>
+
+<div class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-yttp-2"><span>Boutique-Studio</span></div>
+
+### YTTP
+
+Boutique-Studio für Reformer Pilates und Strength, in Berlin, Köln, Hamburg und Düsseldorf. Memberships ab 65 € pro Monat, monatlich kündbar.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>
 </div>
 
 </div>
@@ -277,28 +273,32 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. 113 Studios 
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-yttp-2"><span>Boutique-Studio</span></div>
+<div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
 
-### YTTP
+### clever fit
 
-Boutique-Studio für Reformer Pilates und Strength, in Berlin, Köln, Hamburg und Düsseldorf. Memberships ab 65 € pro Monat, monatlich kündbar.
+Nach Zahl der Studios die größte Fitnesskette Deutschlands, mit über 500 Studios. Preise je nach Studio, oft auch monatlich kündbar.
+
+<div class="infoblok">
+<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+</div>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>
+<a class="knop knop-rand" href="/de/clever-fit/">Alles über clever fit</a>
 </div>
 
 </div>
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-drops-barre-2"><span>Boutique-Studio</span></div>
+<div class="fotokop foto-easyfitness"><span>Fitnesskette</span></div>
 
-### Drops Barre
+### EASYFITNESS
 
-Boutique-Studio für Barre-Kurse, in München, Frankfurt, Köln und Hamburg. Unlimited ab 89 € pro Monat.
+Über 200 Studios, vor allem in Norddeutschland, mit Geräten, Cardio und Functional-Bereich. Ab 27,99 € im Monat, mit Flex-Tarif monatlich kündbar.
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/drops-barre/">Alles über Drops Barre</a>
+<a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
 </div>
 
 </div>
