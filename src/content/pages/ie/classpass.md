@@ -10,8 +10,7 @@ crumb: "ClassPass"
 kicker: "Fitness pass"
 ---
 
-<div class="fotobanner smal foto-classpass-hiit_04" role="img" aria-label="Group class"></div>
-<p class="klein">Photo: ClassPass</p>
+<div class="fotobanner smal foto-classpass-hiit_04" role="img" aria-label="Group class"><span class="fotocredit">Photo: ClassPass</span></div>
 
 ClassPass is a fitness pass: you pay a monthly fee and get credits in return. You use them for classes and gym visits at partner studios and gyms. That way you're not tied to one place or one sport.
 
@@ -68,9 +67,8 @@ ClassPass is a fitness pass: you pay a monthly fee and get credits in return. Yo
 <figure><img src="/img/foto/classpass-sport/boxing_05.jpg" alt="Boxing" width="640" height="427" loading="lazy"><figcaption>Boxing</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/hiit_07.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/mat-pilates_01.jpg" alt="Mat Pilates" width="640" height="427" loading="lazy"><figcaption>Mat Pilates</figcaption></figure>
-<figure><img src="/img/foto/classpass-sport/gym_02.jpg" alt="Gym" width="640" height="427" loading="lazy"><figcaption>Gym</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_02.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Photos: ClassPass</span></span><figcaption>Gym</figcaption></figure>
 </div>
-<p class="klein">Photos: ClassPass</p>
 
 <h2 id="cities">Where you can use it in Ireland</h2>
 

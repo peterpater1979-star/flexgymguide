@@ -10,8 +10,7 @@ crumb: "ClassPass-krediter"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-aerial-yoga_01" role="img" aria-label="Gruppträning"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-aerial-yoga_01" role="img" aria-label="Gruppträning"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Med ClassPass betalar du inte per klass utan med krediter. Det är flexibelt, men kan vara förvirrande i början: samma yogaklass kan kosta olika många krediter på måndagsmorgonen och på torsdagskvällen. Så här fungerar det.
 

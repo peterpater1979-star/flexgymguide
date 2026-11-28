@@ -10,8 +10,7 @@ crumb: "ClassPass på rejsen"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-barre_03" role="img" aria-label="Holdtræning"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-barre_03" role="img" aria-label="Holdtræning"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Dit ClassPass-abonnement virker ikke kun i din egen by. På ferie, på forretningsrejse eller hos familien træner du med de samme credits i alle lande, hvor ClassPass findes. Du skal ikke ændre noget: du søger bare, hvor du er.
 

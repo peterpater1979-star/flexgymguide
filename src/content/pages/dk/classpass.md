@@ -11,8 +11,7 @@ crumb: "ClassPass"
 kicker: "Træningspas"
 ---
 
-<div class="fotobanner smal foto-classpass-aerial-yoga_01" role="img" aria-label="Holdtræning"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-aerial-yoga_01" role="img" aria-label="Holdtræning"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass er et træningspas: Du betaler et månedligt beløb og får credits til gengæld. Dem bruger du på hold og fitnessbesøg i partnerstudier og fitnesscentre. Så er du ikke bundet til ét sted eller én sportsgren.
 
@@ -69,9 +68,8 @@ ClassPass er et træningspas: Du betaler et månedligt beløb og får credits ti
 <figure><img src="/img/foto/classpass-sport/boxing_05.jpg" alt="Boksning" width="640" height="427" loading="lazy"><figcaption>Boksning</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/hiit_01.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/mat-pilates_01.jpg" alt="Måttepilates" width="640" height="427" loading="lazy"><figcaption>Måttepilates</figcaption></figure>
-<figure><img src="/img/foto/classpass-sport/gym_06.jpg" alt="Fitness" width="640" height="427" loading="lazy"><figcaption>Fitness</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_06.jpg" alt="Fitness" width="640" height="427" loading="lazy"><span class="fotocredit">Fotos: ClassPass</span></span><figcaption>Fitness</figcaption></figure>
 </div>
-<p class="klein">Fotos: ClassPass</p>
 
 <h2 id="steden">Her kan du bruge det i Danmark</h2>
 

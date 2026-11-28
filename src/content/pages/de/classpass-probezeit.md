@@ -10,8 +10,7 @@ crumb: "ClassPass Probezeit"
 kicker: "Ratgeber"
 ---
 
-<div class="fotobanner smal foto-classpass-hiit_02" role="img" aria-label="Gruppenkurs"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-hiit_02" role="img" aria-label="Gruppenkurs"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Neue Mitglieder können ClassPass zuerst testen. Du besuchst dann mehrere Studios und Fitnessstudios, jedes einmal. In Deutschland bekommst du derzeit 1 Monat kostenlos mit 10 Workouts, in Österreich und der Schweiz 14 Tage mit 10 Workouts. In anderen Ländern kann das Angebot anders sein; du siehst es immer bei der Anmeldung.
 

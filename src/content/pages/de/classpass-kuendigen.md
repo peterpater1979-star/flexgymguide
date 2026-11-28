@@ -10,8 +10,7 @@ crumb: "ClassPass kündigen"
 kicker: "Ratgeber"
 ---
 
-<div class="fotobanner smal foto-classpass-gym_05" role="img" aria-label="Gruppenkurs"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-gym_05" role="img" aria-label="Gruppenkurs"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Du kannst ClassPass jederzeit kündigen, ohne Gebühr und ohne Kündigungsfrist. Tu es mindestens 48 Stunden vor deinem Verlängerungsdatum und nutze vorher deine Credits: Sie verfallen, sobald deine Mitgliedschaft endet.
 

@@ -9,8 +9,7 @@ crumb: "ClassPass de viaje"
 kicker: "Guía"
 ---
 
-<div class="fotobanner smal foto-classpass-yoga_02" role="img" aria-label="Clase dirigida"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-yoga_02" role="img" aria-label="Clase dirigida"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Tu plan de ClassPass no solo funciona en tu ciudad. De vacaciones, en un viaje de trabajo o visitando a la familia, usas los mismos créditos en cualquier país donde esté ClassPass. No tienes que cambiar nada: simplemente buscas donde estás.
 

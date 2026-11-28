@@ -11,8 +11,7 @@ crumb: "ClassPass"
 kicker: "Sportpass"
 ---
 
-<div class="fotobanner smal foto-classpass-reformer_01" role="img" aria-label="Gruppenkurs"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-reformer_01" role="img" aria-label="Gruppenkurs"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür Credits. Die löst du für Kurse und Gym-Besuche in Partnerstudios und Fitnessstudios ein. So bist du nicht an einen Ort oder eine Sportart gebunden.
 
@@ -69,9 +68,8 @@ ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür C
 <figure><img src="/img/foto/classpass-sport/barre_01.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/cycling_01.jpg" alt="Indoor Cycling" width="640" height="427" loading="lazy"><figcaption>Indoor Cycling</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/hiit_07.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
-<figure><img src="/img/foto/classpass-sport/mat-pilates_04.jpg" alt="Mat Pilates" width="640" height="427" loading="lazy"><figcaption>Mat Pilates</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/mat-pilates_04.jpg" alt="Mat Pilates" width="640" height="427" loading="lazy"><span class="fotocredit">Fotos: ClassPass</span></span><figcaption>Mat Pilates</figcaption></figure>
 </div>
-<p class="klein">Fotos: ClassPass</p>
 
 <h2 id="staedte">Wo du ClassPass in der Schweiz nutzen kannst</h2>
 

@@ -11,8 +11,7 @@ crumb: "ClassPass"
 kicker: "Passe desportivo"
 ---
 
-<div class="fotobanner smal foto-classpass-reformer_01" role="img" aria-label="Aula de grupo"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-reformer_01" role="img" aria-label="Aula de grupo"><span class="fotocredit">Foto: ClassPass</span></div>
 
 O ClassPass é um passe desportivo: pagas uma mensalidade e recebes créditos. Usas esses créditos em aulas e sessões nos estúdios e ginásios parceiros. Assim não ficas preso a um só sítio nem a um só desporto.
 
@@ -69,9 +68,8 @@ O ClassPass é um passe desportivo: pagas uma mensalidade e recebes créditos. U
 <figure><img src="/img/foto/classpass-sport/cycling_04.jpg" alt="Cycling" width="640" height="427" loading="lazy"><figcaption>Cycling</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/boxing_05.jpg" alt="Boxe" width="640" height="427" loading="lazy"><figcaption>Boxe</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/hiit_02.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
-<figure><img src="/img/foto/classpass-sport/gym_07.jpg" alt="Ginásio" width="640" height="427" loading="lazy"><figcaption>Ginásio</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_07.jpg" alt="Ginásio" width="640" height="427" loading="lazy"><span class="fotocredit">Fotos: ClassPass</span></span><figcaption>Ginásio</figcaption></figure>
 </div>
-<p class="klein">Fotos: ClassPass</p>
 
 <h2 id="cidades">Onde usar o ClassPass em Portugal</h2>
 

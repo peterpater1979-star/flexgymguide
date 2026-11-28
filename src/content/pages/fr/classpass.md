@@ -10,8 +10,7 @@ crumb: "ClassPass"
 kicker: "Pass sport"
 ---
 
-<div class="fotobanner smal foto-classpass-hiit_03" role="img" aria-label="Cours collectif"></div>
-<p class="klein">Photo : ClassPass</p>
+<div class="fotobanner smal foto-classpass-hiit_03" role="img" aria-label="Cours collectif"><span class="fotocredit">Photo : ClassPass</span></div>
 
 ClassPass est un pass sport : tu paies un abonnement mensuel et tu reçois des crédits. Tu les utilises pour des cours et des séances dans les studios et salles de sport partenaires. Tu n’es donc pas lié à un seul lieu ni à un seul sport.
 
@@ -69,9 +68,8 @@ ClassPass est un pass sport : tu paies un abonnement mensuel et tu reçois des c
 <figure><img src="/img/foto/classpass-sport/cycling_05.jpg" alt="Cycling" width="640" height="427" loading="lazy"><figcaption>Cycling</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/boxing_05.jpg" alt="Boxe" width="640" height="427" loading="lazy"><figcaption>Boxe</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/hiit_07.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
-<figure><img src="/img/foto/classpass-sport/gym_01.jpg" alt="Salle de sport" width="640" height="427" loading="lazy"><figcaption>Salle de sport</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_01.jpg" alt="Salle de sport" width="640" height="427" loading="lazy"><span class="fotocredit">Photos : ClassPass</span></span><figcaption>Salle de sport</figcaption></figure>
 </div>
-<p class="klein">Photos : ClassPass</p>
 
 <h2 id="essai">Essai gratuit de 14 jours</h2>
 

@@ -9,8 +9,7 @@ crumb: "ClassPass proefperiode"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-classpass-cycling_05" role="img" aria-label="Groepsles"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-cycling_05" role="img" aria-label="Groepsles"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Nieuwe leden kunnen ClassPass eerst proberen. Je bezoekt dan een aantal studio's en sportscholen, elk één keer. In Nederland en België krijg je nu 14 dagen gratis met 10 work-outs. In andere landen kan het aanbod anders zijn; je ziet het altijd bij het aanmelden.
 

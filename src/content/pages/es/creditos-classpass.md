@@ -10,8 +10,7 @@ crumb: "Créditos de ClassPass"
 kicker: "Guía"
 ---
 
-<div class="fotobanner smal foto-classpass-boxing_01" role="img" aria-label="Clase dirigida"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-boxing_01" role="img" aria-label="Clase dirigida"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Con ClassPass no pagas por clase, sino con créditos. Es flexible, pero al principio puede resultar confuso: la misma clase de yoga puede costar distintos créditos el lunes por la mañana que el jueves por la tarde. Así funciona.
 

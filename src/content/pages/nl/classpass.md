@@ -11,8 +11,7 @@ crumb: "ClassPass"
 kicker: "Aanbieder: sportpas"
 ---
 
-<div class="fotobanner smal foto-classpass-mat-pilates_03" role="img" aria-label="Groepsles"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-mat-pilates_03" role="img" aria-label="Groepsles"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credits. Die wissel je in voor lessen en gymbezoeken bij studio's en sportscholen die bij ClassPass zijn aangesloten. Je zit dus niet vast aan één locatie of één sport.
 
@@ -73,9 +72,8 @@ ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credi
 <figure><img src="/img/foto/classpass-sport/cycling_02.jpg" alt="Spinning" width="640" height="427" loading="lazy"><figcaption>Spinning</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/boxing_01.jpg" alt="Boksen" width="640" height="427" loading="lazy"><figcaption>Boksen</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/mat-pilates_02.jpg" alt="Matpilates" width="640" height="427" loading="lazy"><figcaption>Matpilates</figcaption></figure>
-<figure><img src="/img/foto/classpass-sport/gym_05.jpg" alt="Gym" width="640" height="427" loading="lazy"><figcaption>Gym</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_05.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Foto's: ClassPass</span></span><figcaption>Gym</figcaption></figure>
 </div>
-<p class="klein">Foto's: ClassPass</p>
 
 <h2 id="voor-wie">Voor wie is ClassPass?</h2>
 

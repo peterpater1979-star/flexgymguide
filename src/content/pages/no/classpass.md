@@ -11,8 +11,7 @@ crumb: "ClassPass"
 kicker: "Treningspass"
 ---
 
-<div class="fotobanner smal foto-classpass-gym_07" role="img" aria-label="Gruppetime"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-gym_07" role="img" aria-label="Gruppetime"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass er et treningspass: Du betaler en månedspris og får kreditter i bytte. Dem bruker du på timer og treningssenterbesøk hos partnerstudioer og treningssentre. Slik er du ikke bundet til ett sted eller én idrett.
 
@@ -69,9 +68,8 @@ ClassPass er et treningspass: Du betaler en månedspris og får kreditter i bytt
 <figure><img src="/img/foto/classpass-sport/barre_01.jpg" alt="Barre" width="640" height="427" loading="lazy"><figcaption>Barre</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/cycling_04.jpg" alt="Spinning" width="640" height="427" loading="lazy"><figcaption>Spinning</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/hiit_01.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
-<figure><img src="/img/foto/classpass-sport/mat-pilates_04.jpg" alt="Mattepilates" width="640" height="427" loading="lazy"><figcaption>Mattepilates</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/mat-pilates_04.jpg" alt="Mattepilates" width="640" height="427" loading="lazy"><span class="fotocredit">Foto: ClassPass</span></span><figcaption>Mattepilates</figcaption></figure>
 </div>
-<p class="klein">Foto: ClassPass</p>
 
 <h2 id="steden">Her kan du bruke det i Norge</h2>
 

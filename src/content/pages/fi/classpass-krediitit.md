@@ -10,8 +10,7 @@ crumb: "ClassPass-krediitit"
 kicker: "Opas"
 ---
 
-<div class="fotobanner smal foto-classpass-cycling_03" role="img" aria-label="Ryhmäliikuntatunti"></div>
-<p class="klein">Kuva: ClassPass</p>
+<div class="fotobanner smal foto-classpass-cycling_03" role="img" aria-label="Ryhmäliikuntatunti"><span class="fotocredit">Kuva: ClassPass</span></div>
 
 ClassPassissa et maksa tunneittain vaan krediiteillä. Se on joustavaa, mutta alussa vähän hämmentävää: sama joogatunti voi maksaa maanantaiaamuna eri määrän krediittejä kuin torstai-iltana. Näin se toimii.
 

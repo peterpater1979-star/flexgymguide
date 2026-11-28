@@ -10,8 +10,7 @@ crumb: "ClassPass-credits"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-classpass-gym_02" role="img" aria-label="Groepsles"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-gym_02" role="img" aria-label="Groepsles"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Bij ClassPass betaal je niet per les maar met credits. Dat is flexibel, maar in het begin ook verwarrend: dezelfde yogales kan op maandagochtend een ander aantal credits kosten dan op donderdagavond. Zo werkt het.
 

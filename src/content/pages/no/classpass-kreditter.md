@@ -10,8 +10,7 @@ crumb: "ClassPass-kreditter"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-hiit_07" role="img" aria-label="Gruppetime"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-hiit_07" role="img" aria-label="Gruppetime"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Med ClassPass betaler du ikke per time, men med kreditter. Det er fleksibelt, men kan være forvirrende i starten: Den samme yogatimen kan koste et annet antall kreditter mandag morgen enn torsdag kveld. Slik fungerer det.
 

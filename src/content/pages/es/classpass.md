@@ -10,8 +10,7 @@ crumb: "ClassPass"
 kicker: "Pase deportivo"
 ---
 
-<div class="fotobanner smal foto-classpass-hiit_01" role="img" aria-label="Clase dirigida"></div>
-<p class="klein">Foto: ClassPass</p>
+<div class="fotobanner smal foto-classpass-hiit_01" role="img" aria-label="Clase dirigida"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass es un pase deportivo: pagas una cuota mensual y recibes créditos. Los usas para clases y sesiones en los estudios y gimnasios asociados. Así no dependes de un solo lugar ni de un solo deporte.
 
@@ -73,9 +72,8 @@ ClassPass es un pase deportivo: pagas una cuota mensual y recibes créditos. Los
 <figure><img src="/img/foto/classpass-sport/cycling_03.jpg" alt="Ciclo indoor" width="640" height="427" loading="lazy"><figcaption>Ciclo indoor</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/boxing_01.jpg" alt="Boxeo" width="640" height="427" loading="lazy"><figcaption>Boxeo</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/mat-pilates_02.jpg" alt="Pilates mat" width="640" height="427" loading="lazy"><figcaption>Pilates mat</figcaption></figure>
-<figure><img src="/img/foto/classpass-sport/gym_07.jpg" alt="Gimnasio" width="640" height="427" loading="lazy"><figcaption>Gimnasio</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_07.jpg" alt="Gimnasio" width="640" height="427" loading="lazy"><span class="fotocredit">Fotos: ClassPass</span></span><figcaption>Gimnasio</figcaption></figure>
 </div>
-<p class="klein">Fotos: ClassPass</p>
 
 <h2 id="ciudades">Dónde usar ClassPass en España</h2>
 
