@@ -11,6 +11,7 @@ kicker: "Anbieter: Fitnessclub"
 ---
 
 <div class="fotobanner smal foto-john-reed" role="img" aria-label="Fitnessstudio"></div>
+<p class="klein">Foto: JOHN REED</p>
 
 JOHN REED ist eine Kette von Fitnessclubs mit Design, Musik und Kursen. Sie gehört wie McFit zur RSG Group und hat 47 Clubs in 8 Ländern. In Österreich gibt es Clubs unter anderem in Wien, Linz und Salzburg.
 
@@ -34,6 +35,9 @@ JOHN REED ist eine Kette von Fitnessclubs mit Design, Musik und Kursen. Sie geh�
 <h2 id="clubs">Was dich im Club erwartet</h2>
 
 JOHN REED setzt auf Design und Musik, mit Live-DJs. Je nach Club gibt es Live-Kurse und Group Workouts, eine Sauna und Relax Lounge, einen Bereich nur für Frauen und eine Getränke-Flatrate. Nicht jeder Club hat alles. Prüfe vor dem Abschluss, was dein Club bietet.
+
+<div class="fotobanner smal foto-john-reed-pagina" role="img" aria-label="Fitnessstudio"></div>
+<p class="klein">Foto: JOHN REED</p>
 
 <h2 id="preise">Preise und Club-Kategorien</h2>
 

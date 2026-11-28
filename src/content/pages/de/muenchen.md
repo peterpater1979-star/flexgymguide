@@ -55,7 +55,7 @@ Ein Abo auf Credit-Basis für Reformer-Pilates, Indoor-Cycling und Yoga, vor all
 
 <div id="all-inclusive-fitness" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Fitnesskette</span></div>
+<div class="fotokop foto-all-inclusive-fitness"><span>Fitnesskette</span></div>
 
 <h3>all inclusive Fitness</h3>
 
