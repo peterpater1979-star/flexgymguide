@@ -226,7 +226,7 @@ In Düsseldorf liegen viele ClassPass-Studios in der Innenstadt, in Pempelfort u
 
 ### Wo
 
-Ein gutes Angebot, vor allem in der Innenstadt, in Carlstadt, Pempelfort, Unterbilk und Flingern. Eine kleine Auswahl: Reformer-Pilates bei égoïste, JOSEF P, Roform und corelab, Lagree bei Fitbodylab und Barre bei Youpila und the MOVE STUDIO. Dazu Indoor-Cycling bei BECYCLE, Hot Workouts bei Burn Baby Burn und Krafttraining bei BEAT81.
+Ein gutes Angebot, vor allem in der Innenstadt, in Carlstadt, Pempelfort, Unterbilk und Flingern. Eine kleine Auswahl: Reformer-Pilates bei égoïste, JOSEF P, Roform und corelab, Lagree bei Fitbodylab und Barre bei YOUPILA und the MOVE STUDIO. Dazu Indoor-Cycling bei BECYCLE, Hot Workouts bei Burn Baby Burn und Krafttraining bei BEAT81.
 
 [Alle Studios in Düsseldorf nach Stadtteil und Sportart ansehen.](/de/classpass-duesseldorf/)
 

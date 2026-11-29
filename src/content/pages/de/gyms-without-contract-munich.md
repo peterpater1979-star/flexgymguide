@@ -21,6 +21,7 @@ Just moved to Munich, here for a semester, or not sure how long you will stay? Y
 | --- | --- | --- | --- |
 | **ClassPass** | Any time, no notice period | Standard plan 42 credits for €59 a month; smaller plans in the app | Variety at studios all over the city |
 | **Fitness First** | Monthly | €12.90 to €27.90 per week, depending on club and plan, plus startup fee and training package | Premium gym with classes and wellness |
+| **Urban Sports Club** | Monthly | A fixed price per month, depending on your membership | Gym, classes and other sports with one pass |
 | **McFit Flex** | Monthly | €49.90 a month, €88.90 in the first month | Cheap and frequent training |
 | **Drop-in class or 10-class card** | Not needed | Varies per studio | Now and then at a favourite studio |
 
@@ -58,6 +59,14 @@ Without a minimum term you also pay a startup fee and a training package; how RE
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">All about Fitness First (in German)</a>
+</div>
+
+<h2 id="urban-sports-club">Urban Sports Club: cancel monthly</h2>
+
+Urban Sports Club is also available in Munich. You pay a fixed price per month and check in at partner venues, for the gym, classes or other sports depending on your membership. The monthly membership can be cancelled monthly.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/urban-sports-club/">All about Urban Sports Club (in German)</a>
 </div>
 
 <h2 id="mcfit">McFit Flex: cancel monthly</h2>
