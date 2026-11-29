@@ -96,23 +96,28 @@ In diesen Städten aus unserem Ratgeber gibt es Studios:
 | --- | --- |
 | [Augsburg](/de/augsburg/#andere) | 2: Haunstetten und Stadtbergen |
 | [Berlin](/de/berlin/#andere) | 1: Moabit |
+| [Bielefeld](/de/bielefeld/#andere) | 4: City, Schildesche, Sieker und Brackwede |
 | [Bochum](/de/bochum/#andere) | 1 |
 | [Bonn](/de/bonn/#andere) | 3: Beuel, Endenich und Hardtberg |
 | [Bremen](/de/bremen/#andere) | 6: Berliner Freiheit, Vahr, Blumenthal, Die Fabrik, Munte und Osterholz |
 | [Darmstadt](/de/darmstadt/#andere) | 1 |
 | [Dortmund](/de/dortmund/#andere) | 3: City, Dorstfeld und Lütgendortmund |
-| [Düsseldorf](/de/duesseldorf/#andere) | 2: Flingern und Oberbilk |
 | [Duisburg](/de/duisburg/#andere) | 4: City, Königsgalerie, Innenhafen und Meiderich |
+| [Düsseldorf](/de/duesseldorf/#andere) | 2: Flingern und Oberbilk |
 | [Essen](/de/essen/#andere) | 4: Borbeck, Altenessen, Bergerhausen und Kray |
 | [Hannover](/de/hannover/#andere) | 4: City, Misburg, Vahrenwald und Hainholz |
+| [Kassel](/de/kassel/#andere) | 1: Kurfürstengalerie |
 | [Köln](/de/koeln/#andere) | 6: Agnesviertel, Lindenthal, Ossendorf, Poll, Porz und Sülz |
 | [Leipzig](/de/leipzig/#andere) | 1: Südvorstadt |
 | [Mönchengladbach](/de/moenchengladbach/#andere) | 1 |
 | [München](/de/muenchen/#andere) | 11, unter anderem Giesing, Pasing, Neuhausen, Schwabing und Sendling |
 | [Münster](/de/muenster/#andere) | 1 |
 | [Nürnberg](/de/nuernberg/#andere) | 3: City, Eberhardshof und Wöhrd |
+| [Paderborn](/de/paderborn/#andere) | 1 |
+| [Regensburg](/de/regensburg/#andere) | 1 |
 | [Stuttgart](/de/stuttgart/#andere) | 1: Degerloch |
 | [Wiesbaden](/de/wiesbaden/#andere) | 1 |
+| [Würzburg](/de/wuerzburg/#andere) | 1 |
 
 Dazu kommen Studios in vielen weiteren Orten, zum Beispiel in Bielefeld, Bremen-Umland, Celle, Erfurt, Erlangen, Fürth, Göttingen, Heilbronn, Kaiserslautern, Kassel, Krefeld, Oberhausen, Osnabrück, Paderborn, Regensburg, Schwabach, Sindelfingen, Wuppertal und Würzburg. Alle Studios findest du bei [all inclusive Fitness](https://www.ai-fitness.de/studios).
 

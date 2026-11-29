@@ -38,11 +38,11 @@ Reformer-Pilates bei égoïste in der Bastionstraße und bei Vela Pilates in der
 
 ### Pempelfort, Derendorf und Golzheim
 
-Roform bei Rostudios in der Nordstraße, Reformer-Pilates und Barre bei Youpila in der Derendorfer Straße und der Jülicher Straße und BEAT81 RIDE und HYBRID am Rochusmarkt. Yoga bei YogaKula und VAYU yoga &amp; more, Lagree bei Fitbodylab und Kurse für Schwangere und Mamas bei MAELA. Im Rheinpark Golzheim trainierst du draußen bei Original Bootcamp und Parkletix.
+Roform bei Rostudios in der Nordstraße, Reformer-Pilates und Barre bei YOUPILA in der Derendorfer Straße und der Jülicher Straße und BEAT81 RIDE und HYBRID am Rochusmarkt. Yoga bei YogaKula und VAYU yoga &amp; more, Lagree bei Fitbodylab und Kurse für Schwangere und Mamas bei MAELA. Im Rheinpark Golzheim trainierst du draußen bei Original Bootcamp und Parkletix.
 
 ### Unterbilk, Bilk und Friedrichstadt
 
-Reformer-Pilates bei égoïste in der Friedenstraße, bei YTTP Reformer und Youpila in der Kronprinzenstraße und bei corelab in der Merowingerstraße. Barre bei Youpila in der Bürgerstraße, Hot Workouts bei Burn Baby Burn in der Quirinstraße und Kampfkunst, Fitness-Kurse und Tanz bei ChriTa Sports in der Hüttenstraße.
+Reformer-Pilates bei égoïste in der Friedenstraße, bei YTTP Reformer und YOUPILA in der Kronprinzenstraße und bei corelab in der Merowingerstraße. Barre bei YOUPILA in der Bürgerstraße, Hot Workouts bei Burn Baby Burn in der Quirinstraße und Kampfkunst, Fitness-Kurse und Tanz bei ChriTa Sports in der Hüttenstraße.
 
 ### Flingern und Düsseltal
 
@@ -60,8 +60,8 @@ Reformer-Pilates bei Levae in Neuss und miucoco in Meerbusch, égoïste und Kraf
 
 Pro Sportart eine Auswahl an Studios. Ein Klick auf die Sportart zeigt dir alle Studios dafür bei ClassPass.
 
-- **Pilates:** unter anderem égoïste, JOSEF P, corelab, YTTP Reformer, Youpila, Rostudios (Roform), Vela Pilates, SLOW BURN STUDIO, The Sunnyloft und Lagree bei Fitbodylab
-- **Barre:** unter anderem Youpila, BECYCLE und DoJumps Loft
+- **Pilates:** unter anderem égoïste, JOSEF P, corelab, YTTP Reformer, YOUPILA, Rostudios (Roform), Vela Pilates, SLOW BURN STUDIO, The Sunnyloft und Lagree bei Fitbodylab
+- **Barre:** unter anderem YOUPILA, BECYCLE und DoJumps Loft
 - **Yoga:** unter anderem YogaKula, VAYU yoga &amp; more, Palmhouse Yoga, YogaKitchen, yogaloft, Inside Flow Studio und oxy studio
 - **HIIT:** unter anderem BEAT81 HYBRID, the MOVE STUDIO, Burn Baby Burn und 3rd Place
 - **Bootcamp und HYROX:** unter anderem Pace Club, Box 360, HYRAYSE und BURN, BABY
