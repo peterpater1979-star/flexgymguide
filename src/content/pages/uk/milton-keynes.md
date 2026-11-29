@@ -46,7 +46,7 @@ Budget gym chain with 2 gyms in Milton Keynes, most open 24/7. No contract: choo
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-the-gym-group"><span>Low-cost gym</span></div>
+<div class="fotokop foto-the-gym-group"><span>No-contract gym</span></div>
 
 ### The Gym Group
 
@@ -171,7 +171,7 @@ PureGym has 2 gyms in Milton Keynes: Kingston Centre and Winterhill. Most are op
 
 <div id="the-gym-group">
 
-<p class="kicker">Low-cost gym</p>
+<p class="kicker">No-contract gym</p>
 
 ## The Gym Group in Milton Keynes
 

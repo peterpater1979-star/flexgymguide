@@ -7,7 +7,7 @@ lang: en
 land: uk
 byline: "Updated November 2026"
 crumb: "The Gym Group"
-kicker: "Provider: low-cost gym chain"
+kicker: "Provider: no-contract gym chain"
 ---
 
 <div class="fotobanner smal foto-the-gym-group" role="img" aria-label="Group class with a sled push"><span class="fotocredit">Photo: The Gym Group</span></div>
@@ -22,7 +22,7 @@ The Gym Group has over 260 low-cost gyms across the UK. Monthly memberships have
 
 | | The Gym Group |
 | --- | --- |
-| **Type** | Low-cost gym chain with its own gyms |
+| **Type** | Gym chain without a contract, with its own gyms |
 | **Gyms** | Over 260 in the UK, 87 in London |
 | **Price** | From about £18 to £34 a month, plus a £10 to £15 joining fee |
 | **Membership** | Off-peak, Standard or Ultimate |

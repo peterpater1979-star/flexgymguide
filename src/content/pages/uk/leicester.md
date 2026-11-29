@@ -143,7 +143,7 @@ PureGym has 2 gyms in Leicester: St Georges Way and Walnut Street. Most are open
 
 <div id="the-gym-group">
 
-<p class="kicker">Low-cost gym</p>
+<p class="kicker">No-contract gym</p>
 
 ## The Gym Group in Leicester
 

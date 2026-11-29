@@ -145,7 +145,7 @@ PureGym has 4 gyms in Cardiff: Cardiff Bay, Cardiff Central, Cardiff Gate and We
 
 <div id="the-gym-group">
 
-<p class="kicker">Low-cost gym</p>
+<p class="kicker">No-contract gym</p>
 
 ## The Gym Group in Cardiff
 

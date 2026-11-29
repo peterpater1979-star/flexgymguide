@@ -159,7 +159,7 @@ PureGym has 7 gyms in Birmingham, most open 24/7. No contract, from £18.99 a mo
 
 <div id="the-gym-group">
 
-<p class="kicker">Low-cost gym</p>
+<p class="kicker">No-contract gym</p>
 
 ## The Gym Group in Birmingham
 

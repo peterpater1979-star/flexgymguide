@@ -159,7 +159,7 @@ PureGym has 6 gyms in Edinburgh: Craigleith Retail Park, Exchange Crescent, Fort
 
 <div id="the-gym-group">
 
-<p class="kicker">Low-cost gym</p>
+<p class="kicker">No-contract gym</p>
 
 ## The Gym Group in Edinburgh
 
