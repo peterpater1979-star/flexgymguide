@@ -37,7 +37,7 @@ Urban Sports Club es un pase deportivo con un precio fijo al mes. Con tu suscrip
 | **Premium** | 115 € | 14, con más centros (incluido un masaje) | Hasta 8 | <span class="ja" aria-hidden="true">✓</span> Ilimitados |
 | **Max** | 165 € | 18, con el mayor número de centros (incluidos dos masajes) | Hasta 8 | <span class="ja" aria-hidden="true">✓</span> Ilimitados |
 
-Práctico para entrenar en casa o de viaje: los vídeos están incluidos en todos los planes.
+Según su web, Classic es el plan más elegido. Práctico para entrenar en casa o de viaje: los vídeos están incluidos en todos los planes.
 
 Precios de la suscripción mensual en Madrid y Barcelona en noviembre de 2026. Según el centro, puedes ir todos los días, o 4 u 8 veces al mes. Solo un check-in por centro y por día. Lo que incluye cada plan está en su web.
 

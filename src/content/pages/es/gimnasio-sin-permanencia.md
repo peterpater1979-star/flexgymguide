@@ -94,7 +94,7 @@ Más de 20 clubes en Barcelona, muchos con piscina y spa. La cuota es mes a mes:
 
 ### ¿Y las demás?
 
-En [Anytime Fitness](/es/anytime-fitness/), cada club fija su cuota y su permanencia: pregunta siempre antes de apuntarte. En [L’Orange Bleue](/es/l-orange-bleue/), las cuotas son con permanencia de uno o dos años.
+En [Anytime Fitness](/es/anytime-fitness/), cada club fija su cuota y su permanencia: pregunta siempre antes de apuntarte. En [L’Orange bleue](/es/l-orange-bleue/), las cuotas son con permanencia de uno o dos años.
 
 <h2 id="ciudades">Por ciudad</h2>
 

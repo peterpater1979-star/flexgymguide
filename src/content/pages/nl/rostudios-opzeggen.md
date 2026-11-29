@@ -49,7 +49,6 @@ Een Unlimited-lidmaatschap kun je bevriezen om een reden die Rostudios goedkeurt
 
 Wil je stoppen omdat je niet meer vast wilt zitten? Dit zijn opties zonder lang contract:
 
-- **Urban Sports Club:** een sportpas met een vaste prijs per maand voor gyms, lessen en andere sporten, per maand opzegbaar. Lees [alles over Urban Sports Club](/nl/urban-sports-club/).
 - **ClassPass:** elke maand credits voor lessen en gyms bij studio's in je stad, altijd opzegbaar. Lees [alles over ClassPass](/nl/classpass/).
 - **Bij Rostudios blijven zonder contract:** koop losse lessen of een lespakket. Lees [alles over Rostudios](/nl/rostudios/).
 

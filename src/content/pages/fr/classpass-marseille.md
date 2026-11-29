@@ -70,7 +70,7 @@ Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour vo
 - **Arts martiaux :** entre autres Krav Maga Experts Marseille, Origine Martial Arts et Lutte Olympique Massalia
 - **Danse :** entre autres Pole Dance Marseille, Pole Position, Studio JOMA et PULSE PILATES CLUB
 - **En plein air :** entre autres Flow Studio, Move with ajna, A Little Family et Launomad yoga
-- **Accès à la salle :** entre autres Keepcool rue d’Alger, boulevard Rabatau et rue Peyssonnel, L’Orange Bleue, Fitnesscity, Athletics Club, easyGym et Samfit
+- **Accès à la salle :** entre autres Keepcool rue d’Alger, boulevard Rabatau et rue Peyssonnel, L’Orange bleue, Fitnesscity, Athletics Club, easyGym et Samfit
 
 <div class="tips-banner">
 

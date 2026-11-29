@@ -189,7 +189,7 @@ L’Orange bleue n’a pas de salle dans Paris même, mais plusieurs en proche b
 
 <h3 id="gigafit-paris">Gigafit</h3>
 
-À Paris, Gigafit a des clubs dans le 18e (rue Ordener) et le 19e (rue Petit), et juste à côté à Gennevilliers, avec une formule sans engagement à 40 € toutes les 4 semaines. À Paris, Gigafit est aussi sur ClassPass.
+À Paris, Gigafit a des clubs dans le 18e (rue Ordener) et le 19e (rue Petit), et juste à côté à Gennevilliers, avec une formule sans engagement à 40 € toutes les 4 semaines.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Séance d’essai à réserver au club</p>
