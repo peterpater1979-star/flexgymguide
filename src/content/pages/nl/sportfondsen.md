@@ -68,16 +68,16 @@ Verder zit Sportfondsen in Appelscha, Badhoevedorp, Bemmel, Bergschenhoek, Bever
 
 <h2 id="spullen">Wat neem je mee naar het zwembad?</h2>
 
-Ga je zwemmen bij Sportfondsen? Via deze links ga je direct naar Swiminn, de zwemwinkel van Tradeinn:
+Ga je zwemmen bij Sportfondsen? Via deze links zoek je direct bij Amazon.nl:
 
 <ul class="spullen">
-<li class="i-bril"><a href="/go/swiminn-nl-zwembril/?ws=fgg-nl-sportfondsen-zwembril">Zwembril</a></li>
-<li class="i-kleding"><a href="/go/swiminn-nl-bikini/?ws=fgg-nl-sportfondsen-bikini">Bikini's en tankini's</a></li>
-<li class="i-kleding"><a href="/go/swiminn-nl-badpak/?ws=fgg-nl-sportfondsen-badpak">Badpakken</a></li>
-<li class="i-kleding"><a href="/go/swiminn-nl-zwembroek/?ws=fgg-nl-sportfondsen-zwembroek">Zwembroeken</a></li>
-<li class="i-badmuts"><a href="/go/swiminn-nl-badmuts/?ws=fgg-nl-sportfondsen-badmuts">Badmuts</a></li>
-<li class="i-handdoek"><a href="/go/swiminn-nl-handdoek/?ws=fgg-nl-sportfondsen-handdoek">Handdoek</a></li>
-<li class="i-tas"><a href="/go/swiminn-nl-zwemtas/?ws=fgg-nl-sportfondsen-zwemtas">Zwemtas</a></li>
+<li class="i-bril"><a href="/go/amazon-nl-zwembril/">Zwembril</a></li>
+<li class="i-kleding"><a href="/go/amazon-nl-bikini/">Bikini's en tankini's</a></li>
+<li class="i-kleding"><a href="/go/amazon-nl-badpak/">Badpakken</a></li>
+<li class="i-kleding"><a href="/go/amazon-nl-zwembroek/">Zwembroeken</a></li>
+<li class="i-badmuts"><a href="/go/amazon-nl-badmuts/">Badmuts</a></li>
+<li class="i-handdoek"><a href="/go/amazon-nl-zwemhanddoek/">Handdoek</a></li>
+<li class="i-tas"><a href="/go/amazon-nl-zwemtas/">Zwemtas</a></li>
 <li class="i-slot"><a href="/go/amazon-nl-hangslot/">Hangslot voor het kluisje</a></li>
 </ul>
 
