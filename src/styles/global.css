@@ -173,7 +173,10 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-village-gym { --foto: url(/img/foto/village-gym.jpg); }
 .foto-david-lloyd { --foto: url(/img/foto/david-lloyd.jpg); }
 .foto-virgin-active { --foto: url(/img/foto/virgin-active.jpg); }
-.foto-the-gym-group { --foto: url(/img/foto/the-gym-group.jpg); }
+.foto-the-gym-group { --foto: url(/img/foto/the-gym-group.jpg); --foto-pos: center 30%; background-position: center 30%; }
+/* Tegel The Gym Group: pc/tablet HYROX op volle breedte, mobiel de rekkenzaal */
+.kaart > .fotokop.foto-the-gym-group, .kolom > .fotokop.foto-the-gym-group:first-child { background-size: auto, 100% auto; background-position: 0 0, 0 12%; }
+@media (max-width: 639.98px) { .kaart > .fotokop.foto-the-gym-group, .kolom > .fotokop.foto-the-gym-group:first-child { --foto: url(/img/foto/the-gym-group-pagina.jpg); background-size: auto, cover; background-position: 0 0, center 40%; } }
 .foto-jims { --foto: url(/img/foto/jims.jpg); }
 .foto-nordic-wellness { --foto: url(/img/foto/nordic-wellness.jpg); }
 .foto-evo { --foto: url(/img/foto/evo.jpg); }
@@ -338,3 +341,15 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .fotobanner:has(.fotocredit), .sportfoto-beeld { position: relative; }
 .sportfoto-beeld { display: block; }
 .fotocredit { position: absolute; right: .5rem; bottom: .4rem; font-size: .68rem; line-height: 1; color: #fff; opacity: .9; text-shadow: 0 1px 3px rgba(0, 0, 0, .7); pointer-events: none; }
+/* Fitness First-tegel: knoppen compacter, derde link als tekstlink, actieblok kleiner */
+.knoppen-compact { gap: .45rem; }
+.knoppen-compact .knop { width: 100%; text-align: center; padding: .5rem .8rem; font-size: .93rem; }
+.knoppen-compact .kaartlink { width: 100%; text-align: center; margin-top: .2rem; font-weight: 600; font-size: .93rem; color: var(--accent); text-decoration: none; }
+.knoppen-compact .kaartlink:hover { text-decoration: underline; }
+.infoblok.actie { font-size: .85rem; line-height: 1.4; }
+/* The Gym Group: tegel, bovenkant pagina's = HYROX-groepsles, op de aanbiederpagina ook rekkenzaal (Norwich) en battle ropes (persfoto's The Gym Group, credit alleen op de pagina's) */
+.foto-the-gym-group-pagina { --foto: url(/img/foto/the-gym-group-pagina.jpg); }
+.foto-the-gym-group-pagina-2 { --foto: url(/img/foto/the-gym-group-pagina-2.jpg); background-position: center 40%; }
+.foto-the-gym-group-pagina-3 { --foto: url(/img/foto/the-gym-group-pagina-3.jpg); }
+.foto-the-gym-group-pagina-4 { --foto: url(/img/foto/the-gym-group-pagina-4.jpg); background-position: center 35%; }
+.foto-the-gym-group-pagina-5 { --foto: url(/img/foto/the-gym-group-pagina-5.jpg); }

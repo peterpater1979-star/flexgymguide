@@ -182,7 +182,7 @@ Prices and terms change regularly. Always check the latest details with the prov
 
 | Feature | ClassPass | Fitness First | The Gym Group | PureGym |
 | --- | --- | --- | --- | --- |
-| **Type** | Fitness pass with credits | Gym chain | Low-cost gym chain | Budget gym chain |
+| **Type** | Fitness pass with credits | Gym chain | No-contract gym chain | Budget gym chain |
 | **Price per month** | Standard plan £69 a month (52 credits) | From £70 (Single Club) or £90 (Classic, multi-club access) at London Liverpool Street; prices vary by club | Budget prices that vary by gym. Choose Off-peak, Standard or Ultimate | From £18.99 (Off-Peak); varies by gym |
 | **How it works** | Monthly credits for classes and gym visits | Membership with access to clubs at your tier or below | Membership at your home gym, classes included. Ultimate adds access to other gyms | Membership at your home gym, classes included at most gyms |
 | **Locations in London** | Studios and gyms across the city | 17 clubs (25 in total) | 87 gyms (over 260 in the UK) | 90 gyms (over 450 in the UK) |

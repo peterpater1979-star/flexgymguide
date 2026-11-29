@@ -7,10 +7,10 @@ lang: en
 land: uk
 byline: "Updated November 2026"
 crumb: "The Gym Group"
-kicker: "Provider: low-cost gym chain"
+kicker: "Provider: no-contract gym chain"
 ---
 
-<div class="fotobanner smal foto-the-gym-group" role="img" aria-label="Gym"></div>
+<div class="fotobanner smal foto-the-gym-group" role="img" aria-label="Group class with a sled push"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 The Gym Group has over 260 low-cost gyms across the UK. Monthly memberships have no contract, classes are included and most gyms are open 24/7. Not sure yet? Try a gym first with a day pass.
 
@@ -22,7 +22,7 @@ The Gym Group has over 260 low-cost gyms across the UK. Monthly memberships have
 
 | | The Gym Group |
 | --- | --- |
-| **Type** | Low-cost gym chain with its own gyms |
+| **Type** | Gym chain without a contract, with its own gyms |
 | **Gyms** | Over 260 in the UK, 87 in London |
 | **Price** | From about £18 to £34 a month, plus a £10 to £15 joining fee |
 | **Membership** | Off-peak, Standard or Ultimate |
@@ -66,6 +66,8 @@ At Alperton a student Saver costs £139 for 6 months, £209 for 9 months and £2
 
 <h2 id="facilities">Facilities</h2>
 
+<div class="fotobanner smal foto-the-gym-group-pagina" role="img" aria-label="Gym with squat racks"><span class="fotocredit">Photo: The Gym Group</span></div>
+
 The gyms focus on training: there's no pool, sauna or café. What you do get, taking London Angel as an example:
 
 | Area | What's there |
@@ -81,15 +83,21 @@ Every gym has changing rooms with showers and lockers. Changing rooms close betw
 
 <h2 id="classes">Classes</h2>
 
+<div class="fotobanner smal foto-the-gym-group-pagina-2" role="img" aria-label="Training with battle ropes"><span class="fotocredit">Photo: The Gym Group</span></div>
+
 Classes are included in every membership, also in Off-peak. Depending on the gym, you can choose from HYROX training, strength and conditioning, cardio, mind and body, and Fundamentals classes for beginners. Every gym has its own timetable on the website, and you book a class in the app.
 
 <h2 id="access">Access, app and opening hours</h2>
+
+<div class="fotobanner smal foto-the-gym-group-pagina-3" role="img" aria-label="Free weights area with benches"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 You get in with your own PIN or the QR code in the app. In the app you can also see how busy your gym is, book classes and track your workouts.
 
 Most gyms are open 24 hours a day, 7 days a week. A few gyms close at night, and with Off-peak you only train at quieter times. Members under 18 complete an online induction before their PIN works.
 
 <h2 id="personal-training">Personal training</h2>
+
+<div class="fotobanner smal foto-the-gym-group-pagina-4" role="img" aria-label="Side plank in the functional training area"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 Many gyms have personal trainers you can hire for extra coaching. Prices are set per trainer; ask at your gym or check its page on the website.
 
@@ -118,6 +126,8 @@ You pay for 9 or 12 months up front. After the first 14 days you can't cancel ea
 Step by step: [how to cancel The Gym Group](/uk/cancel-the-gym-group/).
 
 <h2 id="who-for">Who is The Gym Group for?</h2>
+
+<div class="fotobanner smal foto-the-gym-group-pagina-5" role="img" aria-label="Hybrid training zone with rowers and sled track"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 <div class="kolommen">
 

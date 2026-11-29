@@ -159,7 +159,7 @@ PureGym has 3 gyms in Newcastle, most open 24/7. No contract, from £18.99 a mon
 
 <div id="the-gym-group">
 
-<p class="kicker">Low-cost gym</p>
+<p class="kicker">No-contract gym</p>
 
 ## The Gym Group in Newcastle
 

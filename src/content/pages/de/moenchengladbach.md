@@ -41,10 +41,10 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Mönchengladbach ist das
 
 <div data-ff-actie></div>
 
-<div class="knoppen">
+<div class="knoppen knoppen-compact">
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-moenchengladbach">Mitgliedschaft abschließen</a>
 <a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-moenchengladbach-probe">Kostenloses Probetraining buchen</a>
-<a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
+<a class="kaartlink" href="/de/fitness-first/">Alles über Fitness First →</a>
 </div>
 
 </div>

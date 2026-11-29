@@ -157,7 +157,7 @@ PureGym has 3 gyms in Southampton: Southampton Central, Shirley and Bitterne. Mo
 
 <div id="the-gym-group">
 
-<p class="kicker">Low-cost gym</p>
+<p class="kicker">No-contract gym</p>
 
 ## The Gym Group in Southampton
 
