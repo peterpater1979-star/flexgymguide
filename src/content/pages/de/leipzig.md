@@ -41,10 +41,10 @@ Ein Abo auf Credit-Basis für Yoga, Pilates und Bootcamp im Park, vor allem im Z
 
 <div data-ff-actie></div>
 
-<div class="knoppen">
+<div class="knoppen knoppen-compact">
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-leipzig">Mitgliedschaft abschließen</a>
 <a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-leipzig-probe">Kostenloses Probetraining buchen</a>
-<a class="knop knop-rand" href="/de/fitness-first/">Fitness First ansehen</a>
+<a class="kaartlink" href="/de/fitness-first/">Fitness First ansehen →</a>
 </div>
 
 </div>

@@ -43,7 +43,6 @@ Je zegt Saints & Stars schriftelijk op, per e-mail, met een opzegtermijn van 4 w
 
 Stop je omdat je meer afwisseling wilt of je niet meer wilt vastleggen? Dit zijn opties zonder lang contract:
 
-- **Urban Sports Club:** een sportpas met een vaste maandprijs voor sportscholen, lessen en andere sporten, maandelijks opzegbaar. Lees [Alles over Urban Sports Club](/nl/urban-sports-club/).
 - **ClassPass:** elke maand credits voor lessen en sportscholen in je stad, altijd opzegbaar. Lees [Alles over ClassPass](/nl/classpass/).
 - **Sporten zonder contract:** lees [Sporten zonder contract](/nl/sporten-zonder-contract/).
 
@@ -73,5 +72,4 @@ Ja. Met Flex zo vaak je wilt, met een jaarlidmaatschap twee keer per jaar, samen
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/saints-stars/">Alles over Saints & Stars</a>
 <a class="knop knop-rand" href="/nl/sporten-zonder-contract/">Sporten zonder contract</a>
-<a class="knop knop-rand" href="/nl/urban-sports-club/">Alles over Urban Sports Club</a>
 </div>

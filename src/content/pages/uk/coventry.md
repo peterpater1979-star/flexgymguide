@@ -143,7 +143,7 @@ PureGym has 4 gyms in Coventry: Coventry Arena, Central Six, Skydome and Warwick
 
 <div id="the-gym-group">
 
-<p class="kicker">Low-cost gym</p>
+<p class="kicker">No-contract gym</p>
 
 ## The Gym Group in Coventry
 

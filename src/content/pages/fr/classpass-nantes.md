@@ -50,7 +50,7 @@ Yoga ashtanga et HIIT chez Jamet sporting club, course à pied avec GPC Coaching
 
 ### Autour de Nantes
 
-Swedish Fit à Saint-Sébastien-sur-Loire et à La Chapelle-sur-Erdre, cycling chez Ô35 à La Chapelle-sur-Erdre, cycling et renforcement chez Wake Up Form et krav-maga chez AK44SD aux Sorinières, et cycling et accès à la salle chez L’Orange Bleue à Bouguenais.
+Swedish Fit à Saint-Sébastien-sur-Loire et à La Chapelle-sur-Erdre, cycling chez Ô35 à La Chapelle-sur-Erdre, cycling et renforcement chez Wake Up Form et krav-maga chez AK44SD aux Sorinières, et cycling et accès à la salle chez L’Orange bleue à Bouguenais.
 
 <h2 id="sports">Par sport</h2>
 
@@ -61,12 +61,12 @@ Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour vo
 - **Barre :** entre autres Studio Cours Hamon
 - **HIIT :** entre autres Kombo Studio, Jamet sporting club et Fit and Fight
 - **Renforcement et bootcamp :** entre autres Swedish Fit et Wake Up Form
-- **Cycling :** entre autres Ô35, Wake Up Form et L’Orange Bleue
+- **Cycling :** entre autres Ô35, Wake Up Form et L’Orange bleue
 - **Boxe et arts martiaux :** entre autres Fit and Fight et AK44SD
 - **Danse :** entre autres Echo
 - **En plein air :** entre autres Echo sur l’île de Nantes
 - **Course à pied :** entre autres GPC Coaching
-- **Accès à la salle :** entre autres Ethik Sport Club et L’Orange Bleue
+- **Accès à la salle :** entre autres Ethik Sport Club et L’Orange bleue
 
 <div class="tips-banner">
 

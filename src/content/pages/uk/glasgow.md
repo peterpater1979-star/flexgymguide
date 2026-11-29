@@ -172,7 +172,7 @@ PureGym has 10 gyms in Glasgow, most open 24/7. No contract, from £18.99 a mont
 
 <div id="the-gym-group">
 
-<p class="kicker">Low-cost gym</p>
+<p class="kicker">No-contract gym</p>
 
 ## The Gym Group in Glasgow
 

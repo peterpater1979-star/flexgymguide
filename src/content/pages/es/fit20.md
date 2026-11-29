@@ -61,7 +61,7 @@ Más información sobre entrenar en la ciudad: [Entrenar en Barcelona con flexib
 
 <h2 id="fit20-o-classpass">¿fit20 o un pase deportivo?</h2>
 
-fit20 es para quien tiene poco tiempo y quiere ganar fuerza con un entrenador que le corrige: es una cita fija por semana. Si prefieres alternar yoga, pilates y fuerza y elegir tú cuándo ir, un pase deportivo como ClassPass o Urban Sports Club encaja mejor. Lee [¿Pase deportivo o gimnasio?](/es/pase-o-gimnasio/)
+fit20 es para quien tiene poco tiempo y quiere ganar fuerza con un entrenador que le corrige: es una cita fija por semana. Si prefieres alternar yoga, pilates y fuerza y elegir tú cuándo ir, un pase deportivo como ClassPass encaja mejor. Lee [¿Pase deportivo o gimnasio?](/es/pase-o-gimnasio/)
 
 ## Preguntas frecuentes
 

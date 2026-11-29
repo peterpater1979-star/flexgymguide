@@ -17,6 +17,29 @@ kicker: "Guía de país España"
 
 <div class="kolom kaart aanbiederkaart">
 
+<div class="fotokop foto-classpass"><span>Pase deportivo</span></div>
+
+### ClassPass
+
+Una suscripción con créditos para yoga, pilates, boxeo, spinning y gimnasio, en estudios de toda la ciudad y también en el extranjero.
+
+<div class="infoblok">
+<ul>
+<li>Ideal si te gusta variar</li>
+<li>Ideal si entrenas de una a tres veces por semana</li>
+<li>Funciona también en otros 30 países</li>
+</ul>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-land">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
+</div>
+
+</div>
+
+<div class="kolom kaart aanbiederkaart">
+
 <div class="fotokop foto-urban-sports"><span>Pase deportivo con precio fijo</span></div>
 
 ### Urban Sports Club
@@ -35,29 +58,6 @@ Un precio fijo al mes, con check-ins en más de 17.200 gimnasios y estudios asoc
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/urban-sports-club/">Todo sobre Urban Sports Club</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-classpass"><span>Pase deportivo</span></div>
-
-### ClassPass
-
-Una suscripción con créditos para yoga, pilates, boxeo, spinning y gimnasio, en estudios de toda la ciudad y también en el extranjero.
-
-<div class="infoblok">
-<ul>
-<li>Ideal si te gusta variar</li>
-<li>Ideal si entrenas de una a tres veces por semana</li>
-<li>Funciona también en otros 30 países</li>
-</ul>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-land">Prueba 10 sesiones gratis en 14 días</a>
-<a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
 </div>
 
 </div>
@@ -115,18 +115,18 @@ Cadena francesa con 170 clubes en España y clases colectivas. Sin permanencia d
 ## Ciudades
 
 <ul class="stedenlijst">
-<li><a href="/es/madrid/"><strong>Madrid</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · L’Orange bleue · ON AIR · Anytime Fitness · Dreamfit</span></li>
-<li><a href="/es/barcelona/"><strong>Barcelona</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · L’Orange bleue · ON AIR · Anytime Fitness · DiR</span></li>
-<li><a href="/es/valencia/"><strong>Valencia</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · L’Orange bleue · ON AIR · Anytime Fitness · Dreamfit</span></li>
-<li><a href="/es/sevilla/"><strong>Sevilla</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · Dreamfit</span></li>
-<li><a href="/es/malaga/"><strong>Málaga</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · ON AIR · Anytime Fitness</span></li>
-<li><a href="/es/marbella/"><strong>Marbella</strong></a> <span class="klein">ClassPass · Urban Sports Club</span></li>
-<li><a href="/es/alicante/"><strong>Alicante</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Dreamfit</span></li>
-<li><a href="/es/bilbao/"><strong>Bilbao</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym</span></li>
+<li><a href="/es/madrid/"><strong>Madrid</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · L’Orange bleue · ON AIR · Anytime Fitness · Dreamfit · Synergym · GOfit · Club Pilates</span></li>
+<li><a href="/es/barcelona/"><strong>Barcelona</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · L’Orange bleue · ON AIR · Anytime Fitness · DiR · Synergym · Club Pilates · fit20</span></li>
+<li><a href="/es/valencia/"><strong>Valencia</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · L’Orange bleue · ON AIR · Anytime Fitness · Dreamfit · Synergym · Club Pilates</span></li>
+<li><a href="/es/sevilla/"><strong>Sevilla</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · Dreamfit · Synergym · GOfit · Club Pilates</span></li>
+<li><a href="/es/malaga/"><strong>Málaga</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · ON AIR · Anytime Fitness · Synergym · GOfit · Club Pilates</span></li>
+<li><a href="/es/marbella/"><strong>Marbella</strong></a> <span class="klein">ClassPass · Urban Sports Club · Synergym</span></li>
+<li><a href="/es/alicante/"><strong>Alicante</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Dreamfit · Synergym · Club Pilates</span></li>
+<li><a href="/es/bilbao/"><strong>Bilbao</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · Synergym · Club Pilates</span></li>
 <li><a href="/es/ibiza/"><strong>Ibiza ciudad</strong></a> <span class="klein">ClassPass · Urban Sports Club</span></li>
-<li><a href="/es/palma-de-mallorca/"><strong>Palma de Mallorca</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Anytime Fitness</span></li>
+<li><a href="/es/palma-de-mallorca/"><strong>Palma de Mallorca</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Anytime Fitness · Synergym · Club Pilates</span></li>
 <li><a href="/es/murcia/"><strong>Murcia</strong></a> <span class="klein">ClassPass · Basic-Fit · Fitness Park · Synergym</span></li>
-<li><a href="/es/zaragoza/"><strong>Zaragoza</strong></a> <span class="klein">ClassPass · Basic-Fit · Fitness Park · Synergym · Dreamfit</span></li>
+<li><a href="/es/zaragoza/"><strong>Zaragoza</strong></a> <span class="klein">ClassPass · Basic-Fit · Fitness Park · Synergym · Dreamfit · Club Pilates</span></li>
 </ul>
 
 También hay estudios de ClassPass en ciudades más pequeñas y en las afueras. En la app ves qué estudios y gimnasios participan cerca de ti.

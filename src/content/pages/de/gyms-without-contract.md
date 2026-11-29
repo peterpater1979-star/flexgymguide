@@ -19,9 +19,9 @@ New in Germany, here for a semester, or simply not keen on a two-year contract? 
 
 | | Cancelling | Price | Good for |
 | --- | --- | --- | --- |
+| **ClassPass** | Any time, before your renewal date | Standard plan, for example 42 credits for €59 a month | Variety at studios in your city |
 | **Fitness First** | Monthly, without a minimum term | Per week, depending on club and plan, plus startup fee and training package | Gym, classes and wellness in one club |
 | **Urban Sports Club** | Monthly | In Berlin from €45 a month (Essential) | Gym, classes and other sports with one pass |
-| **ClassPass** | Any time, before your renewal date | Standard plan, for example 42 credits for €59 a month | Variety at studios in your city |
 | **McFit Flex** | Monthly | €49.90 a month | Cheap and frequent training on equipment |
 | **Basic-Fit Flex** | Any time, with 4 weeks' notice | From €34.98 per 4 weeks, plus a €19.99 joining fee | Cheap and frequent training |
 | **JOHN REED Flex** | Monthly | €60 to €80 a month, depending on the club | Training with design, music and classes |
@@ -29,14 +29,6 @@ New in Germany, here for a semester, or simply not keen on a two-year contract? 
 | **Drop-in class or 10-class card** | Not needed | Varies per studio | Now and then at a favourite studio |
 
 <p class="klein">Prices from October and November 2026, from our pages about each provider. Prices can differ per gym. Always check the current price with the provider.</p>
-
-<h2 id="urban-sports-club">Urban Sports Club: cancel monthly</h2>
-
-With Urban Sports Club you pay a fixed price per month and check in at partner venues, for the gym, classes or other sports depending on your membership. The monthly membership can be cancelled monthly.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/urban-sports-club/">All about Urban Sports Club (in German)</a>
-</div>
 
 <h2 id="classpass">ClassPass: cancel any time</h2>
 
@@ -56,6 +48,14 @@ Without a minimum term you pay a one-off startup fee of €39. On top of that co
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">All about Fitness First (in German)</a>
+</div>
+
+<h2 id="urban-sports-club">Urban Sports Club: cancel monthly</h2>
+
+With Urban Sports Club you pay a fixed price per month and check in at partner venues, for the gym, classes or other sports depending on your membership. The monthly membership can be cancelled monthly.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/urban-sports-club/">All about Urban Sports Club (in German)</a>
 </div>
 
 <h2 id="mcfit">McFit Flex: no fixed term</h2>

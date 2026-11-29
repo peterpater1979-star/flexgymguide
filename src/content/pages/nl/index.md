@@ -17,30 +17,6 @@ Sporten zonder jaarcontract bij één sportschool kan op twee manieren: met een 
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Sportpas met vaste prijs</span></div>
-
-### Urban Sports Club
-
-Een vaste prijs per maand voor check-ins bij meer dan 17.200 partnerlocaties.
-
-<div class="usc-plan">
-<p class="usc-plan-kop"><strong>Classic</strong> <span>€ 75 per maand</span></p>
-<ul>
-<li>10 check-ins per maand</li>
-<li>Tot 8 live onlinelessen</li>
-<li>Onbeperkt video on demand</li>
-<li>Opzeggen tot 3 dagen voor verlenging</li>
-</ul>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/nl/urban-sports-club/">Alles over Urban Sports Club</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
 <div class="fotokop foto-classpass"><span>Sportpas</span></div>
 
 ### ClassPass
@@ -60,6 +36,30 @@ Eén abonnement met credits voor yoga, pilates, boksen, spinning en gymbezoeken 
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>
 </div>
 
+
+</div>
+
+<div class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-urban-sports"><span>Sportpas met vaste prijs</span></div>
+
+### Urban Sports Club
+
+Een vaste prijs per maand voor check-ins bij meer dan 17.200 partnerlocaties.
+
+<div class="usc-plan">
+<p class="usc-plan-kop"><strong>Classic</strong> <span>€ 75 per maand</span></p>
+<ul>
+<li>10 check-ins per maand</li>
+<li>Tot 8 live onlinelessen</li>
+<li>Onbeperkt video on demand</li>
+<li>Opzeggen tot 3 dagen voor verlenging</li>
+</ul>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/nl/urban-sports-club/">Alles over Urban Sports Club</a>
+</div>
 
 </div>
 

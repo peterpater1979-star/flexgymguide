@@ -139,7 +139,7 @@ How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 <div id="the-gym-group">
 
-<p class="kicker">Low-cost gym</p>
+<p class="kicker">No-contract gym</p>
 
 ## The Gym Group in Portsmouth
 

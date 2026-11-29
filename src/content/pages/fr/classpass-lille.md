@@ -50,7 +50,7 @@ Yoga et Pilates chez POSÉ boulevard Comte-de-Montalembert, coaching en petit gr
 
 ### Sud et ouest de la métropole
 
-Pilates et yoga en petit groupe chez Studio Sola à Wattignies et chez Studio Kara à Hallennes-lez-Haubourdin, et accès à la salle chez L’Orange Bleue au centre commercial Les Géants à Englos.
+Pilates et yoga en petit groupe chez Studio Sola à Wattignies et chez Studio Kara à Hallennes-lez-Haubourdin, et accès à la salle chez L’Orange bleue au centre commercial Les Géants à Englos.
 
 <h2 id="sports">Par sport</h2>
 
@@ -61,7 +61,7 @@ Pour chaque sport, une sélection de studios. Tous les studios sont sur ClassPas
 - **Boxe :** entre autres Le Hook, Apollo Sporting Club et Slash Sport Club
 - **Renforcement et coaching :** entre autres Le Hook, In Sport, Moscion et Onme Studio
 - **Danse :** entre autres Waka Waka Dance Academy
-- **Accès à la salle :** entre autres Fitness Park dans le Vieux-Lille, In Sport à Croix et L’Orange Bleue à Englos
+- **Accès à la salle :** entre autres Fitness Park dans le Vieux-Lille, In Sport à Croix et L’Orange bleue à Englos
 
 <div class="tips-banner">
 

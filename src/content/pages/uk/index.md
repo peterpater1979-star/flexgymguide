@@ -63,7 +63,7 @@ Budget gym chain with over 450 gyms in the UK, most open 24/7. No contract on an
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-the-gym-group"><span>Low-cost gym</span></div>
+<div class="fotokop foto-the-gym-group"><span>No-contract gym</span></div>
 
 ### The Gym Group
 

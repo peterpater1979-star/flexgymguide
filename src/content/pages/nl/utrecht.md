@@ -16,6 +16,20 @@ In Utrecht kies je tussen twee sportpassen, Urban Sports Club en ClassPass, met 
 
 <div class="kolommen vier">
 
+<div class="kolom kaart">
+
+<div class="fotokop foto-classpass"><span>Voor afwisseling</span></div>
+
+### ClassPass
+
+Vooral yoga, ook hot yoga, en pilates, maar ook krachttraining en boksen, met één abonnement op basis van credits. Van de Oudegracht tot Leidsche Rijn.
+
+<div class="knoppen">
+<a class="knop knop-affiliate" href="/nl/classpass/">Bekijk ClassPass</a>
+</div>
+
+</div>
+
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-urban-sports"><span>Sportpas met vaste prijs</span></div>
@@ -28,20 +42,6 @@ Sportpas met een vaste prijs per maand: je checkt in bij partnerlocaties in Utre
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/urban-sports-club/">Alles over Urban Sports Club</a>
-</div>
-
-</div>
-
-<div class="kolom kaart">
-
-<div class="fotokop foto-classpass"><span>Voor afwisseling</span></div>
-
-### ClassPass
-
-Vooral yoga, ook hot yoga, en pilates, maar ook krachttraining en boksen, met één abonnement op basis van credits. Van de Oudegracht tot Leidsche Rijn.
-
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/nl/classpass/">Bekijk ClassPass</a>
 </div>
 
 </div>

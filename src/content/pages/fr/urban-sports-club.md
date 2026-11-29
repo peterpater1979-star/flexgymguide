@@ -37,7 +37,7 @@ Urban Sports Club est un pass sport avec un prix fixe par mois. Avec ton abonnem
 | **Premium** | 115 € | 14, avec plus de lieux (dont un massage) | Jusqu’à 8 | <span class="ja" aria-hidden="true">✓</span> Illimitées |
 | **Max** | 165 € | 18, avec le plus de lieux (dont deux massages) | Jusqu’à 8 | <span class="ja" aria-hidden="true">✓</span> Illimitées |
 
-Pratique pour t’entraîner à la maison ou en voyage : les vidéos sont incluses dans toutes les formules.
+Selon leur site, Classic est la formule la plus choisie. Pratique pour t’entraîner à la maison ou en voyage : les vidéos sont incluses dans toutes les formules.
 
 Prix de l’abonnement mensuel à Paris en novembre 2026. Selon le lieu, tu peux y aller tous les jours, ou 4 ou 8 fois par mois. Un seul check-in par lieu et par jour. Ce que chaque formule comprend exactement est indiqué sur leur site.
 

@@ -41,10 +41,10 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Mannheim ist das Angebot
 
 <div data-ff-actie></div>
 
-<div class="knoppen">
+<div class="knoppen knoppen-compact">
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-mannheim">Mitgliedschaft abschließen</a>
 <a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-mannheim-probe">Kostenloses Probetraining buchen</a>
-<a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
+<a class="kaartlink" href="/de/fitness-first/">Alles über Fitness First →</a>
 </div>
 
 </div>

@@ -157,7 +157,7 @@ PureGym has 2 gyms in Bournemouth: Mallard Road Retail Park and The Triangle. Mo
 
 <div id="the-gym-group">
 
-<p class="kicker">Low-cost gym</p>
+<p class="kicker">No-contract gym</p>
 
 ## The Gym Group in Bournemouth
 

@@ -56,10 +56,6 @@ Avec un pass, tu as accès à tous les espaces sportifs, sauf les cours ROD.
 
 ROD, ce sont des cours à haute intensité en petits groupes : HYROX Training, bootcamp, cross-training. Ces cours ne sont pas compris dans l’abonnement : tu prends l’option Club ROD - HYROX en plus. À Paris, les cours ROD ont lieu à Ternes, Champs-Élysées, La Motte-Picquet et Saint-Germain.
 
-<h2 id="classpass">RITM avec ClassPass</h2>
-
-Tu n’as pas envie de t’abonner, ou tu veux tester RITM ? À Paris, RITM est aussi sur ClassPass : à Saint-Germain, aux Champs-Élysées, à Ternes et à Boulogne-Billancourt. Tu réserves une séance en salle ou, selon le club, un cours collectif avec tes crédits, sans frais d’inscription. Idéal si tu veux combiner RITM avec des cours de yoga, de Pilates ou de boxe dans d’autres studios. Les salles par quartier sont dans [ClassPass à Paris](/fr/classpass-paris/).
-
 <h2 id="villes">Où sont les clubs ?</h2>
 
 | Ville | Clubs |
@@ -138,16 +134,16 @@ Oui, dans tous les clubs de ta ville : les 6 clubs de Paris et Boulogne, ou les 
 </details>
 
 <details>
-<summary>Puis-je aller chez RITM avec ClassPass ?</summary>
+<summary>Les cours ROD sont-ils inclus ?</summary>
 
-Oui, à Paris : à Saint-Germain, aux Champs-Élysées, à Ternes et à Boulogne-Billancourt. Tu réserves une séance en salle ou un cours collectif avec tes crédits ClassPass, sans abonnement RITM. Voir [ClassPass à Paris](/fr/classpass-paris/).
+Non. Pour les cours ROD (HYROX Training, bootcamp, cross-training), tu prends l’option Club ROD - HYROX en plus de ton abonnement.
 
 </details>
 
 <details>
-<summary>Les cours ROD sont-ils inclus ?</summary>
+<summary>Puis-je aller chez RITM avec ClassPass ?</summary>
 
-Non. Pour les cours ROD (HYROX Training, bootcamp, cross-training), tu prends l’option Club ROD - HYROX en plus de ton abonnement.
+Oui, à Paris : à Saint-Germain, aux Champs-Élysées, à Ternes et à Boulogne-Billancourt. Tu réserves une séance en salle ou un cours collectif avec tes crédits ClassPass, sans abonnement RITM.
 
 </details>
 

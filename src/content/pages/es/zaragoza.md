@@ -195,7 +195,7 @@ Con ClassPass recibes créditos cada mes para reservar clases y sesiones de gimn
 
 - **Fuerza y gimnasio**: Rito Fit House en la calle Mariano Lagasca y en la avenida Juan Pablo II, y F45 Training en la plaza San Francisco y en la plaza Utrillas
 - **Pilates**: H3 en la calle Félix Latassa
-- **Yoga y meditación**: MENTO en el Casco Antiguo
+- **Yoga**: MENTO en el Casco Antiguo
 
 [Prueba ClassPass gratis y reserva estudios en Zaragoza.](/go/classpass-es/?epi=fgg-es-zaragoza)
 
