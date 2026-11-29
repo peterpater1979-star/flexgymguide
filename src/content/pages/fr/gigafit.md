@@ -51,10 +51,6 @@ Les prix sont toutes les 4 semaines, donc 13 fois par an. Certains clubs ont aus
 
 Gigafit a aussi des clubs entre autres à Beauvais, Dreux, Guérande, Dinard et Villeparisis. Tous les clubs sont sur [gigafit.fr](https://www.gigafit.fr/trouver-votre-club).
 
-<h2 id="classpass">Gigafit avec ClassPass</h2>
-
-À Paris, tu trouves aussi Gigafit sur ClassPass, dans le 18e et le 19e. Tu réserves une séance en salle avec tes crédits, sans abonnement Gigafit et sans frais d’inscription. Les salles par quartier sont dans [ClassPass à Paris](/fr/classpass-paris/).
-
 <h2 id="resilier">Résilier</h2>
 
 - **Avec engagement** : tu restes engagé jusqu’à la fin de l’année. Pour partir plus tôt pour une raison de santé ou professionnelle, tu joins un justificatif, selon les conditions de ton contrat.
@@ -119,6 +115,13 @@ En général de 30 à 50 € toutes les 4 semaines, plus 39 € de frais d’ins
 <summary>Puis-je aller dans tous les clubs Gigafit ?</summary>
 
 Avec la plupart des formules, oui, selon les conditions de ton contrat. Demande à ton club ce qui est compris.
+
+</details>
+
+<details>
+<summary>Gigafit est-il sur ClassPass ?</summary>
+
+Oui, à Paris, dans le 18e et le 19e. Tu réserves une séance en salle avec tes crédits ClassPass, sans abonnement Gigafit et sans frais d’inscription.
 
 </details>
 
