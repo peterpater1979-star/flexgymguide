@@ -17,6 +17,29 @@ Pas envie d’un long contrat dans une seule salle de sport ? Avec un pass sport
 
 <div class="kolom kaart aanbiederkaart">
 
+<div class="fotokop foto-classpass"><span>Pass sport</span></div>
+
+### ClassPass
+
+Un abonnement avec des crédits pour le yoga, le pilates, la boxe, le spinning et la salle de sport, dans des studios partout en ville et aussi à l’étranger.
+
+<div class="infoblok">
+<ul>
+<li>Idéal si tu aimes varier</li>
+<li>Idéal pour une à trois séances par semaine</li>
+<li>Fonctionne aussi dans 30 autres pays</li>
+</ul>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-land">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
+</div>
+
+</div>
+
+<div class="kolom kaart aanbiederkaart">
+
 <div class="fotokop foto-urban-sports"><span>Pass sport à prix fixe</span></div>
 
 ### Urban Sports Club
@@ -35,29 +58,6 @@ Un prix fixe par mois pour des check-ins dans plus de 17 200 salles et studios p
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/urban-sports-club/">Tout sur Urban Sports Club</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-classpass"><span>Pass sport</span></div>
-
-### ClassPass
-
-Un abonnement avec des crédits pour le yoga, le pilates, la boxe, le spinning et la salle de sport, dans des studios partout en ville et aussi à l’étranger.
-
-<div class="infoblok">
-<ul>
-<li>Idéal si tu aimes varier</li>
-<li>Idéal pour une à trois séances par semaine</li>
-<li>Fonctionne aussi dans 30 autres pays</li>
-</ul>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-land">Profitez de 10 séances gratuites en 14 jours</a>
-<a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 
 </div>

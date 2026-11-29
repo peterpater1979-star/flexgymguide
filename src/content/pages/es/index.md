@@ -17,6 +17,29 @@ kicker: "Guía de país España"
 
 <div class="kolom kaart aanbiederkaart">
 
+<div class="fotokop foto-classpass"><span>Pase deportivo</span></div>
+
+### ClassPass
+
+Una suscripción con créditos para yoga, pilates, boxeo, spinning y gimnasio, en estudios de toda la ciudad y también en el extranjero.
+
+<div class="infoblok">
+<ul>
+<li>Ideal si te gusta variar</li>
+<li>Ideal si entrenas de una a tres veces por semana</li>
+<li>Funciona también en otros 30 países</li>
+</ul>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-land">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
+</div>
+
+</div>
+
+<div class="kolom kaart aanbiederkaart">
+
 <div class="fotokop foto-urban-sports"><span>Pase deportivo con precio fijo</span></div>
 
 ### Urban Sports Club
@@ -35,29 +58,6 @@ Un precio fijo al mes, con check-ins en más de 17.200 gimnasios y estudios asoc
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/urban-sports-club/">Todo sobre Urban Sports Club</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-classpass"><span>Pase deportivo</span></div>
-
-### ClassPass
-
-Una suscripción con créditos para yoga, pilates, boxeo, spinning y gimnasio, en estudios de toda la ciudad y también en el extranjero.
-
-<div class="infoblok">
-<ul>
-<li>Ideal si te gusta variar</li>
-<li>Ideal si entrenas de una a tres veces por semana</li>
-<li>Funciona también en otros 30 países</li>
-</ul>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-land">Prueba 10 sesiones gratis en 14 días</a>
-<a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
 </div>
 
 </div>
