@@ -10,7 +10,7 @@ crumb: "Cancel The Gym Group"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-the-gym-group" role="img" aria-label="Gym"></div>
+<div class="fotobanner smal foto-the-gym-group" role="img" aria-label="Gym with squat racks"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 Monthly memberships at The Gym Group have no contract and no minimum term. You cancel at least four working days before your next payment date. Saver plans are different: you pay up front, and after the first 14 days you can't cancel early.
 

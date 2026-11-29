@@ -344,3 +344,6 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .knoppen-compact .kaartlink { width: 100%; text-align: center; margin-top: .2rem; font-weight: 600; font-size: .93rem; color: var(--accent); text-decoration: none; }
 .knoppen-compact .kaartlink:hover { text-decoration: underline; }
 .infoblok.actie { font-size: .85rem; line-height: 1.4; }
+/* The Gym Group: tegel, bovenkant pagina's = rekken (Norwich), op de aanbiederpagina ook battle ropes en een groepsles (persfoto's The Gym Group, credit alleen op de pagina's) */
+.foto-the-gym-group-pagina { --foto: url(/img/foto/the-gym-group-pagina.jpg); background-position: center 40%; }
+.foto-the-gym-group-pagina-2 { --foto: url(/img/foto/the-gym-group-pagina-2.jpg); background-position: center 35%; }
