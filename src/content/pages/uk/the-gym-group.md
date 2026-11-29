@@ -10,7 +10,7 @@ crumb: "The Gym Group"
 kicker: "Provider: low-cost gym chain"
 ---
 
-<div class="fotobanner smal foto-the-gym-group" role="img" aria-label="Gym with squat racks"><span class="fotocredit">Photo: The Gym Group</span></div>
+<div class="fotobanner smal foto-the-gym-group" role="img" aria-label="Group class with a sled push"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 The Gym Group has over 260 low-cost gyms across the UK. Monthly memberships have no contract, classes are included and most gyms are open 24/7. Not sure yet? Try a gym first with a day pass.
 
@@ -66,7 +66,7 @@ At Alperton a student Saver costs £139 for 6 months, £209 for 9 months and £2
 
 <h2 id="facilities">Facilities</h2>
 
-<div class="fotobanner smal foto-the-gym-group-pagina" role="img" aria-label="Training with battle ropes"><span class="fotocredit">Photo: The Gym Group</span></div>
+<div class="fotobanner smal foto-the-gym-group-pagina" role="img" aria-label="Gym with squat racks"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 The gyms focus on training: there's no pool, sauna or café. What you do get, taking London Angel as an example:
 
@@ -83,7 +83,7 @@ Every gym has changing rooms with showers and lockers. Changing rooms close betw
 
 <h2 id="classes">Classes</h2>
 
-<div class="fotobanner smal foto-the-gym-group-pagina-2" role="img" aria-label="Group class with a sled push"><span class="fotocredit">Photo: The Gym Group</span></div>
+<div class="fotobanner smal foto-the-gym-group-pagina-2" role="img" aria-label="Training with battle ropes"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 Classes are included in every membership, also in Off-peak. Depending on the gym, you can choose from HYROX training, strength and conditioning, cardio, mind and body, and Fundamentals classes for beginners. Every gym has its own timetable on the website, and you book a class in the app.
 
