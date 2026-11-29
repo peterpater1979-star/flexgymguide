@@ -173,7 +173,10 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-village-gym { --foto: url(/img/foto/village-gym.jpg); }
 .foto-david-lloyd { --foto: url(/img/foto/david-lloyd.jpg); }
 .foto-virgin-active { --foto: url(/img/foto/virgin-active.jpg); }
-.foto-the-gym-group { --foto: url(/img/foto/the-gym-group.jpg); --foto-pos: 0% 25%; background-position: 0% 25%; }
+.foto-the-gym-group { --foto: url(/img/foto/the-gym-group.jpg); --foto-pos: center 30%; background-position: center 30%; }
+/* Tegel The Gym Group: pc/tablet HYROX op volle breedte, mobiel de rekkenzaal */
+.kaart > .fotokop.foto-the-gym-group, .kolom > .fotokop.foto-the-gym-group:first-child { background-size: auto, 100% auto; background-position: 0 0, 0 12%; }
+@media (max-width: 639.98px) { .kaart > .fotokop.foto-the-gym-group, .kolom > .fotokop.foto-the-gym-group:first-child { --foto: url(/img/foto/the-gym-group-pagina.jpg); background-size: auto, cover; background-position: 0 0, center 40%; } }
 .foto-jims { --foto: url(/img/foto/jims.jpg); }
 .foto-nordic-wellness { --foto: url(/img/foto/nordic-wellness.jpg); }
 .foto-evo { --foto: url(/img/foto/evo.jpg); }
