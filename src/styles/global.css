@@ -347,3 +347,6 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 /* The Gym Group: tegel, bovenkant pagina's = HYROX-groepsles, op de aanbiederpagina ook rekkenzaal (Norwich) en battle ropes (persfoto's The Gym Group, credit alleen op de pagina's) */
 .foto-the-gym-group-pagina { --foto: url(/img/foto/the-gym-group-pagina.jpg); }
 .foto-the-gym-group-pagina-2 { --foto: url(/img/foto/the-gym-group-pagina-2.jpg); background-position: center 40%; }
+.foto-the-gym-group-pagina-3 { --foto: url(/img/foto/the-gym-group-pagina-3.jpg); }
+.foto-the-gym-group-pagina-4 { --foto: url(/img/foto/the-gym-group-pagina-4.jpg); background-position: center 35%; }
+.foto-the-gym-group-pagina-5 { --foto: url(/img/foto/the-gym-group-pagina-5.jpg); }

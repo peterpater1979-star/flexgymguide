@@ -89,11 +89,15 @@ Classes are included in every membership, also in Off-peak. Depending on the gym
 
 <h2 id="access">Access, app and opening hours</h2>
 
+<div class="fotobanner smal foto-the-gym-group-pagina-3" role="img" aria-label="Free weights area with benches"><span class="fotocredit">Photo: The Gym Group</span></div>
+
 You get in with your own PIN or the QR code in the app. In the app you can also see how busy your gym is, book classes and track your workouts.
 
 Most gyms are open 24 hours a day, 7 days a week. A few gyms close at night, and with Off-peak you only train at quieter times. Members under 18 complete an online induction before their PIN works.
 
 <h2 id="personal-training">Personal training</h2>
+
+<div class="fotobanner smal foto-the-gym-group-pagina-4" role="img" aria-label="Side plank in the functional training area"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 Many gyms have personal trainers you can hire for extra coaching. Prices are set per trainer; ask at your gym or check its page on the website.
 
@@ -122,6 +126,8 @@ You pay for 9 or 12 months up front. After the first 14 days you can't cancel ea
 Step by step: [how to cancel The Gym Group](/uk/cancel-the-gym-group/).
 
 <h2 id="who-for">Who is The Gym Group for?</h2>
+
+<div class="fotobanner smal foto-the-gym-group-pagina-5" role="img" aria-label="Hybrid training zone with rowers and sled track"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 <div class="kolommen">
 
