@@ -250,7 +250,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
   .kop { padding: .75rem 0 1rem; margin-bottom: .75rem; }
   .kop h1 { font-size: 1.6rem; margin: .1rem 0 .35rem; }
   .prose h2 { margin-top: 2.5rem; }
-  .kaart > .fotokop, .kolom > .fotokop:first-child { height: 96px; }
+  .kaart > .fotokop, .kolom > .fotokop:first-child { height: auto; aspect-ratio: 3 / 2; } /* hoger dan voorheen (96 px), zodat foto's op mobiel goed te zien zijn */
   .fotobanner, .fotobanner.smal { height: 120px; margin-bottom: 1rem; }
 }
 
