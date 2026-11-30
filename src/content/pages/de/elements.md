@@ -47,7 +47,7 @@ Stuttgart ist günstiger als die anderen Studios. Alle Preise gelten pro Monat.
 - **Handtuch und Spind:** Zusätzlich buchbar beim Abschluss im Studio. In München und Stuttgart kostet ein privater Spind 10 € (mit Laufzeit) oder 15 € (monatlich kündbar), der Handtuchservice 35 € oder 45 €. In Frankfurt und Eschborn kostet der Spind 20 € oder 25 €, der Handtuchservice 35 € oder 45 €.
 - **Rechenbeispiel:** Mit 24 Monaten in München zu 104 € zahlst du 2.496 € plus 69 € Startpaket.
 
-<p class="klein">Preise von November 2026, laut elements.com. Die Preise für 24 und 14 Monate haben wir pro Studio auf elements.com geprüft, die für 7 und 1 Monat leiten wir daraus ab. Die Preise der Extras stehen ohne Einheit auf der Website; wir gehen von Euro pro Monat aus. Prüfe sie vor dem Abschluss.</p>
+<p class="klein">Preise von November 2026, laut elements.com. Die Preise für München, Frankfurt und Eschborn stehen so auf elements.com. Für Stuttgart haben wir 24 und 14 Monate geprüft; die Preise für 7 und 1 Monat leiten wir daraus ab. Die Preise der Extras stehen ohne Einheit auf der Website; wir gehen von Euro pro Monat aus. Prüfe sie vor dem Abschluss.</p>
 
 <h2 id="studios">Die Studios</h2>
 
