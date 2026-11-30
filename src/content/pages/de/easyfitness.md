@@ -106,7 +106,7 @@ Ab 27,99 € im Monat. Der genaue Preis hängt vom Studio und von der Laufzeit a
 <details>
 <summary>Ist EASYFITNESS auf ClassPass?</summary>
 
-Einige Studios ja, zum Beispiel in Brandenburg an der Havel, Hamburg-Rahlstedt, Hannover und Mörfelden-Walldorf. Welche Studios gerade mitmachen, siehst du in der ClassPass-App.
+Einige Studios ja, zum Beispiel in Brandenburg an der Havel, Hamburg-Rahlstedt, Hannover, Heppenheim (Bergstraße) und Mörfelden-Walldorf. Welche Studios gerade mitmachen, siehst du in der ClassPass-App.
 
 </details>
 
