@@ -71,7 +71,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Frankfurt ein.
 
 <h3>ELEMENTS</h3>
 
-Premium-Fitnessclub mit Kursen und Wellnessbereich. In Frankfurt: 2 Studios (Eschenheimer Turm, Henninger Turm), dazu 1 in Eschborn. 24 Monate Laufzeit: 99 oder 104 € pro Monat, plus 69 € Startpaket.
+Premium-Fitnessclub mit Kursen und Wellnessbereich. In Frankfurt: 2 Studios (Eschenheimer Turm, Henninger Turm), dazu 1 in Eschborn. 24 Monate Laufzeit: 104 € pro Monat, plus 69 € Startpaket.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/elements/">Alles über ELEMENTS</a>
@@ -321,7 +321,7 @@ Jeder Club ist ein RED Club oder ein BLACK Club. Mit einer BLACK-Mitgliedschaft 
 
 | Anbieter | Preis pro Monat | Laufzeit | In Frankfurt |
 | --- | --- | --- | --- |
-| **[ELEMENTS](/de/elements/)** | 24 Monate: 99 oder 104 €, 1 Monat: 134 oder 139 €, plus einmalig 69 € Startpaket | 1, 7, 14 oder 24 Monate | 2 Studios (Eschenheimer Turm, Henninger Turm), dazu 1 in Eschborn |
+| **[ELEMENTS](/de/elements/)** | 24 Monate: 104 €, 1 Monat: 139 €, plus einmalig 69 € Startpaket | 1, 7, 14 oder 24 Monate | 2 Studios (Eschenheimer Turm, Henninger Turm), dazu 1 in Eschborn |
 | **[Basic-Fit](/de/basic-fit/)** | Ab 24,99 € pro 4 Wochen, Flex 9,99 € mehr | 52 Wochen oder Flex | 2 Clubs |
 | **[Drops Barre](/de/drops-barre/)** | Unlimited ab 89 €, Einzelstunde 20 € | 6 oder 12 Monate, oder pro Kurs ohne Vertrag | 1 Studio (Barre) |
 | **[Rostudios](/de/rostudios/)** | Unlimited 79 €, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 1 Reformer-Studio (Bornheim) |

@@ -71,7 +71,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in München ein. 
 
 <h3>ELEMENTS</h3>
 
-Premium-Fitnessclub mit Kursen und Wellnessbereich. In München: 3 Studios (Balanstraße, Donnersbergerbrücke, Siemensallee). 24 Monate Laufzeit: 99 oder 104 € pro Monat, plus 69 € Startpaket.
+Premium-Fitnessclub mit Kursen und Wellnessbereich. In München: 3 Studios (Balanstraße, Donnersbergerbrücke, Siemensallee). 24 Monate Laufzeit: 104 € pro Monat, plus 69 € Startpaket.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/elements/">Alles über ELEMENTS</a>
@@ -358,7 +358,7 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 
 | Anbieter | Preis pro Monat | Laufzeit | In München |
 | --- | --- | --- | --- |
-| **[ELEMENTS](/de/elements/)** | 24 Monate: 99 oder 104 €, 1 Monat: 134 oder 139 €, plus einmalig 69 € Startpaket | 1, 7, 14 oder 24 Monate | 3 Studios (Balanstraße, Donnersbergerbrücke, Siemensallee) |
+| **[ELEMENTS](/de/elements/)** | 24 Monate: 104 €, 1 Monat: 139 €, plus einmalig 69 € Startpaket | 1, 7, 14 oder 24 Monate | 3 Studios (Balanstraße, Donnersbergerbrücke, Siemensallee) |
 | **[Mrs.Sporty](/de/mrs-sporty/)** | Je nach Club | Je nach Club | Mehrere Clubs |
 | **[all inclusive Fitness](/de/all-inclusive-fitness/)** | Flex 49,95 €, mit 12 Monaten 39,95 €, mit 23 Monaten 34,95 € (zzgl. Pauschale), plus einmalig 45 € Starterpaket | Flex, 12 oder 23 Monate | 11 Studios, u. a. Giesing, Pasing und Schwabing |
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 4 Studios |
