@@ -23,7 +23,7 @@ ELEMENTS ist eine Kette von Premium-Fitnessclubs mit sieben Studios in München,
 | **Studios** | 7: 3 in München, 2 in Frankfurt, 1 in Eschborn, 1 in Stuttgart |
 | **Preis** | 99 bis 139 € pro Monat, je nach Laufzeit und Studio |
 | **Einmalig** | Startpaket Basic 69 € |
-| **Laufzeit** | 1, 7, 14 oder 24 Monate |
+| **Laufzeit** | 1, 7, 14 oder 24 Monate, danach monatlich kündbar |
 | **Studententarif** | 79 bis 84 € pro Monat, 14 Monate (16 bis 26 Jahre, mit Nachweis) |
 | **Kurse** | <span class="ja" aria-hidden="true">✓</span> Alle Gruppenkurse inklusive |
 
@@ -69,15 +69,17 @@ Kinderbetreuung und Pool gibt es nicht in jedem Studio. Prüfe das Angebot deine
 - **Partnerstudios:** Über die Partnerfirma INJOY kannst du laut ELEMENTS auch in Partnerstudios trainieren. Frag im Studio, welche Bedingungen dafür gelten.
 - **Mitgliederportal:** Termine und Vertrag verwaltest du im Portal MyELEMENTS.
 
-<h2 id="kuendigen">Kündigen</h2>
+<h2 id="kuendigen">Kündigen und Pause</h2>
 
-- **Wie:** ELEMENTS bietet auf der Website ein Online-Formular an („Verträge hier kündigen“). Du wählst dein Studio und kündigst mit „jetzt kündigen“.
-- **Frist und Laufzeit:** Die Kündigungsfrist und was nach der Grundlaufzeit gilt, stehen nicht auf der Kündigungsseite. Sie stehen in deinem Vertrag und in den AGB von ELEMENTS. Lies sie vor dem Abschluss.
-- **Gesetz:** Bei Verträgen in Deutschland reicht seit Oktober 2021 die Textform, also eine E-Mail. Online abgeschlossene Verträge brauchen einen Kündigungsbutton.
-- **Extras:** Handtuch- und Spindservice haben eigene Bedingungen: Mit Laufzeit verlängern sie sich, wenn du nicht 30 Tage vor dem Ende kündigst; die monatlich kündbaren enden mit 14 Tagen Frist.
-- **Umzug?** Was dann gilt, liest du in [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
+- **Frist bei Laufzeit über einem Monat:** Du kündigst mit einer Frist von einem Monat vor dem Ende deiner Laufzeit. Tust du das nicht, läuft der Vertrag auf unbestimmte Zeit weiter. Danach kündigst du jederzeit mit einem Monat Frist.
+- **Frist bei 1 Monat Laufzeit:** Der Vertrag verlängert sich auf unbestimmte Zeit und ist mit 14 Tagen Frist kündbar.
+- **Form:** Laut AGB brauchst du die Textform, eine E-Mail reicht also. ELEMENTS bietet auf der Website auch ein Online-Formular an („Verträge hier kündigen“): Du wählst dein Studio und klickst auf „jetzt kündigen“.
+- **Pause ohne Grund:** Mit 14 Monaten Laufzeit einen Kalendermonat, mit 24 Monaten zwei Kalendermonate. Pro Pausenmonat zahlst du 29 € Bearbeitungsgebühr, den Monatsbeitrag zahlst du in der Pause nicht, aber dein Vertrag wird um die Pause länger. Du beantragst sie in Textform, mindestens 3 Tage vorher. Für 6 und 12 Monate nennt die AGB keine Pause.
+- **Pause bei Verhinderung:** Zum Beispiel bei Krankheit oder Schwangerschaft, wenn ELEMENTS zustimmt. Der Zeitraum wird vorher festgelegt, und die Laufzeit verlängert sich um die Pause.
+- **Extras:** Handtuch- und Spindservice kannst du für die ganze Laufzeit oder monatlich kündbar buchen. Die Option mit Laufzeit verlängert sich wie dein Vertrag.
+- **Umzug?** Die AGB nennen dafür kein Sonderkündigungsrecht. Was gesetzlich gilt, liest du in [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
 
-<p class="klein">Quelle: elements.com, Seite „Kündigung“ (November 2026). Prüfe immer deinen eigenen Vertrag und die AGB.</p>
+<p class="klein">Quelle: AGB von ELEMENTS, Stand Oktober 2026, und elements.com. Die AGB gelten für Verträge, die du im Studio abschließt; für Online-Verträge gelten andere AGB. Prüfe immer deinen eigenen Vertrag.</p>
 
 <h2 id="passt">ELEMENTS, eine Fitnesskette oder ClassPass?</h2>
 
@@ -134,12 +136,12 @@ In München (3 Studios), Frankfurt (2), Eschborn (1) und Stuttgart (1).
 <details>
 <summary>Kann ich ELEMENTS monatlich kündigen?</summary>
 
-Mit der Laufzeit von 1 Monat bist du kürzer gebunden, zahlst aber den höchsten Monatspreis. Welche Frist gilt, steht in deinem Vertrag.
+Mit der Laufzeit von 1 Monat ja: Der Vertrag läuft weiter und du kündigst mit 14 Tagen Frist. Dafür zahlst du den höchsten Monatspreis. Bei längeren Laufzeiten kündigst du mit einem Monat Frist vor dem Ende der Laufzeit.
 
 </details>
 
 <details>
-<summary>Ist ELEMENTS auf ClassPass?</summary>
+<<summary>Ist ELEMENTS auf ClassPass?</summary>
 
 Das prüfen wir noch. Welche Studios gerade mitmachen, siehst du in der ClassPass-App.
 
