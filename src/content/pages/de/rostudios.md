@@ -106,7 +106,7 @@ Ja, in Berlin (Mitte, Friedrichshain und Ku’damm), in Köln am Friesenplatz, i
 <details>
 <summary>Ist Rostudios auf ClassPass?</summary>
 
-Auf ClassPass haben wir Rostudios in Düsseldorf (Flingern-Nord und Pempelfort), in Köln am Friesenplatz und in Münster City gefunden.
+Auf ClassPass haben wir Rostudios in Berlin (Mitte, Prenzlauer Berg und Friedrichshain), Düsseldorf (Flingern-Nord und Pempelfort), Hamburg (Altona und Hoheluft), Köln (Lindenthal und Friesenplatz), Münster City und Stuttgart Mitte gefunden.
 
 </details>
 
