@@ -140,13 +140,6 @@ Mit der Laufzeit von 1 Monat ja: Der Vertrag läuft weiter und du kündigst mit 
 
 </details>
 
-<details>
-<<summary>Ist ELEMENTS auf ClassPass?</summary>
-
-Das prüfen wir noch. Welche Studios gerade mitmachen, siehst du in der ClassPass-App.
-
-</details>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.elements.com/">ELEMENTS</a>
 </div>
