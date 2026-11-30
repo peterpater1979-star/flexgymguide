@@ -12,7 +12,7 @@ kicker: "Anbieter: Boutique-Studio"
 
 <div class="fotobanner smal foto-rostudios-reformer" role="img" aria-label="Reformer"></div>
 
-Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien und Deutschland und zwei Kursarten: Rocycle, Indoor-Cycling zu Musik, und Roform, ein Kurs auf dem Reformer, ähnlich wie Pilates. In Deutschland gibt es Studios in Berlin, Köln, Hamburg, Düsseldorf, Frankfurt, München und Münster. Du buchst alles in der App von Rostudios, mit einer Unlimited-Mitgliedschaft oder pro Kurs.
+Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien und Deutschland und zwei Kursarten: Rocycle, Indoor-Cycling zu Musik, und Roform, ein Kurs auf dem Reformer, ähnlich wie Pilates. In Deutschland gibt es Studios in Berlin, Köln, Hamburg, Düsseldorf, Frankfurt, München, Münster und Stuttgart. Du buchst alles in der App von Rostudios, mit einer Unlimited-Mitgliedschaft oder pro Kurs.
 
 <h2 id="kurz">Kurz und knapp</h2>
 
