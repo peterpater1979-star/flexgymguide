@@ -66,6 +66,20 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Stuttgart ein.
 
 </div>
 
+<div id="elements" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-gymketen"><span>Premium-Club</span></div>
+
+<h3>ELEMENTS</h3>
+
+Premium-Fitnessclub mit Kursen und Wellnessbereich, mit Hamam. In Stuttgart: 1 Studio an der Paulinenbrücke. 24 Monate Laufzeit: 99 € pro Monat, plus 69 € Startpaket.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/elements/">Alles über ELEMENTS</a>
+</div>
+
+</div>
+
 <div id="john-reed" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
@@ -271,6 +285,7 @@ Alle vier Clubs sind RED Clubs. Mit einer RED-Mitgliedschaft trainierst du in al
 
 | Anbieter | Preis pro Monat | Laufzeit | In Stuttgart |
 | --- | --- | --- | --- |
+| **[ELEMENTS](/de/elements/)** | 24 Monate: 99 €, 14 Monate: 109 €, plus einmalig 69 € Startpaket | 1, 7, 14 oder 24 Monate | 1 Studio (Paulinenbrücke) |
 | **[JOHN REED](/de/john-reed/)** | Flex 60 bis 80 € je nach Club | Flex, 12 oder 24 Monate | 1 Club |
 | **[all inclusive Fitness](/de/all-inclusive-fitness/)** | Flex 49,95 €, mit 12 Monaten 39,95 €, mit 23 Monaten 34,95 € (zzgl. Pauschale), plus einmalig 45 € Starterpaket | Flex, 12 oder 23 Monate | 1 Studio: Degerloch |
 | **[Basic-Fit](/de/basic-fit/)** | Ab 24,99 € pro 4 Wochen, Flex 9,99 € mehr | 52 Wochen oder Flex | 1 Club (Feuerbach) |
