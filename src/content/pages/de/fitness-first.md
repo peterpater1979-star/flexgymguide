@@ -267,11 +267,6 @@ Noch unsicher? Buch online ein kostenloses Probetraining, einlösbar in allen Fi
 
 </div>
 
-<figure class="banner-pub banner-pub-336">
-<figcaption>Anzeige</figcaption>
-<a href="/go/fitness-first-de-banner/?clickref=fgg-de-fitness-first-banner" rel="sponsored nofollow noopener" target="_blank"><img src="https://www.awin1.com/cshow.php?s=2675763&v=15968&q=376982&r=371173" width="336" height="280" loading="lazy" onerror="this.closest('figure').hidden=true" alt="Fitness First Studentenrabatt"></a>
-</figure>
-
 ## Häufige Fragen
 
 <details open>
