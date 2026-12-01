@@ -72,7 +72,7 @@ Eigen clubs met gym en groepslessen: 7 in Rotterdam, 53 in heel Nederland. Bij C
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-basic-fit"><span>Budget gym</span></div>
+<div class="fotokop foto-basic-fit"><span>Voordelig sporten</span></div>
 
 ### Basic-Fit
 

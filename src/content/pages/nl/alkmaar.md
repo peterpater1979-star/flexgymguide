@@ -33,7 +33,7 @@ Pilates, yoga, krachttraining, boksen en dans met één abonnement op basis van 
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-basic-fit"><span>Budget gym</span></div>
+<div class="fotokop foto-basic-fit"><span>Voordelig sporten</span></div>
 
 ### Basic-Fit
 
