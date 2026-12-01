@@ -150,7 +150,7 @@ Ja, mit der monatlichen Mitgliedschaft: Du kündigst 3 Tage vor der Verlängerun
 <details>
 <summary>Wie oft kann ich ins selbe Studio?</summary>
 
-Das hängt vom Studio ab. Pro Studio ist ein Check-in pro Tag möglich.
+Das hängt vom Studio ab. Pro Studio ist ein Check-in pro Tag möglich. Bei manchen Anbietern gibt es zusätzlich ein monatliches Limit, das je nach Mitgliedschaft unterschiedlich ist. Bei einigen Ketten gilt es für alle Standorte zusammen und nicht für jeden Standort einzeln. Schau deshalb vor dem Abschluss in der App bei deinen Studios nach, wie das Limit gezählt wird.
 
 </details>
 
