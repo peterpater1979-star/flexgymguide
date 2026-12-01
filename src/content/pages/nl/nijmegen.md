@@ -33,7 +33,7 @@ Krachttraining, kickboksen, pilates, dans en meer met één abonnement op basis 
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-basic-fit"><span>Voordelige sportschool</span></div>
+<div class="fotokop foto-basic-fit"><span>Budget gym</span></div>
 
 ### Basic-Fit
 

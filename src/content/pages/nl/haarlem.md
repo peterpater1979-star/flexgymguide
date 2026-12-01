@@ -44,7 +44,7 @@ Vooral (reformer) pilates, maar ook hot yoga, kickboksen en dans, met één abon
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-basic-fit"><span>Voordelige sportschool</span></div>
+<div class="fotokop foto-basic-fit"><span>Budget gym</span></div>
 
 ### Basic-Fit
 

@@ -33,7 +33,7 @@ Krachttraining, boksen, reformer pilates, aerial en meer met één abonnement op
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-basic-fit"><span>Voordelige sportschool</span></div>
+<div class="fotokop foto-basic-fit"><span>Budget gym</span></div>
 
 ### Basic-Fit
 

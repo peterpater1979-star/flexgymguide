@@ -64,7 +64,7 @@ Un prix fixe par mois pour des check-ins dans plus de 17 200 salles et studios p
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-basic-fit"><span>Salle de sport à petit prix</span></div>
+<div class="fotokop foto-basic-fit"><span>Salle à petit prix</span></div>
 
 ### Basic-Fit
 

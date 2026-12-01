@@ -72,7 +72,7 @@ Eigen clubs met gym en groepslessen: 3 in Utrecht, 53 in heel Nederland. Bij Mun
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-basic-fit"><span>Voordelige sportschool</span></div>
+<div class="fotokop foto-basic-fit"><span>Budget gym</span></div>
 
 ### Basic-Fit
 

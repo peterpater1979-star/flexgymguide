@@ -33,7 +33,7 @@ Krachttraining, yoga, aerial, bootcamp en meer met één abonnement op basis van
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-basic-fit"><span>Voordelige sportschool</span></div>
+<div class="fotokop foto-basic-fit"><span>Budget gym</span></div>
 
 ### Basic-Fit
 
