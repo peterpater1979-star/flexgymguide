@@ -116,7 +116,7 @@ Ja, met het maandabonnement: je zegt op tot 3 dagen voor de verlenging.
 <details>
 <summary>Hoe vaak mag ik naar dezelfde locatie?</summary>
 
-Dat bepaalt elke locatie zelf. Per locatie kun je één keer per dag inchecken.
+Dat bepaalt elke locatie zelf. Per locatie kun je één keer per dag inchecken. Het limiet van je abonnement (bijvoorbeeld 10 bezoeken bij Classic) telt per abonnementsmaand en alle check-ins tellen mee, ook live onlinelessen, maar video on demand niet. Daarnaast heeft elke locatie een eigen limiet per kalendermaand, los van je abonnement. Bij sommige partners geldt één limiet voor al hun locaties samen. Het limiet van een locatie vind je in het profiel van de locatie, in de app of op de website.
 
 </details>
 

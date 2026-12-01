@@ -123,7 +123,7 @@ Sí, con la suscripción mensual: cancelas con 3 días de preaviso antes de la r
 <details>
 <summary>¿Cuántas veces puedo ir al mismo centro?</summary>
 
-Depende del centro: todos los días, o 4 u 8 veces al mes. Solo puedes hacer un check-in por centro y por día.
+Depende del centro: todos los días, o 4 u 8 veces al mes. Solo puedes hacer un check-in por centro y por día. El límite de tu plan (por ejemplo, 10 visitas con Classic) se cuenta por mes de suscripción; cuentan todos los check-ins, también las clases en directo online, pero no los vídeos a la carta. Además, cada centro tiene su propio límite por mes natural, independiente de tu plan. En algunos socios hay un límite común para todos sus centros. El límite de un centro lo ves en su perfil, en la app o en la web.
 
 </details>
 
