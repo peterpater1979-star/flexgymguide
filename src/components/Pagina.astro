@@ -27,8 +27,10 @@ const url = new URL(d.path, 'https://flexgymguide.com').href;
 const datum = gewijzigd(page.filePath);
 const jsonld: object[] = d.noindex ? [] : d.path === '/'
   ? [{ '@context': 'https://schema.org', ...organisatie }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'FlexGymGuide', url, inLanguage: 'en', publisher: { '@id': organisatie['@id'] } }]
+  : d.path === '/about/'
+    ? [{ '@context': 'https://schema.org', '@type': 'ProfilePage', url, mainEntity: { '@type': 'Person', '@id': 'https://flexgymguide.com/about/#peter-pater', name: 'Peter Pater', url, image: 'https://flexgymguide.com/img/peter-pater.webp', homeLocation: { '@type': 'Place', name: 'Amsterdam' }, worksFor: organisatie } }]
   : d.byline
-    ? [{ '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, inLanguage: d.lang, url, mainEntityOfPage: url, ...(datum && { dateModified: datum }), author: { '@type': 'Person', name: 'Peter Pater', url: 'https://flexgymguide.com/about/' }, publisher: organisatie, image: 'https://flexgymguide.com/og-image.png' }]
+    ? [{ '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, inLanguage: d.lang, url, mainEntityOfPage: url, ...(datum && { dateModified: datum }), author: { '@type': 'Person', '@id': 'https://flexgymguide.com/about/#peter-pater', name: 'Peter Pater', url: 'https://flexgymguide.com/about/' }, publisher: organisatie, image: 'https://flexgymguide.com/og-image.png' }]
     : [];
 // Keuzehulp in de kop: landenhomepage en (geïndexeerde) stadspagina's van ES, FR, DE, NL, BE, PT en UK, alleen in de taal van het land.
 const khTaal = { es: 'es', fr: 'fr', de: 'de', nl: 'nl', be: 'nl', pt: 'pt', uk: 'en' } as const;
@@ -36,6 +38,8 @@ type KhLand = keyof typeof khTaal;
 const khLand = d.land in khTaal && d.lang === khTaal[d.land as KhLand] ? (d.land as KhLand) : null;
 const khStad = khLand && /^(Guía de ciudad|Guide ville|Stadtguide|Stadsgids|Guia da cidade|City guide)/.test(d.kicker ?? '') && /^\/[a-z]{2}\/[^/]+\/$/.test(d.path) && !/(sin-permanencia|sans-engagement|ohne-vertrag|zonder-contract|sem-fidelizacao|without-contract)/.test(d.path) && !d.noindex ? d.path.split('/')[2] : null;
 const keuzehulp = khLand && (d.path === `/${khLand}/` || khStad);
+// Maker in de byline: link naar /about/, met het anker van de taal als die er een eigen alinea heeft.
+const overAnker: Record<string, string> = { nl: '#nl', de: '#de', fr: '#fr', es: '#es' };
 const fmt = (date: Date) => new Intl.DateTimeFormat(d.lang === 'en' ? 'en-GB' : d.lang, { dateStyle: 'long' }).format(date);
 ---
 <Base title={d.title} seoTitle={d.seoTitle} description={d.description} lang={d.lang} land={d.land} noindex={d.noindex} alternates={alternates} jsonld={jsonld} locale={ogLocale(d.lang, d.land)}>
@@ -44,7 +48,7 @@ const fmt = (date: Date) => new Intl.DateTimeFormat(d.lang === 'en' ? 'en-GB' : 
       {affiliate && <Advertentiemelding lang={d.lang} />}
       {d.path !== '/' && <Kruimelpad path={d.path} lang={d.lang} />}
       <h1>{d.title}</h1>
-      {d.byline && <p class="klein meta">{d.byline}</p>}
+      {d.byline && <p class="klein meta"><a href={`/about/${overAnker[d.lang] ?? ''}`}>Peter Pater</a> · {d.byline}</p>}
       {!d.byline && d.updated && <p class="klein meta">{fmt(d.updated)}</p>}
       {keuzehulp && <Keuzehulp land={khLand} stad={khStad ?? ''} />}
     </div>
