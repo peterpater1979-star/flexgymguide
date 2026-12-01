@@ -18,7 +18,7 @@ Não te apetece ficar preso a um só ginásio? Em Porto podes reservar aulas em 
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Passe desportivo com preço fixo</span></div>
+<div class="fotokop foto-urban-sports"><span>Um só passe</span></div>
 
 <h3>Urban Sports Club</h3>
 

@@ -20,7 +20,7 @@ In Brussel vind je het ClassPass-aanbod vooral in Elsene, Etterbeek, Sint-Joost-
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Sportpas met vaste prijs</span></div>
+<div class="fotokop foto-urban-sports"><span>Eén sportpas</span></div>
 
 <h3>Urban Sports Club</h3>
 

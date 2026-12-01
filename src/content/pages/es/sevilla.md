@@ -33,7 +33,7 @@ Estudios de Triana y Los Remedios a Nervión y el Casco Antiguo, con una suscrip
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Pase deportivo con precio fijo</span></div>
+<div class="fotokop foto-urban-sports"><span>Un solo pase</span></div>
 
 <h3 id="urban-sports-club-sevilla">Urban Sports Club</h3>
 

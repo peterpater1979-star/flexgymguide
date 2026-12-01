@@ -51,7 +51,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Regensburg ist das Angeb
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Sportpass mit Festpreis</span></div>
+<div class="fotokop foto-urban-sports"><span>Ein Sportpass</span></div>
 
 <h3>Urban Sports Club</h3>
 

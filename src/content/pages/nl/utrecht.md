@@ -32,7 +32,7 @@ Vooral yoga, ook hot yoga, en pilates, maar ook krachttraining en boksen, met é
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Sportpas met vaste prijs</span></div>
+<div class="fotokop foto-urban-sports"><span>Eén sportpas</span></div>
 
 <h3>Urban Sports Club</h3>
 

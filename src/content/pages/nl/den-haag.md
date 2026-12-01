@@ -32,7 +32,7 @@ Vooral yoga en pilates, ook reformer en hot yoga, met één abonnement op basis 
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Sportpas met vaste prijs</span></div>
+<div class="fotokop foto-urban-sports"><span>Eén sportpas</span></div>
 
 <h3>Urban Sports Club</h3>
 

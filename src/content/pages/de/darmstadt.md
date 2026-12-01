@@ -53,7 +53,7 @@ Ein Abo auf Credit-Basis für Yoga, Reformer-Pilates und Aerial in der Region, u
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Sportpass mit Festpreis</span></div>
+<div class="fotokop foto-urban-sports"><span>Ein Sportpass</span></div>
 
 <h3>Urban Sports Club</h3>
 

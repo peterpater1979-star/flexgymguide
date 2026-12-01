@@ -66,7 +66,7 @@ Fitnesskette mit Gym und Kursen: 217 Clubs in Deutschland und 12 in Österreich.
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Sportpass mit Festpreis</span></div>
+<div class="fotokop foto-urban-sports"><span>Ein Sportpass</span></div>
 
 ### Urban Sports Club
 

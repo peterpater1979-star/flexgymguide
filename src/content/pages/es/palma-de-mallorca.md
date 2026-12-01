@@ -33,7 +33,7 @@ Mucho Pilates, también yoga, barre y cycling, del centro a Santa Catalina y Por
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Pase deportivo con precio fijo</span></div>
+<div class="fotokop foto-urban-sports"><span>Un solo pase</span></div>
 
 <h3 id="urban-sports-club-palma-de-mallorca">Urban Sports Club</h3>
 

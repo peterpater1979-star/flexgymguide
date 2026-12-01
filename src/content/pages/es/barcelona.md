@@ -33,7 +33,7 @@ Yoga, Pilates, fuerza y barre del Eixample a Poblenou y Gràcia, con una suscrip
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Pase deportivo con precio fijo</span></div>
+<div class="fotokop foto-urban-sports"><span>Un solo pase</span></div>
 
 <h3 id="urban-sports-club-barcelona">Urban Sports Club</h3>
 

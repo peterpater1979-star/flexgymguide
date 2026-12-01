@@ -32,7 +32,7 @@ Vooral veel pilates, maar ook yoga, spinning, boksen en open gym, met één abon
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Sportpas met vaste prijs</span></div>
+<div class="fotokop foto-urban-sports"><span>Eén sportpas</span></div>
 
 <h3>Urban Sports Club</h3>
 

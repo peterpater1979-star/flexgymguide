@@ -40,7 +40,7 @@ Una suscripción con créditos para yoga, pilates, boxeo, spinning y gimnasio, e
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Pase deportivo con precio fijo</span></div>
+<div class="fotokop foto-urban-sports"><span>Un solo pase</span></div>
 
 ### Urban Sports Club
 

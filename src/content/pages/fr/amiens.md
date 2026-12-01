@@ -33,7 +33,7 @@ Un abonnement à crédits pour réserver dans différents studios. 14 jours grat
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Pass sport à prix fixe</span></div>
+<div class="fotokop foto-urban-sports"><span>Un seul pass sport</span></div>
 
 <h3 id="urban-sports-club-amiens">Urban Sports Club</h3>
 

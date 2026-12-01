@@ -33,7 +33,7 @@ Fuerza, entrenamiento funcional, Pilates, barre y fitboxing, sobre todo en Aband
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Pase deportivo con precio fijo</span></div>
+<div class="fotokop foto-urban-sports"><span>Un solo pase</span></div>
 
 <h3 id="urban-sports-club-bilbao">Urban Sports Club</h3>
 

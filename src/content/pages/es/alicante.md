@@ -33,7 +33,7 @@ Sobre todo Pilates Reformer, en el centro, el PAU 1 y Sant Joan d’Alacant, con
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Pase deportivo con precio fijo</span></div>
+<div class="fotokop foto-urban-sports"><span>Un solo pase</span></div>
 
 <h3 id="urban-sports-club-alicante">Urban Sports Club</h3>
 

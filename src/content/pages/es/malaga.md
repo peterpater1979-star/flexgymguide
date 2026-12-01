@@ -33,7 +33,7 @@ Estudios de Teatinos al Centro y Pedregalejo, y también en Torremolinos y Benal
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Pase deportivo con precio fijo</span></div>
+<div class="fotokop foto-urban-sports"><span>Un solo pase</span></div>
 
 <h3 id="urban-sports-club-malaga">Urban Sports Club</h3>
 
