@@ -85,6 +85,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .kop { background: var(--surface); padding: 1.25rem 0 1.5rem; margin-bottom: 1rem; }
 .kop h1 { margin: .2rem 0 .5rem; }
 .kop .meta { margin: 0; font-size: .8rem; }
+.kop .meta a { color: inherit; text-decoration: none; } /* maker in de byline: zelfde kleine grijze letter als de datum */
+.kop .meta a:hover { text-decoration: underline; }
 @media (max-width: 640px) { .kop { padding: 1rem 0 1.25rem; } .kop h1 { font-size: 1.75rem; } }
 .aanbiederkaart { display: flex; flex-direction: column; }
 .aanbiederkaart > .knoppen { margin-top: auto; padding-top: 1.25rem; margin-bottom: .75rem; }
