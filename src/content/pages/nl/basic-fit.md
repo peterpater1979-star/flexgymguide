@@ -81,7 +81,7 @@ Je traint vaak met een vriend(in), wilt sportwater erbij of verwacht soms te pau
 
 </div>
 
-<div class="fotobanner foto-basic-fit-nl-eigen" role="img" aria-label="Rek met dumbbells in een Basic-Fit-club"><span class="fotocredit">Foto: Peter Pater</span></div>
+<div class="fotobanner smal foto-basic-fit-nl-eigen" role="img" aria-label="Rek met dumbbells in een Basic-Fit-club"><span class="fotocredit">Foto: Peter Pater</span></div>
 
 <h2 id="extras">Extra's en dagpas</h2>
 
