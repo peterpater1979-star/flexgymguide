@@ -33,7 +33,7 @@ Estudios sobre todo en Ruzafa y Lâ€™Eixample, y clases al aire libre en el jardÃ
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Pase deportivo con precio fijo</span></div>
+<div class="fotokop foto-urban-sports"><span>Un solo pase</span></div>
 
 <h3 id="urban-sports-club-valencia">Urban Sports Club</h3>
 

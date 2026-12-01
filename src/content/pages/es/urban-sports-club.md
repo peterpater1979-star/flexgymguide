@@ -10,7 +10,7 @@ crumb: "Urban Sports Club"
 kicker: "Proveedor: pase deportivo"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Clase de deporte en grupo"></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Escalador en un rocódromo de búlder"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 Urban Sports Club es un pase deportivo con un precio fijo al mes. Con tu suscripción haces check-in en gimnasios y estudios asociados: gimnasio, yoga, pilates, boxeo, natación, escalada y otras actividades. Cuanto más alto es tu plan, más visitas al mes y más centros tienes. El pase está en muchas ciudades de España y en otros países europeos.
 
@@ -123,7 +123,7 @@ Sí, con la suscripción mensual: cancelas con 3 días de preaviso antes de la r
 <details>
 <summary>¿Cuántas veces puedo ir al mismo centro?</summary>
 
-Depende del centro: todos los días, o 4 u 8 veces al mes. Solo puedes hacer un check-in por centro y por día.
+Depende del centro: todos los días, o 4 u 8 veces al mes. Solo puedes hacer un check-in por centro y por día. El límite de tu plan (por ejemplo, 10 visitas con Classic) se cuenta por mes de suscripción; cuentan todos los check-ins, también las clases en directo online, pero no los vídeos a la carta. Además, cada centro tiene su propio límite por mes natural, independiente de tu plan. En algunos socios hay un límite común para todos sus centros. El límite de un centro lo ves en su perfil, en la app o en la web.
 
 </details>
 

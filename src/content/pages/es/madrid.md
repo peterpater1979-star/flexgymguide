@@ -33,7 +33,7 @@ Yoga, Pilates, fuerza y barre en estudios de Chamberí, Salamanca, Centro y much
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Pase deportivo con precio fijo</span></div>
+<div class="fotokop foto-urban-sports"><span>Un solo pase</span></div>
 
 <h3 id="urban-sports-club-madrid">Urban Sports Club</h3>
 

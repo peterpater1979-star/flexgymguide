@@ -32,7 +32,7 @@ Vooral yoga en pilates, ook reformer en hot yoga, met één abonnement op basis 
 
 <div id="urban-sports-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Sportpas met vaste prijs</span></div>
+<div class="fotokop foto-urban-sports"><span>Eén sportpas</span></div>
 
 <h3>Urban Sports Club</h3>
 
@@ -72,7 +72,7 @@ Eigen clubs met gym en groepslessen: 3 in Den Haag, 53 in heel Nederland. Bij Da
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-basic-fit"><span>Voordelige sportschool</span></div>
+<div class="fotokop foto-basic-fit"><span>Voordelig sporten</span></div>
 
 ### Basic-Fit
 

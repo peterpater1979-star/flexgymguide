@@ -10,7 +10,7 @@ crumb: "Urban Sports Club en ClassPass"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Groepsles in een studio"></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Klimmer in een boulderhal"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 Urban Sports Club en ClassPass zijn allebei sportpassen: met één abonnement sport je bij veel studio's en gyms. Ze werken alleen anders. Bij Urban Sports Club betaal je een vaste prijs voor een aantal check-ins. Bij ClassPass krijg je credits, en elke les kost een aantal credits. Hier zie je de verschillen naast elkaar.
 

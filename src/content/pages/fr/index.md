@@ -40,7 +40,7 @@ Un abonnement avec des crédits pour le yoga, le pilates, la boxe, le spinning e
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Pass sport à prix fixe</span></div>
+<div class="fotokop foto-urban-sports"><span>Un seul pass sport</span></div>
 
 ### Urban Sports Club
 
@@ -64,7 +64,7 @@ Un prix fixe par mois pour des check-ins dans plus de 17 200 salles et studios p
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-basic-fit"><span>Salle de sport à petit prix</span></div>
+<div class="fotokop foto-basic-fit"><span>Salle à petit prix</span></div>
 
 ### Basic-Fit
 

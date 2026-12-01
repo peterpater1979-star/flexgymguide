@@ -44,7 +44,7 @@ Gym met groepslessen, onder meer aan de Atoomweg. Daar vanaf € 29,99 per 4 wek
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-basic-fit"><span>Voordelige sportschool</span></div>
+<div class="fotokop foto-basic-fit"><span>Voordelig sporten</span></div>
 
 ### Basic-Fit
 

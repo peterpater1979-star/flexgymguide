@@ -10,7 +10,7 @@ crumb: "Urban Sports Club"
 kicker: "Fornecedor: passe desportivo"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Aula de grupo num estúdio"></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Escalador num ginásio de escalada"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 O Urban Sports Club é um passe desportivo com um preço fixo por mês. Com a tua subscrição fazes check-in em locais parceiros: ginásio, yoga, pilates, boxe, natação, escalada e outras atividades. Quanto mais alto o teu plano, mais visitas por mês e mais locais tens. O passe está em Lisboa, no Porto e noutros países europeus.
 
@@ -114,7 +114,7 @@ Não, com a subscrição mensal: cancelas com 3 dias de antecedência antes da r
 <details>
 <summary>Quantas vezes posso ir ao mesmo local?</summary>
 
-Cada local decide. Só podes fazer um check-in por local e por dia.
+Cada local decide. Só podes fazer um check-in por local e por dia. O limite do teu plano (por exemplo, 10 visitas no Classic) conta-se por mês de subscrição; todos os check-ins contam, também as aulas online em direto, mas não os vídeos a pedido. Além disso, cada local tem o seu próprio limite por mês de calendário, independente do teu plano. Em alguns parceiros há um limite comum para todos os seus locais. O limite de um local vês no perfil do local, na app ou no site.
 
 </details>
 

@@ -10,7 +10,7 @@ crumb: "Urban Sports Club"
 kicker: "Fournisseur : pass sport"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Cours de sport en groupe"></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Grimpeur dans une salle de bloc"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 Urban Sports Club est un pass sport avec un prix fixe par mois. Avec ton abonnement, tu fais des check-ins dans des salles de sport et des studios partenaires : salle, yoga, Pilates, boxe, natation, escalade et d’autres activités. Plus ta formule est élevée, plus tu as de visites par mois et de lieux accessibles. Le pass est présent dans de nombreuses villes en France et dans d’autres pays européens.
 
@@ -152,7 +152,7 @@ Oui, avec l’abonnement mensuel : tu résilies avec 3 jours de préavis avant l
 <details>
 <summary>Combien de fois puis-je aller dans le même lieu ?</summary>
 
-Cela dépend du lieu : tous les jours, ou 4 ou 8 fois par mois. Tu ne peux faire qu’un check-in par lieu et par jour.
+Cela dépend du lieu : tous les jours, ou 4 ou 8 fois par mois. Tu ne peux faire qu’un check-in par lieu et par jour. La limite de ton abonnement (par exemple 10 visites avec Classic) se compte par mois d’abonnement ; tous les check-ins comptent, y compris les cours en direct en ligne, mais pas les vidéos à la demande. En plus, chaque lieu a sa propre limite par mois calendaire, indépendante de ton abonnement. Chez certains partenaires, une limite commune s’applique à tous leurs lieux. Tu trouves la limite d’un lieu dans son profil, dans l’application ou sur le site.
 
 </details>
 

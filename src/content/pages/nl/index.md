@@ -41,7 +41,7 @@ Eén abonnement met credits voor yoga, pilates, boksen, spinning en gymbezoeken 
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Sportpas met vaste prijs</span></div>
+<div class="fotokop foto-urban-sports"><span>Eén sportpas</span></div>
 
 ### Urban Sports Club
 
@@ -146,7 +146,7 @@ Sportscholen en studio's met eigen lidmaatschappen, van de grote keten Basic-Fit
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-basic-fit"><span>Voordelige sportschool</span></div>
+<div class="fotokop foto-basic-fit"><span>Voordelig sporten</span></div>
 
 ### Basic-Fit
 

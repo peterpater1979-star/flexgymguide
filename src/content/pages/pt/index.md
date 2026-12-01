@@ -17,7 +17,7 @@ Não te apetece um contrato longo num só ginásio? Com um passe desportivo como
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Passe desportivo com preço fixo</span></div>
+<div class="fotokop foto-urban-sports"><span>Um só passe</span></div>
 
 ### Urban Sports Club
 

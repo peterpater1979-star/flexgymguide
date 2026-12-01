@@ -17,7 +17,7 @@ Geen zin in een lang contract bij één sportschool? Met een sportpas als ClassP
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-urban-sports"><span>Sportpas met vaste prijs</span></div>
+<div class="fotokop foto-urban-sports"><span>Eén sportpas</span></div>
 
 ### Urban Sports Club
 

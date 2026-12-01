@@ -33,7 +33,7 @@ Pilates, yoga, spinning, boksen, dans en meer met één abonnement op basis van 
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-basic-fit"><span>Voordelige sportschool</span></div>
+<div class="fotokop foto-basic-fit"><span>Voordelig sporten</span></div>
 
 ### Basic-Fit
 

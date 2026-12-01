@@ -10,7 +10,7 @@ crumb: "Urban Sports Club opzeggen"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Groepsles in een studio"></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Klimmer in een boulderhal"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 Een maandabonnement bij Urban Sports Club zeg je uiterlijk 3 dagen voor het einde van je betaalperiode op. Dat moet schriftelijk: een gewone e-mail is genoeg, en op hun site staat een opzegformulier. Wil je alleen een tijdje niet sporten? Dan kun je je abonnement ook pauzeren.
 
