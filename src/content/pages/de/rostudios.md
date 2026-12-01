@@ -12,14 +12,14 @@ kicker: "Anbieter: Boutique-Studio"
 
 <div class="fotobanner smal foto-rostudios-reformer" role="img" aria-label="Reformer"></div>
 
-Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien und Deutschland und zwei Kursarten: Rocycle, Indoor-Cycling zu Musik, und Roform, ein Kurs auf dem Reformer, ähnlich wie Pilates. In Deutschland gibt es Studios in Berlin, Köln, Hamburg, Düsseldorf, Frankfurt, München und Münster. Du buchst alles in der App von Rostudios, mit einer Unlimited-Mitgliedschaft oder pro Kurs.
+Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien und Deutschland und zwei Kursarten: Rocycle, Indoor-Cycling zu Musik, und Roform, ein Kurs auf dem Reformer, ähnlich wie Pilates. In Deutschland gibt es Studios in Berlin, Köln, Hamburg, Düsseldorf, Frankfurt, München, Münster und Stuttgart. Du buchst alles in der App von Rostudios, mit einer Unlimited-Mitgliedschaft oder pro Kurs.
 
 <h2 id="kurz">Kurz und knapp</h2>
 
 | | Rostudios |
 | --- | --- |
 | **Art** | Boutique-Studio mit Kursen: Indoor-Cycling (Rocycle) und Reformer (Roform) |
-| **Studios** | Fünf in Berlin, je zwei in Köln, Hamburg, Düsseldorf und München, dazu Frankfurt und Münster |
+| **Studios** | Sechs in Berlin, drei in Köln, je zwei in Hamburg, Düsseldorf und München, dazu Frankfurt, Münster und Stuttgart |
 | **Unlimited** | 79 € pro Monat, ein Kurs pro Tag, 12 Monate Laufzeit |
 | **Pro Kurs** | <span class="ja" aria-hidden="true">✓</span> Einzelkurse und Kurspakete, Preis in der App |
 
@@ -56,8 +56,10 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 | **Berlin Ku’damm** | Kurfürstendamm 64-65 | Rocycle |
 | **Berlin Charlottenburg** | Knesebeckstraße 62-63 | Roform |
 | **Berlin Prenzlauer Berg** | Schönhauser Allee 9 | Roform |
+| **Berlin Schöneberg** | Hauptstraße 137/138 | Roform |
 | **Köln Friesenplatz** | Friesenplatz 10 | Rocycle |
 | **Köln Ebertplatz** | Ebertplatz 15-17 | Roform |
+| **Köln Lindenthal** | Dürener Straße 105 | Roform |
 | **München Schwabing** | Hohenzollernstraße 9 | Roform |
 | **München Maxvorstadt** | Theresienstraße 22 | Rocycle |
 | **Hamburg Altona** | Friedensallee 11 | Roform |
@@ -65,9 +67,8 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 | **Frankfurt Bornheim** | Berger Straße 211 | Roform |
 | **Düsseldorf Flingern-Nord** | Ackerstraße 133 | Roform |
 | **Düsseldorf Pempelfort** | Nordstraße 27 | Roform |
+| **Stuttgart Mitte** | Lautenschlagerstraße 21/23 (Eingang Stephanstraße 30) | Roform |
 | **[Münster City](/de/muenster/)** | Aegidiistraße 30 | Roform |
-
-Bald kommen Roform-Studios in Berlin-Schöneberg, Köln-Lindenthal und Stuttgart dazu. Den aktuellen Stand siehst du auf der Website von Rostudios.
 
 <h2 id="preise">Unlimited und Einzelkurse</h2>
 
@@ -106,7 +107,7 @@ Ja, in Berlin (Mitte, Friedrichshain und Ku’damm), in Köln am Friesenplatz, i
 <details>
 <summary>Ist Rostudios auf ClassPass?</summary>
 
-Auf ClassPass haben wir Rostudios in Düsseldorf (Flingern-Nord und Pempelfort), in Köln am Friesenplatz und in Münster City gefunden.
+Auf ClassPass haben wir Rostudios in Berlin (Charlottenburg, Friedrichshain, Kudamm, Mitte, Prenzlauer Berg und Schöneberg), Düsseldorf (Flingern-Nord und Pempelfort), Frankfurt (Bornheim), Hamburg (Altona und Hoheluft), Köln (Ebertplatz, Friesenplatz und Lindenthal), München (Schwabing und Maxvorstadt), Münster City und Stuttgart Mitte gefunden.
 
 </details>
 
