@@ -150,7 +150,7 @@ Ja, mit der monatlichen Mitgliedschaft: Du kündigst 3 Tage vor der Verlängerun
 <details>
 <summary>Wie oft kann ich ins selbe Studio?</summary>
 
-Das hängt vom Studio ab. Pro Studio ist ein Check-in pro Tag möglich. Jeder Standort hat außerdem eigene Check-in-Limits, die unabhängig vom Limit deiner Mitgliedschaft gelten. Mit größeren Mitgliedschaften sind bei bestimmten Standorten meist mehr Besuche möglich. Details findest du im Profil des jeweiligen Standorts. Bei Classic und Premium zählen alle Check-in-Arten (vor Ort, Plus-Standorte, Live-Online-Workouts) für dein monatliches Limit, Video on Demand nicht.
+Das hängt vom Studio ab. Pro Studio ist ein Check-in pro Tag möglich. Jeder Standort hat außerdem eigene Check-in-Limits, die unabhängig vom Limit deiner Mitgliedschaft gelten. Mit größeren Mitgliedschaften sind bei bestimmten Standorten meist mehr Besuche möglich. Details findest du im Profil des jeweiligen Standorts. Bei Classic, Premium und Max zählen alle Check-in-Arten (vor Ort, Plus-Standorte, Live-Online-Workouts) für dein monatliches Limit, Video on Demand nicht.
 
 </details>
 
