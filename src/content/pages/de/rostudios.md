@@ -19,7 +19,7 @@ Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien un
 | | Rostudios |
 | --- | --- |
 | **Art** | Boutique-Studio mit Kursen: Indoor-Cycling (Rocycle) und Reformer (Roform) |
-| **Studios** | Sechs in Berlin, je zwei in Köln, Hamburg, Düsseldorf und München, dazu Frankfurt und Münster |
+| **Studios** | Sechs in Berlin, drei in Köln, je zwei in Hamburg, Düsseldorf und München, dazu Frankfurt und Münster |
 | **Unlimited** | 79 € pro Monat, ein Kurs pro Tag, 12 Monate Laufzeit |
 | **Pro Kurs** | <span class="ja" aria-hidden="true">✓</span> Einzelkurse und Kurspakete, Preis in der App |
 
@@ -59,6 +59,7 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 | **Berlin Schöneberg** | Hauptstraße 137/138 | Roform |
 | **Köln Friesenplatz** | Friesenplatz 10 | Rocycle |
 | **Köln Ebertplatz** | Ebertplatz 15-17 | Roform |
+| **Köln Lindenthal** | Dürener Straße 105 | Roform |
 | **München Schwabing** | Hohenzollernstraße 9 | Roform |
 | **München Maxvorstadt** | Theresienstraße 22 | Rocycle |
 | **Hamburg Altona** | Friedensallee 11 | Roform |
@@ -68,7 +69,7 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 | **Düsseldorf Pempelfort** | Nordstraße 27 | Roform |
 | **[Münster City](/de/muenster/)** | Aegidiistraße 30 | Roform |
 
-Bald kommen Roform-Studios in Köln-Lindenthal und Stuttgart dazu. Den aktuellen Stand siehst du auf der Website von Rostudios.
+Bald kommt ein Roform-Studio in Stuttgart dazu. Den aktuellen Stand siehst du auf der Website von Rostudios.
 
 <h2 id="preise">Unlimited und Einzelkurse</h2>
 
