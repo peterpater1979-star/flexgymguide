@@ -10,7 +10,7 @@ crumb: "Baja en Urban Sports Club"
 kicker: "Guía"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Gimnasio"></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Escalador en un rocódromo de búlder"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 Cancelas Urban Sports Club por escrito: con el formulario de baja de su web o por correo electrónico. Con la suscripción mensual, el preaviso es de 3 días antes de la renovación. Después de darte de alta tienes 14 días para desistir sin dar motivos.
 

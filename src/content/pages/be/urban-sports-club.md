@@ -10,7 +10,7 @@ crumb: "Urban Sports Club"
 kicker: "Aanbieder: sportpas"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Groepsles in een studio"></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Klimmer in een boulderhal"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 Urban Sports Club is een sportpas met een vaste prijs per maand. Met je abonnement check je in bij partnerlocaties: gym, yoga, pilates, boksen, zwemmen, klimmen en meer. Hoe hoger je abonnement, hoe meer bezoeken per maand en hoe meer locaties. De pas zit in Brussel en andere Belgische steden en in andere Europese landen.
 

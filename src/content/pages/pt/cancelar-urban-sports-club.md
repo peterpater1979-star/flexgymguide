@@ -10,7 +10,7 @@ crumb: "Cancelar o Urban Sports Club"
 kicker: "Guia"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Aula de grupo num estúdio"></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Escalador num ginásio de escalada"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 Cancelas o Urban Sports Club por escrito: com o formulário de cancelamento no site deles, ou por email. Com a subscrição mensal, cancelas 3 dias antes do fim do teu mês de subscrição. Depois de te inscreveres, tens 14 dias para mudar de ideias.
 

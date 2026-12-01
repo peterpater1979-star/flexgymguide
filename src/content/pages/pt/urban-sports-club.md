@@ -10,7 +10,7 @@ crumb: "Urban Sports Club"
 kicker: "Fornecedor: passe desportivo"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Aula de grupo num estúdio"></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Escalador num ginásio de escalada"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 O Urban Sports Club é um passe desportivo com um preço fixo por mês. Com a tua subscrição fazes check-in em locais parceiros: ginásio, yoga, pilates, boxe, natação, escalada e outras atividades. Quanto mais alto o teu plano, mais visitas por mês e mais locais tens. O passe está em Lisboa, no Porto e noutros países europeus.
 

@@ -187,7 +187,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-activ-fitness { --foto: url(/img/foto/activ-fitness.jpg); }
 .foto-trainmore { --foto: url(/img/foto/trainmore.jpg); }
 .foto-vivagym { --foto: url(/img/foto/vivagym.jpg); }
-.foto-urban-sports { --foto: url(/img/foto/urban-sports.jpg); }
+.foto-urban-sports { --foto: url(/img/foto/urban-sports.jpg); background-position: center 30%; }
 .foto-myclubs { --foto: url(/img/foto/myclubs.jpg); background-position: center 35%; }
 .foto-gewichten { --foto: url(/img/foto/gewichten.jpg); background-position: center 25%; }
 .foto-barrys { --foto: url(/img/foto/barrys.jpg); background-position: center 30%; }

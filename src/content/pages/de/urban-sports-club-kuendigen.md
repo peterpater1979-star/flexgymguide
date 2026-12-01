@@ -10,7 +10,7 @@ crumb: "Urban Sports Club kündigen"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Gruppenkurs im Studio"></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Kletterer in einer Boulderhalle"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 Eine monatliche Mitgliedschaft bei Urban Sports Club kündigst du spätestens 3 Tage vor dem Ende deines Abrechnungszeitraums. Die Kündigung muss in Textform sein: Eine einfache E-Mail reicht, und auf ihrer Website gibt es ein Kündigungsformular. Willst du nur eine Weile nicht trainieren, kannst du die Mitgliedschaft auch pausieren.
 

@@ -10,7 +10,7 @@ crumb: "Résilier Urban Sports Club"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Salle de sport"></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Grimpeur dans une salle de bloc"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 Tu résilies Urban Sports Club par écrit : avec le formulaire de résiliation sur leur site, ou par e-mail. Avec l'abonnement mensuel, le préavis est de 3 jours avant la fin de ton mois d'abonnement. Après une nouvelle inscription, tu as 14 jours pour changer d'avis.
 

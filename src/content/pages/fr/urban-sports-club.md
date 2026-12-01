@@ -10,7 +10,7 @@ crumb: "Urban Sports Club"
 kicker: "Fournisseur : pass sport"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Cours de sport en groupe"></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Grimpeur dans une salle de bloc"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 Urban Sports Club est un pass sport avec un prix fixe par mois. Avec ton abonnement, tu fais des check-ins dans des salles de sport et des studios partenaires : salle, yoga, Pilates, boxe, natation, escalade et d’autres activités. Plus ta formule est élevée, plus tu as de visites par mois et de lieux accessibles. Le pass est présent dans de nombreuses villes en France et dans d’autres pays européens.
 
