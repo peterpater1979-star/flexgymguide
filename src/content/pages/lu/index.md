@@ -6,6 +6,7 @@ lang: en
 land: lu
 byline: "Updated November 2026"
 crumb: "Luxembourg"
+noindex: true
 kicker: "Country guide Luxembourg"
 ---
 

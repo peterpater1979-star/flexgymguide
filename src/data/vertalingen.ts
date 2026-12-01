@@ -4,7 +4,7 @@
 // De eerste pagina van een groep met '/' is x-default.
 export const groepen: string[][] = [
   // Landhomepages
-  ['/', '/nl/', '/be/', '/de/', '/at/', '/ch/', '/uk/', '/ie/', '/fr/', '/es/', '/pt/', '/lu/', '/dk/', '/se/', '/no/', '/fi/'],
+  ['/', '/nl/', '/be/', '/de/', '/at/', '/ch/', '/uk/', '/ie/', '/fr/', '/es/', '/pt/', '/dk/', '/se/', '/no/', '/fi/'],
   // Gidsen
   ['/guides/first-class/', '/nl/eerste-les/', '/de/erstes-training/', '/fr/premier-cours/', '/es/primera-clase/', '/pt/primeira-aula/', '/dk/din-foerste-time/', '/se/ditt-forsta-pass/', '/no/din-forste-time/', '/fi/ensimmainen-tunti/'],
   ['/guides/eating-and-drinking-around-your-workout/', '/nl/eten-en-drinken-rond-je-training/', '/de/essen-und-trinken-rund-ums-training/', '/fr/manger-et-boire-autour-du-sport/', '/es/comer-y-beber-al-entrenar/', '/pt/comer-e-beber-no-treino/', '/dk/mad-og-drikke-omkring-traening/', '/se/mat-och-dryck-kring-traning/', '/no/mat-og-drikke-rundt-trening/', '/fi/syominen-ja-juominen-treenin-ymparilla/'],

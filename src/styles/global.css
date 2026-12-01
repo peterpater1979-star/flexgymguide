@@ -84,7 +84,9 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 /* Paginakop */
 .kop { background: var(--surface); padding: 1.25rem 0 1.5rem; margin-bottom: 1rem; }
 .kop h1 { margin: .2rem 0 .5rem; }
-.kop .meta { margin: 0; font-size: .8rem; }
+.kop .meta { margin: 0; font-size: .72rem; opacity: .85; } /* zelfde maat en kleur als de advertentieregel */
+.kop .meta a { color: inherit; text-decoration: none; } /* maker in de byline: zelfde kleine grijze letter als de datum */
+.kop .meta a:hover { text-decoration: underline; }
 @media (max-width: 640px) { .kop { padding: 1rem 0 1.25rem; } .kop h1 { font-size: 1.75rem; } }
 .aanbiederkaart { display: flex; flex-direction: column; }
 .aanbiederkaart > .knoppen { margin-top: auto; padding-top: 1.25rem; margin-bottom: .75rem; }
@@ -97,6 +99,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .ja, .nee { font-weight: 700; margin-right: .15rem; }
 .ja { color: #2f6b45; }
 .nee { color: #9a3b32; }
+.foto-maker { display: block; width: 100%; max-width: 72ch; height: 340px; object-fit: cover; object-position: 60% 40%; border-radius: var(--radius); margin: 0 0 1.5rem; }
+@media (max-width: 640px) { .foto-maker { height: 240px; object-position: 70% 40%; } }
 .portret { float: right; width: 160px; height: 160px; border-radius: 50%; object-fit: cover; margin: .25rem 0 1rem 1.5rem; box-shadow: var(--shadow); }
 @media (max-width: 520px) { .portret { float: none; display: block; margin: 0 0 1rem; width: 128px; height: 128px; } }
 .prose h2 { clear: both; }
@@ -278,6 +282,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 /* Basic-Fit: tegel = foto 1, aanbiederpagina's = foto 3 en 4 (officiële Basic-Fit-persfoto's) */
 .foto-basic-fit-pagina { --foto: url(/img/foto/basic-fit-pagina.jpg); }
 .foto-basic-fit-pagina-2 { --foto: url(/img/foto/basic-fit-pagina-2.jpg); }
+.fotobanner.foto-basic-fit-nl-eigen { --foto: url(/img/foto/basic-fit-nl-eigen.jpg); background-position: center 35%; }
+@media (max-width: 640px) { .fotobanner.smal.foto-basic-fit-nl-eigen { height: 260px; background-position: center 40%; } } /* mobiel: hoger dan de standaard 120 px (Peter 1-12) */
 /* FitX: tegel, bovenkant aanbiederpagina en opzegpagina = gewichtenruimte, tweede foto op /de/fitx/ = spinningstudio; persfoto's van FitX (honorarfrei, credit "FitX") */
 .foto-fitx-pagina { --foto: url(/img/foto/fitx-pagina.jpg); }
 /* McFIT: tegel en opzegpagina = sledebaan, aanbiederpagina: sledebaan eerst, dan krachtruimte (persfoto's RSG Group, credit "RSG Group") */
