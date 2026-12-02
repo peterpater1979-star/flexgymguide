@@ -53,7 +53,7 @@ Bei Essential zählt jeder Check-in für dein Monatslimit, auch ein Live-Onlinek
 
 <h2 id="plus-checkins">Was sind Plus-Check-ins?</h2>
 
-Plus-Check-ins sind für besondere Angebote bei Plus-Standorten gedacht, zum Beispiel EMS, Padel oder Kryotherapie. Premium enthält 4 Plus-Check-ins im Monat, Max 8. Sie zählen für dein Check-in-Limit mit. Premium und Max enthalten laut Website außerdem Massagen (Premium 1, Max 2).
+Plus-Check-ins sind begrenzte Check-ins für besondere Angebote, die deutlich teurer sind als normale Check-ins. Dazu gehören zum Beispiel Wellness (Sauna und Massagen), EMS, Boutique-Studios und Kryotherapie. Premium enthält 4 Plus-Check-ins im Monat, Max 8. Die Massagen, die in Premium (1) und Max (2) enthalten sind, zählen zu diesen Plus-Check-ins.
 
 <h2 id="online">Online trainieren</h2>
 
@@ -89,6 +89,13 @@ Live-Onlinekurse buchst du wie einen Kurs vor Ort: Essential bis zu 8, die ander
 </div>
 
 </div>
+
+<h2 id="start">Start, Pause und Limits</h2>
+
+- **Startdatum:** Beim Anmelden wählst du ein Startdatum ab heute. Der Beitrag wird danach immer am selben Tag des Monats abgebucht.
+- **Pausieren:** Du kannst deine Mitgliedschaft jederzeit pausieren, ab dem nächsten Mitgliedschaftszyklus.
+- **Kündigen:** 3 Tage vor dem Ende des laufenden Zyklus.
+- **Limit erreicht:** Hast du das Check-in-Limit bei einem Partner erreicht, kannst du dort nicht mehr einchecken. Am Ersten jedes Monats werden die Limits zurückgesetzt.
 
 <h2 id="staedte">In welchen Städten?</h2>
 
