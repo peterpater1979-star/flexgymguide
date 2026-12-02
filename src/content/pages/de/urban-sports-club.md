@@ -151,6 +151,8 @@ Urban Sports Club hat Partnerstudios in Deutschland, Belgien, Spanien, Frankreic
 
 <h2 id="kuendigen">Kündigen</h2>
 
+Auf der Website von Urban Sports Club gibt es auch Verträge mit 1 oder 2 Jahren Laufzeit, bei denen der Monatspreis niedriger ist. Dafür bindest du dich länger. Auf dieser Seite zeigen wir die monatlich kündbare Mitgliedschaft.
+
 - **Monatliche Mitgliedschaft**: 3 Tage vor dem Ende deines Mitgliedsmonats kündigen.
 - **Widerruf**: innerhalb von 14 Tagen nach der Anmeldung, ohne Angabe von Gründen.
 
