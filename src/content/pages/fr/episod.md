@@ -29,6 +29,10 @@ EPISOD est un réseau de studios de sport boutique à Paris et à Levallois-Perr
 
 <p class="klein">Source : <a href="https://www.episod.com/">episod.com</a> (novembre 2026), sans les offres temporaires comme le Black Friday. Vérifie toujours les prix actuels chez EPISOD.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.episod.com/">Voir le site de EPISOD</a>
+</div>
+
 <h2 id="sessions">Sessions et packs, sans abonnement</h2>
 
 | | Prix | Valable |
@@ -151,6 +155,6 @@ Oui, tu trouves les hubs EPISOD sur ClassPass : Place de Clichy, Pigalle, Répub
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.episod.com/">EPISOD</a>
+<a class="knop knop-rand" href="https://www.episod.com/">Voir le site de EPISOD</a>
 <a class="knop knop-rand" href="/fr/">Le sport en France</a>
 </div>

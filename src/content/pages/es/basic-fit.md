@@ -30,6 +30,10 @@ Los antiguos gimnasios McFit en España ahora son de Basic-Fit. Si eras socio de
 
 <p class="klein">Fuente: <a href="https://www.basic-fit.com/es-es/precios">basic-fit.com/es-es/precios</a> (octubre de 2026). En la página aparecía Flex con +4,99 €, pero en una de las preguntas frecuentes ponía 9,99 €: comprueba siempre el precio actual con Basic-Fit.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.basic-fit.com/es-es/precios">Ir a la web de Basic-Fit</a>
+</div>
+
 <h2 id="cuotas">Las cuotas</h2>
 
 | | Contrato anual | Flex | Qué incluye |
@@ -115,5 +119,5 @@ Con Premium o Ultimate entrenas en todos los clubes de España, Francia, Bélgic
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.basic-fit.com/es-es/precios">Basic-Fit España</a>
+<a class="knop knop-rand" href="https://www.basic-fit.com/es-es/precios">Ir a la web de Basic-Fit</a>
 </div>

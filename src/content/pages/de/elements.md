@@ -29,6 +29,10 @@ ELEMENTS ist eine Kette von Premium-Fitnessclubs mit sieben Studios in München,
 
 <p class="klein">Quelle: <a href="https://www.elements.com/mitgliedschaft/">elements.com</a> (November 2026). Die Preise unterscheiden sich je nach Studio. Prüfe den aktuellen Preis immer bei ELEMENTS.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.elements.com/">Zur Website von ELEMENTS</a>
+</div>
+
 <h2 id="preise">Was kostet ELEMENTS?</h2>
 
 Stuttgart ist günstiger als die anderen Studios. Alle Preise gelten pro Monat.
@@ -141,5 +145,5 @@ Mit der Laufzeit von 1 Monat ja: Der Vertrag läuft weiter und du kündigst mit 
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.elements.com/">ELEMENTS</a>
+<a class="knop knop-rand" href="https://www.elements.com/">Zur Website von ELEMENTS</a>
 </div>

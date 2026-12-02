@@ -28,6 +28,10 @@ Fitness Park est une chaîne française de salles de sport, avec plus de 300 clu
 
 <p class="klein">Source : <a href="https://www.fitnesspark.fr/">fitnesspark.fr</a> (octobre 2026). Vérifie toujours les prix actuels avec Fitness Park.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.fitnesspark.fr/">Voir le site de Fitness Park</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | Toutes les 4 semaines | Sans engagement | Avec engagement |
@@ -146,5 +150,5 @@ Certains clubs Fitness Park sont sur ClassPass, par exemple à Courbevoie, à Ai
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.fitnesspark.fr/">Fitness Park</a>
+<a class="knop knop-rand" href="https://www.fitnesspark.fr/">Voir le site de Fitness Park</a>
 </div>

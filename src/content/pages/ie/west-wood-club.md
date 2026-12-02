@@ -27,6 +27,10 @@ West Wood Club is a group of six health clubs in Dublin. Besides a gym, the club
 
 <p class="klein">Source: <a href="https://www.westwood.ie/">westwood.ie</a>, the membership pages and FAQ (November 2026). West Wood Club doesn't publish its prices online. Always check the current price and terms with the club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.westwood.ie/">Visit the West Wood Club website</a>
+</div>
+
 <h2 id="clubs">The clubs</h2>
 
 | Club | Area |
@@ -105,5 +109,5 @@ Yes. Group classes are free with every membership.
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.westwood.ie/">West Wood Club</a>
+<a class="knop knop-rand" href="https://www.westwood.ie/">Visit the West Wood Club website</a>
 </div>

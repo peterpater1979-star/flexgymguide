@@ -31,6 +31,10 @@ Wefit.club est un réseau de 57 salles de sport en franchise, surtout dans l’O
 
 <p class="klein">Source : <a href="https://wefit.club/">wefit.club</a> et conditions générales (novembre 2026), sans les offres temporaires. Wefit.club est un réseau de franchises : les prix peuvent changer d’un club à l’autre. Vérifie toujours le prix de ton club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://wefit.club/nos-clubs-wefit/">Voir le site de Wefit.club</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | | Sans engagement | Ce qui est inclus |
@@ -134,6 +138,6 @@ Par lettre recommandée avec accusé de réception à ton club, avec un préavis
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://wefit.club/nos-clubs-wefit/">Wefit.club</a>
+<a class="knop knop-rand" href="https://wefit.club/nos-clubs-wefit/">Voir le site de Wefit.club</a>
 <a class="knop knop-rand" href="/fr/">Le sport en France</a>
 </div>

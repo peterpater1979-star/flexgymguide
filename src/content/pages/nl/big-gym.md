@@ -27,6 +27,10 @@ BigGym is een Nederlandse sportschoolketen met grote gyms, van zo'n 4.000 m², i
 
 <p class="klein">Bron: biggym.com, de inschrijfpagina en de algemene voorwaarden (november 2026). Controleer de actuele prijs altijd bij BigGym.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://biggym.com/">Naar de website van BigGym</a>
+</div>
+
 <h2 id="prijzen">Lidmaatschappen</h2>
 
 **Unlimited** (één persoon, alle gyms, van 7.00 tot 23.00 uur), per 4 weken:
@@ -109,5 +113,5 @@ Ja, met een dagpas van € 10. Die is een week geldig en je kiest zelf de dag.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/">Sporten in Nederland</a>
-<a class="knop knop-rand" href="https://biggym.com/">BigGym</a>
+<a class="knop knop-rand" href="https://biggym.com/">Naar de website van BigGym</a>
 </div>

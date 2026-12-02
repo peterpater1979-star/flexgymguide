@@ -40,6 +40,10 @@ body + soul wurde 1995 in Ottobrunn gegründet und ist ein Fitnessanbieter mit C
 
 <p class="klein">Quelle: bodyandsoul.de, die Seiten zu Standorten, Mitgliedschaft und AGB (AGB Stand April 2023). Prüfe den aktuellen Preis immer bei body + soul.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.bodyandsoul.de/">Zur Website von body + soul</a>
+</div>
+
 <h2 id="centers">Die Centers</h2>
 
 Nicht jedes Münchner Center hat alles. Laut body + soul gibt es im Center München Mitte keinen Sportpool, keinen Wellnessbereich und keine Kletterwand. Einen Kids Club gibt es nicht in den Centern Theresienhöhe, München Mitte und WERK12. Keine Kletterwand haben außerdem Englischer Garten, Theresienhöhe, Sendling und WERK12.
@@ -115,5 +119,5 @@ Ja, wir haben sechs Centers bei ClassPass gefunden: Englischer Garten, Hirschgar
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/muenchen/">Training in München</a>
-<a class="knop knop-rand" href="https://www.bodyandsoul.de/">body + soul</a>
+<a class="knop knop-rand" href="https://www.bodyandsoul.de/">Zur Website von body + soul</a>
 </div>

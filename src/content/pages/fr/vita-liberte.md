@@ -29,6 +29,10 @@ Vita Liberté est un réseau de salles de sport en franchise, avec l’envie de 
 
 <p class="klein">Source : <a href="https://www.vitaliberte.fr/salles-de-sport/">vitaliberte.fr</a> (novembre 2026), sans les offres temporaires. Vita Liberté est un réseau de franchises indépendantes : les prix et les prestations peuvent changer d’un club à l’autre, et les tarifs sont différents en Corse et en Guyane. Vérifie toujours le prix de ton club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.vitaliberte.fr/salles-de-sport/">Voir le site de Vita Liberté</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | Toutes les 4 semaines | Avec engagement (52 semaines) | Sans engagement |
@@ -141,6 +145,6 @@ Oui. Avec le Welcome Pack, tu peux geler tes prélèvements 28 jours de suite pa
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.vitaliberte.fr/salles-de-sport/">Vita Liberté</a>
+<a class="knop knop-rand" href="https://www.vitaliberte.fr/salles-de-sport/">Voir le site de Vita Liberté</a>
 <a class="knop knop-rand" href="/fr/">Le sport en France</a>
 </div>

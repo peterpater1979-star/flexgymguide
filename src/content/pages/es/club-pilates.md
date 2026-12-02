@@ -27,6 +27,10 @@ Club Pilates es una cadena de estudios especializados en pilates con máquina. E
 
 <p class="klein">Fuente: <a href="https://www.clubpilates.es/">clubpilates.es</a> y sus preguntas frecuentes (noviembre de 2026). Comprueba siempre las condiciones de tu estudio.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.clubpilates.es/">Ir a la web de Club Pilates</a>
+</div>
+
 <h2 id="cuotas">Cómo funciona</h2>
 
 - **Clase de introducción:** todos los estudios ofrecen una clase gratis de 30 minutos para conocer el método y los aparatos. Se reserva online.
@@ -125,5 +129,5 @@ Sobre todo el reformer, además de la silla EXO, la pelota Bosu y el TRX-trampol
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.clubpilates.es/">Club Pilates</a>
+<a class="knop knop-rand" href="https://www.clubpilates.es/">Ir a la web de Club Pilates</a>
 </div>

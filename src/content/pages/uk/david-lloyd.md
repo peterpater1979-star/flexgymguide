@@ -30,6 +30,10 @@ David Lloyd is a chain of large health clubs with more than 100 clubs in the UK 
 
 <p class="klein">Source: davidlloyd.co.uk and the membership terms (November 2026). Always check the price, joining fee and term with your club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.davidlloyd.co.uk/">Visit the David Lloyd website</a>
+</div>
+
 <h2 id="memberships">Memberships</h2>
 
 | Membership | What you get |
@@ -138,5 +142,5 @@ With Platinum you can use selected other clubs. Club Plus and Club are for your 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.davidlloyd.co.uk/">David Lloyd</a>
+<a class="knop knop-rand" href="https://www.davidlloyd.co.uk/">Visit the David Lloyd website</a>
 </div>

@@ -27,6 +27,10 @@ Vondelgym is een sportschool met drie gyms in Amsterdam: bij het Vondelpark, bij
 
 <p class="klein">Bron: vondelgym.nl, de veelgestelde vragen, de pagina's van de gyms en de algemene voorwaarden (november 2026). Waar de Nederlandse en Engelse site verschillen, staat hier de hoogste prijs. Controleer de actuele prijs altijd bij Vondelgym.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.vondelgym.nl/">Naar de website van Vondelgym</a>
+</div>
+
 <h2 id="prijzen">Lidmaatschappen</h2>
 
 | Per 4 weken | Prijs | Wat je krijgt |
@@ -123,5 +127,5 @@ Ja, met een dagpas van € 19,50. Schrijf je je binnen 24 uur in, dan krijg je d
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/amsterdam/">Sporten in Amsterdam</a>
-<a class="knop knop-rand" href="https://www.vondelgym.nl/">Vondelgym</a>
+<a class="knop knop-rand" href="https://www.vondelgym.nl/">Naar de website van Vondelgym</a>
 </div>

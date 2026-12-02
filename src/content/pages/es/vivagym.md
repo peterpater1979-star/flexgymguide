@@ -29,6 +29,10 @@ VivaGym es una cadena de gimnasios española con más de 240 clubes en España y
 
 <p class="klein">Precios del club Madrid Príncipe de Vergara (octubre de 2026). Pueden variar según el club. Fuente: <a href="https://www.vivagym.com/es-es/cuotas/">vivagym.com</a> y sus <a href="https://www.vivagym.com/es-es/preguntas-frecuentes/">preguntas frecuentes</a> (octubre de 2026). Comprueba siempre la información actual con VivaGym.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.vivagym.com/es-es/">Ir a la web de VivaGym</a>
+</div>
+
 <h2 id="cuotas">Las cuotas</h2>
 
 | | ONE | FLEX | PRIME |
@@ -120,5 +124,5 @@ Sí, con PRIME. En Portugal, VivaGym tiene más de 40 clubes, antes llamados Fit
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.vivagym.com/es-es/">VivaGym España</a>
+<a class="knop knop-rand" href="https://www.vivagym.com/es-es/">Ir a la web de VivaGym</a>
 </div>

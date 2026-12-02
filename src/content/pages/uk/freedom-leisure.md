@@ -27,6 +27,10 @@ Freedom Leisure is a not-for-profit charitable trust that runs more than 130 lei
 
 <p class="klein">Source: freedom-leisure.co.uk, the About us page and the membership pages of Portslade and Crowborough (November 2026). Always check the price and terms with your centre.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.freedom-leisure.co.uk/">Visit the Freedom Leisure website</a>
+</div>
+
 <h2 id="centres">Freedom Leisure in your city</h2>
 
 <ul class="stedenlijst">
@@ -103,5 +107,5 @@ Yes, some Freedom Leisure centres are on ClassPass, such as Withdean, Moulsecoom
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.freedom-leisure.co.uk/">Freedom Leisure</a>
+<a class="knop knop-rand" href="https://www.freedom-leisure.co.uk/">Visit the Freedom Leisure website</a>
 </div>

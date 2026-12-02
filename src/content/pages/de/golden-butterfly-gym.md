@@ -27,6 +27,10 @@ Golden Butterfly Gym ist ein Studio mit Kursen und Gerätetraining in Augsburg u
 
 <p class="klein">Quelle: die Website von Golden Butterfly Gym (November 2026). Prüfe die aktuellen Angaben immer beim Studio.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://zentaoyogamiddleway.com/">Zur Website von Golden Butterfly Gym</a>
+</div>
+
 <h2 id="standorte">Die Standorte</h2>
 
 | Standort | Adresse | Angebot laut Website |
@@ -103,5 +107,5 @@ Auf ClassPass haben wir alle 3 Standorte gefunden: Haunstetten, Pfersee und Gers
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/augsburg/">Training in Augsburg</a>
-<a class="knop knop-rand" href="https://zentaoyogamiddleway.com/">Golden Butterfly Gym</a>
+<a class="knop knop-rand" href="https://zentaoyogamiddleway.com/">Zur Website von Golden Butterfly Gym</a>
 </div>

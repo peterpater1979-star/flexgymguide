@@ -36,6 +36,10 @@ all inclusive Fitness, kurz AI Fitness, ist eine Fitnesskette mit über 200 Stud
 
 <div class="fotobanner smal foto-all-inclusive-fitness-pagina" role="img" aria-label="Fitnessstudio"><span class="fotocredit">© all inclusive Fitness</span></div>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.ai-fitness.de/preise">Preise bei all inclusive Fitness</a>
+</div>
+
 <h2 id="studios">Was dich im Studio erwartet</h2>
 
 Ausstattung und Öffnungszeiten unterscheiden sich von Studio zu Studio. Zwei Beispiele von der Website der Kette:

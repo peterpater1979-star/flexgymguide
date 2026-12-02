@@ -28,6 +28,10 @@ O VivaGym é uma cadeia de ginásios espanhola com mais de 40 ginásios em Portu
 
 <p class="klein">Fonte: <a href="https://www.vivagym.com/pt-pt/">vivagym.com</a> e as <a href="https://www.vivagym.com/pt-pt/perguntas-mais-frequentes/">perguntas frequentes</a> (outubro de 2026). Confirma sempre a situação atual com o VivaGym.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.vivagym.com/pt-pt/">Ir para o site da VivaGym</a>
+</div>
+
 <h2 id="planos">Os planos</h2>
 
 | | ONE | FLEX | PRIME |
@@ -106,5 +110,5 @@ Depende do ginásio. O VivaGym mostra o preço na página de cada ginásio. Uma 
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.vivagym.com/pt-pt/">VivaGym Portugal</a>
+<a class="knop knop-rand" href="https://www.vivagym.com/pt-pt/">Ir para o site da VivaGym</a>
 </div>

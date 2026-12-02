@@ -31,6 +31,10 @@ GOfit es una cadena española de centros deportivos grandes, con unos 20 centros
 
 <p class="klein">Precios de la cuota individual de GOfit Ciudad Real, Sevilla y Plaza Elíptica (Madrid) en <a href="https://go-fit.es/centros/go-fit-ciudad-real/">go-fit.es</a>, noviembre de 2026. Los precios cambian según el centro. Comprueba siempre el precio actual con GOfit.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://go-fit.es/">Ir a la web de GOfit</a>
+</div>
+
 <h2 id="cuotas">Las cuotas</h2>
 
 | Cuota | Precio | Lo que tienes |
@@ -130,5 +134,5 @@ En la recepción de tu centro o por correo electrónico al centro. El plazo de p
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://go-fit.es/">GOfit</a>
+<a class="knop knop-rand" href="https://go-fit.es/">Ir a la web de GOfit</a>
 </div>

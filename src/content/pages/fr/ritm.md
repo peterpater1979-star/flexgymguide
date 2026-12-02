@@ -28,6 +28,10 @@ RITM est une chaîne de salles de sport avec 6 clubs à Paris et Boulogne-Billan
 
 <p class="klein">Source : <a href="https://ritm-sport.fr/pages/tarifs-ritm-paris">ritm-sport.fr</a> (novembre 2026). Vérifie toujours les prix actuels avec RITM.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://ritm-sport.fr/">Voir le site de RITM</a>
+</div>
+
 <h2 id="formules">Les abonnements</h2>
 
 | Formule | Paris | Nantes | Engagement |
@@ -148,5 +152,5 @@ Oui, à Paris : à Saint-Germain, aux Champs-Élysées, à Ternes et à Boulogne
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://ritm-sport.fr/">RITM</a>
+<a class="knop knop-rand" href="https://ritm-sport.fr/">Voir le site de RITM</a>
 </div>

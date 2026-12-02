@@ -35,6 +35,10 @@ BEAT81 ist ein Anbieter für Functional Training in der Gruppe. Es gibt Kurse mi
 
 <p class="klein">Preise von November 2026, laut BEAT81. Prüfe den aktuellen Preis immer bei BEAT81.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.beat81.com/">Zur Website von BEAT81</a>
+</div>
+
 <h2 id="studios">Die Studios</h2>
 
 | Stadt | Studio | Adresse |
@@ -102,5 +106,5 @@ Auf ClassPass haben wir BEAT81 in Berlin, Hamburg, Köln und München gefunden. 
 <a class="knop knop-rand" href="/de/hamburg/">Training in Hamburg</a>
 <a class="knop knop-rand" href="/de/koeln/">Training in Köln</a>
 <a class="knop knop-rand" href="/de/muenchen/">Training in München</a>
-<a class="knop knop-rand" href="https://www.beat81.com/">BEAT81</a>
+<a class="knop knop-rand" href="https://www.beat81.com/">Zur Website von BEAT81</a>
 </div>

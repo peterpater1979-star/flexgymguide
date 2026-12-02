@@ -28,6 +28,10 @@ DiR es una cadena de gimnasios de Barcelona, con 37 clubes: 21 en la ciudad y el
 
 <p class="klein">Precios de los clubes DiR Campus, Av. Madrid y Gràcia en la página de alta de DiR (noviembre de 2026). El precio puede variar según el club y tu edad. Fuente de las condiciones: <a href="https://www.dir.cat/es/">dir.cat</a> y sus preguntas frecuentes. Comprueba siempre el precio de tu club con DiR.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.dir.cat/es/">Ir a la web de DiR</a>
+</div>
+
 <h2 id="cuotas">Las cuotas</h2>
 
 | Cuota | Acceso | DiR Campus | DiR Av. Madrid |
@@ -129,5 +133,5 @@ Sí, pero solo con la cuota Premium All Clubs. Con las demás cuotas entrenas en
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.dir.cat/es/">DiR</a>
+<a class="knop knop-rand" href="https://www.dir.cat/es/">Ir a la web de DiR</a>
 </div>

@@ -29,6 +29,10 @@ myClubs ist ein Sportpass, mit dem du Kurse und Trainings bei Partnerstudios buc
 
 <p class="klein">Quelle: myclubs.com (November 2026), inklusive Mehrwertsteuer. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.myclubs.com/ch/de/prices/">Aktuelle Preise auf myclubs.com</a>
+</div>
+
 <h2 id="abos">Die Abos</h2>
 
 | Abo | Preis | Trainings | Gut zu wissen |
@@ -104,5 +108,5 @@ Nein, nur in dem Land, in dem du das Abo gekauft hast. Für Reisen in viele Län
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.myclubs.com/ch/de/prices/">myClubs</a>
+<a class="knop knop-rand" href="https://www.myclubs.com/ch/de/prices/">Aktuelle Preise auf myclubs.com</a>
 </div>

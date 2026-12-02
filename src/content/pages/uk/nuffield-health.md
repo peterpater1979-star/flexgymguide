@@ -29,6 +29,10 @@ Nuffield Health is a healthcare charity with more than 100 Fitness & Wellbeing g
 
 <p class="klein">Source: nuffieldhealth.com, the gym terms and conditions and the cancel and freeze page (November 2026). Always check the price and terms with your gym.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.nuffieldhealth.com/gyms">Visit the Nuffield Health website</a>
+</div>
+
 <h2 id="gyms">Nuffield Health in your city</h2>
 
 <ul class="stedenlijst">
@@ -137,5 +141,5 @@ Yes, some Nuffield Health gyms are on ClassPass, such as Bromley and Chislehurst
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.nuffieldhealth.com/gyms">Nuffield Health</a>
+<a class="knop knop-rand" href="https://www.nuffieldhealth.com/gyms">Visit the Nuffield Health website</a>
 </div>

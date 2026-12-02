@@ -28,6 +28,10 @@ fit20 es entrenamiento personal en un estudio pequeño: una vez por semana entre
 
 <p class="klein">Fuente: fit20.com y las páginas de los estudios (noviembre de 2026). Comprueba siempre el precio y las condiciones con tu estudio.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.fit20.com/">Ir a la web de fit20</a>
+</div>
+
 <h2 id="precios">Cuotas</h2>
 
 Estos son los precios recomendados por persona y al mes. Tu estudio puede aplicar algo distinto.
@@ -95,5 +99,5 @@ Hemos encontrado tres, en Barcelona (Capità Arenas y Plaça Molina) y cerca de 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/barcelona/">Entrenar en Barcelona</a>
-<a class="knop knop-rand" href="https://www.fit20.com/">fit20</a>
+<a class="knop knop-rand" href="https://www.fit20.com/">Ir a la web de fit20</a>
 </div>

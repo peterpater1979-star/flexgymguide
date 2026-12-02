@@ -29,6 +29,10 @@ Virgin Active is a chain of health clubs with 31 clubs in the UK, according to t
 
 <p class="klein">Source: virginactive.co.uk (November 2026). Always check the price, joining fee and term with your club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.virginactive.co.uk/">Visit the Virgin Active website</a>
+</div>
+
 <h2 id="memberships">Memberships</h2>
 
 | Membership | Term |
@@ -143,5 +147,5 @@ With multi-club access, Virgin Active says you can also use its clubs in Italy, 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.virginactive.co.uk/">Virgin Active</a>
+<a class="knop knop-rand" href="https://www.virginactive.co.uk/">Visit the Virgin Active website</a>
 </div>

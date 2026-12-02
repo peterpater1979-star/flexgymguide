@@ -29,6 +29,10 @@ O Urban Sports Club é um passe desportivo com um preço fixo por mês. Com a tu
 
 <p class="klein">Fonte: urbansportsclub.com, preços da subscrição mensal em Lisboa e no Porto (novembro de 2026), IVA incluído. Os preços podem variar por cidade. Confirma sempre os preços atuais no site deles.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://urbansportsclub.com/en/prices/lisbon?duration=monthly">Preços atuais em urbansportsclub.com</a>
+</div>
+
 <h2 id="planos">Os planos em Lisboa e no Porto</h2>
 
 | Plano | Preço por mês | Visitas por mês | Aulas online em direto | Vídeos a pedido |
@@ -134,5 +138,5 @@ Sim. A tua subscrição funciona nos locais parceiros de outras cidades e dos ou
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://urbansportsclub.com/en/prices/lisbon?duration=monthly">Urban Sports Club</a>
+<a class="knop knop-rand" href="https://urbansportsclub.com/en/prices/lisbon?duration=monthly">Preços atuais em urbansportsclub.com</a>
 </div>

@@ -35,6 +35,10 @@ The Gym Group has over 260 low-cost gyms across the UK. Monthly memberships have
 
 <p class="klein">Prices and terms change regularly. Always check the latest details with The Gym Group.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.thegymgroup.com/">Visit The Gym Group's website</a>
+</div>
+
 <h2 id="memberships">Memberships and prices</h2>
 
 | | Off-peak | Standard | Ultimate |
@@ -188,7 +192,7 @@ Step by step: [how to cancel The Gym Group](/uk/cancel-the-gym-group/).
 Not sure yet? Buy a day pass for 1, 3 or 5 days in a row, without a joining fee. You get unlimited access to the gym floor and classes at the gym you choose. At Alperton a 1-day pass costs £9.99, 3 days £16.99 and 5 days £21.99. The price differs per gym.
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.thegymgroup.com/">Visit The Gym Group website</a>
+<a class="knop knop-rand" href="https://www.thegymgroup.com/">Visit The Gym Group's website</a>
 </div>
 
 </div>

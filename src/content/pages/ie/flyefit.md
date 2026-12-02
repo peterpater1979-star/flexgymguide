@@ -28,6 +28,10 @@ Flyefit is an Irish gym chain with 22 gyms: most in Dublin, plus Cork and Galway
 
 <p class="klein">Source: <a href="https://www.flyefit.ie/">flyefit.ie</a>, the Flyefit sign-up page, Help Centre and terms (November 2026). Always check the current price with Flyefit.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.flyefit.ie/">Visit the Flyefit website</a>
+</div>
+
 <h2 id="memberships">The memberships</h2>
 
 | | Monthly | Every 3 months | Per year |
@@ -95,5 +99,5 @@ Yes. Classes in the gym and online classes in FLYEPLUS are included in every mem
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.flyefit.ie/">Flyefit</a>
+<a class="knop knop-rand" href="https://www.flyefit.ie/">Visit the Flyefit website</a>
 </div>
