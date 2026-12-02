@@ -30,3 +30,7 @@ npm run check    # na de build: controleert interne links, ankers en /go/-links
 ## Bronnen
 
 De eerste acht pagina's zijn omgezet uit de WordPress-blokbestanden van 11 oktober 2026.
+
+## Foto's
+
+Foto's voor tegels en pagina's staan in `public/img/foto/` als **WebP, maximaal 1000 px breed** (kwaliteit ca. 78). Een nieuwe JPG eerst omzetten, bijvoorbeeld met Python/Pillow of `npx sharp-cli`, en in `src/styles/global.css` naar het `.webp`-bestand verwijzen. Tegels met een fotokop en fotobanners worden pas opgebouwd als de bezoeker in de buurt scrolt (`content-visibility: auto`), zodat hun foto's niet allemaal bij het openen laden.

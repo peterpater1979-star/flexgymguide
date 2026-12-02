@@ -114,90 +114,90 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .fotobanner.smal.foto-classpass { background-position: center 20%; }
 @media (max-width: 640px) { .fotobanner.smal { max-width: none; height: 220px; } }
 /* Foto's voor de fotokoppen: hier wisselen, dan verandert het op alle pagina's */
-.foto-classpass { --foto: url(/img/foto/classpass.jpg); }
-.foto-gymketen { --foto: url(/img/foto/gymketen.jpg); }
-.foto-kieser { --foto: url(/img/foto/kieser.jpg); }
-.foto-ag-medical-fitness { --foto: url(/img/foto/ag-medical-fitness.jpg); }
-.foto-puregym { --foto: url(/img/foto/puregym.jpg); }
-.foto-basic-fit { --foto: url(/img/foto/basic-fit.jpg); }
-.foto-sats { --foto: url(/img/foto/sats.jpg); }
-.foto-holmes-place { --foto: url(/img/foto/holmes-place.jpg); }
-.foto-mcfit { --foto: url(/img/foto/mcfit.jpg); }
-.foto-fitness-park { --foto: url(/img/foto/fitness-park.jpg); }
-.foto-element-gyms { --foto: url(/img/foto/element-gyms.jpg); }
-.foto-flyefit { --foto: url(/img/foto/flyefit.jpg); }
-.foto-bd-gyms { --foto: url(/img/foto/bd-gyms.jpg); }
-.foto-gym-plus { --foto: url(/img/foto/gym-plus.jpg); }
-.foto-snap-fitness { --foto: url(/img/foto/snap-fitness.jpg); background-position: center 70%; }
-.foto-west-wood-club { --foto: url(/img/foto/west-wood-club.jpg); }
-.foto-elixia { --foto: url(/img/foto/elixia.jpg); }
-.foto-fitness-first-de { --foto: url(/img/foto/fitness-first-de.jpg); }
-.foto-keepcool { --foto: url(/img/foto/keepcool.jpg); }
-.foto-wellness-sport-club { --foto: url(/img/foto/wellness-sport-club.jpg); }
-.foto-l-orange-bleue { --foto: url(/img/foto/l-orange-bleue.jpg); }
-.foto-ritm { --foto: url(/img/foto/ritm.jpg); }
-.foto-gigafit { --foto: url(/img/foto/gigafit.jpg); }
-.foto-liberty-gym { --foto: url(/img/foto/liberty-gym.jpg); }
-.foto-big-gym { --foto: url(/img/foto/big-gym.jpg); }
-.foto-vondelgym { --foto: url(/img/foto/vondelgym.jpg); }
-.foto-saints-stars { --foto: url(/img/foto/saints-stars.jpg); }
-.foto-youpila { --foto: url(/img/foto/youpila.jpg); --foto-pos: center 60%; background-position: center 60%; }
-.foto-rostudios { --foto: url(/img/foto/rostudios.jpg); }
-.foto-rostudios-reformer { --foto: url(/img/foto/rostudios-reformer.jpg); }
-.foto-yttp { --foto: url(/img/foto/yttp.jpg); background-position: center 35%; }
-.foto-yttp-2 { --foto: url(/img/foto/yttp-2.jpg); --foto-pos: center 25%; }
-.foto-yttp-4 { --foto: url(/img/foto/yttp-4.jpg); background-position: center 30%; }
-.foto-yttp-strength { --foto: url(/img/foto/yttp-strength.jpg); --foto-pos: center 8%; }
-.foto-classy-pilates { --foto: url(/img/foto/classy-pilates.jpg); --foto-pos: center 40%; background-position: center 40%; }
-.foto-classy-pilates-2 { --foto: url(/img/foto/classy-pilates-2.jpg); --foto-pos: center 50%; background-position: center 50%; }
-.foto-classy-pilates-3 { --foto: url(/img/foto/classy-pilates-3.jpg); --foto-pos: center 60%; background-position: center 60%; }
-.foto-golden-butterfly-gym { --foto: url(/img/foto/golden-butterfly-gym.jpg); --foto-pos: center 38%; background-position: center 38%; }
+.foto-classpass { --foto: url(/img/foto/classpass.webp); }
+.foto-gymketen { --foto: url(/img/foto/gymketen.webp); }
+.foto-kieser { --foto: url(/img/foto/kieser.webp); }
+.foto-ag-medical-fitness { --foto: url(/img/foto/ag-medical-fitness.webp); }
+.foto-puregym { --foto: url(/img/foto/puregym.webp); }
+.foto-basic-fit { --foto: url(/img/foto/basic-fit.webp); }
+.foto-sats { --foto: url(/img/foto/sats.webp); }
+.foto-holmes-place { --foto: url(/img/foto/holmes-place.webp); }
+.foto-mcfit { --foto: url(/img/foto/mcfit.webp); }
+.foto-fitness-park { --foto: url(/img/foto/fitness-park.webp); }
+.foto-element-gyms { --foto: url(/img/foto/element-gyms.webp); }
+.foto-flyefit { --foto: url(/img/foto/flyefit.webp); }
+.foto-bd-gyms { --foto: url(/img/foto/bd-gyms.webp); }
+.foto-gym-plus { --foto: url(/img/foto/gym-plus.webp); }
+.foto-snap-fitness { --foto: url(/img/foto/snap-fitness.webp); background-position: center 70%; }
+.foto-west-wood-club { --foto: url(/img/foto/west-wood-club.webp); }
+.foto-elixia { --foto: url(/img/foto/elixia.webp); }
+.foto-fitness-first-de { --foto: url(/img/foto/fitness-first-de.webp); }
+.foto-keepcool { --foto: url(/img/foto/keepcool.webp); }
+.foto-wellness-sport-club { --foto: url(/img/foto/wellness-sport-club.webp); }
+.foto-l-orange-bleue { --foto: url(/img/foto/l-orange-bleue.webp); }
+.foto-ritm { --foto: url(/img/foto/ritm.webp); }
+.foto-gigafit { --foto: url(/img/foto/gigafit.webp); }
+.foto-liberty-gym { --foto: url(/img/foto/liberty-gym.webp); }
+.foto-big-gym { --foto: url(/img/foto/big-gym.webp); }
+.foto-vondelgym { --foto: url(/img/foto/vondelgym.webp); }
+.foto-saints-stars { --foto: url(/img/foto/saints-stars.webp); }
+.foto-youpila { --foto: url(/img/foto/youpila.webp); --foto-pos: center 60%; background-position: center 60%; }
+.foto-rostudios { --foto: url(/img/foto/rostudios.webp); }
+.foto-rostudios-reformer { --foto: url(/img/foto/rostudios-reformer.webp); }
+.foto-yttp { --foto: url(/img/foto/yttp.webp); background-position: center 35%; }
+.foto-yttp-2 { --foto: url(/img/foto/yttp-2.webp); --foto-pos: center 25%; }
+.foto-yttp-4 { --foto: url(/img/foto/yttp-4.webp); background-position: center 30%; }
+.foto-yttp-strength { --foto: url(/img/foto/yttp-strength.webp); --foto-pos: center 8%; }
+.foto-classy-pilates { --foto: url(/img/foto/classy-pilates.webp); --foto-pos: center 40%; background-position: center 40%; }
+.foto-classy-pilates-2 { --foto: url(/img/foto/classy-pilates-2.webp); --foto-pos: center 50%; background-position: center 50%; }
+.foto-classy-pilates-3 { --foto: url(/img/foto/classy-pilates-3.webp); --foto-pos: center 60%; background-position: center 60%; }
+.foto-golden-butterfly-gym { --foto: url(/img/foto/golden-butterfly-gym.webp); --foto-pos: center 38%; background-position: center 38%; }
 .fotobanner.smal.foto-golden-butterfly-gym { height: 480px; background-position: center 58%; }
 @media (max-width: 640px) { .fotobanner.smal.foto-golden-butterfly-gym { height: 300px; } }
-.foto-nuffield-health { --foto: url(/img/foto/nuffield-health.jpg); --foto-pos: center 40%; background-position: center 40%; }
-.foto-nuffield-health-2 { --foto: url(/img/foto/nuffield-health-2.jpg); --foto-pos: center 50%; background-position: center 50%; }
-.foto-jetts { --foto: url(/img/foto/jetts.jpg); --foto-pos: center 30%; background-position: center 30%; }
-.foto-jetts-2 { --foto: url(/img/foto/jetts-2.jpg); --foto-pos: center 12%; background-position: center 12%; }
-.foto-drops-barre { --foto: url(/img/foto/drops-barre.jpg); background-position: center 72%; }
-.foto-drops-barre-2 { --foto: url(/img/foto/drops-barre-2.jpg); --foto-pos: center 35%; }
-.foto-open-studios-berlin { --foto: url(/img/foto/open-studios-berlin.jpg); --foto-pos: center 40%; background-position: center 40%; }
-.foto-go-health-clubs { --foto: url(/img/foto/go-health-clubs.jpg); }
-.foto-dutch-gym { --foto: url(/img/foto/dutch-gym.jpg); }
-.foto-fit20 { --foto: url(/img/foto/fit20.jpg); background-position: center 30%; }
-.foto-the-crunch { --foto: url(/img/foto/the-crunch.jpg); }
-.foto-sportfondsen { --foto: url(/img/foto/sportfondsen.jpg); }
-.foto-on-air { --foto: url(/img/foto/on-air.jpg); }
-.foto-l-appart-fitness { --foto: url(/img/foto/l-appart-fitness.jpg); }
-.foto-fitx { --foto: url(/img/foto/fitx.jpg); }
-.foto-john-reed { --foto: url(/img/foto/john-reed.jpg); }
-.foto-clever-fit { --foto: url(/img/foto/clever-fit.jpg); }
-.foto-easyfitness { --foto: url(/img/foto/easyfitness.jpg); }
-.foto-mrs-sporty { --foto: url(/img/foto/mrs-sporty.jpg); }
-.foto-anytime-fitness { --foto: url(/img/foto/anytime-fitness.jpg); }
-.foto-village-gym { --foto: url(/img/foto/village-gym.jpg); }
-.foto-david-lloyd { --foto: url(/img/foto/david-lloyd.jpg); }
-.foto-virgin-active { --foto: url(/img/foto/virgin-active.jpg); }
-.foto-the-gym-group { --foto: url(/img/foto/the-gym-group.jpg); --foto-pos: center 30%; background-position: center 30%; }
+.foto-nuffield-health { --foto: url(/img/foto/nuffield-health.webp); --foto-pos: center 40%; background-position: center 40%; }
+.foto-nuffield-health-2 { --foto: url(/img/foto/nuffield-health-2.webp); --foto-pos: center 50%; background-position: center 50%; }
+.foto-jetts { --foto: url(/img/foto/jetts.webp); --foto-pos: center 30%; background-position: center 30%; }
+.foto-jetts-2 { --foto: url(/img/foto/jetts-2.webp); --foto-pos: center 12%; background-position: center 12%; }
+.foto-drops-barre { --foto: url(/img/foto/drops-barre.webp); background-position: center 72%; }
+.foto-drops-barre-2 { --foto: url(/img/foto/drops-barre-2.webp); --foto-pos: center 35%; }
+.foto-open-studios-berlin { --foto: url(/img/foto/open-studios-berlin.webp); --foto-pos: center 40%; background-position: center 40%; }
+.foto-go-health-clubs { --foto: url(/img/foto/go-health-clubs.webp); }
+.foto-dutch-gym { --foto: url(/img/foto/dutch-gym.webp); }
+.foto-fit20 { --foto: url(/img/foto/fit20.webp); background-position: center 30%; }
+.foto-the-crunch { --foto: url(/img/foto/the-crunch.webp); }
+.foto-sportfondsen { --foto: url(/img/foto/sportfondsen.webp); }
+.foto-on-air { --foto: url(/img/foto/on-air.webp); }
+.foto-l-appart-fitness { --foto: url(/img/foto/l-appart-fitness.webp); }
+.foto-fitx { --foto: url(/img/foto/fitx.webp); }
+.foto-john-reed { --foto: url(/img/foto/john-reed.webp); }
+.foto-clever-fit { --foto: url(/img/foto/clever-fit.webp); }
+.foto-easyfitness { --foto: url(/img/foto/easyfitness.webp); }
+.foto-mrs-sporty { --foto: url(/img/foto/mrs-sporty.webp); }
+.foto-anytime-fitness { --foto: url(/img/foto/anytime-fitness.webp); }
+.foto-village-gym { --foto: url(/img/foto/village-gym.webp); }
+.foto-david-lloyd { --foto: url(/img/foto/david-lloyd.webp); }
+.foto-virgin-active { --foto: url(/img/foto/virgin-active.webp); }
+.foto-the-gym-group { --foto: url(/img/foto/the-gym-group.webp); --foto-pos: center 30%; background-position: center 30%; }
 /* Tegel The Gym Group: pc/tablet HYROX op volle breedte, mobiel de rekkenzaal */
 .kaart > .fotokop.foto-the-gym-group, .kolom > .fotokop.foto-the-gym-group:first-child { background-size: auto, 100% auto; background-position: 0 0, 0 12%; }
-@media (max-width: 639.98px) { .kaart > .fotokop.foto-the-gym-group, .kolom > .fotokop.foto-the-gym-group:first-child { --foto: url(/img/foto/the-gym-group-pagina.jpg); background-size: auto, cover; background-position: 0 0, center 40%; } }
-.foto-jims { --foto: url(/img/foto/jims.jpg); }
-.foto-nordic-wellness { --foto: url(/img/foto/nordic-wellness.jpg); }
-.foto-evo { --foto: url(/img/foto/evo.jpg); }
-.foto-activ-fitness { --foto: url(/img/foto/activ-fitness.jpg); }
-.foto-trainmore { --foto: url(/img/foto/trainmore.jpg); }
-.foto-vivagym { --foto: url(/img/foto/vivagym.jpg); }
-.foto-urban-sports { --foto: url(/img/foto/urban-sports.jpg); background-position: center 30%; }
-.foto-myclubs { --foto: url(/img/foto/myclubs.jpg); background-position: center 35%; }
-.foto-gewichten { --foto: url(/img/foto/gewichten.jpg); background-position: center 25%; }
-.foto-barrys { --foto: url(/img/foto/barrys.jpg); background-position: center 30%; }
-.foto-beat81 { --foto: url(/img/foto/beat81.jpg); background-position: center 40%; }
-.foto-shapesty { --foto: url(/img/foto/shapesty.jpg); background-position: center 35%; }
-.foto-sporttas { --foto: url(/img/foto/sporttas.jpg); background-position: center 78%; max-width: 72ch; }
+@media (max-width: 639.98px) { .kaart > .fotokop.foto-the-gym-group, .kolom > .fotokop.foto-the-gym-group:first-child { --foto: url(/img/foto/the-gym-group-pagina.webp); background-size: auto, cover; background-position: 0 0, center 40%; } }
+.foto-jims { --foto: url(/img/foto/jims.webp); }
+.foto-nordic-wellness { --foto: url(/img/foto/nordic-wellness.webp); }
+.foto-evo { --foto: url(/img/foto/evo.webp); }
+.foto-activ-fitness { --foto: url(/img/foto/activ-fitness.webp); }
+.foto-trainmore { --foto: url(/img/foto/trainmore.webp); }
+.foto-vivagym { --foto: url(/img/foto/vivagym.webp); }
+.foto-urban-sports { --foto: url(/img/foto/urban-sports.webp); background-position: center 30%; }
+.foto-myclubs { --foto: url(/img/foto/myclubs.webp); background-position: center 35%; }
+.foto-gewichten { --foto: url(/img/foto/gewichten.webp); background-position: center 25%; }
+.foto-barrys { --foto: url(/img/foto/barrys.webp); background-position: center 30%; }
+.foto-beat81 { --foto: url(/img/foto/beat81.webp); background-position: center 40%; }
+.foto-shapesty { --foto: url(/img/foto/shapesty.webp); background-position: center 35%; }
+.foto-sporttas { --foto: url(/img/foto/sporttas.webp); background-position: center 78%; max-width: 72ch; }
 /* Gidsen: voorlopige foto's, later te vervangen door eigen bestanden met dezelfde naam */
-.foto-eerste-les { --foto: url(/img/foto/eerste-les.jpg); }
-.foto-eten-en-drinken { --foto: url(/img/foto/eten-en-drinken.jpg); }
-.foto-student { --foto: url(/img/foto/student.jpg); }
+.foto-eerste-les { --foto: url(/img/foto/eerste-les.webp); }
+.foto-eten-en-drinken { --foto: url(/img/foto/eten-en-drinken.webp); }
+.foto-student { --foto: url(/img/foto/student.webp); }
 .continenten { list-style: none; padding: 0; margin: 1rem 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: .25rem 1.5rem; }
 .continenten li { margin: 0; padding: .5rem 0; border-top: 1px solid var(--line); font-size: .9rem; line-height: 1.5; }
 .continenten li.breed { grid-column: 1 / -1; }
@@ -280,64 +280,64 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .stedenlijst-kort { grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); }
 .stedenlijst-kort li { padding: .35rem 0; }
 /* Basic-Fit: tegel = foto 1, aanbiederpagina's = foto 3 en 4 (officiële Basic-Fit-persfoto's) */
-.foto-basic-fit-pagina { --foto: url(/img/foto/basic-fit-pagina.jpg); }
-.foto-basic-fit-pagina-2 { --foto: url(/img/foto/basic-fit-pagina-2.jpg); }
-.fotobanner.foto-basic-fit-nl-eigen { --foto: url(/img/foto/basic-fit-nl-eigen.jpg); background-position: center 35%; }
+.foto-basic-fit-pagina { --foto: url(/img/foto/basic-fit-pagina.webp); }
+.foto-basic-fit-pagina-2 { --foto: url(/img/foto/basic-fit-pagina-2.webp); }
+.fotobanner.foto-basic-fit-nl-eigen { --foto: url(/img/foto/basic-fit-nl-eigen.webp); background-position: center 35%; }
 @media (max-width: 640px) { .fotobanner.smal.foto-basic-fit-nl-eigen { height: 260px; background-position: center 40%; } } /* mobiel: hoger dan de standaard 120 px (Peter 1-12) */
 /* FitX: tegel, bovenkant aanbiederpagina en opzegpagina = gewichtenruimte, tweede foto op /de/fitx/ = spinningstudio; persfoto's van FitX (honorarfrei, credit "FitX") */
-.foto-fitx-pagina { --foto: url(/img/foto/fitx-pagina.jpg); }
+.foto-fitx-pagina { --foto: url(/img/foto/fitx-pagina.webp); }
 /* McFIT: tegel en opzegpagina = sledebaan, aanbiederpagina: sledebaan eerst, dan krachtruimte (persfoto's RSG Group, credit "RSG Group") */
-.foto-mcfit-pagina { --foto: url(/img/foto/mcfit-pagina.jpg); }
+.foto-mcfit-pagina { --foto: url(/img/foto/mcfit-pagina.webp); }
 /* Mrs.Sporty: tegel en bovenkant pagina's = clubruimte, tweede foto op de aanbiederpagina = groepsles (persfoto's Mrs.Sporty, credit "Mrs.Sporty") */
-.foto-mrs-sporty-pagina { --foto: url(/img/foto/mrs-sporty-pagina.jpg); }
+.foto-mrs-sporty-pagina { --foto: url(/img/foto/mrs-sporty-pagina.webp); }
 /* JOHN REED: tegel en bovenkant pagina's = clubhal, tweede foto op de aanbiederpagina = gang met street art (persfoto's JOHN REED / RSG Group, credit "JOHN REED" alleen op de pagina's) */
-.foto-john-reed-pagina { --foto: url(/img/foto/john-reed-pagina.jpg); }
+.foto-john-reed-pagina { --foto: url(/img/foto/john-reed-pagina.webp); }
 /* all inclusive Fitness: tegel en bovenkant pagina's = sledebaan, tweede foto op de aanbiederpagina = lounge (foto's all inclusive Fitness, credit alleen op de pagina's) */
-.foto-all-inclusive-fitness { --foto: url(/img/foto/all-inclusive-fitness.jpg); }
-.foto-all-inclusive-fitness-pagina { --foto: url(/img/foto/all-inclusive-fitness-pagina.jpg); }
+.foto-all-inclusive-fitness { --foto: url(/img/foto/all-inclusive-fitness.webp); }
+.foto-all-inclusive-fitness-pagina { --foto: url(/img/foto/all-inclusive-fitness-pagina.webp); }
 /* ClassPass: foto's uit de mediakit van ClassPass, verspreid over de eigen ClassPass-pagina's (credit alleen op de pagina's, tegels houden classpass.jpg) */
-.foto-classpass-yoga_01 { --foto: url(/img/foto/classpass-yoga_01.jpg); }
-.foto-classpass-cycling_02 { --foto: url(/img/foto/classpass-cycling_02.jpg); }
-.foto-classpass-reformer_01 { --foto: url(/img/foto/classpass-reformer_01.jpg); }
-.foto-classpass-barre_02 { --foto: url(/img/foto/classpass-barre_02.jpg); }
-.foto-classpass-boxing_05 { --foto: url(/img/foto/classpass-boxing_05.jpg); }
-.foto-classpass-hiit_02 { --foto: url(/img/foto/classpass-hiit_02.jpg); }
-.foto-classpass-mat-pilates_01 { --foto: url(/img/foto/classpass-mat-pilates_01.jpg); }
-.foto-classpass-gym_05 { --foto: url(/img/foto/classpass-gym_05.jpg); }
-.foto-classpass-aerial-yoga_01 { --foto: url(/img/foto/classpass-aerial-yoga_01.jpg); }
-.foto-classpass-bungee_01 { --foto: url(/img/foto/classpass-bungee_01.jpg); }
-.foto-classpass-cycling_01 { --foto: url(/img/foto/classpass-cycling_01.jpg); }
-.foto-classpass-barre_03 { --foto: url(/img/foto/classpass-barre_03.jpg); }
-.foto-classpass-reformer_04 { --foto: url(/img/foto/classpass-reformer_04.jpg); }
-.foto-classpass-hiit_01 { --foto: url(/img/foto/classpass-hiit_01.jpg); }
-.foto-classpass-boxing_01 { --foto: url(/img/foto/classpass-boxing_01.jpg); }
-.foto-classpass-mat-pilates_02 { --foto: url(/img/foto/classpass-mat-pilates_02.jpg); }
-.foto-classpass-yoga_02 { --foto: url(/img/foto/classpass-yoga_02.jpg); }
-.foto-classpass-gym_01 { --foto: url(/img/foto/classpass-gym_01.jpg); }
-.foto-classpass-aerial-yoga_03 { --foto: url(/img/foto/classpass-aerial-yoga_03.jpg); }
-.foto-classpass-cycling_03 { --foto: url(/img/foto/classpass-cycling_03.jpg); }
-.foto-classpass-barre_01 { --foto: url(/img/foto/classpass-barre_01.jpg); }
-.foto-classpass-reformer_02 { --foto: url(/img/foto/classpass-reformer_02.jpg); }
-.foto-classpass-boxing_07 { --foto: url(/img/foto/classpass-boxing_07.jpg); }
-.foto-classpass-hiit_03 { --foto: url(/img/foto/classpass-hiit_03.jpg); }
-.foto-classpass-mat-pilates_04 { --foto: url(/img/foto/classpass-mat-pilates_04.jpg); }
-.foto-classpass-bungee_02 { --foto: url(/img/foto/classpass-bungee_02.jpg); }
-.foto-classpass-yoga_03 { --foto: url(/img/foto/classpass-yoga_03.jpg); }
-.foto-classpass-gym_06 { --foto: url(/img/foto/classpass-gym_06.jpg); }
-.foto-classpass-cycling_04 { --foto: url(/img/foto/classpass-cycling_04.jpg); }
-.foto-classpass-hiit_05 { --foto: url(/img/foto/classpass-hiit_05.jpg); }
-.foto-classpass-reformer_05 { --foto: url(/img/foto/classpass-reformer_05.jpg); }
-.foto-classpass-barre_04 { --foto: url(/img/foto/classpass-barre_04.jpg); }
-.foto-classpass-boxing_02 { --foto: url(/img/foto/classpass-boxing_02.jpg); }
-.foto-classpass-hiit_04 { --foto: url(/img/foto/classpass-hiit_04.jpg); }
-.foto-classpass-mat-pilates_03 { --foto: url(/img/foto/classpass-mat-pilates_03.jpg); }
-.foto-classpass-gym_02 { --foto: url(/img/foto/classpass-gym_02.jpg); }
-.foto-classpass-cycling_05 { --foto: url(/img/foto/classpass-cycling_05.jpg); }
-.foto-classpass-reformer_06 { --foto: url(/img/foto/classpass-reformer_06.jpg); }
-.foto-classpass-hiit_06 { --foto: url(/img/foto/classpass-hiit_06.jpg); }
-.foto-classpass-gym_07 { --foto: url(/img/foto/classpass-gym_07.jpg); }
-.foto-classpass-hiit_07 { --foto: url(/img/foto/classpass-hiit_07.jpg); }
-.foto-classpass-gym_08 { --foto: url(/img/foto/classpass-gym_08.jpg); }
+.foto-classpass-yoga_01 { --foto: url(/img/foto/classpass-yoga_01.webp); }
+.foto-classpass-cycling_02 { --foto: url(/img/foto/classpass-cycling_02.webp); }
+.foto-classpass-reformer_01 { --foto: url(/img/foto/classpass-reformer_01.webp); }
+.foto-classpass-barre_02 { --foto: url(/img/foto/classpass-barre_02.webp); }
+.foto-classpass-boxing_05 { --foto: url(/img/foto/classpass-boxing_05.webp); }
+.foto-classpass-hiit_02 { --foto: url(/img/foto/classpass-hiit_02.webp); }
+.foto-classpass-mat-pilates_01 { --foto: url(/img/foto/classpass-mat-pilates_01.webp); }
+.foto-classpass-gym_05 { --foto: url(/img/foto/classpass-gym_05.webp); }
+.foto-classpass-aerial-yoga_01 { --foto: url(/img/foto/classpass-aerial-yoga_01.webp); }
+.foto-classpass-bungee_01 { --foto: url(/img/foto/classpass-bungee_01.webp); }
+.foto-classpass-cycling_01 { --foto: url(/img/foto/classpass-cycling_01.webp); }
+.foto-classpass-barre_03 { --foto: url(/img/foto/classpass-barre_03.webp); }
+.foto-classpass-reformer_04 { --foto: url(/img/foto/classpass-reformer_04.webp); }
+.foto-classpass-hiit_01 { --foto: url(/img/foto/classpass-hiit_01.webp); }
+.foto-classpass-boxing_01 { --foto: url(/img/foto/classpass-boxing_01.webp); }
+.foto-classpass-mat-pilates_02 { --foto: url(/img/foto/classpass-mat-pilates_02.webp); }
+.foto-classpass-yoga_02 { --foto: url(/img/foto/classpass-yoga_02.webp); }
+.foto-classpass-gym_01 { --foto: url(/img/foto/classpass-gym_01.webp); }
+.foto-classpass-aerial-yoga_03 { --foto: url(/img/foto/classpass-aerial-yoga_03.webp); }
+.foto-classpass-cycling_03 { --foto: url(/img/foto/classpass-cycling_03.webp); }
+.foto-classpass-barre_01 { --foto: url(/img/foto/classpass-barre_01.webp); }
+.foto-classpass-reformer_02 { --foto: url(/img/foto/classpass-reformer_02.webp); }
+.foto-classpass-boxing_07 { --foto: url(/img/foto/classpass-boxing_07.webp); }
+.foto-classpass-hiit_03 { --foto: url(/img/foto/classpass-hiit_03.webp); }
+.foto-classpass-mat-pilates_04 { --foto: url(/img/foto/classpass-mat-pilates_04.webp); }
+.foto-classpass-bungee_02 { --foto: url(/img/foto/classpass-bungee_02.webp); }
+.foto-classpass-yoga_03 { --foto: url(/img/foto/classpass-yoga_03.webp); }
+.foto-classpass-gym_06 { --foto: url(/img/foto/classpass-gym_06.webp); }
+.foto-classpass-cycling_04 { --foto: url(/img/foto/classpass-cycling_04.webp); }
+.foto-classpass-hiit_05 { --foto: url(/img/foto/classpass-hiit_05.webp); }
+.foto-classpass-reformer_05 { --foto: url(/img/foto/classpass-reformer_05.webp); }
+.foto-classpass-barre_04 { --foto: url(/img/foto/classpass-barre_04.webp); }
+.foto-classpass-boxing_02 { --foto: url(/img/foto/classpass-boxing_02.webp); }
+.foto-classpass-hiit_04 { --foto: url(/img/foto/classpass-hiit_04.webp); }
+.foto-classpass-mat-pilates_03 { --foto: url(/img/foto/classpass-mat-pilates_03.webp); }
+.foto-classpass-gym_02 { --foto: url(/img/foto/classpass-gym_02.webp); }
+.foto-classpass-cycling_05 { --foto: url(/img/foto/classpass-cycling_05.webp); }
+.foto-classpass-reformer_06 { --foto: url(/img/foto/classpass-reformer_06.webp); }
+.foto-classpass-hiit_06 { --foto: url(/img/foto/classpass-hiit_06.webp); }
+.foto-classpass-gym_07 { --foto: url(/img/foto/classpass-gym_07.webp); }
+.foto-classpass-hiit_07 { --foto: url(/img/foto/classpass-hiit_07.webp); }
+.foto-classpass-gym_08 { --foto: url(/img/foto/classpass-gym_08.webp); }
 /* ClassPass-landpagina's: fotoblok met 6 sporten (foto's ClassPass) */
 .sportfotos { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; margin: 1rem 0 .5rem; max-width: 72ch; }
 .sportfotos figure { margin: 0; }
@@ -355,8 +355,23 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .knoppen-compact .kaartlink:hover { text-decoration: underline; }
 .infoblok.actie { font-size: .85rem; line-height: 1.4; }
 /* The Gym Group: tegel, bovenkant pagina's = HYROX-groepsles, op de aanbiederpagina ook rekkenzaal (Norwich) en battle ropes (persfoto's The Gym Group, credit alleen op de pagina's) */
-.foto-the-gym-group-pagina { --foto: url(/img/foto/the-gym-group-pagina.jpg); }
-.foto-the-gym-group-pagina-2 { --foto: url(/img/foto/the-gym-group-pagina-2.jpg); background-position: center 40%; }
-.foto-the-gym-group-pagina-3 { --foto: url(/img/foto/the-gym-group-pagina-3.jpg); }
-.foto-the-gym-group-pagina-4 { --foto: url(/img/foto/the-gym-group-pagina-4.jpg); background-position: center 35%; }
-.foto-the-gym-group-pagina-5 { --foto: url(/img/foto/the-gym-group-pagina-5.jpg); }
+.foto-the-gym-group-pagina { --foto: url(/img/foto/the-gym-group-pagina.webp); }
+.foto-the-gym-group-pagina-2 { --foto: url(/img/foto/the-gym-group-pagina-2.webp); background-position: center 40%; }
+.foto-the-gym-group-pagina-3 { --foto: url(/img/foto/the-gym-group-pagina-3.webp); }
+.foto-the-gym-group-pagina-4 { --foto: url(/img/foto/the-gym-group-pagina-4.webp); background-position: center 35%; }
+.foto-the-gym-group-pagina-5 { --foto: url(/img/foto/the-gym-group-pagina-5.webp); }
+
+/* Snelheid: tegels en fotobanners buiten beeld worden pas opgebouwd (en hun foto pas geladen) als de bezoeker in de buurt scrolt.
+   De gereserveerde hoogte voorkomt dat de pagina verspringt; "auto" onthoudt daarna de echte hoogte. */
+.kaart:has(> .fotokop), .kolom:has(> .fotokop:first-child), .fotobanner { content-visibility: auto; contain-intrinsic-size: auto 800px; }
+@media (max-width: 640px) { .kaart:has(> .fotokop), .kolom:has(> .fotokop:first-child) { contain-intrinsic-size: auto 620px; } }
+.fotobanner { contain-intrinsic-size: auto 240px; }
+@media (max-width: 640px) { .fotobanner { contain-intrinsic-size: auto 120px; } }
+
+/* Brede tabel op de telefoon: korte hint dat je opzij kunt schuiven (wordt alleen getoond als de tabel echt breder is dan het scherm) */
+.schuifhint { display: none; margin: 1rem 0 -1rem; font-size: .8rem; color: var(--muted); }
+@media (max-width: 640px) { .schuifhint { display: block; } }
+
+/* Toetsenbord: duidelijke rand om de link of knop waar je bent (niet bij klikken met muis of vinger) */
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+footer :focus-visible { outline-color: #fff; }
