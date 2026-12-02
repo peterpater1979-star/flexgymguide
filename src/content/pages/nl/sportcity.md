@@ -14,8 +14,6 @@ zoekwoorden: "Fit For Free, FitForFree, Sport City"
 
 SportCity is een sportschoolketen met clubs in heel Nederland. Met een lidmaatschap train je in de gym en doe je mee aan alle live groepslessen. Je kiest zelf hoe lang je vastzit: met Flex zeg je elke maand op.
 
-Op zoek naar Fit For Free? Die naam bestaat niet meer: de clubs vallen nu onder SportCity.
-
 <div class="knoppen">
 <a class="knop knop-rand" href="#steden">SportCity in jouw stad</a>
 </div>
@@ -94,6 +92,13 @@ Ga je drie keer per week of vaker naar dezelfde gym, dan is een sportschool als 
 <summary>Wat is het verschil tussen City One en City Plus?</summary>
 
 Met City One train je in één club. Met City Plus train je in 121 clubs in Nederland en mag je vijf keer per maand iemand meenemen. City Plus is iets duurder.
+
+</details>
+
+<details>
+<summary>Waar is Fit For Free gebleven?</summary>
+
+Die naam bestaat niet meer: de keten valt nu onder SportCity.
 
 </details>
 
