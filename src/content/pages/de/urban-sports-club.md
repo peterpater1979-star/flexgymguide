@@ -41,6 +41,24 @@ Classic ist laut ihrer Website die beliebteste Mitgliedschaft. Praktisch, wenn d
 
 Preise der monatlich kündbaren Mitgliedschaft in Berlin im November 2026. Wie oft du in dasselbe Studio darfst, legt jedes Studio selbst fest. In Deutschland hast du mit Classic, Premium und Max ein Limit von einem Check-in pro Tag, mit Essential 8 pro Monat. Was jede Mitgliedschaft genau enthält, steht auf ihrer Website.
 
+<h2 id="welche-passt">Welche Mitgliedschaft passt zu dir?</h2>
+
+| Du trainierst | Passt oft zu |
+| --- | --- |
+| Bis zu 2-mal pro Woche | **Essential**: 8 Check-ins pro Monat |
+| Mehrmals pro Woche, mit Abwechslung | **Classic**: 1 Check-in pro Tag, die meistgewählte Mitgliedschaft |
+| Auch bei Partnerstudios mit mehr Auswahl | **Premium** oder **Max**: mehr Studios und Plus-Check-ins |
+
+Bei Essential zählt jeder Check-in für dein Monatslimit, auch ein Live-Onlinekurs. Bei Classic, Premium und Max gilt das Limit pro Tag. Video on Demand zählt nie mit. Welche Studios in deiner Mitgliedschaft enthalten sind, siehst du in der App und im Profil des Studios.
+
+<h2 id="plus-checkins">Was sind Plus-Check-ins?</h2>
+
+Plus-Check-ins sind für besondere Angebote bei Plus-Standorten gedacht, zum Beispiel EMS, Padel oder Kryotherapie. Premium enthält 4 Plus-Check-ins im Monat, Max 8. Sie zählen für dein Check-in-Limit mit. Premium und Max enthalten laut Website außerdem Massagen (Premium 1, Max 2).
+
+<h2 id="online">Online trainieren</h2>
+
+Live-Onlinekurse buchst du wie einen Kurs vor Ort: Essential bis zu 8, die anderen Mitgliedschaften bis zu 30 im Monat. Videos on Demand sind in allen Mitgliedschaften ohne Limit enthalten und zählen nicht für dein Limit.
+
 <h2 id="so-funktioniert-es">So funktioniert es</h2>
 
 1. **Wähle eine Mitgliedschaft.** Je höher die Mitgliedschaft, desto mehr Besuche und Partnerstudios.
