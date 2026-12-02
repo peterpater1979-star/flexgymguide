@@ -28,6 +28,10 @@ Urban Sports Club ist ein Sportpass mit einem festen Preis pro Monat. Mit deiner
 
 <p class="klein">Quelle: urbansportsclub.com, Preise der monatlich kündbaren Mitgliedschaft in Berlin (Dezember 2026). Preise können je nach Stadt abweichen. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://urbansportsclub.com/de/prices/berlin?duration=monthly">Aktuelle Preise auf urbansportsclub.com</a>
+</div>
+
 <h2 id="mitgliedschaften">Die Mitgliedschaften in Berlin</h2>
 
 | Mitgliedschaft | Preis pro Monat | Besuche | Live-Onlinekurse | Videos on demand |
