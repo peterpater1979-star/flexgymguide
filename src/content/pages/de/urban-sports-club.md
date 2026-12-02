@@ -39,7 +39,7 @@ Urban Sports Club ist ein Sportpass mit einem festen Preis pro Monat. Mit deiner
 
 Classic ist laut ihrer Website die beliebteste Mitgliedschaft. Praktisch, wenn du auch zu Hause oder auf Reisen trainieren willst: Die Videos sind in jeder Mitgliedschaft enthalten.
 
-Preise der monatlich kündbaren Mitgliedschaft in Berlin im November 2026. Wie oft du in dasselbe Studio darfst, legt jedes Studio selbst fest. In Deutschland ist pro Tag nur ein Check-in möglich, also ein Studio pro Tag. Was jede Mitgliedschaft genau enthält, steht auf ihrer Website.
+Preise der monatlich kündbaren Mitgliedschaft in Berlin im November 2026. Wie oft du in dasselbe Studio darfst, legt jedes Studio selbst fest. In Deutschland hast du mit Classic, Premium und Max ein Limit von einem Check-in pro Tag, mit Essential 8 pro Monat. Was jede Mitgliedschaft genau enthält, steht auf ihrer Website.
 
 <h2 id="so-funktioniert-es">So funktioniert es</h2>
 
@@ -150,7 +150,7 @@ Ja, mit der monatlichen Mitgliedschaft: Du kündigst 3 Tage vor der Verlängerun
 <details>
 <summary>Wie oft kann ich ins selbe Studio?</summary>
 
-Das hängt vom Studio ab. In Deutschland ist pro Tag nur ein Check-in möglich, also ein Studio pro Tag. Jeder Standort kann außerdem eigene Check-in-Limits haben, die unabhängig vom Limit deiner Mitgliedschaft gelten. Manche Anbieter wenden ein gemeinsames Limit auf alle ihre Standorte an; dann verteilen sich die Besuche eines Monats auf alle Standorte des Anbieters. Mit größeren Mitgliedschaften sind bei bestimmten Standorten meist mehr Besuche möglich. Details findest du im Profil des jeweiligen Standorts. Bei allen Mitgliedschaften zählen alle Check-in-Arten (vor Ort, Plus-Standorte, Live-Online-Workouts) für dein monatliches Limit, Video on Demand nicht.
+Das hängt vom Studio ab. In Deutschland hast du mit Classic, Premium und Max ein Limit von einem Check-in pro Tag, mit Essential 8 pro Monat. Jeder Standort kann außerdem eigene Check-in-Limits haben, die unabhängig vom Limit deiner Mitgliedschaft gelten. Manche Anbieter wenden ein gemeinsames Limit auf alle ihre Standorte an; dann verteilen sich die Besuche eines Kalendermonats auf alle Standorte des Anbieters. Mit größeren Mitgliedschaften sind bei bestimmten Standorten meist mehr Besuche möglich. Details findest du im Profil des jeweiligen Standorts. Alle Check-in-Arten (vor Ort, Plus-Standorte, Live-Online-Workouts) zählen für dein Limit, bei Essential das monatliche, bei Classic, Premium und Max das tägliche. Video on Demand zählt nicht.
 
 </details>
 
