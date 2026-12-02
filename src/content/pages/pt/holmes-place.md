@@ -28,6 +28,10 @@ O Holmes Place é uma cadeia de clubes de fitness premium com clubes em vários 
 
 <p class="klein">Fonte: <a href="https://www.holmesplace.com/pt/en/about-us">holmesplace.com</a> (outubro de 2026). Confirma sempre a situação atual com o Holmes Place.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.holmesplace.com/pt/pt">Ir para o site da Holmes Place</a>
+</div>
+
 <h2 id="clubes">O que tem cada clube</h2>
 
 Segundo o Holmes Place, todos os clubes em Portugal têm:
@@ -112,5 +116,5 @@ Alguns estúdios do Holmes Place estão no ClassPass: Pilat3s em Lisboa (Paláci
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.holmesplace.com/pt/pt">Holmes Place Portugal</a>
+<a class="knop knop-rand" href="https://www.holmesplace.com/pt/pt">Ir para o site da Holmes Place</a>
 </div>

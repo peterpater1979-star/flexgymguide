@@ -28,6 +28,10 @@ Urban Sports Club es un pase deportivo con un precio fijo al mes. Con tu suscrip
 
 <p class="klein">Fuente: urbansportsclub.com, precios de la suscripción mensual en Madrid y Barcelona (noviembre de 2026). Los precios pueden variar según la ciudad. Consulta siempre los precios actuales en su web.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://urbansportsclub.com/es/prices/madrid?duration=monthly">Precios actuales en urbansportsclub.com</a>
+</div>
+
 <h2 id="planes">Los planes en Madrid y Barcelona</h2>
 
 | Plan | Precio al mes | Visitas al mes | Clases en directo online | Vídeos a la carta |
@@ -145,5 +149,5 @@ Sí. Tu suscripción funciona en los centros asociados de otras ciudades españo
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://urbansportsclub.com/es/prices/madrid?duration=monthly">Urban Sports Club</a>
+<a class="knop knop-rand" href="https://urbansportsclub.com/es/prices/madrid?duration=monthly">Precios actuales en urbansportsclub.com</a>
 </div>

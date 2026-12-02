@@ -12,6 +12,8 @@ const kaal = seoTitle ?? title;
 const fullTitle = kaal.includes('FlexGymGuide') || kaal.length + 15 > 60 ? kaal : `${kaal} | FlexGymGuide`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // Cloudflare Web Analytics: cookieloze bezoekersteller. Leeg = uit.
+// Hint boven brede tabellen op de telefoon (zie script onderaan).
+const schuif = { nl: 'Schuif opzij voor de hele tabel →', de: 'Zur Seite wischen für die ganze Tabelle →', en: 'Swipe sideways to see the whole table →', fr: 'Faites glisser pour voir tout le tableau →', es: 'Desliza para ver toda la tabla →', pt: 'Deslize para ver a tabela toda →', da: 'Swipe til siden for at se hele tabellen →', sv: 'Svep åt sidan för att se hela tabellen →', nb: 'Sveip til siden for å se hele tabellen →', fi: 'Pyyhkäise sivulle nähdäksesi koko taulukon →' }[lang];
 const cfToken = 'd03672559fa34150b63595ef88767899';
 ---
 <!doctype html>
@@ -46,10 +48,25 @@ const cfToken = 'd03672559fa34150b63595ef88767899';
     <meta name="twitter:card" content="summary_large_image" />
     {jsonld.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
   </head>
-  <body>
+  <body data-schuifhint={schuif}>
     <Header land={land} lang={lang} />
     <main><slot /></main>
     <Footer lang={lang} />
+    <script>
+      // Brede tabel die op het scherm niet past: korte hint erboven dat je opzij kunt schuiven. De CSS toont hem alleen op de telefoon.
+      const tekst = document.body.dataset.schuifhint;
+      const zet = () => document.querySelectorAll<HTMLTableElement>('.prose table').forEach((t) => {
+        const breed = t.scrollWidth > t.clientWidth + 2;
+        const hint = t.previousElementSibling?.classList.contains('schuifhint') ? t.previousElementSibling : null;
+        if (breed && !hint && tekst) t.before(Object.assign(document.createElement('p'), { className: 'schuifhint', textContent: tekst, ariaHidden: 'true' }));
+        if (!breed && hint) hint.remove();
+      });
+      zet();
+      addEventListener('resize', zet);
+      // Ook opnieuw kijken als een uitklapblok opengaat of een tegel buiten beeld wordt opgebouwd.
+      document.addEventListener('toggle', zet, true);
+      document.addEventListener('contentvisibilityautostatechange', zet, true);
+    </script>
     {cfToken && <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: cfToken })}></script>}
   </body>
 </html>

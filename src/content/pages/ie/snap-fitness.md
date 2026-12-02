@@ -28,6 +28,10 @@ Snap Fitness is an international chain of 24/7 gyms. In Ireland most gyms are in
 
 <p class="klein">Source: <a href="https://www.snapfitness.com/ie/">snapfitness.com/ie</a>, the gym pages, member FAQ and membership terms (November 2026). Snap Fitness doesn't publish its Irish prices centrally. Always check the current price and terms with your gym.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.snapfitness.com/ie/">Visit the Snap Fitness website</a>
+</div>
+
 <h2 id="gyms">The gyms</h2>
 
 | Gym | Where |
@@ -113,5 +117,5 @@ Yes, with a monthly membership. Pre-paid 6- and 12-month memberships are usually
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.snapfitness.com/ie/">Snap Fitness Ireland</a>
+<a class="knop knop-rand" href="https://www.snapfitness.com/ie/">Visit the Snap Fitness website</a>
 </div>

@@ -26,6 +26,10 @@ PureGym er en fitnesskæde med 128 centre i Danmark. Du vælger selv, om du vil 
 
 <p class="klein">Priser fra oktober 2026. Priserne er fra-priser og kan variere pr. center. Tjek altid den aktuelle pris hos PureGym.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.puregym.dk/find-center/koebenhavn">Gå til hjemmesiden for PureGym</a>
+</div>
+
 <h2 id="medlemskaber">Medlemskaber og priser</h2>
 
 | Medlemskab | Det får du | Pris pr. måned |
@@ -48,6 +52,6 @@ Oprettelse koster 99 kr. Vil du først prøve et center, kan du købe prepaid fr
 Træner du tre gange om ugen eller mere, og vil du betale så lidt som muligt? Så er PureGym ofte det billigste. Vil du skifte mellem yoga, pilates, boksning og spinning i forskellige studier? Så passer ClassPass bedre. Læs [Træningspas eller fitness?](/dk/traeningspas-eller-fitness/)
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.puregym.dk/find-center/koebenhavn">Find et PureGym-center</a>
+<a class="knop knop-rand" href="https://www.puregym.dk/find-center/koebenhavn">Gå til hjemmesiden for PureGym</a>
 <a class="knop knop-rand" href="/dk/classpass/">Alt om ClassPass</a>
 </div>

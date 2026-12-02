@@ -32,6 +32,8 @@ const ld = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemLi
   .terug { display: inline-flex; align-items: center; gap: .35rem; font-size: .85rem; font-weight: 600; color: var(--accent); text-decoration: none; border: 1px solid var(--accent); border-radius: 999px; padding: .3rem .85rem .3rem .7rem; margin-bottom: .6rem; background: var(--white); min-height: 36px; }
   .terug:hover { background: var(--accent); color: #fff; }
   .terug-b { border: 0; background: none; padding: 0; min-height: 0; }
+  /* Groter tikvlak (ca. 40 px hoog) zonder dat de knop of de pagina verschuift: padding erbij, even veel negatieve marge eraf. */
+  .terug-b { padding-block: .55rem; margin-top: -.55rem; margin-bottom: .05rem; }
   .terug-b:hover { background: none; color: var(--accent-hover); text-decoration: underline; }
   .kruimel { font-size: .75rem; color: var(--muted); opacity: .85; margin-bottom: .5rem; display: block; }
   .kruimel a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 2px; }

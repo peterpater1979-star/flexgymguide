@@ -29,6 +29,10 @@ Planète Fitness est un réseau de salles de sport à petit prix, avec 22 clubs 
 
 <p class="klein">Source : <a href="https://www.planete-fitness.fr/">planete-fitness.fr</a> (novembre 2026), prix du club de Caen – Carpiquet, sans les offres temporaires. Les prix peuvent changer d’un club à l’autre. Vérifie toujours le prix de ton club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.planete-fitness.fr/">Voir le site de Planète Fitness</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | | Avec engagement d’un an | Sans engagement | Étudiant |
@@ -131,6 +135,6 @@ Oui : sans engagement, avec 24,50 € de frais d’inscription au lieu de 49 €
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.planete-fitness.fr/">Planète Fitness</a>
+<a class="knop knop-rand" href="https://www.planete-fitness.fr/">Voir le site de Planète Fitness</a>
 <a class="knop knop-rand" href="/fr/">Le sport en France</a>
 </div>

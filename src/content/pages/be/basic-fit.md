@@ -26,6 +26,10 @@ Basic-Fit heeft meer dan 230 clubs in België, waarvan meer dan 170 dag en nacht
 
 <p class="klein">Bron: <a href="https://www.basic-fit.com/nl-be/prijzen">basic-fit.com/nl-be/prijzen</a> (oktober 2026). Controleer de actuele prijs altijd bij Basic-Fit.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.basic-fit.com/nl-be/prijzen">Naar de website van Basic-Fit</a>
+</div>
+
 <h2 id="abonnementen">De abonnementen</h2>
 
 | | Jaarabonnement | Flex | Wat je krijgt |
@@ -97,5 +101,5 @@ Met Premium of Ultimate train je in alle clubs in België, Nederland, Luxemburg,
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.basic-fit.com/nl-be/prijzen">Basic-Fit België</a>
+<a class="knop knop-rand" href="https://www.basic-fit.com/nl-be/prijzen">Naar de website van Basic-Fit</a>
 </div>

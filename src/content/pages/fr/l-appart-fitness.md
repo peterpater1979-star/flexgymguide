@@ -30,6 +30,10 @@ L’Appart Fitness est une chaîne française de salles de sport, avec 118 salle
 
 <p class="klein">Source : <a href="https://www.lappartfitness.com/tarif-abonnement-salle-de-sport">lappartfitness.com</a> et les conditions générales de vente (novembre 2026). Selon les conditions générales, les salles ont trois catégories de prix, selon l’emplacement. À Archamps, Cessy et Epagny, tu paies 10 € de plus toutes les 4 semaines. Vérifie toujours le prix de ta salle.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.lappartfitness.com/">Voir le site de L’Appart Fitness</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | Formule | Prix toutes les 4 semaines | Engagement |
@@ -133,5 +137,5 @@ Certains clubs L’Appart Fitness sont sur ClassPass, par exemple à Lyon, à Pa
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.lappartfitness.com/">L’Appart Fitness</a>
+<a class="knop knop-rand" href="https://www.lappartfitness.com/">Voir le site de L’Appart Fitness</a>
 </div>

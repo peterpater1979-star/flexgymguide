@@ -29,6 +29,10 @@ L’Orange bleue est une chaîne française de salles de sport, avec selon L’O
 
 <p class="klein">Source : <a href="https://www.lorangebleue.fr/offre/">lorangebleue.fr</a> (novembre 2026). Les salles sont gérées par des franchisés : le prix peut varier selon la salle. Vérifie toujours les prix actuels avec ta salle.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.lorangebleue.fr/">Voir le site de L’Orange bleue</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | Formule | Prix | Engagement | En plus |
@@ -144,5 +148,5 @@ Certaines salles L’Orange bleue sont sur ClassPass, par exemple à Gournay-sur
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.lorangebleue.fr/">L’Orange bleue</a>
+<a class="knop knop-rand" href="https://www.lorangebleue.fr/">Voir le site de L’Orange bleue</a>
 </div>

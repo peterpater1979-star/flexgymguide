@@ -33,6 +33,10 @@ Fitness First has 25 clubs, 17 of them in London and the others in towns such as
 
 <p class="klein">Prices and terms change regularly. Always check the latest details with Fitness First.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.fitnessfirst.co.uk/">Visit the Fitness First website</a>
+</div>
+
 <h2 id="prices">Membership and prices</h2>
 
 Your membership tier decides which clubs you can use: every club at your tier or below. A Single Club membership gives access to one club only.

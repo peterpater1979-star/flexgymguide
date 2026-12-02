@@ -25,6 +25,10 @@ Te das de baja en Dreamfit en la recepción de tu club o en el área personal de
 | **Permanencia** | No, pagas mes a mes |
 | **Pausa** | <span class="nee" aria-hidden="true">✗</span> Dreamfit no tiene excedencia |
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.dreamfit.es/">Ir a la web de Dreamfit</a>
+</div>
+
 <h2 id="pasos">Cómo darte de baja</h2>
 
 1. **Elige la vía:** ve a la recepción de tu club o entra en el área personal en la web de Dreamfit.
@@ -76,6 +80,6 @@ No. Dreamfit no tiene excedencia. Si paras un tiempo, te das de baja y al volver
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.dreamfit.es/">Dreamfit</a>
+<a class="knop knop-rand" href="https://www.dreamfit.es/">Ir a la web de Dreamfit</a>
 <a class="knop knop-rand" href="/es/gimnasio-sin-permanencia/">Gimnasio sin permanencia</a>
 </div>

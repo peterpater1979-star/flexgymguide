@@ -29,6 +29,10 @@ Snap Fitness is a chain of small 24/7 gyms with more than 100 clubs in the UK, m
 
 <p class="klein">Source: snapfitness.com/uk, member FAQs and the Southampton Woolston club page (November 2026). Always check the price and terms with your club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.snapfitness.com/uk">Visit the Snap Fitness website</a>
+</div>
+
 <h2 id="gyms">Snap Fitness in your city</h2>
 
 <ul class="stedenlijst">
@@ -117,5 +121,5 @@ Yes, some Snap Fitness clubs are on ClassPass, such as Hove near Brighton, Dover
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.snapfitness.com/uk">Snap Fitness</a>
+<a class="knop knop-rand" href="https://www.snapfitness.com/uk">Visit the Snap Fitness website</a>
 </div>

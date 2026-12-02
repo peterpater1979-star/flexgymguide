@@ -25,6 +25,10 @@ SATS är en nordisk gymkedja med över 275 anläggningar i Sverige, Norge, Danma
 
 <p class="klein">Priser och villkor ändras ofta. Kontrollera alltid aktuell information hos SATS.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.sats.se/gym">Gå till webbplatsen för SATS</a>
+</div>
+
 <h2 id="medlemskap">Medlemskap</h2>
 
 <div class="kolommen">
@@ -70,6 +74,6 @@ Priset beror på var du tränar och vad som ingår. Kolla aktuellt pris och bind
 Tränar du tre gånger i veckan eller mer, på samma gym? Då är SATS ofta billigare. Vill du variera mellan yoga, pilates, boxning och spinning hos olika studior? Då passar ClassPass bättre. Läs [Träningspass eller gym?](/se/traningspass-eller-gym/)
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.sats.se/gym">Hitta ett SATS-gym</a>
+<a class="knop knop-rand" href="https://www.sats.se/gym">Gå till webbplatsen för SATS</a>
 <a class="knop knop-rand" href="/se/classpass/">Allt om ClassPass</a>
 </div>

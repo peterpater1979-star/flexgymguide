@@ -27,6 +27,10 @@ PureGym is a budget gym chain with over 450 gyms across the UK, most of them ope
 
 <p class="klein">Source: <a href="https://www.puregym.com/">puregym.com</a> (October 2026). Prices differ per gym. Always check the current price with PureGym.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.puregym.com/">Visit the PureGym website</a>
+</div>
+
 <h2 id="plans">The plans</h2>
 
 | Plan | What you get |
@@ -44,6 +48,6 @@ Cancelling, step by step: [how to cancel PureGym](/uk/cancel-puregym/).
 Do you go to the same gym three times a week or more and want to pay as little as possible? Then PureGym is often the cheaper choice. Want to switch between yoga, pilates, boxing and spinning in different studios, or do you work out one to three times a week? Then ClassPass often suits you better. Read [Gym pass or membership?](/guides/gym-pass-or-membership/)
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.puregym.com/">PureGym</a>
+<a class="knop knop-rand" href="https://www.puregym.com/">Visit the PureGym website</a>
 <a class="knop knop-rand" href="/uk/classpass/">All about ClassPass</a>
 </div>

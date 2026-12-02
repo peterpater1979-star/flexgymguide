@@ -6,7 +6,7 @@ lang: en
 crumb: "About"
 ---
 
-<img class="foto-maker" src="/img/foto/peter-pater-training.jpg" alt="Peter Pater, maker of FlexGymGuide, training on a chest press machine at a gym" width="1400" height="1050" />
+<img class="foto-maker" src="/img/foto/peter-pater-training.webp" alt="Peter Pater, maker of FlexGymGuide, training on a chest press machine at a gym" width="1400" height="1050" />
 
 FlexGymGuide is an independent guide that helps you work out without being tied to one gym. We explain fitness passes such as ClassPass and gym chains with flexible memberships, country by country, in the language of that country.
 

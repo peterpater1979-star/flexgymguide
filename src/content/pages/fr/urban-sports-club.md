@@ -28,6 +28,10 @@ Urban Sports Club est un pass sport avec un prix fixe par mois. Avec ton abonnem
 
 <p class="klein">Source : urbansportsclub.com, prix de l’abonnement mensuel à Paris (novembre 2026). Les prix peuvent varier selon la ville. Vérifie toujours les prix actuels sur leur site.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://urbansportsclub.com/fr/prices/paris?duration=monthly">Tarifs actuels sur urbansportsclub.com</a>
+</div>
+
 <h2 id="formules">Les formules à Paris</h2>
 
 | Formule | Prix par mois | Visites par mois | Cours en direct en ligne | Vidéos à la demande |
@@ -175,5 +179,5 @@ Oui. Ton abonnement fonctionne dans les lieux partenaires d’autres villes fran
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://urbansportsclub.com/fr/prices/paris?duration=monthly">Urban Sports Club</a>
+<a class="knop knop-rand" href="https://urbansportsclub.com/fr/prices/paris?duration=monthly">Tarifs actuels sur urbansportsclub.com</a>
 </div>

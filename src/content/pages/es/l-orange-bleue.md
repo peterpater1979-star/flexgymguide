@@ -26,6 +26,10 @@ L’Orange bleue es una cadena francesa de gimnasios, con unos 400 gimnasios en 
 
 <p class="klein">Fuente: <a href="https://www.lorangebleue.es/tarifas/">lorangebleue.es</a> (noviembre de 2026). El precio puede variar según el gimnasio. Comprueba siempre la información actual con tu gimnasio.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.lorangebleue.es/">Ir a la web de L’Orange bleue</a>
+</div>
+
 <h2 id="cuotas">Las cuotas</h2>
 
 | Cuota | Precio | Permanencia | Además |
@@ -116,5 +120,5 @@ Sí. Tu primera sesión es gratis y sin compromiso.
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.lorangebleue.es/">L’Orange bleue</a>
+<a class="knop knop-rand" href="https://www.lorangebleue.es/">Ir a la web de L’Orange bleue</a>
 </div>

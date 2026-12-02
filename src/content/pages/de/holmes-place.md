@@ -26,6 +26,10 @@ Holmes Place ist eine Kette von Premium-Fitnessclubs mit Standorten in mehreren 
 
 <p class="klein">Quelle: <a href="https://www.holmesplace.com/en/en/find-a-club">holmesplace.com</a> (Oktober 2026). Prüfe die aktuelle Situation immer bei Holmes Place.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.holmesplace.com/de/de">Holmes Place Deutschland</a>
+</div>
+
 <h2 id="clubs">Wo gibt es Holmes Place?</h2>
 
 | Land | Clubs |

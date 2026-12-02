@@ -27,6 +27,10 @@ Anytime Fitness is een keten van kleine sportscholen die 24 uur per dag open zij
 
 <p class="klein">Bron: anytimefitness.nl, de pagina's van de clubs en de algemene voorwaarden (november 2026). Elke club bepaalt zelf de prijs: vraag altijd de prijs, eventuele inschrijfkosten en de looptijd bij je club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.anytimefitness.nl/">Naar de website van Anytime Fitness</a>
+</div>
+
 <h2 id="prijzen">Prijzen per club</h2>
 
 Anytime Fitness heeft geen landelijke prijslijst: elke club bepaalt zelf wat je betaalt. Een paar voorbeelden, per 4 weken:
@@ -121,5 +125,5 @@ Ja. Met je lidmaatschap kom je in alle Anytime Fitness-clubs wereldwijd, volgens
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/">Sporten in Nederland</a>
-<a class="knop knop-rand" href="https://www.anytimefitness.nl/">Anytime Fitness</a>
+<a class="knop knop-rand" href="https://www.anytimefitness.nl/">Naar de website van Anytime Fitness</a>
 </div>

@@ -28,6 +28,10 @@ fit20 ist Personal Training in einem kleinen Studio: Einmal pro Woche trainierst
 
 <p class="klein">Quelle: fit20.com, die Seiten zu Studios und Mitgliedschaften (November 2026). Prüfe die aktuellen Preise immer bei deinem Studio.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.fit20.com/de/studios">Zur Website von fit20</a>
+</div>
+
 <h2 id="preise">Mitgliedschaften</h2>
 
 Das sind die unverbindlichen Preisempfehlungen pro Person und Monat. Dein Studio kann davon abweichen.
@@ -89,5 +93,5 @@ Auf fit20.com ist ein Studio in Dortmund gelistet; Ottobrunn bei München ist an
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/dortmund/">Training in Dortmund</a>
-<a class="knop knop-rand" href="https://www.fit20.com/de/studios">fit20 Studios</a>
+<a class="knop knop-rand" href="https://www.fit20.com/de/studios">Zur Website von fit20</a>
 </div>

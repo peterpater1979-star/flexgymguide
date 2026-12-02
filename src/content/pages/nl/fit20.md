@@ -28,6 +28,10 @@ fit20 is personal training in een kleine studio: één keer per week train je 20
 
 <p class="klein">Bron: fit20.com, de pagina's over abonnementen en de algemene voorwaarden (november 2026). Controleer de actuele prijs altijd bij je studio.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.fit20.com/nl/home#fit_country">Naar de website van fit20</a>
+</div>
+
 <h2 id="prijzen">Abonnementen</h2>
 
 Dit zijn de adviesprijzen per persoon per maand. Je studio kan er iets van afwijken.
@@ -109,5 +113,5 @@ Op ClassPass vonden we fit20 Utrecht Leidsche Rijn. Meer over ClassPass in de st
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/">Sporten in Nederland</a>
-<a class="knop knop-rand" href="https://www.fit20.com/nl/home#fit_country">fit20 gratis ervaren</a>
+<a class="knop knop-rand" href="https://www.fit20.com/nl/home#fit_country">Naar de website van fit20</a>
 </div>

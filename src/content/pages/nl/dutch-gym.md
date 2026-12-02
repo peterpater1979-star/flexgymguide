@@ -28,6 +28,10 @@ Dutch Gym is een Utrechtse sportschool met drie clubs die 24 uur per dag open zi
 
 <p class="klein">Bron: dutchgym.nl, de pagina's over de clubs, memberships en tarieven, en de algemene voorwaarden (november 2026). Controleer de actuele prijs altijd bij Dutch Gym.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://dutchgym.nl/">Naar de website van Dutch Gym</a>
+</div>
+
 <h2 id="prijzen">Lidmaatschappen</h2>
 
 **Premium** geeft toegang tot alle clubs, groepslessen, de wellness en de personal fitness hours, waarin een trainer je helpt. Per 4 weken:
@@ -107,5 +111,5 @@ Op ClassPass vonden we Dutch Gym Utrecht en Dutch Gym Oost. Meer over ClassPass 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/utrecht/">Sporten in Utrecht</a>
-<a class="knop knop-rand" href="https://dutchgym.nl/">Dutch Gym</a>
+<a class="knop knop-rand" href="https://dutchgym.nl/">Naar de website van Dutch Gym</a>
 </div>

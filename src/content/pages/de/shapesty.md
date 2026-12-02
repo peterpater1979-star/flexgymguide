@@ -27,6 +27,10 @@ Shapesty ist ein Boutique-Studio für Lagree in Berlin. Lagree ist ein intensive
 
 <p class="klein">Preise von November 2026, laut Shapesty. Prüfe den aktuellen Preis immer bei Shapesty.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://shapesty.com/">Zur Website von Shapesty</a>
+</div>
+
 <h2 id="studios">Die Studios in Berlin</h2>
 
 | Studio | Adresse |
@@ -82,5 +86,5 @@ Auf ClassPass haben wir Shapesty in Berlin gefunden. Mehr dazu in unserem [Über
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/berlin/">Training in Berlin</a>
-<a class="knop knop-rand" href="https://shapesty.com/">Shapesty</a>
+<a class="knop knop-rand" href="https://shapesty.com/">Zur Website von Shapesty</a>
 </div>

@@ -28,6 +28,10 @@ Basic-Fit est une chaîne de salles à petit prix, avec plus de 300 clubs en Fra
 
 <p class="klein">Source : <a href="https://www.basic-fit.com/fr-fr/prix">basic-fit.com/fr-fr/prix</a> (octobre 2026). Vérifie toujours le prix actuel auprès de Basic-Fit.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.basic-fit.com/fr-fr/prix">Voir le site de Basic-Fit</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | | Engagement d’un an | Flex | Ce que tu as |
@@ -111,5 +115,5 @@ Avec Premium ou Ultimate, tu t’entraînes dans tous les clubs en France, Belgi
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.basic-fit.com/fr-fr/prix">Basic-Fit</a>
+<a class="knop knop-rand" href="https://www.basic-fit.com/fr-fr/prix">Voir le site de Basic-Fit</a>
 </div>

@@ -27,6 +27,10 @@ Jims is een Belgische sportschoolketen met meer dan 80 clubs in België. Je kies
 
 <p class="klein">Bron: <a href="https://www.jims.be/nl/tarieven">jims.be</a> (oktober 2026). Controleer de actuele prijs altijd bij Jims.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.jims.be/">Naar de website van Jims</a>
+</div>
+
 <h2 id="abonnementen">De abonnementen</h2>
 
 | Abonnement | Per 4 weken | Onder 25 | Wat je krijgt |
@@ -44,6 +48,6 @@ Opzeggen, stap voor stap: [Jims opzeggen](/be/jims-opzeggen/).
 Ga je drie keer per week of vaker naar dezelfde club? Dan is een abonnement bij Jims meestal voordeliger. Wil je afwisselen tussen yoga, pilates, boksen en spinning bij verschillende studio's, of sport je één tot drie keer per week? Dan past ClassPass vaak beter. Lees [Sportpas of abonnement?](/nl/sportpas-of-abonnement/)
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.jims.be/">Jims</a>
+<a class="knop knop-rand" href="https://www.jims.be/">Naar de website van Jims</a>
 <a class="knop knop-rand" href="/be/classpass/">Alles over ClassPass</a>
 </div>

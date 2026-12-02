@@ -27,6 +27,10 @@ Fitness Park es una cadena de gimnasios francesa con 170 clubes en España. Elig
 
 <p class="klein">Precios del club Madrid Príncipe Pío en <a href="https://espana-inscribete.fitnesspark.com/inscripcion/formulas/madrid-principe-pio">fitnesspark.com</a> (octubre de 2026). Pueden variar según el club: comprueba siempre el precio actual con Fitness Park.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.fitnesspark.es/">Ir a la web de Fitness Park</a>
+</div>
+
 <h2 id="cuotas">Las cuotas</h2>
 
 | Cada 4 semanas | Sin permanencia | Con permanencia (52 semanas) |
@@ -131,5 +135,5 @@ Según el club: un invitado en cada visita, clases colectivas con monitor, Burni
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.fitnesspark.es/">Fitness Park España</a>
+<a class="knop knop-rand" href="https://www.fitnesspark.es/">Ir a la web de Fitness Park</a>
 </div>

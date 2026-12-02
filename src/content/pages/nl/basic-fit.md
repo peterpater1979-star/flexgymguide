@@ -27,6 +27,10 @@ Basic-Fit is een voordelige sportschoolketen met clubs in heel Nederland en in B
 
 <p class="klein">Bron: <a href="https://www.basic-fit.com/nl-nl/prijs">basic-fit.com/nl-nl/prijs</a> (november 2026). Controleer de actuele prijs altijd bij Basic-Fit.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.basic-fit.com/nl-nl/prijs">Naar de website van Basic-Fit</a>
+</div>
+
 <h2 id="formules">De formules en prijzen</h2>
 
 | | Jaarabonnement | Flex | Wat je krijgt |
@@ -175,5 +179,5 @@ Met Premium of Ultimate train je in alle clubs in Nederland, België, Luxemburg,
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.basic-fit.com/nl-nl/prijs">Basic-Fit</a>
+<a class="knop knop-rand" href="https://www.basic-fit.com/nl-nl/prijs">Naar de website van Basic-Fit</a>
 </div>

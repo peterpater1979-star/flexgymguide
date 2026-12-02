@@ -5,7 +5,7 @@ path: "/de/urban-sports-club/"
 description: "Alles über Urban Sports Club in Deutschland: ein Sportpass mit festem Monatspreis und Check-ins bei Partnerstudios, Mitgliedschaften Essential bis Max und Preise in Berlin."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Urban Sports Club"
 kicker: "Anbieter: Sportpass"
 ---
@@ -26,7 +26,11 @@ Urban Sports Club ist ein Sportpass mit einem festen Preis pro Monat. Mit deiner
 | **Städte** | Berlin und viele weitere Städte in Deutschland |
 | **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Partnerstudios in mehreren europäischen Ländern |
 
-<p class="klein">Quelle: urbansportsclub.com, Preise der monatlich kündbaren Mitgliedschaft in Berlin (November 2026). Preise können je nach Stadt abweichen. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
+<p class="klein">Quelle: urbansportsclub.com, Preise der monatlich kündbaren Mitgliedschaft in Berlin (Dezember 2026). Preise können je nach Stadt abweichen. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="https://urbansportsclub.com/de/prices/berlin?duration=monthly">Aktuelle Preise auf urbansportsclub.com</a>
+</div>
 
 <h2 id="mitgliedschaften">Die Mitgliedschaften in Berlin</h2>
 
@@ -39,7 +43,25 @@ Urban Sports Club ist ein Sportpass mit einem festen Preis pro Monat. Mit deiner
 
 Classic ist laut ihrer Website die beliebteste Mitgliedschaft. Praktisch, wenn du auch zu Hause oder auf Reisen trainieren willst: Die Videos sind in jeder Mitgliedschaft enthalten.
 
-Preise der monatlich kündbaren Mitgliedschaft in Berlin im November 2026. Wie oft du in dasselbe Studio darfst, legt jedes Studio selbst fest. In Deutschland ist pro Tag nur ein Check-in möglich, also ein Studio pro Tag. Was jede Mitgliedschaft genau enthält, steht auf ihrer Website.
+Preise der monatlich kündbaren Mitgliedschaft in Berlin im Dezember 2026. Wie oft du in dasselbe Studio darfst, legt jedes Studio selbst fest. In Deutschland hast du mit Classic, Premium und Max ein Limit von einem Check-in pro Tag, mit Essential 8 pro Monat. Was jede Mitgliedschaft genau enthält, steht auf ihrer Website.
+
+<h2 id="welche-passt">Welche Mitgliedschaft passt zu dir?</h2>
+
+| Du trainierst | Passt oft zu |
+| --- | --- |
+| Bis zu 2-mal pro Woche | **Essential**: 8 Check-ins pro Monat |
+| Mehrmals pro Woche, mit Abwechslung | **Classic**: 1 Check-in pro Tag, die meistgewählte Mitgliedschaft |
+| Auch bei Partnerstudios mit mehr Auswahl | **Premium** oder **Max**: mehr Studios und Plus-Check-ins |
+
+Bei Essential zählt jeder Check-in für dein Monatslimit, auch ein Live-Onlinekurs. Bei Classic, Premium und Max gilt das Limit pro Tag. Video on Demand zählt nie mit. Welche Studios in deiner Mitgliedschaft enthalten sind, siehst du in der App und im Profil des Studios.
+
+<h2 id="plus-checkins">Was sind Plus-Check-ins?</h2>
+
+Plus-Check-ins sind begrenzte Check-ins für besondere Angebote, die deutlich teurer sind als normale Check-ins. Dazu gehören zum Beispiel Wellness (Sauna und Massagen), EMS, Boutique-Studios und Kryotherapie. Premium enthält 4 Plus-Check-ins im Monat, Max 8. Die Massagen, die in Premium (1) und Max (2) enthalten sind, zählen zu diesen Plus-Check-ins.
+
+<h2 id="online">Online trainieren</h2>
+
+Live-Onlinekurse buchst du wie einen Kurs vor Ort: Essential bis zu 8, die anderen Mitgliedschaften bis zu 30 im Monat. Videos on Demand sind in allen Mitgliedschaften ohne Limit enthalten und zählen nicht für dein Limit.
 
 <h2 id="so-funktioniert-es">So funktioniert es</h2>
 
@@ -71,6 +93,13 @@ Preise der monatlich kündbaren Mitgliedschaft in Berlin im November 2026. Wie o
 </div>
 
 </div>
+
+<h2 id="start">Start, Pause und Limits</h2>
+
+- **Startdatum:** Beim Anmelden wählst du ein Startdatum ab heute. Der Beitrag wird danach immer am selben Tag des Monats abgebucht.
+- **Pausieren:** Du kannst deine Mitgliedschaft jederzeit pausieren, ab dem nächsten Mitgliedschaftszyklus.
+- **Kündigen:** 3 Tage vor dem Ende des laufenden Zyklus.
+- **Limit erreicht:** Hast du das Check-in-Limit bei einem Partner erreicht, kannst du dort nicht mehr einchecken. Am Ersten jedes Monats werden die Limits zurückgesetzt.
 
 <h2 id="staedte">In welchen Städten?</h2>
 
@@ -122,9 +151,11 @@ Alle Städte und Studios findest du auf urbansportsclub.com.
 
 Urban Sports Club hat Partnerstudios in Deutschland, Belgien, Spanien, Frankreich, den Niederlanden und Portugal. Auf Reisen nutzt du deine Mitgliedschaft vor Ort, je nach Mitgliedschaft. Preise und Angebot unterscheiden sich je nach Land und Stadt.
 
-<p class="klein">Quelle: urbansportsclub.com (November 2026). Das Angebot kann sich ändern.</p>
+<p class="klein">Quelle: urbansportsclub.com (Dezember 2026). Das Angebot kann sich ändern.</p>
 
 <h2 id="kuendigen">Kündigen</h2>
+
+Auf der Website von Urban Sports Club gibt es auch Verträge mit 1 oder 2 Jahren Laufzeit, bei denen der Monatspreis niedriger ist. Dafür bindest du dich länger. Auf dieser Seite zeigen wir die monatlich kündbare Mitgliedschaft.
 
 - **Monatliche Mitgliedschaft**: 3 Tage vor dem Ende deines Mitgliedsmonats kündigen.
 - **Widerruf**: innerhalb von 14 Tagen nach der Anmeldung, ohne Angabe von Gründen.
@@ -136,7 +167,7 @@ Schritt für Schritt: [Urban Sports Club kündigen](/de/urban-sports-club-kuendi
 <details open>
 <summary>Was kostet Urban Sports Club in Deutschland?</summary>
 
-In Berlin kostet die monatlich kündbare Mitgliedschaft 45 € (Essential), 75 € (Classic), 115 € (Premium) oder 165 € (Max) im Monat (November 2026). In anderen Städten kann der Preis abweichen: Schau dir die Preise für deine Stadt auf ihrer Website an.
+In Berlin kostet die monatlich kündbare Mitgliedschaft 45 € (Essential), 75 € (Classic), 115 € (Premium) oder 165 € (Max) im Monat (Dezember 2026). In anderen Städten kann der Preis abweichen: Schau dir die Preise für deine Stadt auf ihrer Website an.
 
 </details>
 
@@ -150,7 +181,7 @@ Ja, mit der monatlichen Mitgliedschaft: Du kündigst 3 Tage vor der Verlängerun
 <details>
 <summary>Wie oft kann ich ins selbe Studio?</summary>
 
-Das hängt vom Studio ab. In Deutschland ist pro Tag nur ein Check-in möglich, also ein Studio pro Tag. Jeder Standort kann außerdem eigene Check-in-Limits haben, die unabhängig vom Limit deiner Mitgliedschaft gelten. Manche Anbieter wenden ein gemeinsames Limit auf alle ihre Standorte an; dann verteilen sich die Besuche eines Monats auf alle Standorte des Anbieters. Mit größeren Mitgliedschaften sind bei bestimmten Standorten meist mehr Besuche möglich. Details findest du im Profil des jeweiligen Standorts. Bei allen Mitgliedschaften zählen alle Check-in-Arten (vor Ort, Plus-Standorte, Live-Online-Workouts) für dein monatliches Limit, Video on Demand nicht.
+Das hängt vom Studio ab. In Deutschland hast du mit Classic, Premium und Max ein Limit von einem Check-in pro Tag, mit Essential 8 pro Monat. Jeder Standort kann außerdem eigene Check-in-Limits haben, die unabhängig vom Limit deiner Mitgliedschaft gelten. Manche Anbieter wenden ein gemeinsames Limit auf alle ihre Standorte an; dann verteilen sich die Besuche eines Kalendermonats auf alle Standorte des Anbieters. Mit größeren Mitgliedschaften sind bei bestimmten Standorten meist mehr Besuche möglich. Details findest du im Profil des jeweiligen Standorts. Alle Check-in-Arten (vor Ort, Plus-Standorte, Live-Online-Workouts) zählen für dein Limit, bei Essential das monatliche, bei Classic, Premium und Max das tägliche. Video on Demand zählt nicht.
 
 </details>
 
@@ -171,5 +202,5 @@ Ja. Deine Mitgliedschaft gilt bei Partnerstudios in anderen deutschen Städten u
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://urbansportsclub.com/de/prices/berlin?duration=monthly">Urban Sports Club</a>
+<a class="knop knop-rand" href="https://urbansportsclub.com/de/prices/berlin?duration=monthly">Aktuelle Preise auf urbansportsclub.com</a>
 </div>

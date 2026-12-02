@@ -24,6 +24,10 @@ SATS er en nordisk fitnesskæde med over 275 centre i Danmark, Sverige, Norge og
 
 <p class="klein">Priser og vilkår ændrer sig jævnligt. Tjek altid de aktuelle oplysninger hos SATS.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.sats.dk/traeningscenter">Gå til hjemmesiden for SATS</a>
+</div>
+
 <h2 id="medlemskab">Før du melder dig ind</h2>
 
 - **Tjek bindingen.** Se den aktuelle pris og binding hos SATS, før du skriver under.
@@ -41,6 +45,6 @@ SATS er en nordisk fitnesskæde med over 275 centre i Danmark, Sverige, Norge og
 Træner du tre gange om ugen eller mere i det samme center? Så er SATS ofte billigere. Vil du skifte mellem yoga, pilates, boksning og spinning i forskellige studier? Så passer ClassPass bedre. Læs [Træningspas eller fitness?](/dk/traeningspas-eller-fitness/)
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.sats.dk/traeningscenter">Find et SATS-center</a>
+<a class="knop knop-rand" href="https://www.sats.dk/traeningscenter">Gå til hjemmesiden for SATS</a>
 <a class="knop knop-rand" href="/dk/classpass/">Alt om ClassPass</a>
 </div>

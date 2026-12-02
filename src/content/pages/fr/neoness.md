@@ -29,6 +29,10 @@ Neoness est une chaîne de salles de sport à petit prix, avec plus de 30 clubs,
 
 <p class="klein">Source : <a href="https://www.neoness.fr/">neoness.fr</a>, page des abonnements et FAQ (novembre 2026). Vérifie toujours les prix actuels avec Neoness.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.neoness.fr/">Voir le site de Neoness</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | Formule | Prix | Engagement | Ce que tu as en plus |
@@ -134,5 +138,5 @@ Oui. Ton abonnement donne accès à environ 270 clubs du réseau Neoness et Keep
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.neoness.fr/">Neoness</a>
+<a class="knop knop-rand" href="https://www.neoness.fr/">Voir le site de Neoness</a>
 </div>

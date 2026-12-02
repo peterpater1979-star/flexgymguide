@@ -29,6 +29,10 @@ Go! Health Clubs is een Nederlandse sportschoolketen rond één idee: een circui
 
 <p class="klein">Bron: gohealthclubs.nl, de pagina's over de clubs, inschrijven en proeftraining, en de algemene leveringsvoorwaarden (november 2026). Controleer de actuele prijs altijd bij Go! Health Clubs.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://gohealthclubs.nl/">Naar de website van Go! Health Clubs</a>
+</div>
+
 <h2 id="training">Zo train je</h2>
 
 Een training bestaat uit een vast circuit van kracht- en cardioapparaten. Je werkt het in ongeveer 30 minuten af, zodat je ook met een volle agenda twee of drie keer per week kunt gaan. Je polsband zet de apparaten op jouw gewicht en stand, en houdt bij wat je doet. Een coach helpt je op weg en past je schema aan.
@@ -127,5 +131,5 @@ Op ClassPass vonden we de club in Amsterdam, aan de Overtoom. Meer over ClassPas
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/">Sporten in Nederland</a>
-<a class="knop knop-rand" href="https://gohealthclubs.nl/">Go! Health Clubs</a>
+<a class="knop knop-rand" href="https://gohealthclubs.nl/">Naar de website van Go! Health Clubs</a>
 </div>
