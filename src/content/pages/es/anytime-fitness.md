@@ -27,6 +27,10 @@ Anytime Fitness es una cadena de gimnasios pequeños, abiertos las 24 horas, con
 
 <p class="klein">Fuente: anytimefitness.com, las preguntas frecuentes y las páginas de los clubes (noviembre de 2026). Cada club fija sus precios: pregunta siempre la cuota, la matrícula y la permanencia en tu club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.anytimefitness.com/es-es">Ir a la web de Anytime Fitness</a>
+</div>
+
 <h2 id="cuotas">Cuotas</h2>
 
 Anytime Fitness no publica precios en su web: cada club fija la cuota mensual, la matrícula y el precio de la llave. Según Anytime Fitness, la cuota media en España es de 49,90 € al mes. Algunos clubes ofrecen contratos de 6, 12 o 18 meses, otros también sin permanencia. Pregunta en tu club antes de apuntarte:
@@ -116,5 +120,5 @@ Sí. Con tu cuota entras en todos los clubes Anytime Fitness del mundo, más de 
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.anytimefitness.com/es-es">Anytime Fitness</a>
+<a class="knop knop-rand" href="https://www.anytimefitness.com/es-es">Ir a la web de Anytime Fitness</a>
 </div>

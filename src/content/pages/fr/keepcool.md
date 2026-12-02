@@ -29,6 +29,10 @@ Keepcool est une chaîne française de salles de sport, avec plus de 270 salles 
 
 <p class="klein">Source : <a href="https://www.keepcool.fr/abonnements">keepcool.fr</a> (novembre 2026). Selon la zone, le prix peut être un peu plus élevé, et il y a des frais annuels. Vérifie toujours les prix actuels avec Keepcool.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.keepcool.fr/">Voir le site de Keepcool</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | Formule | Prix | Engagement |
@@ -172,5 +176,5 @@ Certaines salles Keepcool sont sur ClassPass, par exemple à Puteaux, à Marseil
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.keepcool.fr/">Keepcool</a>
+<a class="knop knop-rand" href="https://www.keepcool.fr/">Voir le site de Keepcool</a>
 </div>

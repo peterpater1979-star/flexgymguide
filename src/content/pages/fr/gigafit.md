@@ -28,6 +28,10 @@ Gigafit est un réseau français de salles de sport en franchise, surtout en Îl
 
 <p class="klein">Source : <a href="https://www.gigafit.fr/">gigafit.fr</a> et les pages des clubs (novembre 2026). Les clubs sont gérés par des franchisés : vérifie toujours les prix de ton club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.gigafit.fr/">Voir le site de Gigafit</a>
+</div>
+
 <h2 id="formules">Exemples de prix</h2>
 
 Les formules et les prix changent d’un club à l’autre. Voici trois exemples, sans les offres temporaires :
@@ -126,5 +130,5 @@ Oui, à Paris, dans le 18e et le 19e. Tu réserves une séance en salle avec tes
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.gigafit.fr/">Gigafit</a>
+<a class="knop knop-rand" href="https://www.gigafit.fr/">Voir le site de Gigafit</a>
 </div>

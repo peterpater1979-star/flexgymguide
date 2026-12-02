@@ -27,6 +27,10 @@ BD Gyms is an Irish gym chain with four gyms in Dublin and one in Portlaoise. Th
 
 <p class="klein">Source: <a href="https://bdgyms.com/">bdgyms.com</a>, the memberships page, FAQ and terms (November 2026). Always check the current price with BD Gyms.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://bdgyms.com/">Visit the BD Gyms website</a>
+</div>
+
 <h2 id="gyms">The gyms</h2>
 
 | Gym | Area |
@@ -107,5 +111,5 @@ No. Your membership is for the gym where you join.
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://bdgyms.com/">BD Gyms</a>
+<a class="knop knop-rand" href="https://bdgyms.com/">Visit the BD Gyms website</a>
 </div>

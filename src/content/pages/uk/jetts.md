@@ -29,6 +29,10 @@ Jetts is a chain of 24/7 gyms that started in Australia and is growing fast in t
 
 <p class="klein">Source: jetts.co.uk, membership terms and the Brixton gym page (November 2026). Always check the price with your gym.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://jetts.co.uk/">Visit the Jetts website</a>
+</div>
+
 <h2 id="gyms">Jetts in your city</h2>
 
 <ul class="stedenlijst">
@@ -124,5 +128,5 @@ Yes, some Jetts gyms are on ClassPass, such as Portsmouth and Farnborough. With 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://jetts.co.uk/">Jetts</a>
+<a class="knop knop-rand" href="https://jetts.co.uk/">Visit the Jetts website</a>
 </div>

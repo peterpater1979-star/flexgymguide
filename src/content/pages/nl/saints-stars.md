@@ -26,6 +26,10 @@ Saints & Stars is een boutique fitnessstudio met vier vestigingen in Amsterdam. 
 
 <p class="klein">Bron: saints-stars.com, de lidmaatschappen, prijzen, veelgestelde vragen en algemene voorwaarden (november 2026). Controleer de actuele prijs altijd bij Saints & Stars.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.saints-stars.com/nl">Naar de website van Saints & Stars</a>
+</div>
+
 <h2 id="prijzen">Lidmaatschappen</h2>
 
 | Per 4 weken | Jaarlidmaatschap | Flex (maandelijks opzegbaar) | Wat je krijgt |
@@ -118,5 +122,5 @@ Er is geen gratis proefperiode. Nieuwe klanten kunnen wel 3 lessen voor € 30 k
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/amsterdam/">Sporten in Amsterdam</a>
-<a class="knop knop-rand" href="https://www.saints-stars.com/nl">Saints & Stars</a>
+<a class="knop knop-rand" href="https://www.saints-stars.com/nl">Naar de website van Saints & Stars</a>
 </div>

@@ -29,6 +29,10 @@ WellNess Sport Club est une chaîne de salles de sport tout inclus, avec 12 club
 
 <p class="klein">Source : <a href="https://www.wellness-sportclub.fr/tarifs/">wellness-sportclub.fr</a> (novembre 2026). Vérifie toujours les prix actuels avec WellNess Sport Club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.wellness-sportclub.fr/">Voir le site de WellNess Sport Club</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | Formule | Hors Paris | Paris | Accès |
@@ -138,5 +142,5 @@ Avec Liberté, tu viens quand le club est ouvert. Avec Express, tu ne peux pas v
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.wellness-sportclub.fr/">WellNess Sport Club</a>
+<a class="knop knop-rand" href="https://www.wellness-sportclub.fr/">Voir le site de WellNess Sport Club</a>
 </div>

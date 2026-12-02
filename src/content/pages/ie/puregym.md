@@ -26,6 +26,10 @@ PureGym is coming to Ireland. The chain has more than 700 gyms, among them in th
 
 <p class="klein">Source: PureGym Ireland website and The Irish Times (July 2026). We update this page as soon as PureGym announces the address and prices.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.puregym.com/ie/">Visit the PureGym website</a>
+</div>
+
 <h2 id="until-then">Where to train until then</h2>
 
 - **One gym, no contract:** [Flyefit](/ie/flyefit/) is an Irish chain with gyms across Dublin, plus Cork and Galway. Read more in [Gyms without a contract in Dublin](/ie/gyms-without-contract-dublin/).
@@ -59,5 +63,5 @@ Yes. PureGym has gyms in Northern Ireland, for example in Belfast. Those are par
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.puregym.com/ie/">PureGym Ireland</a>
+<a class="knop knop-rand" href="https://www.puregym.com/ie/">Visit the PureGym website</a>
 </div>

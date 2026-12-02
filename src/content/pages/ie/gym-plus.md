@@ -28,6 +28,10 @@ Gym Plus is an Irish group of seven clubs with a gym and classes. Several clubs 
 
 <p class="klein">Source: <a href="https://gymplus.ie/">gymplus.ie</a>, the home page and FAQ (November 2026). Always check the current price with Gym Plus.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://gymplus.ie/">Visit the Gym Plus website</a>
+</div>
+
 <h2 id="clubs">The clubs</h2>
 
 | Club | Where | Extras |
@@ -105,5 +109,5 @@ Yes. Classes by the Gym Plus team are included. Classes by private instructors a
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://gymplus.ie/">Gym Plus</a>
+<a class="knop knop-rand" href="https://gymplus.ie/">Visit the Gym Plus website</a>
 </div>

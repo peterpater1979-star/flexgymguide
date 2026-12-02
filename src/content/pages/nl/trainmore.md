@@ -33,6 +33,10 @@ Trainmore is een Nederlandse sportschoolketen met 56 eigen clubs. Met een lidmaa
 
 <p class="klein">Prijzen en voorwaarden veranderen regelmatig. Controleer de actuele situatie altijd bij Trainmore.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://trainmore.com/nl-NL/">Naar de website van Trainmore</a>
+</div>
+
 <h2 id="prijzen">Prijzen en clublabels</h2>
 
 Elke Trainmore-club heeft een label: Black, Red of Regular. De prijs hangt af van dat label en van je contract. Je betaalt per 4 weken.

@@ -29,6 +29,10 @@ Magic Form est une chaîne de 30 salles de sport, surtout en Île-de-France, ave
 
 <p class="klein">Source : page des abonnements de <a href="https://magic-form.fr/">magic-form.fr</a> (novembre 2026), sans les offres temporaires. Vérifie toujours les prix actuels avec ton club Magic Form.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://magic-form.fr/">Voir le site de Magic Form</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | Formule | Avec engagement 52 semaines | Sans engagement | Ce que tu as |
@@ -133,5 +137,5 @@ Certaines salles Magic Form sont sur ClassPass, par exemple à Dijon et à Troye
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://magic-form.fr/">Magic Form</a>
+<a class="knop knop-rand" href="https://magic-form.fr/">Voir le site de Magic Form</a>
 </div>

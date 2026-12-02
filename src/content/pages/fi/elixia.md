@@ -25,6 +25,10 @@ ELIXIA on SATS Groupiin kuuluva kuntosaliketju. Sillä on yli 30 kuntokeskusta S
 
 <p class="klein">Hinnat ja ehdot muuttuvat usein. Tarkista aina ajantasaiset tiedot ELIXIAsta.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.elixia.fi/kuntosali">Siirry sivustolle ELIXIA</a>
+</div>
+
 <h2 id="ennen">Ennen kuin liityt</h2>
 
 - **Tarkista sitoutuminen.** Kampanjat koskevat usein 12 kuukauden jäsenyyttä. Ilman kampanjaa ehdot voivat olla erilaiset.
@@ -44,6 +48,6 @@ ELIXIA on SATS Groupiin kuuluva kuntosaliketju. Sillä on yli 30 kuntokeskusta S
 Treenaatko kolme kertaa viikossa tai useammin samalla salilla? Silloin ELIXIA on usein edullisempi. Haluatko vaihdella joogan, pilateksen, nyrkkeilyn ja spinningin välillä eri studioilla? Silloin ClassPass sopii paremmin. Lue [Treenipassi vai salijäsenyys?](/fi/treenipassi-vai-salijasenyys/)
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.elixia.fi/kuntosali">Löydä ELIXIA-sali</a>
+<a class="knop knop-rand" href="https://www.elixia.fi/kuntosali">Siirry sivustolle ELIXIA</a>
 <a class="knop knop-rand" href="/fi/classpass/">Kaikki ClassPassista</a>
 </div>

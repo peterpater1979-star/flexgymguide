@@ -29,6 +29,10 @@ ON AIR Fitness est une chaîne de grandes salles de sport haut de gamme, avec pl
 
 <p class="klein">Source : <a href="https://onair-fitness.fr/abonnements/">onair-fitness.fr</a> et les conditions générales de vente (novembre 2026). Vérifie toujours les prix actuels avec ON AIR.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://onair-fitness.fr/">Voir le site de ON AIR</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | Formule | Prix toutes les 4 semaines | Par semaine | En plus |
@@ -153,5 +157,5 @@ On trouve ON AIR sur ClassPass à Malakoff, près de Paris, et à Bordeaux, avec
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://onair-fitness.fr/">ON AIR</a>
+<a class="knop knop-rand" href="https://onair-fitness.fr/">Voir le site de ON AIR</a>
 </div>

@@ -29,6 +29,10 @@ Dreamfit es una cadena española de gimnasios grandes, con 26 clubes, casi la mi
 
 <p class="klein">Fuente: <a href="https://www.dreamfit.es/">dreamfit.es</a>, sus preguntas frecuentes y la página de alta de dos clubes (noviembre de 2026). Comprueba siempre el precio de tu club con Dreamfit.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.dreamfit.es/">Ir a la web de Dreamfit</a>
+</div>
+
 <h2 id="cuotas">Las cuotas</h2>
 
 Con **DREAM** entrenas en tu propio club. Algunos clubes tienen además una cuota para entrar en todos los Dreamfit de España: **PASS** o **PLUS**. Tres ejemplos, sin ofertas temporales:
@@ -138,5 +142,5 @@ No. Dreamfit no tiene excedencia. Si dejas de entrenar un tiempo, te das de baja
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.dreamfit.es/">Dreamfit</a>
+<a class="knop knop-rand" href="https://www.dreamfit.es/">Ir a la web de Dreamfit</a>
 </div>

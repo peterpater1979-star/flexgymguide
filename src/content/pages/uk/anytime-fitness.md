@@ -29,6 +29,10 @@ Anytime Fitness is a chain of small gyms that are open 24 hours a day, with more
 
 <p class="klein">Source: anytimefitness.com and the club pages (November 2026). Every club sets its own prices: always check the price, key fee and term with your club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.anytimefitness.com/en-gb">Visit the Anytime Fitness website</a>
+</div>
+
 <h2 id="prices">Prices: two examples</h2>
 
 Anytime Fitness has no national price list: each club sets its own. At Anytime Fitness Aldgate in London, these were the prices in November 2026:
@@ -125,5 +129,5 @@ Yes. Your membership gives you access to all Anytime Fitness clubs worldwide, mo
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.anytimefitness.com/en-gb">Anytime Fitness</a>
+<a class="knop knop-rand" href="https://www.anytimefitness.com/en-gb">Visit the Anytime Fitness website</a>
 </div>

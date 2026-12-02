@@ -28,6 +28,10 @@ Activ Fitness ist eine Schweizer Fitnesskette der movemi AG mit über 120 Studio
 
 <p class="klein">Quelle: <a href="https://www.activfitness.ch/abofinder/">activfitness.ch/abofinder</a>, Abo-Übersicht, FAQ und AGB von Activ Fitness (November 2026). Prüfe den aktuellen Preis immer bei Activ Fitness.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.activfitness.ch/">Zur Website von Activ Fitness</a>
+</div>
+
 <h2 id="kategorien">Die Kategorien</h2>
 
 | Kategorie | Studios | Was du bekommst |
@@ -100,6 +104,6 @@ CHF 24 in Kategorie 1, CHF 29 in Kategorie 2, CHF 34 in Kategorie 3 und CHF 39 b
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.activfitness.ch/">Activ Fitness</a>
+<a class="knop knop-rand" href="https://www.activfitness.ch/">Zur Website von Activ Fitness</a>
 <a class="knop knop-rand" href="/ch/classpass/">Alles über ClassPass</a>
 </div>

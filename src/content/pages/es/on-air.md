@@ -27,6 +27,10 @@ ON AIR Fitness es una cadena francesa de gimnasios grandes y de gama alta, con m
 
 <p class="klein">Fuente: <a href="https://www.onairfitness.es/suscripciones/">onairfitness.es</a> y sus condiciones generales (noviembre de 2026). Comprueba siempre la información actual con ON AIR.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.onairfitness.es/">Ir a la web de ON AIR</a>
+</div>
+
 <h2 id="cuotas">Las cuotas</h2>
 
 | Cuota | Cada 4 semanas | A la semana | Además |
@@ -108,5 +112,5 @@ Essential cuesta 31,96 €, Original 39,96 € y Ultra 43,96 € cada 4 semanas,
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.onairfitness.es/">ON AIR</a>
+<a class="knop knop-rand" href="https://www.onairfitness.es/">Ir a la web de ON AIR</a>
 </div>

@@ -31,6 +31,10 @@ Liberty Gym est un réseau de salles de sport à petit prix, en franchise. Les s
 
 <p class="klein">Source : <a href="https://libertygym.fr/">libertygym.fr</a> et conditions générales (novembre 2026), prix des clubs de Paris 20e, Bastia et Champagnole, sans les offres temporaires. Liberty Gym est un réseau de franchises : les prix changent d’un club à l’autre. Vérifie toujours le prix de ton club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://libertygym.fr/clubs/">Voir le site de Liberty Gym</a>
+</div>
+
 <h2 id="formules">Les formules</h2>
 
 | | Paris 20e (par mois) | Bastia – Biguglia (toutes les 4 semaines) | Champagnole (toutes les 4 semaines) |
@@ -147,6 +151,6 @@ Oui, ton abonnement te donne accès à tous les clubs du réseau.
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://libertygym.fr/clubs/">Liberty Gym</a>
+<a class="knop knop-rand" href="https://libertygym.fr/clubs/">Voir le site de Liberty Gym</a>
 <a class="knop knop-rand" href="/fr/">Le sport en France</a>
 </div>

@@ -28,6 +28,10 @@ The Crunch is een fitness- en healthclub met één club, aan de Vlierweg in Amst
 
 <p class="klein">Bron: thecrunch.nl, de pagina's over lidmaatschappen en de gratis proefles, en de algemene voorwaarden (november 2026). Controleer de actuele prijs altijd bij The Crunch.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.thecrunch.nl/gratis-proefles/">Gratis proefles</a>
+</div>
+
 <h2 id="prijzen">Lidmaatschappen</h2>
 
 De prijzen gelden bij jaarlijkse betaling.

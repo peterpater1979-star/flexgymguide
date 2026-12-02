@@ -30,6 +30,10 @@ Village Gym is a chain of 35 health clubs at Village Hotels across the UK. Every
 
 <p class="klein">Source: villagegym.co.uk and the membership terms (November 2026). Always check the price, joining fee and term with your club.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.villagegym.co.uk/">Visit the Village Gym website</a>
+</div>
+
 <h2 id="memberships">Memberships</h2>
 
 | Membership | Access | Term |
@@ -142,5 +146,5 @@ Only with an upgraded membership or by paying a guest fee. A standard membership
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.villagegym.co.uk/">Village Gym</a>
+<a class="knop knop-rand" href="https://www.villagegym.co.uk/">Visit the Village Gym website</a>
 </div>

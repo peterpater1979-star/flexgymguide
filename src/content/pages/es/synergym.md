@@ -28,6 +28,10 @@ Synergym es una cadena española de gimnasios low cost, con clubes en toda Espa�
 
 <p class="klein">Precios de los clubes Alcobendas Gran Manzana (Madrid) y Hospitalet La Farga (Barcelona) en <a href="https://synergym.es/">synergym.es</a>, noviembre de 2026, sin las ofertas temporales. Los precios pueden variar según el club. Comprueba siempre el precio actual con Synergym.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://synergym.es/">Ir a la web de Synergym</a>
+</div>
+
 <h2 id="cuotas">Las cuotas</h2>
 
 | Cuota | Precio | Acceso | Lo que tienes además |
@@ -116,5 +120,5 @@ Sí, con el bono día: 8,99 € por un acceso. Para una semana está el bono sem
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://synergym.es/">Synergym</a>
+<a class="knop knop-rand" href="https://synergym.es/">Ir a la web de Synergym</a>
 </div>
