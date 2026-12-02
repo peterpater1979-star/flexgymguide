@@ -27,6 +27,10 @@ Open Studios Berlin, kurz OPEN, ist ein Boutique-Anbieter für Yoga, Pilates und
 
 <p class="klein">Quelle: openstudiosberlin.com, die Seiten zu Studios und AGB. Prüfe den aktuellen Preis immer bei Open Studios.</p>
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://openstudiosberlin.com/">Zur Website von Open Studios Berlin</a>
+</div>
+
 <h2 id="kurse">Die Kurse</h2>
 
 - **Pilates:** Training für Körpermitte, Haltung und Muskeltonus.
@@ -107,5 +111,5 @@ Ja, wir haben alle sieben Studios bei ClassPass gefunden: Mitte, Wedding, Charlo
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/berlin/">Training in Berlin</a>
-<a class="knop knop-rand" href="https://openstudiosberlin.com/">Open Studios Berlin</a>
+<a class="knop knop-rand" href="https://openstudiosberlin.com/">Zur Website von Open Studios Berlin</a>
 </div>
