@@ -5,7 +5,7 @@ path: "/de/urban-sports-club/"
 description: "Alles über Urban Sports Club in Deutschland: ein Sportpass mit festem Monatspreis und Check-ins bei Partnerstudios, Mitgliedschaften Essential bis Max und Preise in Berlin."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Urban Sports Club"
 kicker: "Anbieter: Sportpass"
 ---
@@ -26,7 +26,7 @@ Urban Sports Club ist ein Sportpass mit einem festen Preis pro Monat. Mit deiner
 | **Städte** | Berlin und viele weitere Städte in Deutschland |
 | **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Partnerstudios in mehreren europäischen Ländern |
 
-<p class="klein">Quelle: urbansportsclub.com, Preise der monatlich kündbaren Mitgliedschaft in Berlin (November 2026). Preise können je nach Stadt abweichen. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
+<p class="klein">Quelle: urbansportsclub.com, Preise der monatlich kündbaren Mitgliedschaft in Berlin (Dezember 2026). Preise können je nach Stadt abweichen. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
 
 <h2 id="mitgliedschaften">Die Mitgliedschaften in Berlin</h2>
 
@@ -39,7 +39,7 @@ Urban Sports Club ist ein Sportpass mit einem festen Preis pro Monat. Mit deiner
 
 Classic ist laut ihrer Website die beliebteste Mitgliedschaft. Praktisch, wenn du auch zu Hause oder auf Reisen trainieren willst: Die Videos sind in jeder Mitgliedschaft enthalten.
 
-Preise der monatlich kündbaren Mitgliedschaft in Berlin im November 2026. Wie oft du in dasselbe Studio darfst, legt jedes Studio selbst fest. In Deutschland hast du mit Classic, Premium und Max ein Limit von einem Check-in pro Tag, mit Essential 8 pro Monat. Was jede Mitgliedschaft genau enthält, steht auf ihrer Website.
+Preise der monatlich kündbaren Mitgliedschaft in Berlin im Dezember 2026. Wie oft du in dasselbe Studio darfst, legt jedes Studio selbst fest. In Deutschland hast du mit Classic, Premium und Max ein Limit von einem Check-in pro Tag, mit Essential 8 pro Monat. Was jede Mitgliedschaft genau enthält, steht auf ihrer Website.
 
 <h2 id="welche-passt">Welche Mitgliedschaft passt zu dir?</h2>
 
@@ -147,7 +147,7 @@ Alle Städte und Studios findest du auf urbansportsclub.com.
 
 Urban Sports Club hat Partnerstudios in Deutschland, Belgien, Spanien, Frankreich, den Niederlanden und Portugal. Auf Reisen nutzt du deine Mitgliedschaft vor Ort, je nach Mitgliedschaft. Preise und Angebot unterscheiden sich je nach Land und Stadt.
 
-<p class="klein">Quelle: urbansportsclub.com (November 2026). Das Angebot kann sich ändern.</p>
+<p class="klein">Quelle: urbansportsclub.com (Dezember 2026). Das Angebot kann sich ändern.</p>
 
 <h2 id="kuendigen">Kündigen</h2>
 
@@ -161,7 +161,7 @@ Schritt für Schritt: [Urban Sports Club kündigen](/de/urban-sports-club-kuendi
 <details open>
 <summary>Was kostet Urban Sports Club in Deutschland?</summary>
 
-In Berlin kostet die monatlich kündbare Mitgliedschaft 45 € (Essential), 75 € (Classic), 115 € (Premium) oder 165 € (Max) im Monat (November 2026). In anderen Städten kann der Preis abweichen: Schau dir die Preise für deine Stadt auf ihrer Website an.
+In Berlin kostet die monatlich kündbare Mitgliedschaft 45 € (Essential), 75 € (Classic), 115 € (Premium) oder 165 € (Max) im Monat (Dezember 2026). In anderen Städten kann der Preis abweichen: Schau dir die Preise für deine Stadt auf ihrer Website an.
 
 </details>
 
