@@ -177,6 +177,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-village-gym { --foto: url(/img/foto/village-gym.webp); }
 .foto-david-lloyd { --foto: url(/img/foto/david-lloyd.webp); }
 .foto-virgin-active { --foto: url(/img/foto/virgin-active.webp); }
+.foto-virgin-active-pagina { --foto: url(/img/foto/virgin-active-pagina.webp); background-position: center 30%; }
 .foto-the-gym-group { --foto: url(/img/foto/the-gym-group.webp); --foto-pos: center 30%; background-position: center 30%; }
 /* Tegel The Gym Group: pc/tablet HYROX op volle breedte, mobiel de rekkenzaal */
 .kaart > .fotokop.foto-the-gym-group, .kolom > .fotokop.foto-the-gym-group:first-child { background-size: auto, 100% auto; background-position: 0 0, 0 12%; }

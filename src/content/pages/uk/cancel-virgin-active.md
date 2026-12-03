@@ -10,7 +10,7 @@ crumb: "Cancel Virgin Active"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-virgin-active" role="img" aria-label="Gym"></div>
+<div class="fotobanner smal foto-virgin-active" role="img" aria-label="Reformer Pilates class"><span class="fotocredit">Photo: Gustavo Fring</span></div>
 
 Virgin Active doesn't publish its membership contract on the website. Your notice period and the rules for leaving are in your own contract. Cancel in writing to your club, so you have proof of the date.
 
