@@ -73,6 +73,8 @@ Ask your own club about:
 - Childcare at many clubs
 - Most clubs open from 6am to 10pm on weekdays and from 8am to 8pm at weekends
 
+<div class="fotobanner smal foto-virgin-active-pagina" role="img" aria-label="Pilates class with rings"><span class="fotocredit">Photo: Gustavo Fring / Pexels</span></div>
+
 <h2 id="other-clubs">Training at other clubs</h2>
 
 Every club belongs to a tier, from Tier 1 (the most exclusive, such as Mayfair and Chiswick Riverside) to Tier 7. With your membership you can visit any club in your own tier or a lower one. The clubs outside London are mostly Tier 5. Access may depend on your membership type: check it in the app.
