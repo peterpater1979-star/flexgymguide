@@ -65,24 +65,23 @@ Een vaste prijs per maand voor check-ins bij meer dan 17.200 partnerlocaties.
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-sporttas"><span>Sportschoolketen</span></div>
+<div class="fotokop foto-basic-fit"><span>Voordelig sporten</span></div>
 
-### SportCity
+### Basic-Fit
 
-Gym met live groepslessen in heel Nederland. Kies City One (één club) of City Plus (121 clubs), met Flex maandelijks opzegbaar of een contract van 3 maanden, 1 of 2 jaar.
+Voordelige sportschoolketen met ongeveer 250 clubs in Nederland, veel daarvan dag en nacht open. Met Flex zit je nergens aan vast, vanaf € 34,98 per 4 weken.
 
 
 <div class="infoblok">
-<p class="proef"><span aria-hidden="true">✓</span> Dagpas via de club</p>
 <ul>
-<li>Goed als je één vaste plek wilt</li>
-<li>Flex: maandelijks opzegbaar, met een maand opzegtermijn</li>
-<li>Prijs verschilt per club</li>
+<li>Goed als je goedkoop en vaak wilt trainen</li>
+<li>Flex: opzegtermijn 4 weken</li>
+<li>Met Premium ook in 5 andere landen</li>
 </ul>
 </div>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/nl/sportcity/">Alles over SportCity</a>
+<a class="knop knop-rand" href="/nl/basic-fit/">Alles over Basic-Fit</a>
 </div>
 
 </div>
@@ -114,29 +113,7 @@ Een lidmaatschap met gym en groepslessen in 53 clubs in heel Nederland. Met een 
 
 </div>
 
-<p class="meer-aanbieders">En ook: Basic-Fit, Saints & Stars, Vondelgym, BigGym, Anytime Fitness, Rostudios, Go!&nbsp;Health&nbsp;Clubs, Dutch&nbsp;Gym, fit20, Sportfondsen en The&nbsp;Crunch. <a href="#andere">Bekijk de andere sportscholen</a></p>
-
-<div id="steden">
-
-## Steden
-
-<ul class="stedenlijst">
-<li><a href="/nl/amsterdam/"><strong>Amsterdam</strong></a> <span class="klein">ClassPass · Urban Sports Club · Trainmore · Basic-Fit · SportCity · Saints &amp; Stars · Vondelgym · BigGym · Anytime Fitness · Rostudios · Go!&nbsp;Health&nbsp;Clubs · fit20 · Sportfondsen · The&nbsp;Crunch</span></li>
-<li><a href="/nl/rotterdam/"><strong>Rotterdam</strong></a> <span class="klein">ClassPass · Urban Sports Club · Trainmore · Basic-Fit · SportCity · BigGym · Anytime Fitness · Rostudios · Go!&nbsp;Health&nbsp;Clubs · fit20 · Sportfondsen</span></li>
-<li><a href="/nl/den-haag/"><strong>Den Haag</strong></a> <span class="klein">ClassPass · Urban Sports Club · Trainmore · Basic-Fit · SportCity · Anytime Fitness · Rostudios · fit20</span></li>
-<li><a href="/nl/utrecht/"><strong>Utrecht</strong></a> <span class="klein">ClassPass · Urban Sports Club · Trainmore · Basic-Fit · SportCity · BigGym · Rostudios · Dutch&nbsp;Gym · fit20</span></li>
-<li><a href="/nl/haarlem/"><strong>Haarlem</strong></a> <span class="klein">ClassPass · Trainmore · Basic-Fit · SportCity · fit20</span></li>
-<li><a href="/nl/leiden/"><strong>Leiden</strong></a> <span class="klein">ClassPass · Trainmore · SportCity · fit20</span></li>
-<li><a href="/nl/eindhoven/"><strong>Eindhoven</strong></a> <span class="klein">ClassPass · Trainmore · Basic-Fit · SportCity · fit20</span></li>
-<li><a href="/nl/groningen/"><strong>Groningen</strong></a> <span class="klein">ClassPass · Trainmore · Basic-Fit · SportCity · BigGym · Rostudios · fit20</span></li>
-<li><a href="/nl/alkmaar/"><strong>Alkmaar</strong></a> <span class="klein">ClassPass · Basic-Fit · BigGym · fit20</span></li>
-<li><a href="/nl/arnhem/"><strong>Arnhem</strong></a> <span class="klein">ClassPass · Basic-Fit · fit20</span></li>
-<li><a href="/nl/nijmegen/"><strong>Nijmegen</strong></a> <span class="klein">ClassPass · Basic-Fit · BigGym · fit20</span></li>
-<li><a href="/nl/den-bosch/"><strong>Den Bosch</strong></a> <span class="klein">ClassPass · Basic-Fit</span></li>
-<li><a href="/nl/breda/"><strong>Breda</strong></a> <span class="klein">ClassPass · Basic-Fit · fit20</span></li>
-</ul>
-
-</div>
+<p class="meer-aanbieders">En ook: SportCity, Saints & Stars, Vondelgym, BigGym, Anytime Fitness, Rostudios, Go!&nbsp;Health&nbsp;Clubs, Dutch&nbsp;Gym, fit20, Sportfondsen en The&nbsp;Crunch. <a href="#andere">Bekijk de andere sportscholen</a></p>
 
 <h2 id="andere">Andere sportscholen en studio's</h2>
 
@@ -146,23 +123,24 @@ Sportscholen en studio's met eigen lidmaatschappen, van de grote keten Basic-Fit
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-basic-fit"><span>Voordelig sporten</span></div>
+<div class="fotokop foto-sporttas"><span>Sportschoolketen</span></div>
 
-### Basic-Fit
+### SportCity
 
-Voordelige sportschoolketen met ongeveer 250 clubs in Nederland, veel daarvan dag en nacht open. Met Flex zit je nergens aan vast, vanaf € 34,98 per 4 weken.
+Gym met live groepslessen in heel Nederland. Kies City One (één club) of City Plus (121 clubs), met Flex maandelijks opzegbaar of een contract van 3 maanden, 1 of 2 jaar.
 
 
 <div class="infoblok">
+<p class="proef"><span aria-hidden="true">✓</span> Dagpas via de club</p>
 <ul>
-<li>Goed als je goedkoop en vaak wilt trainen</li>
-<li>Flex: opzegtermijn 4 weken</li>
-<li>Met Premium ook in 5 andere landen</li>
+<li>Goed als je één vaste plek wilt</li>
+<li>Flex: maandelijks opzegbaar, met een maand opzegtermijn</li>
+<li>Prijs verschilt per club</li>
 </ul>
 </div>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/nl/basic-fit/">Alles over Basic-Fit</a>
+<a class="knop knop-rand" href="/nl/sportcity/">Alles over SportCity</a>
 </div>
 
 </div>
@@ -401,6 +379,28 @@ Eén club in Amsterdam-Noord met fitness, groepslessen van spinning tot Hyrox, s
 </div>
 
 </div>
+
+</div>
+
+<div id="steden">
+
+## Steden
+
+<ul class="stedenlijst">
+<li><a href="/nl/amsterdam/"><strong>Amsterdam</strong></a> <span class="klein">ClassPass · Urban Sports Club · Trainmore · Basic-Fit · SportCity · Saints &amp; Stars · Vondelgym · BigGym · Anytime Fitness · Rostudios · Go!&nbsp;Health&nbsp;Clubs · fit20 · Sportfondsen · The&nbsp;Crunch</span></li>
+<li><a href="/nl/rotterdam/"><strong>Rotterdam</strong></a> <span class="klein">ClassPass · Urban Sports Club · Trainmore · Basic-Fit · SportCity · BigGym · Anytime Fitness · Rostudios · Go!&nbsp;Health&nbsp;Clubs · fit20 · Sportfondsen</span></li>
+<li><a href="/nl/den-haag/"><strong>Den Haag</strong></a> <span class="klein">ClassPass · Urban Sports Club · Trainmore · Basic-Fit · SportCity · Anytime Fitness · Rostudios · fit20</span></li>
+<li><a href="/nl/utrecht/"><strong>Utrecht</strong></a> <span class="klein">ClassPass · Urban Sports Club · Trainmore · Basic-Fit · SportCity · BigGym · Rostudios · Dutch&nbsp;Gym · fit20</span></li>
+<li><a href="/nl/haarlem/"><strong>Haarlem</strong></a> <span class="klein">ClassPass · Trainmore · Basic-Fit · SportCity · fit20</span></li>
+<li><a href="/nl/leiden/"><strong>Leiden</strong></a> <span class="klein">ClassPass · Trainmore · SportCity · fit20</span></li>
+<li><a href="/nl/eindhoven/"><strong>Eindhoven</strong></a> <span class="klein">ClassPass · Trainmore · Basic-Fit · SportCity · fit20</span></li>
+<li><a href="/nl/groningen/"><strong>Groningen</strong></a> <span class="klein">ClassPass · Trainmore · Basic-Fit · SportCity · BigGym · Rostudios · fit20</span></li>
+<li><a href="/nl/alkmaar/"><strong>Alkmaar</strong></a> <span class="klein">ClassPass · Basic-Fit · BigGym · fit20</span></li>
+<li><a href="/nl/arnhem/"><strong>Arnhem</strong></a> <span class="klein">ClassPass · Basic-Fit · fit20</span></li>
+<li><a href="/nl/nijmegen/"><strong>Nijmegen</strong></a> <span class="klein">ClassPass · Basic-Fit · BigGym · fit20</span></li>
+<li><a href="/nl/den-bosch/"><strong>Den Bosch</strong></a> <span class="klein">ClassPass · Basic-Fit</span></li>
+<li><a href="/nl/breda/"><strong>Breda</strong></a> <span class="klein">ClassPass · Basic-Fit · fit20</span></li>
+</ul>
 
 </div>
 
