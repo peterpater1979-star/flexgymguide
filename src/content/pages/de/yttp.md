@@ -70,7 +70,7 @@ Functional Fitness in der Gruppe: ein abwechslungsreiches Training für den ganz
 
 Weitere Studios und neue Eröffnungen siehst du auf der Website von YTTP. Die Studios in Berlin, Hamburg und Düsseldorf haben wir auch bei ClassPass gefunden.
 
-<div class="fotobanner smal foto-yttp-4" role="img" aria-label="Reformer Pilates Kurs"><span class="fotocredit">Foto: Gustavo Fring / Pexels</span></div>
+<div class="fotobanner smal foto-yttp-4" role="img" aria-label="Reformer Pilates Kurs"><span class="fotocredit">Foto: Gustavo Fring</span></div>
 
 <h2 id="preise">Memberships und Einzelstunden</h2>
 
