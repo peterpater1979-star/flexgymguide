@@ -140,6 +140,9 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-liberty-gym { --foto: url(/img/foto/liberty-gym.webp); }
 .foto-big-gym { --foto: url(/img/foto/big-gym.webp); }
 .foto-vondelgym { --foto: url(/img/foto/vondelgym.webp); }
+.foto-vondelgym-banner { --foto: url(/img/foto/vondelgym-banner.webp); }
+.fotobanner.smal.foto-vondelgym-banner { height: 420px; background-position: center 42%; }
+@media (max-width: 640px) { .fotobanner.smal.foto-vondelgym-banner { height: 300px; } }
 .foto-saints-stars { --foto: url(/img/foto/saints-stars.webp); }
 .foto-youpila { --foto: url(/img/foto/youpila.webp); --foto-pos: center 60%; background-position: center 60%; }
 .foto-rostudios { --foto: url(/img/foto/rostudios.webp); }

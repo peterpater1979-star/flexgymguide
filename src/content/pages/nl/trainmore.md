@@ -4,13 +4,13 @@ path: "/nl/trainmore/"
 description: "Alles over Trainmore: 56 clubs in Nederland, met de nieuwe club aan de Zeilstraat in Amsterdam, clublabels, faciliteiten, groepslessen, korting per workout, studentenlidmaatschap en opzeggen."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Trainmore"
 kicker: "Aanbieder: sportschoolketen"
-zoekwoorden: "Zeilstraat, Train More, Trainmore Zeilstraat"
+zoekwoorden: "Zeilstraat, Koninginneweg, Train More, Trainmore Zeilstraat"
 ---
 
-<div class="fotobanner smal foto-trainmore" role="img" aria-label="Sportschool"></div>
+<div class="fotobanner smal foto-trainmore" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Victor Freitas</span></div>
 
 Trainmore is een Nederlandse sportschoolketen met 56 eigen clubs. Met een lidmaatschap train je in de gym, doe je mee aan groepslessen en gebruik je de extra's van je club, zoals sauna of koffie. Bijzonder is de korting per workout: hoe vaker je traint, hoe minder je betaalt.
 
@@ -197,6 +197,18 @@ Er komen clubs bij. Trainmore Zeilstraat in Amsterdam en Trainmore Rijnhaven in 
 
 Trainmore Zeilstraat is de nieuwste Trainmore-club in Amsterdam, aan de Zeilstraat in Amsterdam-Zuid. De club is in november 2026 opengegaan. Wat een lidmaatschap kost, hangt af van het label van de club (Black, Red of Regular) en van je contract: kijk op de clubpagina van Trainmore Zeilstraat voor de actuele prijs. Woon je in de buurt, dan kun je ook trainen in de andere [Trainmore-clubs in Amsterdam](/nl/amsterdam/).
 
+<h3 id="koninginneweg">Trainmore Koninginneweg in Amsterdam</h3>
+
+Trainmore Koninginneweg zit aan de Koninginneweg 29-31 in Amsterdam en is een Black Label-club, een van de grootste van Trainmore. Volgens Trainmore zijn er onder meer een HydroMassage, een Finse sauna en een RedZone-sauna, red light, gratis proteïneshakes, sportwater en onbeperkt koffie en thee. Er zijn ook groepslessen, zoals TRIB3. Personal trainers boek je via WhatsApp of de receptie, niet via de app. De club is van maandag tot en met vrijdag open van 06:00 tot 23:00 en in het weekend van 07:00 tot 23:00 (december 2026).
+
+Koffie en sportdrank stonden klaar bij de zithoek. Bekijk de actuele faciliteiten en openingstijden op de [clubpagina van Trainmore Koninginneweg](https://trainmore.com/nl-NL/clubs/amsterdam/koninginneweg/). Op een late vrijdagmiddag was het redelijk rustig en stond de muziek niet hard, al was het net te druk voor meer foto's.
+
+<div class="sportfotos">
+<figure><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Trainingsvloer met sledebaan bij Trainmore Koninginneweg" width="1000" height="603" loading="lazy"><figcaption>Trainingsvloer</figcaption></figure>
+<figure><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Herstelzone met massagepistolen en fauteuils" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><figcaption>Herstelzone</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelrollers.webp" alt="Rollers in de herstelzone" width="1000" height="750" loading="lazy"><span class="fotocredit">Foto's: Peter</span></span><figcaption>Rollers</figcaption></figure>
+</div>
+
 <div class="aanbieder">
 
 <p class="kicker">Uitproberen</p>
@@ -252,6 +264,13 @@ Ja, groepslessen zitten bij je lidmaatschap. Voor sommige concepten, zoals PILAT
 <summary>Heeft Trainmore een sauna?</summary>
 
 Veel clubs wel: een infrarood- of Finse sauna. Niet elke club heeft dezelfde faciliteiten; kijk op de pagina van jouw club.
+
+</details>
+
+<details>
+<summary>Welke faciliteiten heeft Trainmore Koninginneweg?</summary>
+
+Een HydroMassage, een Finse sauna en een RedZone-sauna, red light, gratis proteïneshakes, sportwater en onbeperkt koffie en thee. De club aan de Koninginneweg 29-31 in Amsterdam is een Black Label-club.
 
 </details>
 
