@@ -61,7 +61,12 @@ Gigafit a aussi des clubs entre autres à Beauvais, Dreux, Guérande, Dinard et 
 - **Comment** : avec le formulaire de résiliation en ligne sur le site de Gigafit, en choisissant ton club.
 - **À savoir** : le préavis dépend de ton contrat et de ton club. Demande-le à l’accueil avant de t’inscrire.
 
-Tout le détail : [Résilier Gigafit](/fr/resilier-gigafit/).
+<h3>Comment résilier</h3>
+
+1. **Vérifie ton contrat.** Avec ou sans engagement ? Et quel préavis ton club applique-t-il ?
+2. **Remplis le formulaire** de résiliation sur le site de Gigafit et choisis ton club.
+3. **Ajoute un justificatif** si tu pars plus tôt pour une raison de santé ou professionnelle.
+4. **Garde une preuve** de ta demande et de la confirmation.
 
 <h2 id="choix">Gigafit, L’Orange bleue ou ClassPass ?</h2>
 
@@ -97,7 +102,7 @@ Sans engagement, idéal si tu aimes varier les studios. À Paris, tu peux aussi 
 
 </div>
 
-**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/classpass-marseille/) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/classpass-bordeaux/) · [Lille](/fr/classpass-lille/) · [Nantes](/fr/classpass-nantes/) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/classpass-montpellier/) · [Strasbourg](/fr/classpass-strasbourg/) · [Aix-en-Provence](/fr/classpass-aix-en-provence/)
+**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/marseille/#classpass) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/bordeaux/#classpass) · [Lille](/fr/lille/#classpass) · [Nantes](/fr/nantes/#classpass) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/montpellier/#classpass) · [Strasbourg](/fr/strasbourg/#classpass) · [Aix-en-Provence](/fr/aix-en-provence/#classpass)
 
 ## Questions fréquentes
 

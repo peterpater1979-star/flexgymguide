@@ -36,7 +36,7 @@ Con ClassPass recibes cada mes créditos para clases y sesiones de gimnasio en e
 
 - **Plan en Sevilla:** el plan estándar es de 30 créditos por 49 € al mes. Hay planes más pequeños y más grandes en la app. Mira [Los créditos de ClassPass](/es/creditos-classpass/).
 - **Pruébalo primero:** 14 días gratis con 10 entrenamientos. Lee [Probar ClassPass gratis](/es/prueba-classpass/).
-- **Los estudios:** mira [ClassPass en Sevilla](/es/classpass-sevilla/), por barrio y por deporte.
+- **Los estudios:** mira [ClassPass en Sevilla](/es/sevilla/#classpass), por barrio y por deporte.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-gimnasio-sin-permanencia-sevilla">Prueba 10 sesiones gratis en 14 días</a>
@@ -75,7 +75,7 @@ VivaGym es una cadena de gimnasios española con clases colectivas. Las cuotas s
 
 Fitness Park es un gimnasio con clases colectivas. Sin permanencia pagas 37 € (Classic) o 57 € (Ultimate) cada 4 semanas, más 50 € de matrícula. Con permanencia es más barato, desde 27 €. Son precios del club Madrid Príncipe Pío; pueden variar según el club.
 
-- **Darse de baja:** por correo electrónico a tu club, con 4 semanas de preaviso. Lee [Darse de baja en Fitness Park](/es/baja-fitness-park/).
+- **Darse de baja:** por correo electrónico a tu club, con 4 semanas de preaviso. Lee [Darse de baja en Fitness Park](/es/fitness-park/#baja).
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/fitness-park/">Todo sobre Fitness Park</a>

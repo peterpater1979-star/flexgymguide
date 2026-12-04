@@ -71,7 +71,11 @@ Todos los clubes están en el [buscador de clubes de Fitness Park](https://lescl
 - **Suspender por motivos médicos**: con un certificado médico oficial que indica que no puedes entrenar durante 3 meses o más. Durante ese tiempo no pagas y la permanencia no corre. No hay pausa por otros motivos.
 - **Cómo**: por correo electrónico a la dirección de tu club.
 - **A saber**: las cuotas pagadas no se devuelven por periodos que no usas.
-- **Todo el detalle**: [Darse de baja en Fitness Park](/es/baja-fitness-park/).
+<h3>Cómo darte de baja</h3>
+
+1. **Escribe un correo a tu club** con tu nombre completo, tu número de socio y la fecha en que quieres terminar.
+2. **Cuenta 4 semanas** desde que el club recibe tu correo: ese es tu último día.
+3. **Guarda la respuesta del club** como confirmación.
 
 <p class="klein">Fuente: condiciones generales de venta de Fitness Park España (noviembre de 2026).</p>
 
@@ -109,7 +113,7 @@ Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cua
 
 </div>
 
-**ClassPass en tu ciudad:** [Madrid](/es/classpass-madrid/) · [Barcelona](/es/classpass-barcelona/) · [Valencia](/es/classpass-valencia/) · [Sevilla](/es/classpass-sevilla/) · [Málaga](/es/classpass-malaga/)
+**ClassPass en tu ciudad:** [Madrid](/es/classpass-madrid/) · [Barcelona](/es/classpass-barcelona/) · [Valencia](/es/classpass-valencia/) · [Sevilla](/es/sevilla/#classpass) · [Málaga](/es/malaga/#classpass)
 
 ## Preguntas frecuentes
 

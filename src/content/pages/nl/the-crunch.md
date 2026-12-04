@@ -66,7 +66,13 @@ Wil je eerst kijken of de club bij je past? Vraag een gratis proefles aan via he
 - **Pauzeren:** alleen bij een medische reden, als de directie akkoord gaat.
 - **Chip:** lever je toegangschip binnen een week na het einde in, anders betaal je € 15.
 
-Stap voor stap: [The Crunch opzeggen](/nl/the-crunch-opzeggen/).
+<h3>Zo zeg je op</h3>
+
+1. **Stuur een e-mail** aan uitschrijven@thecrunch.nl.
+2. **Zet erin:** je naam, je adres, je lidnummer als je dat hebt en de datum waarop je wilt stoppen.
+3. **Let op de termijn:** uiterlijk een maand voor het einde van je looptijd.
+4. **Bewaar de bevestiging.** Een kopie van je opzegging of een ontvangstbevestiging van de club is je bewijs.
+5. **Lever je toegangschip in** als je lidmaatschap is afgelopen.
 
 <h2 id="classpass">The Crunch of ClassPass?</h2>
 

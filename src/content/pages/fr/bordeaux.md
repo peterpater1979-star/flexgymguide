@@ -183,6 +183,9 @@ Près de Bordeaux, L’Appart Fitness a une salle à Talence. L’abonnement co�
 
 Chartrons, Saint-Pierre, Saint-Genès, Pey-Berland et la Bastide. Surtout du yoga et du Pilates, et aussi à Talence, Pessac, Mérignac et au Bouscat. Les studios par quartier et par sport sont sur ClassPass à Bordeaux.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 Quelques studios par sport, entre autres :
 
 - Pilates et Lagree : Lagree Lab, Sculpt Pilates Reformer et Black Milk
@@ -191,9 +194,18 @@ Quelques studios par sport, entre autres :
 - HIIT : Method Training, Oxxy Club et Swedish Fit
 - Bootcamp : Blast Studio, Le Spot Fitness Club et Calvin and Lane
 
-[Voir les studios à Bordeaux par quartier et par sport](/fr/classpass-bordeaux/)
+<h3>Par quartier</h3>
+
+- **Centre, Pey-Berland et Saint-Pierre:** The Sport Society place Pey-Berland, yoga et Pilates chez Yoga Pop passage des Argentiers et chez Yoon Studio rue Maucoudinat, Pilates chez Black Milk rue de Cheverus et chez Define Studio rue du Temple, cours chez Satnam Club rue Vital-Carles, Oxxy Club rue Huguerie et Le Spot Fitness Club rue Neuve.
+- **Quinconces, Jardin public et cours d’Albret:** Lagree chez Lagree Lab cours de Verdun, cycling chez Dynamo Cycling et yoga avec YogaTravelers cours d’Albret, et cycling chez Balancelab.co rue Fondaudège.
+- **Chartrons et Bassins à flot:** Boxe chez NOW BOXING STUDIO quai des Chartrons et chez Battling Club Bordeaux, yoga chez Bikram Yoga Bordeaux et RIISE cours de la Martinique, cours chez Lemon Twist Social Club rue Ducau et chez L’Art et Fact Studio cours du Médoc, HIIT et running chez Method Training, CrossFit chez Crossfit 3 moons et Square Gym cours Saint-Louis, et EXPERT SPORTIF aux Bassins à flot.
+- **Saint-Genès et Victoire:** Pilates et yoga chez Soda Studio Saint-Genès, yoga chez Nalynn Yoga rue de Saint-Genès et bootcamp chez Calvin and Lane cours Pasteur.
+- **La Bastide (rive droite):** Yoga et Pilates au Bivouac Darwin quai des Queyries, Soda Studio Belvédère, Maison Aim et Swedish Fit cours Le Rouzic.
+- **Caudéran:** Pilates et yoga chez Maison Fitzen avenue de la République, HIIT, Pilates et cycling chez La Bulle d O avenue d’Eysines et cours chez Fedor Club.
 
 À Bordeaux, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bordeaux">Profitez de 10 séances gratuites en 14 jours</a>

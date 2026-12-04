@@ -115,9 +115,14 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Une petite offre : VSPORT (rue de Noyon, Haut de Montimaran), un club de remise en forme avec des cours collectifs encadrés par un coach, et un accès libre à la salle de musculation et de cardio.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios à Béziers.](/go/classpass-fr/?epi=fgg-fr-beziers)
 
 À Béziers, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-beziers">Profitez de 10 séances gratuites en 14 jours</a>

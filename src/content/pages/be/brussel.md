@@ -127,6 +127,9 @@ Prijzen en voorwaarden veranderen regelmatig. Kijk altijd bij de aanbieder voor 
 
 Met ClassPass krijg je elke maand credits voor lessen en gymbezoeken bij studio's in de stad. Handig als je van afwisseling houdt en niet aan één plek vast wilt zitten.
 
+<details class="lees-meer">
+<summary>Lees meer</summary>
+
 ### Waar
 
 Elsene, Etterbeek, Sint-Joost-ten-Node, Sint-Gillis en Vorst. Vooral yoga en pilates.
@@ -151,6 +154,8 @@ Elsene, Etterbeek, Sint-Joost-ten-Node, Sint-Gillis en Vorst. Vooral yoga en pil
 - Bij reformer pilates zijn antislipsokken bijna altijd verplicht
 - Ongebruikte credits kun je één maand doorschuiven, daarna vervallen ze
 - Altijd opzegbaar, vóór je volgende betaaldatum
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/be/classpass/">Alles over ClassPass</a>

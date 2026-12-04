@@ -147,6 +147,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Une petite offre, surtout du Pilates Reformer et des salles de sport :
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 - **Pilates Reformer** : Pilates In the City rue Bergson, et Samnaïa Studio, un studio calme avenue de la Libération à Saint-Chamond
 - **Accès à la salle** : L’Appart Fitness place de l’Hôtel-de-Ville et cours Fauriel (musculation, cardio et cours collectifs)
 
@@ -163,6 +166,8 @@ Une petite offre, surtout du Pilates Reformer et des salles de sport :
 
 - Les studios de Reformer ont peu de machines : réserve quelques jours à l’avance et prends des chaussettes antidérapantes
 - L’Appart Fitness a deux adresses : vérifie bien laquelle tu réserves
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-saint-etienne">Profitez de 10 séances gratuites en 14 jours</a>

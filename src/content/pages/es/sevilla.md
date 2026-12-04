@@ -182,11 +182,26 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 
 En Sevilla, el plan estándar cuesta 49 € al mes por 30 créditos, y puedes probar 14 días gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
 
+<details class="lees-meer">
+<summary>Leer más</summary>
+
 ### Dónde
 
 Triana, Los Remedios, San Bernardo, Nervión y el Casco Antiguo, y también en Tomares, Gines y Alcalá de Guadaíra. Los estudios por deporte están en ClassPass en Sevilla.
 
-[Ver los estudios de Sevilla por deporte](/es/classpass-sevilla/)
+<h3>Por deporte</h3>
+
+- **Pilates**: Flow Training en la calle Enramadilla, en Los Remedios, en Tomares, en Gines y en Alcalá de Guadaíra, Pilatísimo Studio, EnForma Pilates cerca de Gran Plaza y Art in Movement en Triana
+- **Yoga**: yuj es yoga junto a San Bernardo, The Paradise Yoga, Studio Keep Moving, Viba Estudio, Sannu Fisioterapia & Yoga en el Casco Antiguo, Rocío Luque Yoga y Suryiananda Yoga en Alcalá de Guadaíra
+- **Barre**: Klúb Barre (solo mujeres) y Viba Estudio
+- **HIIT** y **bootcamp**: F45 Training en San Bernardo, Duna Training Club, R3Entrenamiento, Ristori Centro de Entrenamiento, el crosstraining de Impulso Trainning, Ritmo Sevilla y FDZ Funcional
+- **Boxeo**: fitbox en Hook Fitbox Republica en Triana, Hook Fitbox Club y SBM fit&box
+- **Baile**: Art in Movement en Triana
+- **Gimnasio**: FDZ Funcional
+
+- También **al aire libre** y **running**
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-sevilla">Prueba 10 sesiones gratis en 14 días</a>

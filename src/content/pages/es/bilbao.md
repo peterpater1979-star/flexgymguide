@@ -150,6 +150,9 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 
 En Bilbao, el plan estándar cuesta 49 € al mes por 30 créditos, y puedes probar 14 días gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
 
+<details class="lees-meer">
+<summary>Leer más</summary>
+
 ### Dónde
 
 Una oferta más pequeña, sobre todo en Abando y el Ensanche, y también en Santutxu y Barakaldo. Sobre todo entrenamiento de fuerza y funcional, además de Pilates, barre, yoga y fitboxing. Una selección por deporte, entre otros:
@@ -164,6 +167,8 @@ Una oferta más pequeña, sobre todo en Abando y el Ensanche, y también en Sant
 - También **cycling** y el método GYROTONIC en GYROTONIC BILBAO, en la alameda de Recalde
 
 [Prueba ClassPass gratis y reserva estudios en Bilbao.](/go/classpass-es/?epi=fgg-es-bilbao)
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-bilbao">Prueba 10 sesiones gratis en 14 días</a>

@@ -301,6 +301,9 @@ Functional Training in der Gruppe (RIDE und HYBRID), Studios in Uhlenhorst, Scha
 
 In Hamburg findest du auf ClassPass besonders viel Pilates, von Lagree über Reformer bis Hot Pilates. Die meisten Studios liegen in Eppendorf, Eimsbüttel, Winterhude und Altona, also gut erreichbar mit U-Bahn oder Rad.
 
+<details class="lees-meer">
+<summary>Mehr lesen</summary>
+
 ### Wo
 
 Ein großes Angebot, verteilt über die Stadt, von Lagree, Reformer- und Hot Pilates bis Yoga, Barre, Indoor-Cycling und Bootcamp. Welche Studios es in welchem Stadtteil gibt, liest du unter ClassPass in Hamburg.
@@ -310,6 +313,8 @@ Ein großes Angebot, verteilt über die Stadt, von Lagree, Reformer- und Hot Pil
 ### Das bekommst du
 
 Das Standard-Abo kostet in Hamburg 59 € im Monat für 42 Credits. Neu bei ClassPass? Dann testest du zuerst 1 Monat gratis mit 10 Workouts. Wie die Credits funktionieren, liest du unter [ClassPass-Credits erklärt](/de/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/de/classpass/">Alles über ClassPass</a>

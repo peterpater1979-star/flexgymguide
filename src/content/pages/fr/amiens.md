@@ -115,6 +115,9 @@ Près d’Amiens, ON AIR a un club à Dury. Essential coûte 31,96 €, Original
 
 Une petite offre, mais originale :
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 - **Natation** : Swim Stars avenue d’Italie, des cours pour adultes (et enfants) en petits groupes encadrés
 - **Salle et cours collectifs** : GYM K à Glisy, juste à l’est de la ville, avec musculation, vélo, cours collectifs et cours aquatiques
 
@@ -132,6 +135,8 @@ Une petite offre, mais originale :
 
 - Pour la natation et les cours aquatiques, prends maillot, bonnet et serviette
 - Avec peu d’adresses, regarde d’abord les plannings dans l’application avant de t’abonner
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-amiens">Profitez de 10 séances gratuites en 14 jours</a>

@@ -151,6 +151,9 @@ clever fit hat in Darmstadt ein Studio in der Pallaswiesenstraße. Preise je nac
 
 In Darmstadt ist ClassPass vor allem interessant, wenn du gern Yoga, Reformer-Pilates oder Aerial machst, oder wenn du oft in Frankfurt bist. Dort nutzt du mit demselben Abo viel mehr Studios.
 
+<details class="lees-meer">
+<summary>Mehr lesen</summary>
+
 ### Wo
 
 Ein kleines Angebot. In Darmstadt selbst gibt es Yoga und Reformer-Pilates bei Balance Yoga in der Kirchstraße. In der Umgebung kommen Pole Dance und Aerial bei Slow Motion in Griesheim dazu, und Gym-Besuche bei AG Medical Fitness in Riedstadt und Eppertshausen. Viel mehr Auswahl hast du in Frankfurt, etwa 30 Minuten mit der S-Bahn.
@@ -165,6 +168,8 @@ Das Standard-Abo kostet in Darmstadt 59 € im Monat für 42 Credits. Neu bei Cl
 
 - Beim Reformer-Pilates sind rutschfeste Socken fast immer Pflicht, und es gibt nur wenige Geräte pro Kurs: buche ein paar Tage im Voraus
 - Ein Teil des Angebots liegt in Griesheim, Riedstadt und Eppertshausen: achte beim Buchen auf die Adresse
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/de/classpass/">Alles über ClassPass</a>
@@ -248,7 +253,7 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 
 Nimm ClassPass. Mit einem Abo trainierst du in Darmstadt und in den vielen Studios in Frankfurt.
 
-[ClassPass in Frankfurt](/de/classpass-frankfurt/)
+[ClassPass in Frankfurt](/de/frankfurt/#classpass)
 
 </div>
 

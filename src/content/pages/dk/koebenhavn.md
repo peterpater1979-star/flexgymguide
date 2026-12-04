@@ -95,6 +95,9 @@ Priser og vilkår ændrer sig jævnligt. Tjek altid de aktuelle oplysninger hos 
 
 Med ClassPass får du hver måned credits til hold og fitness i studier i byen. Godt, hvis du kan lide variation og ikke vil bindes til ét sted.
 
+<details class="lees-meer">
+<summary>Læs mere</summary>
+
 ### Hvor
 
 Indre By, Østerbro, Frederiksberg, Vesterbro, Nørrebro, Nordhavn, Sydhavn og Christianshavn. Mest yoga og pilates, også sauna, og også i Hellerup, Gentofte og Lyngby.
@@ -110,6 +113,8 @@ Indre By, Østerbro, Frederiksberg, Vesterbro, Nørrebro, Nordhavn, Sydhavn og C
 
 - Hvor mange credits et hold koster, afhænger af studiet og tidspunktet
 - Du kan opsige når som helst
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/dk/classpass/">Alt om ClassPass</a>

@@ -279,6 +279,9 @@ EPISOD a des studios boutique à Place de Clichy, Pigalle, Bourse, Louvre, Répu
 
 Une très grande offre dans toute la ville : du Pilates, du Lagree, de la barre et du yoga jusqu’au HIIT, à la boxe, au cycling et à la danse. Les studios par quartier et par sport sont sur ClassPass à Paris.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 Quelques studios par sport, entre autres :
 
 - Yoga : jivamukti, Mama Yoga et Modo Yoga
@@ -292,6 +295,8 @@ Quelques studios par sport, entre autres :
 En Île-de-France, ClassPass est aussi présent plus loin, par exemple à [Cergy](/fr/cergy/), [Poissy](/fr/poissy/), [Maurepas](/fr/maurepas/), [Montévrain](/fr/montevrain/) et [Bussy-Saint-Georges](/fr/bussy-saint-georges/).
 
 À Paris, l’abonnement standard coûte 75 € par mois pour 47 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-paris">Profitez de 10 séances gratuites en 14 jours</a>

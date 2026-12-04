@@ -69,7 +69,11 @@ De studio's zijn elke dag open, doordeweeks meestal van 6 of 7 uur 's ochtends t
 - **Pauzeren:** met Flex pauzeer je zo vaak je wilt. Met een jaarlidmaatschap pauzeer je twee keer per jaar, samen tot 28 dagen.
 - **Bedenktijd:** na je inschrijving heb je 14 dagen bedenktijd. Train je in die tijd al, dan betaal je naar rato.
 
-Stap voor stap: [Saints & Stars opzeggen](/nl/saints-stars-opzeggen/).
+<h3>Zo zeg je op</h3>
+
+1. **Stuur een e-mail** aan Saints & Stars dat je wilt opzeggen. Mondeling opzeggen telt niet.
+2. **Let op de opzegtermijn:** 4 weken na je lopende betaalperiode.
+3. **Bewaar de bevestiging** met de datum waarop je lidmaatschap stopt.
 
 <h2 id="vergelijken">Saints & Stars of Trainmore?</h2>
 

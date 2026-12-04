@@ -192,11 +192,16 @@ Village Gym has four health clubs around Manchester: in Ashton Moss, Bury, Chead
 
 A good choice, mostly in the city centre around Deansgate, Spinningfields, the Northern Quarter and Ancoats, and also in Salford, Stockport and Oldham. Here is a small selection. For HIIT there are Barry's, TRIB3 and F45, and for indoor cycling there is RYDE. For reformer Pilates there are Bondi Pilates, The Reformer Studio, Formula MCR, MMOVE and Kore Studios, and for treadmill and sculpt classes there is RE:SCULPT. You can also do hot classes at Deansgate Haus, yoga at Yoga Republic and bodyweight training at Manchester Calisthenics.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 [See the studios in Manchester on ClassPass.](https://classpass.com/search/manchester/fitness-classes/3vG4r9qNkJK)
 
 In Manchester the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Studios in the city centre, the Northern Quarter, Chorlton and Salford
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

@@ -93,6 +93,9 @@ Priser och villkor ändras ofta. Kontrollera alltid aktuell information hos för
 
 Med ClassPass får du varje månad krediter för pass och gym hos studior i staden. Bra om du gillar variation och inte vill binda dig till ett ställe.
 
+<details class="lees-meer">
+<summary>Läs mer</summary>
+
 ### Var
 
 Centrum, Västra Hamnen, Limhamn och Hyllie. Pilates, gym och yoga, bland annat hos Friskis&Svettis.
@@ -116,6 +119,8 @@ Centrum, Västra Hamnen, Limhamn och Hyllie. Pilates, gym och yoga, bland annat 
 - Populära kvälls- och helgpass blir snabbt fulla: boka några dagar i förväg
 - Oanvända krediter kan du spara en månad, sedan går de ut
 - Du kan säga upp när du vill, före nästa förnyelsedatum
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/se/classpass/">Allt om ClassPass</a>

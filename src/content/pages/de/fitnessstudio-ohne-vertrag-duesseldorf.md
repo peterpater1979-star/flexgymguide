@@ -30,7 +30,7 @@ Neu in Düsseldorf, nur für ein Semester hier oder einfach keine Lust auf einen
 
 Mit ClassPass bekommst du jeden Monat Credits für Kurse und Gym-Besuche in Studios in ganz Düsseldorf. Du bist an nichts gebunden: Du kündigst, wann du willst, und trainierst bis zum Ende deines Monats weiter.
 
-Die meisten Studios liegen in der Innenstadt, in Pempelfort, Unterbilk, Flingern und Oberkassel, mit viel Reformer-Pilates und Barre und Outdoor-Bootcamps im Rheinpark. Dasselbe Abo gilt auch in Neuss, Meerbusch und Wuppertal. Eine Auswahl pro Stadtteil findest du unter [ClassPass in Düsseldorf](/de/classpass-duesseldorf/).
+Die meisten Studios liegen in der Innenstadt, in Pempelfort, Unterbilk, Flingern und Oberkassel, mit viel Reformer-Pilates und Barre und Outdoor-Bootcamps im Rheinpark. Dasselbe Abo gilt auch in Neuss, Meerbusch und Wuppertal. Eine Auswahl pro Stadtteil findest du unter [ClassPass in Düsseldorf](/de/duesseldorf/#classpass).
 
 - **Abo in Düsseldorf:** Das Standardabo hat 42 Credits für 59 € im Monat. Es gibt kleinere und größere Abos, die du in der App siehst. Mehr dazu in [ClassPass-Credits erklärt](/de/classpass-credits/).
 - **Erst ausprobieren:** einen Monat kostenlos mit 10 Workouts. Lies [ClassPass kostenlos testen](/de/classpass-probezeit/).
@@ -91,7 +91,7 @@ Ja. Mit ClassPass kündigst du jederzeit, Fitness First und McFit haben Mitglied
 <details>
 <summary>Wo kann ich in Düsseldorf ohne Vertrag Reformer-Pilates machen?</summary>
 
-Mit ClassPass, unter anderem in Studios in der Innenstadt, in Pempelfort, Unterbilk und Oberkassel. Eine Auswahl findest du unter [ClassPass in Düsseldorf](/de/classpass-duesseldorf/).
+Mit ClassPass, unter anderem in Studios in der Innenstadt, in Pempelfort, Unterbilk und Oberkassel. Eine Auswahl findest du unter [ClassPass in Düsseldorf](/de/duesseldorf/#classpass).
 
 </details>
 

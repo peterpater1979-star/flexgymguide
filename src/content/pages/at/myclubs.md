@@ -79,7 +79,11 @@ Die Mitgliedschaft startet direkt nach dem Kauf. Special Workouts sind zum Beisp
 - **Kündigen**: monatlich, mit 7 Tagen Kündigungsfrist.
 - **Pausieren**: 14 Tage bis 3 Monate, kostenlos.
 
-Schritt für Schritt: [myClubs kündigen](/at/myclubs-kuendigen/).
+<h3>So kündigst du</h3>
+
+1. **Schau, wann dein Mitgliedsmonat endet.**
+2. **Kündige mindestens 7 Tage vorher**, in deinem Konto oder schriftlich beim Kundenservice von myClubs.
+3. **Bewahr die Bestätigung auf.**
 
 ## Häufige Fragen
 

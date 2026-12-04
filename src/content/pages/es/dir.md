@@ -67,7 +67,12 @@ Fuera de Barcelona, DiR tiene clubes en Sant Cugat del Vallès, Sabadell, Sant Q
 - **Pausa:** DiR tiene varias bajas temporales, por ejemplo por verano o por motivos médicos, con una cuota reducida. No todas las cuotas y promociones las permiten.
 - **Volver:** después de una baja puedes volver a darte de alta a los 3 meses.
 
-Todo el detalle: [Darse de baja en DiR](/es/baja-dir/).
+<h3>Cómo darte de baja</h3>
+
+1. **Mira tu cuota.** ¿Sin permanencia o con 12 meses? ¿Cuándo vence tu recibo?
+2. **Pide la baja** en la recepción de tu club, o por la misma vía con la que te diste de alta (por ejemplo, online).
+3. **Hazlo antes del día 15** del mes anterior al vencimiento. Ejemplo: tu cuota vence el 1 de marzo, pues avisa como muy tarde el 15 de febrero.
+4. **Guarda la confirmación.** La baja nunca se aplica con efecto retroactivo.
 
 <p class="klein">Fuente: preguntas frecuentes y condiciones generales de dir.cat (noviembre de 2026). Comprueba las condiciones de tu contrato.</p>
 
@@ -105,7 +110,7 @@ Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cua
 
 </div>
 
-**ClassPass en tu ciudad:** [Madrid](/es/classpass-madrid/) · [Barcelona](/es/classpass-barcelona/) · [Valencia](/es/classpass-valencia/) · [Sevilla](/es/classpass-sevilla/) · [Málaga](/es/classpass-malaga/)
+**ClassPass en tu ciudad:** [Madrid](/es/classpass-madrid/) · [Barcelona](/es/classpass-barcelona/) · [Valencia](/es/classpass-valencia/) · [Sevilla](/es/sevilla/#classpass) · [Málaga](/es/malaga/#classpass)
 
 ¿Buscas más opciones mes a mes en la ciudad? Mira [Gimnasio sin permanencia en Barcelona](/es/gimnasio-sin-permanencia-barcelona/).
 

@@ -134,6 +134,9 @@ Près d’Orléans, L’Orange bleue a une salle à Saint-Jean-de-Braye. Les for
 
 Une petite offre pour l’instant :
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 - **Pilates Reformer et Pilates sur tapis** : OMYPILATES rue du Faubourg-Bannier, en petits groupes dans un cadre moderne
 
 Avec une seule adresse en ville, ClassPass a surtout du sens à Orléans si tu vas aussi souvent à Paris, où l’offre est beaucoup plus large. Voir [ClassPass à Paris](/fr/classpass-paris/).
@@ -152,6 +155,8 @@ Avec une seule adresse en ville, ClassPass a surtout du sens à Orléans si tu v
 
 - Pour le Reformer, prends des chaussettes antidérapantes et réserve quelques jours à l’avance : il y a peu de machines
 - Avec une seule adresse à Orléans, regarde d’abord le planning dans l’application avant de t’abonner
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-orleans">Profitez de 10 séances gratuites en 14 jours</a>

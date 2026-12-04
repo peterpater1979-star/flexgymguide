@@ -327,6 +327,9 @@ HIIT mit Laufband und Krafttraining, 1 Studio in Berlin (Friedrichstraße 83). A
 
 In Berlin lohnt sich ClassPass vor allem, wenn du in Mitte, Prenzlauer Berg, Kreuzberg oder Friedrichshain wohnst oder arbeitest. Dort liegen viele Studios nah beieinander, sodass du an einem Tag Reformer-Pilates und am nächsten Boxen machen kannst.
 
+<details class="lees-meer">
+<summary>Mehr lesen</summary>
+
 ### Wo
 
 Ein sehr großes Angebot, verteilt über die ganze Stadt, von Lagree und Reformer-Pilates bis Boxen, Yoga, Tanz und Indoor-Cycling. Welche Studios es in welchem Bezirk gibt, liest du unter ClassPass in Berlin.
@@ -336,6 +339,8 @@ Ein sehr großes Angebot, verteilt über die ganze Stadt, von Lagree und Reforme
 ### Das bekommst du
 
 Das Standard-Abo kostet in Berlin 59 € im Monat für 42 Credits. Neu bei ClassPass? Dann testest du zuerst 1 Monat gratis mit 10 Workouts. Wie die Credits funktionieren, liest du unter [ClassPass-Credits erklärt](/de/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/de/classpass/">Alles über ClassPass</a>

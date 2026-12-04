@@ -79,7 +79,14 @@ Tous les clubs sont sur [fitnesspark.fr/club](https://www.fitnesspark.fr/club/).
 - **Comment** : dans ton espace adhérent (« Résilier mon abonnement »), ou par lettre recommandée avec accusé de réception à ton club.
 - **À savoir** : si tu te réinscris plus tard, tu paies à nouveau les frais d’adhésion. Un prélèvement rejeté coûte 8 €. Inscrit en ligne ? Tu as 14 jours pour te rétracter.
 
-Tout le détail : [Résilier Fitness Park](/fr/resilier-fitness-park/).
+<h3>Comment résilier</h3>
+
+1. **Vérifie ton contrat.** Avec ou sans engagement ? Tu le vois dans ton espace adhérent.
+2. **Envoie ta demande** via « Résilier mon abonnement » dans l'espace adhérent, ou par lettre recommandée avec accusé de réception à ton club.
+3. **Compte le préavis.** Sans engagement, la résiliation prend effet 4 semaines après le prochain prélèvement, et une période de 4 semaines commencée est due en entier.
+4. **Garde la confirmation** jusqu'au dernier prélèvement.
+
+Avec engagement : si tu n'envoies rien au moins 4 semaines avant la fin des 52 semaines, ton abonnement continue. Tu résilies ensuite comme sans engagement.
 
 <p class="klein">Source : conditions générales de vente de Fitness Park (novembre 2026). Chaque club peut avoir ses propres conditions : vérifie celles de ton club avant de t’inscrire.</p>
 
@@ -117,7 +124,7 @@ Idéal si tu aimes varier et que tu fais du sport une à trois fois par semaine.
 
 </div>
 
-**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/classpass-marseille/) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/classpass-bordeaux/) · [Lille](/fr/classpass-lille/) · [Nantes](/fr/classpass-nantes/) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/classpass-montpellier/) · [Strasbourg](/fr/classpass-strasbourg/) · [Aix-en-Provence](/fr/classpass-aix-en-provence/)
+**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/marseille/#classpass) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/bordeaux/#classpass) · [Lille](/fr/lille/#classpass) · [Nantes](/fr/nantes/#classpass) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/montpellier/#classpass) · [Strasbourg](/fr/strasbourg/#classpass) · [Aix-en-Provence](/fr/aix-en-provence/#classpass)
 
 ## Questions fréquentes
 

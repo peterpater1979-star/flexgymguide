@@ -108,10 +108,15 @@ Village Gym has a health club next to the Village Hotel in Coventry, with a gym 
 
 A small choice, mostly gym visits. You can book a session at Warriors World, at Trident Gym on Bishop Street, which is open 24/7, at Apollo Gym and at Village Gym at Coventry Business Park, which has a pool. There are no boutique studios on ClassPass in Coventry yet, so ClassPass mainly suits you if you also train in other cities, for example in Birmingham.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 - Gym visits at independent gyms and Village Gym
 - Your credits also work in Birmingham and the rest of the UK
 
 How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

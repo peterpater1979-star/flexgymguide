@@ -61,7 +61,11 @@ Flyefit gyms are open 364 days a year. Most open at 5.30 on weekdays and close b
 - **Yearly membership:** you can cancel within 14 days for a refund if you haven't used the gym, by emailing Flyefit.
 - **Pausing:** a monthly membership costs €5 a month while paused, and you can't use the gym. A yearly membership can be paused for up to 90 days in total.
 
-Step by step: [how to cancel Flyefit](/ie/cancel-flyefit/).
+<h3>How to cancel</h3>
+
+1. **Open the MYFLYE app** and go to My Account.
+2. **Cancel your membership**, at least 72 hours before your next payment.
+3. **Keep the confirmation.** You can keep training until your next renewal date.
 
 <h2 id="age">Minimum age</h2>
 

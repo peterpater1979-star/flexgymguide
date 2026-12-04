@@ -469,16 +469,16 @@ Mis je nog iets? Via deze links zoek je direct bij Amazon.nl:
 - **[Basic-Fit opzeggen](/nl/basic-fit-opzeggen/)** · opzegtermijn en alternatieven
 - **[SportCity opzeggen](/nl/sportcity-opzeggen/)** · opzegtermijn en alternatieven
 - **[Trainmore opzeggen](/nl/trainmore-opzeggen/)** · opzegtermijn en bevriezen
-- **[Anytime Fitness opzeggen](/nl/anytime-fitness-opzeggen/)** · opzegtermijn en pauzeren
+- **[Anytime Fitness opzeggen](/nl/anytime-fitness/#opzeggen)** · opzegtermijn en pauzeren
 - **[Rostudios opzeggen](/nl/rostudios-opzeggen/)** · Unlimited, opzegtermijn en bevriezen
-- **[Go! Health Clubs opzeggen](/nl/go-health-clubs-opzeggen/)** · opzegtermijn en looptijd
-- **[Dutch Gym opzeggen](/nl/dutch-gym-opzeggen/)** · per e-mail, opzegtermijn
-- **[BigGym opzeggen](/nl/big-gym-opzeggen/)** · alleen via de app
-- **[Saints & Stars opzeggen](/nl/saints-stars-opzeggen/)** · Flex, jaar en afkopen
-- **[Vondelgym opzeggen](/nl/vondelgym-opzeggen/)** · opzegtermijn en pauzeren
-- **[fit20 opzeggen](/nl/fit20-opzeggen/)** · na zes maanden maandelijks
-- **[Sportfondsen opzeggen](/nl/sportfondsen-opzeggen/)** · opzegtermijn en pauzeren
-- **[The Crunch opzeggen](/nl/the-crunch-opzeggen/)** · per e-mail, opzegtermijn
+- **[Go! Health Clubs opzeggen](/nl/go-health-clubs/#opzeggen)** · opzegtermijn en looptijd
+- **[Dutch Gym opzeggen](/nl/dutch-gym/#opzeggen)** · per e-mail, opzegtermijn
+- **[BigGym opzeggen](/nl/big-gym/#opzeggen)** · alleen via de app
+- **[Saints & Stars opzeggen](/nl/saints-stars/#opzeggen)** · Flex, jaar en afkopen
+- **[Vondelgym opzeggen](/nl/vondelgym/#opzeggen)** · opzegtermijn en pauzeren
+- **[fit20 opzeggen](/nl/fit20/#opzeggen)** · na zes maanden maandelijks
+- **[Sportfondsen opzeggen](/nl/sportfondsen/#opzeggen)** · opzegtermijn en pauzeren
+- **[The Crunch opzeggen](/nl/the-crunch/#opzeggen)** · per e-mail, opzegtermijn
 - **[Sporten zonder contract](/nl/sporten-zonder-contract/)** · de opties per maand
 
 ## Veelgestelde vragen

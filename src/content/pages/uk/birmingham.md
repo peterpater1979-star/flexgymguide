@@ -122,12 +122,17 @@ David Lloyd has a health club in Great Barr, Birmingham, with an indoor and a he
 
 Mostly gym access, spread across Birmingham and the wider West Midlands, including Wolverhampton, West Bromwich, Walsall and Dudley. Here is a small selection. In Birmingham there are Nuffield Health at Broadway Plaza, Anytime Fitness on Hagley Road and in Yardley, and 18Y Ultimate Fitness in Balsall Heath. Nearby there are énergie Fitness in Wolverhampton and Motion Health and Leisure at Merry Hill, which has a pool. There are only a few boutique studios, so you can also look at martial arts classes and outdoor bootcamps.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 [See the studios in Birmingham on ClassPass.](https://classpass.com/search/birmingham/fitness-classes/4qGM2VuRV2P)
 
 In Birmingham the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Reformer Pilates, yoga, boxing and gyms in the city centre, the Jewellery Quarter, Digbeth, Edgbaston and Harborne
 - Also studios in Solihull, Sutton Coldfield and the wider West Midlands
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

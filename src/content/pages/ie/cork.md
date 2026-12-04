@@ -102,6 +102,9 @@ Prices and terms change regularly. Always check the latest details with the prov
 
 With ClassPass you get monthly credits to book classes and gym visits at studios across the city. Ideal if you like variety and don't want to commit to one place.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 ### Where
 
 A small choice, in the city centre, Shandon, Ballintemple and Douglas. Mostly strength training and gyms, also boxing.
@@ -126,6 +129,8 @@ A small choice, in the city centre, Shandon, Ballintemple and Douglas. Mostly st
 - For reformer Pilates, grip socks are almost always required
 - Unused credits roll over for one month, then they expire
 - Cancel any time before your next billing date
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/ie/classpass/">All about ClassPass</a>

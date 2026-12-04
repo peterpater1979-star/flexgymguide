@@ -58,7 +58,12 @@ Todos los gimnasios están en [lorangebleue.es](https://www.lorangebleue.es/nues
 - **Durante la permanencia**: sigues hasta el final del año o de los dos años. Puedes salir antes por motivos médicos o por un traslado de trabajo a más de 20 km.
 - **Cómo**: por burofax o carta certificada con acuse de recibo, con un preaviso de cuatro semanas.
 
-Todo el detalle: [Darse de baja en L’Orange bleue](/es/baja-l-orange-bleue/).
+<h3>Cómo darte de baja</h3>
+
+1. **Mira tu contrato.** ¿Cuándo termina tu permanencia?
+2. **Envía un burofax o una carta certificada** con acuse de recibo a tu gimnasio.
+3. **Cuenta el preaviso** de cuatro semanas.
+4. **Guarda el acuse de recibo.**
 
 <h2 id="eleccion">¿L’Orange bleue, VivaGym o ClassPass?</h2>
 
@@ -94,7 +99,7 @@ Sin permanencia, ideal si te gusta variar de estudio. Pruebas 10 sesiones gratis
 
 </div>
 
-**ClassPass en tu ciudad:** [Madrid](/es/classpass-madrid/) · [Barcelona](/es/classpass-barcelona/) · [Valencia](/es/classpass-valencia/) · [Sevilla](/es/classpass-sevilla/) · [Málaga](/es/classpass-malaga/)
+**ClassPass en tu ciudad:** [Madrid](/es/classpass-madrid/) · [Barcelona](/es/classpass-barcelona/) · [Valencia](/es/classpass-valencia/) · [Sevilla](/es/sevilla/#classpass) · [Málaga](/es/malaga/#classpass)
 
 ## Preguntas frecuentes
 

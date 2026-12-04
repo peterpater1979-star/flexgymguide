@@ -168,11 +168,25 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 
 En Málaga, el plan estándar cuesta 49 € al mes por 30 créditos, y puedes probar 14 días gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
 
+<details class="lees-meer">
+<summary>Leer más</summary>
+
 ### Dónde
 
 Teatinos, el Centro, El Perchel, Pedregalejo y Cruz de Humilladero, y también en Rincón de la Victoria, Torremolinos y Benalmádena. Los estudios por deporte están en ClassPass en Málaga.
 
-[Ver los estudios de Málaga por deporte](/es/classpass-malaga/)
+<h3>Por deporte</h3>
+
+- **Pilates**: Bloomies Pilates Club, Mocca Pilates House, Yndico Pilates Studio, Studio53 Pilates Maquina, Momento Studio Pilates en el Centro, MR Pilates, DiPilates Estudio, Boutique Fitness Augusto y Distrito junto a la estación María Zambrano
+- **Yoga**: YogaOne en El Perchel, Teatinos, Velázquez y Rincón de la Victoria, El Refugio de Beth, Indra Yoga y Brilla Yoga en Teatinos
+- **Barre**: ROLA BARRE en Pedregalejo y Teatinos, Studio53 Barre, Movest Pilates y Saten Barre en Rincón de la Victoria
+- **HIIT** y **bootcamp**: La Tribu Malaka, Benchmark Club, Yndico Training Center, The Bunker Box, SACABA BEACH BOX, DKN CROSSTRAINING, Integra Health & Sport
+- **Artes marciales**: DAIKAN DOJO y ABADÁ CAPOEIRA MÁLAGA en el Camino de los Guindos
+- **Running**: La Tribu Malaka
+
+- También **baile**
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-malaga">Prueba 10 sesiones gratis en 14 días</a>

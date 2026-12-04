@@ -237,6 +237,9 @@ Functional Training in der Gruppe (RIDE und HYBRID), 4 Studios in Köln (Rudi, Z
 
 In Köln hat ClassPass besonders viele Barre-Studios, dazu Outdoor-Kurse im Stadtwald, im Grüngürtel und im Mediapark. Die meisten Studios liegen im Belgischen Viertel, in der Innenstadt, in der Südstadt und in Sülz.
 
+<details class="lees-meer">
+<summary>Mehr lesen</summary>
+
 ### Wo
 
 Ein gutes Angebot, vor allem im Belgischen Viertel, in der Innenstadt, in der Südstadt, in Sülz und in Lindenthal. Eine kleine Auswahl: Barre bei GlowBarre, Drops Barre und JuunStudios, Reformer-Pilates bei Roform, Yoga bei Yoga Liebe und Indoor-Cycling bei Rocycle. Dazu Krafttraining bei BEAT81 und STORM Bootcamp und Tanz bei ON POINT.
@@ -248,6 +251,8 @@ Ein gutes Angebot, vor allem im Belgischen Viertel, in der Innenstadt, in der S�
 ### Das bekommst du
 
 Das Standard-Abo kostet in Köln 59 € im Monat für 42 Credits. Neu bei ClassPass? Dann testest du zuerst 1 Monat gratis mit 10 Workouts. Wie die Credits funktionieren, liest du unter [ClassPass-Credits erklärt](/de/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/de/classpass/">Alles über ClassPass</a>

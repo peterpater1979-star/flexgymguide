@@ -71,7 +71,11 @@ West Wood Club offers a free 4-day trial for adults aged 18 and over. You choose
 - **Freezing:** possible for medical or special reasons. You pay a small admin fee while your membership is frozen.
 - **Rejoining:** you pay a new joining fee, although former members sometimes get a rejoin offer.
 
-Step by step: [Cancel West Wood Club](/ie/cancel-west-wood-club/).
+<h3>How to cancel</h3>
+
+1. **Check when your minimum contract period ends.**
+2. **Cancel at reception** of your club, and ask for a written confirmation.
+3. **Count 60 days' notice.**
 
 <h2 id="age">Minimum age</h2>
 

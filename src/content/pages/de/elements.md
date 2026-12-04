@@ -119,7 +119,7 @@ Gut, wenn du Abwechslung willst und ein- bis dreimal pro Woche trainierst. Jeder
 
 </div>
 
-**ClassPass in deiner Stadt:** [München](/de/classpass-muenchen/) · [Frankfurt](/de/classpass-frankfurt/) · [Stuttgart](/de/classpass-stuttgart/)
+**ClassPass in deiner Stadt:** [München](/de/classpass-muenchen/) · [Frankfurt](/de/frankfurt/#classpass) · [Stuttgart](/de/stuttgart/#classpass)
 
 ## Häufige Fragen
 

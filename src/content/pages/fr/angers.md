@@ -166,6 +166,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Une petite offre dans le centre, surtout du Pilates Reformer :
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 - **Pilates Reformer** : The New Me rue Paul-Bert, et EDBM Fit Angers rue d’Anjou, un studio spacieux avec des cours de 10 personnes maximum
 
 ### Bon pour
@@ -182,6 +185,8 @@ Une petite offre dans le centre, surtout du Pilates Reformer :
 
 - Chaussettes antidérapantes obligatoires sur les machines (en vente sur place chez The New Me) : sans elles, le cours n’est pas re-crédité
 - Les cours de Reformer ont peu de places : réserve quelques jours à l’avance
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-angers">Profitez de 10 séances gratuites en 14 jours</a>

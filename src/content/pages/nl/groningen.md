@@ -130,6 +130,9 @@ fit20 heeft twee studio's in Groningen, waarvan één in Zuid: één keer per we
 
 In Groningen kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
+<details class="lees-meer">
+<summary>Lees meer</summary>
+
 [Bekijk de studio's in Groningen per buurt en per sport.](/nl/classpass-groningen/)
 
 [Bekijk de studio's in Groningen op ClassPass.](https://classpass.com/search/groningen/fitness-classes/3u16nFVBFFD)
@@ -137,6 +140,8 @@ In Groningen kost het standaardabonnement € 59 per maand voor 40 credits, en j
 - Studio's in de binnenstad (onder meer rond de Oosterstraat, het Boterdiep en het Damsterdiep) en daarbuiten
 - Vooral krachttraining en gyms, maar ook spinning bij Rocycle en Cyber cycle, pilates, yoga, HIIT, boksen en dans
 - Ook een yogastudio in Roden
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>

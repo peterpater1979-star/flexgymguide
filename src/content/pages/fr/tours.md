@@ -114,6 +114,9 @@ Près de Tours, Wefit.club a un club à Saint-Avertin, avec musculation, cardio 
 
 Pour l’instant, ClassPass ne propose pas de studio à Tours. Vérifie l’offre dans l’application avant de t’abonner. Tes crédits marchent dans les autres villes, par exemple à [Orléans](/fr/orleans/) ou [Poitiers](/fr/poitiers/).
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios à Tours.](/go/classpass-fr/?epi=fgg-fr-tours)
 
 ### Bon pour
@@ -126,6 +129,8 @@ Pour l’instant, ClassPass ne propose pas de studio à Tours. Vérifie l’offr
 ### À savoir
 
 - Vérifie l’offre dans l’application avant de t’abonner : de nouveaux studios peuvent arriver
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-tours">Profitez de 10 séances gratuites en 14 jours</a>

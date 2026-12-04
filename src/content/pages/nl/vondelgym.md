@@ -74,7 +74,11 @@ Open van maandag tot en met donderdag van 6.30 tot 22.30 uur, op vrijdag tot 21.
 - **Jaarlidmaatschap:** niet tussentijds opzegbaar.
 - **Bedenktijd:** 14 dagen na je inschrijving, zolang je nog niet hebt getraind.
 
-Stap voor stap: [Vondelgym opzeggen](/nl/vondelgym-opzeggen/).
+<h3>Zo zeg je op</h3>
+
+1. **Stuur een e-mail** aan de afdeling uitschrijvingen van Vondelgym.
+2. **Let op de termijn:** je lopende periode van 4 weken plus nog één periode.
+3. **Wacht op de bevestiging.** Die krijg je binnen 14 dagen. Krijg je niets, mail dan opnieuw.
 
 <h2 id="vergelijken">Vondelgym of Saints & Stars?</h2>
 

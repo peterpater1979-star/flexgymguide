@@ -214,17 +214,27 @@ Rostudios hat in Stuttgart Mitte ein Studio für Roform (Reformer, ähnlich wie 
 
 In Stuttgart liegen die meisten ClassPass-Studios im Westen, in der Mitte und im Süden, mit vielen Pilates- und Yogastudios. Mit demselben Abo trainierst du auch in der Region, etwa in Ludwigsburg, Fellbach und Böblingen.
 
+<details class="lees-meer">
+<summary>Mehr lesen</summary>
+
 ### Wo
 
 Ein gutes Angebot, vor allem im Stuttgarter Westen, in der Mitte und im Süden. Eine kleine Auswahl: Reformer-Pilates bei JUST Social Health Club, SPRING SOCIETY, Élysio, PILACHA und OHEMIA, Lagree bei Holistic House und Matten-Pilates bei U Pilates Hub. Dazu Yoga bei OM Yoga, Namotoyoga und YOGA13, Boxen bei SECRETBOXING, Functional Training beim FT-Club und HYROX-Training bei THE BACE.
 
 [Teste ClassPass 1 Monat gratis mit 10 Workouts und buche Studios in Stuttgart.](/go/classpass-de/?epi=fgg-de-stuttgart)
 
-[Alle Studios in Stuttgart nach Stadtbezirk und Sportart ansehen.](/de/classpass-stuttgart/)
+<h3>Nach Stadtbezirk</h3>
+
+- **Stuttgart-Mitte:** Reformer-Pilates bei Rostudios (Roform) in der Stephanstraße und im Reformer Room von OHEMIA in der Langen Straße, Pilates bei Holistic House am Arnulf-Klett-Platz und Matten-Pilates, Yoga und Barre bei SPRING SOCIETY Matness in der Hospitalstraße. Indoor-Cycling bei INDOOR CYCLING in der Wilhelmstraße und bei blackBIKE mit Zugang über die Schmale Straße, Functional Training beim FT-Club, ebenfalls in der Schmalen Straße. Yoga bei Heaven's Healthy Hub in der Theodor-Heuss-Straße und bei Namotoyoga am Stadtgarten.
+- **Stuttgart-West:** Reformer-Pilates bei Élysio in der Rotebühlstraße und bei PILACHA in der Bismarckstraße, Pilates bei HALO in der Reuchlinstraße, bei U Pilates Hub in der Zeppelinstraße und bei Minato Studios in der Rosenbergstraße. Yoga bei OM Yoga in der Gutenbergstraße, bei Namotoyoga in der Johannesstraße und bei Yoga Stuttgart in der Schloßstraße. Dazu Boxen für Frauen bei SECRETBOXING in der Rosenbergstraße, Kurse in kleinen Gruppen bei SanoGym und Kurse für Schwangere und Mamas bei Mamagold in der Senefelderstraße.
+- **Stuttgart-Süd:** Reformer-Pilates bei SPRING SOCIETY in der Fangelsbachstraße, Yoga bei YOGA13 am Marienplatz und Ashtanga Yoga in der traditionellen Form bei der ASHTANGA YOGA SHALA in der Böheimstraße.
+- **Region Stuttgart:** In Ludwigsburg Pilates bei Boutique Pilates, Pole Dance und Aerial Hoop im Aerial Loft und Krav Maga in der Kraftmacherei. In Böblingen trainierst du für HYROX bei Pink Power Sport. Außerdem Yoga bei Sweet Spot YOGA in Leonberg und Shivoham Yoga in Fellbach, Gym-Besuche bei Fitness &amp; Sport Fellbach und Blue Star Fitness in Wernau, klassisches Pilates bei Atelier Pinar in Kornwestheim, Pilates und Barre bei Axia Studios in Remseck und Selbstverteidigung bei DOCA in Waiblingen.
 
 ### Das bekommst du
 
 Das Standard-Abo kostet in Stuttgart 59 € im Monat für 42 Credits. Neu bei ClassPass? Dann testest du zuerst 1 Monat gratis mit 10 Workouts. Wie die Credits funktionieren, liest du unter [ClassPass-Credits erklärt](/de/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/de/classpass/">Alles über ClassPass</a>
@@ -319,7 +329,7 @@ Alle vier Clubs sind RED Clubs. Mit einer RED-Mitgliedschaft trainierst du in al
 
 Nimm ClassPass. Dort liegen viele Pilates- und Yogastudios nah beieinander.
 
-[Studios nach Stadtbezirk](/de/classpass-stuttgart/)
+[Studios nach Stadtbezirk](/de/stuttgart/#classpass)
 
 </div>
 
@@ -339,7 +349,7 @@ Nimm Fitness First mit 4 Clubs in Stuttgart. Probier ihn zuerst mit einem kosten
 
 Mit ClassPass trainierst du auch in Ludwigsburg, Böblingen, Fellbach und Leonberg, etwa Pilates, HYROX oder Aerial.
 
-[Studios in der Region](/de/classpass-stuttgart/#bezirke)
+[Studios in der Region](/de/stuttgart/#classpass)
 
 </div>
 
@@ -367,7 +377,7 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 <details open>
 <summary>Wo gibt es in Stuttgart viele ClassPass-Studios?</summary>
 
-Vor allem in Stuttgart-West, in der Mitte und im Süden. Eine Auswahl pro Stadtbezirk findest du unter [ClassPass in Stuttgart](/de/classpass-stuttgart/).
+Vor allem in Stuttgart-West, in der Mitte und im Süden. Eine Auswahl pro Stadtbezirk findest du unter [ClassPass in Stuttgart](/de/stuttgart/#classpass).
 
 </details>
 

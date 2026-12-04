@@ -105,7 +105,14 @@ Toutes les salles sont sur [keepcool.fr](https://www.keepcool.fr/nos-salles-de-s
 - **Comment** : par courrier ou par e-mail à ton club ou à contact@keepcool.fr, ou via le site de Keepcool.
 - **À savoir** : en plus des frais d’inscription, Keepcool demande 9,90 € par an pour le matériel. Une nouvelle carte coûte 10 €.
 
-Tout le détail : [Résilier Keepcool](/fr/resilier-keepcool/).
+<h3>Comment résilier</h3>
+
+1. **Vérifie ton contrat.** Avec ou sans engagement ? Et quand se termine ta période de 52 semaines ?
+2. **Envoie ta demande** par courrier ou par e-mail à ton club ou à contact@keepcool.fr, ou via le site de Keepcool.
+3. **Compte le préavis.** 4 semaines à partir du jour où Keepcool reçoit ta demande. Une période de 4 semaines commencée est due en entier.
+4. **Garde une preuve** de ton envoi et de la confirmation.
+
+Avec engagement : après les 52 semaines, ton abonnement continue par périodes de 4 semaines, et tu résilies avec un préavis de 4 semaines.
 
 <p class="klein">Source : conditions générales de vente de Keepcool (version avril 2026).</p>
 
@@ -143,7 +150,7 @@ Idéal si tu aimes varier et que tu fais du sport une à trois fois par semaine.
 
 </div>
 
-**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/classpass-marseille/) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/classpass-bordeaux/) · [Lille](/fr/classpass-lille/) · [Nantes](/fr/classpass-nantes/) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/classpass-montpellier/) · [Strasbourg](/fr/classpass-strasbourg/) · [Aix-en-Provence](/fr/classpass-aix-en-provence/)
+**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/marseille/#classpass) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/bordeaux/#classpass) · [Lille](/fr/lille/#classpass) · [Nantes](/fr/nantes/#classpass) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/montpellier/#classpass) · [Strasbourg](/fr/strasbourg/#classpass) · [Aix-en-Provence](/fr/aix-en-provence/#classpass)
 
 ## Questions fréquentes
 

@@ -205,6 +205,9 @@ Prices and terms change regularly. Always check the latest details with the prov
 
 With ClassPass you get monthly credits to book classes and gym visits at studios across the city. Ideal if you like variety and don't want to commit to one place.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 ### Where
 
 A huge choice, spread across the whole city, from HIIT at Barry's and 1Rebel to reformer Pilates, boxing, yoga and private gyms. See ClassPass in London for studios by area and type of workout.
@@ -229,6 +232,8 @@ A huge choice, spread across the whole city, from HIIT at Barry's and 1Rebel to 
 
 - Credits per class vary by studio and time of day
 - Unused credits roll over for one month. If you still don't use them, they expire
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

@@ -81,6 +81,9 @@ Priser og vilkår ændrer sig jævnligt. Tjek altid de aktuelle oplysninger hos 
 
 Med ClassPass får du hver måned credits til hold og fitness i studier i byen. Godt, hvis du kan lide variation og ikke vil bindes til ét sted.
 
+<details class="lees-meer">
+<summary>Læs mere</summary>
+
 ### Hvor
 
 Et mindre udvalg i Aarhus C og Aarhus Ø, og også i Højbjerg. Pilates, styrketræning og fitness.
@@ -96,6 +99,8 @@ Et mindre udvalg i Aarhus C og Aarhus Ø, og også i Højbjerg. Pilates, styrket
 
 - Hvor mange credits et hold koster, afhænger af studiet og tidspunktet
 - Du kan opsige når som helst
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/dk/classpass/">Alt om ClassPass</a>

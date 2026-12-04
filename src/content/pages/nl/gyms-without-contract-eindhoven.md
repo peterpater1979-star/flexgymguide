@@ -29,7 +29,7 @@ Working at one of the tech companies or studying in Eindhoven for a while? You d
 
 <h2 id="classpass">ClassPass: cancel any time</h2>
 
-With ClassPass you get credits every month for classes and gym visits at studios across Eindhoven. You are not tied down: you cancel whenever you want and keep training until the end of your month. Which studios there are, from reformer pilates to kickboxing, is on [ClassPass in Eindhoven](/nl/classpass-eindhoven/) (in Dutch).
+With ClassPass you get credits every month for classes and gym visits at studios across Eindhoven. You are not tied down: you cancel whenever you want and keep training until the end of your month. Which studios there are, from reformer pilates to kickboxing, is on [ClassPass in Eindhoven](/nl/eindhoven/#classpass) (in Dutch).
 
 - **Plans in Eindhoven:** the standard plan is 40 credits for €59 a month. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
 - **Try it first:** 14 days free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
@@ -70,7 +70,7 @@ Eindhoven's studios are spread over a few areas, so pick one near your work or h
 - **Stratum and South:** Health First Club, EMS training at Volt Gym and a strength-and-boxing circuit at Trifecta Sport.
 - **North:** pole dance at SEP and karate at De La Vega Kenpo Karate.
 
-You can book most of these studios with ClassPass or with a drop-in class. Full list by neighbourhood: [ClassPass in Eindhoven](/nl/classpass-eindhoven/) (in Dutch).
+You can book most of these studios with ClassPass or with a drop-in class. Full list by neighbourhood: [ClassPass in Eindhoven](/nl/eindhoven/#classpass) (in Dutch).
 
 ## Frequently asked questions
 

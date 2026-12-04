@@ -86,6 +86,9 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 Une petite offre : [Magic Form](/fr/magic-form/) (boulevard du 14 Juillet), une salle de remise en forme ouverte 7 jours sur 7, avec musculation et étirements.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios à Troyes.](/go/classpass-fr/?epi=fgg-fr-troyes)
 
 ### Bon pour
@@ -97,6 +100,8 @@ Une petite offre : [Magic Form](/fr/magic-form/) (boulevard du 14 Juillet), une 
 ### À savoir
 
 - L’offre à Troyes est petite : regarde aussi les studios à Reims si tu y passes souvent
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-troyes">Profitez de 10 séances gratuites en 14 jours</a>

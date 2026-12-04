@@ -37,7 +37,7 @@ Avec ClassPass, tu reçois chaque mois des crédits pour des cours et des séanc
 
 - **Abonnement à Marseille :** l’abonnement standard, c’est 37 crédits pour 59 € par mois. Il existe des abonnements plus petits et plus grands dans l’appli. Voir [Les crédits ClassPass expliqués](/fr/credits-classpass/).
 - **Essayer d’abord :** 14 jours gratuits avec 10 séances. Lis [Essayer ClassPass gratuitement](/fr/essai-classpass/).
-- **Les studios :** voir [ClassPass à Marseille](/fr/classpass-marseille/), par quartier et par sport.
+- **Les studios :** voir [ClassPass à Marseille](/fr/marseille/#classpass), par quartier et par sport.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-salle-de-sport-sans-engagement-marseille">Profitez de 10 séances gratuites en 14 jours</a>
@@ -86,7 +86,7 @@ Urban Sports Club est aussi présent à Marseille. C’est un pass sport avec un
 
 Fitness Park est une chaîne française avec plus de 300 clubs en France, ouverts 7j/7 de 6h à 23h, et certains 24h/24. Sans engagement, tu paies 40 € (Classic), 55 € (Access+) ou 60 € (Ultimate) toutes les 4 semaines, plus 49 € de frais d’adhésion. Avec engagement, c’est 10 € de moins.
 
-- **Résilier :** dans ton espace adhérent ou par lettre recommandée, au moins 4 semaines avant le prélèvement. Lis [Résilier Fitness Park](/fr/resilier-fitness-park/).
+- **Résilier :** dans ton espace adhérent ou par lettre recommandée, au moins 4 semaines avant le prélèvement. Lis [Résilier Fitness Park](/fr/fitness-park/#resilier).
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/fitness-park/">Tout sur Fitness Park</a>
@@ -96,7 +96,7 @@ Fitness Park est une chaîne française avec plus de 300 clubs en France, ouvert
 
 Keepcool est une chaîne française avec plus de 270 salles en France selon Keepcool, des coachs dans la salle et des cours en petits groupes. Sans engagement, tu paies 44,99 € toutes les 4 semaines. Selon la zone, le prix peut être un peu plus élevé.
 
-- **Résilier :** avec un préavis de 4 semaines à partir du jour où Keepcool reçoit ta demande. Lis [Résilier Keepcool](/fr/resilier-keepcool/).
+- **Résilier :** avec un préavis de 4 semaines à partir du jour où Keepcool reçoit ta demande. Lis [Résilier Keepcool](/fr/keepcool/#resilier).
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/keepcool/">Tout sur Keepcool</a>

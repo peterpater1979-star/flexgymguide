@@ -100,6 +100,9 @@ Près de Cannes, ON AIR a un club au Cannet. Essential coûte 31,96 €, Origina
 
 Une petite offre en ville, davantage au Cannet, à Antibes, Mougins et Mandelieu, et beaucoup plus à Nice. Surtout du Pilates.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios à Cannes et autour.](/go/classpass-fr/?epi=fgg-fr-cannes)
 
 ### Bon pour
@@ -113,6 +116,8 @@ Une petite offre en ville, davantage au Cannet, à Antibes, Mougins et Mandelieu
 
 - Une grande partie de l’offre est autour de Cannes et à Nice : regarde bien l’adresse et le trajet au moment de réserver
 - Pour le Pilates Reformer, les chaussettes antidérapantes sont presque toujours obligatoires
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-cannes">Profitez de 10 séances gratuites en 14 jours</a>

@@ -30,7 +30,7 @@ Neu in Stuttgart, nur für ein Semester oder ein Projekt hier oder einfach keine
 
 Mit ClassPass bekommst du jeden Monat Credits für Kurse und Gym-Besuche in Studios in ganz Stuttgart. Du bist an nichts gebunden: Du kündigst, wann du willst, und trainierst bis zum Ende deines Monats weiter.
 
-Die meisten Studios liegen in Stuttgart-West, Mitte und Süd, mit viel Reformer-Pilates und Yoga, dazu Indoor-Cycling und Boxen. Dasselbe Abo gilt auch in der Region, etwa in Ludwigsburg, Böblingen und Fellbach. Eine Auswahl pro Stadtbezirk findest du unter [ClassPass in Stuttgart](/de/classpass-stuttgart/).
+Die meisten Studios liegen in Stuttgart-West, Mitte und Süd, mit viel Reformer-Pilates und Yoga, dazu Indoor-Cycling und Boxen. Dasselbe Abo gilt auch in der Region, etwa in Ludwigsburg, Böblingen und Fellbach. Eine Auswahl pro Stadtbezirk findest du unter [ClassPass in Stuttgart](/de/stuttgart/#classpass).
 
 - **Abo in Stuttgart:** Das Standardabo hat 42 Credits für 59 € im Monat. Es gibt kleinere und größere Abos, die du in der App siehst. Mehr dazu in [ClassPass-Credits erklärt](/de/classpass-credits/).
 - **Erst ausprobieren:** einen Monat kostenlos mit 10 Workouts. Lies [ClassPass kostenlos testen](/de/classpass-probezeit/).

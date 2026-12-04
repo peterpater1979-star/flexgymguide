@@ -28,7 +28,7 @@ Haarlem has less choice than Amsterdam, but you can easily train without a yearl
 
 <h2 id="classpass">ClassPass: cancel any time</h2>
 
-With ClassPass you get credits every month for classes and gym visits at studios across Haarlem. You are not tied down: you cancel whenever you want and keep training until the end of your month. Which studios there are, from reformer Pilates to kickboxing, is on [ClassPass in Haarlem](/nl/classpass-haarlem/) (in Dutch).
+With ClassPass you get credits every month for classes and gym visits at studios across Haarlem. You are not tied down: you cancel whenever you want and keep training until the end of your month. Which studios there are, from reformer Pilates to kickboxing, is on [ClassPass in Haarlem](/nl/haarlem/#classpass) (in Dutch).
 
 - **Plans in Haarlem:** the standard plan is 47 credits for €69 a month, the same as in Amsterdam. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
 - **Try it first:** 14 days free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
@@ -69,7 +69,7 @@ Most no-contract options are in the centre, within walking distance of the stati
 - **Elsewhere:** kickboxing at De Kickboksclub, strength and boxing at Achilles Personal Gym and the gym at Sluis Gym.
 - **Around Haarlem:** HealthclubNU in Heemstede and Essentrics on the beach at Zandvoort.
 
-You can book most of these studios with ClassPass or with a drop-in class. Full list by neighbourhood: [ClassPass in Haarlem](/nl/classpass-haarlem/) (in Dutch).
+You can book most of these studios with ClassPass or with a drop-in class. Full list by neighbourhood: [ClassPass in Haarlem](/nl/haarlem/#classpass) (in Dutch).
 
 ## Frequently asked questions
 

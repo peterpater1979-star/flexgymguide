@@ -95,11 +95,16 @@ fit20 heeft een studio in Nijmegen: één keer per week 20 minuten krachttrainin
 
 Een flink aanbod aan krachttraining en vechtsport, vooral in en rond het centrum. Onder andere Riverland Healthcentre in de oude fabriek aan De Biezen en Riverland City aan de Mariënburgsestraat (functional training, HIIT en pilates), The Kettlebell Club aan de Groenestraat, Provectas, kickboksen bij The Kickboxing Society, Latin- en Caribische dans bij Passion With Flow, krav maga bij Krav Maga Global en stretchen bij The Movement Studio. Buiten trainen kan met GoalTrainers bij het Goffertpark. In de regio: HIT Personal Training in Elst en KI-Aikido in Bemmel.
 
+<details class="lees-meer">
+<summary>Lees meer</summary>
+
 [Bekijk de studio's in Nijmegen op ClassPass.](https://classpass.com/search/in-kaart-gebrachte-omgeving/fitness-classes/5wEYm8BjLrj)
 
 In Nijmegen kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 - Studio's voor krachttraining, HIIT, kickboksen, pilates, dans, krav maga en aikido
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>

@@ -148,6 +148,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Surtout des salles de sport en accès libre, avec des cours collectifs sur place :
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 - **Accès à la salle** : L’Appart Fitness dans le centre (boulevard de Brosses), aux Bourroches (près du tram) et à la Toison d’Or, et [Magic Form](/fr/magic-form/) boulevard Carnot
 - **Cours collectifs** : chez L’Appart Fitness centre, entre autres cross training, bodypump, bodycombat, circuit training, Pilates et yoga
 
@@ -165,6 +168,8 @@ Surtout des salles de sport en accès libre, avec des cours collectifs sur place
 
 - Chez Magic Form, prends des chaussures réservées à la salle, une serviette et un cadenas
 - L’Appart Fitness a trois adresses : vérifie bien laquelle tu réserves
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-dijon">Profitez de 10 séances gratuites en 14 jours</a>

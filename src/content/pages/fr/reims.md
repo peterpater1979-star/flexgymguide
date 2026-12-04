@@ -102,6 +102,9 @@ Près de Reims, ON AIR a un club à Cormontreuil. Essential coûte 31,96 €, Or
 
 Surtout dans le centre, autour de la cathédrale et du boulevard Lundy, et aussi à Tinqueux et Cormontreuil. Une sélection par sport, entre autres :
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 - **Pilates** : Pilates Reformer chez The Core Studio passage Talleyrand et boulevard Lundy, chez The New Me rue du Clou-dans-le-Fer et chez Killtraining rue Diderot, et Pilates chez L’inspiration
 - **Yoga** : L’inspiration rue du Colonel-Fabien
 - **HIIT** et **renforcement** : Doum Studio rue Flodoart, Killtraining (circuit training et TRX) et Le Cercle à Tinqueux
@@ -123,6 +126,8 @@ Surtout dans le centre, autour de la cathédrale et du boulevard Lundy, et aussi
 - Les studios de Pilates Reformer n’ont que quelques machines : réserve quelques jours à l’avance, surtout tôt le matin et après le travail
 - Pour le Pilates Reformer, les chaussettes antidérapantes sont presque toujours obligatoires
 - The Core Studio et GYM K ont deux adresses à Reims : vérifie la bonne au moment de réserver
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-reims">Profitez de 10 séances gratuites en 14 jours</a>

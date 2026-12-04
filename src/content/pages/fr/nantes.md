@@ -183,6 +183,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Surtout dans le centre (Bouffay, Graslin, Madeleine, Coudray), sur l’île de Nantes et à Jamet, et aussi à Saint-Herblain, La Chapelle-sur-Erdre et Saint-Sébastien-sur-Loire. Pilates (dont Reformer), yoga, HIIT, cycling et boxe. Les studios par quartier et par sport sont sur ClassPass à Nantes.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 Quelques studios par sport, entre autres :
 
 - Pilates : The New Me, Éos Studio et Studio Pilates 44
@@ -191,9 +194,17 @@ Quelques studios par sport, entre autres :
 - HIIT : Kombo Studio, Jamet sporting club et Fit and Fight
 - Renforcement et bootcamp : Swedish Fit et Wake Up Form
 
-[Voir les studios à Nantes par quartier et par sport](/fr/classpass-nantes/)
+<h3>Par quartier</h3>
+
+- **Centre, Bouffay et Graslin:** Pilates Reformer chez The New Me rue Scribe et chez Éos Studio rue du Couëdic, Pilates chez De Se Mouvoir avenue de l’Hôtel-Dieu, et yoga et Pilates chez Chez June rue des Cadeniers. FitBoxing, cardio et renfo chez Kombo Studio rue du Chapeau-Rouge et cycling chez Ô35 rue Saint-Léonard.
+- **Madeleine, Coudray et Saint-Stanislas:** Yoga, Pilates et barre chez Studio Cours Hamon rue du Coudray et rue de la Bastille, renforcement chez Swedish Fit à Saint-Stanislas et à Sainte-Madeleine, et boxe et HIIT chez Fit and Fight boulevard Gabriel-Guist’hau.
+- **Île de Nantes:** Pilates chez Studio Pilates 44, et step et renfo en musique en plein air toute l’année chez Echo boulevard Léon-Bureau.
+- **Ouest : Jamet, Dervallières et Saint-Herblain:** Yoga ashtanga et HIIT chez Jamet sporting club, course à pied avec GPC Coaching aux Dervallières, yoga avec Elsa Duneigre et accès à la salle chez Ethik Sport Club à Saint-Herblain.
+- **Autour de Nantes:** Swedish Fit à Saint-Sébastien-sur-Loire et à La Chapelle-sur-Erdre, cycling chez Ô35 à La Chapelle-sur-Erdre, cycling et renforcement chez Wake Up Form et krav-maga chez AK44SD aux Sorinières, et cycling et accès à la salle chez L’Orange bleue à Bouguenais.
 
 À Nantes, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-nantes">Profitez de 10 séances gratuites en 14 jours</a>

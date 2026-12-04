@@ -73,7 +73,11 @@ Die meisten Kurse musst du reservieren; kostenlos stornieren geht innerhalb der 
 
 </div>
 
-Schritt für Schritt: [myClubs kündigen](/ch/myclubs-kuendigen/).
+<h2 id="kuendigen">So kündigst du</h2>
+
+1. **Schau, wann dein Mitgliedsmonat endet.**
+2. **Kündige mindestens 7 Tage vorher**, im Chatbot in der App oder auf der Website, oder per E-Mail an den Support von myClubs.
+3. **Bewahr die Bestätigung auf.**
 
 ## Häufige Fragen
 

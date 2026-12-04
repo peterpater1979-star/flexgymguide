@@ -82,6 +82,9 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 
 Con ClassPass recibes créditos cada mes para reservar clases y sesiones de gimnasio en estudios de la ciudad. Ideal si te gusta variar y no quieres atarte a un solo sitio.
 
+<details class="lees-meer">
+<summary>Leer más</summary>
+
 ### Dónde
 
 Una oferta más pequeña, repartida por Eivissa ciudad y Marina Botafoch, y también en Sant Jordi, Puig d’en Valls y Sant Josep de sa Talaia. Una selección por deporte, entre otros:
@@ -116,6 +119,8 @@ Una oferta más pequeña, repartida por Eivissa ciudad y Marina Botafoch, y tamb
 - En F45 Training tienes que llevar tu propia toalla: sin toalla no puedes entrenar
 - Puedes pasar los créditos no usados al mes siguiente; si tampoco los usas, caducan
 - Cancelas cuando quieras, antes de la fecha de renovación
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-ibiza">Prueba 10 sesiones gratis en 14 días</a>

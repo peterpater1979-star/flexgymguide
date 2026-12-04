@@ -116,6 +116,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Une petite offre dans le centre :
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 - **Pilates Reformer** : Pura Vida Club rue Keravel et The New Me rue Monge (aussi des cours de danse)
 - **Accès à la salle** : Pura Vida Club, un club calme avec salle de sport et musculation
 
@@ -133,6 +136,8 @@ Une petite offre dans le centre :
 
 - Pour le Reformer, prends des chaussettes antidérapantes et réserve quelques jours à l’avance
 - Chez Pura Vida Club, la salle et le Reformer se réservent séparément dans l’application
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-brest">Profitez de 10 séances gratuites en 14 jours</a>

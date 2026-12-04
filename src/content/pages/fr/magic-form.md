@@ -74,7 +74,12 @@ Tu résilies par lettre recommandée avec accusé de réception, ou en ligne ave
 
 Avec un engagement de 52 semaines, ta demande doit arriver au plus tard 8 semaines avant la fin ; avant, tu ne peux arrêter que pour un motif légitime, comme une mutation professionnelle.
 
-Tout le détail : [Résilier Magic Form](/fr/resilier-magic-form/).
+<h3>Comment résilier</h3>
+
+1. **Vérifie ton contrat.** Sans engagement, ou engagé pour 52 semaines ? Ta date d'inscription est sur ton contrat d'adhésion ; sinon, demande-la à ton club.
+2. **Envoie ta demande à ton club :** par lettre recommandée avec accusé de réception, ou avec le formulaire sur la [page de résiliation de Magic Form](https://inscription.magic-form.fr/abonnement/resiliation) (ton club, la raison, tes coordonnées et ta date d'inscription).
+3. **Compte 8 semaines** à partir de la réception par le club. Tu continues à payer pendant ce préavis.
+4. **Garde une preuve :** l'accusé de réception ou le mail de confirmation. Pas de confirmation ? Contacte ton club.
 
 <h2 id="choix">Magic Form ou ClassPass ?</h2>
 
@@ -102,7 +107,7 @@ Idéal si tu aimes varier et que tu fais du sport une à trois fois par semaine.
 
 </div>
 
-**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/classpass-marseille/) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/classpass-bordeaux/) · [Lille](/fr/classpass-lille/) · [Nantes](/fr/classpass-nantes/) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/classpass-montpellier/) · [Strasbourg](/fr/classpass-strasbourg/) · [Aix-en-Provence](/fr/classpass-aix-en-provence/)
+**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/marseille/#classpass) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/bordeaux/#classpass) · [Lille](/fr/lille/#classpass) · [Nantes](/fr/nantes/#classpass) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/montpellier/#classpass) · [Strasbourg](/fr/strasbourg/#classpass) · [Aix-en-Provence](/fr/aix-en-provence/#classpass)
 
 Tu ne veux pas t’engager ? Regarde [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 

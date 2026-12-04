@@ -79,7 +79,12 @@ Toutes les salles sont sur [lorangebleue.fr](https://www.lorangebleue.fr/nos-sal
 - **Après l’engagement** : ton abonnement continue sans engagement, et tu résilies avec un préavis de 4 semaines. Tu peux déjà envoyer ta résiliation avant la fin de l’engagement.
 - **Comment** : par lettre recommandée avec accusé de réception.
 
-Tout le détail : [Résilier L’Orange bleue](/fr/resilier-l-orange-bleue/).
+<h3>Comment résilier</h3>
+
+1. **Vérifie la fin de ton engagement.** START et BOOST t'engagent pour un an, PRIME pour deux ans.
+2. **Envoie une lettre recommandée avec accusé de réception.** Tu peux déjà l'envoyer avant la fin de l'engagement.
+3. **Compte le préavis.** Après l'engagement, il est de 4 semaines.
+4. **Garde l'accusé de réception** jusqu'au dernier prélèvement.
 
 <h2 id="choix">L’Orange bleue, Keepcool ou ClassPass ?</h2>
 
@@ -115,7 +120,7 @@ Sans engagement, idéal si tu aimes varier les studios. Tu peux tester 10 séanc
 
 </div>
 
-**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/classpass-marseille/) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/classpass-bordeaux/) · [Lille](/fr/classpass-lille/) · [Nantes](/fr/classpass-nantes/) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/classpass-montpellier/) · [Strasbourg](/fr/classpass-strasbourg/) · [Aix-en-Provence](/fr/classpass-aix-en-provence/)
+**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/marseille/#classpass) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/bordeaux/#classpass) · [Lille](/fr/lille/#classpass) · [Nantes](/fr/nantes/#classpass) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/montpellier/#classpass) · [Strasbourg](/fr/strasbourg/#classpass) · [Aix-en-Provence](/fr/aix-en-provence/#classpass)
 
 ## Questions fréquentes
 

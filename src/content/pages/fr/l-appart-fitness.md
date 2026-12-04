@@ -68,7 +68,12 @@ Toutes les salles sont sur [lappartfitness.com](https://clubs.lappartfitness.com
 - **Sans engagement** : tu résilies quand tu veux, avec un préavis de 4 semaines.
 - **Inscrit en ligne ?** Tu as 14 jours pour changer d’avis.
 
-Tout le détail : [Résilier L’Appart Fitness](/fr/resilier-l-appart-fitness/).
+<h3>Comment résilier</h3>
+
+1. **Vérifie ton contrat.** Avec ou sans engagement ? Et quand se termine ta première année ?
+2. **Envoie ta demande** à ton club, par lettre recommandée avec accusé de réception ou de la façon prévue dans ton contrat.
+3. **Compte le préavis** de 4 semaines.
+4. **Garde une preuve** de ton envoi.
 
 <h2 id="choix">L’Appart Fitness, Keepcool ou ClassPass ?</h2>
 
@@ -104,7 +109,7 @@ Idéal si tu aimes varier les studios. Tu peux tester 10 séances gratuites en 1
 
 </div>
 
-**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/classpass-marseille/) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/classpass-bordeaux/) · [Lille](/fr/classpass-lille/) · [Nantes](/fr/classpass-nantes/) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/classpass-montpellier/) · [Strasbourg](/fr/classpass-strasbourg/) · [Aix-en-Provence](/fr/classpass-aix-en-provence/)
+**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/marseille/#classpass) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/bordeaux/#classpass) · [Lille](/fr/lille/#classpass) · [Nantes](/fr/nantes/#classpass) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/montpellier/#classpass) · [Strasbourg](/fr/strasbourg/#classpass) · [Aix-en-Provence](/fr/aix-en-provence/#classpass)
 
 ## Questions fréquentes
 

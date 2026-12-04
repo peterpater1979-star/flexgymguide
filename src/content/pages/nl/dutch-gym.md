@@ -73,7 +73,12 @@ Buiten de bemande uren kom je binnen met de app. De sauna en andere wellness geb
 - **Eerder stoppen:** alleen bij een medische reden of als je meer dan 15 km verderop gaat wonen, met bewijs en 1 maand opzegtermijn. Je betaalt dan € 75 administratiekosten en de helft van de resterende termijnen.
 - **Pauzeren:** daarover vonden we niets in de voorwaarden.
 
-Stap voor stap: [Dutch Gym opzeggen](/nl/dutch-gym-opzeggen/).
+<h3>Zo zeg je op</h3>
+
+1. **Stuur een e-mail** aan cancelation@dutchgym.nl.
+2. **Zet erin:** je lidmaatschapsnummer, je naam, je adres en de reden van opzeggen.
+3. **Let op de termijn:** uiterlijk een maand voor het einde van je contract, of 4 weken als je contract al is afgelopen.
+4. **Bewaar de bevestiging** met de datum waarop je lidmaatschap stopt.
 
 <h2 id="classpass">Dutch Gym of ClassPass?</h2>
 

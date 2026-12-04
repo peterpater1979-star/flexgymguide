@@ -113,7 +113,7 @@ Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour vo
 ### ClassPass
 
 - [Tout sur ClassPass](/fr/classpass/)
-- [ClassPass à Marseille](/fr/classpass-marseille/)
+- [ClassPass à Marseille](/fr/marseille/#classpass)
 - [Les crédits ClassPass expliqués](/fr/credits-classpass/)
 
 </div>

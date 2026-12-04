@@ -59,11 +59,16 @@ Voordelige sportschoolketen met 3 clubs in Den Bosch, die dag en nacht open zijn
 
 Een kleiner aanbod, met een paar goede adressen. Krachttraining, HIIT en boksen bij Ultimate Shape aan de Europalaan, yoga en krachttraining bij bbb health boutique (een gym voor vrouwen) aan de Orthenstraat, aerial bij Aerial Studio aan de Marathonloop en personal training bij Personal Fitness Nederland in Den Bosch Oost. Voor reformer pilates ga je naar Reformance in Rosmalen.
 
+<details class="lees-meer">
+<summary>Lees meer</summary>
+
 [Bekijk de studio's in Den Bosch op ClassPass.](https://classpass.com/search/s-hertogenbosch/fitness-classes/47Ld2sCp1x3)
 
 In Den Bosch kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 - Een kleiner aanbod: krachttraining, HIIT, boksen, reformer pilates en aerial
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>

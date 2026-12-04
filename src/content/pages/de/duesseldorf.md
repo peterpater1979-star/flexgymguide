@@ -224,17 +224,29 @@ Studio für Reformer Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro K
 
 In Düsseldorf liegen viele ClassPass-Studios in der Innenstadt, in Pempelfort und in Unterbilk, mit viel Reformer-Pilates und Barre. Im Rheinpark Golzheim gibt es Outdoor-Bootcamps, und mit demselben Abo trainierst du auch in Neuss, Meerbusch und Wuppertal.
 
+<details class="lees-meer">
+<summary>Mehr lesen</summary>
+
 ### Wo
 
 Ein gutes Angebot, vor allem in der Innenstadt, in Carlstadt, Pempelfort, Unterbilk und Flingern. Eine kleine Auswahl: Reformer-Pilates bei égoïste, JOSEF P, Roform und corelab, Lagree bei Fitbodylab und Barre bei YOUPILA und the MOVE STUDIO. Dazu Indoor-Cycling bei BECYCLE, Hot Workouts bei Burn Baby Burn und Krafttraining bei BEAT81.
 
-[Alle Studios in Düsseldorf nach Stadtteil und Sportart ansehen.](/de/classpass-duesseldorf/)
+<h3>Nach Stadtteil</h3>
+
+- **Innenstadt, Altstadt und Carlstadt:** Reformer-Pilates bei égoïste in der Bastionstraße und bei Vela Pilates in der Citadellstraße. Indoor-Cycling, Reformer-Pilates und Barre bei BECYCLE und Yoga und Pilates bei oxy studio in der Oststraße. Dazu Workouts bei the MOVE STUDIO in der Worringer Straße, Krafttraining bei BEAT81 HYBRID in der Kreuzstraße und Indoor-Cycling bei BEAT81 RIDE in der Corneliusstraße. In der Friedrichstadt trainierst du für HYROX im Pace Club.
+- **Pempelfort, Derendorf und Golzheim:** Roform bei Rostudios in der Nordstraße, Reformer-Pilates und Barre bei YOUPILA in der Derendorfer Straße und der Jülicher Straße und BEAT81 RIDE und HYBRID am Rochusmarkt. Yoga bei YogaKula und VAYU yoga &amp; more, Lagree bei Fitbodylab und Kurse für Schwangere und Mamas bei MAELA. Im Rheinpark Golzheim trainierst du draußen bei Original Bootcamp und Parkletix.
+- **Unterbilk, Bilk und Friedrichstadt:** Reformer-Pilates bei égoïste in der Friedenstraße, bei YTTP Reformer und YOUPILA in der Kronprinzenstraße und bei corelab in der Merowingerstraße. Barre bei YOUPILA in der Bürgerstraße, Hot Workouts bei Burn Baby Burn in der Quirinstraße und Kampfkunst, Fitness-Kurse und Tanz bei ChriTa Sports in der Hüttenstraße.
+- **Flingern und Düsseltal:** Roform bei Rostudios und Hot Yoga und Pilates bei SLOW BURN STUDIO in der Ackerstraße, Yoga bei Inside Flow Studio und yogaloft, Pilates und Boxen bei Ageless Body an der Grafenberger Allee. Outdoor-Bootcamp bei Power Tiger und HYRAYSE, Functional Training und HYROX in der Box 360 und Kraftsport bei ELEVATE.
+- **Oberkassel:** Reformer-Pilates bei JOSEF P in der Dominikanerstraße, Yoga bei Palmhouse Yoga an der Luegallee und bei YogaKitchen in der Oberkasseler Straße.
+- **Umland:** Reformer-Pilates bei Levae in Neuss und miucoco in Meerbusch, égoïste und Kraftbunker in Wuppertal, CrossFit und eine Running Crew in Krefeld, Pole und Aerial bei LIFT OFF und Pilates bei alignher in Mönchengladbach, Outdoor-Kurse bei Parkletix in Monheim und Langenfeld und Pilates bei zykla in Viersen.
 
 [Teste ClassPass 1 Monat gratis mit 10 Workouts und buche Studios in Düsseldorf.](/go/classpass-de/?epi=fgg-de-duesseldorf)
 
 ### Das bekommst du
 
 Das Standard-Abo kostet in Düsseldorf 59 € im Monat für 42 Credits. Neu bei ClassPass? Dann testest du zuerst 1 Monat gratis mit 10 Workouts. Wie die Credits funktionieren, liest du unter [ClassPass-Credits erklärt](/de/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/de/classpass/">Alles über ClassPass</a>
@@ -346,7 +358,7 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 
 Nimm ClassPass. Dort findest du viele Studios für Pilates, Barre, Yoga und HYROX.
 
-[Studios nach Stadtteil](/de/classpass-duesseldorf/)
+[Studios nach Stadtteil](/de/duesseldorf/#classpass)
 
 </div>
 
@@ -394,7 +406,7 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 <details open>
 <summary>Wo gibt es in Düsseldorf viele ClassPass-Studios?</summary>
 
-Vor allem in der Innenstadt, in Carlstadt, Pempelfort, Unterbilk, Flingern und Oberkassel. Eine Auswahl pro Stadtteil findest du unter [ClassPass in Düsseldorf](/de/classpass-duesseldorf/).
+Vor allem in der Innenstadt, in Carlstadt, Pempelfort, Unterbilk, Flingern und Oberkassel. Eine Auswahl pro Stadtteil findest du unter [ClassPass in Düsseldorf](/de/duesseldorf/#classpass).
 
 </details>
 

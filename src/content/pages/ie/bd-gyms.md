@@ -73,7 +73,11 @@ Only training once? A guest pass costs €10 a day at reception. You need to be 
 - **6 and 12 months:** paid upfront and not refundable, except within 14 days if you haven't used the gym.
 - **Pausing:** only a 12-month membership can be paused, on medical grounds with a doctor's note, for up to 6 months. Monthly memberships can't be paused.
 
-Step by step: [Cancel BD Gyms](/ie/cancel-bd-gyms/).
+<h3>How to cancel</h3>
+
+1. **Email the membership team** at least two weeks before your next payment.
+2. **Tell your bank** if you pay by direct debit.
+3. **Keep the confirmation.**
 
 <h2 id="age">Minimum age</h2>
 

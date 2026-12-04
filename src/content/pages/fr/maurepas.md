@@ -52,6 +52,9 @@ Des cours et des séances en salle avec un seul abonnement à crédits.
 
 Pas de studio à Maurepas même, mais du Pilates Reformer tout près : Motiō Saint-Quentin-en-Yvelines à Trappes (tous niveaux), et au Mesnil-Saint-Denis StudioDMN (8 personnes maximum) et Le Reformer by LK (5 personnes maximum).
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios autour de Maurepas.](/go/classpass-fr/?epi=fgg-fr-maurepas)
 
 ### Bon pour
@@ -65,6 +68,8 @@ Pas de studio à Maurepas même, mais du Pilates Reformer tout près : Motiō Sa
 
 - Les studios du Mesnil-Saint-Denis n’ont que cinq à huit places : réserve quelques jours à l’avance
 - Pour le Pilates Reformer, les chaussettes antidérapantes sont presque toujours obligatoires
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-maurepas">Profitez de 10 séances gratuites en 14 jours</a>

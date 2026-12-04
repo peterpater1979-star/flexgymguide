@@ -122,12 +122,17 @@ Village Gym has a health club at the Silverlink in North Tyneside, with a gym fl
 
 A small choice, mostly gyms across Tyneside. In Newcastle itself there are HiiCLUB in Gosforth for group training, Reform Studio on the Quayside for reformer Pilates and barre, and yoga at MeditYoga. For gym visits there are Village Gym at Silverlink, which has a pool, Elswick Community Leisure Centre, Olympia Gym in Westerhope and Leisure United in Blakelaw and Bullocksteads. Nearby there are Anytime Fitness and 3d Health & Fitness in Gateshead, YMCA and Divine Inner Health yoga in North Shields, Snap Fitness in Whitley Bay, 38 Fitness in Jarrow and Leisure United in Sunderland.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 [See the studios in Newcastle on ClassPass.](https://classpass.com/search/newcastle-upon-tyne/fitness-classes/44sFtvnCPC3)
 
 In Newcastle the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Reformer Pilates on the Quayside, a health club in Gosforth and yoga studios in the city
 - Also gyms in Gateshead, North Shields, Whitley Bay and the rest of Tyneside
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

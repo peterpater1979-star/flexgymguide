@@ -248,6 +248,9 @@ The Crunch aan de Vlierweg in Noord heeft fitness, groepslessen als spinning, bo
 
 Een heel groot aanbod, verspreid over de hele stad: van pilates, yoga en spinning tot HIIT, boksen, dans en open gym bij Trainmore. Welke studio's er per buurt en per sport zijn, lees je op ClassPass in Amsterdam.
 
+<details class="lees-meer">
+<summary>Lees meer</summary>
+
 [Bekijk de studio's in Amsterdam per buurt en per sport.](/nl/classpass-amsterdam/)
 
 In Amsterdam kost het standaardabonnement € 69 per maand voor 47 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
@@ -255,6 +258,8 @@ In Amsterdam kost het standaardabonnement € 69 per maand voor 47 credits, en j
 - Studio's door heel Amsterdam: Oud-West, Centrum, de Jordaan, De Pijp, Oost, Oud-Zuid en Noord
 - Vooral veel pilates, maar ook yoga, spinning, krachttraining, boksen en open gym
 - Ook studio's in Amstelveen en Weesp
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>

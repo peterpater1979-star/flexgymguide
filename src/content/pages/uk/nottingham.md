@@ -148,8 +148,13 @@ Village Gym has a health club in Beeston, with a gym floor, a 25-metre indoor po
 
 In Nottingham the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 - Reformer Pilates in West Bridgford and the Lace Market, F45 at the Waterside and pole fitness in the city
 - Also gyms in Lenton, Mapperley, Colwick and the rest of Nottingham
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

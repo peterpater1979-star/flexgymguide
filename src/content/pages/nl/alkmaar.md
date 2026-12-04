@@ -95,6 +95,9 @@ fit20 heeft een studio in Alkmaar: één keer per week 20 minuten krachttraining
 
 Een overzichtelijk aanbod, vooral in en rond het centrum. Krachttraining, open gym en reformer pilates bij City Gym aan het Laat, yoga en pilates bij Bluebirds in de Pieterstraat, reformer pilates bij Studio Vitale, krachttraining en boksen bij Among Strong en dansles bij Dansstudio Dentro. Ook Snap Fitness aan de Edisonweg, dag en nacht open. Net buiten de stad: City Gym en Gym072 in Heerhugowaard en Your Fitmind in Heiloo, met kickboksen en circuittraining.
 
+<details class="lees-meer">
+<summary>Lees meer</summary>
+
 [Bekijk de studio's in Alkmaar op ClassPass.](https://classpass.com/search/alkmaar/fitness-classes/5b72jZbeZ83)
 
 In Alkmaar kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
@@ -102,6 +105,8 @@ In Alkmaar kost het standaardabonnement € 59 per maand voor 40 credits, en je 
 - Studio's in Alkmaar, Heerhugowaard en Heiloo: krachttraining, open gym, (reformer) pilates, yoga, boksen en dans
 - Werk of studeer je ook in Amsterdam of Haarlem? Daar heb je met hetzelfde abonnement veel meer keuze
 - Forenzen die ook in Amsterdam of Haarlem willen sporten
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>

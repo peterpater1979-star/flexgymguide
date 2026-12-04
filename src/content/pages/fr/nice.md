@@ -179,6 +179,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Surtout le centre et le Carré d’Or, mais aussi le Port et Cimiez. Beaucoup de Pilates, du renforcement musculaire et du yoga. Les studios par quartier et par sport sont sur ClassPass à Nice.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 Quelques studios par sport, entre autres :
 
 - Pilates : A CASA FIT, Studio A et Panterra
@@ -190,6 +193,8 @@ Quelques studios par sport, entre autres :
 [Voir les studios à Nice par quartier et par sport](/fr/classpass-nice/)
 
 À Nice, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-nice">Profitez de 10 séances gratuites en 14 jours</a>

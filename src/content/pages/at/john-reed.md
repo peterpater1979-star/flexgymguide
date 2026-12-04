@@ -47,7 +47,11 @@ Je nach Kategorie trainierst du auch in anderen JOHN REED Clubs, bei Gold's Gym 
 
 Du kündigst mit einem Monat Frist zum Ende der laufenden Trainingsperiode. Schließt du online ab, hast du 14 Tage Widerrufsrecht.
 
-Schritt für Schritt: [JOHN REED kündigen](/at/john-reed-kuendigen/).
+<h3>So kündigst du</h3>
+
+1. **Schau, wann deine Trainingsperiode endet.**
+2. **Kündige schriftlich**, auf dem Weg, den JOHN REED im Hilfebereich der Website nennt, oder per E-Mail.
+3. **Bewahr die Bestätigung auf** und prüf, zu welchem Datum dein Vertrag endet.
 
 <h2 id="wien">JOHN REED in Wien</h2>
 

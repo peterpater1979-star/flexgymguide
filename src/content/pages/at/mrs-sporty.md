@@ -44,7 +44,11 @@ Zum Probetraining brauchst du nur Sportkleidung und Sportschuhe. Schließt du ei
 
 Einen Einheitspreis gibt es nicht. Laufzeit und Preis wählst du im Club, deshalb sind die Preise laut Mrs.Sporty "sehr individuell". Frag beim Probetraining nach dem Monatsbeitrag, der Laufzeit und der Kündigungsfrist.
 
-Schritt für Schritt: [Mrs.Sporty kündigen](/at/mrs-sporty-kuendigen/).
+<h2 id="kuendigen">So kündigst du</h2>
+
+1. **Schau in deinen Vertrag:** Wie lange läuft er, und welche Frist gilt?
+2. **Kündige schriftlich bei deinem Club**, per Brief oder E-Mail, mit Name und gewünschtem Enddatum.
+3. **Bewahr die Bestätigung auf.**
 
 <h2 id="wien">Mrs.Sporty in Wien</h2>
 

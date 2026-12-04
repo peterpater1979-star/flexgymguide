@@ -100,6 +100,9 @@ Près d’Annemasse, ON AIR a un club à Cranves-Sales. Essential coûte 31,96 �
 
 Une petite offre : Air Flow Studio à Annemasse (pole dance, cerceau aérien, renforcement et mobilité, aussi en cours particuliers), et tout près deux studios de Pilates en petits groupes, El Pilates Studio à Cranves-Sales (Reformer et Mat, 8 personnes maximum) et ALOÏA à Ville-la-Grand.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios à Annemasse.](/go/classpass-fr/?epi=fgg-fr-annemasse)
 
 ### Bon pour
@@ -113,6 +116,8 @@ Une petite offre : Air Flow Studio à Annemasse (pole dance, cerceau aérien, re
 
 - Les cours de Pilates chez El Pilates Studio sont limités à 8 personnes : réserve quelques jours à l’avance
 - Pour le Pilates Reformer, les chaussettes antidérapantes sont presque toujours obligatoires
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-annemasse">Profitez de 10 séances gratuites en 14 jours</a>

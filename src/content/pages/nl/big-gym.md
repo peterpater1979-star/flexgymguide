@@ -82,7 +82,11 @@ BigGym zit ook in Almelo, Deventer, Enschede, Heerhugowaard, Hengelo, Hoogeveen,
 - **Verhuizen:** woon je meer dan 30 km van de dichtstbijzijnde BigGym, dan kun je je contract afkopen.
 - **Bedenktijd:** 14 dagen na online inschrijven.
 
-Stap voor stap: [BigGym opzeggen](/nl/big-gym-opzeggen/).
+<h3>Zo zeg je op</h3>
+
+1. **Open de BigGym-app** en zeg daar je lidmaatschap op. Per e-mail, telefoon of aan de balie telt niet.
+2. **Let op de opzegtermijn:** één periode van 4 weken, en bij een contract tegen het einde van de looptijd.
+3. **Bewaar de bevestiging** met de datum waarop je lidmaatschap stopt.
 
 <h2 id="classpass">BigGym of ClassPass?</h2>
 

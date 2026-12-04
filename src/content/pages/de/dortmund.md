@@ -203,6 +203,9 @@ fit20 hat ein Studio in Dortmund (Hagener Straße): einmal pro Woche 20 Minuten 
 
 In Dortmund ist ClassPass vor allem interessant, wenn du gern Yoga, Pilates oder Lagree machst oder draußen trainierst. Pendelst du im Ruhrgebiet, nutzt du dasselbe Abo auch in Bochum und Herne.
 
+<details class="lees-meer">
+<summary>Mehr lesen</summary>
+
 ### Wo
 
 Ein überschaubares Angebot. In Dortmund selbst gibt es Pilates und Yoga bei LiVeri Studio, Yoga bei Strahlkraft und Yoga-by-Linda, Lagree im Lagree Loft am Phoenixsee, Tanz bei Vi-Dance und Bootcamp draußen im Westpark bei Original Bootcamp. In der Umgebung kommen Reformer-Pilates bei Luma Room und Gym-Besuche bei Fitklusiv in Herne dazu, Yoga bei Strahlkraft und Yogability und Pilates bei The Pulseclub in Bochum und Gym-Besuche bei wellyou in Holzwickede.
@@ -212,6 +215,8 @@ Ein überschaubares Angebot. In Dortmund selbst gibt es Pilates und Yoga bei LiV
 ### Das bekommst du
 
 Das Standard-Abo kostet in Dortmund 59 € im Monat für 42 Credits. Neu bei ClassPass? Dann testest du zuerst 1 Monat gratis mit 10 Workouts. Wie die Credits funktionieren, liest du unter [ClassPass-Credits erklärt](/de/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/de/classpass/">Alles über ClassPass</a>

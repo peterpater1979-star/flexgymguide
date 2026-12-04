@@ -85,6 +85,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Une petite offre : Iron Bodyfit La Rochelle (avenue de la Porte Royale), séances d’électrostimulation avec un coach.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios à La Rochelle.](/go/classpass-fr/?epi=fgg-fr-la-rochelle)
 
 ### Bon pour
@@ -97,6 +100,8 @@ Une petite offre : Iron Bodyfit La Rochelle (avenue de la Porte Royale), séance
 ### À savoir
 
 - L’offre à La Rochelle est petite : regarde aussi les studios à Bordeaux ou à Nantes si tu y passes souvent
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-la-rochelle">Profitez de 10 séances gratuites en 14 jours</a>

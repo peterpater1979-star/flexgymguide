@@ -77,11 +77,16 @@ fit20 heeft een studio in Breda: één keer per week 20 minuten krachttraining m
 
 Een flink aanbod, vooral rond het station en in het centrum. Spinning, barre, yoga en pilates bij ML Studios aan de Gravinnen van Nassauboulevard, yoga bij You are the Buddha in het station, reformer pilates bij The Reform Room aan de Stationsweg en pilates en barre bij 10 MORE Pilates. Verder yoga bij The Yoga Loft (ook aerial) en Fullprana, boksen en krachttraining bij Levels aan het Spinveld, hiphop bij Collab Studio's en Snap Fitness aan de Tramsingel, dag en nacht open. In de regio: ToTheMax Gym in Terheijden en twee studio's in Etten-Leur.
 
+<details class="lees-meer">
+<summary>Lees meer</summary>
+
 [Bekijk de studio's in Breda op ClassPass.](https://classpass.com/search/breda/fitness-classes/4SkFexxzLnj)
 
 In Breda kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 - Studio's voor (reformer) pilates, barre, yoga, spinning, boksen, hiphop en krachttraining
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>

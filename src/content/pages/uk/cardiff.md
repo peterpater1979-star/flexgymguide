@@ -108,12 +108,17 @@ Village Gym has a health club next to the Village Hotel in Cardiff, with a gym f
 
 A smaller choice than in the big English cities, with a good mix. In the city centre there is Studio Tarw near Queen Street Station, a boutique studio for Pilates and strength. Pilates In Class is a women-only reformer Pilates studio, and B42 has functional fitness and a dedicated spin studio near Cardiff Bay. For strength and gym visits there are The Compound Gym, GymVision in Pontprennau, SOS Athletic Excellence, Flex Fitness at the Hilton and the gym at Laguna on Greyfriars Road, plus Village Gym, which has a pool. Nearby there are Arth in Penarth for group training and Snap Fitness in Barry.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 [See the studios in Cardiff on ClassPass.](https://classpass.com/search/cardiff/fitness-classes/5LxVPAxVvWB)
 
 - Boutique and reformer Pilates studios in the city centre, spin near Cardiff Bay
 - Gyms with ClassPass access, including Village Gym, and studios in Penarth and Barry
 
 How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

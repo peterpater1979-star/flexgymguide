@@ -171,7 +171,7 @@ Tanzen ist in Köln eine eigene Welt auf ClassPass. Eine Auswahl der Stile:
 
 - [Alles über ClassPass](/de/classpass/)
 - [ClassPass-Credits erklärt](/de/classpass-credits/)
-- [ClassPass in Düsseldorf](/de/classpass-duesseldorf/)
+- [ClassPass in Düsseldorf](/de/duesseldorf/#classpass)
 
 </div>
 

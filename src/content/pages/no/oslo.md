@@ -91,6 +91,9 @@ Priser og vilkår endres ofte. Sjekk alltid oppdatert informasjon hos tilbyderen
 
 Med ClassPass får du hver måned kreditter til timer og treningssenter hos studioer i byen. Bra hvis du liker variasjon og ikke vil binde deg til ett sted.
 
+<details class="lees-meer">
+<summary>Les mer</summary>
+
 ### Hvor
 
 Sentrum, Grünerløkka, Sagene og Frogner. Yoga og pilates, og også på Fornebu.
@@ -106,6 +109,8 @@ Sentrum, Grünerløkka, Sagene og Frogner. Yoga og pilates, og også på Fornebu
 
 - Hvor mange kreditter en time koster, avhenger av studioet og tidspunktet
 - Du kan si opp når som helst
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/no/classpass/">Alt om ClassPass</a>

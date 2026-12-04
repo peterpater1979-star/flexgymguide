@@ -77,11 +77,16 @@ fit20 heeft een studio in Arnhem: één keer per week 20 minuten krachttraining 
 
 Vooral kleinere studio's en personal training. In Arnhem zelf onder andere krachttraining en boksen bij YOU The Gym aan de Beekstraat, krachttraining bij Personal Fitness Nederland en Gelukkig Lijf aan de Snelliusweg, aerial en dans bij Aerial Studio in de Varkensstraat, bootcamp bij Lekkerbuiten.nu en aikido bij Jiki Shin Kan. In de regio: yoga bij Room4 Yoga in Velp, yoga en qigong bij Life-Force Yoga in Westervoort, HIT Personal Training in Elst, GoalTrainers in Wageningen en KI-Aikido in Bemmel.
 
+<details class="lees-meer">
+<summary>Lees meer</summary>
+
 [Bekijk de studio's in Arnhem op ClassPass.](https://classpass.com/search/arnhem/fitness-classes/3skPJ5A6cqV)
 
 In Arnhem kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 - Studio's in Arnhem en de regio: krachttraining, boksen, aerial, dans, bootcamp, yoga en aikido
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>

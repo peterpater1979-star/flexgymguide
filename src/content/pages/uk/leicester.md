@@ -108,10 +108,15 @@ David Lloyd has 2 health clubs in and around Leicester (Leicester Meridian and L
 
 A small choice. In the city there are STRONG Pilates on King Richards Road, a mix of reformer and rowing, and The Reformer Studio in Stoneygate for reformer Pilates and barre. For gym visits there are SYN Gym on New Walk, The Engine Room Fitness Centre and The Fitness Maison, a women-only gym. Around Leicester there are NIX Health and Fitness in East Goscote, South Charnwood Leisure Centre in Syston, which has a pool, Ashfield Pilates in Syston, Wanlip and Birstall and CJ Fitness in Desford.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 - Reformer Pilates in the city and Stoneygate
 - Gym visits in Leicester and the villages around it
 
 How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

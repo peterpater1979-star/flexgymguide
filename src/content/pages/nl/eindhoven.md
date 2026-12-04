@@ -97,11 +97,20 @@ fit20 heeft een studio in Eindhoven Centrum: één keer per week 20 minuten krac
 
 ## ClassPass in Eindhoven
 
-[Bekijk de studio's in Eindhoven per buurt en per sport.](/nl/classpass-eindhoven/)
+In Eindhoven kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
+
+<details class="lees-meer">
+<summary>Lees meer</summary>
+
+<h3>Per buurt</h3>
+
+- **Centrum en de Lichttoren:** In de Lichttoren zit Trainmore (Black Label), waar je via ClassPass in de gym traint en lessen volgt, en in hetzelfde gebouw dynamische reformer-pilates bij PILAT3S. Verder pilates bij THE R STUDIO in de Willem de Zwijgerstraat en bij Reformer Pilates Studio in de Lardinoisstraat, yoga bij Studio Slow Down aan de Marconilaan en personal training en krachttraining bij Active Club aan de Kleine Berg. Aan de Hoogstraat vind je twee pilatesstudio's: The Core Code, met ook lessen voor en na de zwangerschap, en reform040.
+- **Strijp-S en Strijp:** Aan de Philitelaan zitten House of Motus, voor pilates, reformer en yoga, The Kickboxing Society, voor kickboksen in groepsverband, en District-S, voor trainen onder begeleiding van personal trainers. Op Strijp-S vind je ook Trainmore (Black Label) aan het Machinekamerplein en krachttraining en boksen bij Elements040 aan de Torenallee. Aan de Hurksestraat zit Pro Studio Pilates, een reformer-studio alleen voor vrouwen.
+- **Stratum en Zuid:** Aan de Stratumsedijk train je bij Health First Club, met pilates en krachttraining in een rustige gym, en doe je EMS-training bij Volt Gym. Trifecta Sport aan de Fazantlaan combineert krachttraining en boksen in een circuit, en Personal Fitness Nederland heeft een studio aan de Aalsterweg.
+- **Noord:** Paaldans en groepsfitness bij SEP aan de Thorvaldsenlaan, karate bij De La Vega Kenpo Karate aan de De Waghemakerstraat en krachttraining bij Personal Fitness Nederland aan de Rapenlandstraat.
+- **Rond Eindhoven:** Reformer-pilates bij Club Reform in Oirschot en kleine groepstrainingen bij Personal Fitness Nederland in Nuenen.
 
 [Bekijk de studio's in Eindhoven op ClassPass.](https://classpass.com/search/eindhoven/fitness-classes/5m9jQQxE7jD)
-
-In Eindhoven kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 - Studio's in het centrum (onder meer bij de Lichttoren), op Strijp-S, in Stratum en daarbuiten
 - Vooral veel (reformer) pilates en krachttraining, maar ook yoga, kickboksen, karate en paaldans
@@ -110,6 +119,8 @@ In Eindhoven kost het standaardabonnement € 59 per maand voor 40 credits, en j
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Gratis proefles</p>
 </div>
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>
@@ -167,7 +178,7 @@ Basic-Fit is een voordelige sportschoolketen met meer dan 250 clubs in Nederland
 Wil je vooral groepslessen volgen, dan heb je in Eindhoven twee routes:
 
 - **In een sportschool:** bij [SportCity](#sportcity) (Gerarduskerk, Mecklenburgstraat en Bisschop Bekkerslaan) zitten alle live groepslessen in je lidmaatschap. Bij [Trainmore](/nl/trainmore/) in de Lichttoren en op Strijp-S doe je ook mee aan groepslessen. Je traint dan steeds in dezelfde club.
-- **Met ClassPass bij studio's:** je wisselt tussen lessen bij verschillende studio's. Denk aan pilates bij House of Motus of THE R STUDIO, yoga bij Studio Slow Down, kickboksen bij The Kickboxing Society en krachttraining in kleine groepen bij Trifecta Sport of Elements040. Alle studio's per buurt en per sport staan in [ClassPass in Eindhoven](/nl/classpass-eindhoven/).
+- **Met ClassPass bij studio's:** je wisselt tussen lessen bij verschillende studio's. Denk aan pilates bij House of Motus of THE R STUDIO, yoga bij Studio Slow Down, kickboksen bij The Kickboxing Society en krachttraining in kleine groepen bij Trifecta Sport of Elements040. Alle studio's per buurt en per sport staan in [ClassPass in Eindhoven](/nl/eindhoven/#classpass).
 
 Twijfel je? Wil je één soort les vaak doen, dan is een sportschool met groepslessen meestal goedkoper. Wil je afwisseling, dan past ClassPass beter.
 

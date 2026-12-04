@@ -60,7 +60,11 @@ Günstiger pro Monat. Kündige mindestens einen Monat vor Ende der Laufzeit, son
 
 </div>
 
-Schritt für Schritt: [EASYFITNESS kündigen](/de/easyfitness-kuendigen/).
+<h3>So kündigst du</h3>
+
+1. **Schau in deinen Vertrag:** Welcher Tarif, und wann endet die Laufzeit?
+2. **Kündige bei deinem Studio**, per E-Mail, Brief oder auf dem Weg, den dein Studio angibt.
+3. **Bewahr die Bestätigung auf** und prüf, zu welchem Datum dein Vertrag endet.
 
 <h2 id="staedte">EASYFITNESS in deiner Stadt</h2>
 
@@ -81,7 +85,7 @@ Trainierst du oft im selben Studio, ist eine Kette wie EASYFITNESS meist günsti
 
 Du kannst ClassPass 1 Monat gratis mit 10 Workouts testen.
 
-**ClassPass in deiner Stadt:** [Berlin](/de/classpass-berlin/) · [Hamburg](/de/classpass-hamburg/) · [München](/de/classpass-muenchen/) · [Frankfurt](/de/classpass-frankfurt/) · [Köln](/de/classpass-koeln/) · [Düsseldorf](/de/classpass-duesseldorf/) · [Stuttgart](/de/classpass-stuttgart/) · [Leipzig](/de/classpass-leipzig/)
+**ClassPass in deiner Stadt:** [Berlin](/de/classpass-berlin/) · [Hamburg](/de/classpass-hamburg/) · [München](/de/classpass-muenchen/) · [Frankfurt](/de/frankfurt/#classpass) · [Köln](/de/classpass-koeln/) · [Düsseldorf](/de/duesseldorf/#classpass) · [Stuttgart](/de/stuttgart/#classpass) · [Leipzig](/de/leipzig/#classpass)
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/classpass/">ClassPass ansehen</a>

@@ -100,6 +100,9 @@ Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaine
 
 Une petite offre : Studio Pilates Arras (rue Émile Legrelle), avec des cours de Pilates pour tous les niveaux.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios à Arras.](/go/classpass-fr/?epi=fgg-fr-arras)
 
 ### Bon pour
@@ -112,6 +115,8 @@ Une petite offre : Studio Pilates Arras (rue Émile Legrelle), avec des cours de
 ### À savoir
 
 - L’offre à Arras est petite : regarde aussi les studios à Lille si tu y passes souvent
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-arras">Profitez de 10 séances gratuites en 14 jours</a>

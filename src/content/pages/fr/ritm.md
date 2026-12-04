@@ -76,7 +76,12 @@ Les clubs sont ouverts 7j/7, et les jours fériés aux horaires du dimanche (sau
 - **Comment résilier** : par lettre recommandée avec accusé de réception, au moins 10 jours avant le prélèvement, à l’adresse indiquée dans les conditions générales de vente. Pendant le mois de préavis, tu peux encore t’entraîner.
 - **À savoir** : les frais d’inscription ne sont jamais remboursés. Le club peut demander une empreinte de carte bancaire, ou sinon un mois de caution. Un badge perdu ou non rendu coûte 15 €.
 
-Tout le détail : [Résilier RITM](/fr/resilier-ritm/).
+<h3>Comment résilier</h3>
+
+1. **Vérifie ta formule.** Liberté ou Essentiel ?
+2. **Envoie une lettre recommandée** avec accusé de réception à l'adresse indiquée dans les conditions générales de vente de RITM.
+3. **Envoie-la à temps :** au moins 10 jours avant le prochain prélèvement.
+4. **Garde l'accusé de réception.**
 
 <h2 id="choix">RITM, WellNess Sport Club ou ClassPass ?</h2>
 
@@ -112,7 +117,7 @@ Idéal si tu aimes varier les studios et que tu fais du sport une à trois fois 
 
 </div>
 
-**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/classpass-marseille/) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/classpass-bordeaux/) · [Lille](/fr/classpass-lille/) · [Nantes](/fr/classpass-nantes/) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/classpass-montpellier/) · [Strasbourg](/fr/classpass-strasbourg/) · [Aix-en-Provence](/fr/classpass-aix-en-provence/)
+**ClassPass dans ta ville :** [Paris](/fr/classpass-paris/) · [Lyon](/fr/classpass-lyon/) · [Marseille](/fr/marseille/#classpass) · [Toulouse](/fr/classpass-toulouse/) · [Bordeaux](/fr/bordeaux/#classpass) · [Lille](/fr/lille/#classpass) · [Nantes](/fr/nantes/#classpass) · [Nice](/fr/classpass-nice/) · [Montpellier](/fr/montpellier/#classpass) · [Strasbourg](/fr/strasbourg/#classpass) · [Aix-en-Provence](/fr/aix-en-provence/#classpass)
 
 ## Questions fréquentes
 
