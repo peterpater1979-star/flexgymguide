@@ -129,6 +129,9 @@ Os preços e as condições mudam com frequência. Confirma sempre a situação 
 
 Com o ClassPass recebes todos os meses créditos para aulas e treinos em estúdios e ginásios da cidade. Ideal se gostas de variar e não queres ficar preso a um só sítio.
 
+<details class="lees-meer">
+<summary>Ler mais</summary>
+
 ### Onde
 
 Por enquanto uma oferta pequena, sobretudo ginásios e treino de força. Vê na app o que há perto de ti.
@@ -144,6 +147,8 @@ Por enquanto uma oferta pequena, sobretudo ginásios e treino de força. Vê na 
 
 - Os créditos por aula dependem do estúdio e da hora
 - Cancelas quando quiseres
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/pt/classpass/">Tudo sobre o ClassPass</a>

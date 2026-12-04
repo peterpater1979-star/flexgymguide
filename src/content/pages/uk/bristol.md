@@ -136,12 +136,17 @@ Village Gym has a health club in Bristol with a gym floor, an indoor pool, a sau
 
 A mix of gyms and smaller studios, spread across Bristol and the surrounding area, from the Harbourside and Clifton to Stoke Gifford, Bradley Stoke and Keynsham. Here is a small selection. For reformer Pilates there is Soul Pilates at Paintworks, and for boxing workouts there is Fight Klub in Henbury and Patchway. For gym visits there are Workout Bristol on the Harbourside, Nuffield Health on Queens Road and in Stoke Gifford, and Village Gym, which has a pool. Further out there is Team Bath at the University of Bath.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 [See the studios in Bristol on ClassPass.](https://classpass.com/search/bristol/fitness-classes/4uDXi4qMjHy)
 
 In Bristol the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Reformer Pilates, barre, yoga, spin, boxing and CrossFit in Clifton, Cotham, Harbourside, Bedminster, Bishopston and St Philip's
 - Also studios in Bath, Keynsham and the rest of the area
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

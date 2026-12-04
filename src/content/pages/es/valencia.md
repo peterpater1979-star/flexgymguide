@@ -218,11 +218,16 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 
 En Valencia, el plan estándar cuesta 49 € al mes por 30 créditos, y puedes probar 14 días gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
 
+<details class="lees-meer">
+<summary>Leer más</summary>
+
 ### Dónde
 
 Sobre todo en Ruzafa y L’Eixample, y también en Ciutat Vella, El Carmen, Benimaclet, El Pla del Real, Campanar y Camins al Grau, con clases al aire libre en el jardín del Turia. Los estudios por deporte están en ClassPass en Valencia.
 
 [Ver los estudios de Valencia por deporte](/es/classpass-valencia/)
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-valencia">Prueba 10 sesiones gratis en 14 días</a>

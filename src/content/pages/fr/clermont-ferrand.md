@@ -184,6 +184,9 @@ Près de Clermont-Ferrand, L’Appart Fitness a une salle à Aubière. L’abonn
 
 Une petite offre, mais variée :
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 - **Pilates Reformer** : The New Me rue la Tour-d’Auvergne
 - **Yoga et étirements** : DHARMA YOGA rue de Gravenoire (aussi du yoga postnatal) et Sensorium Studio rue Michel-Rocard
 - **Accès à la salle** : Nemea Health Club à Fontgiève et à Cournon-d’Auvergne, avec musculation et étirements
@@ -202,6 +205,8 @@ Une petite offre, mais variée :
 
 - Pour le Reformer, prends des chaussettes antidérapantes et réserve quelques jours à l’avance
 - Nemea a deux adresses : vérifie bien laquelle tu réserves
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-clermont-ferrand">Profitez de 10 séances gratuites en 14 jours</a>

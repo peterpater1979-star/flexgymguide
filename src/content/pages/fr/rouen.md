@@ -97,6 +97,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Surtout dans le centre et aux Docks 76, avec par sport :
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 - **Pilates Reformer** : deux studios The New Me, rue Rollon et place du Général-de-Gaulle, et des cours de Pilates chez Lab.Rouen rue de l’Ancienne-Prison
 - **Renforcement en petit groupe** : Lab.Rouen, et Gym One rue de Fontenelle (coaching privé et boxe)
 - **Accès à la salle** : Accrosport aux Docks 76, avec cardio, musculation et vélo
@@ -115,6 +118,8 @@ Surtout dans le centre et aux Docks 76, avec par sport :
 
 - Chez The New Me, les chaussettes antidérapantes sont obligatoires pour le Reformer (en vente sur place)
 - The New Me a deux adresses à Rouen : vérifie bien laquelle tu réserves
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-rouen">Profitez de 10 séances gratuites en 14 jours</a>

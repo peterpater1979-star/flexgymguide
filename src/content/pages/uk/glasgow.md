@@ -136,11 +136,16 @@ Village Gym has a health club in Glasgow with a gym floor, an indoor pool, a sau
 
 A good choice, with lots of reformer Pilates, mostly in the city centre, the West End, the Southside and Tradeston, and also in Clydebank and Motherwell. Here is a small selection. For reformer Pilates there are The Holistic Warehouse in Tradeston, Dalmarnock and Clydebank, LÙTH Reformer and Haus of Pilates at Silverburn. For Lagree there is Aura Lagree Studio, and for barre there is Bodi Barre Studio. You can do yoga at The Yoga Barn, UNRULY Yoga and Hope Studio, group training at F45 and Cavefit and gym visits at Future Fitness in Shawlands.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 [See the studios in Glasgow on ClassPass.](https://classpass.com/search/glasgow/fitness-classes/653X6hwJxgf)
 
 In Glasgow the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Studios in the city centre, Finnieston, the Southside and the West End
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

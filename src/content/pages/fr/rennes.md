@@ -148,6 +148,9 @@ Près de Rennes, ON AIR a un club à Saint-Grégoire. Essential coûte 31,96 €
 
 Surtout dans le centre (Victor-Hugo, Jean-Janvier, Tour-d’Auvergne, Laennec), et aussi à Cesson-Sévigné, où l’on trouve même des cours de natation. Une sélection par sport, entre autres :
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 - **Pilates** : Pilates Reformer chez The New Me avenue Jean-Janvier et chez Toda Studio rue Victor-Hugo (avec un healthy bar), et aussi Cambre Studio rue Beaumanoir
 - **Yoga** et **barre** : Cambre Studio, dans un appartement lumineux rue Beaumanoir
 - **Renforcement et bootcamp** : Jomo Studio boulevard de la Tour-d’Auvergne (bootcamp de 50 minutes, cardio et renforcement)
@@ -161,6 +164,8 @@ Surtout dans le centre (Victor-Hugo, Jean-Janvier, Tour-d’Auvergne, Laennec), 
 ### À savoir
 
 - Pour le Reformer, des chaussettes antidérapantes sont souvent obligatoires : prends-en une paire ou achète-la sur place
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-rennes">Profitez de 10 séances gratuites en 14 jours</a>

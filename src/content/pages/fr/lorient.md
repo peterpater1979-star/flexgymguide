@@ -148,9 +148,14 @@ Près de Lorient, Wefit.club a deux clubs, à Guidel et à Locmiquélic, avec mu
 
 Une petite offre : Rythme Yoga Lorient (rue du Sous-Marin Vénus), un studio de yoga chaleureux, ouvert depuis 2022.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios à Lorient.](/go/classpass-fr/?epi=fgg-fr-lorient)
 
 À Lorient, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-lorient">Profitez de 10 séances gratuites en 14 jours</a>

@@ -165,6 +165,9 @@ Preise und Bedingungen ändern sich regelmäßig. Prüfe die aktuellen Angaben i
 
 Mit ClassPass bekommst du jeden Monat Credits, die du für Kurse und Gym-Besuche in Studios in der ganzen Stadt einlöst. Ideal, wenn du gern abwechselst und dich nicht an einen Ort binden willst.
 
+<details class="lees-meer">
+<summary>Mehr lesen</summary>
+
 ### Wo
 
 Viele Studios in der Inneren Stadt, in Mariahilf, Neubau, der Josefstadt und am Alsergrund, von Reformer-Pilates und Lagree bis Yoga, Bootcamp, Tanz und Gym-Besuchen, dazu Massage, Sauna und Beauty-Termine. Welche Studios es in welchem Bezirk gibt, liest du unter ClassPass in Wien.
@@ -189,6 +192,8 @@ Viele Studios in der Inneren Stadt, in Mariahilf, Neubau, der Josefstadt und am 
 
 - Die Credits pro Kurs unterscheiden sich je nach Studio und Uhrzeit
 - Nicht genutzte Credits kannst du einen Monat mitnehmen. Nutzt du sie dann nicht, verfallen sie
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/at/classpass/">Alles über ClassPass</a>

@@ -229,11 +229,16 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 
 En Barcelona, el plan estándar cuesta 59 € al mes por 37 créditos, y puedes probar 14 días gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
 
+<details class="lees-meer">
+<summary>Leer más</summary>
+
 ### Dónde
 
 Eixample, Poblenou, Sarrià-Sant Gervasi, Gràcia, Ciutat Vella y Sants. Yoga, Pilates, fuerza y barre, y también en Badalona. Los estudios por barrio y por deporte están en ClassPass en Barcelona.
 
 [Ver los estudios de Barcelona por barrio y por deporte](/es/classpass-barcelona/)
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-barcelona">Prueba 10 sesiones gratis en 14 días</a>

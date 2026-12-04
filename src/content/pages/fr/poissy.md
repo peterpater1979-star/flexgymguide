@@ -68,6 +68,9 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 Pas de studio à Poissy même, mais deux adresses tout près : L’Appart Fitness à Orgeval (salle de sport en accès libre, appareils Technogym et Matrix) et The New Me à Saint-Germain-en-Laye (place du Marché Neuf), studio de Pilates Reformer avec café.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios autour de Poissy.](/go/classpass-fr/?epi=fgg-fr-poissy)
 
 ### Bon pour
@@ -82,6 +85,8 @@ Pas de studio à Poissy même, mais deux adresses tout près : L’Appart Fitnes
 
 - Pour le Pilates Reformer, les chaussettes antidérapantes sont presque toujours obligatoires
 - Les cours de Reformer ont peu de places : réserve quelques jours à l’avance
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-poissy">Profitez de 10 séances gratuites en 14 jours</a>

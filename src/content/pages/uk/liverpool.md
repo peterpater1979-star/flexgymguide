@@ -122,11 +122,16 @@ Village Gym has a health club in Liverpool and another on the Wirral. Both have 
 
 A good mix of boutique studios and gyms, mostly in the city centre, the Baltic Triangle, Wavertree and Allerton, with gyms also on the Wirral and in St Helens. Here is a small selection. For HIIT there is Barry's at Flannels, and for indoor cycling there are RYDE and 360 Cycle. For reformer Pilates there are Bayse Reformer Pilates, Nova Core Wellness and Serenity Studio. You can also do group classes at Rise Fitness, women-only training at PowHer, strength training at Elev8 and bouldering at The Climbing Hangar, plus gym visits at Anytime Fitness.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 [See the studios in Liverpool on ClassPass.](https://classpass.com/search/liverpool/fitness-classes/5jN8Kn7KeBy)
 
 In Liverpool the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Studios in the city and on the Wirral
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

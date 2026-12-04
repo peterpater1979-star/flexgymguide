@@ -122,10 +122,15 @@ Village Gym has a health club next to the Village Hotel in Bournemouth, with a g
 
 A small choice, spread over Bournemouth, Poole and Christchurch. Yoga Lounge on Christchurch Road has hot, warm and aerial yoga, RestAura Reformer in Winton has reformer Pilates, and Wassmuffin Martial Arts Academy is in Boscombe. BCUK runs outdoor bootcamps in Queen's Park and Whitecliff Park. For gym visits there are Village Gym on Deansleigh Road, Bayside Fitness Club, SoCal Gym and Sport BU at Bournemouth University in Poole, The Junction in Broadstone, Anytime Fitness and Snap Fitness in Christchurch, and New Milton Health and Leisure.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 - Yoga and reformer Pilates in Boscombe and Winton
 - Gym visits in Bournemouth, Poole, Broadstone and Christchurch
 
 How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

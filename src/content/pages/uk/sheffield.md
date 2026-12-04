@@ -122,12 +122,17 @@ Virgin Active has a health club at Broadfield Park, with a 25-metre pool, a saun
 
 A good choice, mostly in the city centre, Kelham Island, Ecclesall Road and around Abbeydale Road, and also in Rotherham nearby. Here is a small selection. For reformer Pilates there are PILAT3S, Home Of Pilates and Handsworth Reformer. For yoga there are R1SE Urban Yoga, Soul Fire Yoga and Power Of Yoga. You can do group training at MVMENT and Prime Mover Fitness, or gym visits at Nuffield Health and The Fitness Club. In Rotherham there is Opus Pilates & Barre Studio.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 [See the studios in Sheffield on ClassPass.](https://classpass.com/search/sheffield/fitness-classes/4xhPKQg3jx3)
 
 In Sheffield the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Yoga and reformer Pilates in the city centre, Kelham Island, Broomhall and Handsworth
 - Also studios in Greenhill, Totley and nearby Rotherham
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

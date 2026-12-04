@@ -143,6 +143,9 @@ Près de Nîmes, Neoness a un club à Marguerittes. Access coûte 29,99 € et P
 
 Une petite offre pour l’instant :
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 - **Yoga et étirements** : Villa Yoga Nîmes rue des Loisirs, un studio simple et accessible, avec des cours dynamiques et des cours plus doux, ouvert aux débutants comme aux confirmés
 
 Tu vas souvent à Montpellier ? Là-bas, tes crédits te donnent accès à beaucoup plus de studios : Pilates Reformer, yoga, renforcement et salles de sport. Voir [ClassPass à Montpellier](/fr/montpellier/#classpass).
@@ -160,6 +163,8 @@ Tu vas souvent à Montpellier ? Là-bas, tes crédits te donnent accès à beauc
 ### À savoir
 
 - Avec une seule adresse à Nîmes, regarde d’abord le planning de Villa Yoga dans l’application avant de t’abonner
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-nimes">Profitez de 10 séances gratuites en 14 jours</a>

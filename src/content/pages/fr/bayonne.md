@@ -113,6 +113,9 @@ Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaine
 
 En ville, AOC Yoga (rue de Gramont, yoga en français et en anglais). L’essentiel de l’offre est à Biarritz, à 10 minutes : YOGANG (yoga, aussi en version chaude, et Pilates), AOC Yoga, Maison Sportive (Pilates), QG Boxing Gym (cardio-boxing) et le club premium Mouvement (musculation, natation). À Anglet, L’Escale Electrofit propose de l’électrostimulation.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios à Bayonne.](/go/classpass-fr/?epi=fgg-fr-bayonne)
 
 ### Bon pour
@@ -126,6 +129,8 @@ En ville, AOC Yoga (rue de Gramont, yoga en français et en anglais). L’essent
 
 - Une grande partie de l’offre est à Biarritz : regarde bien l’adresse au moment de réserver
 - AOC Yoga a des adresses à Bayonne et à Biarritz, avec des cours en français et en anglais
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bayonne">Profitez de 10 séances gratuites en 14 jours</a>

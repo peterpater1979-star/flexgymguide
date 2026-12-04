@@ -211,6 +211,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Presqu’île, Croix-Rousse, la Part-Dieu, les Brotteaux et la Guillotière. Surtout du yoga et du Pilates, et aussi à Villeurbanne et Caluire. Les studios par quartier et par sport sont sur ClassPass à Lyon.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 Quelques studios par sport, entre autres :
 
 - Pilates et Lagree : REFORME - Studio Lagree, The New Me et Casa Pilates
@@ -222,6 +225,8 @@ Quelques studios par sport, entre autres :
 [Voir les studios à Lyon par quartier et par sport](/fr/classpass-lyon/)
 
 À Lyon, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-lyon">Profitez de 10 séances gratuites en 14 jours</a>

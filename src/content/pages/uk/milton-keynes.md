@@ -136,10 +136,15 @@ David Lloyd has a health club in Milton Keynes, with group classes and a pool. E
 
 A small choice. You can book gym visits at Nuffield Health on Marlborough Gate and Willen Lake Health Club, sessions at The Body MOT Studio in Midsummer Place and martial arts with KMDT at Shenley Leisure Centre. There are hardly any boutique studios on ClassPass here yet, so ClassPass mainly suits you if you also train in other cities, for example in London.
 
+<details class="lees-meer">
+<summary>Read more</summary>
+
 - Gym visits at Nuffield Health and Willen Lake
 - Your credits also work in London and the rest of the UK
 
 How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/uk/classpass/">All about ClassPass</a>

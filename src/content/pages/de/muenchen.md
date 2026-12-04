@@ -273,6 +273,9 @@ Functional Training in der Gruppe (RIDE und HYBRID), 4 Studios in München (Olym
 
 In München liegen viele ClassPass-Studios in der Maxvorstadt, in Schwabing und im Glockenbachviertel. Wohnst oder arbeitest du dort, hast du die Wahl zwischen Reformer-Pilates, Indoor-Cycling, Bootcamp und Yoga in Gehweite.
 
+<details class="lees-meer">
+<summary>Mehr lesen</summary>
+
 ### Wo
 
 Ein sehr großes Angebot, verteilt über die ganze Stadt, von Reformer-Pilates und Lagree bis Indoor-Cycling, Bootcamp, Yoga und Gym-Besuche. Welche Studios es in welchem Viertel gibt, liest du unter ClassPass in München.
@@ -282,6 +285,8 @@ Ein sehr großes Angebot, verteilt über die ganze Stadt, von Reformer-Pilates u
 ### Das bekommst du
 
 Das Standard-Abo kostet in München 59 € im Monat für 42 Credits. Neu bei ClassPass? Dann testest du zuerst 1 Monat gratis mit 10 Workouts. Wie die Credits funktionieren, liest du unter [ClassPass-Credits erklärt](/de/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/de/classpass/">Alles über ClassPass</a>

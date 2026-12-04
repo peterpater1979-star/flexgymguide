@@ -100,6 +100,9 @@ Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaine
 
 Une petite offre : Studio Pilates by Sarah Caux (boulevard Sainte-Barbe), Pilates et barre, surtout pour les femmes.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios à Dunkerque.](/go/classpass-fr/?epi=fgg-fr-dunkerque)
 
 ### Bon pour
@@ -112,6 +115,8 @@ Une petite offre : Studio Pilates by Sarah Caux (boulevard Sainte-Barbe), Pilate
 ### À savoir
 
 - L’offre à Dunkerque est petite : regarde aussi les studios à Lille si tu y passes souvent
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-dunkerque">Profitez de 10 séances gratuites en 14 jours</a>

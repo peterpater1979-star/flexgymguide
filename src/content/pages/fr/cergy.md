@@ -118,6 +118,9 @@ Près de Cergy, Gigafit a un club à Pierrelaye : 32 € toutes les 4 semaines a
 
 Une petite offre autour de Cergy : à Pontoise, [si] le pilates (rue Pierre Butin) et Share ur Coach (rue Albert Simon, coaching sportif), et à Jouy-le-Moutier, CrossFit Red Legion (CrossFit et HYROX).
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios autour de Cergy.](/go/classpass-fr/?epi=fgg-fr-cergy)
 
 ### Bon pour
@@ -130,6 +133,8 @@ Une petite offre autour de Cergy : à Pontoise, [si] le pilates (rue Pierre Buti
 ### À savoir
 
 - Les adresses sont à Pontoise et à Jouy-le-Moutier : regarde bien le trajet au moment de réserver
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-cergy">Profitez de 10 séances gratuites en 14 jours</a>

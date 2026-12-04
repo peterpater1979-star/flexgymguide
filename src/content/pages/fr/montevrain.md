@@ -52,6 +52,9 @@ Des cours et des séances en salle avec un seul abonnement à crédits.
 
 Pas de studio à Montévrain même, mais deux adresses tout près, à Lagny-sur-Marne : Magic Form (avenue du Général Leclerc), salle de sport avec musculation et cours de danse, et My Big Bang (rue Vacheresse), séances de 20 minutes en électrostimulation.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 [Essaie ClassPass gratuitement et réserve des studios autour de Montévrain.](/go/classpass-fr/?epi=fgg-fr-montevrain)
 
 ### Bon pour
@@ -63,6 +66,8 @@ Pas de studio à Montévrain même, mais deux adresses tout près, à Lagny-sur-
 ### À savoir
 
 - Les deux adresses sont à Lagny-sur-Marne : regarde bien le trajet au moment de réserver
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-montevrain">Profitez de 10 séances gratuites en 14 jours</a>

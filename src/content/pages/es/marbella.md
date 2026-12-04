@@ -97,6 +97,9 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 
 Con ClassPass recibes créditos cada mes para reservar clases y sesiones de gimnasio en estudios de la ciudad. Ideal si te gusta variar y no quieres atarte a un solo sitio.
 
+<details class="lees-meer">
+<summary>Leer más</summary>
+
 ### Dónde
 
 En el centro, la Milla de Oro, Nueva Andalucía y San Pedro Alcántara, y a lo largo de la N-340 hacia Estepona. Una selección por deporte, entre otros:
@@ -133,6 +136,8 @@ En el centro, la Milla de Oro, Nueva Andalucía y San Pedro Alcántara, y a lo l
 - En Pilates Reformer casi siempre piden calcetines antideslizantes
 - Puedes pasar los créditos no usados al mes siguiente; si tampoco los usas, caducan
 - Cancelas cuando quieras, antes de la fecha de renovación
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-marbella">Prueba 10 sesiones gratis en 14 días</a>

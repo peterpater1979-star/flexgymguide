@@ -161,6 +161,9 @@ Fitness Park tiene tres clubes en Murcia: Nueva Condomina, Atalayas y Alameda de
 
 Con ClassPass recibes créditos cada mes para reservar clases y sesiones de gimnasio en estudios de la ciudad. En Murcia la oferta es todavía pequeña:
 
+<details class="lees-meer">
+<summary>Leer más</summary>
+
 - **Entrenamiento en grupo**: 180 Training Club en la avenida Antonio Martínez Guirao y en el paseo de Florencia (Ronda Sur), con grupos por nivel
 - **Fuerza y EMS**: Total 20 en la calle Emigrante, con entrenamiento de fuerza y electroestimulación (EMS)
 
@@ -171,6 +174,8 @@ Con ClassPass recibes créditos cada mes para reservar clases y sesiones de gimn
 - Los créditos por clase dependen del estudio y de la hora
 - Tu plan funciona también en Madrid, Barcelona y en el extranjero
 - Cancelas cuando quieras
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-murcia">Prueba 10 sesiones gratis en 14 días</a>

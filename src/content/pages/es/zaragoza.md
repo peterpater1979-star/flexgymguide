@@ -193,6 +193,9 @@ Fitness Park tiene cinco clubes en Zaragoza: Puerto Venecia, Delicias, Goya, Act
 
 Con ClassPass recibes créditos cada mes para reservar clases y sesiones de gimnasio en estudios de la ciudad. En Zaragoza la oferta es todavía pequeña, sobre todo fuerza y entrenamiento funcional:
 
+<details class="lees-meer">
+<summary>Leer más</summary>
+
 - **Fuerza y gimnasio**: Rito Fit House en la calle Mariano Lagasca y en la avenida Juan Pablo II, y F45 Training en la plaza San Francisco y en la plaza Utrillas
 - **Pilates**: H3 en la calle Félix Latassa
 - **Yoga**: MENTO en el Casco Antiguo
@@ -204,6 +207,8 @@ Con ClassPass recibes créditos cada mes para reservar clases y sesiones de gimn
 - Los créditos por clase dependen del estudio y de la hora
 - Tu plan funciona también en Madrid, Barcelona y en el extranjero
 - Cancelas cuando quieras
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-zaragoza">Prueba 10 sesiones gratis en 14 días</a>

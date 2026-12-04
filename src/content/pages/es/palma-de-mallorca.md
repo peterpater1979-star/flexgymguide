@@ -136,6 +136,9 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 
 En Palma de Mallorca, el plan estándar cuesta 49 € al mes por 30 créditos, y puedes probar 14 días gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
 
+<details class="lees-meer">
+<summary>Leer más</summary>
+
 ### Dónde
 
 El centro, Santa Catalina, Ponent y Llevant, y también en Portals Nous, Palmanova y Coll d’en Rabassa. Una selección por deporte, entre otros:
@@ -151,6 +154,8 @@ El centro, Santa Catalina, Ponent y Llevant, y también en Portals Nous, Palmano
 - También **al aire libre**
 
 [Prueba ClassPass gratis y reserva estudios en Palma.](/go/classpass-es/?epi=fgg-es-palma-de-mallorca)
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-palma-de-mallorca">Prueba 10 sesiones gratis en 14 días</a>
