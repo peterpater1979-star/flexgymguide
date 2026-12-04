@@ -203,9 +203,12 @@ Trainmore Koninginneweg zit aan de Koninginneweg 29-31 in Amsterdam en is een Bl
 
 Op een vrijdag aan het eind van de middag was het redelijk druk, maar niet vol, en stond de muziek niet hard. Koffie en sportdrank stonden klaar bij de zithoek. Bekijk de actuele faciliteiten en openingstijden op de [clubpagina van Trainmore Koninginneweg](https://trainmore.com/nl-NL/clubs/amsterdam/koninginneweg/).
 
-<div class="sportfotos" style="grid-template-columns:repeat(2,1fr);max-width:48ch">
+<div class="sportfotos">
 <figure><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Herstelzone met massagepistolen en fauteuils" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><figcaption>Herstelzone</figcaption></figure>
-<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelrollers.webp" alt="Rollers in de herstelzone" width="1000" height="750" loading="lazy"><span class="fotocredit">Foto's: Peter</span></span><figcaption>Rollers</figcaption></figure>
+<figure><img src="/img/foto/trainmore-koninginneweg/herstelrollers.webp" alt="Rollers in de herstelzone" width="1000" height="750" loading="lazy"><figcaption>Rollers</figcaption></figure>
+<figure><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Trainingsvloer met sledebaan bij Trainmore Koninginneweg" width="1000" height="603" loading="lazy"><figcaption>Trainingsvloer</figcaption></figure>
+<figure><img src="/img/foto/trainmore-koninginneweg/rekken.webp" alt="Rekken met gekleurde plates bij Trainmore Koninginneweg" width="1000" height="655" loading="lazy"><figcaption>Rekken</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/hal.webp" alt="Hal met sledebaan en rekken bij Trainmore Koninginneweg" width="1000" height="641" loading="lazy"><span class="fotocredit">Foto's: Peter</span></span><figcaption>De hal</figcaption></figure>
 </div>
 
 <div class="aanbieder">
