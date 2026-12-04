@@ -23,7 +23,7 @@ Te das de baja en VivaGym en el área de clientes de la web. Si lo pides antes d
 | **Fecha de fin** | Final del mes en que pides la baja |
 | **Confirmación** | Por email de VivaGym |
 | **Desistimiento** | 14 días naturales si te apuntaste en la web |
-| **Permanencia** | Algunos clubes ofrecen una cuota con 12 meses de permanencia |
+| **Permanencia** | No, salvo la modalidad opcional de 12 meses en algunos clubes |
 
 <h2 id="pasos">Cómo darte de baja</h2>
 
@@ -32,7 +32,13 @@ Te das de baja en VivaGym en el área de clientes de la web. Si lo pides antes d
 3. **Espera el email de confirmación.** Sin ese email, la baja no está confirmada.
 4. **Guarda el email** y comprueba la fecha de fin.
 
-¿Tienes una cuota con 12 meses de permanencia? Entonces revisa tus condiciones antes de pedir la baja.
+<h2 id="permanencia">Con 12 meses de permanencia</h2>
+
+Las cuotas de VivaGym no tienen permanencia, salvo que en tu club elijas la modalidad con permanencia. Esa modalidad dura 12 meses y tiene una cuota más baja.
+
+- **Baja antes de tiempo:** puedes darte de baja cuando quieras. Pagas una vez 40 € por baja anticipada, no los meses que faltan.
+- **Renovación:** VivaGym te avisa por email al menos 30 días antes del final. Si no te das de baja antes del día 15 o 20 del mes anterior, se renueva otros 12 meses.
+- **Pago:** solo con tarjeta bancaria, no con domiciliación.
 
 <h2 id="saber">Bueno saber</h2>
 
@@ -42,7 +48,7 @@ Te das de baja en VivaGym en el área de clientes de la web. Si lo pides antes d
 - **Volver más tarde.** Si vuelves después de la baja, pagas otra vez la matrícula al precio de ese momento.
 - **Taquilla.** Se da de baja con las mismas condiciones que tu cuota.
 
-<p class="klein">Fuente: <a href="/es/vivagym/">nuestra página sobre VivaGym</a>, con datos del contrato de VivaGym (versión del 13-05-2026) y vivagym.com (diciembre de 2026). Comprueba siempre las condiciones actuales con VivaGym.</p>
+<p class="klein">Fuente: <a href="/es/vivagym/">nuestra página sobre VivaGym</a>, con datos del <a href="https://www.vivagym.com/es-es/contrato-y-desistimiento/">contrato de VivaGym</a> (actualizado el 30-09-2026), consultado en diciembre de 2026. Comprueba siempre las condiciones actuales con VivaGym.</p>
 
 <h2 id="alternativas">¿Y ahora? Alternativas sin permanencia</h2>
 
@@ -72,7 +78,7 @@ En el área de clientes de vivagym.com. La baja está confirmada cuando recibes 
 <details>
 <summary>¿VivaGym tiene permanencia?</summary>
 
-La cuota normal no. Algunos clubes ofrecen además una cuota con 12 meses de permanencia, a un precio mensual más bajo.
+La cuota normal no. Algunos clubes ofrecen además una modalidad con 12 meses de permanencia, a un precio mensual más bajo. Si te das de baja antes, pagas 40 € una vez.
 
 </details>
 
