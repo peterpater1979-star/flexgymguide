@@ -203,47 +203,12 @@ Quelques studios par sport, entre autres :
 
 <h3>Par quartier</h3>
 
-<details>
-<summary>Vieux-Port et Opéra</summary>
-
-Cours chez REBORN STUDIO quai de Rive-Neuve, barre et Pilates chez POSES Marseille et bootcamp chez KUBE Bootcamp rue Grignan, boxe et Pilates chez Club Sisko place aux Huiles, yoga chez Flow Studio rue Saint-Ferréol et cours chez VIBES Fitness rue Sainte.
-
-</details>
-
-<details>
-<summary>Castellane, Préfecture et Notre-Dame-du-Mont</summary>
-
-Yoga et Pilates chez STUDIO 24 rue Paradis et chez Studio 158 rue Breteuil, boxe chez Punch Boxing rue Saint-Sébastien, yoga chez Yogat place de Rome et rue des Trois-Mages, Pilates chez Swedish Fit et yoga chez Karen Long Yoga cours Pierre-Puget.
-
-</details>
-
-<details>
-<summary>Endoume et Saint-Victor</summary>
-
-Pilates et yoga chez boni et danse et Pilates chez PULSE PILATES CLUB rue d’Endoume.
-
-</details>
-
-<details>
-<summary>Prado, Périer et Pointe-Rouge</summary>
-
-Yoga chez Pura Vida Studio et cycling chez Dynamo Cycling avenue du Prado, Hot Yoga Studio Marseille boulevard Paul-Peytral, cours chez ROAD SOCIAL CLUB et chez Villa M, bootcamp en plein air avec SWC Club Outdoor Prado, Pilates chez The New Me et arts martiaux chez Origine Martial Arts à la Pointe-Rouge.
-
-</details>
-
-<details>
-<summary>Longchamp, Chave et Cinq-Avenues</summary>
-
-Pilates et yoga au Pulse café longchamp, cours chez The Square Studio boulevard Chave, HIIT et boxe chez FLX Studio et yoga avec Launomad boulevard de la Libération, et danse et Pilates chez Studio JOMA place Sébastopol.
-
-</details>
-
-<details>
-<summary>Plus loin du centre</summary>
-
-Bootcamp chez Wondercamp boulevard Michelet, cours chez Swella au technopôle de Château-Gombert et chez Sport+ à Saint-Jean-du-Désert.
-
-</details>
+- **Vieux-Port et Opéra:** Cours chez REBORN STUDIO quai de Rive-Neuve, barre et Pilates chez POSES Marseille et bootcamp chez KUBE Bootcamp rue Grignan, boxe et Pilates chez Club Sisko place aux Huiles, yoga chez Flow Studio rue Saint-Ferréol et cours chez VIBES Fitness rue Sainte.
+- **Castellane, Préfecture et Notre-Dame-du-Mont:** Yoga et Pilates chez STUDIO 24 rue Paradis et chez Studio 158 rue Breteuil, boxe chez Punch Boxing rue Saint-Sébastien, yoga chez Yogat place de Rome et rue des Trois-Mages, Pilates chez Swedish Fit et yoga chez Karen Long Yoga cours Pierre-Puget.
+- **Endoume et Saint-Victor:** Pilates et yoga chez boni et danse et Pilates chez PULSE PILATES CLUB rue d’Endoume.
+- **Prado, Périer et Pointe-Rouge:** Yoga chez Pura Vida Studio et cycling chez Dynamo Cycling avenue du Prado, Hot Yoga Studio Marseille boulevard Paul-Peytral, cours chez ROAD SOCIAL CLUB et chez Villa M, bootcamp en plein air avec SWC Club Outdoor Prado, Pilates chez The New Me et arts martiaux chez Origine Martial Arts à la Pointe-Rouge.
+- **Longchamp, Chave et Cinq-Avenues:** Pilates et yoga au Pulse café longchamp, cours chez The Square Studio boulevard Chave, HIIT et boxe chez FLX Studio et yoga avec Launomad boulevard de la Libération, et danse et Pilates chez Studio JOMA place Sébastopol.
+- **Plus loin du centre:** Bootcamp chez Wondercamp boulevard Michelet, cours chez Swella au technopôle de Château-Gombert et chez Sport+ à Saint-Jean-du-Désert.
 
 À Marseille, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 

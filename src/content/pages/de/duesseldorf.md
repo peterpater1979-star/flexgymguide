@@ -230,47 +230,13 @@ Ein gutes Angebot, vor allem in der Innenstadt, in Carlstadt, Pempelfort, Unterb
 
 <h3>Nach Stadtteil</h3>
 
-<details>
-<summary>Innenstadt, Altstadt und Carlstadt</summary>
+- **Innenstadt, Altstadt und Carlstadt:** Reformer-Pilates bei égoïste in der Bastionstraße und bei Vela Pilates in der Citadellstraße. Indoor-Cycling, Reformer-Pilates und Barre bei BECYCLE und Yoga und Pilates bei oxy studio in der Oststraße. Dazu Workouts bei the MOVE STUDIO in der Worringer Straße, Krafttraining bei BEAT81 HYBRID in der Kreuzstraße und Indoor-Cycling bei BEAT81 RIDE in der Corneliusstraße. In der Friedrichstadt trainierst du für HYROX im Pace Club.
+- **Pempelfort, Derendorf und Golzheim:** Roform bei Rostudios in der Nordstraße, Reformer-Pilates und Barre bei YOUPILA in der Derendorfer Straße und der Jülicher Straße und BEAT81 RIDE und HYBRID am Rochusmarkt. Yoga bei YogaKula und VAYU yoga &amp; more, Lagree bei Fitbodylab und Kurse für Schwangere und Mamas bei MAELA. Im Rheinpark Golzheim trainierst du draußen bei Original Bootcamp und Parkletix.
+- **Unterbilk, Bilk und Friedrichstadt:** Reformer-Pilates bei égoïste in der Friedenstraße, bei YTTP Reformer und YOUPILA in der Kronprinzenstraße und bei corelab in der Merowingerstraße. Barre bei YOUPILA in der Bürgerstraße, Hot Workouts bei Burn Baby Burn in der Quirinstraße und Kampfkunst, Fitness-Kurse und Tanz bei ChriTa Sports in der Hüttenstraße.
+- **Flingern und Düsseltal:** Roform bei Rostudios und Hot Yoga und Pilates bei SLOW BURN STUDIO in der Ackerstraße, Yoga bei Inside Flow Studio und yogaloft, Pilates und Boxen bei Ageless Body an der Grafenberger Allee. Outdoor-Bootcamp bei Power Tiger und HYRAYSE, Functional Training und HYROX in der Box 360 und Kraftsport bei ELEVATE.
+- **Oberkassel:** Reformer-Pilates bei JOSEF P in der Dominikanerstraße, Yoga bei Palmhouse Yoga an der Luegallee und bei YogaKitchen in der Oberkasseler Straße.
 
-Reformer-Pilates bei égoïste in der Bastionstraße und bei Vela Pilates in der Citadellstraße. Indoor-Cycling, Reformer-Pilates und Barre bei BECYCLE und Yoga und Pilates bei oxy studio in der Oststraße. Dazu Workouts bei the MOVE STUDIO in der Worringer Straße, Krafttraining bei BEAT81 HYBRID in der Kreuzstraße und Indoor-Cycling bei BEAT81 RIDE in der Corneliusstraße. In der Friedrichstadt trainierst du für HYROX im Pace Club.
-
-</details>
-
-<details>
-<summary>Pempelfort, Derendorf und Golzheim</summary>
-
-Roform bei Rostudios in der Nordstraße, Reformer-Pilates und Barre bei YOUPILA in der Derendorfer Straße und der Jülicher Straße und BEAT81 RIDE und HYBRID am Rochusmarkt. Yoga bei YogaKula und VAYU yoga &amp; more, Lagree bei Fitbodylab und Kurse für Schwangere und Mamas bei MAELA. Im Rheinpark Golzheim trainierst du draußen bei Original Bootcamp und Parkletix.
-
-</details>
-
-<details>
-<summary>Unterbilk, Bilk und Friedrichstadt</summary>
-
-Reformer-Pilates bei égoïste in der Friedenstraße, bei YTTP Reformer und YOUPILA in der Kronprinzenstraße und bei corelab in der Merowingerstraße. Barre bei YOUPILA in der Bürgerstraße, Hot Workouts bei Burn Baby Burn in der Quirinstraße und Kampfkunst, Fitness-Kurse und Tanz bei ChriTa Sports in der Hüttenstraße.
-
-</details>
-
-<details>
-<summary>Flingern und Düsseltal</summary>
-
-Roform bei Rostudios und Hot Yoga und Pilates bei SLOW BURN STUDIO in der Ackerstraße, Yoga bei Inside Flow Studio und yogaloft, Pilates und Boxen bei Ageless Body an der Grafenberger Allee. Outdoor-Bootcamp bei Power Tiger und HYRAYSE, Functional Training und HYROX in der Box 360 und Kraftsport bei ELEVATE.
-
-</details>
-
-<details>
-<summary>Oberkassel</summary>
-
-Reformer-Pilates bei JOSEF P in der Dominikanerstraße, Yoga bei Palmhouse Yoga an der Luegallee und bei YogaKitchen in der Oberkasseler Straße.
-
-</details>
-
-<details>
-<summary>Umland</summary>
-
-Reformer-Pilates bei Levae in Neuss und miucoco in Meerbusch, égoïste und Kraftbunker in Wuppertal, CrossFit und eine Running Crew in Krefeld, Pole und Aerial bei LIFT OFF und Pilates bei alignher in Mönchengladbach, Outdoor-Kurse bei Parkletix in Monheim und Langenfeld und Pilates bei zykla in Viersen.
-
-</details>
+- **Umland:** Reformer-Pilates bei Levae in Neuss und miucoco in Meerbusch, égoïste und Kraftbunker in Wuppertal, CrossFit und eine Running Crew in Krefeld, Pole und Aerial bei LIFT OFF und Pilates bei alignher in Mönchengladbach, Outdoor-Kurse bei Parkletix in Monheim und Langenfeld und Pilates bei zykla in Viersen.
 
 [Teste ClassPass 1 Monat gratis mit 10 Workouts und buche Studios in Düsseldorf.](/go/classpass-de/?epi=fgg-de-duesseldorf)
 

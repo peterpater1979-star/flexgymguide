@@ -144,54 +144,14 @@ In Den Haag kost het standaardabonnement € 59 per maand voor 40 credits, en je
 
 <h3>Per buurt</h3>
 
-<details>
-<summary>Centrum</summary>
+- **Centrum:** Aan de Dagelijkse Groenmarkt zitten The CLB en Trainmore in hetzelfde gebouw. Hot yoga bij Hot Yoga The Hague aan de Turfhaven, training bij The Sweatbox aan de Lutherse Burgwal en dans, barre en stretching bij Zhembrovskyy aan het Spuiplein. Aan het Westeinde vind je ECLAIR Revive, met spinning en een studio voor kracht en pilates, en aan de Amsterdamse Veerkade reformer-pilates bij Rostudios.
+- **Zeeheldenkwartier:** Reformer-pilates bij ECLAIR Reformer in de Zoutmanstraat en ECLAIR Sculpt in de Piet Heinstraat, waar ook Homegym zit. Yoga en pilates bij Balanzs aan de Veenkade.
+- **Rond Centraal Station en Bezuidenhout:** Aan de Laan van Nieuw Oost-Indië zitten Trainmore (Black Label), PILAT3S en een studio van Balanzs. In Benoordenhout geeft The Energy Boutique pilates aan de Benoordenhoutseweg.
+- **Statenkwartier, Duinoord en Laan van Meerdervoort:** Pilates bij Luxury Pilates Studio aan de Frederik Hendriklaan, en aan het Frankenslag de gym van StatenSport en Butt Factory, voor kracht en buiten trainen. Studio Bondi heeft studio's in de Valeriusstraat, de Ten Hovestraat (ook barre) en de Bankastraat. Spinning bij ECLAIR Cycling en pilates en barre bij ECLAIR Move, allebei in de Reinkenstraat. Aan de Laan van Meerdervoort yoga bij Balanzs en Karina Delfos, en aan de Weimarstraat kracht en pilates bij Haguegym.
+- **Scheveningen:** Surfles op het strand bij Aloha Beachclub, Hart Beach Surf School en Tasha's Surfcamp, spinning bij HealthCreators aan de Amsterdamsestraat en de gym van Carlton Sports Health Centre aan de Gevers Deynootweg.
+- **Binckhorst en Zuid:** Aan de Binckhorstlaan zitten de gym van Supreme Strength en GREA Krav Maga. Aan de Laan van Waalhaven train je bij Rhythmsports en doe je yoga bij Swasti Yoga, en aan het De Savornin Lohmanplein zit nog een Trainmore (Black Label).
 
-Aan de Dagelijkse Groenmarkt zitten The CLB en Trainmore in hetzelfde gebouw. Hot yoga bij Hot Yoga The Hague aan de Turfhaven, training bij The Sweatbox aan de Lutherse Burgwal en dans, barre en stretching bij Zhembrovskyy aan het Spuiplein. Aan het Westeinde vind je ECLAIR Revive, met spinning en een studio voor kracht en pilates, en aan de Amsterdamse Veerkade reformer-pilates bij Rostudios.
-
-</details>
-
-<details>
-<summary>Zeeheldenkwartier</summary>
-
-Reformer-pilates bij ECLAIR Reformer in de Zoutmanstraat en ECLAIR Sculpt in de Piet Heinstraat, waar ook Homegym zit. Yoga en pilates bij Balanzs aan de Veenkade.
-
-</details>
-
-<details>
-<summary>Rond Centraal Station en Bezuidenhout</summary>
-
-Aan de Laan van Nieuw Oost-Indië zitten Trainmore (Black Label), PILAT3S en een studio van Balanzs. In Benoordenhout geeft The Energy Boutique pilates aan de Benoordenhoutseweg.
-
-</details>
-
-<details>
-<summary>Statenkwartier, Duinoord en Laan van Meerdervoort</summary>
-
-Pilates bij Luxury Pilates Studio aan de Frederik Hendriklaan, en aan het Frankenslag de gym van StatenSport en Butt Factory, voor kracht en buiten trainen. Studio Bondi heeft studio's in de Valeriusstraat, de Ten Hovestraat (ook barre) en de Bankastraat. Spinning bij ECLAIR Cycling en pilates en barre bij ECLAIR Move, allebei in de Reinkenstraat. Aan de Laan van Meerdervoort yoga bij Balanzs en Karina Delfos, en aan de Weimarstraat kracht en pilates bij Haguegym.
-
-</details>
-
-<details>
-<summary>Scheveningen</summary>
-
-Surfles op het strand bij Aloha Beachclub, Hart Beach Surf School en Tasha's Surfcamp, spinning bij HealthCreators aan de Amsterdamsestraat en de gym van Carlton Sports Health Centre aan de Gevers Deynootweg.
-
-</details>
-
-<details>
-<summary>Binckhorst en Zuid</summary>
-
-Aan de Binckhorstlaan zitten de gym van Supreme Strength en GREA Krav Maga. Aan de Laan van Waalhaven train je bij Rhythmsports en doe je yoga bij Swasti Yoga, en aan het De Savornin Lohmanplein zit nog een Trainmore (Black Label).
-
-</details>
-
-<details>
-<summary>Rond Den Haag</summary>
-
-In Rijswijk pilates bij Maison Pilates en PLTSSTUDIOF., yoga en barre bij Studio Manifest en bachata bij Bachata Romántica. In Voorburg boksen bij Boxing Group en yoga bij Mijn Yoga Studio, in Leidschendam yoga bij Ekam Yoga en Yoga Center Karuna, en in Wassenaar reformer-pilates bij Elevate Reformer Studio. Ook Zoetermeer en Delft hebben een eigen aanbod, zoals Halo Pilates en Yoga Delft.
-
-</details>
+- **Rond Den Haag:** In Rijswijk pilates bij Maison Pilates en PLTSSTUDIOF., yoga en barre bij Studio Manifest en bachata bij Bachata Romántica. In Voorburg boksen bij Boxing Group en yoga bij Mijn Yoga Studio, in Leidschendam yoga bij Ekam Yoga en Yoga Center Karuna, en in Wassenaar reformer-pilates bij Elevate Reformer Studio. Ook Zoetermeer en Delft hebben een eigen aanbod, zoals Halo Pilates en Yoga Delft.
 
 [Bekijk de studio's in Den Haag op ClassPass.](https://classpass.com/search/the-hague/fitness-classes/4bounoCSzVD)
 

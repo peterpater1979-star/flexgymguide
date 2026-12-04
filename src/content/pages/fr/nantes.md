@@ -193,40 +193,11 @@ Quelques studios par sport, entre autres :
 
 <h3>Par quartier</h3>
 
-<details>
-<summary>Centre, Bouffay et Graslin</summary>
-
-Pilates Reformer chez The New Me rue Scribe et chez Éos Studio rue du Couëdic, Pilates chez De Se Mouvoir avenue de l’Hôtel-Dieu, et yoga et Pilates chez Chez June rue des Cadeniers. FitBoxing, cardio et renfo chez Kombo Studio rue du Chapeau-Rouge et cycling chez Ô35 rue Saint-Léonard.
-
-</details>
-
-<details>
-<summary>Madeleine, Coudray et Saint-Stanislas</summary>
-
-Yoga, Pilates et barre chez Studio Cours Hamon rue du Coudray et rue de la Bastille, renforcement chez Swedish Fit à Saint-Stanislas et à Sainte-Madeleine, et boxe et HIIT chez Fit and Fight boulevard Gabriel-Guist’hau.
-
-</details>
-
-<details>
-<summary>Île de Nantes</summary>
-
-Pilates chez Studio Pilates 44, et step et renfo en musique en plein air toute l’année chez Echo boulevard Léon-Bureau.
-
-</details>
-
-<details>
-<summary>Ouest : Jamet, Dervallières et Saint-Herblain</summary>
-
-Yoga ashtanga et HIIT chez Jamet sporting club, course à pied avec GPC Coaching aux Dervallières, yoga avec Elsa Duneigre et accès à la salle chez Ethik Sport Club à Saint-Herblain.
-
-</details>
-
-<details>
-<summary>Autour de Nantes</summary>
-
-Swedish Fit à Saint-Sébastien-sur-Loire et à La Chapelle-sur-Erdre, cycling chez Ô35 à La Chapelle-sur-Erdre, cycling et renforcement chez Wake Up Form et krav-maga chez AK44SD aux Sorinières, et cycling et accès à la salle chez L’Orange bleue à Bouguenais.
-
-</details>
+- **Centre, Bouffay et Graslin:** Pilates Reformer chez The New Me rue Scribe et chez Éos Studio rue du Couëdic, Pilates chez De Se Mouvoir avenue de l’Hôtel-Dieu, et yoga et Pilates chez Chez June rue des Cadeniers. FitBoxing, cardio et renfo chez Kombo Studio rue du Chapeau-Rouge et cycling chez Ô35 rue Saint-Léonard.
+- **Madeleine, Coudray et Saint-Stanislas:** Yoga, Pilates et barre chez Studio Cours Hamon rue du Coudray et rue de la Bastille, renforcement chez Swedish Fit à Saint-Stanislas et à Sainte-Madeleine, et boxe et HIIT chez Fit and Fight boulevard Gabriel-Guist’hau.
+- **Île de Nantes:** Pilates chez Studio Pilates 44, et step et renfo en musique en plein air toute l’année chez Echo boulevard Léon-Bureau.
+- **Ouest : Jamet, Dervallières et Saint-Herblain:** Yoga ashtanga et HIIT chez Jamet sporting club, course à pied avec GPC Coaching aux Dervallières, yoga avec Elsa Duneigre et accès à la salle chez Ethik Sport Club à Saint-Herblain.
+- **Autour de Nantes:** Swedish Fit à Saint-Sébastien-sur-Loire et à La Chapelle-sur-Erdre, cycling chez Ô35 à La Chapelle-sur-Erdre, cycling et renforcement chez Wake Up Form et krav-maga chez AK44SD aux Sorinières, et cycling et accès à la salle chez L’Orange bleue à Bouguenais.
 
 À Nantes, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 

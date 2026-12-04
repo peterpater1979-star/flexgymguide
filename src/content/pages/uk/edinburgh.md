@@ -124,41 +124,11 @@ A wide choice across the city. Tribe has yoga, reformer Pilates and cycling at Q
 
 <h3>By area</h3>
 
-<details>
-<summary>New Town and the West End</summary>
-
-Tribe New Town on Northumberland Street, Luma Pilates in the New Town, Mena Reformer Pilates on Saint Colme Street and Pointe Ahead Pilates on Atholl Place. Tallie Lagree Fitness Studio on Greenside Place is the only Lagree studio in Scotland, and The WORX on Conference Square combines ski, bike and rowing machines.
-
-</details>
-
-<details>
-<summary>Leith</summary>
-
-Tribe Leith Walk, Tidal Yoga on Leith Walk, Fitness Soul on Tennant Street, Low Tide BJJ for martial arts and Adapt Strength Gym on Tower Street. Synergy Group Fitness and The Club Edinburgh are on West Bowling Green Street, and Persevere Fitness is near London Road.
-
-</details>
-
-<details>
-<summary>Stockbridge and Comely Bank</summary>
-
-Tribe Stockbridge for indoor cycling, F45 in Tanfield and Yoga's Got Hot in Comely Bank for hot, warm and room temperature yoga.
-
-</details>
-
-<details>
-<summary>South Edinburgh and Fountainbridge</summary>
-
-Tribe Quartermile and Tribe Fountainbridge for yoga and reformer Pilates, Studio Sollo in Fountainbridge, Lila Yoga and Pilates Project in Bruntsfield, and gym visits at Nuffield Health Fountain Park, LIFT Gyms and Energy Gym.
-
-</details>
-
-<details>
-<summary>Around Edinburgh</summary>
-
-CORE. The Studio and Love Fitness Midlothian in Dalkeith, and GRAFT Training in Loanhead.
-
-</details>
-
+- **New Town and the West End:** Tribe New Town on Northumberland Street, Luma Pilates in the New Town, Mena Reformer Pilates on Saint Colme Street and Pointe Ahead Pilates on Atholl Place. Tallie Lagree Fitness Studio on Greenside Place is the only Lagree studio in Scotland, and The WORX on Conference Square combines ski, bike and rowing machines.
+- **Leith:** Tribe Leith Walk, Tidal Yoga on Leith Walk, Fitness Soul on Tennant Street, Low Tide BJJ for martial arts and Adapt Strength Gym on Tower Street. Synergy Group Fitness and The Club Edinburgh are on West Bowling Green Street, and Persevere Fitness is near London Road.
+- **Stockbridge and Comely Bank:** Tribe Stockbridge for indoor cycling, F45 in Tanfield and Yoga's Got Hot in Comely Bank for hot, warm and room temperature yoga.
+- **South Edinburgh and Fountainbridge:** Tribe Quartermile and Tribe Fountainbridge for yoga and reformer Pilates, Studio Sollo in Fountainbridge, Lila Yoga and Pilates Project in Bruntsfield, and gym visits at Nuffield Health Fountain Park, LIFT Gyms and Energy Gym.
+- **Around Edinburgh:** CORE. The Studio and Love Fitness Midlothian in Dalkeith, and GRAFT Training in Loanhead.
 - Reformer Pilates, Lagree and yoga in the New Town, Leith and Bruntsfield
 
 - Gyms with ClassPass access, including Nuffield Health and Village Gym

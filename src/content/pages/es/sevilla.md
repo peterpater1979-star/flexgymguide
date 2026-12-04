@@ -188,56 +188,15 @@ Triana, Los Remedios, San Bernardo, Nervión y el Casco Antiguo, y también en T
 
 <h3>Por deporte</h3>
 
-<details>
-<summary>Pilates</summary>
+- **Pilates**: Flow Training en la calle Enramadilla, en Los Remedios, en Tomares, en Gines y en Alcalá de Guadaíra, Pilatísimo Studio, EnForma Pilates cerca de Gran Plaza y Art in Movement en Triana
+- **Yoga**: yuj es yoga junto a San Bernardo, The Paradise Yoga, Studio Keep Moving, Viba Estudio, Sannu Fisioterapia & Yoga en el Casco Antiguo, Rocío Luque Yoga y Suryiananda Yoga en Alcalá de Guadaíra
+- **Barre**: Klúb Barre (solo mujeres) y Viba Estudio
+- **HIIT** y **bootcamp**: F45 Training en San Bernardo, Duna Training Club, R3Entrenamiento, Ristori Centro de Entrenamiento, el crosstraining de Impulso Trainning, Ritmo Sevilla y FDZ Funcional
+- **Boxeo**: fitbox en Hook Fitbox Republica en Triana, Hook Fitbox Club y SBM fit&box
+- **Baile**: Art in Movement en Triana
+- **Gimnasio**: FDZ Funcional
 
-Flow Training en la calle Enramadilla, en Los Remedios, en Tomares, en Gines y en Alcalá de Guadaíra, Pilatísimo Studio, EnForma Pilates cerca de Gran Plaza y Art in Movement en Triana
-
-</details>
-
-<details>
-<summary>Yoga</summary>
-
-yuj es yoga junto a San Bernardo, The Paradise Yoga, Studio Keep Moving, Viba Estudio, Sannu Fisioterapia & Yoga en el Casco Antiguo, Rocío Luque Yoga y Suryiananda Yoga en Alcalá de Guadaíra
-
-</details>
-
-<details>
-<summary>Barre</summary>
-
-Klúb Barre (solo mujeres) y Viba Estudio
-
-</details>
-
-<details>
-<summary>HIIT y bootcamp</summary>
-
-F45 Training en San Bernardo, Duna Training Club, R3Entrenamiento, Ristori Centro de Entrenamiento, el crosstraining de Impulso Trainning, Ritmo Sevilla y FDZ Funcional
-
-</details>
-
-<details>
-<summary>Boxeo</summary>
-
-fitbox en Hook Fitbox Republica en Triana, Hook Fitbox Club y SBM fit&box
-
-</details>
-
-<details>
-<summary>Baile</summary>
-
-Art in Movement en Triana
-
-</details>
-
-<details>
-<summary>Gimnasio</summary>
-
-FDZ Funcional
-
-</details>
-
-También al aire libre y running.
+- También **al aire libre** y **running**
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-sevilla">Prueba 10 sesiones gratis en 14 días</a>
