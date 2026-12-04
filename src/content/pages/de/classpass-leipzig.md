@@ -8,6 +8,7 @@ land: de
 byline: "Aktualisiert im November 2026"
 crumb: "ClassPass in Leipzig"
 kicker: "Anbieter: Sportpass"
+noindex: true
 ---
 
 Leipzig hat auf ClassPass ein kleineres Angebot als Berlin oder Hamburg, aber mit einer guten Mischung aus Yoga, Pilates und Training im Freien. Hier findest du eine Auswahl nach Stadtteil und nach Sportart, damit du schnell siehst, was in deiner Nähe ist. Die vollständige, aktuelle Liste findest du immer direkt bei ClassPass.

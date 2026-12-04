@@ -8,6 +8,7 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "ClassPass à Strasbourg"
 kicker: "Pass sport"
+noindex: true
 ---
 
 À Strasbourg, l’offre ClassPass est plus petite que dans d’autres grandes villes, mais variée : Pilates, HIIT, boxe et cours collectifs, en ville et dans les communes autour. Tu trouveras ici une sélection par quartier et par sport. La liste complète et à jour se trouve toujours directement sur ClassPass.
