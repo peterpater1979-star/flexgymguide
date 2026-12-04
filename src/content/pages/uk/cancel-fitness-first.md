@@ -7,6 +7,7 @@ land: uk
 byline: "Updated October 2026"
 crumb: "Cancel Fitness First"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner foto-fitness-first-de" role="img" aria-label="Gym"></div>
