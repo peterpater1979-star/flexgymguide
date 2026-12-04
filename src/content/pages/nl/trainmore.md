@@ -204,9 +204,9 @@ Trainmore Koninginneweg zit aan de Koninginneweg 29-31 in Amsterdam en is een Bl
 Koffie en sportdrank stonden klaar bij de zithoek. Bekijk de actuele faciliteiten en openingstijden op de [clubpagina van Trainmore Koninginneweg](https://trainmore.com/nl-NL/clubs/amsterdam/koninginneweg/). Op een late vrijdagmiddag was het redelijk rustig en stond de muziek niet hard, al was het net te druk voor meer foto's.
 
 <div class="sportfotos">
-<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Trainingsvloer met sledebaan bij Trainmore Koninginneweg" width="1000" height="603" loading="lazy"><span class="fotocredit">Foto's: Peter</span></span><figcaption>Trainingsvloer</figcaption></figure>
+<figure><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Trainingsvloer met sledebaan bij Trainmore Koninginneweg" width="1000" height="603" loading="lazy"><figcaption>Trainingsvloer</figcaption></figure>
 <figure><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Herstelzone met massagepistolen en fauteuils" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><figcaption>Herstelzone</figcaption></figure>
-<figure><img src="/img/foto/trainmore-koninginneweg/herstelrollers.webp" alt="Rollers in de herstelzone" width="1000" height="750" loading="lazy"><figcaption>Rollers</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelrollers.webp" alt="Rollers in de herstelzone" width="1000" height="750" loading="lazy"><span class="fotocredit">Foto's: Peter</span></span><figcaption>Rollers</figcaption></figure>
 </div>
 
 <div class="aanbieder">
