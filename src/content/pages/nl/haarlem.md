@@ -100,11 +100,33 @@ In Haarlem kost het standaardabonnement € 69 per maand voor 47 credits, en je 
 
 <h3>Per buurt</h3>
 
-- **Centrum en rond het station:** Reformer-pilates bij PILAT3S in de Schagchelstraat, bij Moov Studio in de Kloosterstraat en bij CRUSH Reformer Studios aan de Zijlweg, waar je ook barre doet. Yoga en pilates bij Bluebirds in de Rozenstraat en hot yoga en pilates bij Movements aan de Kruisweg, vlak bij het station. Trainmore (Black Label) aan het Hortusplein heeft open gym en lessen. In de Zijlstraat zitten Booty Time, voor training in kleine groepen, en Jumping Fitness, met trampolinetraining. Verder EMS-training bij NEXXT GYM aan de Jansweg, groepslessen bij Tacoyo aan de Gedempte Voldersgracht, en dans voor vrouwen bij Dareen Belly Dance Academy in de Hagestraat en Ritmo Dance Academy aan het Klein Heiligland.
-- **Zuid, Wilhelminapark en Florapark:** The Pilates Concept zit in LUME Collective aan het Wilhelminapark, waar je ook Essentrics doet bij Essentrics van Viv. Reformer-workouts bij BodyBase Studios aan de Wagenweg. In het Florapark train je buiten met Fitmundo Bootcamp en doe je capoeira bij CN Capoeira. Aan de Amerikaweg in Haarlem Zuid zit Beatz4you, voor dans en krachttraining, en in het Kenaupark Fitness Academy Amsterdam, met ook lessen voor en na de zwangerschap.
-- **Elders in de stad:** Kickboksen en krachttraining bij De Kickboksclub aan de Andalusië, de gym van Sluis Gym aan het Surinamepad, pilates bij andNow pilates aan het Energieplein, kracht, boksen en mobility bij Achilles Personal Gym aan de Bingerweg en zelfverdediging bij Trojan Power Academy in de Gonnetstraat. Dansstudio Balance aan het Santpoorterplein geeft dans en pilates, en De Krachtbox in Het Hoenstraat is een gym waar je buiten traint.
+<details>
+<summary>Centrum en rond het station</summary>
 
-- **Rond Haarlem:** Reformer-pilates, groepslessen en crossfit bij HealthclubNU in Heemstede, Essentrics op het strand bij Zandvoort en kickboksen bij Fit fighters in Lijnden.
+Reformer-pilates bij PILAT3S in de Schagchelstraat, bij Moov Studio in de Kloosterstraat en bij CRUSH Reformer Studios aan de Zijlweg, waar je ook barre doet. Yoga en pilates bij Bluebirds in de Rozenstraat en hot yoga en pilates bij Movements aan de Kruisweg, vlak bij het station. Trainmore (Black Label) aan het Hortusplein heeft open gym en lessen. In de Zijlstraat zitten Booty Time, voor training in kleine groepen, en Jumping Fitness, met trampolinetraining. Verder EMS-training bij NEXXT GYM aan de Jansweg, groepslessen bij Tacoyo aan de Gedempte Voldersgracht, en dans voor vrouwen bij Dareen Belly Dance Academy in de Hagestraat en Ritmo Dance Academy aan het Klein Heiligland.
+
+</details>
+
+<details>
+<summary>Zuid, Wilhelminapark en Florapark</summary>
+
+The Pilates Concept zit in LUME Collective aan het Wilhelminapark, waar je ook Essentrics doet bij Essentrics van Viv. Reformer-workouts bij BodyBase Studios aan de Wagenweg. In het Florapark train je buiten met Fitmundo Bootcamp en doe je capoeira bij CN Capoeira. Aan de Amerikaweg in Haarlem Zuid zit Beatz4you, voor dans en krachttraining, en in het Kenaupark Fitness Academy Amsterdam, met ook lessen voor en na de zwangerschap.
+
+</details>
+
+<details>
+<summary>Elders in de stad</summary>
+
+Kickboksen en krachttraining bij De Kickboksclub aan de Andalusië, de gym van Sluis Gym aan het Surinamepad, pilates bij andNow pilates aan het Energieplein, kracht, boksen en mobility bij Achilles Personal Gym aan de Bingerweg en zelfverdediging bij Trojan Power Academy in de Gonnetstraat. Dansstudio Balance aan het Santpoorterplein geeft dans en pilates, en De Krachtbox in Het Hoenstraat is een gym waar je buiten traint.
+
+</details>
+
+<details>
+<summary>Rond Haarlem</summary>
+
+Reformer-pilates, groepslessen en crossfit bij HealthclubNU in Heemstede, Essentrics op het strand bij Zandvoort en kickboksen bij Fit fighters in Lijnden.
+
+</details>
 
 [Bekijk de studio's in Haarlem op ClassPass.](https://classpass.com/search/haarlem/fitness-classes/6HKVuynhb67)
 

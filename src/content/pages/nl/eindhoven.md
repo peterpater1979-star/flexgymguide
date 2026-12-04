@@ -99,12 +99,40 @@ fit20 heeft een studio in Eindhoven Centrum: één keer per week 20 minuten krac
 
 <h3>Per buurt</h3>
 
-- **Centrum en de Lichttoren:** In de Lichttoren zit Trainmore (Black Label), waar je via ClassPass in de gym traint en lessen volgt, en in hetzelfde gebouw dynamische reformer-pilates bij PILAT3S. Verder pilates bij THE R STUDIO in de Willem de Zwijgerstraat en bij Reformer Pilates Studio in de Lardinoisstraat, yoga bij Studio Slow Down aan de Marconilaan en personal training en krachttraining bij Active Club aan de Kleine Berg. Aan de Hoogstraat vind je twee pilatesstudio's: The Core Code, met ook lessen voor en na de zwangerschap, en reform040.
-- **Strijp-S en Strijp:** Aan de Philitelaan zitten House of Motus, voor pilates, reformer en yoga, The Kickboxing Society, voor kickboksen in groepsverband, en District-S, voor trainen onder begeleiding van personal trainers. Op Strijp-S vind je ook Trainmore (Black Label) aan het Machinekamerplein en krachttraining en boksen bij Elements040 aan de Torenallee. Aan de Hurksestraat zit Pro Studio Pilates, een reformer-studio alleen voor vrouwen.
-- **Stratum en Zuid:** Aan de Stratumsedijk train je bij Health First Club, met pilates en krachttraining in een rustige gym, en doe je EMS-training bij Volt Gym. Trifecta Sport aan de Fazantlaan combineert krachttraining en boksen in een circuit, en Personal Fitness Nederland heeft een studio aan de Aalsterweg.
-- **Noord:** Paaldans en groepsfitness bij SEP aan de Thorvaldsenlaan, karate bij De La Vega Kenpo Karate aan de De Waghemakerstraat en krachttraining bij Personal Fitness Nederland aan de Rapenlandstraat.
+<details>
+<summary>Centrum en de Lichttoren</summary>
 
-- **Rond Eindhoven:** Reformer-pilates bij Club Reform in Oirschot en kleine groepstrainingen bij Personal Fitness Nederland in Nuenen.
+In de Lichttoren zit Trainmore (Black Label), waar je via ClassPass in de gym traint en lessen volgt, en in hetzelfde gebouw dynamische reformer-pilates bij PILAT3S. Verder pilates bij THE R STUDIO in de Willem de Zwijgerstraat en bij Reformer Pilates Studio in de Lardinoisstraat, yoga bij Studio Slow Down aan de Marconilaan en personal training en krachttraining bij Active Club aan de Kleine Berg. Aan de Hoogstraat vind je twee pilatesstudio's: The Core Code, met ook lessen voor en na de zwangerschap, en reform040.
+
+</details>
+
+<details>
+<summary>Strijp-S en Strijp</summary>
+
+Aan de Philitelaan zitten House of Motus, voor pilates, reformer en yoga, The Kickboxing Society, voor kickboksen in groepsverband, en District-S, voor trainen onder begeleiding van personal trainers. Op Strijp-S vind je ook Trainmore (Black Label) aan het Machinekamerplein en krachttraining en boksen bij Elements040 aan de Torenallee. Aan de Hurksestraat zit Pro Studio Pilates, een reformer-studio alleen voor vrouwen.
+
+</details>
+
+<details>
+<summary>Stratum en Zuid</summary>
+
+Aan de Stratumsedijk train je bij Health First Club, met pilates en krachttraining in een rustige gym, en doe je EMS-training bij Volt Gym. Trifecta Sport aan de Fazantlaan combineert krachttraining en boksen in een circuit, en Personal Fitness Nederland heeft een studio aan de Aalsterweg.
+
+</details>
+
+<details>
+<summary>Noord</summary>
+
+Paaldans en groepsfitness bij SEP aan de Thorvaldsenlaan, karate bij De La Vega Kenpo Karate aan de De Waghemakerstraat en krachttraining bij Personal Fitness Nederland aan de Rapenlandstraat.
+
+</details>
+
+<details>
+<summary>Rond Eindhoven</summary>
+
+Reformer-pilates bij Club Reform in Oirschot en kleine groepstrainingen bij Personal Fitness Nederland in Nuenen.
+
+</details>
 
 [Bekijk de studio's in Eindhoven op ClassPass.](https://classpass.com/search/eindhoven/fitness-classes/5m9jQQxE7jD)
 

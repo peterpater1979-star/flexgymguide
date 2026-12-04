@@ -193,10 +193,26 @@ Ein überschaubares Angebot, vor allem im Zentrum. Yoga bei Hot Yoga Leipzig, Be
 
 <h3>Nach Stadtteil</h3>
 
-- **Zentrum:** Yoga bei Be Light Yoga in der Nikolaistraße, Pilates und Training bei Spannkraft und Training in kleinen Gruppen im Fit Squad Gym, beide in der Gottschedstraße. Krafttraining bei AURUM Fit in der Käthe-Kollwitz-Straße, Pole Sport, Tanz und Akrobatik bei Delight Poledance &amp; Tanzstudio in der Lutherstraße und Krafttraining, Yoga und Mobility bei BootCamp Indoor in der Zentralstraße.
-- **Leipziger Westen und Südvorstadt:** Yoga und Pilates im Studio G14 in der Gießerstraße in Plagwitz und Anusara, Hatha und Functional Yoga bei jayayoga in der Georg-Schwarz-Straße. In der Südvorstadt gibt es Yoga und Tuchyoga bei Chamundi Yoga in der Brandvorwerkstraße.
+<details>
+<summary>Zentrum</summary>
 
-- **Draußen:** BootCamp Outdoor trainiert an mehreren Orten: im Clara-Zetkin-Park, am Völkerschlachtdenkmal und an der Red Bull Arena. Im Sommer kommt der Friedenspark dazu.
+Yoga bei Be Light Yoga in der Nikolaistraße, Pilates und Training bei Spannkraft und Training in kleinen Gruppen im Fit Squad Gym, beide in der Gottschedstraße. Krafttraining bei AURUM Fit in der Käthe-Kollwitz-Straße, Pole Sport, Tanz und Akrobatik bei Delight Poledance &amp; Tanzstudio in der Lutherstraße und Krafttraining, Yoga und Mobility bei BootCamp Indoor in der Zentralstraße.
+
+</details>
+
+<details>
+<summary>Leipziger Westen und Südvorstadt</summary>
+
+Yoga und Pilates im Studio G14 in der Gießerstraße in Plagwitz und Anusara, Hatha und Functional Yoga bei jayayoga in der Georg-Schwarz-Straße. In der Südvorstadt gibt es Yoga und Tuchyoga bei Chamundi Yoga in der Brandvorwerkstraße.
+
+</details>
+
+<details>
+<summary>Draußen</summary>
+
+BootCamp Outdoor trainiert an mehreren Orten: im Clara-Zetkin-Park, am Völkerschlachtdenkmal und an der Red Bull Arena. Im Sommer kommt der Friedenspark dazu.
+
+</details>
 
 ### Das bekommst du
 

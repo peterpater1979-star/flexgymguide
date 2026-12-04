@@ -122,11 +122,40 @@ Quelques studios par sport, entre autres :
 
 <h3>Par quartier</h3>
 
-- **Vieux-Lille et centre:** Boxe, fight club et renforcement chez Le Hook dans la Chambre de commerce rue de la Clef, boxe et fitness chez Apollo Sporting Club rue Royale, accès à la salle chez Fitness Park rue d’Amiens près de Rihour, yoga et Pilates chez Yoga Corner rue de la Barre et Pilates au sol chez Studio Pilates MCR® rue du Curé-Saint-Étienne.
-- **Wazemmes:** Danses afro urbaines chez Waka Waka Dance Academy rue des Postes.
-- **Marcq-en-Barœul, La Madeleine et le nord:** Pilates Reformer chez The New Me rue de Menin, yoga, Pilates et plus chez ALOYA avenue de la République et Pilates et yoga chez Studio Auréa rue de la Haute-Loge à Marcq-en-Barœul. Pilates Reformer chez Healthilona à La Madeleine, fitness et accès à la salle chez In Sport à Croix et boxe, cycling et plus chez Slash Sport Club à Wambrechies.
-- **Villeneuve-d’Ascq:** Yoga et Pilates chez POSÉ boulevard Comte-de-Montalembert, coaching en petit groupe chez Moscion et small group avec électrostimulation chez Onme Studio.
-- **Sud et ouest de la métropole:** Pilates et yoga en petit groupe chez Studio Sola à Wattignies et chez Studio Kara à Hallennes-lez-Haubourdin, et accès à la salle chez L’Orange bleue au centre commercial Les Géants à Englos.
+<details>
+<summary>Vieux-Lille et centre</summary>
+
+Boxe, fight club et renforcement chez Le Hook dans la Chambre de commerce rue de la Clef, boxe et fitness chez Apollo Sporting Club rue Royale, accès à la salle chez Fitness Park rue d’Amiens près de Rihour, yoga et Pilates chez Yoga Corner rue de la Barre et Pilates au sol chez Studio Pilates MCR® rue du Curé-Saint-Étienne.
+
+</details>
+
+<details>
+<summary>Wazemmes</summary>
+
+Danses afro urbaines chez Waka Waka Dance Academy rue des Postes.
+
+</details>
+
+<details>
+<summary>Marcq-en-Barœul, La Madeleine et le nord</summary>
+
+Pilates Reformer chez The New Me rue de Menin, yoga, Pilates et plus chez ALOYA avenue de la République et Pilates et yoga chez Studio Auréa rue de la Haute-Loge à Marcq-en-Barœul. Pilates Reformer chez Healthilona à La Madeleine, fitness et accès à la salle chez In Sport à Croix et boxe, cycling et plus chez Slash Sport Club à Wambrechies.
+
+</details>
+
+<details>
+<summary>Villeneuve-d’Ascq</summary>
+
+Yoga et Pilates chez POSÉ boulevard Comte-de-Montalembert, coaching en petit groupe chez Moscion et small group avec électrostimulation chez Onme Studio.
+
+</details>
+
+<details>
+<summary>Sud et ouest de la métropole</summary>
+
+Pilates et yoga en petit groupe chez Studio Sola à Wattignies et chez Studio Kara à Hallennes-lez-Haubourdin, et accès à la salle chez L’Orange bleue au centre commercial Les Géants à Englos.
+
+</details>
 
 À Lille, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 

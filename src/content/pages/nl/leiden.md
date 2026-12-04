@@ -86,11 +86,33 @@ In Leiden kost het standaardabonnement € 59 per maand voor 40 credits, en je k
 
 <h3>Per buurt</h3>
 
-- **Binnenstad:** Reformer-pilates in kleine groepen bij Yu Pilates by Nicole aan de Hogewoerd, en dans, yoga, pilates en workouts bij Tribes in de Doezastraat. [Trainmore](/nl/trainmore/) heeft open gym aan de Breestraat, en aan de Haven boks je bij Buddho, een boksschool die vechtsport combineert met aandacht voor je lichaam.
-- **Rond de Rooseveltstraat:** In de Rooseveltstraat zitten een paar studio's bij elkaar: reformer- en infrarood-matpilates bij House Of Pilates Leiden, boksen en krachttraining bij LuckyGym en krachttraining bij Geniaalfit.
-- **Elders in Leiden:** De gym van Jetts aan het Kanaalpark, training volgens de eigen methode van TACOYO bij Rob Szepesi aan de Antonie Duycklaan, en een tweede studio van Tribes aan de Floris Versterlaan, voor yoga, stretchen en dans.
+<details>
+<summary>Binnenstad</summary>
 
-- **Rond Leiden:** In Leiderdorp zitten BASEROOM, met reformer-pilates en reformer-fitness, en Bokshuis, voor boksen en vechtsport, allebei aan de Vlasbaan. Verder reformer-pilates bij Bloom & Reform aan de Winkelhof en personal training bij Personal Fitness Nederland aan de Draadbaan. In Oegstgeest doe je EMS-training en yoga bij EMS Lab en train je buiten bij Fitcamp Rhijngeest, en in Voorschoten geeft MyAuroraYoga yoga en pilates.
+Reformer-pilates in kleine groepen bij Yu Pilates by Nicole aan de Hogewoerd, en dans, yoga, pilates en workouts bij Tribes in de Doezastraat. [Trainmore](/nl/trainmore/) heeft open gym aan de Breestraat, en aan de Haven boks je bij Buddho, een boksschool die vechtsport combineert met aandacht voor je lichaam.
+
+</details>
+
+<details>
+<summary>Rond de Rooseveltstraat</summary>
+
+In de Rooseveltstraat zitten een paar studio's bij elkaar: reformer- en infrarood-matpilates bij House Of Pilates Leiden, boksen en krachttraining bij LuckyGym en krachttraining bij Geniaalfit.
+
+</details>
+
+<details>
+<summary>Elders in Leiden</summary>
+
+De gym van Jetts aan het Kanaalpark, training volgens de eigen methode van TACOYO bij Rob Szepesi aan de Antonie Duycklaan, en een tweede studio van Tribes aan de Floris Versterlaan, voor yoga, stretchen en dans.
+
+</details>
+
+<details>
+<summary>Rond Leiden</summary>
+
+In Leiderdorp zitten BASEROOM, met reformer-pilates en reformer-fitness, en Bokshuis, voor boksen en vechtsport, allebei aan de Vlasbaan. Verder reformer-pilates bij Bloom & Reform aan de Winkelhof en personal training bij Personal Fitness Nederland aan de Draadbaan. In Oegstgeest doe je EMS-training en yoga bij EMS Lab en train je buiten bij Fitcamp Rhijngeest, en in Voorschoten geeft MyAuroraYoga yoga en pilates.
+
+</details>
 
 [Bekijk de studio's in Leiden op ClassPass.](https://classpass.com/search/leiden/fitness-classes/556jVRfqGP9)
 

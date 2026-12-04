@@ -222,11 +222,33 @@ Ein gutes Angebot, vor allem im Stuttgarter Westen, in der Mitte und im Süden. 
 
 <h3>Nach Stadtbezirk</h3>
 
-- **Stuttgart-Mitte:** Reformer-Pilates bei Rostudios (Roform) in der Stephanstraße und im Reformer Room von OHEMIA in der Langen Straße, Pilates bei Holistic House am Arnulf-Klett-Platz und Matten-Pilates, Yoga und Barre bei SPRING SOCIETY Matness in der Hospitalstraße. Indoor-Cycling bei INDOOR CYCLING in der Wilhelmstraße und bei blackBIKE mit Zugang über die Schmale Straße, Functional Training beim FT-Club, ebenfalls in der Schmalen Straße. Yoga bei Heaven's Healthy Hub in der Theodor-Heuss-Straße und bei Namotoyoga am Stadtgarten.
-- **Stuttgart-West:** Reformer-Pilates bei Élysio in der Rotebühlstraße und bei PILACHA in der Bismarckstraße, Pilates bei HALO in der Reuchlinstraße, bei U Pilates Hub in der Zeppelinstraße und bei Minato Studios in der Rosenbergstraße. Yoga bei OM Yoga in der Gutenbergstraße, bei Namotoyoga in der Johannesstraße und bei Yoga Stuttgart in der Schloßstraße. Dazu Boxen für Frauen bei SECRETBOXING in der Rosenbergstraße, Kurse in kleinen Gruppen bei SanoGym und Kurse für Schwangere und Mamas bei Mamagold in der Senefelderstraße.
-- **Stuttgart-Süd:** Reformer-Pilates bei SPRING SOCIETY in der Fangelsbachstraße, Yoga bei YOGA13 am Marienplatz und Ashtanga Yoga in der traditionellen Form bei der ASHTANGA YOGA SHALA in der Böheimstraße.
+<details>
+<summary>Stuttgart-Mitte</summary>
 
-- **Region Stuttgart:** In Ludwigsburg Pilates bei Boutique Pilates, Pole Dance und Aerial Hoop im Aerial Loft und Krav Maga in der Kraftmacherei. In Böblingen trainierst du für HYROX bei Pink Power Sport. Außerdem Yoga bei Sweet Spot YOGA in Leonberg und Shivoham Yoga in Fellbach, Gym-Besuche bei Fitness &amp; Sport Fellbach und Blue Star Fitness in Wernau, klassisches Pilates bei Atelier Pinar in Kornwestheim, Pilates und Barre bei Axia Studios in Remseck und Selbstverteidigung bei DOCA in Waiblingen.
+Reformer-Pilates bei Rostudios (Roform) in der Stephanstraße und im Reformer Room von OHEMIA in der Langen Straße, Pilates bei Holistic House am Arnulf-Klett-Platz und Matten-Pilates, Yoga und Barre bei SPRING SOCIETY Matness in der Hospitalstraße. Indoor-Cycling bei INDOOR CYCLING in der Wilhelmstraße und bei blackBIKE mit Zugang über die Schmale Straße, Functional Training beim FT-Club, ebenfalls in der Schmalen Straße. Yoga bei Heaven's Healthy Hub in der Theodor-Heuss-Straße und bei Namotoyoga am Stadtgarten.
+
+</details>
+
+<details>
+<summary>Stuttgart-West</summary>
+
+Reformer-Pilates bei Élysio in der Rotebühlstraße und bei PILACHA in der Bismarckstraße, Pilates bei HALO in der Reuchlinstraße, bei U Pilates Hub in der Zeppelinstraße und bei Minato Studios in der Rosenbergstraße. Yoga bei OM Yoga in der Gutenbergstraße, bei Namotoyoga in der Johannesstraße und bei Yoga Stuttgart in der Schloßstraße. Dazu Boxen für Frauen bei SECRETBOXING in der Rosenbergstraße, Kurse in kleinen Gruppen bei SanoGym und Kurse für Schwangere und Mamas bei Mamagold in der Senefelderstraße.
+
+</details>
+
+<details>
+<summary>Stuttgart-Süd</summary>
+
+Reformer-Pilates bei SPRING SOCIETY in der Fangelsbachstraße, Yoga bei YOGA13 am Marienplatz und Ashtanga Yoga in der traditionellen Form bei der ASHTANGA YOGA SHALA in der Böheimstraße.
+
+</details>
+
+<details>
+<summary>Region Stuttgart</summary>
+
+In Ludwigsburg Pilates bei Boutique Pilates, Pole Dance und Aerial Hoop im Aerial Loft und Krav Maga in der Kraftmacherei. In Böblingen trainierst du für HYROX bei Pink Power Sport. Außerdem Yoga bei Sweet Spot YOGA in Leonberg und Shivoham Yoga in Fellbach, Gym-Besuche bei Fitness &amp; Sport Fellbach und Blue Star Fitness in Wernau, klassisches Pilates bei Atelier Pinar in Kornwestheim, Pilates und Barre bei Axia Studios in Remseck und Selbstverteidigung bei DOCA in Waiblingen.
+
+</details>
 
 ### Das bekommst du
 

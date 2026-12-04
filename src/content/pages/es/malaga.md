@@ -174,14 +174,49 @@ Teatinos, el Centro, El Perchel, Pedregalejo y Cruz de Humilladero, y también e
 
 <h3>Por deporte</h3>
 
-- **Pilates**: Bloomies Pilates Club, Mocca Pilates House, Yndico Pilates Studio, Studio53 Pilates Maquina, Momento Studio Pilates en el Centro, MR Pilates, DiPilates Estudio, Boutique Fitness Augusto y Distrito junto a la estación María Zambrano
-- **Yoga**: YogaOne en El Perchel, Teatinos, Velázquez y Rincón de la Victoria, El Refugio de Beth, Indra Yoga y Brilla Yoga en Teatinos
-- **Barre**: ROLA BARRE en Pedregalejo y Teatinos, Studio53 Barre, Movest Pilates y Saten Barre en Rincón de la Victoria
-- **HIIT** y **bootcamp**: La Tribu Malaka, Benchmark Club, Yndico Training Center, The Bunker Box, SACABA BEACH BOX, DKN CROSSTRAINING, Integra Health & Sport
-- **Artes marciales**: DAIKAN DOJO y ABADÁ CAPOEIRA MÁLAGA en el Camino de los Guindos
-- **Running**: La Tribu Malaka
+<details>
+<summary>Pilates</summary>
 
-- También **baile**
+Bloomies Pilates Club, Mocca Pilates House, Yndico Pilates Studio, Studio53 Pilates Maquina, Momento Studio Pilates en el Centro, MR Pilates, DiPilates Estudio, Boutique Fitness Augusto y Distrito junto a la estación María Zambrano
+
+</details>
+
+<details>
+<summary>Yoga</summary>
+
+YogaOne en El Perchel, Teatinos, Velázquez y Rincón de la Victoria, El Refugio de Beth, Indra Yoga y Brilla Yoga en Teatinos
+
+</details>
+
+<details>
+<summary>Barre</summary>
+
+ROLA BARRE en Pedregalejo y Teatinos, Studio53 Barre, Movest Pilates y Saten Barre en Rincón de la Victoria
+
+</details>
+
+<details>
+<summary>HIIT y bootcamp</summary>
+
+La Tribu Malaka, Benchmark Club, Yndico Training Center, The Bunker Box, SACABA BEACH BOX, DKN CROSSTRAINING, Integra Health & Sport
+
+</details>
+
+<details>
+<summary>Artes marciales</summary>
+
+DAIKAN DOJO y ABADÁ CAPOEIRA MÁLAGA en el Camino de los Guindos
+
+</details>
+
+<details>
+<summary>Running</summary>
+
+La Tribu Malaka
+
+</details>
+
+También baile.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-malaga">Prueba 10 sesiones gratis en 14 días</a>
