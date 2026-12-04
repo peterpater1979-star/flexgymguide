@@ -111,7 +111,7 @@ Eine Premium-Kette mit 3 Clubs in Wien, mit Gym und Kursen. Den Preis erfährst 
 
 </div>
 
-<h2 id="andere">Weitere Fitnessstudios und Sportpässe</h2>
+<div id="andere"></div>
 
 <div class="kolommen vier">
 
