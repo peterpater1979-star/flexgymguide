@@ -201,7 +201,7 @@ Trainmore Zeilstraat is de nieuwste Trainmore-club in Amsterdam, aan de Zeilstra
 
 Trainmore Koninginneweg zit aan de Koninginneweg 29-31 in Amsterdam en is een Black Label-club, een van de grootste van Trainmore. Volgens Trainmore zijn er onder meer een HydroMassage, een Finse sauna en een RedZone-sauna, red light, gratis proteïneshakes, sportwater en onbeperkt koffie en thee. Er zijn ook groepslessen, zoals TRIB3. Personal trainers boek je via WhatsApp of de receptie, niet via de app. De club is van maandag tot en met vrijdag open van 06:00 tot 23:00 en in het weekend van 07:00 tot 23:00 (december 2026).
 
-Op een vrijdag aan het eind van de middag was het druk, net iets te druk om overal foto's te maken, maar niet vol. De muziek stond niet hard. Koffie en sportdrank stonden klaar bij de zithoek. Bekijk de actuele faciliteiten en openingstijden op de [clubpagina van Trainmore Koninginneweg](https://trainmore.com/nl-NL/clubs/amsterdam/koninginneweg/).
+Koffie en sportdrank stonden klaar bij de zithoek. Bekijk de actuele faciliteiten en openingstijden op de [clubpagina van Trainmore Koninginneweg](https://trainmore.com/nl-NL/clubs/amsterdam/koninginneweg/). Op een late vrijdagmiddag was het redelijk rustig en stond de muziek niet hard, al was het net te druk voor meer foto's.
 
 <div class="sportfotos">
 <figure><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Herstelzone met massagepistolen en fauteuils" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><figcaption>Herstelzone</figcaption></figure>
