@@ -206,10 +206,8 @@ Op een vrijdag aan het eind van de middag was het redelijk druk, maar niet vol, 
 <div class="sportfotos">
 <figure><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Trainingsvloer met sledebaan bij Trainmore Koninginneweg" width="1000" height="603" loading="lazy"><figcaption>Trainingsvloer</figcaption></figure>
 <figure><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Herstelzone met massagepistolen en fauteuils" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><figcaption>Herstelzone</figcaption></figure>
-<figure><img src="/img/foto/trainmore-koninginneweg/herstelrollers.webp" alt="Rollers in de herstelzone" width="1000" height="750" loading="lazy"><figcaption>Rollers</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelrollers.webp" alt="Rollers in de herstelzone" width="1000" height="750" loading="lazy"><span class="fotocredit">Foto: Peter</span></span><figcaption>Rollers</figcaption></figure>
 </div>
-
-<p class="klein">Foto: Peter</p>
 
 <div class="aanbieder">
 
