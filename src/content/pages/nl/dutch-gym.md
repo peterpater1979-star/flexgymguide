@@ -8,7 +8,6 @@ land: nl
 byline: "Bijgewerkt in november 2026"
 crumb: "Dutch Gym"
 kicker: "Aanbieder: sportschool"
-noindex: true
 ---
 
 <div class="fotobanner smal foto-dutch-gym" role="img" aria-label="Sportschool"></div>

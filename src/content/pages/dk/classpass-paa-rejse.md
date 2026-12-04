@@ -8,7 +8,6 @@ land: dk
 byline: "Opdateret november 2026"
 crumb: "ClassPass på rejsen"
 kicker: "Guide"
-noindex: true
 ---
 
 <div class="fotobanner smal foto-classpass-barre_03" role="img" aria-label="Holdtræning"><span class="fotocredit">Foto: ClassPass</span></div>

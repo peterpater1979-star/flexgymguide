@@ -8,7 +8,6 @@ land: es
 byline: "Actualizado en noviembre de 2026"
 crumb: "Baja en Urban Sports Club"
 kicker: "Guía"
-noindex: true
 ---
 
 <div class="fotobanner smal foto-urban-sports" role="img" aria-label="Escalador en un rocódromo de búlder"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>

@@ -8,7 +8,6 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "ClassPass à Bordeaux"
 kicker: "Pass sport"
-noindex: true
 ---
 
 Bordeaux a une belle offre sur ClassPass, surtout en yoga et en Pilates. Tu trouveras ici une sélection par quartier et par sport, pour voir vite ce qu’il y a près de chez toi. La liste complète et à jour se trouve toujours directement sur ClassPass.

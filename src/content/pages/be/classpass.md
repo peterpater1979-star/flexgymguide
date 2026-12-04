@@ -8,7 +8,6 @@ land: be
 byline: "Bijgewerkt in oktober 2026"
 crumb: "ClassPass"
 kicker: "Sportpas"
-noindex: true
 ---
 
 <div class="fotobanner smal foto-classpass-cycling_02" role="img" aria-label="Groepsles"><span class="fotocredit">Foto: ClassPass</span></div>

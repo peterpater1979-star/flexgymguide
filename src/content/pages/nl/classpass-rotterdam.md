@@ -8,7 +8,6 @@ land: nl
 byline: "Bijgewerkt in november 2026"
 crumb: "ClassPass in Rotterdam"
 kicker: "Aanbieder: sportpas"
-noindex: true
 ---
 
 Rotterdam heeft op ClassPass een groot aanbod, met een duidelijke eigen smaak: naast pilates en yoga zie je hier opvallend veel krachttraining, CrossFit, kickboksen en vechtsport. Het centrum rond de Coolsingel, het Weena en de Westblaak is het drukst, maar ook Blijdorp, Kralingen, de Coolhaven en de Rijnhaven hebben een eigen aanbod. Hieronder een selectie per buurt en per sport. De volledige, actuele lijst staat altijd op ClassPass zelf.

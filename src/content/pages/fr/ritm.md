@@ -7,7 +7,6 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "RITM"
 kicker: "Fournisseur : salle de sport"
-noindex: true
 ---
 
 <div class="fotobanner smal foto-ritm" role="img" aria-label="Salle de sport"></div>

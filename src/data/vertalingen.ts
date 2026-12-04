@@ -12,10 +12,13 @@ export const groepen: string[][] = [
   ['/guides/working-out-as-a-student/', '/nl/sporten-als-student/', '/de/sport-im-studium/', '/fr/sport-etudiant/', '/es/deporte-estudiante/', '/pt/desporto-estudante/', '/dk/traening-som-studerende/', '/se/traning-som-student/', '/no/trening-som-student/', '/fi/opiskelijaliikunta/'],
   ['/guides/classpass-free-trial/', '/nl/classpass-proefperiode/', '/de/classpass-probezeit/', '/fr/essai-classpass/', '/es/prueba-classpass/', '/pt/experimentar-classpass/', '/dk/proev-classpass/', '/se/prova-classpass/', '/no/prov-classpass/', '/fi/classpass-kokeilujakso/'],
   ['/guides/classpass-credits/', '/nl/classpass-credits/', '/de/classpass-credits/', '/fr/credits-classpass/', '/es/creditos-classpass/', '/pt/creditos-classpass/', '/dk/classpass-credits/', '/se/classpass-krediter/', '/no/classpass-kreditter/', '/fi/classpass-krediitit/'],
-  ['/guides/classpass-while-travelling/', '/nl/classpass-op-reis/', '/de/classpass-auf-reisen/', '/fr/classpass-en-voyage/', '/es/classpass-de-viaje/', '/pt/classpass-em-viagem/', '/se/classpass-pa-resa/', '/fi/classpass-matkoilla/'],
+  ['/guides/classpass-while-travelling/', '/nl/classpass-op-reis/', '/de/classpass-auf-reisen/', '/fr/classpass-en-voyage/', '/es/classpass-de-viaje/', '/pt/classpass-em-viagem/', '/dk/classpass-paa-rejse/', '/se/classpass-pa-resa/', '/no/classpass-pa-reise/', '/fi/classpass-matkoilla/'],
   ['/guides/cancel-or-pause-classpass/', '/nl/classpass-opzeggen/', '/de/classpass-kuendigen/', '/fr/resilier-classpass/', '/es/cancelar-classpass/', '/pt/cancelar-classpass/', '/dk/opsig-classpass/', '/se/saga-upp-classpass/', '/no/si-opp-classpass/', '/fi/classpass-irtisanominen/'],
+  ['/nl/urban-sports-club-en-classpass/', '/de/urban-sports-club-und-classpass/', '/fr/urban-sports-club-et-classpass/'],
   // Opzegpagina's van dezelfde keten
   ['/nl/basic-fit-opzeggen/', '/nl/cancel-basic-fit/', '/be/basic-fit-opzeggen/', '/de/basic-fit-kuendigen/', '/fr/resilier-basic-fit/', '/es/baja-basic-fit/'],
   ['/es/baja-vivagym/', '/pt/cancelar-vivagym/'],
+  ['/de/fitness-first-kuendigen/', '/de/cancel-fitness-first-germany/', '/uk/cancel-fitness-first/'],
   ['/uk/cancel-puregym/', '/ch/puregym-kuendigen/'],
+  ['/nl/urban-sports-club-opzeggen/', '/de/urban-sports-club-kuendigen/'],
 ];

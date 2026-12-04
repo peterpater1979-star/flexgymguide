@@ -7,7 +7,6 @@ land: fi
 byline: "Päivitetty lokakuussa 2026"
 crumb: "ELIXIA"
 kicker: "Kuntosaliketju"
-noindex: true
 ---
 
 <div class="fotobanner smal foto-elixia" role="img" aria-label="Kuntosali"></div>

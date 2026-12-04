@@ -8,7 +8,6 @@ land: de
 byline: "Aktualisiert im November 2026"
 crumb: "ClassPass in Stuttgart"
 kicker: "Anbieter: Sportpass"
-noindex: true
 ---
 
 Stuttgart hat auf ClassPass ein gutes Angebot, mit vielen Pilates- und Yogastudios im Westen, in der Mitte und im Süden. Hier findest du eine kleine Auswahl nach Stadtbezirk und nach Sportart, damit du schnell siehst, was in deiner Nähe ist. Die vollständige, aktuelle Liste findest du immer direkt bei ClassPass.

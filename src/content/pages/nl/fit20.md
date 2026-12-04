@@ -8,7 +8,6 @@ land: nl
 byline: "Bijgewerkt in november 2026"
 crumb: "fit20"
 kicker: "Aanbieder: personal training"
-noindex: true
 ---
 
 <div class="fotobanner smal foto-fit20" role="img" aria-label="Een trainer begeleidt een lachende vrouw bij een krachttraining op een apparaat in een fit20-studio"></div>

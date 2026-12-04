@@ -8,7 +8,6 @@ land: no
 byline: "Oppdatert november 2026"
 crumb: "ClassPass på reise"
 kicker: "Guide"
-noindex: true
 ---
 
 <div class="fotobanner smal foto-classpass-yoga_01" role="img" aria-label="Gruppetime"><span class="fotocredit">Foto: ClassPass</span></div>

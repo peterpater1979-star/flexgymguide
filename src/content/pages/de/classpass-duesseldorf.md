@@ -8,7 +8,6 @@ land: de
 byline: "Aktualisiert im November 2026"
 crumb: "ClassPass in Düsseldorf"
 kicker: "Anbieter: Sportpass"
-noindex: true
 ---
 
 Düsseldorf hat auf ClassPass ein großes Angebot, vor allem an Reformer-Pilates, Barre und Yoga. Hier findest du eine kleine Auswahl nach Stadtteil und nach Sportart, damit du schnell siehst, was in deiner Nähe ist. Die vollständige, aktuelle Liste findest du immer direkt bei ClassPass.

@@ -8,7 +8,6 @@ land: nl
 byline: "Bijgewerkt in november 2026"
 crumb: "Sportfondsen"
 kicker: "Aanbieder: zwembad en sportcentrum"
-noindex: true
 ---
 
 <div class="fotobanner smal foto-sportfondsen" role="img" aria-label="Binnenzwembad"></div>

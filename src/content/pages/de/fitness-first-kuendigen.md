@@ -7,7 +7,6 @@ land: de
 byline: "Aktualisiert im Oktober 2026"
 crumb: "Fitness First kündigen"
 kicker: "Guide"
-noindex: true
 ---
 
 <div class="fotobanner foto-fitness-first-de" role="img" aria-label="Fitnessstudio"></div>

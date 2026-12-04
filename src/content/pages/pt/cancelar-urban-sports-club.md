@@ -8,7 +8,6 @@ land: pt
 byline: "Atualizado em novembro de 2026"
 crumb: "Cancelar o Urban Sports Club"
 kicker: "Guia"
-noindex: true
 ---
 
 <div class="fotobanner smal foto-urban-sports" role="img" aria-label="Escalador num ginásio de escalada"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>

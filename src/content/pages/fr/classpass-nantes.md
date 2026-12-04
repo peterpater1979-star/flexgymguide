@@ -8,7 +8,6 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "ClassPass à Nantes"
 kicker: "Pass sport"
-noindex: true
 ---
 
 À Nantes, l’offre ClassPass se concentre dans le centre, de Bouffay à Graslin, avec aussi des adresses sur l’île de Nantes, à l’ouest de la ville et dans les communes autour. Tu trouveras ici une sélection par quartier et par sport, pour voir vite ce qu’il y a près de chez toi. La liste complète et à jour se trouve toujours directement sur ClassPass.

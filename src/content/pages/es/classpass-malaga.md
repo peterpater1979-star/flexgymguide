@@ -8,7 +8,6 @@ land: es
 byline: "Actualizado en noviembre de 2026"
 crumb: "ClassPass en Málaga"
 kicker: "Pase deportivo"
-noindex: true
 ---
 
 En Málaga tienes con ClassPass estudios por toda la ciudad, sobre todo de Pilates, yoga y barre. Aquí encontrarás una selección por deporte, para ver rápido qué hay cerca de ti. La lista completa y actualizada está siempre en ClassPass.

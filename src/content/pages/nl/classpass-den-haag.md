@@ -8,7 +8,6 @@ land: nl
 byline: "Bijgewerkt in november 2026"
 crumb: "ClassPass in Den Haag"
 kicker: "Aanbieder: sportpas"
-noindex: true
 ---
 
 Den Haag heeft op ClassPass een groot en gevarieerd aanbod. Pilates is er heel sterk, met meerdere studio's van ECLAIR en Studio Bondi, en je vindt er ook hot yoga, spinning, veel boks- en vechtsportscholen en dans van salsa tot barre. Bijzonder: in Scheveningen boek je via ClassPass ook surfles op het strand. Hieronder een selectie per buurt en per sport. De volledige, actuele lijst staat altijd op ClassPass zelf.
