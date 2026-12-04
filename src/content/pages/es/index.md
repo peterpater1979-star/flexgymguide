@@ -424,6 +424,14 @@ Puedes cambiar, pausar o cancelar tu plan en cualquier momento.
 - **[Tu primera clase](/es/primera-clase/)** · qué llevar
 - **[Deporte siendo estudiante](/es/deporte-estudiante/)** · barato y flexible
 - **[Comer y beber al entrenar](/es/comer-y-beber-al-entrenar/)** · fácil
+- **[Gimnasio sin permanencia en Madrid](/es/gimnasio-sin-permanencia-madrid/)** · opciones mes a mes
+- **[Gimnasio sin permanencia en Valencia](/es/gimnasio-sin-permanencia-valencia/)** · opciones mes a mes
+- **[Gimnasio sin permanencia en Sevilla](/es/gimnasio-sin-permanencia-sevilla/)** · opciones mes a mes
+- **[Gimnasio sin permanencia en Barcelona](/es/gimnasio-sin-permanencia-barcelona/)** · opciones mes a mes
+
+<details class="lees-meer">
+<summary>¿Darte de baja? Elige tu proveedor</summary>
+
 - **[Darse de baja en Basic-Fit](/es/baja-basic-fit/)** · preaviso y alternativas
 - **[Darse de baja en Synergym](/es/baja-synergym/)** · plazo y excedencia
 - **[Darse de baja en Fitness Park](/es/fitness-park/#baja)** · preaviso y permanencia
@@ -435,10 +443,8 @@ Puedes cambiar, pausar o cancelar tu plan en cualquier momento.
 - **[Darse de baja en L’Orange bleue](/es/l-orange-bleue/#baja)** · preaviso y alternativas
 - **[Darse de baja en ON AIR](/es/on-air/#baja)** · preaviso y alternativas
 - **[Darse de baja en Urban Sports Club](/es/baja-urban-sports-club/)** · preaviso y alternativas
-- **[Gimnasio sin permanencia en Madrid](/es/gimnasio-sin-permanencia-madrid/)** · opciones mes a mes
-- **[Gimnasio sin permanencia en Valencia](/es/gimnasio-sin-permanencia-valencia/)** · opciones mes a mes
-- **[Gimnasio sin permanencia en Sevilla](/es/gimnasio-sin-permanencia-sevilla/)** · opciones mes a mes
-- **[Gimnasio sin permanencia en Barcelona](/es/gimnasio-sin-permanencia-barcelona/)** · opciones mes a mes
+
+</details>
 
 ## Preguntas frecuentes
 

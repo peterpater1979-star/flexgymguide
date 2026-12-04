@@ -234,10 +234,16 @@ Fehlt dir noch etwas? Diese Links führen dich direkt zu Traininn, dem Fitness-S
 - **[Dein erstes Training](/de/erstes-training/)** · was du mitnimmst
 - **[Sport im Studium](/de/sport-im-studium/)** · günstig und flexibel
 - **[Essen und Trinken rund ums Training](/de/essen-und-trinken-rund-ums-training/)** · einfach und unkompliziert
+
+<details class="lees-meer">
+<summary>Kündigen? Wähle deinen Anbieter</summary>
+
 - **[PureGym kündigen](/ch/puregym-kuendigen/)** · Frist und so geht's
 - **[Activ Fitness kündigen](/ch/activ-fitness/#kuendigen)** · Fristen und Alternativen
 - **[myClubs kündigen](/ch/myclubs/#kuendigen)** · Fristen und Alternativen
 - **[Kieser kündigen](/ch/kieser-training-kuendigen/)** · Frist und so geht's
+
+</details>
 
 ## Häufige Fragen
 

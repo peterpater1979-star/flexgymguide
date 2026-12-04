@@ -414,11 +414,17 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 
 - **[Sportpass oder Mitgliedschaft?](/de/sportpass-oder-mitgliedschaft/)** · was zu deinem Training passt
 - **[Urban Sports Club und ClassPass](/de/urban-sports-club-und-classpass/)** · die Unterschiede
-- **[Urban Sports Club kündigen](/de/urban-sports-club-kuendigen/)** · Frist und Pause
 - **[ClassPass-Credits erklärt](/de/classpass-credits/)** · mehr Kurse aus deinem Abo
 - **[Dein erstes Training](/de/erstes-training/)** · was du mitnimmst
 - **[Sport im Studium](/de/sport-im-studium/)** · günstig und flexibel
 - **[Essen und Trinken rund ums Training](/de/essen-und-trinken-rund-ums-training/)** · einfach und unkompliziert
+- **[Fitnessstudio ohne Vertrag](/de/fitnessstudio-ohne-vertrag/)** · monatlich kündbare Optionen
+- **[Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/)** · was gilt und was du tun kannst
+
+<details class="lees-meer">
+<summary>Kündigen? Wähle deinen Anbieter</summary>
+
+- **[Urban Sports Club kündigen](/de/urban-sports-club-kuendigen/)** · Frist und Pause
 - **[McFit kündigen](/de/mcfit-kuendigen/)** · Fristen und Alternativen
 - **[Fitness First kündigen](/de/fitness-first-kuendigen/)** · Fristen, Pause und Alternativen
 - **[Basic-Fit kündigen](/de/basic-fit-kuendigen/)** · Fristen und Pause
@@ -431,8 +437,8 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 - **[Mrs.Sporty kündigen](/de/mrs-sporty/#kuendigen)** · Fristen und Alternativen
 - **[all inclusive Fitness kündigen](/de/all-inclusive-fitness-kuendigen/)** · Fristen und Alternativen
 - **[Kieser kündigen](/de/kieser-training-kuendigen/)** · Fristen und Alternativen
-- **[Fitnessstudio ohne Vertrag](/de/fitnessstudio-ohne-vertrag/)** · monatlich kündbare Optionen
-- **[Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/)** · was gilt und was du tun kannst
+
+</details>
 
 ## Häufige Fragen
 

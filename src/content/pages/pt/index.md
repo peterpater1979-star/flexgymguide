@@ -214,11 +214,17 @@ Falta-te alguma coisa? Com estes links vais diretamente à Traininn, a loja de f
 - **[A tua primeira aula](/pt/primeira-aula/)** · o que levar
 - **[Desporto como estudante](/pt/desporto-estudante/)** · barato e flexível
 - **[Comer e beber no treino](/pt/comer-e-beber-no-treino/)** · simples
+- **Ginásio sem fidelização:** [Lisboa](/pt/ginasio-sem-fidelizacao-lisboa/) · [Porto](/pt/ginasio-sem-fidelizacao-porto/)
+
+<details class="lees-meer">
+<summary>Cancelar? Escolhe o teu fornecedor</summary>
+
 - **[Cancelar o VivaGym](/pt/cancelar-vivagym/)** · como e até que dia
 - **[Cancelar a Element Gyms](/pt/cancelar-element-gyms/)** · aviso prévio
 - **[Cancelar o Urban Sports Club](/pt/cancelar-urban-sports-club/)** · prazo e alternativas
 - **[Cancelar o Holmes Place](/pt/holmes-place/#cancelar)** · prazo e alternativas
-- **Ginásio sem fidelização:** [Lisboa](/pt/ginasio-sem-fidelizacao-lisboa/) · [Porto](/pt/ginasio-sem-fidelizacao-porto/)
+
+</details>
 
 ## Perguntas frequentes
 

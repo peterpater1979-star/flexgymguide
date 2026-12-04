@@ -511,6 +511,14 @@ Ces liens t’emmènent directement sur Traininn, la boutique de fitness de Trad
 - **[Ton premier cours](/fr/premier-cours/)** · quoi emporter
 - **[Faire du sport quand on est étudiant](/fr/sport-etudiant/)** · pas cher et flexible
 - **[Manger et boire autour du sport](/fr/manger-et-boire-autour-du-sport/)** · simple
+- **[Salle de sport sans engagement à Paris](/fr/salle-de-sport-sans-engagement-paris/)** · les options mois par mois
+- **[Salle de sport sans engagement à Lyon](/fr/salle-de-sport-sans-engagement-lyon/)** · les options mois par mois
+- **[Salle de sport sans engagement à Marseille](/fr/salle-de-sport-sans-engagement-marseille/)** · les options mois par mois
+- **[Salle de sport sans engagement à Toulouse](/fr/salle-de-sport-sans-engagement-toulouse/)** · les options mois par mois
+
+<details class="lees-meer">
+<summary>Résilier ? Choisis ton prestataire</summary>
+
 - **[Résilier Basic-Fit](/fr/resilier-basic-fit/)** · préavis et alternatives
 - **[Résilier Fitness Park](/fr/fitness-park/#resilier)** · préavis et alternatives
 - **[Résilier Keepcool](/fr/keepcool/#resilier)** · préavis et alternatives
@@ -528,10 +536,8 @@ Ces liens t’emmènent directement sur Traininn, la boutique de fitness de Trad
 - **[Résilier RITM](/fr/ritm/#resilier)** · préavis et alternatives
 - **[Résilier Urban Sports Club](/fr/resilier-urban-sports-club/)** · préavis et alternatives
 - **[Résilier WellNess Sport Club](/fr/wellness-sport-club/#resilier)** · préavis et alternatives
-- **[Salle de sport sans engagement à Paris](/fr/salle-de-sport-sans-engagement-paris/)** · les options mois par mois
-- **[Salle de sport sans engagement à Lyon](/fr/salle-de-sport-sans-engagement-lyon/)** · les options mois par mois
-- **[Salle de sport sans engagement à Marseille](/fr/salle-de-sport-sans-engagement-marseille/)** · les options mois par mois
-- **[Salle de sport sans engagement à Toulouse](/fr/salle-de-sport-sans-engagement-toulouse/)** · les options mois par mois
+
+</details>
 
 ## Questions fréquentes
 

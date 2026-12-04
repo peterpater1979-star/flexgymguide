@@ -223,12 +223,18 @@ Decathlon has an Irish webshop in euro, with delivery in Ireland. These links ta
 - **[Your first class](/guides/first-class/)** · what to bring
 - **[Working out as a student](/guides/working-out-as-a-student/)** · flexible and affordable
 - **[Eating and drinking around your workout](/guides/eating-and-drinking-around-your-workout/)** · simple, no fuss
+- **[Gyms without a contract in Dublin](/ie/gyms-without-contract-dublin/)** · month-by-month options
+
+<details class="lees-meer">
+<summary>Cancelling? Pick your provider</summary>
+
 - **[Cancel Flyefit](/ie/flyefit/#cancel)** · how to do it in MYFLYE
 - **[Cancel BD Gyms](/ie/bd-gyms/#cancel)** · notice period and alternatives
 - **[Cancel Gym Plus](/ie/gym-plus/#cancel)** · notice period and alternatives
 - **[Cancel Snap Fitness](/ie/snap-fitness/#cancel)** · notice period and alternatives
 - **[Cancel West Wood Club](/ie/west-wood-club/#cancel)** · notice period and alternatives
-- **[Gyms without a contract in Dublin](/ie/gyms-without-contract-dublin/)** · month-by-month options
+
+</details>
 
 ## Frequently asked questions
 
