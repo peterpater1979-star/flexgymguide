@@ -53,7 +53,11 @@ Frag beim Besuch nach:
 - **Mehrere Clubs:** Kannst du auch in anderen Clubs trainieren?
 - **Probetraining:** Kannst du vorher einmal kostenlos trainieren?
 
-Schritt für Schritt: [Holmes Place kündigen](/de/holmes-place-kuendigen/).
+<h2 id="kuendigen">So kündigst du</h2>
+
+1. **Such deinen Vertrag heraus.** Hast du keine Kopie mehr, frag am Empfang deines Clubs danach. Dort stehen Erstlaufzeit und Kündigungsfrist.
+2. **Schreib deinem Club**, am besten per E-Mail. Nenn deinen Namen, deine Mitgliedsnummer und das Datum, zu dem du aufhören willst.
+3. **Lass dir die Kündigung bestätigen**, mit dem Enddatum. Prüf danach, dass keine Beiträge mehr abgebucht werden.
 
 <h2 id="passt">Holmes Place, eine Fitnesskette oder ClassPass?</h2>
 

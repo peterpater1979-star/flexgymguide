@@ -75,7 +75,11 @@ Verder zit fit20 onder meer in Almere, Amersfoort, Apeldoorn, Deventer, Dordrech
 - **Hoe:** je tekent een beëindigingsformulier bij je studio.
 - **Voorwaarden per studio:** elke studio stuurt je zijn eigen voorwaarden. Vraag bij je studio naar de opzegtermijn en of je kunt pauzeren.
 
-Stap voor stap: [fit20 opzeggen](/nl/fit20-opzeggen/).
+<h3>Zo zeg je op</h3>
+
+1. **Vraag bij je studio om het beëindigingsformulier** en vul het in. Je kunt ook schriftelijk opzeggen, met een brief of e-mail aan je studio.
+2. **Let op de looptijd:** in de eerste zes maanden kun je niet stoppen.
+3. **Vraag een bevestiging** met de datum waarop je abonnement stopt, en bewaar die.
 
 <h2 id="classpass">fit20 of ClassPass?</h2>
 

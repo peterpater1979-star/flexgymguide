@@ -53,7 +53,11 @@ Pergunta na visita:
 - **Vários clubes:** podes treinar também noutros clubes?
 - **Promoções:** há alguma oferta especial neste momento?
 
-Passo a passo: [Cancelar o Holmes Place](/pt/cancelar-holmes-place/).
+<h2 id="cancelar">Como cancelar</h2>
+
+1. **Lê o teu contrato:** durante quanto tempo ficas preso e qual é o prazo de cancelamento?
+2. **Cancela por escrito** no teu clube, por email ou carta, com o teu nome, o número de sócio e a data de fim que queres.
+3. **Guarda a confirmação** e verifica a data de fim.
 
 <h2 id="escolha">Holmes Place, um ginásio low-cost ou o ClassPass?</h2>
 

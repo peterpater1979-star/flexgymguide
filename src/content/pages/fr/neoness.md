@@ -72,7 +72,12 @@ Avec ton abonnement, tu vas aussi dans les salles Keepcool : voir [Keepcool](/fr
 - **Comment résilier :** par lettre recommandée à ton club ou via le formulaire de résiliation sur le site de Neoness. Une demande en ligne ne met pas fin à ton engagement en cours.
 - **Arrêter pendant l’engagement :** possible si tu déménages à plus de 30 km d’un club, avec un justificatif de domicile récent à ton nom. Tu envoies ta demande en recommandé au club ou via le formulaire de résiliation sur le site.
 
-Tout le détail : [Résilier Neoness](/fr/resilier-neoness/).
+<h2 id="resilier">Comment résilier</h2>
+
+1. **Vérifie ton contrat.** Avec ou sans engagement ? Et quand se termine ton engagement ?
+2. **Envoie ta demande** par lettre recommandée à ton club, ou avec le formulaire de résiliation sur le site de Neoness.
+3. **Compte le préavis** de 4 semaines.
+4. **Garde une preuve** de ton envoi.
 
 <p class="klein">Source : FAQ de neoness.fr (novembre 2026). Vérifie les conditions générales de ton contrat.</p>
 

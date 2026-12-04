@@ -88,7 +88,12 @@ Tous les clubs sont sur [onair-fitness.fr](https://onair-fitness.fr/club/).
 - **Comment** : dans ton espace membre en ligne, ou par lettre recommandée à ton club.
 - **À savoir** : changer de formule coûte 15 €, une carte perdue aussi 15 €.
 
-Tout le détail : [Résilier ON AIR](/fr/resilier-on-air/).
+<h3>Comment résilier</h3>
+
+1. **Vérifie ton contrat.** Avec ou sans engagement annuel ?
+2. **Envoie ta demande** dans ton espace membre, ou par lettre recommandée à ton club.
+3. **Compte le préavis** de 8 semaines à partir du jour où ON AIR reçoit ta demande.
+4. **Garde une preuve** de ta demande.
 
 <h2 id="choix">ON AIR, Fitness Park ou ClassPass ?</h2>
 

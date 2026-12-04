@@ -73,7 +73,11 @@ Les deux clubs parisiens sont ouverts 7j/7, du lundi au vendredi de 7h à 22h et
 - **Séance d’essai** : sur rendez-vous, dans le cours collectif de ton choix.
 - **Résilier** : comme c’est sans engagement, tu résilies quand tu veux, à l’accueil du club ou par lettre recommandée avec accusé de réception à ton club. La date de fin dépend des conditions générales de vente.
 
-Tout le détail : [Résilier WellNess Sport Club](/fr/resilier-wellness-sport-club/).
+<h2 id="resilier">Comment résilier</h2>
+
+1. **Vérifie la date de fin** dans les conditions générales de vente, ou demande-la à l'accueil.
+2. **Résilie à l'accueil** de ton club, ou envoie une lettre recommandée avec accusé de réception à ton club.
+3. **Garde une preuve :** l'accusé de réception, ou une confirmation écrite de l'accueil.
 
 <h2 id="choix">WellNess Sport Club, Keepcool ou ClassPass ?</h2>
 

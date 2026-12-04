@@ -512,22 +512,22 @@ Ces liens t’emmènent directement sur Traininn, la boutique de fitness de Trad
 - **[Faire du sport quand on est étudiant](/fr/sport-etudiant/)** · pas cher et flexible
 - **[Manger et boire autour du sport](/fr/manger-et-boire-autour-du-sport/)** · simple
 - **[Résilier Basic-Fit](/fr/resilier-basic-fit/)** · préavis et alternatives
-- **[Résilier Fitness Park](/fr/resilier-fitness-park/)** · préavis et alternatives
-- **[Résilier Keepcool](/fr/resilier-keepcool/)** · préavis et alternatives
-- **[Résilier L’Orange bleue](/fr/resilier-l-orange-bleue/)** · préavis et alternatives
-- **[Résilier Gigafit](/fr/resilier-gigafit/)** · préavis et alternatives
-- **[Résilier L’Appart Fitness](/fr/resilier-l-appart-fitness/)** · préavis et alternatives
-- **[Résilier Magic Form](/fr/resilier-magic-form/)** · préavis et alternatives
+- **[Résilier Fitness Park](/fr/fitness-park/#resilier)** · préavis et alternatives
+- **[Résilier Keepcool](/fr/keepcool/#resilier)** · préavis et alternatives
+- **[Résilier L’Orange bleue](/fr/l-orange-bleue/#resilier)** · préavis et alternatives
+- **[Résilier Gigafit](/fr/gigafit/#resilier)** · préavis et alternatives
+- **[Résilier L’Appart Fitness](/fr/l-appart-fitness/#resilier)** · préavis et alternatives
+- **[Résilier Magic Form](/fr/magic-form/#resilier)** · préavis et alternatives
 - **[Résilier Vita Liberté](/fr/resilier-vita-liberte/)** · préavis et alternatives
 - **[Résilier EPISOD](/fr/resilier-episod/)** · préavis et alternatives
 - **[Résilier Liberty Gym](/fr/resilier-liberty-gym/)** · préavis et alternatives
 - **[Résilier Wefit.club](/fr/resilier-wefit-club/)** · préavis et alternatives
 - **[Résilier Planète Fitness](/fr/resilier-planete-fitness/)** · préavis et alternatives
-- **[Résilier Neoness](/fr/resilier-neoness/)** · préavis et alternatives
-- **[Résilier ON AIR](/fr/resilier-on-air/)** · préavis et alternatives
-- **[Résilier RITM](/fr/resilier-ritm/)** · préavis et alternatives
+- **[Résilier Neoness](/fr/neoness/#resilier)** · préavis et alternatives
+- **[Résilier ON AIR](/fr/on-air/#resilier)** · préavis et alternatives
+- **[Résilier RITM](/fr/ritm/#resilier)** · préavis et alternatives
 - **[Résilier Urban Sports Club](/fr/resilier-urban-sports-club/)** · préavis et alternatives
-- **[Résilier WellNess Sport Club](/fr/resilier-wellness-sport-club/)** · préavis et alternatives
+- **[Résilier WellNess Sport Club](/fr/wellness-sport-club/#resilier)** · préavis et alternatives
 - **[Salle de sport sans engagement à Paris](/fr/salle-de-sport-sans-engagement-paris/)** · les options mois par mois
 - **[Salle de sport sans engagement à Lyon](/fr/salle-de-sport-sans-engagement-lyon/)** · les options mois par mois
 - **[Salle de sport sans engagement à Marseille](/fr/salle-de-sport-sans-engagement-marseille/)** · les options mois par mois

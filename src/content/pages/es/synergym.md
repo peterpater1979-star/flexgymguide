@@ -53,7 +53,7 @@ Los bonos son para el club donde los compras, personales e intransferibles. Prá
 
 <h2 id="baja">Darse de baja y pausar</h2>
 
-- **Sin permanencia:** todas las cuotas se renuevan solas, cada mes o cada 3 meses. Para darte de baja, avisa como tarde el día 19 del mes.
+- **Sin permanencia:** todas las cuotas se renuevan solas, cada mes o cada 3 meses. Te das de baja en el área de socios, del día 1 al 19 del mes, para el mes siguiente.
 - **Pausar:** con Multiclub Premium tienes tres meses de excedencia gratis.
 
 Todo el detalle: [Darse de baja en Synergym](/es/baja-synergym/).

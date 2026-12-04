@@ -37,7 +37,11 @@ clever fit bietet in Österreich mehrere Tarife an. Je höher der Tarif, desto m
 
 Deine Mitgliedschaft verwaltest du in der CF App: Dort kannst du bis zu 6 Monate pausieren und auch kündigen.
 
-Schritt für Schritt: [clever fit kündigen](/at/clever-fit-kuendigen/).
+<h2 id="kuendigen">So kündigst du</h2>
+
+1. **Schau in deinen Vertrag:** Wie lange läuft er, und welche Frist gilt?
+2. **Kündige in der CF App**, oder schriftlich bei deinem Studio.
+3. **Bewahr die Bestätigung auf** und prüf, zu welchem Datum dein Vertrag endet.
 
 <h2 id="wien">clever fit in Wien</h2>
 

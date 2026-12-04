@@ -74,7 +74,12 @@ Tu résilies par lettre recommandée avec accusé de réception, ou en ligne ave
 
 Avec un engagement de 52 semaines, ta demande doit arriver au plus tard 8 semaines avant la fin ; avant, tu ne peux arrêter que pour un motif légitime, comme une mutation professionnelle.
 
-Tout le détail : [Résilier Magic Form](/fr/resilier-magic-form/).
+<h3>Comment résilier</h3>
+
+1. **Vérifie ton contrat.** Sans engagement, ou engagé pour 52 semaines ? Ta date d'inscription est sur ton contrat d'adhésion ; sinon, demande-la à ton club.
+2. **Envoie ta demande à ton club :** par lettre recommandée avec accusé de réception, ou avec le formulaire sur la [page de résiliation de Magic Form](https://inscription.magic-form.fr/abonnement/resiliation) (ton club, la raison, tes coordonnées et ta date d'inscription).
+3. **Compte 8 semaines** à partir de la réception par le club. Tu continues à payer pendant ce préavis.
+4. **Garde une preuve :** l'accusé de réception ou le mail de confirmation. Pas de confirmation ? Contacte ton club.
 
 <h2 id="choix">Magic Form ou ClassPass ?</h2>
 

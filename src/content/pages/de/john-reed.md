@@ -87,7 +87,11 @@ Günstiger pro Monat, dafür bist du länger gebunden. Prüf vor dem Abschluss, 
 
 </div>
 
-Schritt für Schritt: [JOHN REED kündigen](/de/john-reed-kuendigen/).
+<h3>So kündigst du</h3>
+
+1. **Schau in deinen Vertrag:** Flex oder eine feste Laufzeit?
+2. **Füll das Kündigungsformular aus** im Hilfebereich auf der Website von JOHN REED.
+3. **Bewahr die Bestätigung auf** und prüf, zu welchem Datum dein Vertrag endet.
 
 <h2 id="staedte">JOHN REED in deiner Stadt</h2>
 

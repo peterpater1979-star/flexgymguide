@@ -97,7 +97,11 @@ Dit geldt bij Mercator:
 - **Pauzeren:** alleen bij een medische reden of zwangerschap waardoor je langer dan drie weken niet kunt sporten, en hooguit drie maanden.
 - **Vooruit betaald:** stopt vanzelf aan het einde van de periode.
 
-Andere locaties hebben eigen voorwaarden. Stap voor stap: [Sportfondsen opzeggen](/nl/sportfondsen-opzeggen/).
+<h3>Zo zeg je op</h3>
+
+1. **Kijk wanneer je eerste periode afloopt.** Daarvoor kun je niet stoppen.
+2. **Zeg schriftelijk op bij je locatie.** Bij Mercator stuur je een e-mail naar het adres op de site van Mercator, met je naam en je lidnummer. Bij andere locaties mag een brief of e-mail altijd; heb je online ingeschreven, dan moet je ook online kunnen opzeggen.
+3. **Reken 1 kalendermaand opzegtermijn** en bewaar de bevestiging.
 
 ## Veelgestelde vragen
 

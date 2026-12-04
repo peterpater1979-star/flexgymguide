@@ -396,10 +396,10 @@ Missing something? Most links take you straight to Traininn, the fitness shop of
 - **[Cancel Fitness First](/uk/cancel-fitness-first/)** · notice period and freezing
 - **[Cancel PureGym](/uk/cancel-puregym/)** · deadline and cooling-off
 - **[Cancel The Gym Group](/uk/cancel-the-gym-group/)** · deadline and refunds
-- **[Cancel Anytime Fitness](/uk/cancel-anytime-fitness/)** · notice period and alternatives
-- **[Cancel David Lloyd](/uk/cancel-david-lloyd/)** · notice period and alternatives
+- **[Cancel Anytime Fitness](/uk/anytime-fitness/#cancel)** · notice period and alternatives
+- **[Cancel David Lloyd](/uk/david-lloyd/#cancel)** · notice period and alternatives
 - **[Cancel Village Gym](/uk/cancel-village-gym/)** · notice period and alternatives
-- **[Cancel Virgin Active](/uk/cancel-virgin-active/)** · notice period and alternatives
+- **[Cancel Virgin Active](/uk/virgin-active/#cancel)** · notice period and alternatives
 - **[Cancel Nuffield Health](/uk/cancel-nuffield-health/)** · how to cancel and notice period
 - **[Cancel Snap Fitness](/uk/cancel-snap-fitness/)** · how to cancel and notice period
 - **[Cancel Jetts](/uk/cancel-jetts/)** · how to cancel and notice period

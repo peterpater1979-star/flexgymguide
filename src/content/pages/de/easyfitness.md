@@ -60,7 +60,11 @@ Günstiger pro Monat. Kündige mindestens einen Monat vor Ende der Laufzeit, son
 
 </div>
 
-Schritt für Schritt: [EASYFITNESS kündigen](/de/easyfitness-kuendigen/).
+<h3>So kündigst du</h3>
+
+1. **Schau in deinen Vertrag:** Welcher Tarif, und wann endet die Laufzeit?
+2. **Kündige bei deinem Studio**, per E-Mail, Brief oder auf dem Weg, den dein Studio angibt.
+3. **Bewahr die Bestätigung auf** und prüf, zu welchem Datum dein Vertrag endet.
 
 <h2 id="staedte">EASYFITNESS in deiner Stadt</h2>
 

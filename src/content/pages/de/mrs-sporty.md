@@ -45,7 +45,11 @@ Mrs.Sporty passt zu dir, wenn du lieber unter Frauen trainierst und kurze, feste
 
 Einen Einheitspreis gibt es nicht. Jeder Club legt seine eigenen Preise fest. Du findest sie auf der Seite deines Clubs oder bei einem Probetraining. Frag nach der Laufzeit, der Kündigungsfrist und ob ein Initialservice dazukommt.
 
-Schritt für Schritt: [Mrs.Sporty kündigen](/de/mrs-sporty-kuendigen/).
+<h2 id="kuendigen">So kündigst du</h2>
+
+1. **Schau in deinen Vertrag.** Weil du meist im Club abgeschlossen hast, liegt dein Vertrag auf Papier vor. Darin stehen Laufzeit und Frist.
+2. **Schreib deinem Club eine E-Mail** mit deinem Namen und dem Datum, zu dem du aufhören willst. Die Adresse findest du auf der Seite deines Clubs.
+3. **Bitte um eine schriftliche Bestätigung** mit dem Enddatum, und prüf deine Kontoauszüge danach.
 
 <h2 id="staedte">Mrs.Sporty in deiner Stadt</h2>
 

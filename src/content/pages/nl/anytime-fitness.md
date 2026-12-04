@@ -68,7 +68,11 @@ Alle clubs in Nederland vind je op [anytimefitness.nl](https://www.anytimefitnes
 - **Andere club:** train je vaker dan de helft van de tijd in een andere club, dan word je naar die club overgezet.
 - **Clubbijdrage:** deelnemende clubs rekenen twee keer per jaar, in mei en november, € 15 voor onderhoud.
 
-Stap voor stap: [Anytime Fitness opzeggen](/nl/anytime-fitness-opzeggen/).
+<h3>Zo zeg je op</h3>
+
+1. **Neem contact op met je eigen club**, aan de balie of via het contactadres van de club.
+2. **Let op de opzegtermijn:** 4 weken, en bij een jaar- of halfjaarabonnement tegen het einde van de looptijd.
+3. **Vraag een bevestiging** met de datum waarop je abonnement stopt, en bewaar die.
 
 <h2 id="classpass">Anytime Fitness, Basic-Fit of ClassPass?</h2>
 

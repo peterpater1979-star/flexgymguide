@@ -65,7 +65,13 @@ Het actuele overzicht zie je op de site van Rostudios.
 
 <h2 id="opzeggen">Opzeggen</h2>
 
-In het eerste jaar kun je Unlimited niet opzeggen. Daarna loopt het lidmaatschap door voor onbepaalde tijd en zeg je op elk moment op met 1 maand opzegtermijn, via je account. Wil je nergens aan vastzitten, koop dan losse lessen of een pakket. Stap voor stap: [Rostudios opzeggen](/be/rostudios-opzeggen/).
+In het eerste jaar kun je Unlimited niet opzeggen. Daarna loopt het lidmaatschap door voor onbepaalde tijd en zeg je op elk moment op met 1 maand opzegtermijn, via je account. Wil je nergens aan vastzitten, koop dan losse lessen of een pakket.
+
+<h3 id="opzeggen">Zo zeg je op</h3>
+
+1. **Kijk welk lidmaatschap je hebt** en wanneer het verlengt. Dat zie je in je account.
+2. **Zeg op via je account** op de website of in de app. Schriftelijk opzeggen mag ook, maar de Belgische voorwaarden noemen daarvoor geen e-mailadres. Vraag het dus na in de studio, of zeg op via je account.
+3. **Wacht op de bevestiging.** Rostudios bevestigt je opzegging binnen 14 dagen schriftelijk. Krijg je niets, meld het dan meteen, anders kan Rostudios ervan uitgaan dat je niet hebt opgezegd.
 
 ## Veelgestelde vragen
 

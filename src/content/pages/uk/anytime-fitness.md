@@ -72,7 +72,11 @@ Ask your own club about:
 - **Rolling monthly:** no fixed term. In Manchester Central you give one calendar month's notice; check the notice period with your own club.
 - **Freeze:** ask your club; whether you can and what it costs depends on the club.
 
-Step by step: [Cancel Anytime Fitness](/uk/cancel-anytime-fitness/).
+<h3>How to cancel</h3>
+
+1. **Check your agreement:** fixed term or rolling monthly, and what notice your club asks for.
+2. **Fill in the cancellation form** on your club's page, or cancel at the club.
+3. **Keep the confirmation** and check the date your membership ends.
 
 <h2 id="classpass">Anytime Fitness, PureGym or ClassPass?</h2>
 

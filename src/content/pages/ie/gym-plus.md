@@ -71,7 +71,11 @@ Gym Plus offers a free 1-day guest pass, so you can see a club before you join. 
 - **Freezing:** from 1 to 3 months in a row, with at least 15 days' written notice to your club. Freezing costs €10 a month.
 - **Paying:** monthly by card, or a year upfront at a lower price.
 
-Step by step: [Cancel Gym Plus](/ie/cancel-gym-plus/).
+<h3>How to cancel</h3>
+
+1. **Check that your 3 months are up.**
+2. **Fill in the cancellation form** on the Gym Plus website.
+3. **Count 30 days' notice** and keep the confirmation.
 
 <h2 id="age">Minimum age</h2>
 

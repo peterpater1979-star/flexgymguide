@@ -57,7 +57,11 @@ Según ON AIR, hay gimnasios en construcción en, entre otras, Sevilla, Bilbao, 
 - **Sin permanencia**: te das de baja cuando quieras, con 4 semanas de preaviso.
 - **Cómo**: en tu área de socio en línea o por carta certificada a tu gimnasio.
 
-Todo el detalle: [Darse de baja en ON AIR](/es/baja-on-air/).
+<h3>Cómo darte de baja</h3>
+
+1. **Entra en tu área de socio** en línea, o escribe una carta certificada a tu gimnasio.
+2. **Pide la baja** y cuenta las 4 semanas de preaviso.
+3. **Guarda la confirmación** o el acuse de recibo.
 
 <h2 id="eleccion">¿ON AIR, VivaGym o ClassPass?</h2>
 

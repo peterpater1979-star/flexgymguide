@@ -66,7 +66,11 @@ Mit einer höheren Kategorie trainierst du auch in allen Studios der tieferen Ka
 - **1-Monats-Abo:** Es endet von selbst. Zurücktreten kannst du nicht.
 - **Pausieren:** Für Ferien kannst du dein Abo einmal pro Vertragsdauer für 1 bis 4 Monate unterbrechen, gegen eine Gebühr von CHF 50. Bei Krankheit, Unfall, Militärdienst oder einem längeren Aufenthalt im Ausland ist ein Unterbruch von 1 bis 9 Monaten möglich. Die Zeit wird hinten angehängt; bei monatlicher Zahlung laufen die Beiträge weiter.
 
-Schritt für Schritt: [Activ Fitness kündigen](/ch/activ-fitness-kuendigen/).
+<h3>So kündigst du</h3>
+
+1. **Schau, wie du bezahlst:** im Voraus oder monatlich?
+2. **Monatlich bezahlt? Kündige schriftlich**, per Brief oder E-Mail, spätestens zwei Monate vor Ablauf.
+3. **Bewahr die Bestätigung auf.**
 
 <h2 id="alter">Ab welchem Alter?</h2>
 

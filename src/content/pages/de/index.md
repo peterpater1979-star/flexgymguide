@@ -425,10 +425,10 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 - **[clever fit kündigen](/de/clever-fit-kuendigen/)** · Fristen und Flex-Tarif
 - **[FitX kündigen](/de/fitx-kuendigen/)** · Fristen und Ruhezeit
 - **[Rostudios kündigen](/de/rostudios-kuendigen/)** · Unlimited, Frist und Pause
-- **[EASYFITNESS kündigen](/de/easyfitness-kuendigen/)** · Fristen und Alternativen
-- **[JOHN REED kündigen](/de/john-reed-kuendigen/)** · Fristen und Alternativen
-- **[Holmes Place kündigen](/de/holmes-place-kuendigen/)** · Fristen und Alternativen
-- **[Mrs.Sporty kündigen](/de/mrs-sporty-kuendigen/)** · Fristen und Alternativen
+- **[EASYFITNESS kündigen](/de/easyfitness/#kuendigen)** · Fristen und Alternativen
+- **[JOHN REED kündigen](/de/john-reed/#kuendigen)** · Fristen und Alternativen
+- **[Holmes Place kündigen](/de/holmes-place/#kuendigen)** · Fristen und Alternativen
+- **[Mrs.Sporty kündigen](/de/mrs-sporty/#kuendigen)** · Fristen und Alternativen
 - **[all inclusive Fitness kündigen](/de/all-inclusive-fitness-kuendigen/)** · Fristen und Alternativen
 - **[Kieser kündigen](/de/kieser-training-kuendigen/)** · Fristen und Alternativen
 - **[Fitnessstudio ohne Vertrag](/de/fitnessstudio-ohne-vertrag/)** · monatlich kündbare Optionen

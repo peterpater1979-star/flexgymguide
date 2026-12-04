@@ -86,7 +86,11 @@ De openingstijden verschillen per club. In Amsterdam is de club bijvoorbeeld doo
 - **Ziek of geblesseerd:** kun je langer dan een maand niet trainen, dan kan je contract met die tijd worden verlengd, zonder extra kosten voor die periode.
 - **Bedenktijd:** 14 dagen na online inschrijven.
 
-Stap voor stap: [Go! Health Clubs opzeggen](/nl/go-health-clubs-opzeggen/).
+<h3>Zo zeg je op</h3>
+
+1. **Ga naar je eigen club**, of vraag daar hoe je je opzegging schriftelijk indient. Volgens de site van Go! Health Clubs kan opzeggen alleen op je locatie.
+2. **Let op de opzegtermijn:** 1 maand, en bij een contract van 12 maanden tegen het einde van de looptijd.
+3. **Vraag een schriftelijke bevestiging** met de datum waarop je lidmaatschap stopt, en bewaar die.
 
 <h2 id="classpass">Go! Health Clubs of ClassPass?</h2>
 
