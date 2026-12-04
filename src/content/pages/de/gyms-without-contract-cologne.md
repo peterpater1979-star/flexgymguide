@@ -9,6 +9,7 @@ land: de
 byline: "Updated November 2026"
 crumb: "Gyms without a contract in Cologne"
 kicker: "City guide Cologne"
+noindex: true
 ---
 
 <div class="fotobanner foto-fitness-first-de" role="img" aria-label="Gym"></div>

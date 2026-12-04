@@ -8,6 +8,7 @@ land: ie
 byline: "Updated November 2026"
 crumb: "Cancel Snap Fitness"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-snap-fitness" role="img" aria-label="Gym"></div>

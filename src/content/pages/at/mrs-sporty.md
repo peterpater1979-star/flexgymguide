@@ -8,6 +8,7 @@ land: at
 byline: "Aktualisiert im November 2026"
 crumb: "Mrs.Sporty"
 kicker: "Anbieter: Fitnessclub für Frauen"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-mrs-sporty" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: Mrs.Sporty</span></div>

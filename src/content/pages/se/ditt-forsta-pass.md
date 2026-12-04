@@ -8,6 +8,7 @@ land: se
 byline: "Uppdaterad november 2026"
 crumb: "Ditt första pass"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-eerste-les" role="img" aria-label="Träning på gym"></div>

@@ -9,6 +9,7 @@ land: nl
 byline: "Updated November 2026"
 crumb: "Gyms without a contract in Eindhoven"
 kicker: "City guide Eindhoven"
+noindex: true
 ---
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Gym"></div>

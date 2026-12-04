@@ -8,6 +8,7 @@ land: es
 byline: "Actualizado en noviembre de 2026"
 crumb: "Barcelona"
 kicker: "Guía de ciudad Barcelona"
+noindex: true
 ---
 
 En Barcelona tienes dos pases deportivos, ClassPass y Urban Sports Club, con estudios de yoga, Pilates, fuerza y barre en el Eixample, Poblenou, Gràcia y Sarrià-Sant Gervasi. Si prefieres un gimnasio fijo, hay clubes de Basic-Fit, VivaGym, Synergym, Anytime Fitness y DiR. Aquí ves cuánto cuesta cada opción y cuánto te comprometes. ¿No quieres ninguna permanencia? Lee [Gimnasio sin permanencia en Barcelona](/es/gimnasio-sin-permanencia-barcelona/).

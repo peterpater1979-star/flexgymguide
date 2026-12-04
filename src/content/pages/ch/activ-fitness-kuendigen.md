@@ -8,6 +8,7 @@ land: ch
 byline: "Aktualisiert im November 2026"
 crumb: "Activ Fitness kündigen"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-activ-fitness" role="img" aria-label="Fitnessstudio"></div>

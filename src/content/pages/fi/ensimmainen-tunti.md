@@ -8,6 +8,7 @@ land: fi
 byline: "Päivitetty marraskuussa 2026"
 crumb: "Ensimmäinen tuntisi"
 kicker: "Opas"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-eerste-les" role="img" aria-label="Treeni kuntosalilla"></div>

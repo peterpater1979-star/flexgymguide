@@ -8,6 +8,7 @@ land: de
 byline: "Aktualisiert im November 2026"
 crumb: "ClassPass in Frankfurt"
 kicker: "Anbieter: Sportpass"
+noindex: true
 ---
 
 Frankfurt hat auf ClassPass ein großes Angebot, mit besonders vielen Reformer-Pilates-Studios. Hier findest du eine kleine Auswahl nach Stadtteil und nach Sportart, damit du schnell siehst, was in deiner Nähe ist. Die vollständige, aktuelle Liste findest du immer direkt bei ClassPass.

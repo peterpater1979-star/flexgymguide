@@ -8,6 +8,7 @@ land: at
 byline: "Aktualisiert im November 2026"
 crumb: "clever fit kündigen"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-clever-fit" role="img" aria-label="Fitnessstudio"></div>

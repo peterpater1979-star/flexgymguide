@@ -7,6 +7,7 @@ land: ch
 byline: "Aktualisiert im November 2026"
 crumb: "Activ Fitness"
 kicker: "Anbieter: Fitnesskette"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-activ-fitness" role="img" aria-label="Fitnessstudio"></div>

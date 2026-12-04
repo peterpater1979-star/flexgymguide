@@ -8,6 +8,7 @@ land: guides
 byline: "Updated November 2026"
 crumb: "Eating and drinking"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-eten-en-drinken" role="img" aria-label="Dumbbells and water bottle"></div>

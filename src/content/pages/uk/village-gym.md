@@ -7,6 +7,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Village Gym"
 kicker: "Provider: health club"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-village-gym" role="img" aria-label="Indoor swimming pool"></div>

@@ -8,6 +8,7 @@ land: es
 byline: "Actualizado en noviembre de 2026"
 crumb: "Baja en L’Orange bleue"
 kicker: "Guía"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-l-orange-bleue" role="img" aria-label="Gimnasio"></div>

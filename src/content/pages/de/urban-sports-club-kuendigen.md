@@ -8,6 +8,7 @@ land: de
 byline: "Aktualisiert im November 2026"
 crumb: "Urban Sports Club kündigen"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-urban-sports" role="img" aria-label="Kletterer in einer Boulderhalle"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>

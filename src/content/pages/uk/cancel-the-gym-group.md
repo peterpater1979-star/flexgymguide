@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Cancel The Gym Group"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-the-gym-group" role="img" aria-label="Group class with a sled push"><span class="fotocredit">Photo: The Gym Group</span></div>

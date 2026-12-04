@@ -8,6 +8,7 @@ land: es
 byline: "Actualizado en noviembre de 2026"
 crumb: "Comer y beber"
 kicker: "Guía"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-eten-en-drinken" role="img" aria-label="Mancuernas y botella de agua"></div>

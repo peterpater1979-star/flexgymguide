@@ -9,6 +9,7 @@ byline: "Mis à jour en novembre 2026"
 crumb: "Résilier Magic Form"
 kicker: "Guide"
 zoekwoorden: "résiliation Magic Form, préavis Magic Form"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-gymketen" role="img" aria-label="Salle de sport"></div>

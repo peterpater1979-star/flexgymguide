@@ -8,6 +8,7 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "Résilier Urban Sports Club"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-urban-sports" role="img" aria-label="Grimpeur dans une salle de bloc"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>

@@ -8,6 +8,7 @@ land: es
 byline: "Actualizado en noviembre de 2026"
 crumb: "Gimnasio sin permanencia en Sevilla"
 kicker: "Guía Sevilla"
+noindex: true
 ---
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Gimnasio"></div>

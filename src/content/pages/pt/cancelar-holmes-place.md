@@ -8,6 +8,7 @@ land: pt
 byline: "Atualizado em novembro de 2026"
 crumb: "Cancelar o Holmes Place"
 kicker: "Guia"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-holmes-place" role="img" aria-label="Clube de fitness"></div>

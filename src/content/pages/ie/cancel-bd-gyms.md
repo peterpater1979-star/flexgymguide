@@ -8,6 +8,7 @@ land: ie
 byline: "Updated November 2026"
 crumb: "Cancel BD Gyms"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-bd-gyms" role="img" aria-label="Gym"></div>

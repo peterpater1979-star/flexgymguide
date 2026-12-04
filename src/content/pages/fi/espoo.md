@@ -8,6 +8,7 @@ land: fi
 byline: "Päivitetty marraskuussa 2026"
 crumb: "Espoo"
 kicker: "Kaupunkiopas Espoo"
+noindex: true
 ---
 
 Etkö halua sitoutua yhteen saliin? Espoossa varaat tunteja studioilta ympäri kaupunkia treenipassilla, tai valitset kuntosalin läheltä. Näin löydät sopivan.

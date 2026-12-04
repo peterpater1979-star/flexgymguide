@@ -8,6 +8,7 @@ land: nl
 byline: "Bijgewerkt in november 2026"
 crumb: "Urban Sports Club opzeggen"
 kicker: "Gids"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-urban-sports" role="img" aria-label="Klimmer in een boulderhal"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>

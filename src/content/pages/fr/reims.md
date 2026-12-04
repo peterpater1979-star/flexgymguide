@@ -8,6 +8,7 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "Reims"
 kicker: "Guide ville Reims"
+noindex: true
 ---
 
 Pas envie d’être lié à une seule salle ? À Reims, tu peux réserver des cours dans des studios de la ville avec un pass sport. L’offre ClassPass y est plus petite qu’à Paris ou à Lille, mais bien variée : du Pilates Reformer dans le centre, du HIIT et du renforcement en petit groupe, de la boxe, du yoga et l’accès à la salle chez GYM K. Voici comment ça marche et ce que tu trouves en ville.

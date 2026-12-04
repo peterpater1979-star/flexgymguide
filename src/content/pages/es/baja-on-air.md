@@ -8,6 +8,7 @@ land: es
 byline: "Actualizado en noviembre de 2026"
 crumb: "Baja en ON AIR"
 kicker: "Guía"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-on-air" role="img" aria-label="Gimnasio"></div>

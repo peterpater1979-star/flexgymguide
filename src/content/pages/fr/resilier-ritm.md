@@ -8,6 +8,7 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "Résilier RITM"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-ritm" role="img" aria-label="Salle de sport"></div>

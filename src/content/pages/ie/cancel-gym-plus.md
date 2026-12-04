@@ -8,6 +8,7 @@ land: ie
 byline: "Updated November 2026"
 crumb: "Cancel Gym Plus"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-gym-plus" role="img" aria-label="Gym"></div>

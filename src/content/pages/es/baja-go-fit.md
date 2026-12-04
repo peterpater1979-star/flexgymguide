@@ -8,6 +8,7 @@ land: es
 byline: "Actualizado en noviembre de 2026"
 crumb: "Baja en GOfit"
 kicker: "Guía"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-gymketen" role="img" aria-label="Gimnasio"></div>

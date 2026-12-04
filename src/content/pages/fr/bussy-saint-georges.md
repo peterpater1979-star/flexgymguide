@@ -8,6 +8,7 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "Bussy-Saint-Georges"
 kicker: "Guide ville Bussy-Saint-Georges"
+noindex: true
 ---
 
 À Bussy-Saint-Georges, tu as le choix entre le pass sport ClassPass. Avec un pass, tu réserves des cours dans différents studios ; avec une salle, tu t’entraînes toujours au même endroit, avec ou sans engagement. Voici les prix et ce que tu trouves sur place.

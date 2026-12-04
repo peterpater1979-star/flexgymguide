@@ -7,6 +7,7 @@ land: no
 byline: "Oppdatert november 2026"
 crumb: "Mat og drikke"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-eten-en-drinken" role="img" aria-label="Manualer og drikkeflaske"></div>

@@ -8,6 +8,7 @@ land: pt
 byline: "Atualizado em novembro de 2026"
 crumb: "Ginásio sem fidelização no Porto"
 kicker: "Guia Porto"
+noindex: true
 ---
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Ginásio"></div>

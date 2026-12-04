@@ -8,6 +8,7 @@ land: at
 byline: "Aktualisiert im November 2026"
 crumb: "JOHN REED kündigen"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-john-reed" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: JOHN REED</span></div>

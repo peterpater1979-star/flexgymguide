@@ -8,6 +8,7 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "Salle de sport sans engagement à Lyon"
 kicker: "Guide Lyon"
+noindex: true
 ---
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Salle de sport"></div>

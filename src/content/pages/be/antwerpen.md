@@ -8,6 +8,7 @@ land: be
 byline: "Bijgewerkt in november 2026"
 crumb: "Antwerpen"
 kicker: "Stadsgids Antwerpen"
+noindex: true
 ---
 
 Geen zin om vast te zitten aan één sportschool? In Antwerpen boek je met een sportpas lessen bij studio's in de hele stad, of je kiest een sportschool met of zonder looptijd. Dit past bij jou. Geen contract? Lees [Sporten zonder contract in Antwerpen](/be/sporten-zonder-contract-antwerpen/).

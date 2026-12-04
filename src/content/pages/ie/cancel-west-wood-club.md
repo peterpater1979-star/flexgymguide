@@ -8,6 +8,7 @@ land: ie
 byline: "Updated November 2026"
 crumb: "Cancel West Wood Club"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-west-wood-club" role="img" aria-label="Gym"></div>
