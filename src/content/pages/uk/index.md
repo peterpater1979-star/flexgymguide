@@ -393,6 +393,11 @@ Missing something? Most links take you straight to Traininn, the fitness shop of
 - **[Your first class](/guides/first-class/)** · what to bring
 - **[Working out as a student](/guides/working-out-as-a-student/)** · flexible and affordable
 - **[Eating and drinking around your workout](/guides/eating-and-drinking-around-your-workout/)** · simple, no fuss
+- **[Gyms without a contract in the UK](/uk/gyms-without-contract/)** · month-by-month options
+
+<details class="lees-meer">
+<summary>Cancelling? Pick your provider</summary>
+
 - **[Cancel Fitness First](/uk/cancel-fitness-first/)** · notice period and freezing
 - **[Cancel PureGym](/uk/cancel-puregym/)** · deadline and cooling-off
 - **[Cancel The Gym Group](/uk/cancel-the-gym-group/)** · deadline and refunds
@@ -405,7 +410,8 @@ Missing something? Most links take you straight to Traininn, the fitness shop of
 - **[Cancel Jetts](/uk/cancel-jetts/)** · how to cancel and notice period
 - **[Cancel F45 Training](/uk/cancel-f45/)** · how to cancel and notice period
 - **[Cancel Freedom Leisure](/uk/cancel-freedom-leisure/)** · how to cancel and notice period
-- **[Gyms without a contract in the UK](/uk/gyms-without-contract/)** · month-by-month options
+
+</details>
 
 ## Frequently asked questions
 

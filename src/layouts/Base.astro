@@ -14,6 +14,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 // Cloudflare Web Analytics: cookieloze bezoekersteller. Leeg = uit.
 // Hint boven brede tabellen op de telefoon (zie script onderaan).
 const schuif = { nl: 'Schuif opzij voor de hele tabel →', de: 'Zur Seite wischen für die ganze Tabelle →', en: 'Swipe sideways to see the whole table →', fr: 'Faites glisser pour voir tout le tableau →', es: 'Desliza para ver toda la tabla →', pt: 'Deslize para ver a tabela toda →', da: 'Swipe til siden for at se hele tabellen →', sv: 'Svep åt sidan för att se hela tabellen →', nb: 'Sveip til siden for å se hele tabellen →', fi: 'Pyyhkäise sivulle nähdäksesi koko taulukon →' }[lang];
+const naarboven = { nl: 'Naar boven', de: 'Nach oben', en: 'Back to top', fr: 'Haut de page', es: 'Volver arriba', pt: 'Voltar ao topo', da: 'Til toppen', sv: 'Till toppen', nb: 'Til toppen', fi: 'Sivun alkuun' }[lang];
 const cfToken = 'd03672559fa34150b63595ef88767899';
 ---
 <!doctype html>
@@ -52,6 +53,7 @@ const cfToken = 'd03672559fa34150b63595ef88767899';
     <Header land={land} lang={lang} />
     <main><slot /></main>
     <Footer lang={lang} />
+    <button type="button" class="naar-boven" aria-label={naarboven} title={naarboven} hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7" /></svg></button>
     <script>
       // Brede tabel die op het scherm niet past: korte hint erboven dat je opzij kunt schuiven. De CSS toont hem alleen op de telefoon.
       const tekst = document.body.dataset.schuifhint;
@@ -62,6 +64,14 @@ const cfToken = 'd03672559fa34150b63595ef88767899';
         if (!breed && hint) hint.remove();
       });
       zet();
+      // Terug-naar-boven-knop: verschijnt pas na ruim twee schermen scrollen.
+      const boven = document.querySelector<HTMLButtonElement>('.naar-boven');
+      if (boven) {
+        let wacht = false;
+        const toon = () => { wacht = false; boven.hidden = scrollY < innerHeight * 2; };
+        addEventListener('scroll', () => { if (!wacht) { wacht = true; requestAnimationFrame(toon); } }, { passive: true });
+        boven.addEventListener('click', () => scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+      }
       addEventListener('resize', zet);
       // Ook opnieuw kijken als een uitklapblok opengaat of een tegel buiten beeld wordt opgebouwd.
       document.addEventListener('toggle', zet, true);

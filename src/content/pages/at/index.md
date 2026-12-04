@@ -111,7 +111,7 @@ Eine Premium-Kette mit 3 Clubs in Wien, mit Gym und Kursen. Den Preis erfährst 
 
 </div>
 
-<h2 id="andere">Weitere Fitnessstudios und Sportpässe</h2>
+<div id="andere"></div>
 
 <div class="kolommen vier">
 
@@ -263,11 +263,17 @@ Fehlt dir noch etwas? Diese Links führen dich direkt zu Traininn, dem Fitness-S
 - **[Dein erstes Training](/de/erstes-training/)** · was du mitnimmst
 - **[Sport im Studium](/de/sport-im-studium/)** · günstig und flexibel
 - **[Essen und Trinken rund ums Training](/de/essen-und-trinken-rund-ums-training/)** · einfach und unkompliziert
+
+<details class="lees-meer">
+<summary>Kündigen? Wähle deinen Anbieter</summary>
+
 - **[clever fit kündigen](/at/clever-fit/#kuendigen)** · Fristen und Alternativen
 - **[JOHN REED kündigen](/at/john-reed/#kuendigen)** · Fristen und Alternativen
 - **[Mrs.Sporty kündigen](/at/mrs-sporty/#kuendigen)** · Fristen und Alternativen
 - **[myClubs kündigen](/at/myclubs/#kuendigen)** · Fristen und Alternativen
 - **[Kieser kündigen](/at/kieser-training-kuendigen/)** · Frist und so geht's
+
+</details>
 
 ## Häufige Fragen
 
