@@ -193,6 +193,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Vieux-Port, Castellane, Longchamp et Château-Gombert. Yoga, Pilates et renforcement musculaire, et aussi à Cassis. Les studios par quartier et par sport sont sur ClassPass à Marseille.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 Quelques studios par sport, entre autres :
 
 - Pilates : My Body Studio, PULSE PILATES CLUB et InfinityCore
@@ -211,6 +214,8 @@ Quelques studios par sport, entre autres :
 - **Plus loin du centre:** Bootcamp chez Wondercamp boulevard Michelet, cours chez Swella au technopôle de Château-Gombert et chez Sport+ à Saint-Jean-du-Désert.
 
 À Marseille, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-marseille">Profitez de 10 séances gratuites en 14 jours</a>

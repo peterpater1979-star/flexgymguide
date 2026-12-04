@@ -162,6 +162,9 @@ Neoness a un club à Aix-en-Provence. Access coûte 29,99 € et Prime 34,99 €
 
 Surtout dans le centre historique, autour du cours Mirabeau, et aussi aux Milles. Beaucoup de Pilates, du renforcement musculaire et de la boxe, et aussi à Éguilles et Venelles. Les studios par quartier et par sport sont sur ClassPass à Aix-en-Provence.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 Quelques studios par sport, entre autres :
 
 - Pilates : The New Me, Maison Susa et UMI Pilates Club
@@ -178,6 +181,8 @@ Quelques studios par sport, entre autres :
 - **Autour d’Aix:** HYROX et cross-training chez 510 Training Club à Éguilles, Pilates chez Chacha Pilates Studio à Venelles, yoga et Pilates au studio DYP à Gréasque et escalade chez Climb Up à Bouc-Bel-Air.
 
 À Aix-en-Provence, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-aix-en-provence">Profitez de 10 séances gratuites en 14 jours</a>

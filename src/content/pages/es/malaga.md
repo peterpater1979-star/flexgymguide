@@ -168,6 +168,9 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 
 En Málaga, el plan estándar cuesta 49 € al mes por 30 créditos, y puedes probar 14 días gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
 
+<details class="lees-meer">
+<summary>Leer más</summary>
+
 ### Dónde
 
 Teatinos, el Centro, El Perchel, Pedregalejo y Cruz de Humilladero, y también en Rincón de la Victoria, Torremolinos y Benalmádena. Los estudios por deporte están en ClassPass en Málaga.
@@ -182,6 +185,8 @@ Teatinos, el Centro, El Perchel, Pedregalejo y Cruz de Humilladero, y también e
 - **Running**: La Tribu Malaka
 
 - También **baile**
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-malaga">Prueba 10 sesiones gratis en 14 días</a>

@@ -183,6 +183,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Surtout dans le centre (Bouffay, Graslin, Madeleine, Coudray), sur l’île de Nantes et à Jamet, et aussi à Saint-Herblain, La Chapelle-sur-Erdre et Saint-Sébastien-sur-Loire. Pilates (dont Reformer), yoga, HIIT, cycling et boxe. Les studios par quartier et par sport sont sur ClassPass à Nantes.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 Quelques studios par sport, entre autres :
 
 - Pilates : The New Me, Éos Studio et Studio Pilates 44
@@ -200,6 +203,8 @@ Quelques studios par sport, entre autres :
 - **Autour de Nantes:** Swedish Fit à Saint-Sébastien-sur-Loire et à La Chapelle-sur-Erdre, cycling chez Ô35 à La Chapelle-sur-Erdre, cycling et renforcement chez Wake Up Form et krav-maga chez AK44SD aux Sorinières, et cycling et accès à la salle chez L’Orange bleue à Bouguenais.
 
 À Nantes, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-nantes">Profitez de 10 séances gratuites en 14 jours</a>

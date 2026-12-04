@@ -196,6 +196,9 @@ Sportfondsen heeft in Rotterdam vier zwembaden, waaronder het Oostelijk Zwembad 
 
 In Rotterdam kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
+<details class="lees-meer">
+<summary>Lees meer</summary>
+
 <h3>Per buurt</h3>
 
 - **Centrum:** Yoga en krachttraining bij YG Studios aan de Lijnbaan, spinning en reformer-pilates bij Rostudios Rotterdam City aan de Mariniersweg en trainen bij The CLB aan de Coolsingel. In het Delftse Poort-gebouw aan het Weena zitten Trainmore, RDAM GYM en PILAT3S, en verderop aan het Weena boks je bij LUCIE With the Six Punches. Verder pilates bij PLTS aan de Westblaak, Pilates by SARAI aan de Hoogstraat, OAK Pilates Studio in de Zomerhofstraat en Yo-Pi aan de Mariniersweg, kickboksen bij The Kickboxing Society in de Wijde Kerkstraat, CrossFit bij CrossFit Hofplein en circuittraining bij Spartaan Circuit aan de Scheepmakershaven.
@@ -203,7 +206,6 @@ In Rotterdam kost het standaardabonnement € 59 per maand voor 40 credits, en j
 - **Noord en Blijdorp:** In Blijdorp kickboksen bij The Kickboxing Society aan het Vroesenpad, kracht en boksen bij Momentum aan de Vroesenlaan, CrossFit bij Crossfit Blijdorp aan de Gordelweg en training bij Solid Health Club aan de Stadhoudersweg. Achter Centraal Station zitten aan de Delftsestraat Sweat Club en WOD by Culture Club en de gym van Supreme Strength. Aan de Ceintuurbaan train je bij Strive Sports Performance.
 - **Kralingen en Hillegersberg:** Vechtsport bij Pendekar en Brazilian jiu-jitsu bij Loyalty in de sporthal aan de Slaak, yoga bij Atelierzen aan de Oostzeedijk en yoga en pilates bij Moïshan aan de Boezembocht. Reformer-workouts bij BodyBase Studios aan de Bergse Dorpstraat in Hillegersberg, en hardlopen en kracht met On Other Drugs aan de Bergse Rechter Rottekade.
 - **Zuid:** Aan de Rijnhaven zitten Trainmore en PILAT3S. Pilates bij Aesthetic Pilates aan de Maaskade op het Noordereiland, en de gym van Healthcenter Rotterdam Zuid aan de Ridderkerkstraat.
-
 - **Rond Rotterdam:** In Capelle aan den IJssel onder andere boksen bij Fightclub Rotterdam en Active Gym en kracht bij SHARKY'S GYM. In Schiedam Staal&Kracht en yoga en pilates bij Da Luz Health Center, in Barendrecht boksen bij Aethics Boxingclub en Davinci Gym, en in Berkel en Rodenrijs kickboksen bij GYMbyJay. Delft heeft een eigen rij yoga- en pilatesstudio's, zoals Yoga Delft, Yoga Qiara, Pilamé en Studio 015 (alleen voor vrouwen).
 
 [Bekijk de studio's in Rotterdam op ClassPass.](https://classpass.com/search/rotterdam/fitness-classes/5WXmCWGrKXu)
@@ -211,6 +213,8 @@ In Rotterdam kost het standaardabonnement € 59 per maand voor 40 credits, en j
 - Studio's door heel Rotterdam: het centrum, Kralingen, Hillegersberg, Noord en Zuid
 - Vooral veel pilates en yoga, maar ook krachttraining, CrossFit, kickboksen, vechtsport en paaldans
 - Ook studio's in Schiedam, Capelle aan den IJssel en Delft
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>

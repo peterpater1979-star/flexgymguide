@@ -147,6 +147,9 @@ L’Orange bleue n’a pas de salle dans Montpellier même. Les formules affich�
 
 Dans le centre (Écusson, Arceaux, Saint-Roch) et aux Prés d’Arènes, et aussi à Castelnau-le-Lez, Lattes, Pérols et Mauguio. Les studios par quartier et par sport sont sur ClassPass à Montpellier.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 Quelques studios par sport, entre autres :
 
 - Pilates et Lagree : PIA, The New Me et Lemon Studio
@@ -163,6 +166,8 @@ Quelques studios par sport, entre autres :
 - **Lattes, Pérols et Mauguio:** Pilates et yoga chez Le Club dans le complexe Moov à Lattes, Pilates et renforcement chez Calesa Studio à Lattes (pensé pour les femmes), Training Go à Pérols et Pilates et yoga chez HOLIN à Mauguio.
 
 À Montpellier, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-montpellier">Profitez de 10 séances gratuites en 14 jours</a>

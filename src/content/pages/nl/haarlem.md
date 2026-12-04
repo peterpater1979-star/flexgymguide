@@ -98,12 +98,14 @@ fit20 heeft studio's in het Ramplaankwartier en de Waarderpolder: één keer per
 
 In Haarlem kost het standaardabonnement € 69 per maand voor 47 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
+<details class="lees-meer">
+<summary>Lees meer</summary>
+
 <h3>Per buurt</h3>
 
 - **Centrum en rond het station:** Reformer-pilates bij PILAT3S in de Schagchelstraat, bij Moov Studio in de Kloosterstraat en bij CRUSH Reformer Studios aan de Zijlweg, waar je ook barre doet. Yoga en pilates bij Bluebirds in de Rozenstraat en hot yoga en pilates bij Movements aan de Kruisweg, vlak bij het station. Trainmore (Black Label) aan het Hortusplein heeft open gym en lessen. In de Zijlstraat zitten Booty Time, voor training in kleine groepen, en Jumping Fitness, met trampolinetraining. Verder EMS-training bij NEXXT GYM aan de Jansweg, groepslessen bij Tacoyo aan de Gedempte Voldersgracht, en dans voor vrouwen bij Dareen Belly Dance Academy in de Hagestraat en Ritmo Dance Academy aan het Klein Heiligland.
 - **Zuid, Wilhelminapark en Florapark:** The Pilates Concept zit in LUME Collective aan het Wilhelminapark, waar je ook Essentrics doet bij Essentrics van Viv. Reformer-workouts bij BodyBase Studios aan de Wagenweg. In het Florapark train je buiten met Fitmundo Bootcamp en doe je capoeira bij CN Capoeira. Aan de Amerikaweg in Haarlem Zuid zit Beatz4you, voor dans en krachttraining, en in het Kenaupark Fitness Academy Amsterdam, met ook lessen voor en na de zwangerschap.
 - **Elders in de stad:** Kickboksen en krachttraining bij De Kickboksclub aan de Andalusië, de gym van Sluis Gym aan het Surinamepad, pilates bij andNow pilates aan het Energieplein, kracht, boksen en mobility bij Achilles Personal Gym aan de Bingerweg en zelfverdediging bij Trojan Power Academy in de Gonnetstraat. Dansstudio Balance aan het Santpoorterplein geeft dans en pilates, en De Krachtbox in Het Hoenstraat is een gym waar je buiten traint.
-
 - **Rond Haarlem:** Reformer-pilates, groepslessen en crossfit bij HealthclubNU in Heemstede, Essentrics op het strand bij Zandvoort en kickboksen bij Fit fighters in Lijnden.
 
 [Bekijk de studio's in Haarlem op ClassPass.](https://classpass.com/search/haarlem/fitness-classes/6HKVuynhb67)
@@ -115,6 +117,8 @@ In Haarlem kost het standaardabonnement € 69 per maand voor 47 credits, en je 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Gratis proefles</p>
 </div>
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>

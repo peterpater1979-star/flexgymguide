@@ -185,6 +185,9 @@ clever fit hat in Leipzig ein Studio in der Holzhäuser Straße. Preise je nach 
 
 In Leipzig ist ClassPass vor allem etwas für Yoga, Pilates und Training im Freien. Die meisten Studios liegen im Zentrum und im Westen, und BootCamp trainiert draußen im Clara-Zetkin-Park und am Völkerschlachtdenkmal.
 
+<details class="lees-meer">
+<summary>Mehr lesen</summary>
+
 ### Wo
 
 Ein überschaubares Angebot, vor allem im Zentrum. Yoga bei Hot Yoga Leipzig, Be Light Yoga Studio, jayayoga und Studio G14, Pilates bei Pada Pilates und Spannkraft, Krafttraining bei AURUM Fit und Pole Dance bei Delight. Dazu BootCamp drinnen und draußen, etwa am Völkerschlachtdenkmal und im Clara-Zetkin-Park.
@@ -195,12 +198,13 @@ Ein überschaubares Angebot, vor allem im Zentrum. Yoga bei Hot Yoga Leipzig, Be
 
 - **Zentrum:** Yoga bei Be Light Yoga in der Nikolaistraße, Pilates und Training bei Spannkraft und Training in kleinen Gruppen im Fit Squad Gym, beide in der Gottschedstraße. Krafttraining bei AURUM Fit in der Käthe-Kollwitz-Straße, Pole Sport, Tanz und Akrobatik bei Delight Poledance &amp; Tanzstudio in der Lutherstraße und Krafttraining, Yoga und Mobility bei BootCamp Indoor in der Zentralstraße.
 - **Leipziger Westen und Südvorstadt:** Yoga und Pilates im Studio G14 in der Gießerstraße in Plagwitz und Anusara, Hatha und Functional Yoga bei jayayoga in der Georg-Schwarz-Straße. In der Südvorstadt gibt es Yoga und Tuchyoga bei Chamundi Yoga in der Brandvorwerkstraße.
-
 - **Draußen:** BootCamp Outdoor trainiert an mehreren Orten: im Clara-Zetkin-Park, am Völkerschlachtdenkmal und an der Red Bull Arena. Im Sommer kommt der Friedenspark dazu.
 
 ### Das bekommst du
 
 Das Standard-Abo kostet in Leipzig 59 € im Monat für 42 Credits. Neu bei ClassPass? Dann testest du zuerst 1 Monat gratis mit 10 Workouts. Wie die Credits funktionieren, liest du unter [ClassPass-Credits erklärt](/de/classpass-credits/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/de/classpass/">Alles über ClassPass</a>

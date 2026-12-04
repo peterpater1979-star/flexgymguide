@@ -111,6 +111,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Dans le centre (Grande Île, Neudorf) et au boulevard de Nancy, et aussi au nord et à l’ouest de la ville (Lampertheim, Souffelweyersheim, Wiwersheim). Les studios par quartier et par sport sont sur ClassPass à Strasbourg.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 Quelques studios par sport, entre autres :
 
 - Pilates : The New Me, Harmonie Pilates et Core & Cup
@@ -126,6 +129,8 @@ Quelques studios par sport, entre autres :
 - **Au nord et à l’ouest de Strasbourg:** À Lampertheim, Pilates et barre chez POSES et boxe sur sacs à eau et bootcamp chez Cercle Boxing Strasbourg, à la même adresse. Pilates aussi chez Studio Pilates Pascalin à Souffelweyersheim, et Pilates Reformer et yoga chez Core & Cup à Wiwersheim.
 
 À Strasbourg, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-strasbourg">Profitez de 10 séances gratuites en 14 jours</a>

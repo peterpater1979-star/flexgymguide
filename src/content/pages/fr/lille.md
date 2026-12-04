@@ -111,6 +111,9 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 Le Vieux-Lille et le centre, et surtout Marcq-en-Barœul, La Madeleine et Villeneuve-d’Ascq. Pilates (dont Reformer), yoga, boxe et accès à la salle. Les studios par quartier et par sport sont sur ClassPass à Lille.
 
+<details class="lees-meer">
+<summary>Lire la suite</summary>
+
 Quelques studios par sport, entre autres :
 
 - Pilates : The New Me, Healthilona et Studio Pilates MCR®
@@ -129,6 +132,8 @@ Quelques studios par sport, entre autres :
 - **Sud et ouest de la métropole:** Pilates et yoga en petit groupe chez Studio Sola à Wattignies et chez Studio Kara à Hallennes-lez-Haubourdin, et accès à la salle chez L’Orange bleue au centre commercial Les Géants à Englos.
 
 À Lille, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-lille">Profitez de 10 séances gratuites en 14 jours</a>
