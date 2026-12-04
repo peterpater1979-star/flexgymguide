@@ -8,6 +8,7 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "Résilier L’Appart Fitness"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-l-appart-fitness" role="img" aria-label="Salle de sport"></div>

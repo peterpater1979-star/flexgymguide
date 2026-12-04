@@ -8,6 +8,7 @@ land: de
 byline: "Aktualisiert im November 2026"
 crumb: "EASYFITNESS kündigen"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-easyfitness" role="img" aria-label="Fitnessstudio"></div>

@@ -8,6 +8,7 @@ land: nl
 byline: "Bijgewerkt in november 2026"
 crumb: "Sporten zonder contract in Haarlem"
 kicker: "Stadsgids Haarlem"
+noindex: true
 ---
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Sportschool"></div>

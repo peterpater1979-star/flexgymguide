@@ -8,6 +8,7 @@ land: es
 byline: "Actualizado en noviembre de 2026"
 crumb: "Marbella"
 kicker: "Guía de ciudad Marbella"
+noindex: true
 ---
 
 ¿No te apetece atarte a un solo gimnasio? En Marbella puedes reservar clases en estudios de toda la ciudad con un pase deportivo. Aquí ves qué te conviene.

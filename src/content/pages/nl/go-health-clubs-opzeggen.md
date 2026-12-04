@@ -8,6 +8,7 @@ land: nl
 byline: "Bijgewerkt in november 2026"
 crumb: "Go! Health Clubs opzeggen"
 kicker: "Gids"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-go-health-clubs" role="img" aria-label="Training met een coach"></div>

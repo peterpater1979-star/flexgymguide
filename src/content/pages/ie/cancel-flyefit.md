@@ -8,6 +8,7 @@ land: ie
 byline: "Updated November 2026"
 crumb: "Cancel Flyefit"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-flyefit" role="img" aria-label="Gym"></div>

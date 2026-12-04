@@ -8,6 +8,7 @@ land: nl
 byline: "Bijgewerkt in november 2026"
 crumb: "Sportfondsen opzeggen"
 kicker: "Gids"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-sportfondsen" role="img" aria-label="Binnenzwembad"></div>

@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Cancel Anytime Fitness"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-anytime-fitness" role="img" aria-label="Gym"></div>

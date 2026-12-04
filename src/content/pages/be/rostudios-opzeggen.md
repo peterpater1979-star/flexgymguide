@@ -8,6 +8,7 @@ land: be
 byline: "Bijgewerkt in november 2026"
 crumb: "Rostudios opzeggen"
 kicker: "Gids"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-rostudios" role="img" aria-label="Indoor cycling"></div>

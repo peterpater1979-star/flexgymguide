@@ -8,6 +8,7 @@ land: pt
 byline: "Atualizado em novembro de 2026"
 crumb: "Comer e beber"
 kicker: "Guia"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-eten-en-drinken" role="img" aria-label="Halteres e garrafa de água"></div>

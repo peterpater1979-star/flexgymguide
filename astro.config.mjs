@@ -40,8 +40,9 @@ function fitnessFirstActie() {
   const actief = tekst.trim() && (!einddatum || vandaag <= einddatum);
   const esc = (x) => x.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const html = actief ? `<div class="infoblok kort actie"><p class="proef"><span aria-hidden="true">✓</span> ${esc(tekst.trim())}</p></div>` : '';
+  const banner = actief ? `<figure class="banner-pub banner-pub-336"><figcaption>Anzeige</figcaption><a href="/go/fitness-first-de-actie-banner/?clickref=fgg-de-fitness-first-actie" rel="sponsored nofollow noopener" target="_blank"><img src="https://www.awin1.com/cshow.php?s=4534363&v=15968&q=376982&r=371173" width="336" height="280" loading="lazy" onerror="this.closest('figure').hidden=true" alt="Fitness First Aktion"></a></figure>` : '';
   const walk = (node) => {
-    if (node.type === 'raw') node.value = node.value.replaceAll('<div data-ff-actie></div>', html);
+    if (node.type === 'raw') node.value = node.value.replaceAll('<div data-ff-actie></div>', html).replaceAll('<div data-ff-banner></div>', banner);
     node.children?.forEach(walk);
   };
   return (tree) => walk(tree);

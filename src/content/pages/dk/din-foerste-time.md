@@ -8,6 +8,7 @@ land: dk
 byline: "Opdateret november 2026"
 crumb: "Din første time"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-eerste-les" role="img" aria-label="Træning i fitnesscenter"></div>

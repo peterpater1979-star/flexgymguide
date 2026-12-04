@@ -8,6 +8,7 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "Manger et boire"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-eten-en-drinken" role="img" aria-label="Haltères et gourde"></div>

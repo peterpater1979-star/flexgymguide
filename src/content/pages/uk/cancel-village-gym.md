@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Cancel Village Gym"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-village-gym" role="img" aria-label="Gym"></div>

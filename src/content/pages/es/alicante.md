@@ -8,6 +8,7 @@ land: es
 byline: "Actualizado en noviembre de 2026"
 crumb: "Alicante"
 kicker: "Guía de ciudad Alicante"
+noindex: true
 ---
 
 En Alicante, ClassPass tiene sobre todo estudios de Pilates Reformer, en el centro y en el PAU 1, y también en Sant Joan d’Alacant, Elche y Jávea. Si prefieres un gimnasio fijo, Synergym tiene un club en Benalúa y Dreamfit uno en Vistahermosa, con las clases incluidas. Aquí ves cuánto cuesta cada opción y cuánto te comprometes.

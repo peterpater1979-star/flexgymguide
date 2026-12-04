@@ -8,6 +8,7 @@ land: fi
 byline: "Päivitetty marraskuussa 2026"
 crumb: "Syöminen ja juominen"
 kicker: "Opas"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-eten-en-drinken" role="img" aria-label="Käsipainot ja juomapullo"></div>

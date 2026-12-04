@@ -8,6 +8,7 @@ land: ie
 byline: "Updated November 2026"
 crumb: "Gyms without a contract in Dublin"
 kicker: "City guide Dublin"
+noindex: true
 ---
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Gym"></div>

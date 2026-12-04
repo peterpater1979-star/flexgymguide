@@ -8,6 +8,7 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "Annemasse"
 kicker: "Guide ville Annemasse"
+noindex: true
 ---
 
 À Annemasse, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 2 chaînes de salles : Basic-Fit et ON AIR. Avec un pass, tu réserves des cours dans différents studios ; avec une salle, tu t’entraînes toujours au même endroit, avec ou sans engagement. Voici les prix et ce que tu trouves sur place.

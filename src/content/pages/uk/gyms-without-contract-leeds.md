@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Gyms without a contract in Leeds"
 kicker: "Guide Leeds"
+noindex: true
 ---
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Gym"></div>

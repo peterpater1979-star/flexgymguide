@@ -73,6 +73,8 @@ Du wählst eine Laufzeit von 24, 12 oder 1 Monat. Je kürzer die Laufzeit, desto
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first">Mitgliedschaft abschließen</a>
 </div>
 
+<div data-ff-banner></div>
+
 <h2 id="ausstattung">Ausstattung</h2>
 
 - **Gerätetraining und Cardio:** in jedem Club. In BLACK Clubs mit Netflix und Amazon Prime an den Cardiogeräten.

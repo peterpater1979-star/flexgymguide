@@ -8,6 +8,7 @@ land: nl
 byline: "Bijgewerkt in november 2026"
 crumb: "Anytime Fitness opzeggen"
 kicker: "Gids"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-anytime-fitness" role="img" aria-label="Sportschool"></div>

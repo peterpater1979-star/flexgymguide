@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Cancel Virgin Active"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-virgin-active" role="img" aria-label="Reformer Pilates class"><span class="fotocredit">Photo: Gustavo Fring</span></div>

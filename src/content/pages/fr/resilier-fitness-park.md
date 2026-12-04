@@ -8,6 +8,7 @@ land: fr
 byline: "Mis à jour en novembre 2026"
 crumb: "Résilier Fitness Park"
 kicker: "Guide"
+noindex: true
 ---
 
 <div class="fotobanner smal foto-fitness-park" role="img" aria-label="Salle de sport"></div>

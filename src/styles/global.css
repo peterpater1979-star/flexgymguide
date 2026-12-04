@@ -363,11 +363,11 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-the-gym-group-pagina-5 { --foto: url(/img/foto/the-gym-group-pagina-5.webp); }
 
 /* Snelheid: tegels en fotobanners buiten beeld worden pas opgebouwd (en hun foto pas geladen) als de bezoeker in de buurt scrolt.
-   De gereserveerde hoogte voorkomt dat de pagina verspringt; "auto" onthoudt daarna de echte hoogte. */
-.kaart:has(> .fotokop), .kolom:has(> .fotokop:first-child), .fotobanner { content-visibility: auto; contain-intrinsic-size: auto 800px; }
-@media (max-width: 640px) { .kaart:has(> .fotokop), .kolom:has(> .fotokop:first-child) { contain-intrinsic-size: auto 620px; } }
-.fotobanner { contain-intrinsic-size: auto 240px; }
-@media (max-width: 640px) { .fotobanner { contain-intrinsic-size: auto 120px; } }
+   De gereserveerde hoogte (alleen de hoogte, niet de breedte: anders maakt een enkele waarde ook de kolommen 800 px breed) voorkomt dat de pagina verspringt; "auto" onthoudt daarna de echte hoogte. */
+.kaart:has(> .fotokop), .kolom:has(> .fotokop:first-child), .fotobanner { content-visibility: auto; contain-intrinsic-width: 0; contain-intrinsic-height: auto 800px; }
+@media (max-width: 640px) { .kaart:has(> .fotokop), .kolom:has(> .fotokop:first-child) { contain-intrinsic-height: auto 620px; } }
+.fotobanner { contain-intrinsic-height: auto 240px; }
+@media (max-width: 640px) { .fotobanner { contain-intrinsic-height: auto 120px; } }
 
 /* Brede tabel op de telefoon: korte hint dat je opzij kunt schuiven (wordt alleen getoond als de tabel echt breder is dan het scherm) */
 .schuifhint { display: none; margin: 1rem 0 -1rem; font-size: .8rem; color: var(--muted); }

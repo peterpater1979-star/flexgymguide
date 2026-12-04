@@ -8,6 +8,7 @@ land: de
 byline: "Aktualisiert im November 2026"
 crumb: "Fitnessstudio ohne Vertrag in Leipzig"
 kicker: "Guide Leipzig"
+noindex: true
 ---
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Fitnessstudio"></div>
