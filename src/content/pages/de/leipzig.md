@@ -191,7 +191,12 @@ Ein überschaubares Angebot, vor allem im Zentrum. Yoga bei Hot Yoga Leipzig, Be
 
 [Teste ClassPass 1 Monat gratis mit 10 Workouts und buche Studios in Leipzig.](/go/classpass-de/?epi=fgg-de-leipzig)
 
-[Alle Studios in Leipzig nach Stadtteil und Sportart ansehen.](/de/classpass-leipzig/)
+<h3>Nach Stadtteil</h3>
+
+- **Zentrum:** Yoga bei Be Light Yoga in der Nikolaistraße, Pilates und Training bei Spannkraft und Training in kleinen Gruppen im Fit Squad Gym, beide in der Gottschedstraße. Krafttraining bei AURUM Fit in der Käthe-Kollwitz-Straße, Pole Sport, Tanz und Akrobatik bei Delight Poledance &amp; Tanzstudio in der Lutherstraße und Krafttraining, Yoga und Mobility bei BootCamp Indoor in der Zentralstraße.
+- **Leipziger Westen und Südvorstadt:** Yoga und Pilates im Studio G14 in der Gießerstraße in Plagwitz und Anusara, Hatha und Functional Yoga bei jayayoga in der Georg-Schwarz-Straße. In der Südvorstadt gibt es Yoga und Tuchyoga bei Chamundi Yoga in der Brandvorwerkstraße.
+
+- **Draußen:** BootCamp Outdoor trainiert an mehreren Orten: im Clara-Zetkin-Park, am Völkerschlachtdenkmal und an der Red Bull Arena. Im Sommer kommt der Friedenspark dazu.
 
 ### Das bekommst du
 
@@ -284,7 +289,7 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 
 Nimm ClassPass. Im Zentrum und in Plagwitz findest du Hot Yoga, Pilates und kleine Yogastudios.
 
-[Studios nach Stadtteil](/de/classpass-leipzig/)
+[Studios nach Stadtteil](/de/leipzig/#classpass)
 
 </div>
 
@@ -294,7 +299,7 @@ Nimm ClassPass. Im Zentrum und in Plagwitz findest du Hot Yoga, Pilates und klei
 
 Nimm ClassPass für BootCamp im Clara-Zetkin-Park und am Völkerschlachtdenkmal.
 
-[Outdoor in Leipzig](/de/classpass-leipzig/#stadtteile)
+[Outdoor in Leipzig](/de/leipzig/#classpass)
 
 </div>
 
@@ -332,7 +337,7 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 <details open>
 <summary>Welche Sportarten gibt es bei ClassPass in Leipzig?</summary>
 
-Vor allem Yoga und Hot Yoga, Pilates, Bootcamp drinnen und draußen, Functional Training in kleinen Gruppen und Pole Dance. Eine Auswahl findest du unter [ClassPass in Leipzig](/de/classpass-leipzig/).
+Vor allem Yoga und Hot Yoga, Pilates, Bootcamp drinnen und draußen, Functional Training in kleinen Gruppen und Pole Dance. Eine Auswahl findest du unter [ClassPass in Leipzig](/de/leipzig/#classpass).
 
 </details>
 

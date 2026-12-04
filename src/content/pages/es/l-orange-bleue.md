@@ -99,7 +99,7 @@ Sin permanencia, ideal si te gusta variar de estudio. Pruebas 10 sesiones gratis
 
 </div>
 
-**ClassPass en tu ciudad:** [Madrid](/es/classpass-madrid/) · [Barcelona](/es/classpass-barcelona/) · [Valencia](/es/classpass-valencia/) · [Sevilla](/es/classpass-sevilla/) · [Málaga](/es/classpass-malaga/)
+**ClassPass en tu ciudad:** [Madrid](/es/classpass-madrid/) · [Barcelona](/es/classpass-barcelona/) · [Valencia](/es/classpass-valencia/) · [Sevilla](/es/sevilla/#classpass) · [Málaga](/es/malaga/#classpass)
 
 ## Preguntas frecuentes
 

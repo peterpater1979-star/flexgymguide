@@ -31,7 +31,7 @@ Just moved to Stuttgart, here for a semester or a project, or not sure how long 
 
 With ClassPass you get credits every month for classes and gym visits at studios all over Stuttgart. You are not tied down: you cancel whenever you want and keep training until the end of your month.
 
-Most studios are in Stuttgart-West, Mitte and Süd, with lots of reformer pilates and yoga, plus indoor cycling and boxing. The same plan works in the region, for example in Ludwigsburg, Böblingen and Fellbach. A selection per district is on [ClassPass in Stuttgart](/de/classpass-stuttgart/) (in German).
+Most studios are in Stuttgart-West, Mitte and Süd, with lots of reformer pilates and yoga, plus indoor cycling and boxing. The same plan works in the region, for example in Ludwigsburg, Böblingen and Fellbach. A selection per district is on [ClassPass in Stuttgart](/de/stuttgart/#classpass) (in German).
 
 - **Plans in Stuttgart:** the standard plan is 42 credits for €59 a month. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
 - **Try it first:** one month free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).

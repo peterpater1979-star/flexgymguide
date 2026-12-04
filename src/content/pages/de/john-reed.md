@@ -127,7 +127,7 @@ Magst du Atmosphäre, Musik und Kurse an einem festen Ort, und willst du McFit a
 
 Du kannst ClassPass 1 Monat gratis mit 10 Workouts testen.
 
-**ClassPass in deiner Stadt:** [Berlin](/de/classpass-berlin/) · [Hamburg](/de/classpass-hamburg/) · [München](/de/classpass-muenchen/) · [Frankfurt](/de/classpass-frankfurt/) · [Köln](/de/classpass-koeln/) · [Düsseldorf](/de/classpass-duesseldorf/) · [Stuttgart](/de/classpass-stuttgart/) · [Leipzig](/de/classpass-leipzig/)
+**ClassPass in deiner Stadt:** [Berlin](/de/classpass-berlin/) · [Hamburg](/de/classpass-hamburg/) · [München](/de/classpass-muenchen/) · [Frankfurt](/de/frankfurt/#classpass) · [Köln](/de/classpass-koeln/) · [Düsseldorf](/de/duesseldorf/#classpass) · [Stuttgart](/de/stuttgart/#classpass) · [Leipzig](/de/leipzig/#classpass)
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/classpass/">ClassPass ansehen</a>

@@ -1190,3 +1190,24 @@ https://www.flexgymguide.com/*  https://flexgymguide.com/:splat  301!
 /uk/cancel-anytime-fitness/  /uk/anytime-fitness/  301
 /uk/cancel-david-lloyd/  /uk/david-lloyd/  301
 /uk/cancel-virgin-active/  /uk/virgin-active/  301
+
+# Kleinere ClassPass-stadspagina's samengevoegd met de stadspagina (4-12-2026)
+/nl/classpass-den-haag/  /nl/den-haag/  301
+/nl/classpass-rotterdam/  /nl/rotterdam/  301
+/nl/classpass-haarlem/  /nl/haarlem/  301
+/nl/classpass-leiden/  /nl/leiden/  301
+/nl/classpass-eindhoven/  /nl/eindhoven/  301
+/de/classpass-duesseldorf/  /de/duesseldorf/  301
+/de/classpass-frankfurt/  /de/frankfurt/  301
+/de/classpass-leipzig/  /de/leipzig/  301
+/de/classpass-stuttgart/  /de/stuttgart/  301
+/fr/classpass-bordeaux/  /fr/bordeaux/  301
+/fr/classpass-marseille/  /fr/marseille/  301
+/fr/classpass-nantes/  /fr/nantes/  301
+/fr/classpass-strasbourg/  /fr/strasbourg/  301
+/fr/classpass-montpellier/  /fr/montpellier/  301
+/fr/classpass-lille/  /fr/lille/  301
+/fr/classpass-aix-en-provence/  /fr/classpass/  301
+/es/classpass-malaga/  /es/malaga/  301
+/es/classpass-sevilla/  /es/sevilla/  301
+/uk/classpass-edinburgh/  /uk/edinburgh/  301

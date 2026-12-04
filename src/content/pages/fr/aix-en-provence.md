@@ -170,7 +170,12 @@ Quelques studios par sport, entre autres :
 - HIIT et HYROX : 510 Training Club et Club Muniz Boxing Academy
 - Boxe : Club Muniz Boxing Academy et Boxing Club LM 13
 
-[Voir les studios à Aix-en-Provence par quartier et par sport](/fr/classpass-aix-en-provence/)
+<h3>Par quartier</h3>
+
+- **Centre historique et cours Mirabeau:** Lagree en petit groupe chez STORM et chez UMI Lagree Club sur le cours Mirabeau et chez WALTERY CLUB rue de l’Opéra. Pilates chez UMI Pilates Club rue Espariat et chez The Pilates Place rue Frédéric-Mistral, Pilates Reformer, Hot Pilates et Heels Dance chez Maison Susa rue Manuel, entraînement individuel chez HEAT SELF rue Condorcet et accès à la salle chez Fitness Park boulevard de la République.
+- **Autour du centre:** Pilates Reformer chez The New Me rue Fernand-Dol, yoga et Pilates en petit groupe chez Maluja studio rue Pascal-Fieschi, Pilates chez Soleil du sud allée Lucie-Aubrac et chez Pilates for you route d’Éguilles, et boxe chez Boxing Club LM 13.
+- **Pôle d’Activités et Les Milles:** Pilates Reformer, Lagree et Hot Pilates chez Almea Studio rue André-Ampère, Pilates Reformer chez LE BOUDOIR rue Marcellin-Berthelot, boxe et HYROX chez Club Muniz Boxing Academy rue Frédéric-Joliot, fitness et Pilates en petit groupe chez Studio’N’Fit et un studio premium réservé aux femmes chez Maison d’Excellence à Aix-les-Milles.
+- **Autour d’Aix:** HYROX et cross-training chez 510 Training Club à Éguilles, Pilates chez Chacha Pilates Studio à Venelles, yoga et Pilates au studio DYP à Gréasque et escalade chez Climb Up à Bouc-Bel-Air.
 
 À Aix-en-Provence, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 

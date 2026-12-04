@@ -131,7 +131,7 @@ Gehst du regelmäßig ins Gym und willst ein festes Studio mit Sauna und Kursrau
 
 Du kannst ClassPass 1 Monat gratis mit 10 Workouts testen.
 
-**ClassPass in deiner Stadt:** [Berlin](/de/classpass-berlin/) · [Hamburg](/de/classpass-hamburg/) · [München](/de/classpass-muenchen/) · [Frankfurt](/de/classpass-frankfurt/) · [Köln](/de/classpass-koeln/) · [Düsseldorf](/de/classpass-duesseldorf/) · [Stuttgart](/de/classpass-stuttgart/) · [Leipzig](/de/classpass-leipzig/)
+**ClassPass in deiner Stadt:** [Berlin](/de/classpass-berlin/) · [Hamburg](/de/classpass-hamburg/) · [München](/de/classpass-muenchen/) · [Frankfurt](/de/frankfurt/#classpass) · [Köln](/de/classpass-koeln/) · [Düsseldorf](/de/duesseldorf/#classpass) · [Stuttgart](/de/stuttgart/#classpass) · [Leipzig](/de/leipzig/#classpass)
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/classpass/">ClassPass ansehen</a>

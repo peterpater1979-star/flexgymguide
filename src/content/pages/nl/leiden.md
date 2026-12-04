@@ -84,7 +84,13 @@ fit20 heeft een studio in Leiden: één keer per week 20 minuten krachttraining 
 
 In Leiden kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
-[Bekijk de studio's in Leiden per buurt en per sport.](/nl/classpass-leiden/)
+<h3>Per buurt</h3>
+
+- **Binnenstad:** Reformer-pilates in kleine groepen bij Yu Pilates by Nicole aan de Hogewoerd, en dans, yoga, pilates en workouts bij Tribes in de Doezastraat. [Trainmore](/nl/trainmore/) heeft open gym aan de Breestraat, en aan de Haven boks je bij Buddho, een boksschool die vechtsport combineert met aandacht voor je lichaam.
+- **Rond de Rooseveltstraat:** In de Rooseveltstraat zitten een paar studio's bij elkaar: reformer- en infrarood-matpilates bij House Of Pilates Leiden, boksen en krachttraining bij LuckyGym en krachttraining bij Geniaalfit.
+- **Elders in Leiden:** De gym van Jetts aan het Kanaalpark, training volgens de eigen methode van TACOYO bij Rob Szepesi aan de Antonie Duycklaan, en een tweede studio van Tribes aan de Floris Versterlaan, voor yoga, stretchen en dans.
+
+- **Rond Leiden:** In Leiderdorp zitten BASEROOM, met reformer-pilates en reformer-fitness, en Bokshuis, voor boksen en vechtsport, allebei aan de Vlasbaan. Verder reformer-pilates bij Bloom & Reform aan de Winkelhof en personal training bij Personal Fitness Nederland aan de Draadbaan. In Oegstgeest doe je EMS-training en yoga bij EMS Lab en train je buiten bij Fitcamp Rhijngeest, en in Voorschoten geeft MyAuroraYoga yoga en pilates.
 
 [Bekijk de studio's in Leiden op ClassPass.](https://classpass.com/search/leiden/fitness-classes/556jVRfqGP9)
 

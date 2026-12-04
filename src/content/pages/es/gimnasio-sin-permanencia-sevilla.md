@@ -36,7 +36,7 @@ Con ClassPass recibes cada mes créditos para clases y sesiones de gimnasio en e
 
 - **Plan en Sevilla:** el plan estándar es de 30 créditos por 49 € al mes. Hay planes más pequeños y más grandes en la app. Mira [Los créditos de ClassPass](/es/creditos-classpass/).
 - **Pruébalo primero:** 14 días gratis con 10 entrenamientos. Lee [Probar ClassPass gratis](/es/prueba-classpass/).
-- **Los estudios:** mira [ClassPass en Sevilla](/es/classpass-sevilla/), por barrio y por deporte.
+- **Los estudios:** mira [ClassPass en Sevilla](/es/sevilla/#classpass), por barrio y por deporte.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-gimnasio-sin-permanencia-sevilla">Prueba 10 sesiones gratis en 14 días</a>

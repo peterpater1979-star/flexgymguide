@@ -227,7 +227,14 @@ In Frankfurt lohnt sich ClassPass vor allem für Reformer-Pilates: Im Nordend, i
 
 Ein großes Angebot, vor allem in der Innenstadt, im Westend, im Nordend, in Bornheim und in Sachsenhausen. Eine kleine Auswahl: Reformer-Pilates bei corelab, JULY BABY Pilates, novi studio und Sculpture, Hot Pilates und Barre bei refine room und Drops Barre, HIIT bei Barry's und Boxen bei BURN BXNG. Dazu Yoga bei Yoga by Stephan Suh und Balance Yoga und Indoor-Cycling bei CYCLETIC.
 
-[Alle Studios in Frankfurt nach Stadtteil und Sportart ansehen.](/de/classpass-frankfurt/)
+<h3>Nach Stadtteil</h3>
+
+- **Innenstadt und Bahnhofsviertel:** HIIT im Red Room von Barry's am Opernplatz, Indoor-Cycling bei CYCLETIC und Yoga bei Yoga by Stephan Suh in der Meisengasse. Reformer-Pilates bei Classy Pilates in der Kaiserstraße und in der Großen Eschenheimer Straße, bei AIRE und Lumi in der Großen Friedberger Straße. Dazu Yoga bei Balance Yoga in der Bleichstraße, bei Inside Yoga, Pankaj Yoga und Maybe Baby in der Fahrgasse, und Boxen, Muay Thai und MMA bei No Limit Fitness am Eschenheimer Tor.
+- **Westend, Bockenheim und Europaviertel:** Reformer- und Matten-Pilates bei Westend Reformer + Mat Session in der Bockenheimer Landstraße, Yoga und Reformer-Pilates bei Stephan Suh am Zimmerweg, Yoga bei Dschungel Yoga und Training bei PRIMAL MOVEMENT. Im Europaviertel gibt es Sculpture (Reformer-Krafttraining) und BURN BXNG am Platz der Einheit, im Gallus Classy Pilates Oval und Boxen im Fontana Klub, in Bockenheim Tanz bei Momento Cubano.
+- **Nordend, Bornheim und Ostend:** Reformer-Pilates bei JULY BABY Pilates, Pilatix, Club Pilates, Classy Pilates Bornheim, Pilates Twentyfour, Nordend Pilates Reformer und Ayur Pilates, Roform bei Rostudios in der Berger Straße und Barre bei Drops Barre in der Glauburgstraße. Yoga bei Shiva Yoga im Nordend. Im Ostend: corelab Frankfurt East, der Lona Pilates Club an der Hanauer Landstraße und CrossFit 069.
+- **Sachsenhausen:** Reformer-Pilates bei novi studio zwischen Schweizer Platz und Main, bei Classy Pilates Sachsenhausen, nj.pilates und PilatesFriends in der Waidmannstraße. Hot Pilates und Barre bei refine room in Alt-Sachsenhausen, Yoga bei Balance Yoga, YOGA LOFT und dem Private Yoga Institute.
+
+- **Offenbach und Umland:** In Offenbach Pilates bei Motto Pilates, Yoga im Yogaladen, Pole Dance bei Pole and Art, Kurse für Frauen bei CGYM und Gym-Besuche im INJOY. Außerdem BAIA in Oberursel, The Hybrid in Eschborn, OFFStudio in Dreieich, MainGlow in Kelsterbach, der Evoque Boxing Club in Sulzbach, The Yoga Hive und Ay Mati in Hanau, Studio85 in Hochheim und Yoga in Bad Homburg.
 
 [Teste ClassPass 1 Monat gratis mit 10 Workouts und buche Studios in Frankfurt.](/go/classpass-de/?epi=fgg-de-frankfurt)
 
@@ -342,7 +349,7 @@ Jeder Club ist ein RED Club oder ein BLACK Club. Mit einer BLACK-Mitgliedschaft 
 
 Nimm ClassPass. Frankfurt hat besonders viele Reformer-Studios, vom Nordend bis Sachsenhausen.
 
-[Studios nach Stadtteil](/de/classpass-frankfurt/)
+[Studios nach Stadtteil](/de/frankfurt/#classpass)
 
 </div>
 
@@ -390,7 +397,7 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 <details open>
 <summary>Wo gibt es in Frankfurt Reformer-Pilates mit ClassPass?</summary>
 
-Vor allem im Nordend, in Bornheim, im Ostend, in Sachsenhausen und in der Innenstadt, unter anderem bei corelab, JULY BABY Pilates, novi studio und Classy Pilates. Mehr unter [ClassPass in Frankfurt](/de/classpass-frankfurt/).
+Vor allem im Nordend, in Bornheim, im Ostend, in Sachsenhausen und in der Innenstadt, unter anderem bei corelab, JULY BABY Pilates, novi studio und Classy Pilates. Mehr unter [ClassPass in Frankfurt](/de/frankfurt/#classpass).
 
 </details>
 

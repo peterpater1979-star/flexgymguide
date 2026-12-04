@@ -30,7 +30,7 @@ Neu in Frankfurt, nur für ein Semester oder ein Projekt hier oder einfach keine
 
 Mit ClassPass bekommst du jeden Monat Credits für Kurse und Gym-Besuche in Studios in ganz Frankfurt. Du bist an nichts gebunden: Du kündigst, wann du willst, und trainierst bis zum Ende deines Monats weiter.
 
-Die meisten Studios liegen im Nordend, in Bornheim, in Sachsenhausen, im Westend und in der Innenstadt. Frankfurt hat auffallend viele Reformer-Pilates-Studios, dazu HIIT bei Barry's am Opernplatz, Boxen und Indoor-Cycling, praktisch vor oder nach der Arbeit. Eine Auswahl pro Stadtteil findest du unter [ClassPass in Frankfurt](/de/classpass-frankfurt/).
+Die meisten Studios liegen im Nordend, in Bornheim, in Sachsenhausen, im Westend und in der Innenstadt. Frankfurt hat auffallend viele Reformer-Pilates-Studios, dazu HIIT bei Barry's am Opernplatz, Boxen und Indoor-Cycling, praktisch vor oder nach der Arbeit. Eine Auswahl pro Stadtteil findest du unter [ClassPass in Frankfurt](/de/frankfurt/#classpass).
 
 - **Abo in Frankfurt:** Das Standardabo hat 42 Credits für 59 € im Monat. Es gibt kleinere und größere Abos, die du in der App siehst. Mehr dazu in [ClassPass-Credits erklärt](/de/classpass-credits/).
 - **Erst ausprobieren:** einen Monat kostenlos mit 10 Workouts. Lies [ClassPass kostenlos testen](/de/classpass-probezeit/).

@@ -248,7 +248,7 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 
 Nimm ClassPass. Mit einem Abo trainierst du in Darmstadt und in den vielen Studios in Frankfurt.
 
-[ClassPass in Frankfurt](/de/classpass-frankfurt/)
+[ClassPass in Frankfurt](/de/frankfurt/#classpass)
 
 </div>
 

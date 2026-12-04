@@ -31,7 +31,7 @@ Just moved to Frankfurt for work, here for a semester, or not sure how long you 
 
 With ClassPass you get credits every month for classes and gym visits at studios all over Frankfurt. You are not tied down: you cancel whenever you want and keep training until the end of your month.
 
-Most studios are in the Nordend, Bornheim, Sachsenhausen, the Westend and the city centre. Frankfurt has an unusual number of reformer pilates studios, plus HIIT at Barry's near Opernplatz, boxing and indoor cycling, handy before or after work. A selection per neighbourhood is on [ClassPass in Frankfurt](/de/classpass-frankfurt/) (in German).
+Most studios are in the Nordend, Bornheim, Sachsenhausen, the Westend and the city centre. Frankfurt has an unusual number of reformer pilates studios, plus HIIT at Barry's near Opernplatz, boxing and indoor cycling, handy before or after work. A selection per neighbourhood is on [ClassPass in Frankfurt](/de/frankfurt/#classpass) (in German).
 
 - **Plans in Frankfurt:** the standard plan is 42 credits for €59 a month. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
 - **Try it first:** one month free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
