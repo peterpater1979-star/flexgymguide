@@ -123,6 +123,18 @@ Todos los clubes están en el [buscador de clubes de Fitness Park](https://lescl
 1. **Escribe un correo a tu club** con tu nombre completo, tu número de socio y la fecha en que quieres terminar.
 2. **Cuenta 4 semanas** desde que el club recibe tu correo: ese es tu último día.
 3. **Guarda la respuesta del club** como confirmación.
+4. **Revisa tu cuenta** después del último recibo. Si te cobran de más, reclama por correo al club con la confirmación de baja.
+
+<h3>Modelo de correo</h3>
+
+<p class="klein">Asunto: Solicitud de baja – [nombre y apellidos]</p>
+
+> Hola:
+>
+> Soy [nombre y apellidos], socio del club Fitness Park [club], con número de socio [número]. Solicito la baja de mi abono con un preaviso de 4 semanas, a partir de la recepción de este correo. Os ruego que me confirméis por escrito la fecha de baja y el importe del último recibo.
+>
+> Un saludo,
+> [nombre y apellidos]
 
 <p class="klein">Fuente: <a href="https://www.fitnesspark.es/condiciones-generales-de-venta/">condiciones generales de venta</a> de Fitness Park España, aplicables desde el 23 de febrero de 2026 (consultadas en diciembre de 2026).</p>
 
