@@ -81,7 +81,7 @@ Coachs et cours en petits groupes. À Rouen : Rouen Centre, et aussi à Mont-Sai
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-gymketen"><span>Salle locale</span></div>
+<div class="fotokop foto-larene"><span>Salle locale</span></div>
 
 ### L’Arène
 
