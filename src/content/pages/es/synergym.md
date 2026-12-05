@@ -2,10 +2,10 @@
 title: "Synergym: cuotas, precios y para quién es"
 seoTitle: "Synergym: precios y cuotas sin permanencia"
 path: "/es/synergym/"
-description: "Precios de Synergym: Club Unlimited de 24,99 a 30,99 € y Multiclub Premium 36,99 € al mes sin permanencia, cuota trimestral, bono día y bono semana, matrícula y la baja."
+description: "Precios de Synergym por club: Club Unlimited de 24,99 a 37,99 €, Multiclub Premium 36,99 o 39,99 €, cuota estudiante y trimestral, lo que pagas al año, excedencia y la baja."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "Synergym"
 kicker: "Proveedor: gimnasio"
 ---
@@ -21,12 +21,13 @@ Synergym es una cadena española de gimnasios low cost, con clubes en toda Espa�
 | **Tipo** | Gimnasio low cost con clases dirigidas |
 | **Clubes** | En toda España, también en muchas ciudades medianas |
 | **Sin permanencia** | <span class="ja" aria-hidden="true">✓</span> Todas las cuotas |
-| **Precio** | Club Unlimited 24,99 a 30,99 € según el club, Multiclub Premium 36,99 € al mes |
+| **Precio** | Club Unlimited de 24,99 a 37,99 € según el club, Multiclub Premium 36,99 o 39,99 € al mes |
+| **Estudiantes** | Cuota estudiante (13 a 26 años) en algunos clubes, por ejemplo 26,99 € |
 | **Matrícula** | 30 € |
 | **Sin cuota** | Bono día 8,99 €, bono semana 14,99 € |
 | **Baja** | Preaviso hasta el día 19 del mes |
 
-<p class="klein">Precios de los clubes Alcobendas Gran Manzana (Madrid) y Hospitalet La Farga (Barcelona) en <a href="https://synergym.es/">synergym.es</a>, noviembre de 2026, sin las ofertas temporales. Los precios pueden variar según el club. Comprueba siempre el precio actual con Synergym.</p>
+<p class="klein">Precios de siete clubes en <a href="https://synergym.es/">synergym.es</a>, diciembre de 2026, sin las ofertas temporales. Según sus preguntas frecuentes, la cuota mensual va de 19,99 a 39,99 € según el centro. Los precios pueden variar según el club. Comprueba siempre el precio actual con Synergym.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://synergym.es/">Ir a la web de Synergym</a>
@@ -36,13 +37,40 @@ Synergym es una cadena española de gimnasios low cost, con clubes en toda Espa�
 
 | Cuota | Precio | Acceso | Lo que tienes además |
 | --- | --- | --- | --- |
-| **Club Unlimited** | 24,99 a 30,99 € al mes, según el club | Solo tu club | Taquilla de uso diario, reservas con 24 horas de antelación |
-| **Multiclub Premium** | 36,99 € al mes | Todos los clubes Synergym | Hasta 4 invitados al mes (viernes a domingo), reservas con 48 horas de antelación, tres meses de excedencia gratis, 2 horas de parking gratis donde hay parking |
-| **Cuota trimestral** | 72,99 a 87,99 € cada 3 meses, según el club | Solo tu club | Lo mismo que Club Unlimited, pagando 3 meses juntos |
+| **Club Unlimited** | 24,99 a 37,99 € al mes, según el club | Solo tu club | Taquilla de uso diario, reservas con 24 horas de antelación |
+| **Multiclub Premium** | 36,99 o 39,99 € al mes, según el club | Todos los clubes Synergym | Hasta 4 invitados al mes (viernes a domingo), reservas con 48 horas de antelación, tres meses de excedencia gratis, 2 horas de parking gratis donde hay parking |
+| **Cuota trimestral** | 72,99 a 108,99 € cada 3 meses, según el club | Solo tu club | Lo mismo que Club Unlimited, pagando 3 meses juntos |
+| **Cuota estudiante** | Por ejemplo 26,99 € al mes, solo en algunos clubes | Solo tu club | Para jóvenes de 13 a 26 años; a los 27 pasa a la cuota normal |
 
 Con todas las cuotas tienes clases dirigidas, la app de Synergym, entrenamientos online y asesoramiento en sala con planes de entrenamiento. Además pagas 30 € de matrícula.
 
-**Ejemplos:** en Alcobendas Gran Manzana (Madrid), Club Unlimited cuesta 30,99 € y la cuota trimestral 87,99 €; en Hospitalet La Farga (Barcelona), 24,99 € y 72,99 €. Multiclub Premium cuesta 36,99 € en los dos.
+### Precios por club
+
+El precio depende mucho del club. Así estaban en diciembre de 2026:
+
+| Club | Club Unlimited | Multiclub Premium | Trimestral | Estudiante |
+| --- | --- | --- | --- | --- |
+| **Madrid Retiro** | 37,99 € | 39,99 € | 108,99 € | – |
+| **Alcobendas Gran Manzana** | 30,99 € | 36,99 € | 87,99 € | – |
+| **Murcia Centro** | 33,99 € | 39,99 € | 96,99 € | 26,99 € |
+| **Zaragoza El Pilar** | 32,99 € | 39,99 € | 93,99 € | – |
+| **Valencia Gran Vía** | 29,99 € | 36,99 € | 84,99 € | 26,99 € |
+| **Sevilla Nervión** | 29,99 € | 36,99 € | 84,99 € | – |
+| **Hospitalet La Farga** (Barcelona) | 24,99 € | 36,99 € | 72,99 € | – |
+
+<p class="klein">Fuente: páginas de cada club en synergym.es (diciembre de 2026), precio mensual normal sin la oferta de bienvenida. Mira el precio de tu club antes de apuntarte.</p>
+
+<h2 id="al-ano">Lo que pagas en un año</h2>
+
+| Cuota | Club barato (Hospitalet) | Club caro (Madrid Retiro) |
+| --- | --- | --- |
+| **Club Unlimited** | 330 € (12 × 24,99 € + 30 €) | 486 € (12 × 37,99 € + 30 €) |
+| **Cuota trimestral** | 322 € (4 × 72,99 € + 30 €) | 466 € (4 × 108,99 € + 30 €) |
+| **Multiclub Premium** | 474 € (12 × 36,99 € + 30 €) | 510 € (12 × 39,99 € + 30 €) |
+
+<p class="klein">Cálculo FlexGymGuide con 30 € de matrícula y los precios de diciembre de 2026, sin ofertas.</p>
+
+**¿Compensa la trimestral?** Ahorras poco: unos 2 € al trimestre en Hospitalet y unos 5 € en Madrid Retiro. A cambio pagas 3 meses de golpe y, si te das de baja, no te devuelven lo ya pagado. **¿Y Multiclub Premium?** En los clubes caros cuesta solo 2 € más al mes que Club Unlimited, y además te da todos los clubes, invitados y tres meses de excedencia gratis. En los clubes baratos la diferencia es de 12 € al mes.
 
 ### Sin cuota: bono día y bono semana
 
@@ -54,7 +82,7 @@ Los bonos son para el club donde los compras, personales e intransferibles. Prá
 <h2 id="baja">Darse de baja y pausar</h2>
 
 - **Sin permanencia:** todas las cuotas se renuevan solas, cada mes o cada 3 meses. Te das de baja en el área de socios, del día 1 al 19 del mes, para el mes siguiente.
-- **Pausar:** con Multiclub Premium tienes tres meses de excedencia gratis.
+- **Pausar (excedencia):** con Club Unlimited o la trimestral pagas 2,99 € el primer mes, 3,99 € el segundo y 4,99 € cada mes a partir del tercero. Con Multiclub Premium los tres primeros meses son gratis y después 4,99 € al mes.
 
 Todo el detalle: [Darse de baja en Synergym](/es/baja-synergym/).
 
@@ -108,7 +136,21 @@ No. Todas las cuotas son sin permanencia. Para darte de baja, avisa como tarde e
 <details>
 <summary>¿Cuánto cuesta Synergym?</summary>
 
-Club Unlimited cuesta de 24,99 € a 30,99 € al mes según el club, y Multiclub Premium 36,99 €, más 30 € de matrícula (noviembre de 2026). Los precios pueden variar según el club.
+Club Unlimited cuesta de 24,99 € a 37,99 € al mes según el club, y Multiclub Premium 36,99 o 39,99 €, más 30 € de matrícula (diciembre de 2026). En un año pagas entre unos 330 y 510 €, según el club y la cuota.
+
+</details>
+
+<details>
+<summary>¿Hay precio para estudiantes en Synergym?</summary>
+
+En algunos clubes sí: la cuota estudiante, para jóvenes de 13 a 26 años, por ejemplo 26,99 € al mes en Valencia Gran Vía y Murcia Centro (diciembre de 2026). Al cumplir 27 años pasa a la cuota normal. Mira en la página de tu club si la tiene.
+
+</details>
+
+<details>
+<summary>¿Puedo llevar a un amigo?</summary>
+
+Con Multiclub Premium tienes 4 invitaciones al mes, de viernes a domingo. Tú tienes que estar en el club, y tu invitado debe ser mayor de 18 años, llevar el DNI y entrar en los 30 minutos siguientes a tu acceso. Las invitaciones no se acumulan de un mes a otro.
 
 </details>
 
