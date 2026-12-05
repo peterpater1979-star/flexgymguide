@@ -60,6 +60,8 @@ El precio depende mucho del club. Así estaban en diciembre de 2026:
 
 <p class="klein">Fuente: páginas de cada club en synergym.es (diciembre de 2026), precio mensual normal sin la oferta de bienvenida. Mira el precio de tu club antes de apuntarte.</p>
 
+<div class="fotobanner smal foto-synergym-baja" role="img" aria-label="Mujer entrenando con una barra en el gimnasio"><span class="fotocredit">Foto: Vika Glitter</span></div>
+
 <h2 id="al-ano">Lo que pagas en un año</h2>
 
 | Cuota | Club barato (Hospitalet) | Club caro (Madrid Retiro) |
