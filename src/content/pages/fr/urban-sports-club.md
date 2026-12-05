@@ -2,10 +2,10 @@
 title: "Urban Sports Club : formules, prix et villes en France"
 seoTitle: "Urban Sports Club en France : formules, prix et villes"
 path: "/fr/urban-sports-club/"
-description: "Tout sur Urban Sports Club en France : un abonnement mensuel avec des check-ins dans des salles et studios partenaires, formules Essential à Max, prix à Paris et villes."
+description: "Tout sur Urban Sports Club en France : formules Essential à Max, prix à Paris au mois, sur 1 an ou 2 ans, check-ins, villes et résiliation."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Urban Sports Club"
 kicker: "Fournisseur : pass sport"
 ---
@@ -20,13 +20,13 @@ Urban Sports Club est un pass sport avec un prix fixe par mois. Avec ton abonnem
 | --- | --- |
 | **Type** | Pass sport avec un prix fixe par mois |
 | **Formules** | Essential, Classic, Premium et Max |
-| **Prix à Paris** | Dès 35 € par mois (Essential, abonnement mensuel) |
+| **Prix à Paris** | Dès 35 € par mois sans engagement ; dès 29 € (1 an) ou 24 € (2 ans) avec engagement |
 | **En ligne** | <span class="ja" aria-hidden="true">✓</span> Cours en direct en ligne et vidéos à la demande illimitées |
-| **Préavis** | 3 jours pour l’abonnement mensuel |
+| **Préavis** | 3 jours avant le renouvellement |
 | **Villes** | Paris et de nombreuses autres villes en France |
 | **À l’étranger** | <span class="ja" aria-hidden="true">✓</span> Lieux partenaires dans 6 pays européens |
 
-<p class="klein">Source : urbansportsclub.com, prix de l’abonnement mensuel à Paris (novembre 2026). Les prix peuvent varier selon la ville. Vérifie toujours les prix actuels sur leur site.</p>
+<p class="klein">Source : urbansportsclub.com, prix à Paris (décembre 2026). Les prix peuvent varier selon la ville. Vérifie toujours les prix actuels sur leur site.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://urbansportsclub.com/fr/prices/paris?duration=monthly">Tarifs actuels sur urbansportsclub.com</a>
@@ -43,7 +43,30 @@ Urban Sports Club est un pass sport avec un prix fixe par mois. Avec ton abonnem
 
 Selon leur site, Classic est la formule la plus choisie. Pratique pour t’entraîner à la maison ou en voyage : les vidéos sont incluses dans toutes les formules.
 
-Prix de l’abonnement mensuel à Paris en novembre 2026. Selon le lieu, tu peux y aller tous les jours, ou 4 ou 8 fois par mois. Un seul check-in par lieu et par jour. Ce que chaque formule comprend exactement est indiqué sur leur site.
+Prix de l’abonnement mensuel à Paris en décembre 2026. Selon le lieu, tu peux y aller tous les jours, ou 4 ou 8 fois par mois. Un seul check-in par lieu et par jour. Ce que chaque formule comprend exactement est indiqué sur leur site.
+
+<h2 id="engagement">Payer moins avec un engagement d’un an ou deux ans</h2>
+
+À côté de l’abonnement mensuel, Urban Sports Club propose un abonnement d’un an et un abonnement de deux ans. Tu as les mêmes check-ins, mais tu paies moins par mois. Tu paies toujours chaque mois, pas tout d’un coup.
+
+| Formule | Mensuel | 1 an (par mois) | 2 ans (par mois) |
+| --- | --- | --- | --- |
+| **Essential** | 35 € | 29 € | 24 € |
+| **Classic** | 75 € | 64 € | 59 € |
+| **Premium** | 115 € | 104 € | 99 € |
+| **Max** | 165 € | 154 € | 149 € |
+
+Avec Classic, tu paies 900 € par an au mois, 768 € avec l’abonnement d’un an (132 € de moins) et 708 € par an avec l’abonnement de deux ans (192 € de moins par an).
+
+**À savoir avant de t’engager :**
+
+- Tu paies jusqu’à la fin des 12 ou 24 mois, même si tu ne viens plus.
+- Pas de pause possible, et tu ne peux pas passer à une formule moins chère pendant la durée de l’abonnement.
+- À la fin, l’abonnement continue automatiquement au mois, au prix mensuel. Tu peux alors résilier avec 3 jours de préavis.
+
+Tu ne sais pas encore si tu vas tenir ? Commence au mois. Tu peux toujours passer à un abonnement d’un an ou de deux ans plus tard.
+
+<p class="klein">Source : urbansportsclub.com, prix et conditions à Paris (décembre 2026). Calcul FlexGymGuide. Vérifie toujours les prix actuels sur leur site.</p>
 
 <h2 id="comment-ca-marche">Comment ça marche</h2>
 
@@ -128,11 +151,12 @@ Toutes les villes et tous les lieux sont sur urbansportsclub.com.
 
 Urban Sports Club a des lieux partenaires dans 6 pays européens : l’Allemagne, la Belgique, l’Espagne, la France, les Pays-Bas et le Portugal. En voyage dans l’un de ces pays, tu utilises ton abonnement sur place, selon ta formule. Les prix et l’offre varient selon le pays et la ville.
 
-<p class="klein">Source : urbansportsclub.com (novembre 2026). L’offre peut évoluer.</p>
+<p class="klein">Source : urbansportsclub.com (décembre 2026). L’offre peut évoluer.</p>
 
 <h2 id="resilier">Résilier</h2>
 
 - **Abonnement mensuel** : préavis de 3 jours avant la fin du mois d’abonnement.
+- **Abonnement 1 an ou 2 ans** : tu paies jusqu’à la fin des 12 ou 24 mois. Pour ne pas continuer au mois ensuite, résilie au moins 3 jours avant la fin.
 - **Rétractation** : 14 jours après l’inscription, sans donner de raison.
 
 Tout le détail : [Résilier Urban Sports Club](/fr/resilier-urban-sports-club/).
@@ -142,14 +166,21 @@ Tout le détail : [Résilier Urban Sports Club](/fr/resilier-urban-sports-club/)
 <details open>
 <summary>Combien coûte Urban Sports Club en France ?</summary>
 
-À Paris, l’abonnement mensuel coûte 35 € (Essential), 75 € (Classic), 115 € (Premium) ou 165 € (Max) par mois (novembre 2026). Dans d’autres villes, le prix peut être différent : regarde les prix de ta ville sur leur site.
+À Paris, l’abonnement mensuel coûte 35 € (Essential), 75 € (Classic), 115 € (Premium) ou 165 € (Max) par mois (décembre 2026). Avec un engagement d’un an ou de deux ans, tu paies moins par mois : par exemple 64 € ou 59 € pour Classic. Dans d’autres villes, le prix peut être différent : regarde les prix de ta ville sur leur site.
 
 </details>
 
 <details>
 <summary>Urban Sports Club est-il sans engagement ?</summary>
 
-Oui, avec l’abonnement mensuel : tu résilies avec 3 jours de préavis avant le renouvellement.
+Oui, avec l’abonnement mensuel : tu résilies avec 3 jours de préavis avant le renouvellement. Il existe aussi un abonnement d’un an et de deux ans, moins cher par mois, mais là tu t’engages pour 12 ou 24 mois.
+
+</details>
+
+<details>
+<summary>Abonnement mensuel ou d’un an : lequel choisir ?</summary>
+
+L’abonnement d’un an revient moins cher si tu es sûr de t’entraîner toute l’année : avec Classic, tu paies 64 € au lieu de 75 € par mois. Mais tu es engagé pour 12 mois, sans pause. Si tu arrêtes après 6 mois, tu paies quand même les 6 mois restants : avec Classic, c’est 384 € pour rien. Tu hésites, tu déménages bientôt ou tu pars en stage ? Prends le mensuel.
 
 </details>
 
