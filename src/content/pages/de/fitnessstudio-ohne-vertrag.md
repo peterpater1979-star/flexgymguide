@@ -18,7 +18,7 @@ Keine Lust, dich ein oder zwei Jahre an ein Studio zu binden? In Deutschland kan
 
 | | Kündigen | Preis | Gut für |
 | --- | --- | --- | --- |
-| **ClassPass** | Jederzeit, vor dem Verlängerungsdatum | Standard-Abo zum Beispiel 42 Credits für 59 € im Monat | Abwechslung in Studios in deiner Stadt |
+| **ClassPass** | Jederzeit, vor dem Verlängerungsdatum | In Berlin Standard-Abo 42 Credits für 59 € im Monat; ab 19 € (11 Credits) | Abwechslung in Studios in deiner Stadt |
 | **Fitness First** | Monatlich, ohne Mindestlaufzeit | In Berlin zum Beispiel 14,90 € (RED) bis 26,90 € (BLACK) pro Woche, plus 39 € Startgebühr und Trainingspaket | Gym, Kurse und Wellness in einem Club |
 | **Urban Sports Club** | Monatlich kündbar | In Berlin ab 45 € im Monat (Essential) | Gym, Kurse und andere Sportarten mit einem Pass |
 | **McFit Flex** | Monatlich kündbar | 49,90 € im Monat, plus 39 € Anmeldegebühr | Günstig und oft an Geräten trainieren |
@@ -77,7 +77,7 @@ Faustregel: Bist du dir sicher, dass du mindestens ein Jahr bleibst und regelmä
 
 <h2 id="classpass">ClassPass: jederzeit kündbar</h2>
 
-Mit ClassPass bekommst du jeden Monat Credits für Kurse und Gym-Besuche in Studios in deiner Stadt. Du kündigst jederzeit vor dem Verlängerungsdatum. Lies [ClassPass kündigen](/de/classpass-kuendigen/).
+Mit ClassPass bekommst du jeden Monat Credits für Kurse und Gym-Besuche in Studios in deiner Stadt. Du kündigst jederzeit vor dem Verlängerungsdatum. In Berlin kostet das Standard-Abo 59 € für 42 Credits im Monat; die anderen Abos reichen von 11 Credits für 19 € bis 142 Credits für 199 € (Dezember 2026). Lies [ClassPass kündigen](/de/classpass-kuendigen/).
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/classpass/">Alles über ClassPass</a>
