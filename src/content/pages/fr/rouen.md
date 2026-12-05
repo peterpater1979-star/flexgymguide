@@ -10,7 +10,7 @@ crumb: "Rouen"
 kicker: "Guide ville Rouen"
 ---
 
-À Rouen, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 3 chaînes de salles : Basic-Fit, Keepcool et L’Arène. Dans Rouen même, les salles sont surtout dans le centre et sur la rive gauche, rue Saint-Sever ; Keepcool a aussi un club à Mont-Saint-Aignan, la commune du principal campus de l’université.
+À Rouen, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 4 chaînes de salles : Basic-Fit, Keepcool, L’Arène et Accrosport. Dans Rouen même, les salles sont surtout dans le centre et sur la rive gauche, rue Saint-Sever ; Keepcool a aussi un club à Mont-Saint-Aignan, la commune du principal campus de l’université.
 
 <h2 id="en-bref">En bref</h2>
 
@@ -75,6 +75,24 @@ Coachs et cours en petits groupes. À Rouen : Rouen Centre, et aussi à Mont-Sai
 
 <div class="knoppen">
 <a class="knop" href="/fr/keepcool/">Voir Keepcool</a>
+</div>
+
+</div>
+
+<div class="kolom kaart">
+
+<div class="fotokop foto-gymketen"><span>Salle avec cours</span></div>
+
+### Accrosport
+
+À Rouen, Accrosport a deux clubs : aux Docks 76, un grand club avec musculation, cardio, Cycling et cours collectifs, et rue Saint-Julien, et un autre à Bihorel. Prix milieu de gamme, avec ou sans engagement ; les tarifs à jour sont sur le site d’Accrosport.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Séance découverte à 5 €, une fois par personne</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="https://accrosport.com/nos-clubs-accrosport/">Voir le site d’Accrosport</a>
 </div>
 
 </div>
@@ -151,7 +169,7 @@ Surtout dans le centre et aux Docks 76, avec par sport :
 <details open>
 <summary>Peut-on faire du sport sans engagement à Rouen ?</summary>
 
-Oui. ClassPass se résilie à tout moment. Parmi les salles à Rouen, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Keepcool, 44,99 €. L’Arène a aussi une formule sans engagement (prix milieu de gamme, voir le site). Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. Parmi les salles à Rouen, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Keepcool, 44,99 € ; Accrosport, avec sa formule L’Accro (voir le site). L’Arène a aussi une formule sans engagement (prix milieu de gamme, voir le site). Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 

@@ -10,7 +10,7 @@ crumb: "Le Havre"
 kicker: "Guide ville Le Havre"
 ---
 
-Au Havre, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 5 chaînes de salles : Basic-Fit, Keepcool, L’Orange bleue, ON AIR et Planète Fitness. Les salles sont surtout dans le centre, autour de l’avenue René-Coty, et à La Nef ; L’Orange bleue a aussi une salle au Grand Hameau.
+Au Havre, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 6 chaînes de salles : Basic-Fit, Keepcool, L’Orange bleue, ON AIR, Planète Fitness et Accrosport. Les salles sont surtout dans le centre, autour de l’avenue René-Coty, et à La Nef ; L’Orange bleue a aussi une salle au Grand Hameau.
 
 <h2 id="en-bref">En bref</h2>
 
@@ -75,6 +75,24 @@ Coachs et cours en petits groupes. Au Havre : un club avenue René-Coty. Dès 29
 
 <div class="knoppen">
 <a class="knop" href="/fr/keepcool/">Voir Keepcool</a>
+</div>
+
+</div>
+
+<div class="kolom kaart">
+
+<div class="fotokop foto-gymketen"><span>Salle avec cours</span></div>
+
+### Accrosport
+
+Au Havre, Accrosport a un club quai Frissard, avec musculation, cardio et cours collectifs. Prix milieu de gamme, avec ou sans engagement ; les tarifs à jour sont sur le site d’Accrosport.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Séance découverte à 5 €, une fois par personne</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="https://accrosport.com/nos-clubs-accrosport/">Voir le site d’Accrosport</a>
 </div>
 
 </div>
@@ -179,7 +197,7 @@ Au Havre, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu
 <details open>
 <summary>Peut-on faire du sport sans engagement au Havre ?</summary>
 
-Oui. ClassPass se résilie à tout moment. Parmi les salles au Havre, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; ON AIR, sans engagement annuel dès 31,96 € (plus 50 € de frais d’inscription) ; Keepcool, 44,99 €. Planète Fitness coûte 7,50 € par semaine, avec ou sans engagement. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. Parmi les salles au Havre, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; ON AIR, sans engagement annuel dès 31,96 € (plus 50 € de frais d’inscription) ; Keepcool, 44,99 € ; Accrosport, avec sa formule L’Accro (voir le site). Planète Fitness coûte 7,50 € par semaine, avec ou sans engagement. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 

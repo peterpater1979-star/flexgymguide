@@ -10,7 +10,7 @@ crumb: "Strasbourg"
 kicker: "Guide ville Strasbourg"
 ---
 
-À Strasbourg, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 3 chaînes de salles : Basic-Fit, Fitness Park et Keepcool. Dans l’hypercentre, Keepcool a trois clubs (Les Halles, Cathédrale, Homme de Fer) et Basic-Fit est place Kléber ; Fitness Park n’a pas de club dans Strasbourg même, seulement dans les communes autour.
+À Strasbourg, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 4 chaînes de salles : Basic-Fit, Fitness Park, Keepcool et Accrosport. Dans l’hypercentre, Keepcool a trois clubs (Les Halles, Cathédrale, Homme de Fer) et Basic-Fit est place Kléber ; Fitness Park n’a pas de club dans Strasbourg même, seulement dans les communes autour.
 
 <h2 id="en-bref">En bref</h2>
 
@@ -93,6 +93,24 @@ Coachs et cours en petits groupes. À Strasbourg : Les Halles, Cathédrale et Ho
 
 </div>
 
+<div class="kolom kaart">
+
+<div class="fotokop foto-gymketen"><span>Salle avec cours</span></div>
+
+### Accrosport
+
+À Strasbourg, Accrosport a un club rue Cerf-Berr, avec piscine, saunas, musculation, cardio et cours collectifs. Prix milieu de gamme, avec ou sans engagement ; les tarifs à jour sont sur le site d’Accrosport.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Séance découverte à 5 €, une fois par personne</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="https://accrosport.com/nos-clubs-accrosport/">Voir le site d’Accrosport</a>
+</div>
+
+</div>
+
 </div>
 
 <p class="klein">Prix d’octobre 2026, qui peuvent varier selon le club. Vérifie toujours la situation actuelle auprès du prestataire.</p>
@@ -148,7 +166,7 @@ Quelques studios par sport, entre autres :
 <details open>
 <summary>Peut-on faire du sport sans engagement à Strasbourg ?</summary>
 
-Oui. ClassPass se résilie à tout moment. Parmi les salles à Strasbourg, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Fitness Park, dès 40 € ; Keepcool, 44,99 €. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. Parmi les salles à Strasbourg, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Fitness Park, dès 40 € ; Keepcool, 44,99 € ; Accrosport, avec sa formule L’Accro (voir le site). Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 
