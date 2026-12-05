@@ -78,7 +78,7 @@ Gimnasio con clases colectivas, con o sin permanencia. Sin permanencia, Classic 
 
 <div id="synergym" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Gimnasio low cost</span></div>
+<div class="fotokop foto-synergym"><span>Gimnasio low cost</span></div>
 
 <h3 id="synergym-alicante">Synergym</h3>
 

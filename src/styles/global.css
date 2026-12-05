@@ -397,3 +397,4 @@ footer :focus-visible { outline-color: #fff; }
 .foto-ohne-vertrag-de { --foto: url(/img/foto/ohne-vertrag-de.webp); background-position: center 40%; }
 .fotobanner.smal.foto-ohne-vertrag-de { height: 420px; background-position: center bottom; }
 @media (max-width: 640px) { .fotobanner.smal.foto-ohne-vertrag-de { height: 215px; } }
+.foto-synergym { --foto: url(/img/foto/synergym.webp); --foto-pos: 62% 22%; background-position: 62% 30%; }

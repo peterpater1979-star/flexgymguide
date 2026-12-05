@@ -10,7 +10,7 @@ crumb: "Baja en Synergym"
 kicker: "Guía"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Gimnasio"></div>
+<div class="fotobanner smal foto-synergym" role="img" aria-label="Mujer entrenando en una máquina de extensión de piernas"><span class="fotocredit">Foto: Vika Glitter</span></div>
 
 En Synergym todas las cuotas son sin permanencia. Te das de baja en el área de socios, entre el día 1 y el 19 del mes, y la baja vale para el mes siguiente. La cuota se cobra automáticamente el día 1 de cada mes. ¿Solo quieres parar un tiempo? Entonces la excedencia suele salir mejor.
 

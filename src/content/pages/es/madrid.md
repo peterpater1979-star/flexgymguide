@@ -141,7 +141,7 @@ En Madrid, Anytime Fitness tiene seis clubes: Arganzuela, Bravo Murillo, Ciudad 
 
 <div id="synergym" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Gimnasio low cost</span></div>
+<div class="fotokop foto-synergym"><span>Gimnasio low cost</span></div>
 
 <h3 id="synergym-madrid">Synergym</h3>
 

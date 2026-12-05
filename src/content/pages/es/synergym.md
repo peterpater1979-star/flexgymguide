@@ -10,7 +10,7 @@ crumb: "Synergym"
 kicker: "Proveedor: gimnasio"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Gimnasio"></div>
+<div class="fotobanner smal foto-synergym" role="img" aria-label="Mujer entrenando en una máquina de extensión de piernas"><span class="fotocredit">Foto: Vika Glitter</span></div>
 
 Synergym es una cadena española de gimnasios low cost, con clubes en toda España: de Madrid y Barcelona a Valencia, Sevilla, Málaga, Bilbao, [Zaragoza](/es/zaragoza/), [Murcia](/es/murcia/) y muchas ciudades medianas. Todas las cuotas son sin permanencia. Eliges entre entrenar solo en tu club o en todos los clubes Synergym.
 

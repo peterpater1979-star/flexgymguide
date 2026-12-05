@@ -52,7 +52,7 @@ Urban Sports Club también está en Marbella. Es un pase deportivo con un precio
 
 <div id="synergym" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Gimnasio low cost</span></div>
+<div class="fotokop foto-synergym"><span>Gimnasio low cost</span></div>
 
 <h3 id="synergym-marbella">Synergym</h3>
 
