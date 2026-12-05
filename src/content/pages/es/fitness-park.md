@@ -25,6 +25,7 @@ Fitness Park es una cadena de gimnasios francesa con 170 clubes en España. En E
 | **Pago anual** | Classic 341 €, Ultimate 581 € al año |
 | **Matrícula** | 50 € sin permanencia, 30 € con permanencia o pago anual |
 | **Acceso** | Con código QR en la app de Fitness Park |
+| **Horario** | Según Fitness Park, de 6 h a 1 h los 365 días del año; cada club decide su horario |
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Más de 300 clubes en Francia |
 
 <p class="klein">Precios comprobados en diciembre de 2026 en <a href="https://espana-inscribete.fitnesspark.com/inscripcion/formulas/madrid-principe-pio">fitnesspark.com</a>: los mismos en Madrid Príncipe Pío, Barcelona Balmes, Valencia Ruzafa y Sevilla Villalobos. Cada club es un negocio independiente y puede cambiar sus precios: comprueba siempre el precio actual de tu club.</p>
@@ -114,6 +115,7 @@ Todos los clubes están en el [buscador de clubes de Fitness Park](https://lescl
 - **Pago anual**: no puedes darte de baja antes del final del año, salvo en caso de fuerza mayor. El contrato termina solo, sin renovación automática.
 - **Cómo**: por correo electrónico a la dirección de tu club.
 - **A saber**: las cuotas pagadas no se devuelven por periodos que no usas.
+- **¿Te apuntaste antes del 23 de febrero de 2026?** Las condiciones actuales solo valen para los contratos firmados desde esa fecha. Antes, con permanencia solo podías darte de baja por una mudanza a más de 30 km de un Fitness Park o por un problema de salud permanente, y a partir de 3 meses en el club. Mira lo que dice tu contrato.
 - **Desistimiento**: si te apuntas por internet, tienes 14 días para cambiar de opinión. Si ya has entrenado, pagas solo los días usados. Si te apuntas en el club, no hay desistimiento.
 
 <h3>Cómo darte de baja</h3>
