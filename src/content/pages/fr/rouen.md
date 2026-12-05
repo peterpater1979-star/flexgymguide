@@ -10,7 +10,7 @@ crumb: "Rouen"
 kicker: "Guide ville Rouen"
 ---
 
-À Rouen, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 2 chaînes de salles : Basic-Fit et Keepcool. Avec un pass, tu réserves des cours dans différents studios ; avec une salle, tu t’entraînes toujours au même endroit, avec ou sans engagement. Voici les prix et ce que tu trouves sur place.
+À Rouen, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 2 chaînes de salles : Basic-Fit et Keepcool. Dans Rouen même, les salles sont surtout dans le centre et sur la rive gauche, rue Saint-Sever ; Keepcool a aussi un club à Mont-Saint-Aignan, la commune du principal campus de l’université.
 
 <h2 id="en-bref">En bref</h2>
 
@@ -53,7 +53,7 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 ### Basic-Fit
 
-Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
+Salle à petit prix, certains clubs ouverts 24h/24. À Rouen : rue Saint-Sever, quai Gaston-Boulet et route de Darnétal. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
 
 <div class="knoppen">
 <a class="knop" href="/fr/basic-fit/">Voir Basic-Fit</a>
@@ -67,7 +67,7 @@ Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaine
 
 ### Keepcool
 
-Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
+Coachs et cours en petits groupes. À Rouen : Rouen Centre, et aussi à Mont-Saint-Aignan et Barentin. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Une séance d’essai gratuite par an</p>
@@ -137,23 +137,30 @@ Surtout dans le centre et aux Docks 76, avec par sport :
 <details open>
 <summary>Peut-on faire du sport sans engagement à Rouen ?</summary>
 
-Oui. ClassPass se résilie à tout moment, et Basic-Fit et Keepcool ont une formule sans engagement à Rouen, un peu plus chère que l’abonnement d’un an. Les prix et préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. Parmi les salles à Rouen, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Keepcool, 44,99 €. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 
 <details>
-<summary>Puis-je utiliser ClassPass en dehors de Rouen ?</summary>
+<summary>Je suis étudiant à Rouen : par où commencer ?</summary>
 
-Oui. Tes crédits marchent dans d’autres villes françaises et à l’étranger, partout où ClassPass est présent.
+Pense d’abord au sport universitaire : le SUAPS de l’Université de Rouen Normandie. L’inscription se fait en général en début d’année ou de semestre.
+
+</details>
+
+<details>
+<summary>Puis-je utiliser ClassPass ailleurs qu’à Rouen ?</summary>
+
+Oui. Avec les mêmes crédits, tu réserves aussi au Havre, Paris ou Lille, et dans les autres villes où ClassPass est présent, en France comme à l’étranger.
 
 </details>
 
 <details class="verder">
 <summary>À lire aussi</summary>
 
+- [Faire du sport au Havre](/fr/le-havre/)
 - [Faire du sport à Paris](/fr/paris/)
-- [Faire du sport à Lyon](/fr/lyon/)
-- [Faire du sport à Marseille](/fr/marseille/)
+- [Faire du sport à Lille](/fr/lille/)
 - [Tout sur ClassPass](/fr/classpass/)
 - [Tout sur Keepcool](/fr/keepcool/)
 - [Pass sport ou abonnement ?](/fr/pass-sport-ou-abonnement/)

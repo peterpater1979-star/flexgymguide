@@ -10,7 +10,7 @@ crumb: "Nîmes"
 kicker: "Guide ville Nîmes"
 ---
 
-À Nîmes, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 5 chaînes de salles : Basic-Fit, Keepcool, ON AIR, Neoness et Planète Fitness. Avec un pass, tu réserves des cours dans différents studios ; avec une salle, tu t’entraînes toujours au même endroit, avec ou sans engagement. Voici les prix et ce que tu trouves sur place.
+À Nîmes, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 5 chaînes de salles : Basic-Fit, Keepcool, ON AIR, Neoness et Planète Fitness. Les salles sont réparties entre le centre et les zones commerciales autour de la ville (route de Montpellier, avenue Kennedy, Caremeau), et Planète Fitness y a à lui seul quatre clubs.
 
 <h2 id="en-bref">En bref</h2>
 
@@ -53,7 +53,7 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 ### Basic-Fit
 
-Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
+Salle à petit prix, certains clubs ouverts 24h/24. À Nîmes : avenue de la Méditerranée, route de Montpellier et avenue Kennedy. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
 
 <div class="knoppen">
 <a class="knop" href="/fr/basic-fit/">Voir Basic-Fit</a>
@@ -67,7 +67,7 @@ Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaine
 
 ### Keepcool
 
-Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
+Coachs et cours en petits groupes. À Nîmes : Nîmes Centre, Nîmes Ouest et Mas Carbonnel. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Une séance d’essai gratuite par an</p>
@@ -182,25 +182,32 @@ Tu vas souvent à Montpellier ? Là-bas, tes crédits te donnent accès à beauc
 <details open>
 <summary>Peut-on faire du sport sans engagement à Nîmes ?</summary>
 
-Oui. ClassPass se résilie à tout moment, et Basic-Fit et Keepcool ont une formule sans engagement à Nîmes, un peu plus chère que l’abonnement d’un an. Les prix et préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. Parmi les salles à Nîmes, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; ON AIR, sans engagement annuel dès 31,96 € (plus 50 € de frais d’inscription) ; Keepcool, 44,99 € ; Neoness, Prime sans engagement dès 44,99 €. Planète Fitness coûte 7,50 € par semaine, avec ou sans engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 
 <details>
-<summary>Puis-je utiliser ClassPass en dehors de Nîmes ?</summary>
+<summary>Je suis étudiant à Nîmes : par où commencer ?</summary>
 
-Oui. Tes crédits marchent dans d’autres villes françaises et à l’étranger, partout où ClassPass est présent.
+Pense d’abord au sport universitaire : à l’IUT de Nîmes, il passe par le SUAPS de l’Université de Montpellier. L’inscription se fait en général en début d’année ou de semestre.
+
+</details>
+
+<details>
+<summary>Puis-je utiliser ClassPass ailleurs qu’à Nîmes ?</summary>
+
+Oui. Avec les mêmes crédits, tu réserves aussi à Montpellier ou Marseille, et dans les autres villes où ClassPass est présent, en France comme à l’étranger.
 
 </details>
 
 <details class="verder">
 <summary>À lire aussi</summary>
 
-- [Faire du sport à Paris](/fr/paris/)
-- [Faire du sport à Lyon](/fr/lyon/)
+- [Faire du sport à Montpellier](/fr/montpellier/)
 - [Faire du sport à Marseille](/fr/marseille/)
 - [Tout sur ClassPass](/fr/classpass/)
-- [Tout sur Keepcool](/fr/keepcool/)
+- [Tout sur ON AIR](/fr/on-air/)
+- [Tout sur Planète Fitness](/fr/planete-fitness/)
 - [Pass sport ou abonnement ?](/fr/pass-sport-ou-abonnement/)
 
 </details>

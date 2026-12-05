@@ -10,7 +10,7 @@ crumb: "Nantes"
 kicker: "Guide ville Nantes"
 ---
 
-À Nantes, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 7 chaînes de salles : Basic-Fit, Fitness Park, Keepcool, WellNess Sport Club, RITM, L’Orange bleue et ON AIR. Avec un pass, tu réserves des cours dans différents studios ; avec une salle, tu t’entraînes toujours au même endroit, avec ou sans engagement. Voici les prix et ce que tu trouves sur place.
+À Nantes, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 7 chaînes de salles : Basic-Fit, Fitness Park, Keepcool, WellNess Sport Club, RITM, L’Orange bleue et ON AIR. Keepcool a des clubs dans plusieurs quartiers (Hôtel-Dieu, Saint-Mihiel, Beaujoire, Pôle Sud, route de Vannes), et Basic-Fit est surtout autour de Feydeau et du passage Pommeraye.
 
 <h2 id="en-bref">En bref</h2>
 
@@ -53,7 +53,7 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 ### Basic-Fit
 
-Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
+Salle à petit prix, certains clubs ouverts 24h/24. À Nantes : notamment à Feydeau, passage Pommeraye et rue du Calvaire. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
 
 <div class="knoppen">
 <a class="knop" href="/fr/basic-fit/">Voir Basic-Fit</a>
@@ -67,7 +67,7 @@ Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaine
 
 ### Fitness Park
 
-Cours collectifs, ouvert 7j/7. Sans engagement dès 40 € toutes les 4 semaines, 10 € de moins avec engagement.
+Cours collectifs, ouvert 7j/7. À Nantes : Centre et Beaulieu, et aussi à Saint-Herblain. Sans engagement dès 40 € toutes les 4 semaines, 10 € de moins avec engagement.
 
 <div class="knoppen">
 <a class="knop" href="/fr/fitness-park/">Voir Fitness Park</a>
@@ -81,7 +81,7 @@ Cours collectifs, ouvert 7j/7. Sans engagement dès 40 € toutes les 4 semaines
 
 ### Keepcool
 
-Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
+Coachs et cours en petits groupes. À Nantes : notamment Hôtel-Dieu, Saint-Mihiel, Beaujoire, Jules-Verne et Pôle Sud. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Une séance d’essai gratuite par an</p>
@@ -222,27 +222,33 @@ Quelques studios par sport, entre autres :
 <details open>
 <summary>Peut-on faire du sport sans engagement à Nantes ?</summary>
 
-Oui. ClassPass se résilie à tout moment, et Basic-Fit, Fitness Park et Keepcool ont une formule sans engagement à Nantes, un peu plus chère que l’abonnement d’un an. Les prix et préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. Parmi les salles à Nantes, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Fitness Park, dès 40 € ; ON AIR, sans engagement annuel dès 31,96 € (plus 50 € de frais d’inscription) ; Keepcool, 44,99 €. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 
 <details>
-<summary>Puis-je utiliser ClassPass en dehors de Nantes ?</summary>
+<summary>Je suis étudiant à Nantes : par où commencer ?</summary>
 
-Oui. Tes crédits marchent dans d’autres villes françaises et à l’étranger, partout où ClassPass est présent.
+Le plus simple pour commencer, c’est souvent le sport à la fac : le SUAPS de Nantes Université. Regarde les créneaux dès la rentrée. Chez L’Orange bleue, les frais d’adhésion sont offerts aux étudiants. WellNess Sport Club demande une licence de 49 € aux étudiants au lieu de 149 €.
+
+</details>
+
+<details>
+<summary>Puis-je utiliser ClassPass ailleurs qu’à Nantes ?</summary>
+
+Oui. Avec les mêmes crédits, tu réserves aussi à La Rochelle, Le Mans ou Bordeaux, et dans les autres villes où ClassPass est présent, en France comme à l’étranger.
 
 </details>
 
 <details class="verder">
 <summary>À lire aussi</summary>
 
-- [Faire du sport à Lille](/fr/lille/)
-- [Faire du sport à Strasbourg](/fr/strasbourg/)
-- [Faire du sport à Montpellier](/fr/montpellier/)
+- [Faire du sport à La Rochelle](/fr/la-rochelle/)
+- [Faire du sport au Mans](/fr/le-mans/)
+- [Faire du sport à Bordeaux](/fr/bordeaux/)
 - [Tout sur ClassPass](/fr/classpass/)
-- [Tout sur Keepcool](/fr/keepcool/)
-- [Tout sur WellNess Sport Club](/fr/wellness-sport-club/)
-- [Tout sur RITM](/fr/ritm/)
 - [Tout sur Fitness Park](/fr/fitness-park/)
+- [Tout sur ON AIR](/fr/on-air/)
+- [Pass sport ou abonnement ?](/fr/pass-sport-ou-abonnement/)
 
 </details>

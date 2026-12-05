@@ -10,7 +10,7 @@ crumb: "Bayonne"
 kicker: "Guide ville Bayonne"
 ---
 
-À Bayonne, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 2 chaînes de salles : Basic-Fit et L’Orange bleue. Avec un pass, tu réserves des cours dans différents studios ; avec une salle, tu t’entraînes toujours au même endroit, avec ou sans engagement. Voici les prix et ce que tu trouves sur place.
+À Bayonne, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 2 chaînes de salles : Basic-Fit et L’Orange bleue. Bayonne a peu de salles de chaînes (deux Basic-Fit, une Orange bleue et une Vita Liberté) ; pour plus de choix, regarde aussi Anglet et Biarritz, à quelques minutes.
 
 À Bayonne même, ClassPass propose surtout du yoga chez AOC Yoga. L’essentiel de l’offre est à Biarritz, à dix minutes : yoga, hot yoga, Pilates, cardio-boxing et un club premium avec piscine. Avec un seul abonnement, tu profites de toute la côte basque.
 
@@ -55,7 +55,7 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 ### Basic-Fit
 
-Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
+Salle à petit prix, certains clubs ouverts 24h/24. À Bayonne : rue Arnaud-Détroyat et chemin de Trouillet. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
 
 <div class="knoppen">
 <a class="knop" href="/fr/basic-fit/">Voir Basic-Fit</a>
@@ -159,7 +159,14 @@ L’essai est réservé aux nouveaux membres. Tout le détail dans [Essayer Clas
 <details open>
 <summary>Peut-on faire du sport sans engagement à Bayonne ?</summary>
 
-Oui. ClassPass se résilie à tout moment, et Basic-Fit a une formule sans engagement à Bayonne, un peu plus chère que l’abonnement d’un an. Les prix et préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. Parmi les salles à Bayonne, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Vita Liberté, FREEDOM FULL à 46,75 €. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+
+</details>
+
+<details>
+<summary>Je suis étudiant à Bayonne : par où commencer ?</summary>
+
+Le plus simple pour commencer, c’est souvent le sport à la fac : l’Université de Pau et des Pays de l’Adour (UPPA) propose des activités sportives sur son campus de Bayonne. Regarde les créneaux dès la rentrée. Chez L’Orange bleue, les frais d’adhésion sont offerts aux étudiants.
 
 </details>
 
@@ -171,19 +178,20 @@ Oui. ClassPass se résilie à tout moment, et Basic-Fit a une formule sans engag
 </details>
 
 <details>
-<summary>Puis-je utiliser ClassPass en dehors de Bayonne ?</summary>
+<summary>Puis-je utiliser ClassPass ailleurs qu’à Bayonne ?</summary>
 
-Oui. Tes crédits marchent dans d’autres villes françaises et à l’étranger, partout où ClassPass est présent.
+Oui. Avec les mêmes crédits, tu réserves aussi à Bordeaux ou Toulouse, et dans les autres villes où ClassPass est présent, en France comme à l’étranger.
 
 </details>
 
 <details class="verder">
 <summary>À lire aussi</summary>
 
-- [Faire du sport à Paris](/fr/paris/)
-- [Faire du sport à Lyon](/fr/lyon/)
-- [Faire du sport à Marseille](/fr/marseille/)
+- [Faire du sport à Bordeaux](/fr/bordeaux/)
+- [Faire du sport à Toulouse](/fr/toulouse/)
 - [Tout sur ClassPass](/fr/classpass/)
+- [Tout sur L’Orange bleue](/fr/l-orange-bleue/)
+- [Tout sur Vita Liberté](/fr/vita-liberte/)
 - [Pass sport ou abonnement ?](/fr/pass-sport-ou-abonnement/)
 
 </details>
