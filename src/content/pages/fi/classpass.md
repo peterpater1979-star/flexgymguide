@@ -6,6 +6,7 @@ zoekwoorden: "class pass classpass hinta hinnat maksaa halpa jäsenyys kuukausim
 description: "Mikä ClassPass on, miten krediitit toimivat ja miten jäsenyyden voi irtisanoa? Kaikki treenipassista Suomessa."
 lang: fi
 land: fi
+noindex: true
 byline: "Päivitetty lokakuussa 2026"
 crumb: "ClassPass"
 kicker: "Treenipassi"

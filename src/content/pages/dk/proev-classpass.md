@@ -4,6 +4,7 @@ path: "/dk/proev-classpass/"
 description: "Hvad du får i ClassPass' prøveperiode, hvilke regler der gælder, hvad der sker, når den slutter, og hvordan du får mest ud af den."
 lang: da
 land: dk
+noindex: true
 byline: "Opdateret oktober 2026"
 crumb: "Prøv ClassPass"
 kicker: "Guide"

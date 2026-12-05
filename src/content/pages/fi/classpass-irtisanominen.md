@@ -5,6 +5,7 @@ path: "/fi/classpass-irtisanominen/"
 description: "Näin irtisanot ClassPassin sovelluksessa tai verkkosivuilla, milloin se kannattaa tehdä, voitko pitää taukoa ja mitä krediiteillesi tapahtuu."
 lang: fi
 land: fi
+noindex: true
 byline: "Päivitetty lokakuussa 2026"
 crumb: "ClassPassin irtisanominen"
 kicker: "Opas"

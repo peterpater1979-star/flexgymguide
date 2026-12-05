@@ -4,6 +4,7 @@ path: "/fi/"
 description: "Etkö halua sitoutua yhteen kuntosaliin? ClassPassilla käytät yhtä jäsenyyttä studioissa ja kuntosaleilla Helsingissä, Espoossa ja Turussa. Näin se toimii."
 lang: fi
 land: fi
+noindex: true
 byline: "Päivitetty marraskuussa 2026"
 crumb: "Suomi"
 kicker: "Maaopas Suomi"

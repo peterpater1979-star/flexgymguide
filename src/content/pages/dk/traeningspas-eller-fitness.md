@@ -5,6 +5,7 @@ path: "/dk/traeningspas-eller-fitness/"
 description: "Et træningspas som ClassPass eller et medlemskab i en fitnesskæde? Sådan fungerer de, hvem de passer til, og tre spørgsmål der hjælper dig med at vælge."
 lang: da
 land: dk
+noindex: true
 byline: "Opdateret oktober 2026"
 crumb: "Træningspas eller fitness?"
 kicker: "Guide"

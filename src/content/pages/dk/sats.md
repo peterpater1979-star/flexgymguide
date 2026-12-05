@@ -4,6 +4,7 @@ path: "/dk/sats/"
 description: "Alt om SATS i Danmark: fitnesscentre med træningssal og holdtræning, hvad du skal tjekke, før du melder dig ind, og hvor du finder SATS."
 lang: da
 land: dk
+noindex: true
 byline: "Opdateret oktober 2026"
 crumb: "SATS"
 kicker: "Fitnesskæde"

@@ -4,6 +4,7 @@ path: "/fi/classpass-kokeilujakso/"
 description: "Mitä saat ClassPassin kokeilujaksolla, mitkä säännöt ovat voimassa, mitä tapahtuu sen päättyessä ja miten saat siitä eniten irti."
 lang: fi
 land: fi
+noindex: true
 byline: "Päivitetty lokakuussa 2026"
 crumb: "ClassPassin kokeilujakso"
 kicker: "Opas"

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Tijdelijk (dec 2026): pagina's die op noindex staan of met 301 zijn samengevoegd, zodat Google ze sneller opnieuw crawlt. Na ~4 weken verwijderen. -->
+<!-- Tijdelijk (dec 2026): pagina's die op noindex (incl. DK/SE/NO/FI) staan of met 301 zijn samengevoegd, zodat Google ze sneller opnieuw crawlt. Na ~4 weken verwijderen. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://flexgymguide.com/at/clever-fit-kuendigen/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://flexgymguide.com/at/john-reed-kuendigen/</loc><lastmod>2026-12-04</lastmod></url>
@@ -118,4 +118,53 @@
   <url><loc>https://flexgymguide.com/uk/gyms-without-contract-birmingham/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://flexgymguide.com/uk/gyms-without-contract-glasgow/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://flexgymguide.com/uk/gyms-without-contract-leeds/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/aarhus/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/classpass-credits/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/classpass-paa-rejse/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/classpass/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/koebenhavn/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/mad-og-drikke-omkring-traening/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/opsig-classpass/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/proev-classpass/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/puregym/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/sats/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/traening-som-studerende/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/dk/traeningspas-eller-fitness/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/fi/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/fi/classpass-irtisanominen/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/fi/classpass-kokeilujakso/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/fi/classpass-krediitit/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/fi/classpass-matkoilla/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/fi/classpass/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/fi/elixia/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/fi/helsinki/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/fi/opiskelijaliikunta/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/fi/treenipassi-vai-salijasenyys/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/fi/turku/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/no/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/no/classpass-kreditter/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/no/classpass-pa-reise/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/no/classpass/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/no/evo/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/no/oslo/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/no/prov-classpass/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/no/sats/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/no/si-opp-classpass/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/no/trening-som-student/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/no/treningspass-eller-treningssenter/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/classpass-krediter/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/classpass-pa-resa/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/classpass/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/goteborg/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/malmo/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/mat-och-dryck-kring-traning/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/nordic-wellness/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/prova-classpass/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/saga-upp-classpass/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/sats/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/stockholm/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/traning-som-student/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://flexgymguide.com/se/traningspass-eller-gym/</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>

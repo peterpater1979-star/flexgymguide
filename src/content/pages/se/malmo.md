@@ -5,6 +5,7 @@ path: "/se/malmo/"
 description: "Vill du inte vara bunden till ett enda gym? I Malmö använder du ett träningspass hos studior i hela staden, eller väljer ett gym."
 lang: sv
 land: se
+noindex: true
 byline: "Uppdaterad november 2026"
 crumb: "Malmö"
 kicker: "Stadsguide Malmö"

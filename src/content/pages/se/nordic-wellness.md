@@ -4,6 +4,7 @@ path: "/se/nordic-wellness/"
 description: "Allt om Nordic Wellness: över 400 klubbar i Sverige, gym och gruppträning, och vad ett medlemskap kostar."
 lang: sv
 land: se
+noindex: true
 byline: "Uppdaterad november 2026"
 crumb: "Nordic Wellness"
 kicker: "Gymkedja"

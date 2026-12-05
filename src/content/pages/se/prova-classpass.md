@@ -4,6 +4,7 @@ path: "/se/prova-classpass/"
 description: "Vad du får under ClassPass provperiod, vilka regler som gäller, vad som händer när den tar slut och hur du får ut mest av den."
 lang: sv
 land: se
+noindex: true
 byline: "Uppdaterad oktober 2026"
 crumb: "Prova ClassPass"
 kicker: "Guide"
