@@ -98,7 +98,7 @@ Comme chaque salle a son gérant, profite de ta séance d’essai gratuite pour 
 | --- | --- |
 | **Horaires avec coach, surtout le week-end** | Certaines salles ont peu d’heures avec personnel le samedi et le dimanche |
 | **Libre accès** | Option payante, avec une charte à signer : demande ce qui est autorisé sans coach (par exemple les poids libres) et s’il faut réserver un créneau à l’avance, comme dans certaines salles |
-| **Infos de la salle** | Demande comment la salle prévient ses membres d’un changement d’horaires ou de règles : par e-mail, dans l’app ou seulement sur ses réseaux sociaux |
+| **Infos de la salle** | Selon les CGV, un changement du contrat arrive par e-mail (tu as 30 jours pour refuser), mais les horaires et les ouvertures exceptionnelles sont seulement affichés dans la salle. Demande si ta salle prévient aussi par e-mail, dans l’app ou sur ses réseaux sociaux |
 | **Haltères et racks** | Le matériel de musculation varie beaucoup : regarde le poids maximum des haltères et le nombre de racks |
 | **Planning des cours** | Si tu choisis L’Orange bleue pour les cours, vérifie qu’il y en a aux heures où tu es libre |
 | **Climatisation et aération** | Pas présente partout, ça compte en été |
