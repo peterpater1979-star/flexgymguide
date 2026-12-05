@@ -99,7 +99,7 @@ Coachs et cours en petits groupes. À Rouen : Rouen Centre, et aussi à Mont-Sai
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-gymketen"><span>Studio boutique</span></div>
+<div class="fotokop foto-lab-rouen"><span>Studio boutique</span></div>
 
 ### Lab.Rouen
 
