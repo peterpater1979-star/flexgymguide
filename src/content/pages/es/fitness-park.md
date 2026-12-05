@@ -10,7 +10,7 @@ crumb: "Fitness Park"
 kicker: "Proveedor: gimnasio"
 ---
 
-<div class="fotobanner smal foto-fitness-park" role="img" aria-label="Gimnasio"></div>
+<div class="fotobanner smal foto-fitness-park" role="img" aria-label="Gimnasio"><span class="fotocredit">Foto: Scott Webb</span></div>
 
 Fitness Park es una cadena de gimnasios francesa con 170 clubes en España. En España la gestiona UPGYMS IBERIA, con sede en Barcelona, y muchos clubes son franquicias. Eliges entre dos cuotas, Classic y Ultimate, y tres formas de pago: sin permanencia, con permanencia o pago anual. Con tu cuota entras en todos los clubes de España y Francia.
 
