@@ -18,7 +18,7 @@ Pas envie de t'engager un an dans une seule salle ? À Paris, tu peux aussi t'en
 
 | | Résiliation | Prix | Idéal pour |
 | --- | --- | --- | --- |
-| **ClassPass** | À tout moment, sans préavis | Abonnement standard 75 € par mois (47 crédits) ; plus petits dans l'appli | Varier les cours et les salles dans tout Paris |
+| **ClassPass** | À tout moment, sans préavis | Abonnement standard 75 € par mois (47 crédits) ; dès 19 € par mois (11 crédits) | Varier les cours et les salles dans tout Paris |
 | **Urban Sports Club** | Abonnement mensuel : préavis de 3 jours | Essential 35 €, Classic 75 €, Premium 115 €, Max 165 € par mois | Un prix fixe par mois, avec des check-ins dans des salles et studios partenaires |
 | **WellNess Sport Club** | Sans engagement ; la date de fin dépend des conditions générales | Liberté 79 €, Express 69 € par mois, plus licence et dépôt de garantie de 2 mois | Une salle tout inclus avec cours, cours aquatiques et espace bien-être
 | **RITM Liberté** | Préavis d'un mois | 29,99 € par semaine, plus 90 € de frais d'inscription ; pass jour 30 €, pass mois 179 € | Une salle avec cours dans 6 clubs, ou un pass sans abonnement
@@ -28,7 +28,7 @@ Pas envie de t'engager un an dans une seule salle ? À Paris, tu peux aussi t'en
 | **Basic-Fit Flex** | Préavis de 4 semaines, sans durée minimale | À partir de 34,98 € toutes les 4 semaines, plus 19,99 € de frais d'inscription | S'entraîner souvent pour pas cher, souvent 24h/24 |
 | **Cours à l'unité ou carte** | Pas besoin | Selon le studio | Un cours de temps en temps dans ton studio préféré |
 
-<p class="klein">Salles (WellNess Sport Club, RITM, ON AIR, Club Maillot / Grenelle, Liberty Gym) : prix des clubs parisiens vérifiés en décembre 2026. Basic-Fit : prix nationaux en France (décembre 2026). ClassPass : lieu Paris (octobre 2026). Urban Sports Club : abonnement mensuel à Paris (novembre 2026). Vérifie toujours le prix actuel auprès du prestataire.</p>
+<p class="klein">Salles (WellNess Sport Club, RITM, ON AIR, Club Maillot / Grenelle, Liberty Gym) : prix des clubs parisiens vérifiés en décembre 2026. Basic-Fit : prix nationaux en France (décembre 2026). ClassPass : lieu Paris (décembre 2026). Urban Sports Club : abonnement mensuel à Paris (novembre 2026). Vérifie toujours le prix actuel auprès du prestataire.</p>
 
 <h2 id="cout-annuel">Ce que tu paies vraiment sur un an</h2>
 
@@ -65,7 +65,7 @@ Mais l'intérêt du sans engagement, c'est justement de **ne pas payer un an** s
 
 Avec ClassPass, tu reçois chaque mois des crédits pour des cours et des séances en salle dans des studios partout à Paris. Tu n'es engagé à rien : tu résilies quand tu veux et tu continues jusqu'à la fin de ton mois.
 
-- **Abonnement à Paris :** l'abonnement standard, c'est 47 crédits pour 75 € par mois. Il existe des abonnements plus petits et plus grands dans l'appli. Voir [Les crédits ClassPass expliqués](/fr/credits-classpass/).
+- **Abonnement à Paris :** l'abonnement standard, c'est 47 crédits pour 75 € par mois. Les autres formules vont de 11 crédits pour 19 € à 140 crédits pour 199 € par mois (décembre 2026). Voir [Les crédits ClassPass expliqués](/fr/credits-classpass/).
 - **Essayer d'abord :** 14 jours gratuits avec 10 séances. Lis [Essayer ClassPass gratuitement](/fr/essai-classpass/).
 - **Pause :** quand tu résilies, ClassPass propose souvent une pause gratuite. Lis [Résilier ou mettre en pause ClassPass](/fr/resilier-classpass/).
 - **Tu voyages beaucoup ?** Ton abonnement marche aussi dans d'autres villes. Lis [ClassPass en voyage](/fr/classpass-en-voyage/).
