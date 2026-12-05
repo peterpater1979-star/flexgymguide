@@ -159,7 +159,7 @@ L’essai est réservé aux nouveaux membres. Tout le détail dans [Essayer Clas
 <details open>
 <summary>Peut-on faire du sport sans engagement à Bayonne ?</summary>
 
-Oui. ClassPass se résilie à tout moment. À Bayonne, ces salles ont une formule sans engagement, avec des prix toutes les 4 semaines : Basic-Fit avec sa formule Flex ; Vita Liberté avec FREEDOM FULL à 46,75 €. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. À Bayonne, ces salles ont une formule sans engagement : Basic-Fit avec sa formule Flex et Vita Liberté avec FREEDOM FULL. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 

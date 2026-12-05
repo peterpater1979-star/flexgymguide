@@ -314,7 +314,7 @@ En Île-de-France, ClassPass est aussi présent plus loin, par exemple à [Cergy
 <details open>
 <summary>Peut-on faire du sport sans engagement à Paris ?</summary>
 
-Oui. ClassPass se résilie à tout moment. À Paris, ces salles ont une formule sans engagement, avec des prix toutes les 4 semaines : Basic-Fit avec sa formule Flex ; Fitness Park dès 40 € ; ON AIR dès 31,96 €, plus 50 € de frais d’inscription ; Keepcool à 44,99 € ; Neoness avec Prime dès 44,99 € ; L’Appart Fitness à 49,96 € ; Magic Form avec Magic One à 40 €. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement à Paris](/fr/salle-de-sport-sans-engagement-paris/).
+Oui. ClassPass se résilie à tout moment. À Paris, ces salles ont une formule sans engagement : Basic-Fit avec sa formule Flex, Fitness Park, ON AIR, Keepcool, Neoness avec Prime, L’Appart Fitness et Magic Form avec Magic One. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement à Paris](/fr/salle-de-sport-sans-engagement-paris/).
 
 </details>
 

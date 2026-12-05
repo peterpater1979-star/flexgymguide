@@ -223,7 +223,7 @@ Quelques studios par sport, entre autres :
 <details open>
 <summary>Peut-on faire du sport sans engagement à Bordeaux ?</summary>
 
-Oui. ClassPass se résilie à tout moment. À Bordeaux, ces salles ont une formule sans engagement, avec des prix toutes les 4 semaines : Basic-Fit avec sa formule Flex ; Fitness Park dès 40 € ; ON AIR dès 31,96 €, plus 50 € de frais d’inscription ; Keepcool à 44,99 € ; L’Appart Fitness à 49,96 € ; Magic Form avec Magic One à 40 €. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. À Bordeaux, ces salles ont une formule sans engagement : Basic-Fit avec sa formule Flex, Fitness Park, ON AIR, Keepcool, L’Appart Fitness et Magic Form avec Magic One. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 

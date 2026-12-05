@@ -180,7 +180,7 @@ Quelques studios par sport, entre autres :
 <details open>
 <summary>Peut-on faire du sport sans engagement à Toulouse ?</summary>
 
-Oui. ClassPass se résilie à tout moment. À Toulouse, ces salles ont une formule sans engagement, avec des prix toutes les 4 semaines : Basic-Fit avec sa formule Flex ; Fitness Park dès 40 € ; ON AIR dès 31,96 €, plus 50 € de frais d’inscription ; Keepcool à 44,99 €. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement à Toulouse](/fr/salle-de-sport-sans-engagement-toulouse/).
+Oui. ClassPass se résilie à tout moment. À Toulouse, ces salles ont une formule sans engagement : Basic-Fit avec sa formule Flex, Fitness Park, ON AIR et Keepcool. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement à Toulouse](/fr/salle-de-sport-sans-engagement-toulouse/).
 
 </details>
 

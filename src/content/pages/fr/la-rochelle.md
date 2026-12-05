@@ -130,7 +130,7 @@ L’essai est réservé aux nouveaux membres. Tout le détail dans [Essayer Clas
 <details open>
 <summary>Peut-on faire du sport sans engagement à La Rochelle ?</summary>
 
-Oui. ClassPass se résilie à tout moment. À La Rochelle, cette salle a une formule sans engagement : Keepcool à 44,99 €. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. À La Rochelle, cette salle a une formule sans engagement : Keepcool. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 
