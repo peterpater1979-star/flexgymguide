@@ -81,7 +81,7 @@ Coachs et cours en petits groupes. Au Havre : un club avenue René-Coty. Dès 29
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-gymketen"><span>Salle avec cours</span></div>
+<div class="fotokop foto-accrosport"><span>Salle avec cours</span></div>
 
 ### Accrosport
 

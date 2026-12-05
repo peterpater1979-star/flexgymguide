@@ -95,7 +95,7 @@ Coachs et cours en petits groupes. À Strasbourg : Les Halles, Cathédrale et Ho
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-gymketen"><span>Salle avec cours</span></div>
+<div class="fotokop foto-accrosport"><span>Salle avec cours</span></div>
 
 ### Accrosport
 
