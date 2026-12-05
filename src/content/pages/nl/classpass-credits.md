@@ -5,7 +5,7 @@ path: "/nl/classpass-credits/"
 description: "Waarom de ene les meer credits kost dan de andere, wat er met ongebruikte credits gebeurt en zeven tips om meer lessen uit je ClassPass-abonnement te halen."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "ClassPass-credits"
 kicker: "Gids"
 ---
@@ -46,7 +46,7 @@ Ongebruikte credits gaan mee naar de volgende maand, tot het aantal credits van 
 
 <h2 id="abonnementen">De abonnementen in Nederland</h2>
 
-Dit zijn de maandabonnementen in Amsterdam in oktober 2026. In andere steden kan het anders zijn: in Utrecht begint het standaardabonnement bijvoorbeeld bij 40 credits voor € 59. Hoe groter het abonnement, hoe minder je per credit betaalt.
+Dit zijn de maandabonnementen in Amsterdam in december 2026. In andere steden kan het anders zijn: in Utrecht begon het standaardabonnement in oktober 2026 bijvoorbeeld bij 40 credits voor € 59. Hoe groter het abonnement, hoe minder je per credit betaalt.
 
 | Credits p/m | Prijs p/m | Per credit |
 | --- | --- | --- |
@@ -57,7 +57,19 @@ Dit zijn de maandabonnementen in Amsterdam in oktober 2026. In andere steden kan
 | 80 | € 115 | € 1,44 |
 | 140 | € 199 | € 1,42 |
 
-<p class="klein">Bron: <a href="https://classpass.nl/plans">classpass.nl/plans</a>, locatie Amsterdam (oktober 2026). Prijzen kunnen per stad en per moment verschillen; je ziet je eigen prijs op die pagina of in de app.</p>
+<p class="klein">Bron: <a href="https://classpass.nl/plans">classpass.nl/plans</a>, locatie Amsterdam (december 2026). Prijzen kunnen per stad en per moment verschillen; je ziet je eigen prijs op die pagina of in de app.</p>
+
+### Hoeveel lessen krijg je?
+
+Een rekenvoorbeeld met het standaardabonnement in Amsterdam (47 credits, € 69):
+
+| Als een les kost… | Lessen per maand | Prijs per les |
+| --- | --- | --- |
+| **4 credits** | 11 | ongeveer € 5,90 |
+| **6 credits** | 7 | ongeveer € 8,80 |
+| **8 credits** | 5 | ongeveer € 11,70 |
+
+<p class="klein">Rekenvoorbeeld FlexGymGuide. Hoeveel credits een les echt kost, zie je in de app voordat je boekt.</p>
 
 <h2 id="prijs">Waarom de ene les meer kost dan de andere</h2>
 
