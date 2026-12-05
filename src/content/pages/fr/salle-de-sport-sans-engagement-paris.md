@@ -28,7 +28,7 @@ Pas envie de t'engager un an dans une seule salle ? À Paris, tu peux aussi t'en
 | **Basic-Fit Flex** | Préavis de 4 semaines, sans durée minimale | À partir de 34,98 € toutes les 4 semaines, plus 19,99 € de frais d'inscription | S'entraîner souvent pour pas cher, souvent 24h/24 |
 | **Cours à l'unité ou carte** | Pas besoin | Selon le studio | Un cours de temps en temps dans ton studio préféré |
 
-<p class="klein">Prix d'octobre 2026. ClassPass : lieu Paris. Urban Sports Club : abonnement mensuel à Paris (novembre 2026). WellNess Sport Club et RITM : clubs parisiens (novembre 2026). Basic-Fit : prix nationaux en France. Vérifie toujours le prix actuel auprès du prestataire.</p>
+<p class="klein">Salles (WellNess Sport Club, RITM, ON AIR, Club Maillot / Grenelle, Liberty Gym) : prix des clubs parisiens vérifiés en décembre 2026. Basic-Fit : prix nationaux en France (décembre 2026). ClassPass : lieu Paris (octobre 2026). Urban Sports Club : abonnement mensuel à Paris (novembre 2026). Vérifie toujours le prix actuel auprès du prestataire.</p>
 
 <h2 id="cout-annuel">Ce que tu paies vraiment sur un an</h2>
 
@@ -46,7 +46,7 @@ Les prix affichés ne se comparent pas directement : certains sont par mois, d'a
 | **WellNess Sport Club** Liberté | 1 097 € | 12 × 79 € + 149 € de licence, plus un dépôt de garantie |
 | **RITM** Liberté | 1 649 € | 52 × 29,99 € + 90 € |
 
-<p class="klein">Calcul FlexGymGuide avec les prix d'octobre et novembre 2026 cités sur cette page. Le dépôt de garantie de WellNess n'est pas compté, il est rendu à la fin.</p>
+<p class="klein">Calcul FlexGymGuide avec les prix cités sur cette page (octobre à décembre 2026). Le dépôt de garantie de WellNess n'est pas compté, il est rendu à la fin.</p>
 
 Mais l'intérêt du sans engagement, c'est justement de **ne pas payer un an** si tu arrêtes, si tu déménages ou si tu pars en stage. Sur 3 mois, les frais d'inscription pèsent beaucoup plus lourd : chez WellNess, la licence de 149 € revient alors à presque 50 € par mois en plus.
 
@@ -90,7 +90,7 @@ C’est un pass sport avec un prix fixe par mois. Tu fais des check-ins dans des
 
 À Paris, WellNess Sport Club a deux clubs, à Porte Maillot (17e) et à République (11e). Toutes les formules sont sans engagement et comprennent la salle, les cours collectifs, les cours aquatiques et l'espace bien-être avec sauna et hammam.
 
-- **Formules à Paris :** Liberté 79 € par mois, Express 69 € par mois (pas du lundi au jeudi de 11h45 à 13h30 et de 16h45 à 19h30), novembre 2026.
+- **Formules à Paris :** Liberté 79 € par mois, Express 69 € par mois (pas du lundi au jeudi de 11h45 à 13h30 et de 16h45 à 19h30), décembre 2026.
 - **En plus :** une licence (149 €) et un dépôt de garantie de 2 mois.
 - **Étudiants de moins de 26 ans :** 69 € par mois, licence à 49 €.
 - **Résilier :** à l'accueil du club ou par lettre recommandée avec accusé de réception.
@@ -119,7 +119,7 @@ Club Maillot (17e, près de la porte Maillot) et Club Grenelle (15e) sont deux c
 - **Sans abonnement :** pass 30 jours 158 €, accès à la journée 30 €.
 - **Avec ClassPass :** Club Maillot est aussi sur ClassPass, voir [ClassPass à Paris](/fr/classpass-paris/).
 
-<p class="klein">Source : clubgrenelle.com (novembre 2026). Vérifie toujours les prix actuels avec le club.</p>
+<p class="klein">Source : clubgrenelle.com (décembre 2026). Vérifie toujours les prix actuels avec le club.</p>
 
 <h2 id="liberty-gym">Liberty Gym : pas cher, dans le 20e</h2>
 
@@ -129,7 +129,7 @@ Liberty Gym a une salle dans le 20e, ouverte 7j/7 de 6h à 23h, avec musculation
 - **Famille et étudiants :** 19,95 € par personne, mais avec engagement d'un an.
 - **Résilier :** préavis de 8 semaines, par lettre recommandée avec accusé de réception. Lis [Résilier Liberty Gym](/fr/resilier-liberty-gym/).
 
-<p class="klein">Source : libertygym.fr (novembre 2026). Vérifie toujours les prix actuels avec le club.</p>
+<p class="klein">Source : libertygym.fr (décembre 2026). Vérifie toujours les prix actuels avec le club.</p>
 
 <h2 id="basic-fit">Basic-Fit Flex : sans durée minimale</h2>
 
@@ -138,14 +138,14 @@ Basic-Fit est une chaîne de salles à petit prix, avec plus de 300 clubs ouvert
 | | Avec engagement d'un an | Flex | Ce que tu as |
 | --- | --- | --- | --- |
 | Comfort | 24,99 € | 34,98 € | Tous les clubs en France |
-| Premium | 29,99 € | 39,98 € | Tous les clubs de 6 pays, un invité par semaine, fauteuils massants |
-| Ultimate | 34,99 € | 44,98 € | Tous les clubs de 6 pays, invités illimités, Yanga Sports Water, gel inclus |
+| Premium | 29,99 € | 39,98 € | Tous les clubs Basic-Fit en Europe, un invité par semaine, fauteuils massants |
+| Ultimate | 34,99 € | 44,98 € | Tous les clubs Basic-Fit en Europe, invités illimités, Yanga Sports Water, gel inclus |
 
-Prix toutes les 4 semaines. Avec Flex, tu paies 19,99 € de frais d'inscription pour toutes les formules. Les cours collectifs sont inclus dans les clubs qui en proposent.
+Prix toutes les 4 semaines. Avec Flex, tu paies 19,99 € de frais d'inscription pour toutes les formules. Les cours collectifs sont inclus dans les clubs qui en proposent. Tu veux juste tester un club ? Le pass journée coûte 11,99 €.
 
 **Mettre en pause ?** Avec l'option gel (2,99 € toutes les 4 semaines, à ajouter à l'inscription, incluse dans Ultimate), tu peux geler ton abonnement deux fois par an, 4 semaines maximum à chaque fois. Pendant le gel, tu ne paies pas l'abonnement.
 
-<p class="klein">Source : basic-fit.com/fr-fr/prix et la FAQ de Basic-Fit (octobre 2026). Vérifie toujours le prix actuel auprès de Basic-Fit. Résilier : voir <a href="/fr/resilier-basic-fit/">Résilier Basic-Fit</a>.</p>
+<p class="klein">Source : basic-fit.com/fr-fr/prix et la FAQ de Basic-Fit (décembre 2026). Vérifie toujours le prix actuel auprès de Basic-Fit. Résilier : voir <a href="/fr/resilier-basic-fit/">Résilier Basic-Fit</a>.</p>
 
 <h2 id="unite">Cours à l'unité et cartes</h2>
 
