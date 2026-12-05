@@ -151,7 +151,7 @@ Quelques studios par sport, entre autres :
 <details open>
 <summary>Peut-on faire du sport sans engagement à Lille ?</summary>
 
-Oui. ClassPass se résilie à tout moment. Parmi les salles à Lille, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Fitness Park, dès 40 € ; Keepcool, 44,99 €. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. À Lille, ces salles ont une formule sans engagement, avec des prix toutes les 4 semaines : Basic-Fit avec sa formule Flex ; Fitness Park dès 40 € ; Keepcool à 44,99 €. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 

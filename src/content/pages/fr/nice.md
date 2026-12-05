@@ -212,7 +212,7 @@ Quelques studios par sport, entre autres :
 <details open>
 <summary>Peut-on faire du sport sans engagement à Nice ?</summary>
 
-Oui. ClassPass se résilie à tout moment. Parmi les salles à Nice, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Fitness Park, dès 40 € ; ON AIR, sans engagement annuel dès 31,96 € (plus 50 € de frais d’inscription) ; Keepcool, 44,99 € ; Vita Liberté, FREEDOM FULL à 46,75 € ; L’Appart Fitness, 49,96 €. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. À Nice, ces salles ont une formule sans engagement, avec des prix toutes les 4 semaines : Basic-Fit avec sa formule Flex ; Fitness Park dès 40 € ; ON AIR dès 31,96 €, plus 50 € de frais d’inscription ; Keepcool à 44,99 € ; Vita Liberté avec FREEDOM FULL à 46,75 € ; L’Appart Fitness à 49,96 €. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 

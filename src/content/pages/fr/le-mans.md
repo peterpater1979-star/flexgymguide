@@ -213,7 +213,7 @@ Au Mans, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu 
 <details open>
 <summary>Peut-on faire du sport sans engagement au Mans ?</summary>
 
-Oui. ClassPass se résilie à tout moment. Parmi les salles au Mans, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Fitness Park, dès 40 € ; ON AIR, sans engagement annuel dès 31,96 € (plus 50 € de frais d’inscription) ; Keepcool, 44,99 € ; Wefit.club, dès 45 €. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. Au Mans, ces salles ont une formule sans engagement, avec des prix toutes les 4 semaines : Basic-Fit avec sa formule Flex ; Fitness Park dès 40 € ; ON AIR dès 31,96 €, plus 50 € de frais d’inscription ; Keepcool à 44,99 € ; Wefit.club dès 45 €. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 

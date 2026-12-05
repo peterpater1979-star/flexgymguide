@@ -199,7 +199,7 @@ Une petite offre, surtout du Pilates Reformer et des salles de sport :
 <details open>
 <summary>Peut-on faire du sport sans engagement à Saint-Étienne ?</summary>
 
-Oui. ClassPass se résilie à tout moment. Parmi les salles à Saint-Étienne, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Fitness Park, dès 40 € ; Keepcool, 44,99 € ; L’Appart Fitness, 49,96 €. Planète Fitness coûte 7,50 € par semaine, avec ou sans engagement. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. À Saint-Étienne, ces salles ont une formule sans engagement, avec des prix toutes les 4 semaines : Basic-Fit avec sa formule Flex ; Fitness Park dès 40 € ; Keepcool à 44,99 € ; L’Appart Fitness à 49,96 €. Planète Fitness coûte 7,50 € par semaine, avec ou sans engagement. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 
