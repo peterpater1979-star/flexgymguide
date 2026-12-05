@@ -85,7 +85,7 @@ Coachs et cours en petits groupes. À Rouen : Rouen Centre, et aussi à Mont-Sai
 
 ### L’Arène
 
-Chaîne locale de 4 grandes salles : dans le centre, rue du Pré-de-la-Bataille près de la Préfecture, et à Petit-Quevilly, Mont-Saint-Aignan et Saint-Étienne-du-Rouvray. Cardio, musculation, cours Les Mills et espace réservé aux femmes. Paiement chaque mois, pas toutes les 4 semaines : Gym Free sans engagement [PRIJS] par mois, Gym+ [PRIJS] par mois avec engagement de 12 mois, plus [PRIJS] de frais d’inscription.
+Chaîne locale de 4 grandes salles : dans le centre, rue du Pré-de-la-Bataille près de la Préfecture, et à Petit-Quevilly, Mont-Saint-Aignan et Saint-Étienne-du-Rouvray. Cardio, musculation, cours Les Mills et espace réservé aux femmes. Prix milieu de gamme, avec ou sans engagement, payés chaque mois et pas toutes les 4 semaines. Les tarifs à jour sont sur le site de L’Arène.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.larene.fit/les-clubs/">Voir le site de L’Arène</a>
@@ -151,7 +151,7 @@ Surtout dans le centre et aux Docks 76, avec par sport :
 <details open>
 <summary>Peut-on faire du sport sans engagement à Rouen ?</summary>
 
-Oui. ClassPass se résilie à tout moment. Parmi les salles à Rouen, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Keepcool, 44,99 € ; L’Arène, Gym Free à [PRIJS] par mois. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. Parmi les salles à Rouen, ces formules sont sans engagement (prix toutes les 4 semaines) : Basic-Fit avec sa formule Flex ; Keepcool, 44,99 €. L’Arène a aussi une formule sans engagement (prix milieu de gamme, voir le site). Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 
