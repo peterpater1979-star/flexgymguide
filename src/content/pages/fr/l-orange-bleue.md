@@ -12,7 +12,7 @@ kicker: "Fournisseur : salle de sport"
 
 <div class="fotobanner smal foto-l-orange-bleue" role="img" aria-label="Salle de sport"></div>
 
-L’Orange bleue est née à Rennes en 1996. Depuis 2006, la marque se développe en franchise : chaque salle est gérée par un gérant indépendant, avec les mêmes formules et le même règlement. Selon L’Orange bleue, il y a aujourd’hui près de 400 salles en France et en Espagne. On les trouve surtout dans les villes moyennes et en périphérie des grandes villes. Le point fort : un coach diplômé d’État est dans la salle pendant les horaires d’encadrement, et les cours collectifs sont illimités. Le point faible : les formules affichées t’engagent pour un ou deux ans.
+L’Orange bleue est née à Rennes en 1996. Depuis 2006, la marque se développe en licence de marque : chaque salle est gérée par un gérant indépendant, avec les mêmes formules et le même règlement, mais avec ses propres horaires, son matériel et son équipe. D’une salle à l’autre, l’expérience peut donc beaucoup changer. Selon L’Orange bleue, il y a aujourd’hui près de 400 salles en France et en Espagne. On les trouve surtout dans les villes moyennes et en périphérie des grandes villes. Le point fort : un coach diplômé d’État est dans la salle pendant les horaires d’encadrement, et les cours collectifs sont illimités. Le point faible : les formules affichées t’engagent pour un ou deux ans.
 
 <h2 id="resume">En bref</h2>
 
@@ -28,7 +28,7 @@ L’Orange bleue est née à Rennes en 1996. Depuis 2006, la marque se développ
 | **Horaires** | Coach et cours en journée ; libre accès en option de 6h à 23h, 7j/7 |
 | **Plusieurs salles** | <span class="ja" aria-hidden="true">✓</span> Accès au réseau pendant les horaires avec coach |
 
-<p class="klein">Sources : <a href="https://www.lorangebleue.fr/offre/">offre</a>, <a href="https://www.lorangebleue.fr/a-propos/cgv/">CGV</a> (version du 22 juillet 2026) et <a href="https://www.lorangebleue.fr/a-propos/faq/">FAQ</a> de lorangebleue.fr, vérifiées en décembre 2026. Les salles sont gérées par des franchisés : le prix peut varier selon la salle. Vérifie toujours les prix actuels avec ta salle.</p>
+<p class="klein">Sources : <a href="https://www.lorangebleue.fr/offre/">offre</a>, <a href="https://www.lorangebleue.fr/a-propos/cgv/">CGV</a> (version du 22 juillet 2026) et <a href="https://www.lorangebleue.fr/a-propos/faq/">FAQ</a> de lorangebleue.fr, vérifiées en décembre 2026. Chaque salle a son propre gérant : le prix peut varier selon la salle. Vérifie toujours les prix actuels avec ta salle.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.lorangebleue.fr/">Voir le site de L’Orange bleue</a>
@@ -89,6 +89,19 @@ Attention : START et BOOST ne prévoient pas de pause pour les vacances ou un st
 - **Libre accès** : en option, tu peux venir de 6h à 23h, 7j/7, avec ton badge. C’est réservé aux majeurs, avec 19 personnes au maximum dans la salle.
 - **Jours fériés** : selon les CGV, les salles sont fermées les jours fériés, sauf annonce affichée dans ta salle.
 - **Une autre salle** : tu peux t’entraîner dans tout le réseau L’Orange bleue mon coach Fitness, mais seulement pendant les horaires avec coach.
+
+<h3>À vérifier pendant ta séance d’essai</h3>
+
+Comme chaque salle a son gérant, profite de ta séance d’essai gratuite pour vérifier ce qui compte pour toi, avant de t’engager pour un an :
+
+| À vérifier | Pourquoi |
+| --- | --- |
+| **Horaires avec coach, surtout le week-end** | Certaines salles ont peu d’heures avec personnel le samedi et le dimanche |
+| **Libre accès** | Option payante, avec une charte à signer : demande ce qui est autorisé sans coach, par exemple les poids libres |
+| **Haltères et racks** | Le matériel de musculation varie beaucoup : regarde le poids maximum des haltères et le nombre de racks |
+| **Planning des cours** | Si tu choisis L’Orange bleue pour les cours, vérifie qu’il y en a aux heures où tu es libre |
+| **Climatisation et aération** | Pas présente partout, ça compte en été |
+| **Affluence et parking** | Viens à l’heure où tu t’entraîneras vraiment, par exemple après 18h |
 
 <h3>Les cours Yako</h3>
 
