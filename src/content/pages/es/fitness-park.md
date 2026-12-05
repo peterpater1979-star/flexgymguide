@@ -193,7 +193,7 @@ Sí. Con cualquier cuota entras en todos los clubes de España y Francia, en el 
 <details>
 <summary>¿Puedo congelar la cuota?</summary>
 
-Solo por motivos médicos: con un certificado médico oficial que indique que no puedes entrenar durante 3 meses o más. Mientras tanto no pagas y la permanencia no corre. No hay pausa por vacaciones.
+Solo por motivos médicos: con un certificado médico oficial que indique que no puedes entrenar durante 3 meses o más. Mientras tanto no pagas y la permanencia no corre. No hay pausa por vacaciones. Si el club acepta otra suspensión, pide que te lo confirme por escrito: si no está en tu contrato, no está obligado.
 
 </details>
 
@@ -208,6 +208,20 @@ Si te apuntas por internet, sí: tienes 14 días naturales. Escribe al correo de
 <summary>¿Pueden subir la cuota?</summary>
 
 Sí, pero te avisan con al menos 30 días de antelación. Si no aceptas el nuevo precio, te das de baja sin penalización antes de que se aplique, también con permanencia.
+
+</details>
+
+<details>
+<summary>¿Qué pasa si dejo de pagar?</summary>
+
+No es una forma de darte de baja. Pierdes el acceso a todos los clubes, pagas los gastos bancarios de los recibos devueltos y el club puede cobrar con la tarjeta de garantía. Las condiciones prevén también pasar la deuda a una empresa de recobro. Con permanencia, sigues debiendo lo que queda. Mejor date de baja por correo.
+
+</details>
+
+<details>
+<summary>¿Qué hago si tengo un problema con mi club?</summary>
+
+Primero escribe al correo de tu club y guarda las respuestas. Si no se soluciona, pide en recepción la hoja de reclamaciones: en España el club está obligado a dártela. Con tu copia puedes acudir a la oficina de consumo de tu comunidad autónoma o a la OMIC de tu ayuntamiento.
 
 </details>
 
