@@ -28,7 +28,7 @@ Pas envie de t'engager un an dans une seule salle ? À Paris, tu peux aussi t'en
 | **Basic-Fit Flex** | Préavis de 4 semaines, sans durée minimale | À partir de 34,98 € toutes les 4 semaines, plus 19,99 € de frais d'inscription | S'entraîner souvent pour pas cher, souvent 24h/24 |
 | **Cours à l'unité ou carte** | Pas besoin | Selon le studio | Un cours de temps en temps dans ton studio préféré |
 
-<p class="klein">Salles (WellNess Sport Club, RITM, ON AIR, Club Maillot / Grenelle, Liberty Gym) : prix des clubs parisiens vérifiés en décembre 2026. Basic-Fit : prix nationaux en France (décembre 2026). ClassPass : lieu Paris (décembre 2026). Urban Sports Club : abonnement mensuel à Paris (novembre 2026). Vérifie toujours le prix actuel auprès du prestataire.</p>
+<p class="klein">Salles (WellNess Sport Club, RITM, ON AIR, Club Maillot / Grenelle, Liberty Gym) : prix des clubs parisiens vérifiés en décembre 2026. Basic-Fit : prix nationaux en France (décembre 2026). ClassPass : lieu Paris (décembre 2026). Urban Sports Club : abonnement mensuel à Paris (décembre 2026). Vérifie toujours le prix actuel auprès du prestataire.</p>
 
 <h2 id="cout-annuel">Ce que tu paies vraiment sur un an</h2>
 
@@ -46,7 +46,7 @@ Les prix affichés ne se comparent pas directement : certains sont par mois, d'a
 | **WellNess Sport Club** Liberté | 1 097 € | 12 × 79 € + 149 € de licence, plus un dépôt de garantie |
 | **RITM** Liberté | 1 649 € | 52 × 29,99 € + 90 € |
 
-<p class="klein">Calcul FlexGymGuide avec les prix cités sur cette page (octobre à décembre 2026). Le dépôt de garantie de WellNess n'est pas compté, il est rendu à la fin.</p>
+<p class="klein">Calcul FlexGymGuide avec les prix de décembre 2026 cités sur cette page. Le dépôt de garantie de WellNess n'est pas compté, il est rendu à la fin.</p>
 
 Mais l'intérêt du sans engagement, c'est justement de **ne pas payer un an** si tu arrêtes, si tu déménages ou si tu pars en stage. Sur 3 mois, les frais d'inscription pèsent beaucoup plus lourd : chez WellNess, la licence de 149 € revient alors à presque 50 € par mois en plus.
 
@@ -79,7 +79,7 @@ Avec ClassPass, tu reçois chaque mois des crédits pour des cours et des séanc
 
 C’est un pass sport avec un prix fixe par mois. Tu fais des check-ins dans des salles et studios partenaires à Paris : salle, yoga, Pilates, boxe, natation et plus, selon ta formule. Avec l'abonnement mensuel, tu résilies avec 3 jours de préavis.
 
-- **Formules à Paris :** Essential 35 € (4 visites par mois), Classic 75 € (10), Premium 115 € (14) et Max 165 € (18), abonnement mensuel, novembre 2026.
+- **Formules à Paris :** Essential 35 € (4 visites par mois), Classic 75 € (10), Premium 115 € (14) et Max 165 € (18), abonnement mensuel, décembre 2026.
 - **Par lieu :** selon le lieu, tous les jours, ou 4 ou 8 fois par mois, avec un seul check-in par jour.
 
 <div class="knoppen">
