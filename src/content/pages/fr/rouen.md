@@ -181,6 +181,13 @@ Pense d’abord au sport universitaire : le SUAPS de l’Université de Rouen No
 </details>
 
 <details>
+<summary>Quels sports peut-on faire avec ClassPass à Rouen ?</summary>
+
+Du Pilates Reformer chez The New Me et Lab.Rouen, du renforcement en petit groupe chez Lab.Rouen et Gym One, et l’accès à la salle chez Accrosport aux Docks 76, avec cardio, musculation et vélo. L’offre change régulièrement : regarde la liste à jour sur ClassPass.
+
+</details>
+
+<details>
 <summary>Puis-je utiliser ClassPass ailleurs qu’à Rouen ?</summary>
 
 Oui. Avec les mêmes crédits, tu réserves aussi au Havre, Paris ou Lille, et dans les autres villes où ClassPass est présent, en France comme à l’étranger.
