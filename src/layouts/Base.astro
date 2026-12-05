@@ -5,8 +5,8 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import type { Lang } from '../data/teksten';
 
-interface Props { title: string; seoTitle?: string; description?: string; lang?: Lang; land?: string; noindex?: boolean; alternates?: { hreflang: string; href: string }[]; jsonld?: object[]; locale?: string; }
-const { title, seoTitle, description = 'An independent guide to fitness passes and gyms with flexible memberships, country by country.', lang = 'en', land = 'global', noindex = false, alternates = [], jsonld = [], locale } = Astro.props;
+interface Props { title: string; seoTitle?: string; description?: string; lang?: Lang; land?: string; noindex?: boolean; alternates?: { hreflang: string; href: string }[]; jsonld?: object[]; locale?: string; image?: string; }
+const { title, seoTitle, description = 'An independent guide to fitness passes and gyms with flexible memberships, country by country.', lang = 'en', land = 'global', noindex = false, alternates = [], jsonld = [], locale, image } = Astro.props;
 // Google toont ongeveer 60 tekens. De merknaam komt er alleen achter als het past; anders telt de zoekterm meer.
 const kaal = seoTitle ?? title;
 const fullTitle = kaal.includes('FlexGymGuide') || kaal.length + 15 > 60 ? kaal : `${kaal} | FlexGymGuide`;
@@ -15,6 +15,10 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 // Hint boven brede tabellen op de telefoon (zie script onderaan).
 const schuif = { nl: 'Schuif opzij voor de hele tabel →', de: 'Zur Seite wischen für die ganze Tabelle →', en: 'Swipe sideways to see the whole table →', fr: 'Faites glisser pour voir tout le tableau →', es: 'Desliza para ver toda la tabla →', pt: 'Deslize para ver a tabela toda →', da: 'Swipe til siden for at se hele tabellen →', sv: 'Svep åt sidan för att se hela tabellen →', nb: 'Sveip til siden for å se hele tabellen →', fi: 'Pyyhkäise sivulle nähdäksesi koko taulukon →' }[lang];
 const naarboven = { nl: 'Naar boven', de: 'Nach oben', en: 'Back to top', fr: 'Haut de page', es: 'Volver arriba', pt: 'Voltar ao topo', da: 'Til toppen', sv: 'Till toppen', nb: 'Til toppen', fi: 'Sivun alkuun' }[lang];
+// Deelafbeelding (og:image / twitter:image): standaard die van het landsectie (public/og/<land>.png, gemaakt met scripts/og-afbeeldingen.mjs).
+// Een pagina met een eigen afbeelding geeft `image` mee (pad vanaf de site-root).
+const ogLand = ['nl', 'de', 'at', 'ch', 'uk', 'ie', 'fr', 'es', 'pt', 'be', 'lu', 'dk', 'se', 'no', 'fi', 'guides'].includes(land) ? land : 'global';
+const ogImage = new URL(image ?? `/og/${ogLand}.png`, Astro.site);
 const cfToken = 'd03672559fa34150b63595ef88767899';
 ---
 <!doctype html>
@@ -43,10 +47,11 @@ const cfToken = 'd03672559fa34150b63595ef88767899';
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={new URL('/og-image.png', Astro.site)} />
+    <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImage} />
     {jsonld.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
   </head>
   <body data-schuifhint={schuif}>
