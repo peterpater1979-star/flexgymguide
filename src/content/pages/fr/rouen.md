@@ -133,7 +133,8 @@ Surtout dans le centre et aux Docks 76, avec par sport :
 <summary>Lire la suite</summary>
 
 - **Pilates Reformer** : deux studios The New Me, rue Rollon et place du Général-de-Gaulle, et des cours de Pilates chez Lab.Rouen rue de l’Ancienne-Prison
-- **Renforcement en petit groupe** : Lab.Rouen, et Gym One rue de Fontenelle (coaching privé et boxe)
+- **Renforcement en petit groupe** : le Bootcamp de Lab.Rouen, et Gym One rue de Fontenelle (coaching privé et boxe)
+- **Indoor cycling** : Lab.Rouen, qui réunit Reformer, vélo et Bootcamp dans un même studio
 - **Accès à la salle** : Accrosport aux Docks 76, avec cardio, musculation et vélo
 - **En été** : le parc AccroCamp rue Sainte-Amélie
 
@@ -183,7 +184,7 @@ Pense d’abord au sport universitaire : le SUAPS de l’Université de Rouen No
 <details>
 <summary>Quels sports peut-on faire avec ClassPass à Rouen ?</summary>
 
-Du Pilates Reformer chez The New Me et Lab.Rouen, du renforcement en petit groupe chez Lab.Rouen et Gym One, et l’accès à la salle chez Accrosport aux Docks 76, avec cardio, musculation et vélo. L’offre change régulièrement : regarde la liste à jour sur ClassPass.
+Du Pilates Reformer chez The New Me et Lab.Rouen, de l’indoor cycling et du Bootcamp chez Lab.Rouen, du coaching et de la boxe chez Gym One, et l’accès à la salle chez Accrosport aux Docks 76, avec cardio, musculation et vélo. L’offre change régulièrement : regarde la liste à jour sur ClassPass.
 
 </details>
 
