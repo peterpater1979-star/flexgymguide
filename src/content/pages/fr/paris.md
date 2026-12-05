@@ -81,7 +81,7 @@ Cours collectifs, ouvert 7j/7. Sans engagement dès 40 € toutes les 4 semaines
 
 ### Keepcool
 
-Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
+Coachs et cours en petits groupes. À Paris : notamment Bastille, Saint-Germain, Monceau, Convention et Denfert-Rochereau. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Une séance d’essai gratuite par an</p>
@@ -314,27 +314,34 @@ En Île-de-France, ClassPass est aussi présent plus loin, par exemple à [Cergy
 <details open>
 <summary>Peut-on faire du sport sans engagement à Paris ?</summary>
 
-Oui. ClassPass se résilie à tout moment, et Basic-Fit, Fitness Park et Keepcool ont une formule sans engagement à Paris, un peu plus chère que l’abonnement d’un an. Les prix et préavis sont comparés dans [Salle de sport sans engagement à Paris](/fr/salle-de-sport-sans-engagement-paris/).
+Oui. ClassPass se résilie à tout moment. À Paris, ces salles ont une formule sans engagement : Basic-Fit avec sa formule Flex, Fitness Park, ON AIR, Keepcool, Neoness avec Prime, L’Appart Fitness et Magic Form avec Magic One. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement à Paris](/fr/salle-de-sport-sans-engagement-paris/).
 
 </details>
 
 <details>
-<summary>Puis-je utiliser ClassPass en dehors de Paris ?</summary>
+<summary>Je suis étudiant à Paris : par où commencer ?</summary>
 
-Oui. Tes crédits marchent dans d’autres villes françaises et à l’étranger, partout où ClassPass est présent.
+Pense d’abord au sport universitaire : chaque université parisienne a son service des sports (SUAPS). L’inscription se fait en général en début d’année ou de semestre. Chez L’Orange bleue, les frais d’adhésion sont offerts aux étudiants. WellNess Sport Club demande une licence de 49 € aux étudiants au lieu de 149 €.
+
+</details>
+
+<details>
+<summary>Puis-je utiliser ClassPass ailleurs qu’à Paris ?</summary>
+
+Oui. Avec les mêmes crédits, tu réserves aussi à Lyon, Lille ou Rouen, et dans les autres villes où ClassPass est présent, en France comme à l’étranger.
 
 </details>
 
 <details class="verder">
 <summary>À lire aussi</summary>
 
+- [ClassPass à Paris](/fr/classpass-paris/)
 - [Faire du sport à Lyon](/fr/lyon/)
-- [Faire du sport à Marseille](/fr/marseille/)
-- [Faire du sport à Bordeaux](/fr/bordeaux/)
+- [Faire du sport à Lille](/fr/lille/)
+- [Faire du sport à Rouen](/fr/rouen/)
 - [Tout sur ClassPass](/fr/classpass/)
-- [Tout sur Keepcool](/fr/keepcool/)
-- [Tout sur WellNess Sport Club](/fr/wellness-sport-club/)
-- [Tout sur RITM](/fr/ritm/)
 - [Tout sur Fitness Park](/fr/fitness-park/)
+- [Tout sur ON AIR](/fr/on-air/)
+- [Pass sport ou abonnement ?](/fr/pass-sport-ou-abonnement/)
 
 </details>

@@ -10,7 +10,7 @@ crumb: "Strasbourg"
 kicker: "Guide ville Strasbourg"
 ---
 
-À Strasbourg, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 3 chaînes de salles : Basic-Fit, Fitness Park et Keepcool. Avec un pass, tu réserves des cours dans différents studios ; avec une salle, tu t’entraînes toujours au même endroit, avec ou sans engagement. Voici les prix et ce que tu trouves sur place.
+À Strasbourg, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 4 chaînes de salles : Basic-Fit, Fitness Park, Keepcool et Accrosport. Dans l’hypercentre, Keepcool a trois clubs (Les Halles, Cathédrale, Homme de Fer) et Basic-Fit est place Kléber ; Fitness Park n’a pas de club dans Strasbourg même, seulement dans les communes autour.
 
 <h2 id="en-bref">En bref</h2>
 
@@ -53,7 +53,7 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 ### Basic-Fit
 
-Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
+Salle à petit prix, certains clubs ouverts 24h/24. À Strasbourg : notamment place Kléber, faubourg National et rue de Wissembourg. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
 
 <div class="knoppen">
 <a class="knop" href="/fr/basic-fit/">Voir Basic-Fit</a>
@@ -67,7 +67,7 @@ Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaine
 
 ### Fitness Park
 
-Cours collectifs, ouvert 7j/7. Sans engagement dès 40 € toutes les 4 semaines, 10 € de moins avec engagement.
+Cours collectifs, ouvert 7j/7. À Strasbourg : pas de club dans la ville même, mais à Schiltigheim, Illkirch-Graffenstaden, Lampertheim, Mittelhausbergen et Wolfisheim. Sans engagement dès 40 € toutes les 4 semaines, 10 € de moins avec engagement.
 
 <div class="knoppen">
 <a class="knop" href="/fr/fitness-park/">Voir Fitness Park</a>
@@ -81,7 +81,7 @@ Cours collectifs, ouvert 7j/7. Sans engagement dès 40 € toutes les 4 semaines
 
 ### Keepcool
 
-Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
+Coachs et cours en petits groupes. À Strasbourg : Les Halles, Cathédrale et Homme de Fer, et aussi dans les communes autour. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Une séance d’essai gratuite par an</p>
@@ -89,6 +89,24 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 <div class="knoppen">
 <a class="knop" href="/fr/keepcool/">Voir Keepcool</a>
+</div>
+
+</div>
+
+<div class="kolom kaart">
+
+<div class="fotokop foto-accrosport"><span>Salle avec cours</span></div>
+
+### Accrosport
+
+À Strasbourg, Accrosport a un club rue Cerf-Berr, avec piscine, saunas, musculation, cardio et cours collectifs. Prix milieu de gamme, avec ou sans engagement ; les tarifs à jour sont sur le site d’Accrosport.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Séance découverte à 5 €, une fois par personne</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="https://accrosport.com/nos-clubs-accrosport/">Voir le site d’Accrosport</a>
 </div>
 
 </div>
@@ -148,25 +166,32 @@ Quelques studios par sport, entre autres :
 <details open>
 <summary>Peut-on faire du sport sans engagement à Strasbourg ?</summary>
 
-Oui. ClassPass se résilie à tout moment, et Basic-Fit, Fitness Park et Keepcool ont une formule sans engagement à Strasbourg, un peu plus chère que l’abonnement d’un an. Les prix et préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. À Strasbourg, ces salles ont une formule sans engagement : Basic-Fit avec sa formule Flex, Fitness Park, Keepcool et Accrosport avec sa formule L’Accro. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 
 <details>
-<summary>Puis-je utiliser ClassPass en dehors de Strasbourg ?</summary>
+<summary>Je suis étudiant à Strasbourg : par où commencer ?</summary>
 
-Oui. Tes crédits marchent dans d’autres villes françaises et à l’étranger, partout où ClassPass est présent.
+Le plus simple pour commencer, c’est souvent le sport à la fac : le service des sports de l’Université de Strasbourg. Regarde les créneaux dès la rentrée.
+
+</details>
+
+<details>
+<summary>Puis-je utiliser ClassPass ailleurs qu’à Strasbourg ?</summary>
+
+Oui. Avec les mêmes crédits, tu réserves aussi à Lyon ou Paris, et dans les autres villes où ClassPass est présent, en France comme à l’étranger.
 
 </details>
 
 <details class="verder">
 <summary>À lire aussi</summary>
 
-- [Faire du sport à Montpellier](/fr/montpellier/)
-- [Faire du sport à Rennes](/fr/rennes/)
-- [Faire du sport à Lille](/fr/lille/)
+- [Faire du sport à Lyon](/fr/lyon/)
+- [Faire du sport à Paris](/fr/paris/)
 - [Tout sur ClassPass](/fr/classpass/)
-- [Tout sur Keepcool](/fr/keepcool/)
 - [Tout sur Fitness Park](/fr/fitness-park/)
+- [Tout sur Keepcool](/fr/keepcool/)
+- [Pass sport ou abonnement ?](/fr/pass-sport-ou-abonnement/)
 
 </details>

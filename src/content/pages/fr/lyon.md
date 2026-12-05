@@ -10,7 +10,7 @@ crumb: "Lyon"
 kicker: "Guide ville Lyon"
 ---
 
-À Lyon, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 9 chaînes de salles : Basic-Fit, Fitness Park, Keepcool, WellNess Sport Club, L’Orange bleue, ON AIR, L’Appart Fitness, Neoness et Planète Fitness. Avec un pass, tu réserves des cours dans différents studios ; avec une salle, tu t’entraînes toujours au même endroit, avec ou sans engagement. Voici les prix et ce que tu trouves sur place. Tu ne veux aucun engagement ? Lis [Salle de sport sans engagement à Lyon](/fr/salle-de-sport-sans-engagement-lyon/).
+À Lyon, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 9 chaînes de salles : Basic-Fit, Fitness Park, Keepcool, WellNess Sport Club, L’Orange bleue, ON AIR, L’Appart Fitness, Neoness et Planète Fitness. Les clubs sont surtout à la Part-Dieu, dans la Presqu’île (République, Terreaux, Confluence) et dans le 3e et le 8e ; Fitness Park a aussi des clubs à Bron, Saint-Priest et Limonest. Tu ne veux aucun engagement ? Lis [Salle de sport sans engagement à Lyon](/fr/salle-de-sport-sans-engagement-lyon/).
 
 <h2 id="en-bref">En bref</h2>
 
@@ -53,7 +53,7 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 ### Basic-Fit
 
-Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
+Salle à petit prix, certains clubs ouverts 24h/24. À Lyon : notamment rue de la République, rue Pierre-Audry et rue de la Villette. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
 
 <div class="knoppen">
 <a class="knop" href="/fr/basic-fit/">Voir Basic-Fit</a>
@@ -67,7 +67,7 @@ Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaine
 
 ### Fitness Park
 
-Cours collectifs, ouvert 7j/7. Sans engagement dès 40 € toutes les 4 semaines, 10 € de moins avec engagement.
+Cours collectifs, ouvert 7j/7. À Lyon : Part-Dieu (deux clubs) et Terreaux, et aussi à Bron, Saint-Priest et Limonest. Sans engagement dès 40 € toutes les 4 semaines, 10 € de moins avec engagement.
 
 <div class="knoppen">
 <a class="knop" href="/fr/fitness-park/">Voir Fitness Park</a>
@@ -81,7 +81,7 @@ Cours collectifs, ouvert 7j/7. Sans engagement dès 40 € toutes les 4 semaines
 
 ### Keepcool
 
-Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
+Coachs et cours en petits groupes. À Lyon : notamment Part-Dieu, Confluence, Félix-Faure, Montchat et Vaise. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Une séance d’essai gratuite par an</p>
@@ -244,26 +244,34 @@ Quelques studios par sport, entre autres :
 <details open>
 <summary>Peut-on faire du sport sans engagement à Lyon ?</summary>
 
-Oui. ClassPass se résilie à tout moment, et Basic-Fit, Fitness Park et Keepcool ont une formule sans engagement à Lyon, un peu plus chère que l’abonnement d’un an. Les prix et préavis sont comparés dans [Salle de sport sans engagement à Lyon](/fr/salle-de-sport-sans-engagement-lyon/).
+Oui. ClassPass se résilie à tout moment. À Lyon, ces salles ont une formule sans engagement : Basic-Fit avec sa formule Flex, Fitness Park, ON AIR, Keepcool, Neoness avec Prime et L’Appart Fitness. Chez Planète Fitness, le prix est le même avec ou sans engagement. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement à Lyon](/fr/salle-de-sport-sans-engagement-lyon/).
 
 </details>
 
 <details>
-<summary>Puis-je utiliser ClassPass en dehors de Lyon ?</summary>
+<summary>Je suis étudiant à Lyon : par où commencer ?</summary>
 
-Oui. Tes crédits marchent dans d’autres villes françaises et à l’étranger, partout où ClassPass est présent.
+Le plus simple pour commencer, c’est souvent le sport à la fac : les universités Lyon 1, Lyon 2 et Lyon 3 ont chacune leur service des sports. Regarde les créneaux dès la rentrée. Chez L’Orange bleue, les frais d’adhésion sont offerts aux étudiants. WellNess Sport Club demande une licence de 49 € aux étudiants au lieu de 149 €.
+
+</details>
+
+<details>
+<summary>Puis-je utiliser ClassPass ailleurs qu’à Lyon ?</summary>
+
+Oui. Avec les mêmes crédits, tu réserves aussi à Saint-Étienne, Marseille ou Paris, et dans les autres villes où ClassPass est présent, en France comme à l’étranger.
 
 </details>
 
 <details class="verder">
 <summary>À lire aussi</summary>
 
+- [ClassPass à Lyon](/fr/classpass-lyon/)
+- [Faire du sport à Saint-Étienne](/fr/saint-etienne/)
 - [Faire du sport à Marseille](/fr/marseille/)
-- [Faire du sport à Bordeaux](/fr/bordeaux/)
-- [Faire du sport à Nice](/fr/nice/)
+- [Faire du sport à Paris](/fr/paris/)
 - [Tout sur ClassPass](/fr/classpass/)
-- [Tout sur Keepcool](/fr/keepcool/)
-- [Tout sur WellNess Sport Club](/fr/wellness-sport-club/)
 - [Tout sur Fitness Park](/fr/fitness-park/)
+- [Tout sur ON AIR](/fr/on-air/)
+- [Pass sport ou abonnement ?](/fr/pass-sport-ou-abonnement/)
 
 </details>

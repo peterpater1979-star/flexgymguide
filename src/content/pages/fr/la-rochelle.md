@@ -10,7 +10,7 @@ crumb: "La Rochelle"
 kicker: "Guide ville La Rochelle"
 ---
 
-À La Rochelle, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 1 chaîne de salles : Keepcool. Avec un pass, tu réserves des cours dans différents studios ; avec une salle, tu t’entraînes toujours au même endroit, avec ou sans engagement. Voici les prix et ce que tu trouves sur place.
+À La Rochelle, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 1 chaîne de salles : Keepcool. L’offre en salles est petite : il n’y a pas de Basic-Fit, et le club Keepcool de La Rochelle se trouve en fait à Puilboreau, juste à l’est de la ville.
 
 L’offre ClassPass à La Rochelle est encore petite : pour l’instant surtout des séances d’électrostimulation avec un coach chez Iron Bodyfit. Ça vaut le coup si tu veux t’entraîner sans engagement ou si tu voyages souvent, car tes crédits marchent aussi à Bordeaux, à Nantes et ailleurs. Tu préfères une salle classique ? Keepcool est présent en ville.
 
@@ -55,7 +55,7 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 ### Keepcool
 
-Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
+Coachs et cours en petits groupes. À La Rochelle : un club à Puilboreau, juste à l’est de la ville. Dès 29,99 € toutes les 4 semaines sur un an, ou 44,99 € sans engagement.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Une séance d’essai gratuite par an</p>
@@ -130,7 +130,14 @@ L’essai est réservé aux nouveaux membres. Tout le détail dans [Essayer Clas
 <details open>
 <summary>Peut-on faire du sport sans engagement à La Rochelle ?</summary>
 
-Oui. ClassPass se résilie à tout moment, et Keepcool a une formule sans engagement à La Rochelle, un peu plus chère que l’abonnement d’un an. Les prix et préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. À La Rochelle, cette salle a une formule sans engagement : Keepcool. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+
+</details>
+
+<details>
+<summary>Je suis étudiant à La Rochelle : par où commencer ?</summary>
+
+Le plus simple pour commencer, c’est souvent le sport à la fac : le service des sports de La Rochelle Université. Regarde les créneaux dès la rentrée.
 
 </details>
 
@@ -142,18 +149,17 @@ Surtout des séances d’électrostimulation avec un coach chez Iron Bodyfit. L�
 </details>
 
 <details>
-<summary>Puis-je utiliser ClassPass en dehors de La Rochelle ?</summary>
+<summary>Puis-je utiliser ClassPass ailleurs qu’à La Rochelle ?</summary>
 
-Oui. Tes crédits marchent dans d’autres villes françaises et à l’étranger, partout où ClassPass est présent.
+Oui. Avec les mêmes crédits, tu réserves aussi à Nantes ou Bordeaux, et dans les autres villes où ClassPass est présent, en France comme à l’étranger.
 
 </details>
 
 <details class="verder">
 <summary>À lire aussi</summary>
 
-- [Faire du sport à Paris](/fr/paris/)
-- [Faire du sport à Lyon](/fr/lyon/)
-- [Faire du sport à Marseille](/fr/marseille/)
+- [Faire du sport à Nantes](/fr/nantes/)
+- [Faire du sport à Bordeaux](/fr/bordeaux/)
 - [Tout sur ClassPass](/fr/classpass/)
 - [Tout sur Keepcool](/fr/keepcool/)
 - [Pass sport ou abonnement ?](/fr/pass-sport-ou-abonnement/)
