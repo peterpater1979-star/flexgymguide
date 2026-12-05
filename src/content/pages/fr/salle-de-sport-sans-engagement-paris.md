@@ -2,10 +2,10 @@
 title: "Salle de sport sans engagement à Paris : les options mois par mois"
 seoTitle: "Salle de sport sans engagement à Paris : mois par mois"
 path: "/fr/salle-de-sport-sans-engagement-paris/"
-description: "Faire du sport à Paris sans engagement d'un an : ClassPass, WellNess Sport Club, RITM, Basic-Fit Flex et cours à l'unité. Les prix, la résiliation et ce à quoi faire attention."
+description: "Faire du sport à Paris sans engagement : ClassPass, Urban Sports Club, WellNess, RITM, ON AIR, Liberty Gym, Basic-Fit Flex. Ce que tu paies vraiment sur un an, et quelle option pour quel profil."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Salle de sport sans engagement à Paris"
 kicker: "Guide Paris"
 ---
@@ -29,6 +29,37 @@ Pas envie de t'engager un an dans une seule salle ? À Paris, tu peux aussi t'en
 | **Cours à l'unité ou carte** | Pas besoin | Selon le studio | Un cours de temps en temps dans ton studio préféré |
 
 <p class="klein">Prix d'octobre 2026. ClassPass : lieu Paris. Urban Sports Club : abonnement mensuel à Paris (novembre 2026). WellNess Sport Club et RITM : clubs parisiens (novembre 2026). Basic-Fit : prix nationaux en France. Vérifie toujours le prix actuel auprès du prestataire.</p>
+
+<h2 id="cout-annuel">Ce que tu paies vraiment sur un an</h2>
+
+Les prix affichés ne se comparent pas directement : certains sont par mois, d'autres toutes les 4 semaines (13 fois par an) ou par semaine, avec ou sans frais d'inscription. Voici le total sur 12 mois, frais compris, avec les prix ci-dessus :
+
+| Option | Sur un an | Calcul |
+| --- | --- | --- |
+| **Liberty Gym** Happy | 358 € | 12 × 24,95 € + 49 € + 10 € de matériel |
+| **Urban Sports Club** Essential | 420 € | 12 × 35 € (4 visites par mois) |
+| **Basic-Fit Flex** Comfort | 475 € | 13 × 34,98 € + 19,99 € |
+| **ON AIR** | 475 € | 13 × 31,96 € + 50 € + 10 € |
+| **ClassPass** standard | 900 € | 12 × 75 € (47 crédits par mois) |
+| **Urban Sports Club** Classic | 900 € | 12 × 75 € (10 visites par mois) |
+| **Club Maillot / Grenelle** | 998 € | 12 × 79 € + 50 € (ou 799 € à l'année) |
+| **WellNess Sport Club** Liberté | 1 097 € | 12 × 79 € + 149 € de licence, plus un dépôt de garantie |
+| **RITM** Liberté | 1 649 € | 52 × 29,99 € + 90 € |
+
+<p class="klein">Calcul FlexGymGuide avec les prix d'octobre et novembre 2026 cités sur cette page. Le dépôt de garantie de WellNess n'est pas compté, il est rendu à la fin.</p>
+
+Mais l'intérêt du sans engagement, c'est justement de **ne pas payer un an** si tu arrêtes, si tu déménages ou si tu pars en stage. Sur 3 mois, les frais d'inscription pèsent beaucoup plus lourd : chez WellNess, la licence de 149 € revient alors à presque 50 € par mois en plus.
+
+<h3>Quelle option pour toi ?</h3>
+
+| Tu… | Regarde d'abord |
+| --- | --- |
+| Veux le moins cher pour la muscu | Liberty Gym (20e), Basic-Fit Flex ou ON AIR |
+| Veux surtout des cours variés (yoga, Pilates, boxe, vélo) | ClassPass ou Urban Sports Club |
+| T'entraînes 1 fois par semaine | Urban Sports Club Essential ou un petit abonnement ClassPass |
+| Veux une piscine, un sauna et des cours dans la même salle | WellNess Sport Club |
+| Es à Paris pour quelques semaines | Un pass : RITM (jour, semaine ou mois), Club Maillot / Grenelle (30 jours) ou Liberty Gym (1 mois) |
+| Es étudiant | WellNess (69 € pour les moins de 26 ans), et le service des sports (SUAPS) de ton université, souvent à petit prix |
 
 <h2 id="classpass">ClassPass : résiliable à tout moment</h2>
 
@@ -140,6 +171,27 @@ Oui. ClassPass se résilie à tout moment, Basic-Fit a une formule Flex sans dur
 <summary>Quelle est la façon la moins chère de faire du sport sans engagement ?</summary>
 
 Ça dépend de combien de fois tu y vas. Pour quelques cours par mois, un petit abonnement ClassPass ou un cours à l'unité revient le moins cher. Si tu t'entraînes souvent au même endroit, une salle sans engagement revient souvent moins cher par séance.
+
+</details>
+
+<details>
+<summary>Quelle salle sans engagement est la moins chère à Paris ?</summary>
+
+Avec les prix de cette page, Liberty Gym (20e) revient le moins cher sur un an : environ 358 € avec la formule Happy, frais compris. Viennent ensuite Basic-Fit Flex et ON AIR, autour de 475 € par an. Vérifie le prix actuel, il peut changer.
+
+</details>
+
+<details>
+<summary>Que veut dire « sans engagement » si je dois quand même donner un préavis ?</summary>
+
+Sans engagement veut dire que tu peux arrêter quand tu veux, sans attendre la fin d'une période d'un an. Mais tu paies encore pendant le préavis : 3 jours chez Urban Sports Club, 4 semaines chez Basic-Fit, un mois chez RITM et Club Maillot / Grenelle, 8 semaines chez ON AIR et Liberty Gym.
+
+</details>
+
+<details>
+<summary>Je suis à Paris pour un mois : quelle option ?</summary>
+
+Prends un pass sans abonnement, par exemple le pass mois de RITM (179 €), le pass 30 jours de Club Maillot / Grenelle (158 €) ou un mois chez Liberty Gym (79 €). ClassPass marche aussi : tu résilies avant la fin du mois.
 
 </details>
 
