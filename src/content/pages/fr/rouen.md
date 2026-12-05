@@ -99,6 +99,20 @@ Coachs et cours en petits groupes. À Rouen : Rouen Centre, et aussi à Mont-Sai
 
 <div class="kolom kaart">
 
+<div class="fotokop foto-gymketen"><span>Studio boutique</span></div>
+
+### Lab.Rouen
+
+Studio boutique en centre-ville, rue de l’Ancienne-Prison, avec trois espaces : Pilates sur Reformer, indoor cycling et Bootcamp. Tu paies à la séance, en carnet ou avec un abonnement mensuel (engagement de 6 mois). Prix haut de gamme ; les tarifs à jour sont sur le site de Lab.Rouen.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.lab-rouen.com/">Voir le site de Lab.Rouen</a>
+</div>
+
+</div>
+
+<div class="kolom kaart">
+
 <div class="fotokop foto-larene"><span>Salle locale</span></div>
 
 ### L’Arène
