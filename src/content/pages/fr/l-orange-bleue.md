@@ -24,6 +24,7 @@ L’Orange bleue est née à Rennes en 1996. Depuis 2006, la marque se développ
 | **Engagement** | Un an (START, BOOST) ou deux ans (PRIME) |
 | **Sans engagement** | Option de 4 semaines possible avec START, prix en salle |
 | **Étudiants** | Frais d’adhésion réduits et jusqu’à 5 € de moins toutes les 4 semaines |
+| **Essayer** | <span class="ja" aria-hidden="true">✓</span> Une séance d’essai gratuite, à réserver via [Nos salles](https://www.lorangebleue.fr/nos-salles/) |
 | **Horaires** | Coach et cours en journée ; libre accès en option de 6h à 23h, 7j/7 |
 | **Plusieurs salles** | <span class="ja" aria-hidden="true">✓</span> Accès au réseau pendant les horaires avec coach |
 
@@ -89,9 +90,9 @@ Attention : START et BOOST ne prévoient pas de pause pour les vacances ou un st
 - **Jours fériés** : selon les CGV, les salles sont fermées les jours fériés, sauf annonce affichée dans ta salle.
 - **Une autre salle** : tu peux t’entraîner dans tout le réseau L’Orange bleue mon coach Fitness, mais seulement pendant les horaires avec coach.
 
-<h3>À vérifier avant de t’inscrire</h3>
+<h3>À vérifier pendant ta séance d’essai</h3>
 
-Comme chaque salle a son gérant, passe à la salle avant de t’engager pour un an et vérifie ce qui compte pour toi :
+Comme chaque salle a son gérant, profite de ta séance d’essai gratuite pour vérifier ce qui compte pour toi, avant de t’engager pour un an. Tu la réserves en choisissant ta salle sur [Nos salles](https://www.lorangebleue.fr/nos-salles/).
 
 | À vérifier | Pourquoi |
 | --- | --- |
@@ -234,9 +235,16 @@ Oui. Sur présentation de ta carte étudiante, tu as jusqu’à 5 € de réduct
 </details>
 
 <details>
+<summary>Puis-je essayer L’Orange bleue gratuitement ?</summary>
+
+Oui. Choisis ta salle sur [Nos salles](https://www.lorangebleue.fr/nos-salles/) et réserve une séance d’essai gratuite et sans engagement sur la page de la salle.
+
+</details>
+
+<details>
 <summary>Puis-je changer d’avis après mon inscription ?</summary>
 
-Non, pas si tu t’inscris en salle : il n’y a pas de délai de rétractation. Visite d’abord la salle et lis bien ton contrat avant de signer.
+Non, pas si tu t’inscris en salle : il n’y a pas de délai de rétractation. Fais d’abord ta séance d’essai et lis bien ton contrat avant de signer.
 
 </details>
 
