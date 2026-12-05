@@ -395,5 +395,5 @@ footer :focus-visible { outline-color: #fff; }
 .naar-boven:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 5px var(--accent-hover); }
 @media print { .naar-boven { display: none; } }
 .foto-ohne-vertrag-de { --foto: url(/img/foto/ohne-vertrag-de.webp); background-position: center 40%; }
-.fotobanner.smal.foto-ohne-vertrag-de { height: 440px; }
-@media (max-width: 640px) { .fotobanner.smal.foto-ohne-vertrag-de { height: 240px; } }
+.fotobanner.smal.foto-ohne-vertrag-de { height: 420px; background-position: center bottom; }
+@media (max-width: 640px) { .fotobanner.smal.foto-ohne-vertrag-de { height: 215px; } }
