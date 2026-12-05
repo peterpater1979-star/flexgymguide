@@ -147,6 +147,9 @@ Toutes les salles sont sur [lorangebleue.fr](https://www.lorangebleue.fr/nos-sal
 
 <h2 id="resilier">Résilier</h2>
 
+<details class="lees-meer">
+<summary>Voir comment résilier</summary>
+
 - **Pendant l’engagement** : tu restes engagé jusqu’à la fin de la période d’un ou deux ans. Tu peux partir plus tôt avec un certificat médical (arrêt définitif du sport, daté de moins de 30 jours), ou si tu es muté à plus de 20 km d’une salle L’Orange bleue. Le préavis est alors de 4 semaines.
 - **Après l’engagement** : ton abonnement continue tout seul, sans nouvel engagement. Tu résilies quand tu veux, avec un préavis de 4 semaines. Tu peux déjà envoyer ta résiliation avant la fin de l’engagement : elle prend effet à la fin de la période.
 - **Comment** : par lettre recommandée avec accusé de réception, à l’adresse de ta salle.
@@ -166,6 +169,8 @@ Toutes les salles sont sur [lorangebleue.fr](https://www.lorangebleue.fr/nos-sal
 
 - **Tu déménages ?** Tu peux faire transférer gratuitement ton abonnement vers la salle la plus proche de ton nouveau logement, selon les salles participantes.
 - **Tu es blessé ou malade ?** Avec un certificat médical, tu peux reporter ton abonnement jusqu’à 12 mois au lieu de le perdre.
+
+</details>
 
 <h2 id="choix">L’Orange bleue, Keepcool ou ClassPass ?</h2>
 

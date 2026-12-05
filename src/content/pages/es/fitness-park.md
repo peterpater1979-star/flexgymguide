@@ -109,6 +109,9 @@ Todos los clubes están en el [buscador de clubes de Fitness Park](https://lescl
 
 <h2 id="baja">Darse de baja</h2>
 
+<details class="lees-meer">
+<summary>Ver cómo darte de baja</summary>
+
 - **Sin permanencia**: te das de baja cuando quieras, con 4 semanas de preaviso desde que el club recibe tu correo.
 - **Con permanencia**: también con 4 semanas de preaviso, pero pagas la parte proporcional del periodo de permanencia que queda, junto con la última cuota. Nunca más que las cuotas que faltan hasta el final de la permanencia.
 - **Suspender por motivos médicos**: con un certificado médico oficial que indica que no puedes entrenar durante 3 meses o más. Durante ese tiempo no pagas y la permanencia no corre. No hay pausa por otros motivos.
@@ -137,6 +140,8 @@ Todos los clubes están en el [buscador de clubes de Fitness Park](https://lescl
 > [nombre y apellidos]
 
 <p class="klein">Fuente: <a href="https://www.fitnesspark.es/condiciones-generales-de-venta/">condiciones generales de venta</a> de Fitness Park España, aplicables desde el 23 de febrero de 2026 (consultadas en diciembre de 2026).</p>
+
+</details>
 
 <h2 id="eleccion">¿Fitness Park, Basic-Fit o ClassPass?</h2>
 
