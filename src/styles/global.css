@@ -394,3 +394,4 @@ footer :focus-visible { outline-color: #fff; }
 .naar-boven:hover { background: var(--accent-hover); opacity: 1; }
 .naar-boven:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 5px var(--accent-hover); }
 @media print { .naar-boven { display: none; } }
+.foto-ohne-vertrag-de { --foto: url(/img/foto/ohne-vertrag-de.webp); background-position: center 40%; }

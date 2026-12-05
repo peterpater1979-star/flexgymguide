@@ -10,7 +10,7 @@ crumb: "Fitnessstudio ohne Vertrag in Deutschland"
 kicker: "Guide Deutschland"
 ---
 
-<div class="fotobanner foto-gymketen" role="img" aria-label="Fitnessstudio"></div>
+<div class="fotobanner smal foto-ohne-vertrag-de" role="img" aria-label="Zwei Personen dehnen sich im Fitnessstudio"><span class="fotocredit">Foto: Ketut Subiyanto</span></div>
 
 Keine Lust, dich ein oder zwei Jahre an ein Studio zu binden? In Deutschland kannst du auch mit einem Abo trainieren, das du monatlich kündigst, oder einfach pro Besuch bezahlen. Das sind deine Möglichkeiten.
 
