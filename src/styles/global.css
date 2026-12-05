@@ -142,7 +142,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-vondelgym { --foto: url(/img/foto/vondelgym.webp); }
 .foto-larene { --foto: url(/img/foto/larene.webp); --foto-pos: center 2%; background-position: center 2%; }
 .foto-accrosport { --foto: url(/img/foto/accrosport.webp); --foto-pos: center 5%; background-position: center 5%; }
-.foto-lab-rouen { --foto: url(/img/foto/lab-rouen.webp); --foto-pos: center 8%; background-position: center 8%; }
+.foto-lab-rouen { --foto: url(/img/foto/lab-rouen.webp); --foto-pos: center 5%; background-position: center 5%; }
 .foto-vondelgym-banner { --foto: url(/img/foto/vondelgym-banner.webp); }
 .fotobanner.smal.foto-vondelgym-banner { height: 420px; background-position: center 42%; }
 @media (max-width: 640px) { .fotobanner.smal.foto-vondelgym-banner { height: 300px; } }
