@@ -398,3 +398,6 @@ footer :focus-visible { outline-color: #fff; }
 .fotobanner.smal.foto-ohne-vertrag-de { height: 420px; background-position: center bottom; }
 @media (max-width: 640px) { .fotobanner.smal.foto-ohne-vertrag-de { height: 215px; } }
 .foto-synergym { --foto: url(/img/foto/synergym.webp); --foto-pos: 62% 22%; background-position: 62% 30%; }
+.foto-synergym-baja { --foto: url(/img/foto/synergym-baja.webp); }
+.fotobanner.smal.foto-synergym-baja { height: 360px; background-position: 50% 35%; }
+@media (max-width: 640px) { .fotobanner.smal.foto-synergym-baja { height: 220px; } }
