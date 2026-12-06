@@ -5,7 +5,7 @@ path: "/es/basic-fit/"
 description: "Precios de Basic-Fit en España: Comfort desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 €. Inscripción, cuotas y la baja."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "Basic-Fit"
 kicker: "Proveedor: gimnasio económico"
 zoekwoorden: "basic fit sin permanencia, basic fit flex, mcfit españa"
@@ -25,10 +25,10 @@ Los antiguos gimnasios McFit en España ahora son de Basic-Fit. Si eras socio de
 | **Países** | España, Francia, Bélgica, Países Bajos, Luxemburgo y Alemania |
 | **Precio** | Desde 24,99 € cada 4 semanas con contrato anual |
 | **Sin permanencia** | <span class="ja" aria-hidden="true">✓</span> Flex desde 29,98 € cada 4 semanas, 4 semanas de preaviso |
-| **Inscripción** | 19,99 € con Flex |
+| **Inscripción** | 19,99 € con Flex; con contrato anual de 4,99 € a 19,99 € según la cuota |
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Con Premium o Ultimate, en todos los clubes de España, Francia, Bélgica, Países Bajos, Luxemburgo y Alemania |
 
-<p class="klein">Fuente: <a href="https://www.basic-fit.com/es-es/precios">basic-fit.com/es-es/precios</a> (octubre de 2026). En la página aparecía Flex con +4,99 €, pero en una de las preguntas frecuentes ponía 9,99 €: comprueba siempre el precio actual con Basic-Fit.</p>
+<p class="klein">Fuente: <a href="https://www.basic-fit.com/es-es/precios">basic-fit.com/es-es/precios</a> (diciembre de 2026). En la página aparece Flex con +4,99 €, pero en una de las preguntas frecuentes ponía 9,99 €: comprueba siempre el precio actual con Basic-Fit.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.basic-fit.com/es-es/precios">Ir a la web de Basic-Fit</a>
@@ -45,6 +45,42 @@ Los antiguos gimnasios McFit en España ahora son de Basic-Fit. Si eras socio de
 Precios cada 4 semanas. El contrato anual dura al menos 52 semanas; después te das de baja con 4 semanas de preaviso. La oferta de bienvenida no se aplica a Flex.
 
 **¿Basic-Fit sin permanencia o con contrato anual?** Con Flex pagas unos 5 € más cada 4 semanas, unos 65 € más al año, pero puedes dejarlo cuando quieras con 4 semanas de preaviso. Si vas a entrenar menos de un año, o no sabes cuánto tiempo te quedas en la ciudad, Flex suele salir mejor.
+
+- **Inscripción:** con contrato anual 19,99 € (Comfort), 9,99 € (Premium) o 4,99 € (Ultimate); con Flex 19,99 €.
+- **Pase de un día:** 11,99 €, para probar un club sin hacerte socio.
+- **Extras cada 4 semanas:** congelar 2,99 € (gratis en Ultimate), sillones de masaje 1,99 € (gratis en Premium y Ultimate), Yanga Sports Water 4,99 € (incluida en Ultimate). Una sesión de introducción de 60 minutos con un entrenador personal cuesta 25 €.
+
+<h2 id="ano">Lo que pagas en un año</h2>
+
+| | Contrato anual | Flex |
+| --- | --- | --- |
+| **Comfort** | 344,86 € | 409,73 € |
+| **Premium** | 399,86 € | 474,73 € |
+| **Ultimate** | 459,86 € | 539,73 € |
+
+<p class="klein">13 cuotas de 4 semanas + inscripción, sin la oferta de bienvenida. Flex calculado con +4,99 €, como en la tabla de precios; si se aplica el importe de las preguntas frecuentes (+9,99 €), Flex cuesta unos 65 € más al año. Precios de diciembre de 2026.</p>
+
+**¿Cuota o pase de un día?** El pase cuesta 11,99 €. Si vas tres veces o más cada 4 semanas, Comfort ya sale más barato, también con Flex.
+
+**¿Merece la pena Ultimate?** Ultimate cuesta 5 € más cada 4 semanas que Premium. A cambio incluye congelar (2,99 €) y Yanga Sports Water (4,99 €), y amigos sin límite. Si usas el agua o vas a congelar, sale a cuenta; si no, Premium basta.
+
+<h3>¿Qué cuota te conviene?</h3>
+
+| Si… | Elige |
+| --- | --- |
+| entrenas solo en España y te quedas un año | **Comfort con contrato anual**: la más barata |
+| no sabes cuánto tiempo te quedas (Erasmus, prácticas) | **Comfort Flex**: sin permanencia, 4 semanas de preaviso |
+| viajas a Francia, Bélgica, Países Bajos o Alemania | **Premium**: clubes de 6 países |
+| entrenas con un amigo a menudo | **Premium** (un amigo por semana) o **Ultimate** (sin límite) |
+| quieres clases en estudios diferentes | [ClassPass](/es/classpass/) |
+
+<h3>Antes de apuntarte</h3>
+
+- Prueba tu club con el pase de un día a la hora a la que vas a entrenar.
+- Decide si quieres permanencia: el contrato anual dura al menos 52 semanas.
+- Comprueba el precio de Flex en el resumen antes de pagar (la web muestra +4,99 € y +9,99 €).
+- Ten en cuenta la inscripción: es distinta por cuota.
+- Si vas a pausar en verano, mira si te compensa Ultimate (congelar incluido).
 
 <div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Gimnasio"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
@@ -100,14 +136,21 @@ Ideal si te gusta variar y entrenas de una a tres veces por semana. Pruebas 10 s
 <details open>
 <summary>¿Basic-Fit tiene cuota sin permanencia?</summary>
 
-Sí, se llama Flex. Basic-Fit sin permanencia cuesta unos 5 € más cada 4 semanas que con contrato anual: Comfort 29,98 €, Premium 34,98 € y Ultimate 39,98 €. Pagas 19,99 € de inscripción, la oferta de bienvenida no se aplica y te das de baja con 4 semanas de preaviso (octubre de 2026).
+Sí, se llama Flex. Basic-Fit sin permanencia cuesta unos 5 € más cada 4 semanas que con contrato anual: Comfort 29,98 €, Premium 34,98 € y Ultimate 39,98 €. Pagas 19,99 € de inscripción, la oferta de bienvenida no se aplica y te das de baja con 4 semanas de preaviso (diciembre de 2026).
 
 </details>
 
 <details>
 <summary>¿Cuánto cuesta Basic-Fit al mes?</summary>
 
-Desde 24,99 € cada 4 semanas con contrato anual (Comfort), o desde 29,98 € con Flex (octubre de 2026).
+Desde 24,99 € cada 4 semanas con contrato anual (Comfort), o desde 29,98 € con Flex. En un año, con inscripción, Comfort cuesta 344,86 € con contrato anual y 409,73 € con Flex (diciembre de 2026).
+
+</details>
+
+<details>
+<summary>¿Puedo probar Basic-Fit sin hacerme socio?</summary>
+
+Sí, con un pase de un día de 11,99 € (diciembre de 2026).
 
 </details>
 
