@@ -5,7 +5,7 @@ path: "/es/go-fit/"
 description: "Precios de GOfit: cuota mensual sin permanencia de 51,30 a 61,62 €, Plan Plus de 57,80 a 68,12 € al mes, con piscinas, spa y clases. Matrícula, cuota familiar, centros y la baja."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "GOfit"
 kicker: "Proveedor: centro deportivo"
 ---
@@ -43,11 +43,50 @@ GOfit es una cadena española de centros deportivos grandes, con unos 20 centros
 | **Plan Plus** | De 57,80 a 68,12 € al mes, mínimo 3 meses | Todo lo anterior, más acceso a otros centros GOfit (según el centro), 3 invitaciones al mes, 1 hora más de parking (3 horas en total) y más de 2.500 entrenamientos en gofit.tv |
 
 - **Sin permanencia:** la cuota mensual no tiene duración mínima. Al apuntarte pagas solo los días que quedan del mes, más la matrícula (de 33,50 a 51,30 € según el centro).
-- **Pago anual:** también puedes pagar el año de una vez o a plazos. Pregunta el precio en tu centro.
+- **Pago anual:** también puedes pagar el año de una vez o a plazos, sin matrícula. Sale bastante más barato que la cuota mensual si te quedas todo el año (mira [lo que pagas en un año](#ano)).
 - **Cuota familiar:** hay una cuota para familias, más barata por persona; los niños pueden usar los servicios GOfit Family.
 - **Lo que pagas aparte:** pistas de pádel, entrenamiento personal (desde 29 € la sesión), Small Groups (desde 15,50 € la sesión), escuelas y campamentos.
 
 <p class="klein">Precios de la cuota individual mensual en GOfit Ciudad Real, Sevilla y Plaza Elíptica (Madrid), en go-fit.es (noviembre de 2026), sin las ofertas temporales. En Madrid la cuota suele ser más alta. En otros centros el precio puede ser distinto.</p>
+
+<h2 id="ano">Lo que pagas en un año</h2>
+
+Ejemplo de GOfit Ciudad Real (diciembre de 2026), cuota individual:
+
+| Forma de pago | Precio | Matrícula y gastos | Primer año |
+| --- | --- | --- | --- |
+| **Mensual, sin permanencia** | 51,30 € al mes | Matrícula 51,30 € | 666,90 € |
+| **Anual a plazos** | 42,75 € al mes | Sin matrícula; 23 € al año de mantenimiento | 536 € |
+| **Anual, pago único** | 512,98 € al año | Sin matrícula | 512,98 € |
+| **Plan Plus mensual** (mínimo 3 meses) | 57,80 € al mes | Matrícula 51,30 € | 744,90 € |
+| **Plan Plus anual a plazos** | 48,17 € al mes | Sin matrícula; 23 € al año de mantenimiento | 601,04 € |
+| **Plan Plus anual, pago único** | 577,98 € al año | Sin matrícula | 577,98 € |
+
+El pago anual equivale a unos 10 meses de cuota mensual.
+
+<h3>¿Cuánto cuesta no tener permanencia?</h3>
+
+Con la cuota mensual pagas en el primer año **unos 154 € más** que con el pago anual único (666,90 € frente a 512,98 €), porque pagas 12 cuotas y además la matrícula. Si sabes que vas a ir todo el año, el pago anual sale claramente más barato. Si no lo tienes claro, la cuota mensual te deja irte cuando quieras: si lo dejas a los cinco meses, has pagado unos 308 € (cinco cuotas más la matrícula).
+
+<p class="klein">Primer año = 12 cuotas + matrícula o gastos. Precios del formulario de alta de GOfit Ciudad Real, diciembre de 2026, sin ofertas temporales. En otros centros, sobre todo en Madrid, el precio es distinto.</p>
+
+<h2 id="para-quien">¿Qué cuota te conviene?</h2>
+
+| Tú … | Lo mejor |
+| --- | --- |
+| vas a ir todo el año y puedes pagar de una vez | Cuota anual, pago único |
+| vas a ir todo el año pero prefieres pagar cada mes | Cuota anual a plazos |
+| no sabes si te va a gustar, o puedes mudarte | Cuota mensual sin permanencia |
+| entrenas en varios centros GOfit o traes amigos | Plan Plus |
+| vas con tu pareja o tus hijos | Cuota familiar |
+| solo quieres sala fitness barata, sin piscina | Mejor un gimnasio low cost como Synergym |
+
+<h3>Antes de apuntarte</h3>
+
+- Mira el precio de **tu** centro: cambia de un GOfit a otro.
+- Compara la matrícula de la cuota mensual con la cuota anual, que no tiene matrícula.
+- Pregunta el plazo de preaviso para la baja en tu centro.
+- Visita el centro a la hora a la que irás normalmente, sobre todo si quieres nadar.
 
 <h2 id="centros">¿En qué ciudades?</h2>
 
@@ -113,6 +152,13 @@ Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cua
 <summary>¿Cuánto cuesta GOfit?</summary>
 
 La cuota individual mensual cuesta de 51,30 a 61,62 € y el Plan Plus de 57,80 a 68,12 € al mes, según el centro, más una matrícula de 33,50 a 51,30 € (noviembre de 2026).
+
+</details>
+
+<details>
+<summary>¿Merece la pena la cuota anual de GOfit?</summary>
+
+Si vas a ir todo el año, sí. En Ciudad Real el año pagado de una vez cuesta 512,98 € sin matrícula, frente a 666,90 € con la cuota mensual y la matrícula (diciembre de 2026). A cambio, te comprometes a todo el año.
 
 </details>
 

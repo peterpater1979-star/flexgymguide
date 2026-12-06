@@ -5,14 +5,14 @@ path: "/pt/holmes-place/"
 description: "Tudo sobre o Holmes Place em Portugal: 13 clubes premium com piscina, sauna e mais de 120 aulas por semana, treino experimental e como sabes o preço."
 lang: pt
 land: pt
-byline: "Atualizado em novembro de 2026"
+byline: "Atualizado em dezembro de 2026"
 crumb: "Holmes Place"
 kicker: "Fornecedor: clube premium"
 ---
 
 <div class="fotobanner smal foto-holmes-place" role="img" aria-label="Clube de fitness"></div>
 
-O Holmes Place é uma cadeia de clubes de fitness premium com clubes em vários países da Europa. Em Portugal está desde 1998, quando abriu o primeiro clube na Quinta da Fonte, em Oeiras, e hoje tem 13 clubes. Todos têm ginásio, piscina e sauna. Isso tem um preço: quanto custa uma inscrição só ficas a saber quando visitas o clube.
+O Holmes Place é uma cadeia de clubes de fitness premium com clubes em vários países da Europa. Em Portugal está desde 1998, quando abriu o primeiro clube na Quinta da Fonte, em Oeiras, e hoje tem 13 clubes. Todos têm ginásio, piscina e sauna. Isso tem um preço: o Holmes Place não publica os preços online e dá-te uma proposta personalizada por clube.
 
 <h2 id="resumo">Em resumo</h2>
 
@@ -20,13 +20,15 @@ O Holmes Place é uma cadeia de clubes de fitness premium com clubes em vários 
 | --- | --- |
 | **Tipo** | Clube de fitness premium |
 | **Clubes** | 13 em Portugal |
-| **Preço** | Não está online; só é dado quando visitas o clube |
+| **Preço** | Não está online; proposta por clube, conforme o plano |
+| **Aderir** | Online ou no clube |
+| **Vários clubes** | <span class="ja" aria-hidden="true">✓</span> Adesão regional ou multi-clube no mundo, a pedido |
 | **Aulas** | <span class="ja" aria-hidden="true">✓</span> Mais de 120 por semana, incluídas |
 | **Piscina e sauna** | <span class="ja" aria-hidden="true">✓</span> Em todos os clubes |
-| **Experimentar** | <span class="ja" aria-hidden="true">✓</span> Treino experimental de um dia |
+| **Experimentar** | <span class="ja" aria-hidden="true">✓</span> Treino experimental de um dia; passes de um dia conforme o clube |
 | **No estrangeiro** | <span class="ja" aria-hidden="true">✓</span> Também na Alemanha, Áustria, Suíça e Grécia |
 
-<p class="klein">Fonte: <a href="https://www.holmesplace.com/pt/en/about-us">holmesplace.com</a> (outubro de 2026). Confirma sempre a situação atual com o Holmes Place.</p>
+<p class="klein">Fonte: <a href="https://www.holmesplace.com/pt/en/about-us">holmesplace.com</a> e as perguntas frequentes (dezembro de 2026). Confirma sempre a situação atual com o Holmes Place.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.holmesplace.com/pt/pt">Ir para o site da Holmes Place</a>
@@ -42,16 +44,41 @@ Segundo o Holmes Place, todos os clubes em Portugal têm:
 
 Todas as inscrições dão acesso a todas as aulas e a todas as instalações. Também há personal training, fisioterapia e nutrição. Muitos clubes têm ainda um SPA (também para não sócios), um estúdio de pilates e um clube para crianças.
 
+<h2 id="lista">Os 13 clubes</h2>
+
+| Zona | Clubes |
+| --- | --- |
+| **Lisboa** | Alvalade, Amoreiras, Avenida Defensores de Chaves, Palácio Sottomayor |
+| **Arredores de Lisboa** | Miraflores (Algés), Oeiras, Quinta da Fonte (Oeiras), Tejo (Amadora), Quinta da Beloura (Sintra), Cascais |
+| **Norte** | Boavista (Porto), Vila Nova de Gaia, Braga |
+
+<p class="klein">Segundo holmesplace.com, dezembro de 2026. O horário muda por clube; alguns abrem às 6h30 nos dias úteis.</p>
+
 <h2 id="preco">Quanto custa o Holmes Place?</h2>
 
-O Holmes Place não mostra preços online. Quanto custa uma inscrição só ficas a saber quando passas pelo clube. Como cadeia premium, é mais caro do que uma cadeia de ginásios normal. Queres experimentar primeiro? No site podes pedir um treino experimental de um dia.
+O Holmes Place não mostra preços online. Segundo o Holmes Place, o preço depende do clube, do plano e dos serviços incluídos. Escolhes o clube no site e pedes uma proposta personalizada, ou aderes diretamente online. Vê também se a tua empresa tem acordo com o Holmes Place. Como cadeia premium, é mais caro do que uma cadeia de ginásios normal. Queres experimentar primeiro? No site podes pedir um treino experimental de um dia.
+
+- **Incluído na adesão:** um pack de boas-vindas com uma massagem e uma avaliação inicial personalizada.
+- **Holmes Place PLUS:** uma adesão nova com 1 clube Holmes Place e aulas ilimitadas de Pilates Reformer em todas as boutiques PILAT3S em Portugal (exceto nos clubes de Cascais e Gaia). Pergunta o preço na receção.
+- **Extras:** cacifo para alugar, personal training, fisioterapia, nutrição e SPA.
 
 Pergunta na visita:
 
 - **Duração:** durante quanto tempo ficas preso e qual é o prazo de cancelamento?
 - **Custos únicos:** há taxa de inscrição?
 - **Vários clubes:** podes treinar também noutros clubes?
-- **Promoções:** há alguma oferta especial neste momento?
+- **Empresa:** a tua empresa tem acordo com o Holmes Place?
+- **Pilates Reformer:** compensa o Holmes Place PLUS, se também queres ir à PILAT3S?
+
+<h3>O Holmes Place é para ti?</h3>
+
+| Se… | Então |
+| --- | --- |
+| queres piscina, sauna e muitas aulas no mesmo sítio, e vais várias vezes por semana | **Holmes Place** |
+| fazes Pilates Reformer e treino no ginásio | **Holmes Place PLUS** |
+| só queres um ginásio barato | [Element Gyms](/pt/element-gyms/): desde 2,99 € por semana |
+| queres variar entre estúdios, sem fidelização | [ClassPass](/pt/classpass/) ou [Urban Sports Club](/pt/urban-sports-club/) |
+| treinas em vários países | **Adesão multi-clube**: o Holmes Place também está na Alemanha, Áustria, Suíça e Grécia |
 
 <h2 id="cancelar">Como cancelar</h2>
 
@@ -94,14 +121,28 @@ Ideal se gostas de variar e treinas uma a três vezes por semana. Cancelas quand
 <details open>
 <summary>Porque é que os preços do Holmes Place não estão online?</summary>
 
-O Holmes Place só dá o preço quando visitas o clube. Por isso, conta com uma visita antes de decidires.
+O preço depende do clube, do plano e dos serviços incluídos. Pedes uma proposta personalizada no site ou no clube.
 
 </details>
 
 <details>
 <summary>Posso experimentar o Holmes Place?</summary>
 
-Sim. No site do Holmes Place podes pedir um treino experimental de um dia.
+Sim. No site do Holmes Place podes pedir um treino experimental de um dia. Alguns clubes vendem também passes de um dia.
+
+</details>
+
+<details>
+<summary>Posso treinar em todos os clubes Holmes Place?</summary>
+
+Sim, com uma adesão regional ou multi-clube. Pede uma proposta num dos clubes. Também há uma opção para clubes Holmes Place noutros países.
+
+</details>
+
+<details>
+<summary>O que é o Holmes Place PLUS?</summary>
+
+Uma adesão com 1 clube Holmes Place e aulas ilimitadas de Pilates Reformer em todas as boutiques PILAT3S em Portugal. Não está disponível nos clubes de Cascais e Gaia. O preço sabes na receção do clube.
 
 </details>
 

@@ -5,7 +5,7 @@ path: "/uk/anytime-fitness/"
 description: "How much is Anytime Fitness in the UK? Prices are set per club, for example from £39.95 a month in Manchester Central. 12, 6 or 3-month agreements or rolling monthly, key fee, students and cancelling."
 lang: en
 land: uk
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Anytime Fitness"
 kicker: "Provider: gym"
 ---
@@ -35,7 +35,7 @@ Anytime Fitness is a chain of small gyms that are open 24 hours a day, with more
 
 <h2 id="prices">Prices: two examples</h2>
 
-Anytime Fitness has no national price list: each club sets its own. At Anytime Fitness Aldgate in London, these were the prices in November 2026:
+Anytime Fitness has no national price list: each club sets its own. At Anytime Fitness Aldgate in London, these were the prices in December 2026:
 
 | Membership | Price |
 | --- | --- |
@@ -64,7 +64,44 @@ Ask your own club about:
 - the key fee or joining fee
 - a student discount
 
-<p class="klein">Prices from November 2026, without temporary offers.</p>
+<p class="klein">Aldgate: December 2026. Manchester Central: November 2026. Without temporary offers.</p>
+
+<h2 id="year">What you pay in a year</h2>
+
+Including the one-off key or joining fee, this is roughly what one year costs if you keep your membership for twelve months:
+
+| Club and membership | Per month | First year |
+| --- | --- | --- |
+| Aldgate, 12-month agreement | £44.99 | £579.88 |
+| Aldgate, rolling monthly | £59.99 | £759.88 |
+| Manchester Central, 12-month agreement | £39.95 | £509.40 |
+| Manchester Central, rolling monthly | £47.95 | £605.40 |
+| Manchester Central, student | £35.95 | £456.40 |
+
+<h3>What does no contract cost you?</h3>
+
+Rolling monthly costs **£180 more a year at Aldgate** and **£96 more in Manchester Central** than a 12-month agreement. If you are sure you will train all year, the agreement is cheaper. If you might stop, move or travel for months, rolling monthly can still be the cheaper choice: stop after five months at Aldgate and you have paid about £340 (£299.95 plus the key), while a 12-month agreement keeps running until the end of its term.
+
+<p class="klein">First year = 12 × monthly price + key or joining fee. Aldgate key £40, Manchester Central joining fee £30 (students £25).</p>
+
+<h2 id="choose">Which membership suits you?</h2>
+
+| You … | Best fit |
+| --- | --- |
+| train at least twice a week and stay put for a year | 12-month agreement |
+| are not sure yet, or might move | Rolling monthly |
+| want to try it for a season | 3 or 6-month agreement, if your club offers it |
+| study | Ask your club for the student price or discount |
+| travel a lot for work | Any Anytime membership: you can use clubs worldwide |
+| mainly want the cheapest gym near you | Compare with PureGym, which starts from £18.99 a month off-peak |
+
+<h3>Before you sign up</h3>
+
+- Ask what the key fee or joining fee is.
+- Check the notice period for rolling monthly (Manchester Central: one calendar month).
+- Ask whether you can freeze, and what it costs.
+- Check the staffed hours if you want help or an induction.
+- Visit at the time you will usually train, to see how busy it is.
 
 <h2 id="cancel">Cancelling and freezing</h2>
 
@@ -113,7 +150,21 @@ No contract, good if you like switching between studios. Read [All about ClassPa
 <details open>
 <summary>How much is Anytime Fitness?</summary>
 
-It depends on the club. In Manchester Central, a 12-month agreement costs £39.95 a month and a rolling monthly contract £47.95, plus a £30 joining fee. At Aldgate in London you pay £44.99 and £59.99, plus £40 for your key (November 2026).
+It depends on the club. In Manchester Central, a 12-month agreement costs £39.95 a month and a rolling monthly contract £47.95, plus a £30 joining fee. At Aldgate in London you pay £44.99 and £59.99, plus £40 for your key (Aldgate December 2026, Manchester November 2026).
+
+</details>
+
+<details>
+<summary>Is rolling monthly worth it at Anytime Fitness?</summary>
+
+It costs more per month: at Aldgate £59.99 instead of £44.99, about £180 more a year. It is worth it if you are not sure you will keep going for a full year, because you can stop with your club's notice period instead of paying until the end of an agreement.
+
+</details>
+
+<details>
+<summary>Is Anytime Fitness cheaper than PureGym?</summary>
+
+Usually not. PureGym starts from £18.99 a month off-peak, while the two Anytime Fitness clubs above charge £39.95 to £59.99. You pay more for small, quieter gyms open 24/7 and access to clubs worldwide.
 
 </details>
 

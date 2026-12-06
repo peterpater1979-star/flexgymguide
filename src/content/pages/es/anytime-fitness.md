@@ -4,7 +4,7 @@ path: "/es/anytime-fitness/"
 description: "Todo sobre Anytime Fitness en España: gimnasios abiertos 24 horas en Madrid, Barcelona, Valencia, Málaga y Palma, acceso a clubes de todo el mundo, cuotas por club, permanencia y cómo darse de baja."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "Anytime Fitness"
 kicker: "Proveedor: gimnasio"
 ---
@@ -19,13 +19,13 @@ Anytime Fitness es una cadena de gimnasios pequeños, abiertos las 24 horas, con
 | --- | --- |
 | **Tipo** | Gimnasio abierto 24 horas, con personal en horario de oficina |
 | **Clubes en España** | Unos 60, entre otros en Madrid, Barcelona, Valencia, Málaga y Palma |
-| **Precio** | Según el club. De media 49,90 € al mes según Anytime Fitness |
+| **Precio** | Según el club. De media 49,90 € al mes según Anytime Fitness; en Madrid desde 42,90 € (diciembre de 2026) |
 | **Permanencia** | Según el club; algunos ofrecen 6, 12 o 18 meses |
 | **Horario** | <span class="ja" aria-hidden="true">✓</span> 24 horas, todos los días |
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Acceso a más de 6.000 clubes en todo el mundo |
 | **Estudiantes** | Descuento en algunos clubes |
 
-<p class="klein">Fuente: anytimefitness.com, las preguntas frecuentes y las páginas de los clubes (noviembre de 2026). Cada club fija sus precios: pregunta siempre la cuota, la matrícula y la permanencia en tu club.</p>
+<p class="klein">Fuente: anytimefitness.com, las preguntas frecuentes y las páginas de los clubes (noviembre y diciembre de 2026). Cada club fija sus precios: pregunta siempre la cuota, la matrícula y la permanencia en tu club.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.anytimefitness.com/es-es">Ir a la web de Anytime Fitness</a>
@@ -33,12 +33,47 @@ Anytime Fitness es una cadena de gimnasios pequeños, abiertos las 24 horas, con
 
 <h2 id="cuotas">Cuotas</h2>
 
-Anytime Fitness no publica precios en su web: cada club fija la cuota mensual, la matrícula y el precio de la llave. Según Anytime Fitness, la cuota media en España es de 49,90 € al mes. Algunos clubes ofrecen contratos de 6, 12 o 18 meses, otros también sin permanencia. Pregunta en tu club antes de apuntarte:
+Anytime Fitness no publica una tarifa única: cada club fija la cuota mensual, la matrícula y el precio de la llave. Según Anytime Fitness, la cuota media en España es de 49,90 € al mes. Algunos clubes ofrecen contratos de 6, 12 o 18 meses, otros también sin permanencia. Algunos clubes sí ponen un precio en su página:
 
-- la cuota mensual, con y sin permanencia
-- la matrícula y el precio de la llave
-- si hay descuento para estudiantes
-- el preaviso para darte de baja
+| Club | Cuota | Qué incluye |
+| --- | --- | --- |
+| **Madrid Ciudad Universitaria** | Desde 44,90 € al mes | Cuota mensual |
+| **Madrid Bravo Murillo** | 42,90 € al mes («Cuota Contigo») | 12 meses de seguimiento: rutina e informe de condición física cada mes |
+| **Media en España** | 49,90 € al mes | Según Anytime Fitness |
+
+<p class="klein">Fuente: las páginas de los clubes en anytimefitness.com (diciembre de 2026). Sin ofertas temporales. El precio de la llave no aparece en la web: pregúntalo en el club.</p>
+
+<h2 id="ano">Lo que pagas en un año</h2>
+
+| | Al mes | En un año (12 cuotas) |
+| --- | --- | --- |
+| **Anytime Fitness Bravo Murillo** | 42,90 € | 514,80 € |
+| **Anytime Fitness Ciudad Universitaria** | desde 44,90 € | desde 538,80 € |
+| **Anytime Fitness, media en España** | 49,90 € | 598,80 € |
+| **Basic-Fit Comfort, contrato anual** | 24,99 € cada 4 semanas | 324,87 € |
+| **Basic-Fit Comfort Flex, sin permanencia** | 29,98 € cada 4 semanas | 409,73 € con inscripción |
+
+<p class="klein">Sin la matrícula y la llave de Anytime Fitness, que dependen del club. Basic-Fit: 13 cuotas de 4 semanas al año (octubre de 2026).</p>
+
+Anytime Fitness cuesta en Madrid unos 100 a 200 € más al año que Basic-Fit. A cambio tienes un gimnasio más pequeño y tranquilo, abierto las 24 horas, con un coach en horario de oficina y acceso a clubes en todo el mundo.
+
+<h3>¿Para quién es?</h3>
+
+| Si… | Mejor opción |
+| --- | --- |
+| entrenas de noche o muy temprano | Anytime Fitness: abierto 24 horas, todos los días |
+| viajas mucho, también fuera de Europa | Anytime Fitness: entras en clubes de todo el mundo |
+| quieres un plan y seguimiento de un coach | Anytime Fitness, por ejemplo la «Cuota Contigo» de Bravo Murillo |
+| buscas lo más barato | [Basic-Fit](/es/basic-fit/) |
+| no quieres permanencia y te gustan las clases | [ClassPass](/es/classpass/) |
+
+<h3>Antes de apuntarte</h3>
+
+- Pregunta la cuota mensual, con y sin permanencia, y cuántos meses dura el contrato.
+- Pregunta la matrícula y el precio de la llave.
+- Pregunta si hay descuento para estudiantes.
+- Pregunta el preaviso para darte de baja y si puedes pausar.
+- Pide una sesión de prueba gratis en el club para ver las máquinas y lo lleno que está a tu hora.
 
 <h2 id="ciudades">¿En qué ciudades?</h2>
 
@@ -101,7 +136,21 @@ Sin permanencia, ideal si te gusta variar entre estudios. Pruebas 10 sesiones gr
 <details open>
 <summary>¿Cuánto cuesta Anytime Fitness?</summary>
 
-Depende del club. Según Anytime Fitness, la cuota media en España es de 49,90 € al mes (noviembre de 2026). Pregunta en tu club la cuota, la matrícula y el precio de la llave.
+Depende del club. Según Anytime Fitness, la cuota media en España es de 49,90 € al mes. En Madrid, Bravo Murillo cobra 42,90 € al mes y Ciudad Universitaria desde 44,90 € (diciembre de 2026). Pregunta en tu club la cuota, la matrícula y el precio de la llave.
+
+</details>
+
+<details>
+<summary>¿Anytime Fitness tiene permanencia?</summary>
+
+Depende del club. Algunos ofrecen contratos de 6, 12 o 18 meses, otros también una cuota sin permanencia. La «Cuota Contigo» de Bravo Murillo, por ejemplo, incluye 12 meses de seguimiento. Pregunta siempre cuánto dura el contrato y el preaviso para darte de baja.
+
+</details>
+
+<details>
+<summary>¿Puedo probar Anytime Fitness gratis?</summary>
+
+Sí, en la página de cada club puedes pedir una prueba gratis. Aprovéchala para ir a la hora a la que vas a entrenar de verdad.
 
 </details>
 

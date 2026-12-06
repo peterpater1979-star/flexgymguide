@@ -5,7 +5,7 @@ path: "/es/dreamfit/"
 description: "Precios de Dreamfit: DREAM desde 42,90 € al mes sin permanencia, PASS para todos los clubes, 45 € de inscripción, pase puntual de 15 €, la baja y los 26 clubes."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "Dreamfit"
 kicker: "Proveedor: gimnasio"
 ---
@@ -27,7 +27,7 @@ Dreamfit es una cadena española de gimnasios grandes, con 26 clubes, casi la mi
 | **Horario** | En general de lunes a viernes de 6:00 a 23:00, no 24 horas |
 | **Edad mínima** | 14 años, con autorización de padre, madre o tutor hasta los 18 |
 
-<p class="klein">Fuente: <a href="https://www.dreamfit.es/">dreamfit.es</a>, sus preguntas frecuentes y la página de alta de dos clubes (noviembre de 2026). Comprueba siempre el precio de tu club con Dreamfit.</p>
+<p class="klein">Fuente: <a href="https://www.dreamfit.es/">dreamfit.es</a>, sus preguntas frecuentes y la página de alta de varios clubes (noviembre y diciembre de 2026). Comprueba siempre el precio de tu club con Dreamfit.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.dreamfit.es/">Ir a la web de Dreamfit</a>
@@ -40,7 +40,7 @@ Con **DREAM** entrenas en tu propio club. Algunos clubes tienen además una cuot
 | Club | DREAM (tu club) | Todos los clubes | Inscripción |
 | --- | --- | --- | --- |
 | **Aluche** (Madrid) | 42,90 € al mes | PASS 46,90 € al mes | 45 € |
-| **Majadahonda** (Madrid) | 44,90 € al mes | PLUS 54,90 € al mes, con zona recovery | 45 € |
+| **Majadahonda** (Madrid) | 44,90 € al mes | PLUS 54,90 € al mes, con zona recovery (noviembre; en diciembre no aparecía en la página de alta) | 45 € |
 | **Sant Boi** (cerca de Barcelona) | 44,90 € al mes | PASS 46,90 € al mes | 45 € |
 
 - **Clases:** más de 600 clases colectivas al mes, también Les Mills y Hyrox, sin pago extra. También un análisis InBody. Las reservas en la app, hasta 14 días antes.
@@ -49,7 +49,42 @@ Con **DREAM** entrenas en tu propio club. Algunos clubes tienen además una cuot
 - **Pago:** el primer mes y la inscripción con tarjeta o en efectivo, después por domiciliación bancaria. Si te apuntas a mitad de mes, pagas la parte proporcional.
 - **Toalla:** obligatoria en todo el gimnasio, también en clases y sauna.
 
-<p class="klein">Precios de las páginas de alta de Dreamfit Aluche, Majadahonda y Sant Boi, noviembre de 2026.</p>
+<p class="klein">Precios de las páginas de alta de Dreamfit Aluche y Majadahonda (comprobados de nuevo en diciembre de 2026, sin cambios) y Sant Boi (noviembre de 2026). Sin ofertas temporales en la inscripción.</p>
+
+<h2 id="ano">Lo que pagas en un año</h2>
+
+| | Al mes | Primer año, con inscripción |
+| --- | --- | --- |
+| **DREAM Aluche** | 42,90 € | 559,80 € |
+| **DREAM Majadahonda o Sant Boi** | 44,90 € | 583,80 € |
+| **PASS Aluche o Sant Boi** (todos los clubes) | 46,90 € | 607,80 € |
+| **Pase puntual, 2 veces al mes** | 30 € | 360 € |
+
+<p class="klein">12 cuotas + 45 € de inscripción. Precios de diciembre de 2026 (Sant Boi: noviembre).</p>
+
+**¿Cuota o pase puntual?** Con el pase puntual de 15 € pagas por día. Si vas tres veces al mes o más, la cuota DREAM ya sale más barata.
+
+**¿Y en verano?** Dreamfit no tiene pausa. Si no vas a entrenar dos meses, darte de baja y volver cuesta 45 € de inscripción, menos que dos cuotas (unos 86 €). Pero solo vuelves si hay plaza: en clubes llenos hay lista de espera.
+
+<h3>¿Qué cuota te conviene?</h3>
+
+| Si… | Mejor opción |
+| --- | --- |
+| entrenas siempre en el mismo club | **DREAM** |
+| vives en un sitio y trabajas en otro con Dreamfit | **PASS**: solo 4 € más al mes en Aluche y Sant Boi |
+| quieres muchas clases incluidas (Les Mills, Hyrox) | Dreamfit: más de 600 clases al mes sin pago extra |
+| buscas lo más barato | [VivaGym](/es/vivagym/) o [Basic-Fit](/es/basic-fit/) |
+| entrenas a medianoche | Otra cadena: Dreamfit no abre 24 horas. Mira [Anytime Fitness](/es/anytime-fitness/) |
+| quieres variar entre estudios | [ClassPass](/es/classpass/) |
+
+<h3>Antes de apuntarte</h3>
+
+- Prueba el club con un pase puntual a la hora a la que vas a entrenar.
+- Comprueba la cuota y si tu club tiene PASS o PLUS.
+- Pregunta qué tiene tu club: sauna, baño turco, piscina de agua fría, parking.
+- Lleva siempre toalla: es obligatoria en todo el gimnasio.
+- Apunta la fecha: la baja, antes del día 20, en recepción o en el área personal.
+
 
 <h2 id="ciudades">¿En qué ciudades?</h2>
 
@@ -123,7 +158,7 @@ No. Pagas mes a mes y te das de baja antes del día 20 del mes; así ya no pagas
 <details>
 <summary>¿Cuánto cuesta Dreamfit?</summary>
 
-DREAM cuesta de 42,90 a 44,90 € al mes según el club, más 45 € de inscripción. Para entrar en todos los clubes pagas más: PASS 46,90 € en Aluche y Sant Boi, PLUS 54,90 € en Majadahonda (noviembre de 2026).
+DREAM cuesta de 42,90 a 44,90 € al mes según el club, más 45 € de inscripción. Para entrar en todos los clubes pagas más: PASS 46,90 € en Aluche y Sant Boi (diciembre de 2026). En un año, con inscripción, DREAM cuesta de 559,80 a 583,80 €.
 
 </details>
 
@@ -138,6 +173,20 @@ Sí, con un pase puntual de 15 €. No hace falta hacerte socio.
 <summary>¿Puedo pausar mi cuota de Dreamfit?</summary>
 
 No. Dreamfit no tiene excedencia. Si dejas de entrenar un tiempo, te das de baja y al volver pagas otra vez la inscripción.
+
+</details>
+
+<details>
+<summary>¿Vale la pena darme de baja en verano?</summary>
+
+Si no entrenas dos meses o más, muchas veces sí: volver cuesta 45 € de inscripción, menos que dos cuotas. Pero en clubes llenos hay lista de espera, así que pregunta antes en tu club.
+
+</details>
+
+<details>
+<summary>¿Qué diferencia hay entre DREAM y PASS?</summary>
+
+Con DREAM entras solo en tu club. Con PASS entras en todos los Dreamfit de España y reservas clases en cualquiera de ellos con la app. En Aluche y Sant Boi PASS cuesta 4 € más al mes.
 
 </details>
 

@@ -1,31 +1,32 @@
 ---
 title: "Jims: abonnementen, prijzen en groepslessen in België"
 path: "/be/jims/"
-description: "Alles over Jims in België: meer dan 80 clubs, Fitness, Group of All-in, prijzen per 4 weken, jongerentarief, flexibel opzegbaar en gratis probeerdag."
+description: "Alles over Jims in België: meer dan 75 clubs, Fitness, Group of All-in, doorlopend, flexibel of prepaid, wat je per jaar betaalt, jongerentarief en gratis probeerdag."
 lang: nl
 land: be
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Jims"
 kicker: "Aanbieder: sportschoolketen"
 ---
 
 <div class="fotobanner smal foto-jims" role="img" aria-label="Sportschool"></div>
 
-Jims is een Belgische sportschoolketen met meer dan 80 clubs in België. Je kiest alleen fitness, of ook groepslessen met een coach, zoals Small Group Training en de "Cubes" voor bijvoorbeeld indoor cycling. Er is een flexibel abonnement dat je met 4 weken opzegtermijn stopzet.
+Jims is een Belgische sportschoolketen met meer dan 75 clubs in België. Je kiest alleen fitness, of ook groepslessen met een coach, zoals Small Group Training en de "Cubes" voor bijvoorbeeld indoor cycling. Er is een flexibel abonnement dat je met 4 weken opzegtermijn stopzet.
 
 <h2 id="kort">In het kort</h2>
 
 | | Jims |
 | --- | --- |
 | **Soort** | Sportschoolketen met groepslessen |
-| **Clubs** | Meer dan 80 in België |
+| **Clubs** | Meer dan 75 in België |
 | **Prijs** | Vanaf € 39,99 per 4 weken |
-| **Zonder lang contract** | <span class="ja" aria-hidden="true">✓</span> Flexibel abonnement, 4 weken opzegtermijn |
+| **Zonder lang contract** | <span class="ja" aria-hidden="true">✓</span> Flexibel abonnement (€ 10 per 4 weken duurder), 4 weken opzegtermijn |
+| **Pauzeren** | <span class="ja" aria-hidden="true">✓</span> Tot 8 weken per jaar, via de app |
 | **Jongeren onder 25** | € 10 per 4 weken minder |
-| **Inschrijfkosten** | Normaal € 50, tijdens acties vaak gratis |
+| **Inschrijfkosten** | € 50 bij doorlopend en flexibel; geen bij prepaid |
 | **Proberen** | <span class="ja" aria-hidden="true">✓</span> Eén gratis probeerdag per jaar |
 
-<p class="klein">Bron: <a href="https://www.jims.be/nl/tarieven">jims.be</a> (oktober 2026). Controleer de actuele prijs altijd bij Jims.</p>
+<p class="klein">Bron: <a href="https://www.jims.be/nl/tarieven">jims.be/nl/tarieven</a> (december 2026). Controleer de actuele prijs altijd bij Jims.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.jims.be/">Naar de website van Jims</a>
@@ -35,17 +36,96 @@ Jims is een Belgische sportschoolketen met meer dan 80 clubs in België. Je kies
 
 | Abonnement | Per 4 weken | Onder 25 | Wat je krijgt |
 | --- | --- | --- | --- |
-| **Fitness** | Vanaf € 39,99 | € 29,99 | Fitness in de club |
+| **Fitness** | Vanaf € 39,99 | € 29,99 | Onbeperkt fitnessen, 7/7 toegang tot alle clubs, coach in de club, app met trainingsschema's, (infrarood)sauna en lounge |
 | **Group** | Vanaf € 49,99 | € 39,99 | Fitness plus onbeperkt groepslessen, Small Group Training en Cubes |
-| **All-in** | Vanaf € 59,99 | € 49,99 | Het ruimste abonnement; wat erbij zit staat op jims.be |
+| **All-in** | Vanaf € 59,99 | € 49,99 | Alles van Group, plus coachingstraject op maat (intake, health check, trainingsplan, opvolging om de 6 weken) en drankenformule |
 
-Jims biedt ook een jaarabonnement en een prepaid-pas. Een dagpas kost € 15 in de club; schrijf je je daarna in, dan krijg je dat bedrag terug als korting.
+De Cubes zijn ruimtes voor premium groepslessen: Cycling, Boxing, Body & mind en Performance (Hyrox).
+
+<h3 id="looptijd">Doorlopend, flexibel of prepaid</h3>
+
+Na je abonnement kies je een looptijd. Voor Fitness:
+
+| Looptijd | Prijs | Inschrijving | Voorwaarden |
+| --- | --- | --- | --- |
+| **Doorlopend** | € 39,99 per 4 weken | € 50 | Minimaal 52 weken |
+| **Flexibel** | € 49,99 per 4 weken | € 50 | Elk moment opzegbaar, 4 weken opzegtermijn |
+| **Prepaid 1 maand** | € 70 | Geen | Eén keer betalen, geen afschrijving |
+| **Prepaid 3 maanden** | € 195 | Geen | |
+| **Prepaid 6 maanden** | € 325 | Geen | |
+| **Prepaid 12 maanden** | € 520 | Geen | Met pauzeoptie |
+
+Bij doorlopend, flexibel en prepaid 12 maanden kun je tot 8 weken per jaar pauzeren, per dag of per week, via de app. Een dagpas kost € 15; word je daarna lid, dan krijg je dat bedrag terug als korting.
+
+<p class="klein">Prijzen Fitness, december 2026, zonder tijdelijke promoties. Group en All-in kosten telkens € 10 per 4 weken meer.</p>
+
+<h2 id="jaar">Wat je in een jaar betaalt</h2>
+
+| Fitness | Eerste jaar |
+| --- | --- |
+| **Prepaid 12 maanden** | € 520 |
+| **Doorlopend** (13 × € 39,99 + € 50) | € 569,87 |
+| **Flexibel** (13 × € 49,99 + € 50) | € 699,87 |
+| **Doorlopend, onder 25** (13 × € 29,99 + € 50) | € 439,87 |
+
+<p class="klein">Een jaar telt 13 periodes van 4 weken.</p>
+
+Weet je zeker dat je een jaar blijft? Dan is prepaid 12 maanden het goedkoopst: geen inschrijving, en ongeveer € 50 minder dan doorlopend. Flexibel kost € 130 per jaar meer dan doorlopend; dat is de prijs van de vrijheid om elk moment te stoppen. Blijf je maar een paar maanden, dan is prepaid vaak voordeliger: 3 maanden prepaid kost € 195, flexibel kost voor ongeveer dezelfde tijd € 199,97 inclusief inschrijving.
+
+<h3>Wat past bij jou?</h3>
+
+| Als je … | Kies |
+| --- | --- |
+| zeker een jaar blijft en in één keer wilt betalen | **Prepaid 12 maanden** |
+| liever per 4 weken betaalt en een jaar blijft | **Doorlopend**: minimaal 52 weken |
+| niet weet hoe lang je blijft | **Flexibel**: elk moment opzegbaar |
+| een paar maanden in de stad bent (stage, Erasmus) | **Prepaid 1, 3 of 6 maanden** |
+| onder 25 bent | Jongerentarief: € 10 per 4 weken minder |
+| vooral groepslessen wilt | **Group**: € 10 meer voor lessen, Small Group en Cubes |
+
+<h3>Voor je je inschrijft</h3>
+
+- Vraag de gratis probeerpas aan (één per persoon per jaar) en ga op het uur dat je echt zou sporten.
+- De prijzen op jims.be zijn vanaf-prijzen: check de prijs voor jouw club.
+- Kies eerst het abonnement (Fitness, Group, All-in), daarna pas de looptijd.
+- Let op de minimale looptijd van 52 weken bij doorlopend.
+- Check of jouw club de Cubes of sauna heeft die je wilt.
 
 Opzeggen, stap voor stap: [Jims opzeggen](/be/jims-opzeggen/).
 
 <h2 id="classpass">Jims of ClassPass?</h2>
 
 Ga je drie keer per week of vaker naar dezelfde club? Dan is een abonnement bij Jims meestal voordeliger. Wil je afwisselen tussen yoga, pilates, boksen en spinning bij verschillende studio's, of sport je één tot drie keer per week? Dan past ClassPass vaak beter. Lees [Sportpas of abonnement?](/nl/sportpas-of-abonnement/)
+
+## Veelgestelde vragen
+
+<details open>
+<summary>Wat kost Jims?</summary>
+
+Fitness kost vanaf € 39,99 per 4 weken met een doorlopend abonnement (minimaal 52 weken), of € 49,99 flexibel, plus € 50 inschrijving. Group en All-in kosten € 10 en € 20 meer. Onder 25 betaal je € 10 per 4 weken minder (december 2026).
+
+</details>
+
+<details>
+<summary>Kan ik Jims maandelijks opzeggen?</summary>
+
+Ja, met het flexibele abonnement: je zegt elk moment op, met 4 weken opzegtermijn. Het doorlopende abonnement is goedkoper, maar loopt minimaal 52 weken.
+
+</details>
+
+<details>
+<summary>Kan ik mijn abonnement pauzeren?</summary>
+
+Ja, tot 8 weken per jaar bij een doorlopend of flexibel abonnement en bij prepaid 12 maanden. Je regelt het zelf in de app, per dag of per week.
+
+</details>
+
+<details>
+<summary>Kan ik Jims gratis proberen?</summary>
+
+Ja, met de gratis probeerpas: één dag onbeperkt fitnessen en groepslessen, één keer per persoon per jaar. Daarna kost een dagpas € 15.
+
+</details>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.jims.be/">Naar de website van Jims</a>
