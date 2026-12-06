@@ -132,7 +132,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .fotobanner.smal.foto-episod { height: 340px; background-position: 50% 35%; }
 .foto-planete-fitness { --foto: url(/img/foto/planete-fitness.webp); --foto-pos: 30% 40%; background-position: 30% 40%; }
 .foto-planete-fitness-pagina { --foto: url(/img/foto/planete-fitness-pagina.webp); background-position: 50% 55%; }
-.fotobanner.smal.foto-planete-fitness { height: 340px; background-position: 30% 55%; }
+.fotobanner.smal.foto-planete-fitness { height: 340px; background-position: 30% 100%; }
 /* hogere banners voor deze aanbieders (Peter 6-12): sporters volledig in beeld */
 @media (min-width: 641px) { .fotobanner.smal.foto-neoness, .fotobanner.smal.foto-neoness-2, .fotobanner.smal.foto-magic-form, .fotobanner.smal.foto-magic-form-pagina, .fotobanner.smal.foto-wefit-club, .fotobanner.smal.foto-wefit-club-pagina, .fotobanner.smal.foto-vita-liberte, .fotobanner.smal.foto-vita-liberte-pagina, .fotobanner.smal.foto-episod, .fotobanner.smal.foto-episod-pagina, .fotobanner.smal.foto-planete-fitness, .fotobanner.smal.foto-planete-fitness-pagina { height: 400px; } }
 .foto-kieser { --foto: url(/img/foto/kieser.webp); }
