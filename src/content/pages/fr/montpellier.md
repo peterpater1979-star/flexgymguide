@@ -95,7 +95,7 @@ Coachs et cours en petits groupes. À Montpellier : un club à Euromédecine. D�
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle de proximité</span></div>
 
 <h3 id="l-orange-bleue-montpellier">L’Orange bleue</h3>
 

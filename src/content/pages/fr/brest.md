@@ -82,7 +82,7 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle coachée</span></div>
 
 <h3 id="l-orange-bleue-brest">L’Orange bleue</h3>
 

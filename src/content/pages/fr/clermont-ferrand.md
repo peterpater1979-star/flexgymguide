@@ -100,7 +100,7 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle de quartier</span></div>
 
 <h3 id="l-orange-bleue-clermont-ferrand">L’Orange bleue</h3>
 

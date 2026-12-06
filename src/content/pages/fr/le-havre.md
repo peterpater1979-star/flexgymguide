@@ -99,7 +99,7 @@ Au Havre, Accrosport a un club quai Frissard, avec musculation, cardio et cours 
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle de proximité</span></div>
 
 <h3 id="l-orange-bleue-le-havre">L’Orange bleue</h3>
 

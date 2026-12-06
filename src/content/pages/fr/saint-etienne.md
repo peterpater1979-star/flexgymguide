@@ -95,7 +95,7 @@ Cours collectifs, ouvert 7j/7. À Saint-Étienne : Centre 2 (rue des Docteurs-Ch
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Cours et coaching</span></div>
 
 <h3 id="l-orange-bleue-saint-etienne">L’Orange bleue</h3>
 

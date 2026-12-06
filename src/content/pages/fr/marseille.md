@@ -113,7 +113,7 @@ Coachs et cours en petits groupes. À Marseille : notamment Vieux-Port, Joliette
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle de quartier</span></div>
 
 <h3 id="l-orange-bleue-marseille">L’Orange bleue</h3>
 

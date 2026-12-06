@@ -50,7 +50,7 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle de proximité</span></div>
 
 <h3 id="l-orange-bleue-reims">L’Orange bleue</h3>
 

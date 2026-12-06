@@ -113,7 +113,7 @@ Coachs et cours en petits groupes. À Lyon : notamment Part-Dieu, Confluence, F�
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle coachée</span></div>
 
 <h3 id="l-orange-bleue-lyon">L’Orange bleue</h3>
 

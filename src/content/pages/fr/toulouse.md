@@ -95,7 +95,7 @@ Coachs et cours en petits groupes. À Toulouse : Matabiau, Capitole et Atlanta, 
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle coachée</span></div>
 
 <h3 id="l-orange-bleue-toulouse">L’Orange bleue</h3>
 
