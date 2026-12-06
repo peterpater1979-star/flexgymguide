@@ -264,7 +264,7 @@ Fitness Park es una cadena de gimnasios francesa con 170 clubes en España. En e
 
 ## VivaGym en Sevilla
 
-VivaGym es una cadena de gimnasios española con más de 240 clubes en España. Eliges entre ONE (tu club), FLEX (los clubes de tu zona) y PRIME (más de 285 clubes en España y Portugal), todas sin permanencia. En el club Madrid Príncipe de Vergara pagas de 32,90 € a 37,90 € al mes; los precios pueden variar según el club.
+VivaGym es una cadena de gimnasios española con más de 240 clubes en España. Eliges entre ONE (tu club), FLEX (los clubes de tu zona) y PRIME (más de 300 clubes en España y Portugal), todas sin permanencia. En el club Madrid Príncipe de Vergara pagas de 32,90 € a 37,90 € al mes; los precios pueden variar según el club.
 
 ### A tener en cuenta
 

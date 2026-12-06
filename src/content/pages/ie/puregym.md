@@ -1,34 +1,66 @@
 ---
 title: "PureGym Ireland: opening in Dublin in 2027"
 path: "/ie/puregym/"
-description: "PureGym is coming to Ireland: the first gym opens in Dublin city centre in early 2027. What we know so far, and where you can train until then."
+description: "PureGym is coming to Ireland: the first gyms are planned on Tara Street (College Square) and in the Parnell Centre in Dublin, early 2027. What we know, and where to train until then."
 lang: en
 land: ie
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "PureGym"
 kicker: "Provider: gym chain"
 ---
 
 <div class="fotobanner smal foto-puregym" role="img" aria-label="Gym"></div>
 
-PureGym is coming to Ireland. The chain has more than 700 gyms, among them in the UK, Denmark and Switzerland. Its first Irish gym is planned for Dublin city centre in early 2027. Until then, there is no PureGym open in Ireland.
+PureGym is coming to Ireland. The chain has more than 700 gyms, among them in the UK, Denmark and Switzerland. Its first Irish gyms are planned for Dublin city centre in early 2027. Until then, there is no PureGym open in Ireland.
 
 <h2 id="short">What we know so far</h2>
 
 | | PureGym Ireland |
 | --- | --- |
 | **Status** | Coming soon, no gym open yet |
-| **First gym** | Dublin city centre, early 2027 |
-| **Address** | Not announced yet |
+| **First gyms** | Dublin city centre, early 2027 |
+| **Planned sites** | College Square, Tara Street, Dublin 2 (planning permission granted); Parnell Centre, Dublin 1 (decision pending) |
 | **Price** | Not confirmed yet |
 | **Contract** | PureGym says its Irish memberships will be without a contract |
-| **Opening hours** | Not confirmed for Ireland |
+| **Opening hours** | 24/7 planned, subject to planning |
+| **Classes** | Unlimited classes promised, with personal trainers in the gym |
 
-<p class="klein">Source: PureGym Ireland website and The Irish Times (July 2026). We update this page as soon as PureGym announces the address and prices.</p>
+<p class="klein">Source: PureGym Ireland website (December 2026), The Irish Times (July and 24 November 2026) and The Irish Post (July 2026). We update this page as soon as PureGym announces the address and prices.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.puregym.com/ie/">Visit the PureGym website</a>
 </div>
+
+<h2 id="sites">The planned gyms</h2>
+
+| Site | Where | Status (November 2026) |
+| --- | --- | --- |
+| **College Square** | Tara Street, Dublin 2, in the tallest building in Ireland | Planning permission granted, open 24 hours |
+| **Parnell Centre** | Parnell Street, Dublin 1, about 500 metres from O'Connell Street; mainly in the basement | Waiting for a decision from Dublin City Council. A local resident objected to 24-hour opening |
+
+PureGym hasn't said which gym opens first, or on what date. Its website only has a form to register your interest.
+
+<h2 id="expect">What to expect</h2>
+
+PureGym says its Irish gyms will be low-cost, with monthly memberships without a contract. In the UK, PureGym works like this:
+
+- **No contract:** you pay monthly and can cancel at any time.
+- **Joining fee:** a small one-off fee when you sign up.
+- **Plans:** a cheaper plan for your home gym, and a dearer one with access to more gyms. In the UK there is also an Off-Peak plan.
+- **Classes:** included in the membership, booked in the app.
+
+Irish prices and plans may be different. Read [PureGym in the UK](/uk/puregym/) for the full picture.
+
+<h3>Wait for PureGym, or join now?</h3>
+
+| If you… | Then |
+| --- | --- |
+| live or work near Tara Street or Parnell Street | Register your interest and join a gym without a contract in the meantime, so you can switch |
+| want to start now | [Flyefit](/ie/flyefit/): €38 a month for one gym, no contract, gyms across Dublin |
+| want the cheapest monthly gym in Dublin | [BD Gyms](/ie/bd-gyms/): €36 a month, no joining fee |
+| like classes in different studios | [ClassPass](/ie/classpass/) |
+
+Tip: whatever you choose, pick a monthly membership without a long contract. Then you can easily switch once PureGym opens near you.
 
 <h2 id="until-then">Where to train until then</h2>
 
@@ -37,14 +69,14 @@ PureGym is coming to Ireland. The chain has more than 700 gyms, among them in th
 
 <h2 id="abroad">PureGym in other countries</h2>
 
-Read how PureGym works in the [United Kingdom](/uk/puregym/), [Denmark](/dk/puregym/) and [Switzerland](/ch/puregym/). Plans and prices in Ireland may be different.
+Read how PureGym works in the [United Kingdom](/uk/puregym/) and [Switzerland](/ch/puregym/). Plans and prices in Ireland may be different.
 
 ## Frequently asked questions
 
 <details open>
 <summary>Is there a PureGym in Ireland?</summary>
 
-Not yet. PureGym plans to open its first Irish gym in Dublin city centre in early 2027.
+Not yet. PureGym plans to open its first Irish gyms in Dublin city centre in early 2027: on Tara Street (College Square, Dublin 2) and possibly in the Parnell Centre (Dublin 1).
 
 </details>
 
@@ -52,6 +84,13 @@ Not yet. PureGym plans to open its first Irish gym in Dublin city centre in earl
 <summary>How much will PureGym cost in Ireland?</summary>
 
 PureGym hasn't confirmed its Irish prices yet. We add them here once they are on the PureGym website.
+
+</details>
+
+<details>
+<summary>Will PureGym in Dublin be open 24/7?</summary>
+
+That is the plan. PureGym says its Irish gyms will be open 24/7, subject to planning. The Tara Street gym has permission as a 24-hour gym. For the Parnell Centre, no decision had been made in November 2026.
 
 </details>
 

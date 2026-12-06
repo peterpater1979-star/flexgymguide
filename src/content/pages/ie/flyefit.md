@@ -5,7 +5,7 @@ path: "/ie/flyefit/"
 description: "Flyefit in Ireland: €38 a month for one gym, €41 for all gyms, €25 joining fee (students €12.50). Day passes, pausing and how to cancel."
 lang: en
 land: ie
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Flyefit"
 kicker: "Provider: gym chain"
 ---
@@ -26,7 +26,7 @@ Flyefit is an Irish gym chain with 22 gyms: most in Dublin, plus Cork and Galway
 | **Day pass** | <span class="ja" aria-hidden="true">✓</span> From €14 |
 | **Abroad** | <span class="nee" aria-hidden="true">✗</span> Ireland only |
 
-<p class="klein">Source: <a href="https://www.flyefit.ie/">flyefit.ie</a>, the Flyefit sign-up page, Help Centre and terms (November 2026). Always check the current price with Flyefit.</p>
+<p class="klein">Source: <a href="https://www.flyefit.ie/">flyefit.ie</a>, the Flyefit sign-up page, Help Centre and terms (December 2026). Always check the current price with Flyefit.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.flyefit.ie/">Visit the Flyefit website</a>
@@ -39,9 +39,33 @@ Flyefit is an Irish gym chain with 22 gyms: most in Dublin, plus Cork and Galway
 | **Membership** (1 gym) | €38 | €114 | €355 |
 | **Flye Roaming** (all gyms) | €41 | €123 | €395 |
 
-- **Joining fee:** normally €25 for every option. Flyefit regularly runs an offer with no joining fee; in November 2026 the home page showed one.
+- **Joining fee:** normally €25 for every option. Flyefit regularly runs an offer with no joining fee; in December 2026 the home page showed one.
 - **Students:** a lower joining fee, and sometimes a lower price for the first months. Show a valid student ID the first time you go, or your membership is cancelled.
 - **Switching gym:** moving a single-gym membership to another gym costs €20. You can upgrade to Flye Roaming in the MYFLYE app.
+
+<h2 id="year">What you pay in a year</h2>
+
+Flyefit has no contract, but paying for a year up front is clearly cheaper than paying monthly. Every three months costs the same as monthly.
+
+| | 12 × monthly | 4 × every 3 months | Yearly | You save with yearly |
+| --- | --- | --- | --- | --- |
+| **Membership** (1 gym) | €456 | €456 | €355 | €101 |
+| **Flye Roaming** (all gyms) | €492 | €492 | €395 | €97 |
+
+Add the €25 joining fee once if there is no offer. Monthly is the better choice if you are not sure you will keep going: stop after four months and you have paid €152 (one gym), against €355 for a year up front. A yearly membership can only be refunded within 14 days if you haven't used the gym.
+
+<p class="klein">Prices from the Flyefit sign-up page, December 2026.</p>
+
+<h2 id="choose">Which option suits you?</h2>
+
+| You … | Best fit |
+| --- | --- |
+| always train at the same gym and know you will keep going | Yearly membership, 1 gym |
+| work and live in different parts of Dublin | Flye Roaming, €3 a month more for all 22 gyms |
+| are not sure yet, or are in Ireland for a few months | Monthly, cancel in the app |
+| study | Monthly with the student joining fee; show your student ID |
+| are only visiting for a few days | Day pass |
+| want different studios and class types | ClassPass instead of a gym membership |
 
 <h2 id="day-pass">Day passes</h2>
 
@@ -91,7 +115,21 @@ No. All memberships are contract-free. You cancel in the MYFLYE app at least 72 
 <details>
 <summary>How much is Flyefit?</summary>
 
-€38 a month for one gym or €41 for all gyms with Flye Roaming, plus a joining fee of €25 unless there is an offer (November 2026).
+€38 a month for one gym or €41 for all gyms with Flye Roaming, plus a joining fee of €25 unless there is an offer (December 2026).
+
+</details>
+
+<details>
+<summary>Is a yearly Flyefit membership worth it?</summary>
+
+If you are sure you will train for a full year, yes: €355 instead of €456 for one gym, a saving of €101. The catch is that you can only get a refund within 14 days, and only if you haven't used the gym.
+
+</details>
+
+<details>
+<summary>Is Flye Roaming worth it?</summary>
+
+Flye Roaming costs €3 a month more and gives you all 22 gyms in Dublin, Cork and Galway. It is worth it if you train near work on weekdays and near home at weekends. Otherwise a single-gym membership is enough; you can upgrade later in the MYFLYE app.
 
 </details>
 

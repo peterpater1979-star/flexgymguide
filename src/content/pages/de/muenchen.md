@@ -5,7 +5,7 @@ path: "/de/muenchen/"
 description: "Flexibel trainieren in München: mit ClassPass zwischen Studios wechseln oder bei Fitness First in 8 Clubs trainieren. So findest du, was zu dir passt."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "München"
 kicker: "Stadtguide München"
 ---
@@ -377,6 +377,37 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 
 <p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 
+<h2 id="jahr">Was kostet ein Jahr Training in München?</h2>
+
+| Angebot | Im Jahr | Bindung |
+| --- | --- | --- |
+| **McFit, 24 Monate** | 298,80 € | 24 Monate |
+| **Basic-Fit Comfort, Jahresvertrag** | 324,87 € | 52 Wochen |
+| **McFit, 12 Monate** | 358,80 € | 12 Monate |
+| **FitX** | 377 € | Monatlich kündbar |
+| **Basic-Fit Comfort Flex** | 454,74 € | 4 Wochen Kündigungsfrist |
+| **all inclusive Fitness, 23 Monate** | 464,40 € | 23 Monate |
+| **clever fit, 12 Monate** (Beispiel) | 583,70 € | 12 Monate |
+| **BEAT81** (4 Workouts im Monat) | 588 € | Kündigung 1 Monat vorher |
+| **McFit Flex** | 637,80 € | Monatlich kündbar |
+| **all inclusive Fitness Flex** | 644,40 € | Monatlich kündbar |
+| **ClassPass Standard** (42 Credits) | 708 € | Jederzeit kündbar |
+| **Rostudios Unlimited** | 948 € | 12 Monate |
+| **Kieser, 24 Monate** | 1.027 € | 24 Monate |
+| **ELEMENTS, 24 Monate** | 1.317 € | 24 Monate |
+
+<p class="klein">McFit, FitX, all inclusive Fitness, BEAT81, ClassPass, Rostudios, Kieser und ELEMENTS: 12 Monate; Basic-Fit und clever fit: 13 Mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (McFit Flex 39 €, FitX 29 €, all inclusive Fitness 45 € Starterpaket ohne die halbjährliche Pauschale, Kieser Einführung ab 199 €, ELEMENTS 69 € Startpaket); bei clever fit ohne Gebühren, die je nach Studio verschieden sind. Fitness First fehlt, weil der Preis je nach Club verschieden ist: siehe [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+
+Ohne Laufzeit zahlst du auch in München mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten, bei all inclusive Fitness rund 180 € gegenüber 23 Monaten, bei Basic-Fit rund 130 €. Eine Ausnahme ist FitX: Dort ist der normale Tarif schon monatlich kündbar. Bist du nur ein Semester oder ein paar Monate in München, sind FitX, ein Flex-Tarif, BEAT81 oder ClassPass am Ende oft günstiger als ein Jahresvertrag, den du nicht ausnutzt.
+
+<h3>Bevor du dich anmeldest</h3>
+
+- Probetraining oder Tagespass nutzen, zur Uhrzeit, zu der du wirklich trainierst (bei Basic-Fit 11,99 €).
+- Startgebühr, Startpaket, Einführung oder Pauschale mitrechnen.
+- Prüfen, ob der Preis pro Woche, pro 4 Wochen oder pro Monat gilt.
+- Bei mehreren Studios einer Kette prüfen, ob dein Tarif in allen Münchner Studios gilt.
+- Kündigungsfrist und Verlängerung nach der Mindestlaufzeit im Vertrag nachlesen.
+
 ## Was passt zu dir in München?
 
 <div class="kolommen">
@@ -436,6 +467,13 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 <summary>Wo gibt es in München viele ClassPass-Studios?</summary>
 
 Vor allem in der Maxvorstadt, in Schwabing, im Glockenbachviertel und in Haidhausen. Eine Auswahl pro Viertel findest du unter [ClassPass in München](/de/classpass-muenchen/).
+
+</details>
+
+<details>
+<summary>Was kostet ein Fitnessstudio in München?</summary>
+
+Am günstigsten trainierst du bei McFit mit 24 Monaten Laufzeit (rund 300 € im Jahr) oder bei Basic-Fit mit Jahresvertrag (rund 325 €). FitX kostet rund 377 € im ersten Jahr und ist trotzdem monatlich kündbar. Boutique-Studios wie Rostudios und Premium-Clubs wie ELEMENTS liegen bei rund 950 bis 1.300 € im Jahr. Die ganze Übersicht findest du unter [Was kostet ein Jahr Training in München?](#jahr).
 
 </details>
 

@@ -5,7 +5,7 @@ path: "/de/frankfurt/"
 description: "Flexibel trainieren in Frankfurt am Main: mit ClassPass zwischen Studios wechseln oder bei Fitness First in 11 Clubs trainieren."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Frankfurt am Main"
 kicker: "Stadtguide Frankfurt am Main"
 ---
@@ -343,6 +343,33 @@ Jeder Club ist ein RED Club oder ein BLACK Club. Mit einer BLACK-Mitgliedschaft 
 
 <p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 
+<h2 id="jahr">Was kostet ein Jahr Training in Frankfurt?</h2>
+
+| Angebot | Im Jahr | Bindung |
+| --- | --- | --- |
+| **McFit, 24 Monate** | 298,80 € | 24 Monate |
+| **Basic-Fit Comfort, Jahresvertrag** | 324,87 € | 52 Wochen |
+| **McFit, 12 Monate** | 358,80 € | 12 Monate |
+| **Basic-Fit Comfort Flex** | 454,74 € | 4 Wochen Kündigungsfrist |
+| **Fitness First RED BASIC, 12 Monate** (Preungesheim) | 462,80 € | 12 Monate |
+| **McFit Flex** | 637,80 € | Monatlich kündbar |
+| **ClassPass Standard** (42 Credits) | 708 € | Jederzeit kündbar |
+| **Fitness First RED BASIC, ohne Laufzeit** (Preungesheim) | 735,80 € | Monatlich kündbar |
+| **Fitness First BLACK, 12 Monate** (Opernplatz) | 1.034,80 € | 12 Monate, alle Clubs |
+| **ELEMENTS, 24 Monate** | 1.317 € | 24 Monate |
+
+<p class="klein">McFit, ClassPass und ELEMENTS: 12 Monate; Basic-Fit: 13 Mal 4 Wochen; Fitness First: 52 Wochen. Mit Startgebühren, soweit wir sie kennen (McFit Flex 39 €, Fitness First ohne Laufzeit 39 € Startgebühr plus 2 × 39 € Trainingspaket, ELEMENTS 69 €); Basic-Fit ohne Startgebühr. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+
+Ohne Vertrag zahlst du in Frankfurt deutlich mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten Laufzeit, bei Fitness First RED BASIC rund 270 €, bei Basic-Fit rund 130 €. Bleibst du sicher ein Jahr, lohnt sich die Laufzeit. Bist du nur ein paar Monate in Frankfurt, etwa für ein Praktikum, ist Flex oder ClassPass am Ende günstiger.
+
+<h3>Bevor du dich anmeldest</h3>
+
+- Probetraining oder Tagespass nutzen, zur Uhrzeit, zu der du wirklich trainierst.
+- Startgebühr und Trainingspaket mitrechnen, vor allem ohne Laufzeit.
+- Prüfen, ob der Preis pro Woche, pro 4 Wochen oder pro Monat gilt.
+- Kündigungsfrist und Verlängerung nach der Mindestlaufzeit im Vertrag nachlesen.
+- Bei Fitness First: RED oder BLACK? Mit BLACK trainierst du in allen Clubs, auch mit Pool.
+
 ## Was passt zu dir in Frankfurt?
 
 <div class="kolommen">
@@ -409,6 +436,13 @@ Vor allem im Nordend, in Bornheim, im Ostend, in Sachsenhausen und in der Innens
 <summary>Welche Fitnessstudios in Frankfurt sind monatlich kündbar?</summary>
 
 McFit und Basic-Fit haben einen Flex-Tarif, und bei clever fit gibt es meist einen monatlich kündbaren Tarif. ClassPass kannst du jederzeit kündigen. Mehr dazu unter [Fitnessstudio ohne Vertrag in Frankfurt](/de/fitnessstudio-ohne-vertrag-frankfurt/).
+
+</details>
+
+<details>
+<summary>Was kostet ein Fitnessstudio in Frankfurt?</summary>
+
+Mit Laufzeit ab rund 25 € im Monat (McFit 24 Monate, Basic-Fit Jahresvertrag), ohne Laufzeit ab rund 35 € pro 4 Wochen (Basic-Fit Flex). Premium-Clubs wie Fitness First BLACK oder ELEMENTS kosten 80 bis 110 € im Monat. Im Jahr sind das zwischen rund 300 € und 1.300 € (Oktober bis Dezember 2026).
 
 </details>
 
