@@ -135,7 +135,7 @@ Au Havre, ON AIR a un club à La Nef. Essential coûte 31,96 €, Original 39,96
 
 <div id="planete-fitness" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle à petit prix</span></div>
+<div class="fotokop foto-planete-fitness"><span>Salle à petit prix</span></div>
 
 <h3 id="planete-fitness-le-havre">Planète Fitness</h3>
 

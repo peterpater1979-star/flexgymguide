@@ -181,7 +181,7 @@ Coachs et cours en petits groupes. À Lyon : notamment Part-Dieu, Confluence, F�
 
 <div id="planete-fitness" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle à petit prix</span></div>
+<div class="fotokop foto-planete-fitness"><span>Salle à petit prix</span></div>
 
 <h3 id="planete-fitness-lyon">Planète Fitness</h3>
 
