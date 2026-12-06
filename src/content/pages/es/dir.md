@@ -26,7 +26,7 @@ DiR es una cadena de gimnasios de Barcelona, con 37 clubes: 21 en la ciudad y el
 | **Permanencia** | Opcional: con 12 meses tienes un 10 % de descuento |
 | **Invitar** | Un no socio puede entrar con invitación 2 veces al año |
 
-<p class="klein">Precios de los clubes DiR Campus, Av. Madrid y Gràcia en la página de alta de DiR (comprobados de nuevo en diciembre de 2026, sin cambios). El precio puede variar según el club y tu edad. Fuente de las condiciones: <a href="https://www.dir.cat/es/">dir.cat</a> y sus preguntas frecuentes. Comprueba siempre el precio de tu club con DiR.</p>
+<p class="klein">Precios de los clubes DiR Campus, Av. Madrid y Gràcia en la página de alta de DiR (comprobados de nuevo en diciembre de 2026, sin cambios). El precio puede variar según el club y tu edad: estos precios son los de una persona adulta de unos 38 años; si eres más joven, puede salir distinto. Fuente de las condiciones: <a href="https://www.dir.cat/es/">dir.cat</a> y sus preguntas frecuentes. Comprueba siempre el precio de tu club con DiR.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.dir.cat/es/">Ir a la web de DiR</a>
