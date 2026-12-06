@@ -36,7 +36,7 @@ Pour résilier Planète Fitness, tu envoies une lettre recommandée avec accusé
 
 **En ligne**
 
-1. **Ouvre l’appli Planète Fitness** et va dans ton espace adhérent, onglet résiliation.
+1. **Ouvre l’appli Planète Fitness** et va dans ton espace adhérent, onglet résiliation. Le lien de résiliation se trouve aussi sur <a href="https://www.club-planetefitness.com//s/f/resilier-mon">planetefitness.com</a>.
 2. **Remplis le formulaire** et joins ta pièce d’identité. Un récapitulatif te permet de vérifier avant de confirmer.
 3. **Attends le mail de confirmation**, dans les 5 jours. Seul ce mail confirme que ta résiliation est prise en compte.
 
