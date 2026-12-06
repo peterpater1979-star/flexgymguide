@@ -303,18 +303,19 @@ Around 110 small gyms open 24/7, often in smaller towns. Classes included, and a
 
 <ul class="stedenlijst">
 <li><a href="/uk/london/"><strong>London</strong></a> <span class="klein">ClassPass · Fitness First · The Gym Group · PureGym · Anytime Fitness · David Lloyd · Virgin Active</span></li>
+<li><a href="/uk/manchester/"><strong>Manchester</strong></a> <span class="klein">ClassPass · The Gym Group · PureGym · Anytime Fitness · Village Gym · David Lloyd · Virgin Active</span></li>
+<li><a href="/uk/brighton/"><strong>Brighton</strong></a> <span class="klein">ClassPass · The Gym Group · PureGym</span></li>
 <li><a href="/uk/birmingham/"><strong>Birmingham</strong></a> <span class="klein">ClassPass · The Gym Group · PureGym · David Lloyd</span></li>
-<li><a href="/uk/leeds/"><strong>Leeds</strong></a> <span class="klein">ClassPass · The Gym Group · PureGym · Village Gym · David Lloyd</span></li>
-<li><a href="/uk/glasgow/"><strong>Glasgow</strong></a> <span class="klein">ClassPass · The Gym Group · PureGym · Village Gym · David Lloyd</span></li>
 </ul>
 
 <details class="meer-steden">
 <summary>Show 16 more cities</summary>
 
 <ul class="stedenlijst">
+<li><a href="/uk/leeds/"><strong>Leeds</strong></a> <span class="klein">ClassPass · The Gym Group · PureGym · Village Gym · David Lloyd</span></li>
+<li><a href="/uk/glasgow/"><strong>Glasgow</strong></a> <span class="klein">ClassPass · The Gym Group · PureGym · Village Gym · David Lloyd</span></li>
 <li><a href="/uk/bristol/"><strong>Bristol</strong></a> <span class="klein">ClassPass · The Gym Group · PureGym · Village Gym · David Lloyd</span></li>
 <li><a href="/uk/liverpool/"><strong>Liverpool</strong></a> <span class="klein">ClassPass · The Gym Group · PureGym · Village Gym · David Lloyd</span></li>
-<li><a href="/uk/manchester/"><strong>Manchester</strong></a> <span class="klein">ClassPass · The Gym Group · PureGym · Anytime Fitness · Village Gym · David Lloyd · Virgin Active</span></li>
 <li><a href="/uk/sheffield/"><strong>Sheffield</strong></a> <span class="klein">ClassPass · The Gym Group · PureGym · Virgin Active</span></li>
 </ul>
 
@@ -322,7 +323,6 @@ Around 110 small gyms open 24/7, often in smaller towns. Classes included, and a
 
 <ul class="stedenlijst stedenlijst-kort">
 <li><a href="/uk/bournemouth/"><strong>Bournemouth</strong></a></li>
-<li><a href="/uk/brighton/"><strong>Brighton</strong></a></li>
 <li><a href="/uk/cardiff/"><strong>Cardiff</strong></a></li>
 <li><a href="/uk/coventry/"><strong>Coventry</strong></a></li>
 <li><a href="/uk/edinburgh/"><strong>Edinburgh</strong></a></li>
