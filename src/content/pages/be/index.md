@@ -111,10 +111,6 @@ Belgische sportschoolketen met meer dan 80 clubs, met fitness en groepslessen me
 
 </div>
 
-<p class="meer-aanbieders">En ook: Rostudios voor indoor cycling en reformer. <a href="#andere">Bekijk de andere studio's</a></p>
-
-<div id="andere"></div>
-
 <div class="kolommen vier">
 
 <div class="kolom kaart aanbiederkaart">

@@ -113,10 +113,6 @@ Een lidmaatschap met gym en groepslessen in 53 clubs in heel Nederland. Met een 
 
 </div>
 
-<p class="meer-aanbieders">En ook: SportCity, Saints & Stars, Vondelgym, BigGym, Anytime Fitness, Rostudios, Go!&nbsp;Health&nbsp;Clubs, Dutch&nbsp;Gym, fit20, Sportfondsen en The&nbsp;Crunch. <a href="#andere">Bekijk de andere sportscholen</a></p>
-
-<div id="andere"></div>
-
 <div class="kolommen vier">
 
 <div class="kolom kaart aanbiederkaart">
