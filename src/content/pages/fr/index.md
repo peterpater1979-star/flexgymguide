@@ -336,7 +336,7 @@ Surtout en Île-de-France, avec accès à environ 270 clubs Neoness et Keepcool.
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle avec options</span></div>
+<div class="fotokop foto-magic-form"><span>Salle avec options</span></div>
 
 ### Magic Form
 

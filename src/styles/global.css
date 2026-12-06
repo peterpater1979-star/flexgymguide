@@ -118,6 +118,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-gymketen { --foto: url(/img/foto/gymketen.webp); }
 .foto-neoness { --foto: url(/img/foto/neoness.webp); --foto-pos: center 30%; background-position: center 30%; }
 .fotobanner.smal.foto-neoness-2 { --foto: url(/img/foto/neoness-2.webp); height: 340px; background-position: 35% 55%; }
+.foto-magic-form { --foto: url(/img/foto/magic-form.webp); --foto-pos: 80% 35%; background-position: 80% 35%; }
+.foto-magic-form-pagina { --foto: url(/img/foto/magic-form-pagina.webp); }
 .foto-kieser { --foto: url(/img/foto/kieser.webp); }
 .foto-ag-medical-fitness { --foto: url(/img/foto/ag-medical-fitness.webp); }
 .foto-puregym { --foto: url(/img/foto/puregym.webp); }
