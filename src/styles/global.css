@@ -130,7 +130,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-episod { --foto: url(/img/foto/episod.webp); --foto-pos: 50% 12%; background-position: 50% 12%; }
 .foto-episod-pagina { --foto: url(/img/foto/episod-pagina.webp); background-position: 50% 35%; }
 .fotobanner.smal.foto-episod { height: 340px; background-position: 50% 35%; }
-.foto-planete-fitness { --foto: url(/img/foto/planete-fitness.webp); --foto-pos: 30% 40%; background-position: 30% 40%; }
+.foto-planete-fitness { --foto: url(/img/foto/planete-fitness.webp); --foto-pos: 30% 100%; background-position: 30% 100%; }
 .foto-planete-fitness-pagina { --foto: url(/img/foto/planete-fitness-pagina.webp); background-position: 50% 74%; }
 .fotobanner.smal.foto-planete-fitness { height: 340px; background-position: 30% 100%; }
 /* hogere banners voor deze aanbieders (Peter 6-12): sporters volledig in beeld */
