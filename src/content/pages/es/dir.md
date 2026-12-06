@@ -26,7 +26,7 @@ DiR es una cadena de gimnasios de Barcelona, con 37 clubes: 21 en la ciudad y el
 | **Permanencia** | Opcional: con 12 meses tienes un 10 % de descuento |
 | **Invitar** | Un no socio puede entrar con invitación 2 veces al año |
 
-<p class="klein">Precios de los clubes DiR Campus, Av. Madrid y Gràcia en la página de alta de DiR (comprobados de nuevo en diciembre de 2026, sin cambios). El precio puede variar según el club y tu edad: estos precios son los de una persona adulta de unos 38 años; si eres más joven, puede salir distinto. Fuente de las condiciones: <a href="https://www.dir.cat/es/">dir.cat</a> y sus preguntas frecuentes. Comprueba siempre el precio de tu club con DiR.</p>
+<p class="klein">Precios de los clubes DiR Campus, Av. Madrid y Gràcia en la página de alta de DiR (Campus y Av. Madrid comprobados de nuevo en diciembre de 2026, sin cambios). El precio puede variar según el club y tu edad: estos precios son los de una persona adulta de unos 38 años; si eres más joven, puede salir distinto. Fuente de las condiciones: <a href="https://www.dir.cat/es/">dir.cat</a> y sus preguntas frecuentes. Comprueba siempre el precio de tu club con DiR.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.dir.cat/es/">Ir a la web de DiR</a>
@@ -50,7 +50,7 @@ Son precios "desde", al mes. Cada club tiene su propio precio: en DiR Gràcia pa
 - **Extras en el alta (DiR Av. Madrid, diciembre de 2026):** con la cuota Todo el día se pagan aparte la piscina (16,50 € al mes) y DiR a Casa, las clases online (5,50 €). El Pack Confort (18,30 €) incluye toalla, taquilla y seguro de salud; por separado serían 13 €, 4,90 € y 3,60 €, en total 21,50 €. Con Premium All Clubs, piscina, toalla y DiR a Casa salen a 0 €; taquilla y seguro siguen siendo opcionales, con el mismo precio.
 - **Otros clubes:** solo con Premium All Clubs entras en todos los clubes. Con las demás cuotas entrenas en tu club.
 
-<p class="klein">Precios de DiR Campus, Av. Madrid y Gràcia (Av. Madrid comprobado de nuevo en diciembre de 2026, sin cambios), sin promociones.</p>
+<p class="klein">Precios de DiR Campus, Av. Madrid y Gràcia (Campus y Av. Madrid comprobados de nuevo en diciembre de 2026, sin cambios), sin promociones.</p>
 
 <h2 id="ano">Lo que pagas en un año</h2>
 
@@ -63,7 +63,7 @@ Son precios "desde", al mes. Cada club tiene su propio precio: en DiR Gràcia pa
 | **Fin de semana, DiR Av. Madrid** | 24,30 € | 291,60 € |
 | **Premium All Clubs** | 89,10 € | 1.069,20 € |
 
-<p class="klein">12 cuotas mensuales, sin inscripción, sin extras y sin promociones. Precios de diciembre de 2026 (Campus: noviembre).</p>
+<p class="klein">12 cuotas mensuales, sin inscripción, sin extras y sin promociones. Precios de diciembre de 2026.</p>
 
 **¿Cuánto se ahorra con la permanencia de 12 meses?** El 10 % de descuento sobre 487,20 € son unos 49 € al año en DiR Campus (todo el día). A cambio, si te vas antes pagas todas las mensualidades que faltan. Comprueba en el alta si el precio que ves ya lleva el descuento. Si no estás seguro de entrenar un año entero, mes a mes suele salir mejor.
 
@@ -184,7 +184,7 @@ No es obligatoria. Pagas mes a mes, o eliges 12 meses de permanencia con un 10 %
 <details>
 <summary>¿Cuánto cuesta DiR?</summary>
 
-La cuota de todo el día cuesta desde 40,60 € al mes en DiR Campus y desde 44,10 € en DiR Av. Madrid. Mañana, Mediodía o Fin de semana son más baratas, desde 22,40 € al mes. Premium All Clubs, para todos los clubes, cuesta desde 89,10 € al mes (noviembre de 2026). El precio puede variar según el club y tu edad.
+La cuota de todo el día cuesta desde 40,60 € al mes en DiR Campus y desde 44,10 € en DiR Av. Madrid. Mañana, Mediodía o Fin de semana son más baratas, desde 22,40 € al mes. Premium All Clubs, para todos los clubes, cuesta desde 89,10 € al mes (diciembre de 2026). El precio puede variar según el club y tu edad.
 
 </details>
 
