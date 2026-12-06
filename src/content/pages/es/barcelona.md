@@ -301,7 +301,7 @@ Fitness Park es una cadena de gimnasios francesa con 170 clubes en España. En e
 
 ## VivaGym en Barcelona
 
-VivaGym es una cadena de gimnasios española con más de 240 clubes en España. Eliges entre ONE (tu club), FLEX (los clubes de tu zona) y PRIME (más de 285 clubes en España y Portugal), todas sin permanencia. En el club Barcelona Diagonal pagas de 28,90 € a 37,90 € al mes, más 29 € de matrícula; los precios pueden variar según el club.
+VivaGym es una cadena de gimnasios española con más de 240 clubes en España. Eliges entre ONE (tu club), FLEX (los clubes de tu zona) y PRIME (más de 300 clubes en España y Portugal), todas sin permanencia. En el club Barcelona Diagonal pagas de 28,90 € a 37,90 € al mes, más 29 € de matrícula; los precios pueden variar según el club.
 
 ### A tener en cuenta
 

@@ -38,13 +38,17 @@ VivaGym es una cadena de gimnasios española con más de 240 clubes en España y
 | | ONE | FLEX | PRIME |
 | --- | --- | --- | --- |
 | **Al mes** | 32,90 € | 35,90 € | 37,90 € |
-| **Clubes** | Tu club | Los clubes de tu zona | Más de 285 clubes en España y Portugal |
+| **Clubes** | Tu club | Los clubes de tu zona | Más de 300 clubes en España y Portugal |
 | **Clases** | 1 al día, reserva 2 horas antes | 1 al día, reserva 48 horas antes | 2 al día, reserva 7 días antes |
 | **Invitados** | <span class="nee" aria-hidden="true">✗</span> | 15 invitaciones de fin de semana | 20 invitaciones de fin de semana |
 
 <p class="klein">Precios del club Madrid Príncipe de Vergara, diciembre de 2026. La matrícula es de 29 €.</p>
 
-Algunos clubes ofrecen además una cuota con 12 meses de permanencia, a un precio mensual más bajo. En algunos clubes pagas también un seguro de accidentes anual (7 € si te apuntas entre enero y junio, luego 1 € menos cada mes).
+**Otro ejemplo:** en Barcelona Universitat pagas ONE 31,90 €, FLEX 34,90 € (los 3 clubes de la zona) y PRIME 37,90 € (312 clubes en España y Portugal), con la misma matrícula de 29 € (diciembre de 2026).
+
+- **Cuota con permanencia:** algunos clubes ofrecen una cuota con 12 meses de permanencia, a un precio mensual más bajo y a menudo con descuento en la matrícula. Solo se paga con tarjeta. Si te das de baja antes, pagas 40 €. Durante esos 12 meses el precio no sube.
+- **Seguro de accidentes:** obligatorio en todos los clubes de Cataluña y, para altas desde el 13 de febrero de 2026, en Príncipe de Vergara, Alberto Aguilera, Cuzco, Las Rosas y El Retiro (Madrid) y en Nuredduna y Son Fuster (Mallorca). Cuesta 7 € al año, se cobra en enero; si te apuntas a partir de julio, 1 € menos cada mes. En los demás clubes es opcional.
+- **Pasaportes:** con Pasaporte Canarias entras también en los clubes de Canarias; con Pasaporte 200, si tu PRIME no incluye todos los clubes. Ambos cuestan un extra al mes.
 
 <h2 id="ano">Lo que pagas en un año</h2>
 
@@ -56,7 +60,7 @@ Ejemplo del club Madrid Príncipe de Vergara (diciembre de 2026), con la matríc
 | **FLEX** | 35,90 € | 466,80 € | 36 € más al año |
 | **PRIME** | 37,90 € | 490,80 € | 60 € más al año |
 
-Como no hay permanencia, no pagas más por poder irte: con VivaGym la cuota mensual ya es sin compromiso. La pregunta es más bien si te compensa FLEX o PRIME. Por 3 € más al mes, FLEX te da los clubes de tu zona; por 5 € más, PRIME te da más de 285 clubes, 2 clases al día y reservas con una semana de antelación.
+Como no hay permanencia, no pagas más por poder irte: con VivaGym la cuota mensual ya es sin compromiso. La pregunta es más bien si te compensa FLEX o PRIME. Por 3 € más al mes, FLEX te da los clubes de tu zona; por 5 € más, PRIME te da más de 300 clubes, 2 clases al día y reservas con una semana de antelación.
 
 <h3>¿Solo unas semanas?</h3>
 
@@ -92,7 +96,18 @@ Si estás poco tiempo en la ciudad, compara los pases con una cuota:
 
 <h2 id="baja">Darse de baja</h2>
 
-Te das de baja en el área de clientes de la web. Si lo pides antes del día 20, la baja vale a final de ese mes. En algunos clubes el plazo es el día 15. Todo el detalle: [Darse de baja en VivaGym](/es/baja-vivagym/).
+Te das de baja en el área de clientes de la web. Si lo pides antes del día 20, la baja vale a final de ese mes. En algunos clubes el plazo es el día 15. La baja solo está confirmada cuando recibes el correo de confirmación de VivaGym. Todo el detalle: [Darse de baja en VivaGym](/es/baja-vivagym/).
+
+<h3>Lo que dice el contrato</h3>
+
+- **14 días para desistir:** si te apuntas online, puedes cancelar en los primeros 14 días y recuperar lo pagado, siempre que no hayas usado el club.
+- **Volver después de una baja:** pagas otra vez la matrícula al precio de ese momento.
+- **Subidas de precio:** VivaGym puede cambiar las cuotas y aplicar la subida del IPC, con 30 días de aviso. Si no estás de acuerdo, te das de baja sin coste.
+- **Recibo devuelto:** se bloquea tu acceso y pagas 3 € de gastos (1 € por cada devolución siguiente).
+- **Edad:** desde 18 años; menores solo con su representante legal, que firma en el club.
+- **Toalla:** obligatoria en la sala y en las clases. A una clase puedes entrar hasta 5 minutos tarde.
+
+<p class="klein">Fuente: condiciones del contrato de socio de VivaGym, versión del 30 de septiembre de 2026.</p>
 
 <h2 id="ciudades">¿En qué ciudades?</h2>
 
@@ -149,7 +164,7 @@ Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cua
 <details open>
 <summary>¿VivaGym tiene permanencia?</summary>
 
-No. Las cuotas ONE, FLEX y PRIME son sin permanencia. Algunos clubes ofrecen también una cuota más barata con 12 meses de permanencia.
+No. Las cuotas ONE, FLEX y PRIME son sin permanencia. Algunos clubes ofrecen también una cuota más barata con 12 meses de permanencia; si la dejas antes, pagas 40 €.
 
 </details>
 

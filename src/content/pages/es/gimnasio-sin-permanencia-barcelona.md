@@ -22,7 +22,7 @@ kicker: "Guía Barcelona"
 | **ON AIR** | 4 semanas de preaviso | Desde 31,96 € cada 4 semanas, más 30 € de matrícula y 10 € al año | Un gimnasio grande de gama alta; un gimnasio (Universitat) |
 | **[DiR](/es/dir/)** | Hasta el día 15 del mes anterior al vencimiento, sin permanencia | Todo el día de 40,60 a 44,10 € al mes según el club; mañana, mediodía o fin de semana más baratas | Un club de barrio completo, a menudo con piscina |
 | **Basic-Fit Flex** | 4 semanas de preaviso, sin permanencia | Desde 29,98 € cada 4 semanas, más 19,99 € de inscripción | Entrenar a menudo y barato |
-| **VivaGym** | Sin permanencia | Desde 31,90 € al mes (Universitat), más 29 € de matrícula y 1 € de seguro | Un gimnasio barato con clases; FLEX para 3 clubes de la zona |
+| **VivaGym** | Sin permanencia | Desde 31,90 € al mes (Universitat), más 29 € de matrícula y seguro de accidentes | Un gimnasio barato con clases; FLEX para 3 clubes de la zona |
 | **Fitness Park** | 4 semanas de preaviso | Classic sin permanencia 37 € cada 4 semanas, más 50 € de matrícula | Gimnasio grande con clases, en Balmes; también clubes en Francia |
 | **Clase suelta o bono** | No hace falta | Según el estudio | Una clase de vez en cuando en tu estudio favorito |
 
@@ -79,7 +79,7 @@ En VivaGym Universitat (Gran Via de les Corts Catalanes 584) eliges entre tres c
 | **FLEX** | 34,90 € | Los 3 clubes de tu zona, 1 clase al día (reserva hasta 48 horas antes) |
 | **PRIME** | 37,90 € | 312 clubes en España y Portugal, 2 clases al día, 20 invitaciones para amigos |
 
-Al apuntarte pagas 29 € de matrícula y 1 € de seguro de accidentes; a menudo hay ofertas en la matrícula. Lee [Todo sobre VivaGym](/es/vivagym/).
+Al apuntarte pagas 29 € de matrícula. En Cataluña el seguro de accidentes es obligatorio: 7 € al año, cobrados en enero (si te apuntas a partir de julio, 1 € menos cada mes). A menudo hay ofertas en la matrícula. Lee [Todo sobre VivaGym](/es/vivagym/).
 
 <h2 id="fitness-park">Fitness Park: sin permanencia por 10 € más</h2>
 
@@ -91,7 +91,7 @@ Fitness Park tiene un club en Balmes. Sin permanencia pagas 10 € más cada 4 s
 | --- | --- | --- |
 | **DiR Fin de semana** (Campus) | 268,80 € | Tu club, sábado y domingo |
 | **Basic-Fit Comfort Flex** | 409,73 € | Todos los clubes de España |
-| **VivaGym ONE** (Universitat) | 412,80 € | Tu club, con clases |
+| **VivaGym ONE** (Universitat) | 418,80 € | Tu club, con clases |
 | **Urban Sports Club Essential** | 420 € | 4 visitas al mes en centros asociados |
 | **ON AIR** (Universitat) | 455,48 € | Gimnasio de gama alta |
 | **DiR Todo el día** (Campus) | 487,20 € | Club de barrio completo, a menudo con piscina |
@@ -143,7 +143,7 @@ Sí. ClassPass se cancela en cualquier momento, Urban Sports Club tiene una susc
 <details>
 <summary>¿Cuál es la forma más barata de entrenar sin permanencia?</summary>
 
-Depende de cuántas veces vayas. Para unas pocas clases al mes, un plan pequeño de ClassPass o una clase suelta es lo más barato. Si entrenas a menudo en el mismo sitio, un gimnasio sin permanencia sale más barato: Basic-Fit Comfort Flex cuesta unos 410 € el primer año y VivaGym ONE unos 413 €. Si solo vas el fin de semana, DiR Fin de semana cuesta unos 269 € (diciembre de 2026).
+Depende de cuántas veces vayas. Para unas pocas clases al mes, un plan pequeño de ClassPass o una clase suelta es lo más barato. Si entrenas a menudo en el mismo sitio, un gimnasio sin permanencia sale más barato: Basic-Fit Comfort Flex cuesta unos 410 € el primer año y VivaGym ONE unos 419 €. Si solo vas el fin de semana, DiR Fin de semana cuesta unos 269 € (diciembre de 2026).
 
 </details>
 
