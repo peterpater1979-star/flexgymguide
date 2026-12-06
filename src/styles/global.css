@@ -422,3 +422,8 @@ footer :focus-visible { outline-color: #fff; }
 .fotobanner.smal.foto-synergym-baja { height: 420px; background-position: 50% 40%; }
 @media (max-width: 640px) { .fotobanner.smal.foto-synergym-baja { height: 220px; } }
 @media (max-width: 640px) { .fotobanner.smal.foto-synergym { height: 220px; background-position: 62% 30%; } }
+/* DiR (Peter 6-12): banner + tweede foto, tegel = zittend stel */
+.foto-dir { --foto: url(/img/foto/dir.webp); --foto-pos: 50% 16%; background-position: 50% 16%; }
+.fotobanner.smal.foto-dir { background-position: 50% 12%; }
+.fotobanner.smal.foto-dir-2 { --foto: url(/img/foto/dir-2.webp); background-position: 50% 0%; }
+@media (min-width: 641px) { .fotobanner.smal.foto-dir, .fotobanner.smal.foto-dir-2 { height: 340px; } }

@@ -5,12 +5,12 @@ path: "/es/dir/"
 description: "Precios de DiR en Barcelona: cuota de todo el día desde 40,60 € al mes según el club, mañana, mediodía y fin de semana más baratas, Premium All Clubs, permanencia opcional y la baja."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "DiR"
 kicker: "Proveedor: gimnasio"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Gimnasio"></div>
+<div class="fotobanner smal foto-dir" role="img" aria-label="Dos personas descansando en el suelo de un gimnasio después de entrenar"><span class="fotocredit">Foto: Amar</span></div>
 
 DiR es una cadena de gimnasios de Barcelona, con 37 clubes: 21 en la ciudad y el resto en Cataluña. Muchos clubes tienen piscina, zona termal y muchas clases colectivas. Eliges una cuota para tu club y para la franja horaria en la que entrenas: todo el día, solo por la mañana, al mediodía o el fin de semana. Con Premium All Clubs entras en todos los clubes.
 
@@ -26,7 +26,7 @@ DiR es una cadena de gimnasios de Barcelona, con 37 clubes: 21 en la ciudad y el
 | **Permanencia** | Opcional: con 12 meses tienes un 10 % de descuento |
 | **Invitar** | Un no socio puede entrar con invitación 2 veces al año |
 
-<p class="klein">Precios de los clubes DiR Campus, Av. Madrid y Gràcia en la página de alta de DiR (noviembre de 2026). El precio puede variar según el club y tu edad. Fuente de las condiciones: <a href="https://www.dir.cat/es/">dir.cat</a> y sus preguntas frecuentes. Comprueba siempre el precio de tu club con DiR.</p>
+<p class="klein">Precios de los clubes DiR Campus, Av. Madrid y Gràcia en la página de alta de DiR (Campus y Av. Madrid comprobados de nuevo en diciembre de 2026, sin cambios). El precio puede variar según el club y tu edad: estos precios son los de una persona adulta de unos 38 años; si eres más joven, puede salir distinto. Fuente de las condiciones: <a href="https://www.dir.cat/es/">dir.cat</a> y sus preguntas frecuentes. Comprueba siempre el precio de tu club con DiR.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.dir.cat/es/">Ir a la web de DiR</a>
@@ -45,11 +45,65 @@ DiR es una cadena de gimnasios de Barcelona, con 37 clubes: 21 en la ciudad y el
 Son precios "desde", al mes. Cada club tiene su propio precio: en DiR Gràcia pagas lo mismo que en Av. Madrid, salvo Mediodía (38,60 €). Premium All Clubs cuesta 89,10 € en todos.
 
 - **Sin permanencia o con 12 meses:** la cuota normal es mes a mes. Si te comprometes 12 meses, tienes un 10 % de descuento sobre la cuota mensual. Si te vas antes, pagas las mensualidades que faltan.
-- **Incluido según el club:** salas de fitness, clases colectivas, taquillas, zonas termales y solárium.
+- **Incluido según el club:** salas de fitness y clases colectivas. Piscina y toalla no van incluidas en Todo el día: se añaden como extra.
 - **Con coste extra:** entrenador personal, fisioterapia, pádel y algunos servicios del club.
+- **Extras en el alta (DiR Av. Madrid, diciembre de 2026):** con la cuota Todo el día se pagan aparte la piscina (16,50 € al mes) y DiR a Casa, las clases online (5,50 €). El Pack Confort (18,30 €) incluye toalla, taquilla y seguro de salud; por separado serían 13 €, 4,90 € y 3,60 €, en total 21,50 €. Con Premium All Clubs, piscina, toalla y DiR a Casa salen a 0 €; taquilla y seguro siguen siendo opcionales, con el mismo precio.
 - **Otros clubes:** solo con Premium All Clubs entras en todos los clubes. Con las demás cuotas entrenas en tu club.
 
-<p class="klein">Precios de DiR Campus, Av. Madrid y Gràcia, noviembre de 2026, sin promociones.</p>
+<p class="klein">Precios de DiR Campus, Av. Madrid y Gràcia (Campus y Av. Madrid comprobados de nuevo en diciembre de 2026, sin cambios), sin promociones.</p>
+
+<h2 id="ano">Lo que pagas en un año</h2>
+
+| Cuota | Al mes | En 12 meses |
+| --- | --- | --- |
+| **Todo el día, DiR Campus** | 40,60 € | 487,20 € |
+| **Todo el día, DiR Av. Madrid** | 44,10 € | 529,20 € |
+| **Mañana, DiR Av. Madrid** | 37,50 € | 450,00 € |
+| **Mediodía, DiR Av. Madrid** | 36,40 € | 436,80 € |
+| **Fin de semana, DiR Av. Madrid** | 24,30 € | 291,60 € |
+| **Premium All Clubs** | 89,10 € | 1.069,20 € |
+
+<p class="klein">12 cuotas mensuales, sin inscripción, sin extras y sin promociones. Precios de diciembre de 2026.</p>
+
+**¿Cuánto se ahorra con la permanencia de 12 meses?** El 10 % de descuento sobre 487,20 € son unos 49 € al año en DiR Campus (todo el día). A cambio, si te vas antes pagas todas las mensualidades que faltan. Comprueba en el alta si el precio que ves ya lleva el descuento. Si no estás seguro de entrenar un año entero, mes a mes suele salir mejor.
+
+**¿Tu horario es flexible?** Pasar de todo el día a mañana o mediodía ahorra entre 79 y 92 € al año en Av. Madrid (de 529,20 a 450,00 o 436,80 €). El fin de semana ahorra más de 230 €, pero solo sirve si entrenas sábado y domingo.
+
+**¿Y los extras?** En Av. Madrid, con Todo el día, la piscina cuesta 16,50 € más al mes (198 € al año). El Pack Confort (toalla, taquilla y seguro de salud) cuesta 18,30 € al mes (219,60 € al año), 3,20 € menos que pagar los tres por separado. Son opcionales.
+
+| Av. Madrid, diciembre de 2026 | Al mes | En 12 meses |
+| --- | --- | --- |
+| **Todo el día** | 44,10 € | 529,20 € |
+| **Todo el día + Pack Confort** | 62,40 € | 748,80 € |
+| **Todo el día + Pack Confort + piscina** | 78,90 € | 946,80 € |
+| **Todo el día + Pack Confort + piscina + DiR a Casa** | 84,40 € | 1.012,80 € |
+| **Premium All Clubs** (piscina, toalla y DiR a Casa incluidas) | 89,10 € | 1.069,20 € |
+| **Premium All Clubs + taquilla + seguro de salud** | 97,60 € | 1.171,20 € |
+
+**¿Premium All Clubs merece la pena?** Cuesta unos 540 € más al año que Todo el día sin extras. Pero comparado con Todo el día con Pack Confort, piscina y DiR a Casa (84,40 € al mes), Premium con taquilla y seguro (97,60 €) cuesta 13,20 € más al mes y entras además en todos los clubes. Si vas a usar la piscina, vale la pena compararlas.
+
+<h3>¿Qué cuota te conviene?</h3>
+
+| Si… | Mejor opción |
+| --- | --- |
+| entrenas siempre en el mismo club y a cualquier hora | **Todo el día** |
+| trabajas o estudias por la tarde y entrenas por la mañana | **Mañana** |
+| entrenas a la hora de comer | **Mediodía** |
+| solo tienes tiempo el fin de semana | **Fin de semana**, la más barata |
+| entrenas en varios clubes de DiR, por ejemplo cerca de casa y del trabajo | **Premium All Clubs** |
+| quieres lo más barato sin elegir franja | Otras cadenas: [gimnasio sin permanencia en Barcelona](/es/gimnasio-sin-permanencia-barcelona/) |
+| quieres variar entre gimnasios y estudios con un solo pase | [ClassPass](/es/classpass/) o [Urban Sports Club](/es/urban-sports-club/), desde 35 € al mes (suscripción mensual) |
+
+<h3>Antes de apuntarte</h3>
+
+- Mira el precio de tu club y de tu edad en la página de alta de DiR: puede cambiar según el club y la edad.
+- Pregunta en el alta si hay inscripción y cuánto cuesta. Es un coste que se paga una vez y no está en los precios de arriba.
+- Elige bien la franja horaria: cambiar de cuota o de club se pide en la recepción de tu club.
+- Mira los extras en el alta: con Todo el día la piscina (16,50 €) y la toalla se pagan aparte. El Pack Confort (18,30 €) incluye toalla, taquilla y seguro de salud.
+- Reserva las clases en la app MyDiR: hay límites (mira las preguntas frecuentes).
+- Apunta el día 15: es el último día para pedir la baja del mes siguiente.
+
+<div class="fotobanner smal foto-dir-2" role="img" aria-label="Mujer entrenando con cuerdas en un gimnasio"><span class="fotocredit">Foto: Edgar Santos</span></div>
 
 <h2 id="clubes">Los clubes</h2>
 
@@ -61,11 +115,15 @@ Fuera de Barcelona, DiR tiene clubes en Sant Cugat del Vallès, Sabadell, Sant Q
 
 <h2 id="baja">Darse de baja</h2>
 
+<details>
+<summary>Plazo, pasos y pausa</summary>
+
 - **Cómo:** en persona en la recepción de tu club, o por la misma vía con la que te diste de alta.
 - **Plazo:** hasta el día 15 del mes anterior al vencimiento de tu cuota. Si avisas más tarde, la baja vale para el vencimiento siguiente.
 - **Con permanencia:** si te vas antes de los 12 meses, pagas las mensualidades que faltan.
 - **Pausa:** DiR tiene varias bajas temporales, por ejemplo por verano o por motivos médicos, con una cuota reducida. No todas las cuotas y promociones las permiten.
 - **Volver:** después de una baja puedes volver a darte de alta a los 3 meses.
+- **Antes de irte:** según DiR, seguir siendo socio mantiene tu antigüedad y los puntos que dan acceso a otros centros y franjas horarias.
 
 <h3>Cómo darte de baja</h3>
 
@@ -76,9 +134,11 @@ Fuera de Barcelona, DiR tiene clubes en Sant Cugat del Vallès, Sabadell, Sant Q
 
 <p class="klein">Fuente: preguntas frecuentes y condiciones generales de dir.cat (noviembre de 2026). Comprueba las condiciones de tu contrato.</p>
 
-<h2 id="eleccion">¿DiR, Dreamfit o ClassPass?</h2>
+</details>
 
-<div class="kolommen">
+<h2 id="eleccion">¿DiR, Dreamfit, ClassPass o Urban Sports Club?</h2>
+
+<div class="kolommen vier">
 
 <div class="kolom kaart">
 
@@ -108,6 +168,18 @@ Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cua
 
 </div>
 
+<div class="kolom kaart">
+
+### Urban Sports Club
+
+Una sola suscripción mensual, desde 35 €, con check-ins en gimnasios y estudios asociados de Barcelona y otras ciudades.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/es/urban-sports-club/">Ver Urban Sports Club</a>
+</div>
+
+</div>
+
 </div>
 
 **ClassPass en tu ciudad:** [Madrid](/es/classpass-madrid/) · [Barcelona](/es/classpass-barcelona/) · [Valencia](/es/classpass-valencia/) · [Sevilla](/es/sevilla/#classpass) · [Málaga](/es/malaga/#classpass)
@@ -126,7 +198,7 @@ No es obligatoria. Pagas mes a mes, o eliges 12 meses de permanencia con un 10 %
 <details>
 <summary>¿Cuánto cuesta DiR?</summary>
 
-La cuota de todo el día cuesta desde 40,60 € al mes en DiR Campus y desde 44,10 € en DiR Av. Madrid. Mañana, Mediodía o Fin de semana son más baratas, desde 22,40 € al mes. Premium All Clubs, para todos los clubes, cuesta desde 89,10 € al mes (noviembre de 2026). El precio puede variar según el club y tu edad.
+La cuota de todo el día cuesta desde 40,60 € al mes en DiR Campus y desde 44,10 € en DiR Av. Madrid. Mañana, Mediodía o Fin de semana son más baratas, desde 22,40 € al mes. Premium All Clubs, para todos los clubes, cuesta desde 89,10 € al mes (diciembre de 2026). El precio puede variar según el club y tu edad.
 
 </details>
 
@@ -134,6 +206,48 @@ La cuota de todo el día cuesta desde 40,60 € al mes en DiR Campus y desde 44,
 <summary>¿Puedo ir a todos los clubes DiR?</summary>
 
 Sí, pero solo con la cuota Premium All Clubs. Con las demás cuotas entrenas en tu club.
+
+</details>
+
+<details>
+<summary>¿Cuánto cuesta DiR al año?</summary>
+
+Con la cuota de todo el día, 487,20 € al año en DiR Campus y 529,20 € en DiR Av. Madrid (12 cuotas, sin inscripción ni extras). Con Pack Confort y piscina, Av. Madrid sube a 946,80 €. Mañana, mediodía y fin de semana salen más baratas; Premium All Clubs cuesta 1.069,20 € al año (diciembre de 2026).
+
+</details>
+
+<details>
+<summary>¿Cuántas clases puedo reservar en DiR?</summary>
+
+Según las preguntas frecuentes de DiR, puedes tener 3 reservas a la vez en un periodo de 5 días y 2 como máximo por día. Reservas hasta 10 minutos antes del inicio y cancelas hasta 20 minutos antes. Si faltas o cancelas tarde 5 veces en 30 días, pierdes el permiso de reservar durante 7 días.
+
+</details>
+
+<details>
+<summary>¿Puedo cambiar de club o de cuota?</summary>
+
+Sí, en la recepción de tu club. Cambiar de franja horaria o de club puede afectar a promociones que tengas, así que pregunta antes.
+
+</details>
+
+<details>
+<summary>¿Hay precio para jóvenes o estudiantes?</summary>
+
+DiR dice que el precio puede variar según tu edad. La página de alta te enseña el precio que te corresponde. En la recepción te explican qué cuota te conviene.
+
+</details>
+
+<details>
+<summary>¿Qué pasa si me doy de baja y quiero volver?</summary>
+
+Puedes volver a darte de alta a los 3 meses. DiR explica que seguir siendo socio mantiene tu antigüedad. Mira las condiciones de tu contrato antes de decidir.
+
+</details>
+
+<details>
+<summary>¿Puedo entrenar en DiR con ClassPass?</summary>
+
+En algunos clubes, sí. ClassPass tiene, por ejemplo, DiR Esportiu Rocafort (Barcelona), con clases como Hiit Fury, Body Pump, Bootcamp y Zumba (algunas Exprés de 30 minutos), y DiR Metasports Polinyà. Mira en la app de ClassPass qué clases hay y a qué horas: la oferta cambia.
 
 </details>
 

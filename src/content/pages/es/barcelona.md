@@ -156,7 +156,7 @@ En Barcelona, Synergym tiene clubes en El Clot, Fabra i Puig, Las Arenas, Maraga
 
 <div id="dir" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Gimnasio de barrio con piscina</span></div>
+<div class="fotokop foto-dir"><span>Gimnasio de barrio con piscina</span></div>
 
 <h3 id="dir-barcelona">DiR</h3>
 
