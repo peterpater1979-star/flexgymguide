@@ -113,7 +113,7 @@ Près de Nîmes, Neoness a un club à Marguerittes. Access coûte 29,99 € et P
 
 <div id="planete-fitness" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle à petit prix</span></div>
+<div class="fotokop foto-planete-fitness"><span>Salle à petit prix</span></div>
 
 <h3 id="planete-fitness-nimes">Planète Fitness</h3>
 

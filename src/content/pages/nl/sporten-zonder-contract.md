@@ -5,7 +5,7 @@ path: "/nl/sporten-zonder-contract/"
 description: "Sporten in Nederland zonder jaarcontract: Urban Sports Club, ClassPass, Basic-Fit Flex, SportCity Flex en Trainmore Flex. Prijzen, opzegtermijnen en waar je op let."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Sporten zonder contract in Nederland"
 kicker: "Gids Nederland"
 ---
@@ -89,6 +89,44 @@ BigGym heeft 16 grote gyms in Nederland, met kracht, cardio en groepslessen. Met
 
 Veel yoga-, pilates- en boksstudio's verkopen ook losse lessen of een kaart voor een aantal lessen. Je betaalt dan alleen als je gaat. Dat is handig als je één vaste studio hebt waar je af en toe naartoe wilt. Kijk op de site van de studio wat ze aanbieden; prijzen en geldigheid verschillen per studio.
 
+<h2 id="jaar">Wat betaal je in een jaar zonder contract?</h2>
+
+| Keuze | Per jaar | Opzeggen |
+| --- | --- | --- |
+| **ClassPass kleinste abonnement** (11 credits, Amsterdam) | € 228 | Op elk moment |
+| **Urban Sports Club Essential** | € 420 | 3 dagen voor verlenging |
+| **Basic-Fit Comfort Flex** | € 474,73 | 4 weken opzegtermijn |
+| **SportCity City One Flex** (Amsterdam Lijnbaansgracht) | € 503,86 | Maandelijks |
+| **BigGym Unlimited Flex** | € 595 | Elke 4 weken |
+| **ClassPass standaard** (47 credits, Amsterdam) | € 828 | Op elk moment |
+| **Urban Sports Club Classic** | € 900 | 3 dagen voor verlenging |
+| **Trainmore Flex** (Koningin Wilhelminaplein) | € 1.381 | Maandelijks |
+
+<p class="klein">Per 4 weken = 13 keer per jaar; per maand = 12 keer. Met eenmalige inschrijf- of activatiekosten (Basic-Fit € 19,99, SportCity € 9,99, BigGym € 10, Trainmore € 29). Prijzen oktober tot december 2026, zonder acties.</p>
+
+<h3>Wat kost de vrijheid?</h3>
+
+Zonder contract betaal je meer dan met een jaarcontract bij dezelfde sportschool:
+
+| Sportschool | Flex per 4 weken | Jaarcontract per 4 weken | Extra per jaar met Flex |
+| --- | --- | --- | --- |
+| **SportCity** (Lijnbaansgracht) | € 37,99 | € 32,99 | ongeveer € 75, met inschrijfgeld |
+| **Basic-Fit Comfort** | € 34,98 | € 24,99 | ongeveer € 130 |
+| **BigGym Unlimited** | € 45 | € 35 | ongeveer € 130 |
+| **Trainmore** (Koningin Wilhelminaplein) | € 104 | € 84 | ongeveer € 260 |
+
+Blijf je zeker een jaar, dan is een contract goedkoper. Ben je maar een paar maanden in de stad, of weet je niet hoe lang je het volhoudt, dan is Flex of een sportpas veiliger: je stopt wanneer je wilt.
+
+<h3>Wat past bij jou?</h3>
+
+| Als je … | Kies |
+| --- | --- |
+| zo goedkoop mogelijk wilt fitnessen | **Basic-Fit Flex** |
+| één of twee keer per week sport | Een klein **ClassPass**-abonnement of **Urban Sports Club Essential** |
+| wilt wisselen tussen yoga, pilates, boksen en gym | **ClassPass** of **Urban Sports Club** |
+| gym en veel groepslessen wilt | **SportCity Flex**, **BigGym Flex** of **Trainmore Flex** |
+| student bent en een jaar blijft | Een studentenabonnement, zoals bij SportCity (€ 29,99 per 4 weken, 1 jaar) |
+
 <h2 id="letop">Waar moet je op letten?</h2>
 
 - **Inschrijfkosten.** Veel sportscholen rekenen eenmalige kosten, ook zonder lang contract.
@@ -102,6 +140,13 @@ Veel yoga-, pilates- en boksstudio's verkopen ook losse lessen of een kaart voor
 <summary>Kan ik in Nederland sporten zonder contract?</summary>
 
 Ja. Urban Sports Club, ClassPass, Basic-Fit Flex en SportCity Flex hebben een optie zonder lang contract, en veel studio’s verkopen losse lessen.
+
+</details>
+
+<details>
+<summary>Wat is de goedkoopste sportschool zonder contract?</summary>
+
+Van de grote ketens is Basic-Fit Comfort Flex het goedkoopst: € 34,98 per 4 weken, zo'n € 475 per jaar met inschrijving. Sport je weinig, dan is een klein ClassPass-abonnement nog goedkoper: in Amsterdam € 19 per maand voor 11 credits (december 2026).
 
 </details>
 

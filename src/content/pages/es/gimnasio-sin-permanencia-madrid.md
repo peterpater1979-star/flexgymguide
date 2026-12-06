@@ -1,10 +1,10 @@
 ---
 title: "Gimnasio sin permanencia en Madrid: opciones mes a mes"
 path: "/es/gimnasio-sin-permanencia-madrid/"
-description: "Entrenar en Madrid sin permanencia de un año: ClassPass, Basic-Fit Flex y clases sueltas. Precios, cómo darse de baja y en qué fijarse."
+description: "Entrenar en Madrid sin permanencia: ClassPass, Urban Sports Club, Basic-Fit Flex, VivaGym, Dreamfit y Fitness Park. Lo que pagas en un año, cómo darse de baja y en qué fijarse."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "Gimnasio sin permanencia en Madrid"
 kicker: "Guía Madrid"
 ---
@@ -21,9 +21,12 @@ kicker: "Guía Madrid"
 | **Urban Sports Club** | Suscripción mensual: 3 días de preaviso | Essential 35 €, Classic 75 €, Premium 115 €, Max 165 € al mes | Un precio fijo al mes, con check-ins en gimnasios y estudios asociados |
 | **ON AIR** | 4 semanas de preaviso | Desde 31,96 € cada 4 semanas, más 30 € de matrícula y 10 € al año | Un gimnasio grande de gama alta; un gimnasio (Delicias) |
 | **Basic-Fit Flex** | 4 semanas de preaviso, sin permanencia | Desde 29,98 € cada 4 semanas, más 19,99 € de inscripción | Entrenar a menudo y barato |
+| **VivaGym** | Sin permanencia | Desde 32,90 € al mes (Príncipe de Vergara), más 29 € de matrícula y 7 € de seguro | Un gimnasio barato con clases, cerca de casa |
+| **Dreamfit** | Baja antes del día 20 del mes | Desde 42,90 € al mes (Aluche), más 45 € de inscripción | Gimnasio grande con más de 600 clases al mes |
+| **Fitness Park** | 4 semanas de preaviso | Classic sin permanencia 37 € cada 4 semanas, más 50 € de matrícula | Gimnasio grande con clases, en Príncipe Pío |
 | **Clase suelta o bono** | No hace falta | Según el estudio | Una clase de vez en cuando en tu estudio favorito |
 
-<p class="klein">Precios de octubre de 2026. ClassPass: ubicación Madrid. Urban Sports Club: suscripción mensual (noviembre de 2026). Basic-Fit: precios nacionales en España. Comprueba siempre el precio actual con el proveedor.</p>
+<p class="klein">ClassPass, Basic-Fit, VivaGym, Dreamfit y Fitness Park: diciembre de 2026 (ClassPass con ubicación Madrid; Basic-Fit precios nacionales). Urban Sports Club: suscripción mensual, noviembre de 2026. ON AIR: octubre de 2026. Comprueba siempre el precio actual con el proveedor.</p>
 
 <h2 id="classpass">ClassPass: cancela cuando quieras</h2>
 
@@ -66,6 +69,47 @@ Precios cada 4 semanas. Con Flex pagas 19,99 € de inscripción en todos los pl
 
 <p class="klein">Fuente: basic-fit.com/es-es/precios y las preguntas frecuentes de Basic-Fit (octubre de 2026). En la página aparecía Flex con +4,99 €, pero en una de las preguntas frecuentes ponía 9,99 €: comprueba siempre el precio actual con Basic-Fit. Darse de baja: mira <a href="/es/baja-basic-fit/">Darse de baja de Basic-Fit</a>.</p>
 
+<h2 id="cadenas">VivaGym, Dreamfit y Fitness Park: gimnasios sin permanencia</h2>
+
+Además de Basic-Fit, tres cadenas con clubes en Madrid funcionan sin contrato de un año:
+
+- **VivaGym:** todas las cuotas son sin permanencia. En Príncipe de Vergara pagas 32,90 € (ONE), 35,90 € (FLEX) o 37,90 € (PRIME) al mes. Lee [Todo sobre VivaGym](/es/vivagym/).
+- **Dreamfit:** pagas mes a mes y te das de baja antes del día 20. DREAM cuesta 42,90 € en Aluche y 44,90 € en Majadahonda; no hay pausa. Lee [Todo sobre Dreamfit](/es/dreamfit/).
+- **Fitness Park:** sin permanencia pagas 10 € más cada 4 semanas que con contrato: Classic 37 €, Ultimate 57 €. Lee [Todo sobre Fitness Park](/es/fitness-park/).
+
+<h2 id="ano">Lo que pagas en un año sin permanencia</h2>
+
+| Opción | Primer año | Qué tienes |
+| --- | --- | --- |
+| **Basic-Fit Comfort Flex** | 409,73 € | Todos los clubes de España |
+| **Urban Sports Club Essential** | 420 € | 4 visitas al mes en centros asociados |
+| **VivaGym ONE** (Príncipe de Vergara) | 430,80 € | Tu club, con clases |
+| **ON AIR** (Delicias) | 455,48 € | Gimnasio de gama alta |
+| **Fitness Park Classic sin permanencia** | 531 € | Gimnasio grande con clases |
+| **Dreamfit DREAM** (Aluche) | 559,80 € | Más de 600 clases al mes, zona spa |
+| **ClassPass plan estándar** (37 créditos) | 708 € | Clases y gimnasios por todo Madrid |
+| **Urban Sports Club Classic** | 900 € | 10 visitas al mes |
+
+<p class="klein">Cuotas de 12 meses o 13 periodos de 4 semanas, más inscripción, matrícula y seguro donde se cobran. Sin ofertas temporales. Precios de diciembre de 2026; Urban Sports Club y ON AIR: noviembre y octubre de 2026.</p>
+
+<h3>¿Qué opción te conviene?</h3>
+
+| Si… | Mejor opción |
+| --- | --- |
+| entrenas en el gimnasio tres veces por semana o más | **Basic-Fit Flex** o **VivaGym**: lo más barato sin permanencia |
+| quieres muchas clases colectivas incluidas | **Dreamfit** o **Fitness Park** |
+| quieres variar entre yoga, pilates, boxeo y gimnasio | **ClassPass** o **Urban Sports Club** |
+| vas una o dos veces por semana | **Urban Sports Club Essential** o un plan pequeño de **ClassPass** |
+| estás en Madrid unos meses (Erasmus, prácticas) | Cualquier opción mes a mes; mira el preaviso y la inscripción |
+
+<h3>Antes de apuntarte</h3>
+
+- Suma la inscripción o matrícula a las cuotas: en algunos gimnasios es casi una cuota extra.
+- Mira si pagas al mes o cada 4 semanas (13 veces al año).
+- Comprueba el preaviso: de 3 días (Urban Sports Club) a 4 semanas (Basic-Fit, Fitness Park).
+- Prueba antes: ClassPass tiene 14 días gratis, muchos gimnasios un pase de un día.
+- Pregunta si puedes pausar: Dreamfit no tiene pausa, Basic-Fit sí (2,99 € cada 4 semanas).
+
 <h2 id="sueltas">Clases sueltas y bonos</h2>
 
 Muchos estudios de yoga, pilates y boxeo venden también clases sueltas o bonos de varias clases. Solo pagas cuando vas. Es práctico si tienes un estudio favorito al que vas de vez en cuando. Mira en la web del estudio; los precios y la validez cambian.
@@ -82,14 +126,14 @@ Muchos estudios de yoga, pilates y boxeo venden también clases sueltas o bonos 
 <details open>
 <summary>¿Se puede ir al gimnasio en Madrid sin permanencia?</summary>
 
-Sí. ClassPass se cancela en cualquier momento, Basic-Fit tiene un plan Flex sin permanencia, y muchos estudios venden clases sueltas.
+Sí. ClassPass se cancela en cualquier momento, Urban Sports Club tiene una suscripción mensual, Basic-Fit tiene un plan Flex, VivaGym y Dreamfit no tienen permanencia, y muchos estudios venden clases sueltas.
 
 </details>
 
 <details>
 <summary>¿Cuál es la forma más barata de entrenar sin permanencia?</summary>
 
-Depende de cuántas veces vayas. Para unas pocas clases al mes, un plan pequeño de ClassPass o una clase suelta es lo más barato. Si entrenas a menudo en el mismo sitio, un gimnasio sin permanencia suele salir más barato por visita.
+Depende de cuántas veces vayas. Para unas pocas clases al mes, un plan pequeño de ClassPass o una clase suelta es lo más barato. Si entrenas a menudo en el mismo sitio, un gimnasio sin permanencia sale más barato: Basic-Fit Comfort Flex cuesta unos 410 € el primer año y VivaGym ONE unos 431 € (diciembre de 2026).
 
 </details>
 

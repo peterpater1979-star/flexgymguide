@@ -99,7 +99,7 @@ Au Havre, Accrosport a un club quai Frissard, avec musculation, cardio et cours 
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle de proximité</span></div>
 
 <h3 id="l-orange-bleue-le-havre">L’Orange bleue</h3>
 
@@ -135,7 +135,7 @@ Au Havre, ON AIR a un club à La Nef. Essential coûte 31,96 €, Original 39,96
 
 <div id="planete-fitness" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle à petit prix</span></div>
+<div class="fotokop foto-planete-fitness"><span>Salle à petit prix</span></div>
 
 <h3 id="planete-fitness-le-havre">Planète Fitness</h3>
 

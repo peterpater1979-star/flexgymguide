@@ -5,7 +5,7 @@ path: "/de/leipzig/"
 description: "Flexibel trainieren in Leipzig: mit ClassPass zwischen Studios wechseln oder bei Fitness First in 2 Clubs trainieren. So findest du, was zu dir passt."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Leipzig"
 kicker: "Stadtguide Leipzig"
 ---
@@ -283,6 +283,33 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 
 <p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 
+<h2 id="jahr">Was kostet ein Jahr Training in Leipzig?</h2>
+
+| Angebot | Im Jahr | Bindung |
+| --- | --- | --- |
+| **McFit, 24 Monate** | 298,80 € | 24 Monate |
+| **McFit, 12 Monate** | 358,80 € | 12 Monate |
+| **FitX** | 377 € | Monatlich kündbar |
+| **all inclusive Fitness, 23 Monate** | 464,40 € | 23 Monate |
+| **clever fit, 12 Monate** (Beispiel) | 583,70 € | 12 Monate |
+| **McFit Flex** | 637,80 € | Monatlich kündbar |
+| **all inclusive Fitness Flex** | 644,40 € | Monatlich kündbar |
+| **ClassPass Standard** (42 Credits) | 708 € | Jederzeit kündbar |
+| **JOHN REED Flex** | ab 720 € | Monatlich kündbar |
+| **Kieser, 24 Monate** | 1.027 € | 24 Monate |
+
+<p class="klein">12 Monate; clever fit: 13 Mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (McFit Flex 39 €, FitX 29 €, all inclusive Fitness 45 € Starterpaket ohne die halbjährliche Pauschale, Kieser Einführung ab 199 €); bei clever fit und JOHN REED ohne Anmeldegebühr, die je nach Studio verschieden ist. Fitness First fehlt, weil der Preis je nach Club verschieden ist: siehe [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+
+Ohne Laufzeit zahlst du auch in Leipzig mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten, bei all inclusive Fitness rund 180 € gegenüber 23 Monaten. FitX ist schon im normalen Tarif monatlich kündbar und darum für Studierende, die nur ein oder zwei Semester bleiben, oft die günstigste Wahl. Willst du Kurse in verschiedenen Studios, rechnet sich ClassPass eher als ein zweites Abo neben dem Gym.
+
+<h3>Bevor du dich anmeldest</h3>
+
+- Probetraining oder Day Pass nutzen, zur Uhrzeit, zu der du wirklich trainierst (JOHN REED ab 15 €).
+- Anmeldegebühr, Starterpaket, Pauschale oder Einführung mitrechnen.
+- Prüfen, ob der Preis pro Woche, pro 4 Wochen oder pro Monat gilt.
+- Bei JOHN REED nachsehen, in welche Kategorie der Club fällt: Der Flex-Preis liegt zwischen 60 und 80 €.
+- Kündigungsfrist und Verlängerung nach der Mindestlaufzeit im Vertrag nachlesen.
+
 ## Was passt zu dir in Leipzig?
 
 <div class="kolommen">
@@ -342,6 +369,13 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 <summary>Welche Sportarten gibt es bei ClassPass in Leipzig?</summary>
 
 Vor allem Yoga und Hot Yoga, Pilates, Bootcamp drinnen und draußen, Functional Training in kleinen Gruppen und Pole Dance. Eine Auswahl findest du unter [ClassPass in Leipzig](/de/leipzig/#classpass).
+
+</details>
+
+<details>
+<summary>Was kostet ein Fitnessstudio in Leipzig?</summary>
+
+Am günstigsten trainierst du bei McFit mit 24 Monaten Laufzeit (rund 300 € im Jahr). FitX kostet rund 377 € im ersten Jahr und ist trotzdem monatlich kündbar. Ohne Laufzeit liegen McFit Flex und all inclusive Fitness Flex bei rund 640 € im Jahr. Die ganze Übersicht findest du unter [Was kostet ein Jahr Training in Leipzig?](#jahr).
 
 </details>
 

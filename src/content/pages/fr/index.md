@@ -108,73 +108,6 @@ Plus de 300 clubs en France, ouverts 7j/7, certains 24h/24. Sans engagement dès
 
 </div>
 
-<p class="meer-aanbieders">Et aussi : Keepcool, L’Orange bleue, ON AIR, L’Appart Fitness, Neoness, WellNess Sport Club, RITM, Magic Form, Wefit.club, Vita Liberté, Liberty Gym, Planète Fitness et EPISOD. <a href="#autres">Voir les autres salles</a></p>
-
-<div id="villes">
-
-## Villes
-
-<ul class="stedenlijst">
-<li><a href="/fr/paris/"><strong>Paris</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · WellNess Sport Club · RITM · L’Orange bleue · ON AIR · L’Appart Fitness · Gigafit · Liberty Gym · Magic Form · Neoness · EPISOD</span></li>
-<li><a href="/fr/lyon/"><strong>Lyon</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · WellNess Sport Club · L’Orange bleue · ON AIR · L’Appart Fitness · Planète Fitness · Neoness</span></li>
-<li><a href="/fr/marseille/"><strong>Marseille</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · WellNess Sport Club · L’Orange bleue · ON AIR · Vita Liberté · Neoness</span></li>
-<li><a href="/fr/bordeaux/"><strong>Bordeaux</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · L’Orange bleue · ON AIR · L’Appart Fitness · Magic Form</span></li>
-<li><a href="/fr/nice/"><strong>Nice</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · L’Orange bleue · ON AIR · L’Appart Fitness · Vita Liberté</span></li>
-<li><a href="/fr/aix-en-provence/"><strong>Aix-en-Provence</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · WellNess Sport Club · ON AIR · Neoness</span></li>
-<li><a href="/fr/toulouse/"><strong>Toulouse</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · L’Orange bleue · ON AIR</span></li>
-<li><a href="/fr/nantes/"><strong>Nantes</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · WellNess Sport Club · RITM · L’Orange bleue · ON AIR</span></li>
-<li><a href="/fr/lille/"><strong>Lille</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool</span></li>
-<li><a href="/fr/strasbourg/"><strong>Strasbourg</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool</span></li>
-<li><a href="/fr/montpellier/"><strong>Montpellier</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · L’Orange bleue · ON AIR</span></li>
-<li><a href="/fr/rennes/"><strong>Rennes</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · L’Orange bleue · ON AIR</span></li>
-<li><a href="/fr/cannes/"><strong>Cannes</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · ON AIR</span></li>
-</ul>
-
-<details class="meer-steden">
-<summary>Voir les 28 autres villes</summary>
-
-<ul class="stedenlijst">
-<li><a href="/fr/rouen/"><strong>Rouen</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool</span></li>
-<li><a href="/fr/tours/"><strong>Tours</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · L’Orange bleue · Wefit.club</span></li>
-<li><a href="/fr/orleans/"><strong>Orléans</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue · ON AIR</span></li>
-<li><a href="/fr/dijon/"><strong>Dijon</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Appart Fitness · Magic Form · Planète Fitness</span></li>
-<li><a href="/fr/clermont-ferrand/"><strong>Clermont-Ferrand</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · WellNess Sport Club · L’Orange bleue · ON AIR · L’Appart Fitness · Planète Fitness</span></li>
-<li><a href="/fr/saint-etienne/"><strong>Saint-Étienne</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue · L’Appart Fitness · Planète Fitness</span></li>
-<li><a href="/fr/le-havre/"><strong>Le Havre</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue · ON AIR · Planète Fitness</span></li>
-<li><a href="/fr/angers/"><strong>Angers</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue · ON AIR · Magic Form · Wefit.club</span></li>
-<li><a href="/fr/le-mans/"><strong>Le Mans</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue · ON AIR · Gigafit · Wefit.club</span></li>
-<li><a href="/fr/brest/"><strong>Brest</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue</span></li>
-<li><a href="/fr/nimes/"><strong>Nîmes</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · ON AIR · Planète Fitness · Neoness</span></li>
-<li><a href="/fr/annecy/"><strong>Annecy</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · ON AIR · L’Appart Fitness</span></li>
-<li><a href="/fr/amiens/"><strong>Amiens</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · ON AIR</span></li>
-<li><a href="/fr/avignon/"><strong>Avignon</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue</span></li>
-<li><a href="/fr/reims/"><strong>Reims</strong></a> <span class="klein">ClassPass · Urban Sports Club · L’Orange bleue · ON AIR</span></li>
-<li><a href="/fr/troyes/"><strong>Troyes</strong></a> <span class="klein">ClassPass · Urban Sports Club · Magic Form</span></li>
-<li><a href="/fr/bayonne/"><strong>Bayonne</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · L’Orange bleue · Vita Liberté</span></li>
-<li><a href="/fr/poitiers/"><strong>Poitiers</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · ON AIR</span></li>
-<li><a href="/fr/dunkerque/"><strong>Dunkerque</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Gigafit</span></li>
-<li><a href="/fr/annemasse/"><strong>Annemasse</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · ON AIR</span></li>
-<li><a href="/fr/lorient/"><strong>Lorient</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue · L’Appart Fitness · Wefit.club</span></li>
-<li><a href="/fr/la-rochelle/"><strong>La Rochelle</strong></a> <span class="klein">ClassPass · Urban Sports Club · Keepcool</span></li>
-<li><a href="/fr/beziers/"><strong>Béziers</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · ON AIR</span></li>
-<li><a href="/fr/arras/"><strong>Arras</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · ON AIR</span></li>
-<li><a href="/fr/cergy/"><strong>Cergy</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · ON AIR · Gigafit</span></li>
-<li><a href="/fr/poissy/"><strong>Poissy</strong></a> <span class="klein">ClassPass · Urban Sports Club</span></li>
-<li><a href="/fr/maurepas/"><strong>Maurepas</strong></a> <span class="klein">ClassPass</span></li>
-<li><a href="/fr/montevrain/"><strong>Montévrain</strong></a> <span class="klein">ClassPass</span></li>
-<li><a href="/fr/bussy-saint-georges/"><strong>Bussy-Saint-Georges</strong></a> <span class="klein">ClassPass</span></li>
-</ul>
-
-</details>
-
-ClassPass est aussi présent dans d’autres villes. Dans l’application, tu vois quels studios et salles participent près de chez toi.
-
-</div>
-
-<h2 id="autres">Autres salles et pass sport</h2>
-
-D’autres chaînes de salles, et Urban Sports Club, un pass sport à prix fixe.
-
 <div class="kolommen vier">
 
 <div class="kolom kaart aanbiederkaart">
@@ -201,7 +134,7 @@ Plus de 270 salles en France selon Keepcool, avec des coachs dans la salle et de
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs et cours</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle de quartier</span></div>
 
 ### L’Orange bleue
 
@@ -269,7 +202,7 @@ Plus de 120 clubs selon ON AIR, surtout en France, avec beaucoup de matériel. S
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle à petit prix</span></div>
+<div class="fotokop foto-neoness"><span>Salle à petit prix</span></div>
 
 ### Neoness
 
@@ -336,7 +269,7 @@ Surtout en Île-de-France, avec accès à environ 270 clubs Neoness et Keepcool.
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle avec options</span></div>
+<div class="fotokop foto-magic-form"><span>Salle avec options</span></div>
 
 ### Magic Form
 
@@ -359,7 +292,7 @@ Cardio, musculation et cours collectifs selon la formule. Dès 30 € toutes les
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle conviviale</span></div>
+<div class="fotokop foto-wefit-club"><span>Salle conviviale</span></div>
 
 ### Wefit.club
 
@@ -381,7 +314,7 @@ Cardio, musculation et cours collectifs selon la formule. Dès 30 € toutes les
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle accessible</span></div>
+<div class="fotokop foto-vita-liberte"><span>Salle accessible</span></div>
 
 ### Vita Liberté
 
@@ -426,7 +359,7 @@ Salle à petit prix, ouverte de 6h à 23h tous les jours. Happy dès 24,95 € e
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Studio boutique</span></div>
+<div class="fotokop foto-episod"><span>Studio boutique</span></div>
 
 ### EPISOD
 
@@ -445,6 +378,89 @@ Studios boutique à Paris et Levallois : Bootcamp, Boxing, Cycling, Reformer et 
 </div>
 
 </div>
+
+<div class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-planete-fitness"><span>Salle à petit prix</span></div>
+
+### Planète Fitness
+
+22 clubs, ouverts 7 jours sur 7 de 5h à 23h. 7,50 € par semaine, avec ou sans engagement, plus 49 € de frais d’inscription.
+
+<div class="infoblok">
+<ul>
+<li>Même prix avec ou sans engagement</li>
+<li>Pass jour à 10 €</li>
+<li>Préavis de 8 semaines</li>
+</ul>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/fr/planete-fitness/">Tout sur Planète Fitness</a>
+</div>
+
+</div>
+
+</div>
+
+<div id="villes">
+
+## Villes
+
+<ul class="stedenlijst">
+<li><a href="/fr/paris/"><strong>Paris</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · WellNess Sport Club · RITM · L’Orange bleue · ON AIR · L’Appart Fitness · Gigafit · Liberty Gym · Magic Form · Neoness · EPISOD</span></li>
+<li><a href="/fr/marseille/"><strong>Marseille</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · WellNess Sport Club · L’Orange bleue · ON AIR · Vita Liberté · Neoness</span></li>
+<li><a href="/fr/lyon/"><strong>Lyon</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · WellNess Sport Club · L’Orange bleue · ON AIR · L’Appart Fitness · Planète Fitness · Neoness</span></li>
+<li><a href="/fr/toulouse/"><strong>Toulouse</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · L’Orange bleue · ON AIR</span></li>
+</ul>
+
+<details class="meer-steden">
+<summary>Voir les 38 autres villes</summary>
+
+<ul class="stedenlijst">
+<li><a href="/fr/bordeaux/"><strong>Bordeaux</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · L’Orange bleue · ON AIR · L’Appart Fitness · Magic Form</span></li>
+<li><a href="/fr/nice/"><strong>Nice</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · L’Orange bleue · ON AIR · L’Appart Fitness · Vita Liberté</span></li>
+<li><a href="/fr/aix-en-provence/"><strong>Aix-en-Provence</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · WellNess Sport Club · ON AIR · Neoness</span></li>
+<li><a href="/fr/nantes/"><strong>Nantes</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · WellNess Sport Club · RITM · L’Orange bleue · ON AIR</span></li>
+<li><a href="/fr/lille/"><strong>Lille</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool</span></li>
+<li><a href="/fr/strasbourg/"><strong>Strasbourg</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool</span></li>
+<li><a href="/fr/montpellier/"><strong>Montpellier</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · L’Orange bleue · ON AIR</span></li>
+<li><a href="/fr/rennes/"><strong>Rennes</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · Keepcool · L’Orange bleue · ON AIR</span></li>
+<li><a href="/fr/cannes/"><strong>Cannes</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · ON AIR</span></li>
+<li><a href="/fr/rouen/"><strong>Rouen</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool</span></li>
+<li><a href="/fr/tours/"><strong>Tours</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · L’Orange bleue · Wefit.club</span></li>
+<li><a href="/fr/orleans/"><strong>Orléans</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue · ON AIR</span></li>
+<li><a href="/fr/dijon/"><strong>Dijon</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Appart Fitness · Magic Form · Planète Fitness</span></li>
+<li><a href="/fr/clermont-ferrand/"><strong>Clermont-Ferrand</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · WellNess Sport Club · L’Orange bleue · ON AIR · L’Appart Fitness · Planète Fitness</span></li>
+<li><a href="/fr/saint-etienne/"><strong>Saint-Étienne</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue · L’Appart Fitness · Planète Fitness</span></li>
+<li><a href="/fr/le-havre/"><strong>Le Havre</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue · ON AIR · Planète Fitness</span></li>
+<li><a href="/fr/angers/"><strong>Angers</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue · ON AIR · Magic Form · Wefit.club</span></li>
+<li><a href="/fr/le-mans/"><strong>Le Mans</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue · ON AIR · Gigafit · Wefit.club</span></li>
+<li><a href="/fr/brest/"><strong>Brest</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue</span></li>
+<li><a href="/fr/nimes/"><strong>Nîmes</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · ON AIR · Planète Fitness · Neoness</span></li>
+<li><a href="/fr/annecy/"><strong>Annecy</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · ON AIR · L’Appart Fitness</span></li>
+<li><a href="/fr/amiens/"><strong>Amiens</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · ON AIR</span></li>
+<li><a href="/fr/avignon/"><strong>Avignon</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue</span></li>
+<li><a href="/fr/reims/"><strong>Reims</strong></a> <span class="klein">ClassPass · Urban Sports Club · L’Orange bleue · ON AIR</span></li>
+<li><a href="/fr/troyes/"><strong>Troyes</strong></a> <span class="klein">ClassPass · Urban Sports Club · Magic Form</span></li>
+<li><a href="/fr/bayonne/"><strong>Bayonne</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · L’Orange bleue · Vita Liberté</span></li>
+<li><a href="/fr/poitiers/"><strong>Poitiers</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · ON AIR</span></li>
+<li><a href="/fr/dunkerque/"><strong>Dunkerque</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Gigafit</span></li>
+<li><a href="/fr/annemasse/"><strong>Annemasse</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · ON AIR</span></li>
+<li><a href="/fr/lorient/"><strong>Lorient</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · L’Orange bleue · L’Appart Fitness · Wefit.club</span></li>
+<li><a href="/fr/la-rochelle/"><strong>La Rochelle</strong></a> <span class="klein">ClassPass · Urban Sports Club · Keepcool</span></li>
+<li><a href="/fr/beziers/"><strong>Béziers</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Keepcool · ON AIR</span></li>
+<li><a href="/fr/arras/"><strong>Arras</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · ON AIR</span></li>
+<li><a href="/fr/cergy/"><strong>Cergy</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · ON AIR · Gigafit</span></li>
+<li><a href="/fr/poissy/"><strong>Poissy</strong></a> <span class="klein">ClassPass · Urban Sports Club</span></li>
+<li><a href="/fr/maurepas/"><strong>Maurepas</strong></a> <span class="klein">ClassPass</span></li>
+<li><a href="/fr/montevrain/"><strong>Montévrain</strong></a> <span class="klein">ClassPass</span></li>
+<li><a href="/fr/bussy-saint-georges/"><strong>Bussy-Saint-Georges</strong></a> <span class="klein">ClassPass</span></li>
+</ul>
+
+</details>
+
+ClassPass est aussi présent dans d’autres villes. Dans l’application, tu vois quels studios et salles participent près de chez toi.
 
 </div>
 

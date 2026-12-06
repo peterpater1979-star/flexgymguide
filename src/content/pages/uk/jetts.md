@@ -5,7 +5,7 @@ path: "/uk/jetts/"
 description: "Everything about Jetts in the UK: 24/7 gyms with classes included, monthly rolling membership without a lock-in contract, access card fee, Off Peak, freezing and cancelling."
 lang: en
 land: uk
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Jetts"
 kicker: "Provider: gym"
 ---
@@ -20,14 +20,15 @@ Jetts is a chain of 24/7 gyms that started in Australia and is growing fast in t
 | --- | --- |
 | **Type** | Gym open 24/7, staffed at set hours |
 | **Gyms** | Over 25 in the UK, with more opening soon |
-| **Price** | Set per gym. Example: Jetts Brixton £49.95 a month |
+| **Price** | Set per gym: from £32.95 (Birmingham Erdington) to £62.95 a month (London Hammersmith) |
 | **Contract** | Monthly rolling, no lock-in contract. Also Paid In Advance, Off Peak and Staffed Access memberships |
-| **Access card** | One-off fee, for example £19.50 in Brixton |
+| **Access card** | One-off fee: £15, or £19.50 in London |
+| **Students** | Student membership at some gyms, £5 to £10 a month cheaper |
 | **Classes** | <span class="ja" aria-hidden="true">✓</span> All classes included |
 | **Other gyms** | <span class="ja" aria-hidden="true">✓</span> All Jetts gyms listed on the website |
 | **Minimum age** | 16, with a parent or guardian for 16 and 17-year-olds |
 
-<p class="klein">Source: jetts.co.uk, membership terms and the Brixton gym page (November 2026). Always check the price with your gym.</p>
+<p class="klein">Source: jetts.co.uk, membership terms (November 2026) and the gym pages of Brixton, Hammersmith, Oxford Road, Kirkstall Road, Erdington and Portsmouth (December 2026). Always check the price with your gym.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://jetts.co.uk/">Visit the Jetts website</a>
@@ -46,6 +47,52 @@ Jetts is a chain of 24/7 gyms that started in Australia and is growing fast in t
 Jetts also has gyms in towns such as Accrington, Basingstoke, Colchester, Farnborough, Farnham, Lichfield, Newquay, Rothwell, Skipton and Wigan.
 
 <p class="klein">Based on the Jetts gym finder, November 2026.</p>
+
+<h2 id="prices">Prices per gym</h2>
+
+| Gym | Monthly | Student | Other plans | Access card |
+| --- | --- | --- | --- | --- |
+| **London Hammersmith** | £62.95 | – | PRO £69.95, with unlimited InBody scans and the Jetts Pro app | £19.50 |
+| **London Brixton** | £49.95 | – | – | £19.50 |
+| **Manchester Oxford Road** | £44.95 | £34.95 | – | £15 |
+| **Portsmouth** | £44.95 | – | Pro £59.95, with sauna area, 4 guest passes a month and a 30-minute PT session | £15 |
+| **Leeds Kirkstall Road** | £34.95 | £29.95 | Reformer Pilates: £50 a month extra | £15 |
+| **Birmingham Erdington** | £32.95 | – | – | £15 |
+
+<p class="klein">Jetts gym pages, December 2026. Temporary discounts on the access card left out. Every gym sets its own prices: check yours on jetts.co.uk.</p>
+
+<h2 id="year">What you pay in a year</h2>
+
+| Gym | First year, with access card |
+| --- | --- |
+| **Birmingham Erdington** | £410.40 |
+| **Leeds Kirkstall Road** | £434.40 |
+| **Manchester Oxford Road** | £554.40 (student £434.40) |
+| **London Brixton** | £618.90 |
+| **London Hammersmith** | £774.90 |
+
+<p class="klein">12 monthly payments plus the one-off access card fee. Prices December 2026.</p>
+
+The same chain can cost almost twice as much depending on the gym. Because your membership works at all Jetts gyms, it can pay to join at a cheaper gym if you live between two. Check the terms of your home gym first.
+
+<h3>Which Jetts membership suits you?</h3>
+
+| If you… | Choose |
+| --- | --- |
+| train at any hour, also at night | **Monthly**: 24/7 access, all classes |
+| are a student in Manchester or Leeds | **Student membership**: £5 to £10 a month cheaper, with student ID |
+| only train during the day or at weekends | **Off Peak** |
+| want body scans, a PT session or guest passes | **PRO or Pro** (Hammersmith, Portsmouth) |
+| want Reformer Pilates as well | **Gym + Reformer Pilates** (Kirkstall Road) |
+| want the cheapest gym in the UK | [PureGym](/uk/puregym/), Off-Peak from £18.99 a month |
+
+<h3>Before you join</h3>
+
+- Look up the price of your gym: Jetts prices differ by up to £30 a month.
+- Count the access card fee: £15, or £19.50 in London.
+- Ask about a student rate if you study.
+- Note the cancelling rule: by email to your home gym, before the 1st of the month.
+- Use the 7-day cooling-off period if you change your mind.
 
 <h2 id="memberships">Memberships</h2>
 
@@ -102,6 +149,20 @@ No contract, good if you like switching between studios. Read [All about ClassPa
 <summary>Does Jetts have a contract?</summary>
 
 No. The monthly membership is rolling, without a lock-in contract. You cancel by email to your gym before the 1st of the month.
+
+</details>
+
+<details>
+<summary>How much is Jetts a month?</summary>
+
+It depends on the gym: from £32.95 in Birmingham Erdington to £62.95 in London Hammersmith, plus a one-off access card fee of £15 or £19.50 (December 2026).
+
+</details>
+
+<details>
+<summary>Does Jetts have a student discount?</summary>
+
+At some gyms, yes. In Manchester Oxford Road a student pays £34.95 instead of £44.95, in Leeds Kirkstall Road £29.95 instead of £34.95. You show your student ID when you collect your access card.
 
 </details>
 

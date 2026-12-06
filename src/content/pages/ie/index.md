@@ -111,10 +111,6 @@ Seven clubs in Dublin, Cork, Ashbourne, Drogheda and Naas, most with a pool. €
 
 </div>
 
-<p class="meer-aanbieders">And also: Snap Fitness and West Wood Club. <a href="#gyms">See more gyms</a></p>
-
-<h2 id="gyms">More gyms in Ireland</h2>
-
 <div class="kolommen vier">
 
 <div class="kolom kaart aanbiederkaart">

@@ -2,10 +2,10 @@
 title: "Fitnessstudio ohne Vertrag in Berlin: monatlich kündbar trainieren"
 seoTitle: "Fitnessstudio ohne Vertrag in Berlin: monatlich kündbar"
 path: "/de/fitnessstudio-ohne-vertrag-berlin/"
-description: "Fitnessstudio in Berlin ohne Mindestlaufzeit: ClassPass, Fitness First, Urban Sports Club, McFit Flex und Einzelstunden. Was es kostet und wie du kündigst."
+description: "Fitnessstudio in Berlin ohne Mindestlaufzeit: ClassPass, Fitness First, Urban Sports Club, McFit Flex und FitX. Was ein Jahr kostet, was der Aufpreis ohne Vertrag ist und was zu dir passt."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Fitnessstudio ohne Vertrag in Berlin"
 kicker: "Stadtguide Berlin"
 ---
@@ -20,11 +20,37 @@ Neu in Berlin, nur für ein Semester hier oder einfach keine Lust auf zwei Jahre
 | --- | --- | --- | --- |
 | **ClassPass** | Jederzeit, ohne Kündigungsfrist | Standardabo 42 Credits für 59 € im Monat; kleinere in der App | Abwechslung in Studios in der ganzen Stadt |
 | **Fitness First** | Monatlich | 12,90 € bis 26,90 € pro Woche, je nach Club und Tarif, plus Startgebühr und Trainingspaket | Premium-Studio mit Kursen und Wellness |
-| **Urban Sports Club** | Monatlich kündbar | Fester Preis pro Monat, je nach Mitgliedschaft | Gym, Kurse und andere Sportarten mit einem Pass |
+| **Urban Sports Club** | Monatlich kündbar | 45 € (Essential) bis 165 € (Max) im Monat | Gym, Kurse und andere Sportarten mit einem Pass |
 | **McFit Flex** | Monatlich | 49,90 € im Monat, im ersten Monat 88,90 € | Günstig und oft trainieren |
 | **Einzelstunde oder 10er-Karte** | Nicht nötig | Je nach Studio | Ab und zu ein Kurs in deinem Lieblingsstudio |
 
-<p class="klein">Preise von Oktober 2026. ClassPass: Standort Berlin. Fitness First: Clubs Schöneberg (RED) und Gendarmenmarkt (BLACK). McFit: Preise auf mcfit.com. Prüfe den aktuellen Preis immer beim Anbieter.</p>
+<p class="klein">Preise von Dezember 2026. ClassPass: Standort Berlin. Fitness First: Clubs Schöneberg (RED) und Gendarmenmarkt (BLACK). Urban Sports Club: monatliche Mitgliedschaft Berlin. McFit: Preise auf mcfit.com. Prüfe den aktuellen Preis immer beim Anbieter.</p>
+
+<h2 id="jahr">Was du in einem Jahr bezahlst</h2>
+
+So viel kostet ein Jahr Training ohne Mindestlaufzeit ungefähr, wenn du das ganze Jahr dabeibleibst:
+
+| Option | Pro Monat | Ein Jahr | Einmalig dazu |
+| --- | --- | --- | --- |
+| FitX | 29 € | 348 € | 29 € Anmeldegebühr |
+| Urban Sports Club Essential (8 Check-ins im Monat) | 45 € | 540 € | – |
+| McFit Flex | 49,90 € | 598,80 € | 39 € Anmeldegebühr |
+| ClassPass, Standardabo (42 Credits) | 59 € | 708 € | – |
+| Fitness First RED BASIC, 1 Monat Laufzeit | ca. 55,90 € (12,90 € pro Woche) | 670,80 € | Startgebühr und Trainingspaket |
+| Urban Sports Club Classic (1 Check-in pro Tag) | 75 € | 900 € | – |
+| Fitness First BLACK, 1 Monat Laufzeit | ca. 116,57 € (26,90 € pro Woche) | 1.398,80 € | Startgebühr und Trainingspaket |
+
+<h3>Was kostet die Freiheit bei Fitness First?</h3>
+
+| Tarif (pro Woche) | 1 Monat | 12 Monate | 24 Monate | Aufpreis ohne Vertrag im Jahr |
+| --- | --- | --- | --- | --- |
+| RED BASIC (Schöneberg) | 12,90 € | 9,90 € | 7,90 € | 156 € mehr als 12 Monate |
+| RED ALL-IN (Schöneberg) | 14,90 € | 11,90 € | 9,90 € | 156 € mehr als 12 Monate |
+| BLACK (Gendarmenmarkt) | 26,90 € | 20,90 € | 18,90 € | 312 € mehr als 12 Monate |
+
+Dazu kommen beim Tarif ohne Mindestlaufzeit eine Startgebühr (39 €) und ein Trainingspaket (39 € pro Halbjahr). Bleibst du sicher ein Jahr oder länger, ist die lange Laufzeit günstiger. Bist du nur für ein Semester oder ein paar Monate in Berlin, zahlst du mit 1 Monat Laufzeit trotzdem deutlich weniger, weil du nach dem Umzug einfach kündigst.
+
+<p class="klein">Ein Jahr = 52 Wochen bei Fitness First, 12 Monate bei den anderen. Einmalige Gebühren nicht eingerechnet. Fitness First Startgebühr und Trainingspaket: Tarif 1 Monat, Dezember 2026.</p>
 
 <h2 id="classpass">ClassPass: jederzeit kündbar</h2>
 
@@ -41,7 +67,7 @@ Die meisten Studios liegen in Mitte, Prenzlauer Berg, Kreuzberg, Friedrichshain 
 
 <h2 id="fitness-first">Fitness First: Mitgliedschaft ohne Mindestlaufzeit</h2>
 
-Fitness First hat 15 Clubs in Berlin, und du kannst ohne Mindestlaufzeit einsteigen und monatlich kündigen. Die Preise gelten pro Woche und hängen vom Club ab. So sahen sie im Oktober 2026 aus:
+Fitness First hat 15 Clubs in Berlin, und du kannst ohne Mindestlaufzeit einsteigen und monatlich kündigen. Die Preise gelten pro Woche und hängen vom Club ab. So sahen sie im Dezember 2026 aus:
 
 | Laufzeit | RED BASIC (Schöneberg) | RED ALL-IN (Schöneberg) | BLACK (Gendarmenmarkt) |
 | --- | --- | --- | --- |
@@ -53,7 +79,7 @@ Studierende, Schüler und Azubis zahlen weniger: im RED-Club Schöneberg 12,90 �
 
 Ohne Mindestlaufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED, BLACK, BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Unsicher? Buch zuerst ein kostenloses Probetraining.
 
-<p class="klein">Quelle: die Clubseiten Berlin Schöneberg und Gendarmenmarkt und fitnessfirst.de/mitgliedschaft/1m (Oktober 2026). Prüfe den aktuellen Preis immer beim Club. Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
+<p class="klein">Quelle: die Clubseiten Berlin Schöneberg und Gendarmenmarkt und fitnessfirst.de/mitgliedschaft/1m (Dezember 2026). Prüfe den aktuellen Preis immer beim Club. Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
@@ -61,7 +87,16 @@ Ohne Mindestlaufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie R
 
 <h2 id="urban-sports-club">Urban Sports Club: monatlich kündbar</h2>
 
-Urban Sports Club gibt es auch in Berlin. Mit einem festen Preis pro Monat checkst du in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft kündigst du monatlich.
+Urban Sports Club kommt aus Berlin. Mit einem festen Preis pro Monat checkst du in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft kündigst du monatlich.
+
+| Mitgliedschaft | Pro Monat | Check-ins |
+| --- | --- | --- |
+| **Essential** | 45 € | 8 im Monat |
+| **Classic** | 75 € | 1 pro Tag |
+| **Premium** | 115 € | 1 pro Tag |
+| **Max** | 165 € | 1 pro Tag |
+
+<p class="klein">Monatliche Mitgliedschaft in Berlin, Dezember 2026. Je höher die Mitgliedschaft, desto mehr Studios sind dabei; welche, siehst du in der App.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
@@ -81,12 +116,45 @@ McFit hat mehrere Studios in Berlin. Mit Flex zahlst du 49,90 € im Monat und k
 
 <p class="klein">Preise von Oktober und November 2026, von unseren Seiten über die einzelnen Ketten. Prüfe den aktuellen Preis und die Bedingungen immer beim Studio.</p>
 
+<h2 id="wahl">Was passt zu dir?</h2>
+
+| Du … | Dann passt am besten |
+| --- | --- |
+| bist nur für ein Semester oder ein paar Monate in Berlin | ClassPass oder Fitness First mit 1 Monat Laufzeit |
+| willst vor allem günstig an Geräte | FitX oder McFit Flex |
+| willst Gym, Kurse und andere Sportarten in der ganzen Stadt | Urban Sports Club Classic |
+| willst Boutique-Kurse wie Reformer-Pilates, Lagree oder Indoor-Cycling | ClassPass |
+| willst ein Premium-Studio mit Pool, Sauna und vielen Kursen | Fitness First BLACK am Gendarmenmarkt |
+| studierst | Fitness First Studententarif: im RED-Club Schöneberg 12,90 € pro Woche ohne Mindestlaufzeit |
+
+<h3>Bevor du dich anmeldest</h3>
+
+- Frag nach allen einmaligen Gebühren (Anmeldung, Startgebühr, Trainingspaket, Chip oder Karte).
+- Lies die Kündigungsfrist: "monatlich kündbar" heißt oft einen Monat Frist.
+- Frag, ob du pausieren kannst, zum Beispiel für ein Auslandssemester.
+- Trainier zuerst probe, am besten zu der Uhrzeit, zu der du später gehst.
+- Rechne nach: Gehst du dreimal pro Woche oder öfter ins selbe Studio, ist eine längere Laufzeit meist günstiger.
+
 ## Häufige Fragen
 
 <details open>
 <summary>Kann ich in Berlin ohne Vertrag ins Fitnessstudio?</summary>
 
 Ja. Mit ClassPass kündigst du jederzeit, Fitness First und McFit haben Mitgliedschaften ohne lange Laufzeit, und viele Studios verkaufen Einzelstunden.
+
+</details>
+
+<details>
+<summary>Was ist das günstigste Fitnessstudio ohne Vertrag in Berlin?</summary>
+
+Von den großen Ketten ist FitX am günstigsten: 29 € im Monat, monatlich kündbar, plus 29 € Anmeldegebühr. McFit Flex kostet 49,90 € im Monat plus 39 € Anmeldegebühr. Für Kurse statt Gym ist ein kleines ClassPass-Abo oder Urban Sports Club Essential (45 €) eine Alternative.
+
+</details>
+
+<details>
+<summary>Wie viel mehr zahle ich ohne Vertrag bei Fitness First in Berlin?</summary>
+
+Im RED-Club Schöneberg 3 € pro Woche mehr als mit 12 Monaten Laufzeit, also 156 € im Jahr; im BLACK-Club Gendarmenmarkt 6 € pro Woche, also 312 € im Jahr. Dazu kommen beim Tarif ohne Mindestlaufzeit Startgebühr und Trainingspaket (Dezember 2026).
 
 </details>
 

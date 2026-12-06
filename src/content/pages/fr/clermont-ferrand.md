@@ -100,7 +100,7 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle de quartier</span></div>
 
 <h3 id="l-orange-bleue-clermont-ferrand">L’Orange bleue</h3>
 
@@ -154,7 +154,7 @@ Près de Clermont-Ferrand, L’Appart Fitness a une salle à Aubière. L’abonn
 
 <div id="planete-fitness" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle à petit prix</span></div>
+<div class="fotokop foto-planete-fitness"><span>Salle à petit prix</span></div>
 
 <h3 id="planete-fitness-clermont-ferrand">Planète Fitness</h3>
 

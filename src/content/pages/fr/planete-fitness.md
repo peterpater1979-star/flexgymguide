@@ -11,7 +11,7 @@ kicker: "Fournisseur : salle de sport"
 zoekwoorden: "Planete Fitness, Planet Fitness France, Planète Fitness tarif, Planete Fitness prix"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Salle de sport"></div>
+<div class="fotobanner smal foto-planete-fitness-pagina" role="img" aria-label="Femme qui saute sur un box en salle de sport"><span class="fotocredit">Foto: cottonbro studio</span></div>
 
 Planète Fitness est un réseau de salles de sport à petit prix, avec 22 clubs en France. Les salles sont ouvertes 7 jours sur 7, de 5h à 23h. Tu paies à la semaine, et le prix est le même avec ou sans engagement : sans engagement, tu paies seulement des frais d’inscription.
 
@@ -27,10 +27,10 @@ Planète Fitness est un réseau de salles de sport à petit prix, avec 22 clubs 
 | **Horaires** | 7 jours sur 7, de 5h à 23h |
 | **Préavis** | 8 semaines, par lettre recommandée ou en ligne |
 
-<p class="klein">Source : <a href="https://www.planete-fitness.fr/">planete-fitness.fr</a> (novembre 2026), prix du club de Caen – Carpiquet, sans les offres temporaires. Les prix peuvent changer d’un club à l’autre. Vérifie toujours le prix de ton club.</p>
+<p class="klein">Source : <a href="https://www.planetefitness.com/">planetefitness.com</a> (novembre 2026), prix du club de Caen – Carpiquet, sans les offres temporaires. Les prix peuvent changer d’un club à l’autre. Vérifie toujours le prix de ton club.</p>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.planete-fitness.fr/">Voir le site de Planète Fitness</a>
+<a class="knop knop-rand" href="https://www.planetefitness.com/">Voir le site de Planète Fitness</a>
 </div>
 
 <h2 id="formules">Les formules</h2>
@@ -47,6 +47,8 @@ Dans toutes les formules, tu paies aussi 10 € par an pour l’entretien du mat
 
 Comme le prix par semaine est le même, la formule sans engagement te coûte seulement les frais d’inscription en plus. Tu restes libre d’arrêter avec 8 semaines de préavis.
 
+<div class="fotobanner smal foto-planete-fitness" role="img" aria-label="Deux personnes à l’entraînement avec des boxes"><span class="fotocredit">Foto: cottonbro studio</span></div>
+
 <h2 id="villes">Dans quelles villes ?</h2>
 
 Planète Fitness a 22 clubs, surtout en Normandie, dans le Centre-Est et dans le Sud-Ouest :
@@ -60,7 +62,7 @@ Planète Fitness a 22 clubs, surtout en Normandie, dans le Centre-Est et dans le
 
 Un club ouvre bientôt à Bordeaux.
 
-Les clubs sont sur [planete-fitness.fr](https://www.planete-fitness.fr/).
+Les clubs sont sur [planetefitness.com](https://www.planetefitness.com/les-salles-de-sport-et-fitness).
 
 <h2 id="resilier">Résilier</h2>
 
@@ -135,6 +137,6 @@ Oui : sans engagement, avec 24,50 € de frais d’inscription au lieu de 49 €
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.planete-fitness.fr/">Voir le site de Planète Fitness</a>
+<a class="knop knop-rand" href="https://www.planetefitness.com/">Voir le site de Planète Fitness</a>
 <a class="knop knop-rand" href="/fr/">Le sport en France</a>
 </div>

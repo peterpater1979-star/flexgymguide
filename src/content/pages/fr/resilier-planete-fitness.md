@@ -11,7 +11,7 @@ kicker: "Guide"
 zoekwoorden: "résiliation Planète Fitness, Planete Fitness résilier, préavis Planète Fitness"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Salle de sport"></div>
+<div class="fotobanner smal foto-planete-fitness-pagina" role="img" aria-label="Femme qui saute sur un box en salle de sport"><span class="fotocredit">Foto: cottonbro studio</span></div>
 
 Pour résilier Planète Fitness, tu envoies une lettre recommandée avec accusé de réception à ton club, ou tu remplis le formulaire de résiliation dans l’appli. Le préavis est de 8 semaines. Avec la formule d’un an, tu résilies une fois l’engagement terminé.
 
@@ -36,7 +36,7 @@ Pour résilier Planète Fitness, tu envoies une lettre recommandée avec accusé
 
 **En ligne**
 
-1. **Ouvre l’appli Planète Fitness** et va dans ton espace adhérent, onglet résiliation.
+1. **Ouvre l’appli Planète Fitness** et va dans ton espace adhérent, onglet résiliation. Le lien de résiliation se trouve aussi sur <a href="https://www.club-planetefitness.com//s/f/resilier-mon">planetefitness.com</a>.
 2. **Remplis le formulaire** et joins ta pièce d’identité. Un récapitulatif te permet de vérifier avant de confirmer.
 3. **Attends le mail de confirmation**, dans les 5 jours. Seul ce mail confirme que ta résiliation est prise en compte.
 
@@ -52,7 +52,7 @@ Tu t’absentes un moment ? Tu peux suspendre ton abonnement par un simple mail 
 - **Rétractation :** si tu t’inscris en ligne, tu as 14 jours pour te rétracter, par lettre recommandée au club. Si tu n’as pas utilisé ton abonnement, c’est gratuit. Sinon, le club peut garder une partie du prix et les frais d’inscription.
 - **Matériel :** 10 € par an pour l’entretien du matériel.
 
-<p class="klein">Source : planete-fitness.fr, questions fréquentes et conditions (novembre 2026). Vérifie toujours les conditions de ton contrat.</p>
+<p class="klein">Source : <a href="https://www.planetefitness.com/faq-questions-frequentes">planetefitness.com, questions fréquentes</a> et conditions (novembre 2026). Vérifie toujours les conditions de ton contrat.</p>
 
 <h2 id="alternatives">Et maintenant ? Des alternatives sans engagement</h2>
 

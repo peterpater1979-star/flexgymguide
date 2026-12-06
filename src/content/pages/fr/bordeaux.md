@@ -95,7 +95,7 @@ Coachs et cours en petits groupes. À Bordeaux : près du Parlement, et aussi à
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Cours et coaching</span></div>
 
 <h3 id="l-orange-bleue-bordeaux">L’Orange bleue</h3>
 

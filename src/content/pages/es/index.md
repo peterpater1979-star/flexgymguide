@@ -108,8 +108,6 @@ Cadena francesa con 170 clubes en España y clases colectivas. Sin permanencia d
 
 </div>
 
-<p class="meer-aanbieders">Y también: VivaGym, Synergym, Dreamfit, Club Pilates, DiR, Anytime Fitness, GOfit, L’Orange bleue, ON AIR y fit20. <a href="#otros">Ver los otros gimnasios</a></p>
-
 <div id="ciudades">
 
 ## Ciudades
@@ -118,6 +116,13 @@ Cadena francesa con 170 clubes en España y clases colectivas. Sin permanencia d
 <li><a href="/es/madrid/"><strong>Madrid</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · L’Orange bleue · ON AIR · Anytime Fitness · Dreamfit · Synergym · GOfit · Club Pilates</span></li>
 <li><a href="/es/barcelona/"><strong>Barcelona</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · L’Orange bleue · ON AIR · Anytime Fitness · DiR · Synergym · Club Pilates · fit20</span></li>
 <li><a href="/es/valencia/"><strong>Valencia</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · L’Orange bleue · ON AIR · Anytime Fitness · Dreamfit · Synergym · Club Pilates</span></li>
+<li><a href="/es/zaragoza/"><strong>Zaragoza</strong></a> <span class="klein">ClassPass · Basic-Fit · Fitness Park · Synergym · Dreamfit · Club Pilates</span></li>
+</ul>
+
+<details class="meer-steden">
+<summary>Ver 8 ciudades más</summary>
+
+<ul class="stedenlijst">
 <li><a href="/es/sevilla/"><strong>Sevilla</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Fitness Park · VivaGym · Dreamfit · Synergym · GOfit · Club Pilates</span></li>
 <li><a href="/es/malaga/"><strong>Málaga</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · ON AIR · Anytime Fitness · Synergym · GOfit · Club Pilates</span></li>
 <li><a href="/es/marbella/"><strong>Marbella</strong></a> <span class="klein">ClassPass · Urban Sports Club · Synergym</span></li>
@@ -126,16 +131,13 @@ Cadena francesa con 170 clubes en España y clases colectivas. Sin permanencia d
 <li><a href="/es/ibiza/"><strong>Ibiza ciudad</strong></a> <span class="klein">ClassPass · Urban Sports Club</span></li>
 <li><a href="/es/palma-de-mallorca/"><strong>Palma de Mallorca</strong></a> <span class="klein">ClassPass · Urban Sports Club · Basic-Fit · Anytime Fitness · Synergym · Club Pilates</span></li>
 <li><a href="/es/murcia/"><strong>Murcia</strong></a> <span class="klein">ClassPass · Basic-Fit · Fitness Park · Synergym</span></li>
-<li><a href="/es/zaragoza/"><strong>Zaragoza</strong></a> <span class="klein">ClassPass · Basic-Fit · Fitness Park · Synergym · Dreamfit · Club Pilates</span></li>
 </ul>
+
+</details>
 
 También hay estudios de ClassPass en ciudades más pequeñas y en las afueras. En la app ves qué estudios y gimnasios participan cerca de ti.
 
 </div>
-
-<h2 id="otros">Otros gimnasios y pases deportivos</h2>
-
-Otras cadenas, en menos ciudades o con menos clubes, y Urban Sports Club, un pase deportivo con precio fijo.
 
 <div class="kolommen vier">
 

@@ -4,7 +4,7 @@ path: "/ie/gym-plus/"
 description: "All about Gym Plus in Ireland: seven clubs in Dublin, Cork, Ashbourne, Drogheda and Naas, from €59 a month, pools and classes included, contract and cancelling."
 lang: en
 land: ie
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Gym Plus"
 kicker: "Provider: health club"
 ---
@@ -26,7 +26,7 @@ Gym Plus is an Irish group of seven clubs with a gym and classes. Several clubs 
 | **Classes** | <span class="ja" aria-hidden="true">✓</span> Included |
 | **Free guest pass** | <span class="ja" aria-hidden="true">✓</span> 1 day |
 
-<p class="klein">Source: <a href="https://gymplus.ie/">gymplus.ie</a>, the home page and FAQ (November 2026). Always check the current price with Gym Plus.</p>
+<p class="klein">Source: <a href="https://gymplus.ie/">gymplus.ie</a>, the home page, membership page and FAQ (December 2026). Always check the current price with Gym Plus.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://gymplus.ie/">Visit the Gym Plus website</a>
@@ -39,7 +39,7 @@ Gym Plus is an Irish group of seven clubs with a gym and classes. Several clubs 
 | **Ballsbridge** | Dublin 4 | Sauna and health suite, 50+ classes a week |
 | **Rathfarnham** | South Dublin, family club | Pool, sauna, steam room and jacuzzi |
 | **Swords** | North County Dublin, family club | 20-metre pool, sauna, salt room, steam room, jacuzzi, 70+ classes a week |
-| **Ashbourne** | Co. Meath, family club | |
+| **Ashbourne** | Co. Meath, family club | 20-metre pool, sauna and health suite, Keiser cycle studio |
 | **Drogheda** | Co. Louth, family club | 20-metre pool, sauna, jacuzzi, 50+ classes a week |
 | **Naas** | Co. Kildare, family club | 25-metre pool, sauna, jacuzzi, 50+ classes a week |
 | **Cork** | Cork | Keiser indoor cycling studio, 35+ classes a week |
@@ -55,6 +55,37 @@ Gym Plus is an Irish group of seven clubs with a gym and classes. Several clubs 
 - **Joining fee:** there is a joining fee. If you join as a couple, you pay it only once.
 - **Students:** most clubs have a student rate. Ask your club.
 - **Under 16s:** €10 a month or €100 a year for unlimited swim sessions at the family clubs. You sign up at the club.
+
+<h2 id="year">What you pay in a year</h2>
+
+| | Monthly (12 × ) | Year upfront | You save |
+| --- | --- | --- | --- |
+| **All clubs except Cork** | €828 | €690 | €138 |
+| **Cork** | €708 | €590 | €118 |
+
+<p class="klein">Without the joining fee, which Gym Plus doesn't publish. Prices December 2026.</p>
+
+Paying a year upfront is like getting two months free. The minimum spend on a monthly membership is three months: €207, or €177 in Cork.
+
+**Compared with a budget gym:** a year at [BD Gyms](/ie/bd-gyms/) costs €432 monthly or €299 upfront, at [Flyefit](/ie/flyefit/) €456 monthly or €355 upfront. Gym Plus costs roughly €300 to €400 more a year. In return you get a pool, sauna and jacuzzi at most clubs, more classes, a fitness review every six weeks and access to all seven clubs.
+
+<h3>Is Gym Plus for you?</h3>
+
+| If you… | Then |
+| --- | --- |
+| swim as well as train, or want a sauna after the gym | **Gym Plus**: pool at five clubs |
+| have children who swim | **Gym Plus family club**: under 16s swim for €10 a month |
+| are sure you'll stay a year | **Pay a year upfront**: €138 cheaper |
+| only want gym and classes, at a low price | [BD Gyms](/ie/bd-gyms/) or [Flyefit](/ie/flyefit/) |
+| don't want a minimum term | Another gym: Gym Plus monthly runs for at least 3 months |
+
+<h3>Before you join</h3>
+
+- Use the free 1-day guest pass, at the time you'd normally go.
+- Ask the joining fee, and whether there's a student rate at your club.
+- Check which club has what: not every club has a pool or the same classes.
+- Plan the 3-month minimum term and 30 days' notice.
+- Going away for a while? Freezing costs €10 a month, with 15 days' notice.
 
 <h2 id="classes">Classes and facilities</h2>
 
@@ -102,6 +133,20 @@ Yes. A monthly membership has a minimum term of 3 months. After that, you cancel
 <summary>How much is Gym Plus?</summary>
 
 €69 a month or €690 a year, and €59 a month or €590 a year in Cork, plus a joining fee (November 2026).
+
+</details>
+
+<details>
+<summary>Is it cheaper to pay a year upfront at Gym Plus?</summary>
+
+Yes. A year costs €690 upfront against €828 when you pay monthly, so you save €138. In Cork it's €590 against €708 (December 2026).
+
+</details>
+
+<details>
+<summary>Which Gym Plus clubs have a pool?</summary>
+
+Rathfarnham, Swords, Ashbourne, Drogheda and Naas. Ballsbridge and Cork have no pool.
 
 </details>
 

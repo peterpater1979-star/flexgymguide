@@ -2,10 +2,10 @@
 title: "body + soul: Fitnessclubs in München und Umgebung"
 seoTitle: "body + soul: Clubs, Preise und Kündigen"
 path: "/de/body-and-soul/"
-description: "Alles über body + soul in München und Umgebung: Centers, Mitgliedschaft, Preise, Pause und Kündigen."
+description: "Alles über body + soul in München und Umgebung: Centers, Mitgliedschaft, Day Pass, 1-Monats-Gutschein, Pause und Kündigen."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "body + soul"
 kicker: "Anbieter: Fitnessclub"
 ---
@@ -34,11 +34,11 @@ body + soul wurde 1995 in Ottobrunn gegründet und ist ein Fitnessanbieter mit C
 | **Mitgliedschaft** | Preis auf Anfrage im Center, Laufzeit 1, 12 oder 18 Monate |
 | **Startgebühr** | Einmalig, die Höhe steht im Vertrag |
 | **1 Monat inklusive Startgebühr** | 143 € (Gutschein) |
-| **Probetraining** | 25 €, 45 Minuten mit Coach, Rundgang und Einweisung |
+| **Probetraining** | Day Pass für 25 €, mit persönlicher Beratung; kostenlose Beratung im Center |
 | **Alter** | Ab 18 Jahren, ab 16 Jahren mit Zustimmung der Eltern |
 | **Kündigen** | Schriftlich, mit einem Monat Frist zum Monatsende nach der Grundlaufzeit |
 
-<p class="klein">Quelle: bodyandsoul.de, die Seiten zu Standorten, Mitgliedschaft und AGB (AGB Stand April 2023). Prüfe den aktuellen Preis immer bei body + soul.</p>
+<p class="klein">Quelle: bodyandsoul.de, die Seiten zu Standorten, Mitgliedschaft und AGB (AGB Stand April 2023), Online-Shop und Mitgliedschafts-FAQ (Dezember 2026). Prüfe den aktuellen Preis immer bei body + soul.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.bodyandsoul.de/">Zur Website von body + soul</a>
@@ -69,11 +69,38 @@ Das Kursprogramm pro Center siehst du auf der Website von body + soul.
 - **Mitgliedschaft:** Den Monatsbeitrag nennt body + soul auf der Website nicht. Frag im Center nach dem aktuellen Preis. Die Laufzeit ist 1, 12 oder 18 Monate.
 - **Startgebühr:** Einmalig, die Höhe steht in deinem Vertrag. Sie wird nicht erstattet.
 - **1 Monat zum Ausprobieren:** Der 1-Monats-Gutschein kostet 143 € und enthält einen Monat Mitgliedschaft mit Monatsbeitrag und einmaliger Startgebühr. Bei einer direkten Folgemitgliedschaft entfällt die Startgebühr. Der Gutschein ist übertragbar, nicht erstattbar und nicht mit Aktionen kombinierbar. Unter 18 Jahren brauchst du die schriftliche Einwilligung der Eltern.
-- **Probetraining:** Das Probetraining dauert 45 Minuten und kostet 25 € (Listenpreis). Ein Coach zeigt dir das Center und weist dich an passenden Geräten ein. Du buchst es online.
+- **Probetraining mit Day Pass:** Für 25 € trainierst du einen Tag in einem Center deiner Wahl, mit Trainingsfläche, Classes und je nach Center Sportpool, Kletterwand oder Kids Club. Eine persönliche Beratung ist inklusive. Der Day Pass gilt für einen einmaligen Eintritt; am selben Tag kommst du nicht noch einmal hinein. Du kaufst ihn im Online-Shop.
+- **Beratung im Center:** Kostenlos. Du buchst einen Termin für dein Center online, ein Mitarbeiter zeigt dir das Center und beantwortet deine Fragen.
 - **Bezahlen:** Per SEPA-Lastschrift. Der Monatsbeitrag wird im Voraus berechnet.
 - **Kinder:** Der Kids Club ist für Mitglieder kostenlos, für Kinder von 3 Monaten bis 6 Jahren.
 
-<p class="klein">Auf bodyandsoul.de steht keine Preisliste für die Mitgliedschaft. Frag den Preis bei body + soul an.</p>
+<p class="klein">Auf bodyandsoul.de steht keine Preisliste für die Mitgliedschaft. Frag den Preis bei body + soul an. Day Pass und Gutschein: Online-Shop, Dezember 2026, ohne zeitlich begrenzte Rabatte.</p>
+
+<h3 id="ausprobieren">Day Pass oder 1-Monats-Gutschein?</h3>
+
+| Du willst … | Kosten | Lohnt sich, wenn … |
+| --- | --- | --- |
+| **ein Center einmal testen** | Day Pass 25 € | du nur ein- oder zweimal kommen willst |
+| **einen Monat ohne Vertrag trainieren** | 1-Monats-Gutschein 143 € | du mindestens 6 Mal gehst (6 Day Passes kosten schon 150 €) |
+| **danach Mitglied werden** | Startgebühr entfällt nach dem Gutschein | du direkt im Anschluss eine Mitgliedschaft abschließt |
+| **erst nur Fragen stellen** | Beratung kostenlos | du dir das Center ohne Training anschauen willst |
+
+<h3>Welche Laufzeit passt zu dir?</h3>
+
+| Wenn du … | Dann |
+| --- | --- |
+| nur ein paar Monate in München bist | 1 Monat Laufzeit: Kündigung mit 14 Tagen Frist zum Monatsende |
+| sicher ein Jahr bleibst | 12 Monate: frag, wie viel günstiger der Monatsbeitrag ist |
+| eine Pause brauchen könntest | mindestens 12 Monate: dann 1 Monat Pause pro Kalenderjahr |
+| lieber verschiedene Studios mischst | [ClassPass in München](/de/classpass-muenchen/): sechs body + soul Centers sind dabei |
+
+<h3>Vor dem Abschluss fragen</h3>
+
+- Wie hoch sind Monatsbeitrag und Startgebühr bei 1, 12 und 18 Monaten?
+- Was kostet die Pause (Verwaltungsgebühr)?
+- Hat dein Center alles, was du willst? München Mitte hat keinen Sportpool und keine Sauna, mehrere Centers haben keine Kletterwand oder keinen Kids Club.
+- Gilt deine Mitgliedschaft in allen Centern? Laut body + soul ja.
+- Wann ist die Kündigungsfrist, und wohin schickst du die Kündigung?
 
 <h2 id="kuendigen">Kündigen und Pause</h2>
 
@@ -92,7 +119,7 @@ Willst du dich nicht lange binden, wähle die Laufzeit von einem Monat.
 <details open>
 <summary>Was kostet body + soul?</summary>
 
-Der Monatsbeitrag steht nicht auf der Website. Du wählst eine Laufzeit von 1, 12 oder 18 Monaten, dazu kommt eine einmalige Startgebühr. Genau wie viel, erfährst du bei body + soul. Ein Probetraining kostet 25 €, ein Monat inklusive Startgebühr 143 €.
+Der Monatsbeitrag steht nicht auf der Website. Du wählst eine Laufzeit von 1, 12 oder 18 Monaten, dazu kommt eine einmalige Startgebühr. Genau wie viel, erfährst du bei body + soul. Ein Day Pass kostet 25 €, ein Monat inklusive Startgebühr 143 € (Dezember 2026).
 
 </details>
 
@@ -107,6 +134,20 @@ In München mit 9 Centern, dazu in Brunnthal und Erding.
 <summary>Kann ich die Mitgliedschaft pausieren?</summary>
 
 Ja, einmal pro Kalenderjahr für einen Monat, wenn die Grundlaufzeit mindestens 12 Monate beträgt. Es fällt eine Verwaltungsgebühr an.
+
+</details>
+
+<details>
+<summary>Kann ich body + soul kostenlos testen?</summary>
+
+Training zum Testen kostet 25 € mit dem Day Pass, inklusive persönlicher Beratung. Kostenlos ist eine Beratung im Center: Du schaust dir das Center an und stellst deine Fragen, trainierst aber nicht.
+
+</details>
+
+<details>
+<summary>Gilt die Mitgliedschaft in allen Centern?</summary>
+
+Ja. Laut body + soul bist du als Mitglied in allen Centern zu Hause. Auch der Day Pass gilt in jedem Center.
 
 </details>
 

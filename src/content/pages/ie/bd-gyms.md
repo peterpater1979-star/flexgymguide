@@ -4,7 +4,7 @@ path: "/ie/bd-gyms/"
 description: "All about BD Gyms in Ireland: €36 a month without a contract or joining fee, 6- and 12-month memberships, free classes, guest passes and cancelling."
 lang: en
 land: ie
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "BD Gyms"
 kicker: "Provider: gym chain"
 ---
@@ -25,7 +25,7 @@ BD Gyms is an Irish gym chain with four gyms in Dublin and one in Portlaoise. Th
 | **Guest pass** | <span class="ja" aria-hidden="true">✓</span> €10 a day |
 | **Other gyms** | <span class="nee" aria-hidden="true">✗</span> Only the gym where you join |
 
-<p class="klein">Source: <a href="https://bdgyms.com/">bdgyms.com</a>, the memberships page, FAQ and terms (November 2026). Always check the current price with BD Gyms.</p>
+<p class="klein">Source: <a href="https://bdgyms.com/">bdgyms.com</a>, the memberships page, FAQ and terms (November 2026; prices checked again December 2026). Always check the current price with BD Gyms.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://bdgyms.com/">Visit the BD Gyms website</a>
@@ -54,6 +54,39 @@ BD Gyms is an Irish gym chain with four gyms in Dublin and one in Portlaoise. Th
 - **Included:** full gym access, classes and free parking for up to 2 hours.
 - **Not included:** personal training, Pilates, padel, physio and the barber and coffee shop at some gyms.
 - **One gym:** your membership is for the gym where you join. You can't use other BD Gyms locations or move your membership.
+
+<h2 id="year">What you pay in a year</h2>
+
+| Membership | In a year | Per month |
+| --- | --- | --- |
+| **Monthly** | €432 (12 × €36) | €36 |
+| **6 months** (twice) | €398 | €33.17 |
+| **12 months** | €299 | €24.92 |
+| **Flyefit, for comparison** (1 gym) | €355 yearly, €456 monthly | from €29.58 |
+
+<p class="klein">BD Gyms has no joining fee; Flyefit charges €25 (students €12.50). Prices December 2026, see also <a href="/ie/flyefit/">All about Flyefit</a>.</p>
+
+The 12-month membership saves €133 against paying monthly, and is one of the cheapest gym years in Dublin. The catch: you pay upfront, there's no refund after 14 days, and you can only pause on medical grounds. Not sure you'll stay a year? Then the monthly membership is safer: no joining fee, so stopping and starting again costs you nothing extra.
+
+**Guest pass or membership?** At €10 a day, the monthly membership is cheaper from the fourth visit in a month.
+
+<h3>Which membership suits you?</h3>
+
+| If you… | Choose |
+| --- | --- |
+| are sure you'll train at the same gym for a year | **12 months**: €299, the cheapest per month |
+| are in Dublin for a semester or a few months | **6 months**, or monthly if it's less than 6 months |
+| don't know how long you'll keep it up | **Monthly**: no contract, no joining fee |
+| want gyms all over Dublin, not just one | [Flyefit](/ie/flyefit/) with Flye Roaming |
+| want to train late at night | Another gym: BD Gyms closes at 22.00. Look at [Snap Fitness](/ie/snap-fitness/), open 24/7 |
+
+<h3>Before you join</h3>
+
+- Try the gym with a €10 guest pass at the time you would normally train.
+- Choose your gym carefully: you can't use or move to other BD Gyms locations.
+- Check the class timetable of your gym.
+- Monthly: note that you cancel by email, at least two weeks before your next payment, not at reception.
+- 6 or 12 months: remember there's no refund after 14 days.
 
 <h2 id="classes">Classes</h2>
 
@@ -104,6 +137,13 @@ Not on the monthly membership. It renews every month until you cancel, at least 
 <summary>How much is BD Gyms?</summary>
 
 €36 a month with no joining fee, €199 for 6 months or €299 for 12 months (November 2026).
+
+</details>
+
+<details>
+<summary>Is the 12-month membership worth it?</summary>
+
+If you're sure you'll train for a year, yes: €299 against €432 when you pay monthly, a saving of €133 (December 2026). But you pay upfront, get no refund after 14 days and can only pause with a doctor's note.
 
 </details>
 

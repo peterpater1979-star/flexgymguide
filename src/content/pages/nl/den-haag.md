@@ -5,7 +5,7 @@ path: "/nl/den-haag/"
 description: "Sporten in Den Haag zonder jaarcontract: wissel met ClassPass tussen gyms en studio's, of kies Trainmore met een gratis proefles."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Den Haag"
 kicker: "Stadsgids Den Haag"
 ---
@@ -134,6 +134,34 @@ fit20 heeft een studio in Den Haag West: één keer per week 20 minuten krachttr
 
 <p class="klein">Prijzen en voorwaarden veranderen regelmatig. Controleer de actuele situatie altijd bij de aanbieder.</p>
 
+<h2 id="jaar">Wat kost sporten in Den Haag per jaar?</h2>
+
+| Keuze | Per jaar | Vastzitten |
+| --- | --- | --- |
+| **Basic-Fit Comfort, jaarabonnement** | € 324,87 | 1 jaar |
+| **Basic-Fit Comfort Flex** | € 454,74 | 4 weken opzegtermijn |
+| **SportCity City One Flex** (Hollands Spoor) | € 503,86 | Maandelijks opzegbaar |
+| **Anytime Fitness, jaarabonnement** (Wateringse Veld) | € 649,35 | 1 jaar, 24/7 open |
+| **ClassPass standaard** (40 credits) | € 708 | Op elk moment opzegbaar |
+| **Trainmore, 2 jaar** (Laan van NOI) | € 897 | 2 jaar |
+| **Rostudios Unlimited** | € 948 | 12 maanden |
+| **Trainmore Flex** (Laan van NOI) | € 1.277 | Maandelijks opzegbaar |
+
+<p class="klein">Basic-Fit, SportCity, Anytime Fitness en Trainmore: 13 periodes van 4 weken; ClassPass en Rostudios: 12 maanden. Met eenmalige inschrijfkosten waar we ze kennen (SportCity € 9,99, Trainmore Flex € 29); Basic-Fit zonder inschrijving. Prijzen oktober tot december 2026, zonder acties.</p>
+
+Flex kost je in Den Haag ongeveer € 130 per jaar extra bij Basic-Fit en zo'n € 260 bij Trainmore, tegenover een jaarcontract. Weet je niet hoe lang je blijft, bijvoorbeeld tijdens je studie of een tijdelijke baan, dan is Flex of ClassPass veiliger.
+
+<h3>Wat past bij jou?</h3>
+
+| Als je … | Dan |
+| --- | --- |
+| zo goedkoop mogelijk wilt fitnessen, ook 's nachts | **Basic-Fit**: 8 clubs in Den Haag |
+| gym en groepslessen wilt, maandelijks opzegbaar | **SportCity Flex** of **Trainmore Flex** |
+| in Wateringse Veld woont en op elk uur wilt trainen | **Anytime Fitness**, 24 uur open |
+| wilt wisselen tussen pilates, yoga en boksen | **ClassPass** |
+| weinig tijd hebt en krachttraining met begeleiding wilt | **fit20**: 20 minuten per week |
+
+
 <div id="classpass" class="aanbieder">
 
 <p class="kicker">Sportpas</p>
@@ -222,6 +250,13 @@ Mis je nog iets? Via deze links zoek je direct bij Amazon.nl:
 <summary>Kan ik ClassPass ook buiten Den Haag gebruiken?</summary>
 
 Ja. Je kunt je credits ook gebruiken in andere Nederlandse steden en in het buitenland, overal waar ClassPass actief is.
+
+</details>
+
+<details>
+<summary>Wat kost een sportschool in Den Haag?</summary>
+
+Van € 24,99 per 4 weken bij Basic-Fit (jaarabonnement) tot € 96 per 4 weken bij Trainmore Flex aan de Laan van NOI. Per jaar is dat van zo'n € 325 tot € 1.277. ClassPass kost € 59 per maand voor 40 credits (oktober tot december 2026).
 
 </details>
 

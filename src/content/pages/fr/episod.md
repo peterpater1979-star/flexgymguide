@@ -11,7 +11,7 @@ kicker: "Fournisseur : studio boutique"
 zoekwoorden: "Episod, Episod Paris, Episod tarif, Episod abonnement"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Cours collectif en studio"></div>
+<div class="fotobanner smal foto-episod-pagina" role="img" aria-label="Femme en équilibre à la barre avec un ballon"><span class="fotocredit">Foto: Ali Alcantara</span></div>
 
 EPISOD est un réseau de studios de sport boutique à Paris et à Levallois-Perret. Pas de salle de musculation classique : tu réserves des cours collectifs, du Bootcamp au Reformer en passant par le Boxing et le Cycling. Tu peux acheter des sessions à l'unité ou en pack, ou prendre un abonnement de 4 ou 8 sessions par mois, ou illimité.
 
@@ -44,6 +44,8 @@ EPISOD est un réseau de studios de sport boutique à Paris et à Levallois-Perr
 | **One Week Unlimited** (une fois par membre) | 79 € pour 7 sessions | 7 jours |
 
 Avec une session ou un pack Reformer, tu peux aussi réserver tous les autres sports. Le Pilates Reformer se trouve à Levallois, Pigalle, République et Louvre. Il existe aussi des packs plus grands (10, 20, 30 ou 50 sessions), valables jusqu'à 12 mois. Les packs sont nominatifs : tu ne peux pas les partager. Pour les étudiants, il existe des packs moins chers, à acheter à l'accueil d'un hub avec ta carte étudiante.
+
+<div class="fotobanner smal foto-episod" role="img" aria-label="Femme en cours de barre au sol"><span class="fotocredit">Foto: Ali Alcantara</span></div>
 
 <h2 id="abonnements">Les abonnements</h2>
 

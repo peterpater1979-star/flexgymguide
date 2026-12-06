@@ -4,7 +4,7 @@ path: "/fr/gigafit/"
 description: "Tout sur Gigafit : salles de sport en franchise en France, formules avec engagement d’un an ou sans engagement selon le club, frais d’inscription, horaires de 6h à 23h et résiliation."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Gigafit"
 kicker: "Fournisseur : salle de sport"
 ---
@@ -43,6 +43,44 @@ Les formules et les prix changent d’un club à l’autre. Voici trois exemples
 | **Pierrelaye** (près de Cergy) | Fitness Illimité 32 € | Fitness Illimité sans engagement 44 € | Selon le club |
 
 Les prix sont toutes les 4 semaines, donc 13 fois par an. Certains clubs ont aussi des formules moins chères avec des horaires limités, par exemple le week-end ou en heures creuses.
+
+<h2 id="annee">Ce que tu paies en un an</h2>
+
+Avec 13 périodes de 4 semaines et les frais d’inscription, une année te coûte à peu près :
+
+| Club et formule | Toutes les 4 semaines | Première année |
+| --- | --- | --- |
+| Le Mans Nord, Étudiant (engagement 1 an) | 30 € | 429 € |
+| Pierrelaye, Fitness Illimité (engagement 1 an) | 32 € | 416 € + frais |
+| Gennevilliers, Fitness Illimité (engagement 1 an) | 35 € | 494 € |
+| Gennevilliers, Fitness Plus (sans engagement) | 40 € | 559 € |
+| Pierrelaye, Fitness Illimité sans engagement | 44 € | 572 € + frais |
+| Gennevilliers, Fitness Premium (engagement 1 an) | 50 € | 680 € |
+
+<h3>Combien coûte la liberté ?</h3>
+
+À Pierrelaye, la même formule coûte 12 € de plus toutes les 4 semaines sans engagement, soit **156 € de plus par an**. Si tu es sûr de t’entraîner toute l’année, l’engagement est moins cher. Si tu déménages, changes de travail ou ne sais pas encore si la salle te plaît, le sans engagement revient souvent moins cher : tu arrêtes après quelques mois au lieu de payer l’année entière.
+
+<p class="klein">Première année = 13 × prix des 4 semaines + frais d’inscription (39 €, 30 € pour Premium à Gennevilliers). Exemples de novembre 2026, sans les offres temporaires.</p>
+
+<h2 id="pour-qui">Quelle formule pour toi ?</h2>
+
+| Tu … | Le mieux |
+| --- | --- |
+| t’entraînes au moins deux fois par semaine et restes un an | Formule avec engagement d’un an |
+| n’es pas encore sûr, ou tu pourrais déménager | Formule sans engagement, si ton club en a une |
+| es étudiant | Formule Étudiant, si ton club en a une |
+| t’entraînes avec un ami | Fitness Premium à Gennevilliers (carte partageable) |
+| t’entraînes surtout le week-end ou en journée | Formule week-end ou heures creuses, si ton club en a une |
+| veux varier les sports et les studios | ClassPass plutôt qu’un abonnement de salle |
+
+<h3>Avant de t’inscrire</h3>
+
+- Demande les formules de **ton** club : chaque Gigafit fixe ses propres prix.
+- Vérifie la durée d’engagement et le préavis de résiliation.
+- Demande si l’abonnement donne accès aux autres clubs Gigafit.
+- Demande les frais d’inscription et s’il y a des frais pour la carte ou le badge.
+- Visite la salle à l’heure où tu iras d’habitude, pour voir l’affluence.
 
 <h2 id="villes">Dans quelles villes ?</h2>
 
@@ -110,6 +148,13 @@ Sans engagement, idéal si tu aimes varier les studios. À Paris, tu peux aussi 
 <summary>Gigafit est-il sans engagement ?</summary>
 
 Ça dépend du club. La plupart des formules sont avec engagement d’un an, mais certains clubs, comme Gennevilliers et Pierrelaye, ont aussi une formule sans engagement.
+
+</details>
+
+<details>
+<summary>Combien coûte Gigafit sans engagement ?</summary>
+
+Là où le club le propose, compte environ 40 à 44 € toutes les 4 semaines. À Pierrelaye, la même formule coûte 12 € de plus qu’avec engagement, soit 156 € par an (novembre 2026).
 
 </details>
 

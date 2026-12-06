@@ -5,7 +5,7 @@ path: "/fr/toulouse/"
 description: "À Toulouse, fais du sport sans être lié à une seule salle : ClassPass dans des studios partout en ville, ou une salle avec ou sans engagement."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Toulouse"
 kicker: "Guide ville Toulouse"
 ---
@@ -95,7 +95,7 @@ Coachs et cours en petits groupes. À Toulouse : Matabiau, Capitole et Atlanta, 
 
 <div id="l-orange-bleue" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle coachée</span></div>
 
 <h3 id="l-orange-bleue-toulouse">L’Orange bleue</h3>
 
@@ -175,12 +175,57 @@ Quelques studios par sport, entre autres :
 
 </div>
 
+<h2 id="annee">Ce que tu paies en un an à Toulouse</h2>
+
+| Formule | Première année | Engagement |
+| --- | --- | --- |
+| **Basic-Fit Comfort** | 324,87 € | Un an |
+| **Fitness Park Classic avec engagement** | 420 € | Un an |
+| **Urban Sports Club Essential** | 420 € | Mensuel, préavis de 3 jours |
+| **Keepcool Access** | 438,77 € | 52 semaines |
+| **Basic-Fit Comfort Flex** | 474,73 € | Sans engagement |
+| **ON AIR Essential** (Blagnac) | 475,48 € | Sans engagement annuel |
+| **L’Orange bleue START** (Balma, Cugnaux) | 515 € | Un an |
+| **Fitness Park Classic sans engagement** | 569 € | Sans engagement |
+| **Keepcool sans engagement** | 633,77 € | Sans engagement |
+| **ClassPass abonnement standard** (37 crédits) | 708 € | Résiliable à tout moment |
+| **Urban Sports Club Classic** | 900 € | Mensuel, préavis de 3 jours |
+
+<p class="klein">13 fois 4 semaines (ClassPass et Urban Sports Club : 12 mois), plus les frais connus : Basic-Fit Flex 19,99 €, Fitness Park 30 € avec engagement et 49 € sans, Keepcool 39 € plus 9,90 € par an, ON AIR 50 € plus 10 € par an, L’Orange bleue 60 € (offerts aux étudiants). Prix nationaux d’octobre à décembre 2026, hors offres, qui peuvent varier selon le club.</p>
+
+Sans engagement, tu paies plus : environ 150 € de plus par an chez Basic-Fit et Fitness Park, et environ 195 € chez Keepcool, par rapport à la formule d’un an. Si tu restes moins d’un an à Toulouse (un semestre, un stage), la formule sans engagement revient souvent moins cher au total. Les préavis sont comparés dans [Salle de sport sans engagement à Toulouse](/fr/salle-de-sport-sans-engagement-toulouse/).
+
+<h3>Qu’est-ce qui te convient ?</h3>
+
+| Si… | Choisis |
+| --- | --- |
+| tu veux la salle la moins chère et tu restes un an | **Basic-Fit Comfort** |
+| tu restes quelques mois seulement | **Basic-Fit Flex** ou **Fitness Park sans engagement** |
+| tu veux des cours collectifs inclus | **Fitness Park** ou **Keepcool** (petits groupes avec coach) |
+| tu veux une grande salle haut de gamme | **ON AIR** à Blagnac |
+| tu veux varier pilates, yoga et HIIT dans plusieurs studios | **ClassPass** ou **Urban Sports Club** |
+
+<h3>Avant de t’inscrire</h3>
+
+- Fais une séance d’essai à l’heure où tu t’entraînes vraiment.
+- Ajoute les frais d’inscription et les frais annuels au prix.
+- Vérifie si le prix est par mois ou toutes les 4 semaines (13 paiements par an).
+- Demande le préavis et ce qui se passe après la première année.
+- Étudiant ? Demande s’il y a un tarif ou des frais offerts, comme chez L’Orange bleue.
+
 ## Questions fréquentes
 
 <details open>
 <summary>Peut-on faire du sport sans engagement à Toulouse ?</summary>
 
 Oui. ClassPass se résilie à tout moment. À Toulouse, ces salles ont une formule sans engagement : Basic-Fit avec sa formule Flex, Fitness Park, ON AIR et Keepcool. Chez L’Orange bleue, les formules affichées sont avec engagement. Les préavis sont comparés dans [Salle de sport sans engagement à Toulouse](/fr/salle-de-sport-sans-engagement-toulouse/).
+
+</details>
+
+<details>
+<summary>Combien coûte une salle de sport à Toulouse ?</summary>
+
+La moins chère est Basic-Fit avec engagement d’un an, environ 325 € la première année. Fitness Park et Keepcool avec engagement coûtent environ 420 à 440 €. Sans engagement, compte environ 475 à 635 € par an. Le détail est dans [Ce que tu paies en un an à Toulouse](#annee).
 
 </details>
 
