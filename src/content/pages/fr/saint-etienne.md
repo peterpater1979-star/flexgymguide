@@ -131,7 +131,7 @@ Cours collectifs, ouvert 7j/7. À Saint-Étienne : Centre 2 (rue des Docteurs-Ch
 
 <div id="planete-fitness" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle à petit prix</span></div>
+<div class="fotokop foto-planete-fitness"><span>Salle à petit prix</span></div>
 
 <h3 id="planete-fitness-saint-etienne">Planète Fitness</h3>
 

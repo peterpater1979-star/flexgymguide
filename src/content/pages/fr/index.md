@@ -383,6 +383,28 @@ Studios boutique à Paris et Levallois : Bootcamp, Boxing, Cycling, Reformer et 
 
 </div>
 
+<div class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-planete-fitness"><span>Salle à petit prix</span></div>
+
+### Planète Fitness
+
+22 clubs, ouverts 7 jours sur 7 de 5h à 23h. 7,50 € par semaine, avec ou sans engagement, plus 49 € de frais d’inscription.
+
+<div class="infoblok">
+<ul>
+<li>Même prix avec ou sans engagement</li>
+<li>Pass jour à 10 €</li>
+<li>Préavis de 8 semaines</li>
+</ul>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/fr/planete-fitness/">Tout sur Planète Fitness</a>
+</div>
+
+</div>
+
 </div>
 
 <div id="villes">

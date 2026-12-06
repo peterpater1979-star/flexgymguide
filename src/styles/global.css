@@ -130,6 +130,9 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-episod { --foto: url(/img/foto/episod.webp); --foto-pos: 50% 12%; background-position: 50% 12%; }
 .foto-episod-pagina { --foto: url(/img/foto/episod-pagina.webp); }
 .fotobanner.smal.foto-episod { height: 340px; }
+.foto-planete-fitness { --foto: url(/img/foto/planete-fitness.webp); --foto-pos: 30% 40%; background-position: 30% 40%; }
+.foto-planete-fitness-pagina { --foto: url(/img/foto/planete-fitness-pagina.webp); }
+.fotobanner.smal.foto-planete-fitness { height: 340px; background-position: 30% 40%; }
 .foto-kieser { --foto: url(/img/foto/kieser.webp); }
 .foto-ag-medical-fitness { --foto: url(/img/foto/ag-medical-fitness.webp); }
 .foto-puregym { --foto: url(/img/foto/puregym.webp); }

@@ -11,7 +11,7 @@ kicker: "Guide"
 zoekwoorden: "résiliation Planète Fitness, Planete Fitness résilier, préavis Planète Fitness"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Salle de sport"></div>
+<div class="fotobanner smal foto-planete-fitness-pagina" role="img" aria-label="Femme qui saute sur un box en salle de sport"><span class="fotocredit">Foto: cottonbro studio</span></div>
 
 Pour résilier Planète Fitness, tu envoies une lettre recommandée avec accusé de réception à ton club, ou tu remplis le formulaire de résiliation dans l’appli. Le préavis est de 8 semaines. Avec la formule d’un an, tu résilies une fois l’engagement terminé.
 
