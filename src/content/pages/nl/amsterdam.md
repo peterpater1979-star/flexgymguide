@@ -5,7 +5,7 @@ path: "/nl/amsterdam/"
 description: "Flexibel sporten in Amsterdam: ClassPass met studio's en gyms in de hele stad of Trainmore met 31 clubs. Zo kies je wat bij je past."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Amsterdam"
 kicker: "Stadsgids Amsterdam"
 ---
@@ -238,6 +238,35 @@ The Crunch aan de Vlierweg in Noord heeft fitness, groepslessen als spinning, bo
 
 <p class="klein">Prijzen en voorwaarden veranderen regelmatig. Controleer de actuele situatie altijd bij de aanbieder.</p>
 
+<h2 id="jaar">Wat kost sporten in Amsterdam per jaar?</h2>
+
+| Keuze | Per jaar | Wat je krijgt |
+| --- | --- | --- |
+| **Basic-Fit Comfort, jaarabonnement** | € 324,87 | Alle clubs in Nederland, veel 24/7 |
+| **Urban Sports Club Essential** | € 420 | 4 check-ins per maand bij partners |
+| **Basic-Fit Comfort Flex** | € 454,74 | Zelfde, maandelijks opzegbaar met 4 weken opzegtermijn |
+| **ClassPass standaard** (47 credits) | € 828 | Studio's en gyms in de hele stad, elk moment opzegbaar |
+| **The Crunch Classic** | € 839,40 | Fitness, lessen en sauna in Noord, jaarlijkse betaling |
+| **Urban Sports Club Classic** | € 900 | 10 check-ins per maand |
+| **Trainmore, 2 jaar** (Koningin Wilhelminaplein) | € 1.001 | Gym en groepslessen, € 1 korting per workout |
+| **Trainmore Flex** (Koningin Wilhelminaplein) | € 1.381 | Zelfde, maandelijks opzegbaar, met € 29 inschrijving |
+
+<p class="klein">Basic-Fit en Trainmore: 13 periodes van 4 weken; de andere: 12 maanden. Basic-Fit zonder eenmalige inschrijfkosten. Prijzen november en december 2026, zonder acties.</p>
+
+Een sportpas en een sportschool kosten in Amsterdam ongeveer hetzelfde per jaar als je twee à drie keer per week gaat. Het verschil zit in wat je doet: met een sportpas wissel je tussen pilates, yoga en boksen in je eigen buurt, met een sportschool train je in één keten, vaak met groepslessen erbij. Flex kost je bij Basic-Fit ongeveer € 130 per jaar extra, bij Trainmore zo'n € 260 tegenover een jaarcontract.
+
+<h3>Wat past bij jou?</h3>
+
+| Als je … | Dan |
+| --- | --- |
+| zo goedkoop mogelijk wilt fitnessen, ook 's nachts | **Basic-Fit** |
+| vooral pilates, yoga of boksen doet bij studio's | **ClassPass** of **Urban Sports Club** |
+| twee keer per week of minder sport | **Urban Sports Club Essential** of een klein ClassPass-plan |
+| gym en veel groepslessen wilt, met clubs in elke buurt | **Trainmore**: 31 clubs in Amsterdam |
+| ook wilt zwemmen | **Sportfondsen**: zwembad en fitness in West |
+| maar een paar maanden in Amsterdam bent | Een sportpas of **Flex**: maandelijks opzegbaar |
+
+
 <div id="classpass" class="aanbieder">
 
 <p class="kicker">Sportpas</p>
@@ -324,6 +353,13 @@ Mis je nog iets? Via deze links zoek je direct bij Amazon.nl:
 <summary>Kan ik ClassPass ook buiten Amsterdam gebruiken?</summary>
 
 Ja. Je kunt je credits ook gebruiken in andere Nederlandse steden en in het buitenland, overal waar ClassPass actief is.
+
+</details>
+
+<details>
+<summary>Wat kost een sportschool in Amsterdam?</summary>
+
+Van ongeveer € 25 per 4 weken bij Basic-Fit (jaarabonnement) tot € 104 per 4 weken bij Trainmore Flex aan het Koningin Wilhelminaplein. Per jaar is dat van zo'n € 325 tot € 1.381. Een sportpas kost € 35 (Urban Sports Club Essential) tot € 69 per maand (ClassPass standaard) (november en december 2026).
 
 </details>
 
