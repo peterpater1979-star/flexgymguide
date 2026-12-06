@@ -108,10 +108,6 @@ Plus de 300 clubs en France, ouverts 7j/7, certains 24h/24. Sans engagement dès
 
 </div>
 
-<h2 id="autres">Autres salles et pass sport</h2>
-
-D’autres chaînes de salles, et Urban Sports Club, un pass sport à prix fixe.
-
 <div class="kolommen vier">
 
 <div class="kolom kaart aanbiederkaart">
