@@ -5,7 +5,7 @@ path: "/es/vivagym/"
 description: "Precios de VivaGym: ONE 32,90 €, FLEX 35,90 € y PRIME 37,90 € al mes sin permanencia, matrícula, pase de un día, descuento para menores de 26 y la baja."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "VivaGym"
 kicker: "Proveedor: gimnasio"
 ---
@@ -27,7 +27,7 @@ VivaGym es una cadena de gimnasios española con más de 240 clubes en España y
 | **Menores de 26** | 2 € de descuento al mes (ONE Student) |
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Con PRIME también en Portugal |
 
-<p class="klein">Precios del club Madrid Príncipe de Vergara (octubre de 2026). Pueden variar según el club. Fuente: <a href="https://www.vivagym.com/es-es/cuotas/">vivagym.com</a> y sus <a href="https://www.vivagym.com/es-es/preguntas-frecuentes/">preguntas frecuentes</a> (octubre de 2026). Comprueba siempre la información actual con VivaGym.</p>
+<p class="klein">Precios del club Madrid Príncipe de Vergara (diciembre de 2026). Pueden variar según el club. Fuente: <a href="https://www.vivagym.com/es-es/cuotas/">vivagym.com</a> y sus <a href="https://www.vivagym.com/es-es/preguntas-frecuentes/">preguntas frecuentes</a> (diciembre de 2026). Comprueba siempre la información actual con VivaGym.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.vivagym.com/es-es/">Ir a la web de VivaGym</a>
@@ -42,9 +42,53 @@ VivaGym es una cadena de gimnasios española con más de 240 clubes en España y
 | **Clases** | 1 al día, reserva 2 horas antes | 1 al día, reserva 48 horas antes | 2 al día, reserva 7 días antes |
 | **Invitados** | <span class="nee" aria-hidden="true">✗</span> | 15 invitaciones de fin de semana | 20 invitaciones de fin de semana |
 
-<p class="klein">Precios del club Madrid Príncipe de Vergara, octubre de 2026. La matrícula es de 29 €.</p>
+<p class="klein">Precios del club Madrid Príncipe de Vergara, diciembre de 2026. La matrícula es de 29 €.</p>
 
 Algunos clubes ofrecen además una cuota con 12 meses de permanencia, a un precio mensual más bajo. En algunos clubes pagas también un seguro de accidentes anual (7 € si te apuntas entre enero y junio, luego 1 € menos cada mes).
+
+<h2 id="ano">Lo que pagas en un año</h2>
+
+Ejemplo del club Madrid Príncipe de Vergara (diciembre de 2026), con la matrícula de 29 € y el seguro de accidentes de 7 €, que en este club es obligatorio:
+
+| Cuota | Al mes | Primer año | Diferencia con ONE |
+| --- | --- | --- | --- |
+| **ONE** | 32,90 € | 430,80 € | – |
+| **FLEX** | 35,90 € | 466,80 € | 36 € más al año |
+| **PRIME** | 37,90 € | 490,80 € | 60 € más al año |
+
+Como no hay permanencia, no pagas más por poder irte: con VivaGym la cuota mensual ya es sin compromiso. La pregunta es más bien si te compensa FLEX o PRIME. Por 3 € más al mes, FLEX te da los clubes de tu zona; por 5 € más, PRIME te da más de 285 clubes, 2 clases al día y reservas con una semana de antelación.
+
+<h3>¿Solo unas semanas?</h3>
+
+Si estás poco tiempo en la ciudad, compara los pases con una cuota:
+
+| Opción | Precio | Para |
+| --- | --- | --- |
+| Pase de un día | 11,90 € | Un entrenamiento suelto |
+| Pase de 7 días | 29,90 € | Una semana de vacaciones o trabajo |
+| Pase de 15 días | 39,90 € | Dos semanas |
+| Un mes de ONE | 68,90 € el primer mes (cuota, matrícula y seguro) | Si te quedas más de un mes |
+
+<p class="klein">Primer año = 12 cuotas + matrícula + seguro. Sin ofertas temporales en la matrícula. Precios del club Príncipe de Vergara, diciembre de 2026; pase de un día: octubre de 2026.</p>
+
+<h2 id="para-quien">¿Qué cuota te conviene?</h2>
+
+| Tú … | Lo mejor |
+| --- | --- |
+| entrenas siempre en el mismo club | ONE |
+| tienes menos de 26 años | ONE Student: 2 € menos al mes |
+| entrenas cerca de casa y cerca del trabajo | FLEX |
+| viajas por España o Portugal, o quieres más clases | PRIME |
+| traes amigos los fines de semana | FLEX o PRIME, con invitaciones |
+| estás solo una o dos semanas | Pase de 7 o 15 días |
+| quieres variar entre estudios de yoga, pilates o boxeo | ClassPass en lugar de un gimnasio |
+
+<h3>Antes de apuntarte</h3>
+
+- Mira el precio de **tu** club en vivagym.com: puede variar.
+- Pregunta si en tu club el seguro de accidentes es obligatorio.
+- Comprueba qué clubes entran en FLEX en tu zona.
+- Apunta la fecha límite para la baja (el día 20, en algunos clubes el 15).
 
 <h2 id="baja">Darse de baja</h2>
 
@@ -106,6 +150,13 @@ Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cua
 <summary>¿VivaGym tiene permanencia?</summary>
 
 No. Las cuotas ONE, FLEX y PRIME son sin permanencia. Algunos clubes ofrecen también una cuota más barata con 12 meses de permanencia.
+
+</details>
+
+<details>
+<summary>¿Merece la pena PRIME frente a ONE?</summary>
+
+PRIME cuesta 5 € más al mes, 60 € al año. Merece la pena si entrenas en más de un club, viajas por España o Portugal o quieres hacer dos clases al día. Si siempre vas al mismo club, ONE es suficiente.
 
 </details>
 
