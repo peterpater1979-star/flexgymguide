@@ -299,7 +299,7 @@ Around 110 small gyms open 24/7, often in smaller towns. Classes included, and a
 
 ## Cities
 
-<h3 class="steden-kop">Big cities</h3>
+<h3 class="steden-kop">Popular cities</h3>
 
 <ul class="stedenlijst">
 <li><a href="/uk/london/"><strong>London</strong></a> <span class="klein">ClassPass · Fitness First · The Gym Group · PureGym · Anytime Fitness · David Lloyd · Virgin Active</span></li>
