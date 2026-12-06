@@ -48,6 +48,8 @@ Prix toutes les 4 semaines. Pour toutes les formules, tu paies 40 € de droits 
 - **Sans engagement :** Magic+ et Magic Full coûtent le même prix, 50 € toutes les 4 semaines. Magic Full te donne toutes les options du club au lieu de deux.
 - **Avec engagement :** tu économises 10 € toutes les 4 semaines sur Magic One et Magic+, en t’engageant pour 52 semaines.
 
+<div class="fotobanner smal foto-magic-form" role="img" aria-label="Femme souriante sur un tapis de course"><span class="fotocredit">Foto: Olly</span></div>
+
 <h2 id="villes">Dans quelles villes ?</h2>
 
 Magic Form a 30 salles : 24 en Île-de-France et 6 ailleurs en France.
