@@ -127,6 +127,9 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-vita-liberte { --foto: url(/img/foto/vita-liberte.webp); --foto-pos: 75% 30%; background-position: 75% 30%; }
 .foto-vita-liberte-pagina { --foto: url(/img/foto/vita-liberte-pagina.webp); }
 .fotobanner.smal.foto-vita-liberte { height: 340px; background-position: 70% 30%; }
+.foto-episod { --foto: url(/img/foto/episod.webp); --foto-pos: 50% 12%; background-position: 50% 12%; }
+.foto-episod-pagina { --foto: url(/img/foto/episod-pagina.webp); }
+.fotobanner.smal.foto-episod { height: 340px; }
 .foto-kieser { --foto: url(/img/foto/kieser.webp); }
 .foto-ag-medical-fitness { --foto: url(/img/foto/ag-medical-fitness.webp); }
 .foto-puregym { --foto: url(/img/foto/puregym.webp); }

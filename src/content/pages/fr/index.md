@@ -426,7 +426,7 @@ Salle à petit prix, ouverte de 6h à 23h tous les jours. Happy dès 24,95 € e
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Studio boutique</span></div>
+<div class="fotokop foto-episod"><span>Studio boutique</span></div>
 
 ### EPISOD
 
