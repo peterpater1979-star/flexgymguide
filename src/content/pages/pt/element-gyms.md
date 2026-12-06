@@ -5,7 +5,7 @@ path: "/pt/element-gyms/"
 description: "Planos Element Gyms: Basic OP, Basic, Classic e Premium sem fidelização, desde 2,99 € até 6,99 € por semana. Taxa de inscrição, horário e cancelamento."
 lang: pt
 land: pt
-byline: "Atualizado em novembro de 2026"
+byline: "Atualizado em dezembro de 2026"
 crumb: "Element Gyms"
 kicker: "Fornecedor: ginásio"
 ---
@@ -26,7 +26,7 @@ A Element Gyms é uma cadeia portuguesa de ginásios low-cost, com mais de 50 gi
 | **Entrada avulso** | <span class="nee" aria-hidden="true">✗</span> Não |
 | **No estrangeiro** | <span class="nee" aria-hidden="true">✗</span> Só em Portugal |
 
-<p class="klein">Fonte: <a href="https://elementgyms.pt/planos/">elementgyms.pt/planos</a> e as <a href="https://elementgyms.pt/faqs/">perguntas frequentes</a> (novembro de 2026). Confirma sempre o preço atual com a Element Gyms.</p>
+<p class="klein">Fonte: <a href="https://elementgyms.pt/planos/">elementgyms.pt/planos</a> e as <a href="https://elementgyms.pt/faqs/">perguntas frequentes</a> (dezembro de 2026). Confirma sempre o preço atual com a Element Gyms.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://elementgyms.pt/">Ir para o site da Element Gyms</a>
@@ -44,6 +44,39 @@ A Element Gyms é uma cadeia portuguesa de ginásios low-cost, com mais de 50 gi
 - **Basic OP:** nos dias úteis treinas desde a abertura até às 9h30; ao fim de semana e nos feriados das 9h00 às 18h00.
 - **Pagamento:** o primeiro pagamento é por MB Way ou Referência Multibanco; depois pagas de duas em duas semanas por débito direto.
 - **Ginásios novos:** nos ginásios em pré-venda há muitas vezes condições especiais, como a inscrição grátis.
+
+<h2 id="ano">Quanto pagas num ano</h2>
+
+Como pagas por semana, o preço parece muito baixo. Assim fica por mês e por ano:
+
+| Plano | Por semana | Por mês (média) | Primeiro ano, com inscrição |
+| --- | --- | --- | --- |
+| **Basic OP** | 2,99 € | 12,96 € | 170,48 € |
+| **Basic** | 3,99 € | 17,29 € | 222,48 € |
+| **Classic** | 5,99 € | 25,96 € | 316,48 € |
+| **Premium** | 6,99 € | 30,29 € | 373,48 € |
+
+<p class="klein">52 semanas por ano. Por mês = preço por semana × 52 ÷ 12. Preços de dezembro de 2026, sem condições especiais de pré-venda.</p>
+
+Se treinares três vezes por semana, um treino custa cerca de 1 € com Basic OP e 2 € com Classic. Um passe desportivo como o Urban Sports Club começa nos 35 € por mês para 4 visitas, quase 9 € por visita, mas com aulas e estúdios diferentes.
+
+<h3>Que plano escolher?</h3>
+
+| Se… | Plano |
+| --- | --- |
+| treinas antes das 9h30 nos dias úteis ou ao fim de semana | **Basic OP**: o mais barato |
+| treinas sempre no mesmo ginásio, a qualquer hora | **Basic** |
+| trabalhas numa cidade e vives noutra da mesma região | **Classic**: todos os ginásios da tua região |
+| viajas em Portugal ou queres treinar com um amigo | **Premium**: todos os ginásios, com um gym partner num treino por dia |
+| queres aulas de grupo | Outra opção: a Element Gyms não tem aulas. Vê [Urban Sports Club](/pt/urban-sports-club/) ou [ClassPass](/pt/classpass/) |
+
+<h3>Antes de te inscreveres</h3>
+
+- Visita o ginásio à hora a que vais treinar: sem receção, vês logo se está cheio.
+- Confirma o horário do teu ginásio (6h30–22h30 ou 7h00–22h00).
+- Vê se o teu ginásio está em pré-venda: aí há muitas vezes inscrição grátis.
+- Lembra-te: não podes suspender nas férias, e voltar pode custar outra vez a inscrição.
+- Para cancelar, faz o pedido 4 semanas antes da data final.
 
 <h2 id="horario">Horário</h2>
 
@@ -83,6 +116,13 @@ Não. Todos os planos são sem fidelização. Agenda o cancelamento 4 semanas an
 <summary>Quanto custa a Element Gyms?</summary>
 
 Desde 2,99 € por semana (Basic OP, horário limitado) até 6,99 € por semana (Premium, todos os ginásios), mais uma taxa de inscrição de 5 € a 15 € (novembro de 2026).
+
+</details>
+
+<details>
+<summary>Quanto custa a Element Gyms por mês?</summary>
+
+Em média 12,96 € (Basic OP), 17,29 € (Basic), 25,96 € (Classic) ou 30,29 € (Premium) por mês. Pagas de duas em duas semanas por débito direto, por isso alguns meses têm três pagamentos em vez de dois (dezembro de 2026).
 
 </details>
 
