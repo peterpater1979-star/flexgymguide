@@ -5,7 +5,7 @@ path: "/de/hamburg/"
 description: "Flexibel trainieren in Hamburg: mit ClassPass zwischen Studios wechseln oder bei Fitness First in 17 Clubs trainieren. So findest du, was zu dir passt."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Hamburg"
 kicker: "Stadtguide Hamburg"
 ---
@@ -441,6 +441,38 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 
 <p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 
+<h2 id="jahr">Was kostet ein Jahr Training in Hamburg?</h2>
+
+| Angebot | Im Jahr | Bindung |
+| --- | --- | --- |
+| **McFit, 24 Monate** | 298,80 € | 24 Monate |
+| **Basic-Fit Comfort, Jahresvertrag** | 324,87 € | 52 Wochen |
+| **EASYFITNESS** (ab) | ab 335,88 € | Je nach Studio und Laufzeit |
+| **McFit, 12 Monate** | 358,80 € | 12 Monate |
+| **FitX** | 377 € | Monatlich kündbar |
+| **Basic-Fit Comfort Flex** | 454,74 € | 4 Wochen Kündigungsfrist |
+| **clever fit, 12 Monate** (Beispiel) | 583,70 € | 12 Monate |
+| **BEAT81** (4 Workouts im Monat) | 588 € | Kündigung 1 Monat vorher |
+| **McFit Flex** | 637,80 € | Monatlich kündbar |
+| **ClassPass Standard** (42 Credits) | 708 € | Jederzeit kündbar |
+| **JOHN REED Flex** | ab 720 € | Monatlich kündbar |
+| **YTTP** (ab) | ab 780 € | Monatlich kündbar |
+| **Rostudios Unlimited** | 948 € | 12 Monate |
+| **Kieser, 24 Monate** | 1.027 € | 24 Monate |
+| **YOUPILA ONE Abo** | 1.440 € | 12 Monate |
+
+<p class="klein">McFit, EASYFITNESS, FitX, BEAT81, ClassPass, JOHN REED, YTTP, Rostudios, Kieser und YOUPILA: 12 Monate; Basic-Fit und clever fit: 13 Mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (McFit Flex 39 €, FitX 29 €, Kieser Einführung ab 199 €); bei EASYFITNESS, clever fit und JOHN REED ohne Anmeldegebühr, die je nach Studio verschieden ist. Fitness First und Holmes Place fehlen, weil der Preis je nach Club verschieden ist oder nicht online steht: siehe [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+
+Ohne Laufzeit zahlst du auch in Hamburg mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten, bei Basic-Fit rund 130 €. FitX ist schon im normalen Tarif monatlich kündbar. Für Reformer-Pilates liegen die Kosten deutlich höher: YTTP ab rund 780 €, YOUPILA rund 1.440 € im Jahr. Trainierst du nur ab und zu im Studio, ist ClassPass oft günstiger, weil du Pilates, Cycling und Gym mit einem Abo mischst.
+
+<h3>Bevor du dich anmeldest</h3>
+
+- Probetraining, Day Pass oder Tagespass nutzen, zur Uhrzeit, zu der du wirklich trainierst (JOHN REED ab 15 €, Basic-Fit 11,99 €).
+- Anmeldegebühr, Startpaket oder Einführung mitrechnen.
+- Prüfen, ob der Preis pro Woche, pro 4 Wochen oder pro Monat gilt.
+- Bei JOHN REED nachsehen, in welche Kategorie dein Club fällt: Der Flex-Preis liegt zwischen 60 und 80 €.
+- Kündigungsfrist und Verlängerung nach der Mindestlaufzeit im Vertrag nachlesen.
+
 ## Was passt zu dir in Hamburg?
 
 <div class="kolommen">
@@ -500,6 +532,13 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 <summary>Wo gibt es in Hamburg viele ClassPass-Studios?</summary>
 
 Vor allem in Eppendorf, Eimsbüttel, Winterhude, Altona und der Innenstadt. Eine Auswahl pro Stadtteil findest du unter [ClassPass in Hamburg](/de/classpass-hamburg/).
+
+</details>
+
+<details>
+<summary>Was kostet ein Fitnessstudio in Hamburg?</summary>
+
+Am günstigsten trainierst du bei McFit mit 24 Monaten Laufzeit (rund 300 € im Jahr), bei Basic-Fit mit Jahresvertrag (rund 325 €) oder bei EASYFITNESS (ab rund 336 €). FitX kostet rund 377 € im ersten Jahr und ist trotzdem monatlich kündbar. Reformer-Pilates bei YTTP oder YOUPILA kostet rund 780 bis 1.440 € im Jahr. Die ganze Übersicht findest du unter [Was kostet ein Jahr Training in Hamburg?](#jahr).
 
 </details>
 
