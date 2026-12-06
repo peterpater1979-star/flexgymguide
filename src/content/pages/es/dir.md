@@ -10,7 +10,7 @@ crumb: "DiR"
 kicker: "Proveedor: gimnasio"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Gimnasio"></div>
+<div class="fotobanner smal foto-dir" role="img" aria-label="Dos personas descansando en el suelo de un gimnasio después de entrenar"><span class="fotocredit">Foto: Amar</span></div>
 
 DiR es una cadena de gimnasios de Barcelona, con 37 clubes: 21 en la ciudad y el resto en Cataluña. Muchos clubes tienen piscina, zona termal y muchas clases colectivas. Eliges una cuota para tu club y para la franja horaria en la que entrenas: todo el día, solo por la mañana, al mediodía o el fin de semana. Con Premium All Clubs entras en todos los clubes.
 
@@ -102,6 +102,8 @@ Son precios "desde", al mes. Cada club tiene su propio precio: en DiR Gràcia pa
 - Mira los extras en el alta: con Todo el día la piscina (16,50 €) y la toalla se pagan aparte. El Pack Confort (18,30 €) incluye toalla, taquilla y seguro de salud.
 - Reserva las clases en la app MyDiR: hay límites (mira las preguntas frecuentes).
 - Apunta el día 15: es el último día para pedir la baja del mes siguiente.
+
+<div class="fotobanner smal foto-dir-2" role="img" aria-label="Mujer entrenando con cuerdas en un gimnasio"><span class="fotocredit">Foto: Edgar Santos</span></div>
 
 <h2 id="clubes">Los clubes</h2>
 
