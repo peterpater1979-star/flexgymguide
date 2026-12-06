@@ -138,7 +138,7 @@ Plus de 270 salles en France selon Keepcool, avec des coachs dans la salle et de
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-l-orange-bleue"><span>Salle avec coachs et cours</span></div>
+<div class="fotokop foto-l-orange-bleue"><span>Salle de quartier</span></div>
 
 ### L’Orange bleue
 
