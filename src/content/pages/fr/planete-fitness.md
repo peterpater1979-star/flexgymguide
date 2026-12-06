@@ -27,10 +27,10 @@ Planète Fitness est un réseau de salles de sport à petit prix, avec 22 clubs 
 | **Horaires** | 7 jours sur 7, de 5h à 23h |
 | **Préavis** | 8 semaines, par lettre recommandée ou en ligne |
 
-<p class="klein">Source : <a href="https://www.planete-fitness.fr/">planete-fitness.fr</a> (novembre 2026), prix du club de Caen – Carpiquet, sans les offres temporaires. Les prix peuvent changer d’un club à l’autre. Vérifie toujours le prix de ton club.</p>
+<p class="klein">Source : <a href="https://www.planetefitness.com/les-salles-de-sport-et-fitness">planetefitness.com</a> (novembre 2026), prix du club de Caen – Carpiquet, sans les offres temporaires. Les prix peuvent changer d’un club à l’autre. Vérifie toujours le prix de ton club.</p>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.planete-fitness.fr/">Voir le site de Planète Fitness</a>
+<a class="knop knop-rand" href="https://www.planetefitness.com/les-salles-de-sport-et-fitness">Voir le site de Planète Fitness</a>
 </div>
 
 <h2 id="formules">Les formules</h2>
@@ -60,7 +60,7 @@ Planète Fitness a 22 clubs, surtout en Normandie, dans le Centre-Est et dans le
 
 Un club ouvre bientôt à Bordeaux.
 
-Les clubs sont sur [planete-fitness.fr](https://www.planete-fitness.fr/).
+Les clubs sont sur [planetefitness.com](https://www.planetefitness.com/les-salles-de-sport-et-fitness).
 
 <h2 id="resilier">Résilier</h2>
 
@@ -135,6 +135,6 @@ Oui : sans engagement, avec 24,50 € de frais d’inscription au lieu de 49 €
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.planete-fitness.fr/">Voir le site de Planète Fitness</a>
+<a class="knop knop-rand" href="https://www.planetefitness.com/les-salles-de-sport-et-fitness">Voir le site de Planète Fitness</a>
 <a class="knop knop-rand" href="/fr/">Le sport en France</a>
 </div>
