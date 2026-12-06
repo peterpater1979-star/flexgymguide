@@ -37,7 +37,10 @@ async function maakGroepen() {
   const ouder = new Map<string, string>();
   const wortel = (x: string): string => { while (ouder.has(x)) x = ouder.get(x)!; return x; };
   const koppel = (a: string, b: string) => { if (!per.has(a) || !per.has(b)) return; const ra = wortel(a), rb = wortel(b); if (ra !== rb) ouder.set(rb, ra); };
-  for (const g of groepen) {
+  // DK/SE/NO/FI staan sinds dec 2026 tijdelijk op noindex; hun vertalingen blijven in vertalingen.ts staan voor later.
+  const geparkeerd = /^\/(dk|se|no|fi)\//;
+  for (const g0 of groepen) {
+    const g = g0.filter((p) => !geparkeerd.test(p));
     for (const p of g) if (!per.has(p)) throw new Error(`vertalingen.ts: pagina ${p} bestaat niet (of is noindex/concept)`);
     g.slice(1).forEach((p) => koppel(g[0], p));
   }

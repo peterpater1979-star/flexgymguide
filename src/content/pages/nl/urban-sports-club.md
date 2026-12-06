@@ -5,7 +5,7 @@ path: "/nl/urban-sports-club/"
 description: "Alles over Urban Sports Club in Nederland: een sportpas met een vaste prijs per maand en check-ins bij partnerlocaties, abonnementen Essential tot Max en prijzen in Amsterdam en Rotterdam."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Urban Sports Club"
 kicker: "Aanbieder: sportpas"
 ---
@@ -44,6 +44,29 @@ Urban Sports Club is een sportpas met een vaste prijs per maand. Met je abonneme
 Classic is volgens hun site het meest gekozen abonnement. Handig als je ook thuis of op reis wilt trainen: de video's zitten in elk abonnement.
 
 Prijzen van het maandabonnement in Amsterdam en Rotterdam in november 2026. Hoe vaak je naar dezelfde locatie mag, bepaalt elke locatie zelf. Per locatie kun je één keer per dag inchecken. Wat elk abonnement precies bevat, staat op hun site.
+
+<h2 id="looptijd">Goedkoper met een abonnement van 1 of 2 jaar</h2>
+
+Naast het maandabonnement heeft Urban Sports Club een abonnement van 1 jaar en van 2 jaar. Je krijgt dezelfde check-ins, maar betaalt minder per maand. Je betaalt nog steeds per maand, niet alles in één keer.
+
+| Abonnement | Maandelijks | 1 jaar (per maand) | 2 jaar (per maand) |
+| --- | --- | --- | --- |
+| **Essential** | € 35 | € 29 | € 24 |
+| **Classic** | € 75 | € 64 | € 59 |
+| **Premium** | € 115 | € 104 | € 99 |
+| **Max** | € 165 | € 154 | € 149 |
+
+Met Classic betaal je per maand opzegbaar € 900 per jaar, met een jaarabonnement € 768 (€ 132 minder) en met een abonnement van 2 jaar € 708 per jaar (€ 192 per jaar minder).
+
+**Goed om te weten voordat je vastzit:**
+
+- Je betaalt tot het einde van de 12 of 24 maanden, ook als je niet meer gaat.
+- Pauzeren kan niet, en je kunt tijdens de looptijd niet naar een goedkoper abonnement.
+- Daarna loopt het abonnement automatisch door als maandabonnement, tegen de maandprijs. Dan zeg je op tot 3 dagen voor de verlenging.
+
+Weet je nog niet of je het volhoudt? Begin met maandelijks. Je kunt later altijd nog overstappen op 1 of 2 jaar.
+
+<p class="klein">Bron: urbansportsclub.com, prijzen en voorwaarden in Amsterdam (december 2026). Berekening FlexGymGuide. Check altijd de actuele prijzen op hun site.</p>
 
 <h2 id="zo-werkt-het">Zo werkt het</h2>
 
@@ -98,6 +121,7 @@ Urban Sports Club heeft partnerlocaties in Duitsland, België, Spanje, Frankrijk
 <h2 id="opzeggen">Opzeggen</h2>
 
 - **Maandabonnement**: 3 dagen voor het einde van je abonnementsmaand opzeggen.
+- **Abonnement van 1 of 2 jaar**: je zit vast tot het einde van de looptijd; daarna wordt het een maandabonnement dat je 3 dagen voor de verlenging opzegt.
 - **Bedenktijd**: 14 dagen na je aanmelding, zonder opgaaf van reden.
 
 Stap voor stap: [Urban Sports Club opzeggen](/nl/urban-sports-club-opzeggen/).
@@ -115,6 +139,13 @@ In Amsterdam en Rotterdam kost het maandabonnement € 35 (Essential), € 75 (C
 <summary>Is Urban Sports Club maandelijks opzegbaar?</summary>
 
 Ja, met het maandabonnement: je zegt op tot 3 dagen voor de verlenging.
+
+</details>
+
+<details>
+<summary>Maandelijks of een jaarabonnement?</summary>
+
+Een jaarabonnement is goedkoper: Classic kost dan € 64 in plaats van € 75 per maand, met 2 jaar € 59 (Amsterdam, december 2026). Maar je zit 12 of 24 maanden vast, kunt niet pauzeren en niet naar een goedkoper abonnement. Twijfel je, begin dan maandelijks. Zie [Goedkoper met 1 of 2 jaar](#looptijd).
 
 </details>
 

@@ -5,6 +5,7 @@ path: "/fi/helsinki/"
 description: "Etkö halua sitoutua yhteen saliin? Helsingissä voit käyttää treenipassia studioilla ympäri kaupunkia tai valita kuntosalin. Näin löydät sopivan."
 lang: fi
 land: fi
+noindex: true
 byline: "Päivitetty marraskuussa 2026"
 crumb: "Helsinki"
 kicker: "Kaupunkiopas Helsinki"

@@ -4,6 +4,7 @@ path: "/no/sats/"
 description: "Alt om SATS i Norge: 78 treningssentre med treningssal og gruppetimer, hva du bør sjekke før du melder deg inn, og hvor du finner SATS."
 lang: nb
 land: no
+noindex: true
 byline: "Oppdatert oktober 2026"
 crumb: "SATS"
 kicker: "Treningskjede"

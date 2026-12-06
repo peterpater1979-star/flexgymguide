@@ -4,6 +4,7 @@ path: "/se/sats/"
 description: "Allt om SATS i Sverige: över 90 gym, medlemskapen Basic, Flexible och Premium, studentrabatt och i vilka städer du hittar SATS."
 lang: sv
 land: se
+noindex: true
 byline: "Uppdaterad oktober 2026"
 crumb: "SATS"
 kicker: "Gymkedja"

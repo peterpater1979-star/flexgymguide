@@ -5,6 +5,7 @@ path: "/se/saga-upp-classpass/"
 description: "Så säger du upp ClassPass i appen eller på webbplatsen, när du bäst gör det, om du kan pausa och vad som händer med dina krediter."
 lang: sv
 land: se
+noindex: true
 byline: "Uppdaterad oktober 2026"
 crumb: "Säga upp ClassPass"
 kicker: "Guide"

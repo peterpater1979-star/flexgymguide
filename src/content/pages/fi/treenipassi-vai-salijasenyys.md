@@ -5,6 +5,7 @@ path: "/fi/treenipassi-vai-salijasenyys/"
 description: "Treenipassi kuten ClassPass vai jäsenyys kuntosaliketjussa? Miten ne toimivat, kenelle ne sopivat ja kolme kysymystä, jotka auttavat valitsemaan."
 lang: fi
 land: fi
+noindex: true
 byline: "Päivitetty lokakuussa 2026"
 crumb: "Treenipassi vai sali?"
 kicker: "Opas"

@@ -6,6 +6,7 @@ zoekwoorden: "class pass classpass pris priser kostar billig abonnemang medlemsk
 description: "Vad är ClassPass, hur fungerar krediterna och hur säger du upp? Allt om träningspasset i Sverige."
 lang: sv
 land: se
+noindex: true
 byline: "Uppdaterad oktober 2026"
 crumb: "ClassPass"
 kicker: "Träningspass"

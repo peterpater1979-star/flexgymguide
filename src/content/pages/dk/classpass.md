@@ -6,6 +6,7 @@ zoekwoorden: "class pass classpass pris priser koster billig abonnement medlemsk
 description: "Hvad er ClassPass, hvordan fungerer credits, og hvordan opsiger du? Alt om træningspasset i Danmark."
 lang: da
 land: dk
+noindex: true
 byline: "Opdateret oktober 2026"
 crumb: "ClassPass"
 kicker: "Træningspas"

@@ -163,7 +163,7 @@ Cadena española con más de 240 clubes. Todas las cuotas sin permanencia, de 32
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Gimnasio low cost</span></div>
+<div class="fotokop foto-synergym"><span>Gimnasio low cost</span></div>
 
 ### Synergym
 

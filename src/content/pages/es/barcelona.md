@@ -142,7 +142,7 @@ En Barcelona, Anytime Fitness tiene clubes en Les Corts, Pedralbes, Poblenou y R
 
 <div id="synergym" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Gimnasio low cost</span></div>
+<div class="fotokop foto-synergym"><span>Gimnasio low cost</span></div>
 
 <h3 id="synergym-barcelona">Synergym</h3>
 

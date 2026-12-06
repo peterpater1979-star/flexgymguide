@@ -5,6 +5,7 @@ path: "/no/evo/"
 description: "Hva koster EVO Fitness? 439 kr i måneden uten binding, eller fra 333 kr i måneden med årsmedlemskap. Sentre over hele Norge og åpningstider."
 lang: nb
 land: no
+noindex: true
 byline: "Oppdatert november 2026"
 crumb: "EVO"
 kicker: "Treningskjede"

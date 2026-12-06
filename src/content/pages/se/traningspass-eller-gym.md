@@ -5,6 +5,7 @@ path: "/se/traningspass-eller-gym/"
 description: "Ett träningspass som ClassPass eller ett medlemskap på en gymkedja? Så fungerar de, vem de passar och tre frågor som hjälper dig att välja."
 lang: sv
 land: se
+noindex: true
 byline: "Uppdaterad oktober 2026"
 crumb: "Träningspass eller gym?"
 kicker: "Guide"

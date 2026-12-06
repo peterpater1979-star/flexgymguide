@@ -5,7 +5,7 @@ path: "/pt/urban-sports-club/"
 description: "Tudo sobre o Urban Sports Club em Portugal: um passe desportivo com preço fixo por mês e check-ins em locais parceiros, planos Essential a Max e preços em Lisboa e no Porto."
 lang: pt
 land: pt
-byline: "Atualizado em novembro de 2026"
+byline: "Atualizado em dezembro de 2026"
 crumb: "Urban Sports Club"
 kicker: "Fornecedor: passe desportivo"
 ---
@@ -45,6 +45,29 @@ O Urban Sports Club é um passe desportivo com um preço fixo por mês. Com a tu
 Segundo o site deles, o Classic é o plano mais popular. Prático para treinar em casa ou em viagem: os vídeos estão incluídos em todos os planos.
 
 Preços da subscrição mensal em Lisboa e no Porto em novembro de 2026. Cada local decide quantas vezes por mês podes ir lá. Só podes fazer um check-in por local e por dia. O que cada plano inclui exatamente está no site deles.
+
+<h2 id="fidelizacao">Paga menos com uma subscrição de 1 ou 2 anos</h2>
+
+Além da subscrição mensal, o Urban Sports Club tem uma subscrição de 1 ano e outra de 2 anos. Tens os mesmos check-ins, mas pagas menos por mês. Continuas a pagar todos os meses, não tudo de uma vez.
+
+| Plano | Mensal | 1 ano (por mês) | 2 anos (por mês) |
+| --- | --- | --- | --- |
+| **Essential** | 35 € | 29 € | 24 € |
+| **Classic** | 75 € | 64 € | 59 € |
+| **Premium** | 115 € | 104 € | 99 € |
+| **Max** | 165 € | 154 € | 149 € |
+
+Com o Classic pagas 900 € por ano com a subscrição mensal, 768 € com a de 1 ano (menos 132 €) e 708 € por ano com a de 2 anos (menos 192 € por ano).
+
+**Antes de te comprometeres:**
+
+- Pagas até ao fim dos 12 ou 24 meses, mesmo que deixes de ir.
+- Não podes pausar nem mudar para um plano mais barato durante esse período.
+- No fim, a subscrição continua automaticamente como mensal, ao preço mensal. Aí cancelas com 3 dias de antecedência.
+
+Não sabes se vais ser constante? Começa com a mensal. Podes sempre mudar para 1 ou 2 anos mais tarde.
+
+<p class="klein">Fonte: urbansportsclub.com, preços e condições em Lisboa (dezembro de 2026). Cálculo FlexGymGuide. Confirma sempre os preços atuais no site deles.</p>
 
 <h2 id="como-funciona">Como funciona</h2>
 
@@ -95,6 +118,7 @@ O Urban Sports Club tem locais parceiros na Alemanha, Bélgica, Espanha, França
 <h2 id="cancelar">Cancelar</h2>
 
 - **Subscrição mensal**: cancela 3 dias antes do fim do teu mês de subscrição.
+- **Subscrição de 1 ou 2 anos**: tens fidelização até ao fim; depois passa a mensal e cancelas com 3 dias de antecedência.
 - **Direito de livre resolução**: 14 dias após a inscrição, sem indicar motivo.
 
 Passo a passo: [Cancelar o Urban Sports Club](/pt/cancelar-urban-sports-club/).
@@ -111,7 +135,7 @@ Em Lisboa e no Porto, a subscrição mensal custa 35 € (Essential), 75 € (Cl
 <details>
 <summary>O Urban Sports Club tem fidelização?</summary>
 
-Não, com a subscrição mensal: cancelas com 3 dias de antecedência antes da renovação.
+Não, com a subscrição mensal: cancelas com 3 dias de antecedência antes da renovação. As subscrições de 1 e 2 anos são mais baratas, mas têm fidelização de 12 ou 24 meses. Vê [Paga menos com 1 ou 2 anos](#fidelizacao).
 
 </details>
 

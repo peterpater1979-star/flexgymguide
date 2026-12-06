@@ -6,6 +6,7 @@ zoekwoorden: "class pass classpass pris priser koster billig abonnement medlemsk
 description: "Hva er ClassPass, hvordan fungerer kredittene, og hvordan sier du opp? Alt om treningspasset i Norge."
 lang: nb
 land: no
+noindex: true
 byline: "Oppdatert oktober 2026"
 crumb: "ClassPass"
 kicker: "Treningspass"

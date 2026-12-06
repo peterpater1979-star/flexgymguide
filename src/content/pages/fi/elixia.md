@@ -4,6 +4,7 @@ path: "/fi/elixia/"
 description: "Kaikki ELIXIAsta: SATS Groupin kuntosaliketju, jolla on yli 30 kuntokeskusta Suomessa. Mitä tarkistaa ennen liittymistä ja missä ELIXIA on."
 lang: fi
 land: fi
+noindex: true
 byline: "Päivitetty lokakuussa 2026"
 crumb: "ELIXIA"
 kicker: "Kuntosaliketju"

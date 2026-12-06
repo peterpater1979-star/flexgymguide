@@ -2,7 +2,7 @@
 title: "Urban Sports Club: Mitgliedschaften, Preise und Städte in Deutschland"
 seoTitle: "Urban Sports Club in Deutschland: Mitgliedschaften und Preise"
 path: "/de/urban-sports-club/"
-description: "Alles über Urban Sports Club in Deutschland: ein Sportpass mit festem Monatspreis und Check-ins bei Partnerstudios, Mitgliedschaften Essential bis Max und Preise in Berlin."
+description: "Alles über Urban Sports Club in Deutschland: ein Sportpass mit festem Monatspreis und Check-ins bei Partnerstudios, Mitgliedschaften Essential bis Max, Preise in Berlin monatlich, mit 1 oder 2 Jahren Laufzeit, und Kündigung."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"
@@ -20,7 +20,7 @@ Urban Sports Club ist ein Sportpass mit einem festen Preis pro Monat. Mit deiner
 | --- | --- |
 | **Art** | Sportpass mit festem Preis pro Monat |
 | **Mitgliedschaften** | Essential, Classic, Premium und Max |
-| **Preis in Berlin** | Ab 45 € im Monat (Essential, monatlich kündbar) |
+| **Preis in Berlin** | Ab 45 € im Monat monatlich kündbar; ab 39 € (1 Jahr) oder 34 € (2 Jahre) mit Laufzeit |
 | **Online** | <span class="ja" aria-hidden="true">✓</span> Live-Onlinekurse und Videos on demand ohne Limit |
 | **Kündigung** | 3 Tage vor der Verlängerung |
 | **Städte** | Berlin und viele weitere Städte in Deutschland |
@@ -44,6 +44,29 @@ Urban Sports Club ist ein Sportpass mit einem festen Preis pro Monat. Mit deiner
 Classic ist laut ihrer Website die beliebteste Mitgliedschaft. Praktisch, wenn du auch zu Hause oder auf Reisen trainieren willst: Die Videos sind in jeder Mitgliedschaft enthalten.
 
 Preise der monatlich kündbaren Mitgliedschaft in Berlin im Dezember 2026. Wie oft du in dasselbe Studio darfst, legt jedes Studio selbst fest. In Deutschland hast du mit Classic, Premium und Max ein Limit von einem Check-in pro Tag, mit Essential 8 pro Monat. Was jede Mitgliedschaft genau enthält, steht auf ihrer Website.
+
+<h2 id="laufzeit">Günstiger mit 1 oder 2 Jahren Laufzeit</h2>
+
+Neben der monatlich kündbaren Mitgliedschaft gibt es Verträge über 1 Jahr und über 2 Jahre. Du bekommst dieselben Check-ins, zahlst aber weniger pro Monat. Abgebucht wird weiterhin monatlich.
+
+| Mitgliedschaft | Monatlich kündbar | 1 Jahr (pro Monat) | 2 Jahre (pro Monat) |
+| --- | --- | --- | --- |
+| **Essential** | 45 € | 39 € | 34 € |
+| **Classic** | 75 € | 64 € | 59 € |
+| **Premium** | 115 € | 104 € | 99 € |
+| **Max** | 165 € | 154 € | 149 € |
+
+Mit Classic zahlst du monatlich kündbar 900 € im Jahr, mit 1 Jahr Laufzeit 768 € (132 € weniger) und mit 2 Jahren 708 € pro Jahr (192 € weniger pro Jahr).
+
+**Bevor du dich bindest:**
+
+- Du zahlst bis zum Ende der 12 oder 24 Monate, auch wenn du nicht mehr hingehst.
+- Pausieren geht nicht, und du kannst während der Laufzeit nicht in eine günstigere Mitgliedschaft wechseln.
+- Danach läuft die Mitgliedschaft automatisch monatlich weiter, zum normalen Monatspreis. Dann kündigst du mit 3 Tagen Frist.
+
+Unsicher, ob du dranbleibst? Fang monatlich an. In einen Vertrag mit Laufzeit wechseln kannst du später immer noch.
+
+<p class="klein">Quelle: urbansportsclub.com, Preise und Bedingungen in Berlin (Dezember 2026). Berechnung FlexGymGuide. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
 
 <h2 id="welche-passt">Welche Mitgliedschaft passt zu dir?</h2>
 
@@ -155,9 +178,8 @@ Urban Sports Club hat Partnerstudios in Deutschland, Belgien, Spanien, Frankreic
 
 <h2 id="kuendigen">Kündigen</h2>
 
-Auf der Website von Urban Sports Club gibt es auch Verträge mit 1 oder 2 Jahren Laufzeit, bei denen der Monatspreis niedriger ist. Dafür bindest du dich länger. Auf dieser Seite zeigen wir die monatlich kündbare Mitgliedschaft.
-
 - **Monatliche Mitgliedschaft**: 3 Tage vor dem Ende deines Mitgliedsmonats kündigen.
+- **1 oder 2 Jahre Laufzeit**: Du zahlst bis zum Ende der 12 oder 24 Monate. Damit es danach nicht monatlich weiterläuft, kündigst du spätestens 3 Tage vor dem Ende.
 - **Widerruf**: innerhalb von 14 Tagen nach der Anmeldung, ohne Angabe von Gründen.
 
 Schritt für Schritt: [Urban Sports Club kündigen](/de/urban-sports-club-kuendigen/).
@@ -174,7 +196,14 @@ In Berlin kostet die monatlich kündbare Mitgliedschaft 45 € (Essential), 75 �
 <details>
 <summary>Ist Urban Sports Club monatlich kündbar?</summary>
 
-Ja, mit der monatlichen Mitgliedschaft: Du kündigst 3 Tage vor der Verlängerung.
+Ja, mit der monatlichen Mitgliedschaft: Du kündigst 3 Tage vor der Verlängerung. Es gibt auch Verträge über 1 und 2 Jahre, die pro Monat günstiger sind, bei denen du dich aber für 12 oder 24 Monate bindest.
+
+</details>
+
+<details>
+<summary>Monatlich oder 1 Jahr: was lohnt sich?</summary>
+
+Mit 1 Jahr Laufzeit zahlst du bei Classic 64 € statt 75 € im Monat, wenn du sicher das ganze Jahr trainierst. Aber du bist 12 Monate gebunden, ohne Pause. Hörst du nach 6 Monaten auf, zahlst du die restlichen 6 Monate trotzdem: bei Classic 384 € für nichts. Unsicher, bald ein Umzug oder ein Auslandssemester? Nimm die monatliche Mitgliedschaft.
 
 </details>
 

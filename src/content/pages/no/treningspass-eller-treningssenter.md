@@ -5,6 +5,7 @@ path: "/no/treningspass-eller-treningssenter/"
 description: "Et treningspass som ClassPass eller et medlemskap i en treningssenterkjede? Slik fungerer de, hvem de passer for, og tre spørsmål som hjelper deg å velge."
 lang: nb
 land: no
+noindex: true
 byline: "Oppdatert oktober 2026"
 crumb: "Treningspass eller senter?"
 kicker: "Guide"

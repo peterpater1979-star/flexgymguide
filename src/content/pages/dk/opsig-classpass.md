@@ -5,6 +5,7 @@ path: "/dk/opsig-classpass/"
 description: "Sådan opsiger du ClassPass i appen eller på hjemmesiden, hvornår du bedst gør det, om du kan sætte på pause, og hvad der sker med dine credits."
 lang: da
 land: dk
+noindex: true
 byline: "Opdateret oktober 2026"
 crumb: "Opsig ClassPass"
 kicker: "Guide"

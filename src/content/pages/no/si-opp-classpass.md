@@ -5,6 +5,7 @@ path: "/no/si-opp-classpass/"
 description: "Slik sier du opp ClassPass i appen eller på nettsiden, når du bør gjøre det, om du kan ta pause og hva som skjer med kredittene dine."
 lang: nb
 land: no
+noindex: true
 byline: "Oppdatert oktober 2026"
 crumb: "Si opp ClassPass"
 kicker: "Guide"
