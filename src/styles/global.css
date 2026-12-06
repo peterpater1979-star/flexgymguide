@@ -116,6 +116,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 /* Foto's voor de fotokoppen: hier wisselen, dan verandert het op alle pagina's */
 .foto-classpass { --foto: url(/img/foto/classpass.webp); }
 .foto-gymketen { --foto: url(/img/foto/gymketen.webp); }
+.foto-neoness { --foto: url(/img/foto/neoness.webp); --foto-pos: center 30%; background-position: center 30%; }
 .foto-kieser { --foto: url(/img/foto/kieser.webp); }
 .foto-ag-medical-fitness { --foto: url(/img/foto/ag-medical-fitness.webp); }
 .foto-puregym { --foto: url(/img/foto/puregym.webp); }
