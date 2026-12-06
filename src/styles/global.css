@@ -117,22 +117,22 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-classpass { --foto: url(/img/foto/classpass.webp); }
 .foto-gymketen { --foto: url(/img/foto/gymketen.webp); }
 .foto-neoness { --foto: url(/img/foto/neoness.webp); --foto-pos: center 30%; background-position: center 30%; }
-.fotobanner.smal.foto-neoness-2 { --foto: url(/img/foto/neoness-2.webp); height: 340px; background-position: 35% 55%; }
+.fotobanner.smal.foto-neoness-2 { --foto: url(/img/foto/neoness-2.webp); height: 340px; background-position: 35% 70%; }
 .foto-magic-form { --foto: url(/img/foto/magic-form.webp); --foto-pos: 80% 35%; background-position: 80% 35%; }
-.fotobanner.smal.foto-magic-form { height: 340px; background-position: 85% 35%; }
-.foto-magic-form-pagina { --foto: url(/img/foto/magic-form-pagina.webp); background-position: 50% 25%; }
+.fotobanner.smal.foto-magic-form { height: 340px; background-position: 85% 50%; }
+.foto-magic-form-pagina { --foto: url(/img/foto/magic-form-pagina.webp); background-position: 50% 40%; }
 .foto-wefit-club { --foto: url(/img/foto/wefit-club.webp); --foto-pos: center 38%; background-position: center 38%; }
-.foto-wefit-club-pagina { --foto: url(/img/foto/wefit-club-pagina.webp); background-position: 50% 45%; }
-.fotobanner.smal.foto-wefit-club { height: 340px; background-position: 50% 30%; }
+.foto-wefit-club-pagina { --foto: url(/img/foto/wefit-club-pagina.webp); background-position: 50% 60%; }
+.fotobanner.smal.foto-wefit-club { height: 340px; background-position: 50% 45%; }
 .foto-vita-liberte { --foto: url(/img/foto/vita-liberte.webp); --foto-pos: 75% 30%; background-position: 75% 30%; }
-.foto-vita-liberte-pagina { --foto: url(/img/foto/vita-liberte-pagina.webp); background-position: 70% 35%; }
-.fotobanner.smal.foto-vita-liberte { height: 340px; background-position: 70% 30%; }
+.foto-vita-liberte-pagina { --foto: url(/img/foto/vita-liberte-pagina.webp); background-position: 70% 50%; }
+.fotobanner.smal.foto-vita-liberte { height: 340px; background-position: 70% 45%; }
 .foto-episod { --foto: url(/img/foto/episod.webp); --foto-pos: 50% 12%; background-position: 50% 12%; }
-.foto-episod-pagina { --foto: url(/img/foto/episod-pagina.webp); background-position: 50% 20%; }
-.fotobanner.smal.foto-episod { height: 340px; background-position: 50% 20%; }
+.foto-episod-pagina { --foto: url(/img/foto/episod-pagina.webp); background-position: 50% 35%; }
+.fotobanner.smal.foto-episod { height: 340px; background-position: 50% 35%; }
 .foto-planete-fitness { --foto: url(/img/foto/planete-fitness.webp); --foto-pos: 30% 40%; background-position: 30% 40%; }
-.foto-planete-fitness-pagina { --foto: url(/img/foto/planete-fitness-pagina.webp); background-position: 50% 40%; }
-.fotobanner.smal.foto-planete-fitness { height: 340px; background-position: 30% 40%; }
+.foto-planete-fitness-pagina { --foto: url(/img/foto/planete-fitness-pagina.webp); background-position: 50% 55%; }
+.fotobanner.smal.foto-planete-fitness { height: 340px; background-position: 30% 55%; }
 .foto-kieser { --foto: url(/img/foto/kieser.webp); }
 .foto-ag-medical-fitness { --foto: url(/img/foto/ag-medical-fitness.webp); }
 .foto-puregym { --foto: url(/img/foto/puregym.webp); }
