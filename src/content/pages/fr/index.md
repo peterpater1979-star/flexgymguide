@@ -381,7 +381,7 @@ Cardio, musculation et cours collectifs selon la formule. Dès 30 € toutes les
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle accessible</span></div>
+<div class="fotokop foto-vita-liberte"><span>Salle accessible</span></div>
 
 ### Vita Liberté
 

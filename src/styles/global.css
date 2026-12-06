@@ -124,6 +124,9 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-wefit-club { --foto: url(/img/foto/wefit-club.webp); --foto-pos: center 38%; background-position: center 38%; }
 .foto-wefit-club-pagina { --foto: url(/img/foto/wefit-club-pagina.webp); }
 .fotobanner.smal.foto-wefit-club { height: 340px; }
+.foto-vita-liberte { --foto: url(/img/foto/vita-liberte.webp); --foto-pos: 75% 30%; background-position: 75% 30%; }
+.foto-vita-liberte-pagina { --foto: url(/img/foto/vita-liberte-pagina.webp); }
+.fotobanner.smal.foto-vita-liberte { height: 340px; background-position: 70% 30%; }
 .foto-kieser { --foto: url(/img/foto/kieser.webp); }
 .foto-ag-medical-fitness { --foto: url(/img/foto/ag-medical-fitness.webp); }
 .foto-puregym { --foto: url(/img/foto/puregym.webp); }
