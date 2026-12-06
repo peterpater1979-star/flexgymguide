@@ -247,7 +247,7 @@ Puedes volver a darte de alta a los 3 meses. DiR explica que seguir siendo socio
 <details>
 <summary>¿Puedo entrenar en DiR con ClassPass?</summary>
 
-En algunos clubes, sí. ClassPass tiene, por ejemplo, DiR Esportiu Rocafort (Barcelona) y DiR Metasports Polinyà. Mira en la app de ClassPass qué clases hay y a qué horas: la oferta cambia.
+En algunos clubes, sí. ClassPass tiene, por ejemplo, DiR Esportiu Rocafort (Barcelona), con clases Exprés de 30 minutos, y DiR Metasports Polinyà. Mira en la app de ClassPass qué clases hay y a qué horas: la oferta cambia.
 
 </details>
 
