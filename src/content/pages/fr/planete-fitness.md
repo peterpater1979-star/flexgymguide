@@ -60,7 +60,7 @@ Planète Fitness a 22 clubs, surtout en Normandie, dans le Centre-Est et dans le
 
 Un club ouvre bientôt à Bordeaux.
 
-Les clubs sont sur [planetefitness.com](https://www.planetefitness.com/).
+Les clubs sont sur [planetefitness.com](https://www.planetefitness.com/les-salles-de-sport-et-fitness).
 
 <h2 id="resilier">Résilier</h2>
 
