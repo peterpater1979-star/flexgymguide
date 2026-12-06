@@ -93,6 +93,7 @@ Son precios "desde", al mes. Cada club tiene su propio precio: en DiR Gràcia pa
 | entrenas en varios clubes de DiR, por ejemplo cerca de casa y del trabajo | **Premium All Clubs** |
 | quieres lo más barato sin elegir franja | Otras cadenas: [gimnasio sin permanencia en Barcelona](/es/gimnasio-sin-permanencia-barcelona/) |
 | quieres variar entre estudios | [ClassPass](/es/classpass/) |
+| quieres un solo pase con gimnasios, clases y piscinas en Barcelona | [Urban Sports Club](/es/urban-sports-club/): desde 35 € al mes, con suscripción mensual |
 
 <h3>Antes de apuntarte</h3>
 
@@ -169,6 +170,8 @@ Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cua
 </div>
 
 </div>
+
+**¿Y Urban Sports Club?** Con una sola suscripción mensual haces check-ins en gimnasios y estudios asociados de Barcelona y otras ciudades. Lee [Todo sobre Urban Sports Club](/es/urban-sports-club/).
 
 **ClassPass en tu ciudad:** [Madrid](/es/classpass-madrid/) · [Barcelona](/es/classpass-barcelona/) · [Valencia](/es/classpass-valencia/) · [Sevilla](/es/sevilla/#classpass) · [Málaga](/es/malaga/#classpass)
 
