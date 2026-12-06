@@ -62,6 +62,8 @@ Neoness a plus de 30 clubs, surtout à Paris et autour :
 
 Avec ton abonnement, tu vas aussi dans les salles Keepcool : voir [Keepcool](/fr/keepcool/).
 
+<div class="fotobanner smal foto-neoness-2" role="img" aria-label="Femme à la presse à cuisses en salle de sport"><span class="fotocredit">Foto: Scott Webb</span></div>
+
 <h2 id="pause">Pause, changement et résiliation</h2>
 
 - **Cours collectifs :** tu vois le planning et tu réserves ta place dans l’appli Neoness, jusqu’à une semaine à l’avance.
