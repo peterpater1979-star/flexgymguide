@@ -77,7 +77,7 @@ En Palma, Anytime Fitness tiene tres clubes, entre ellos Foners y Fortí. Cada c
 
 <div id="synergym" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Gimnasio low cost</span></div>
+<div class="fotokop foto-synergym"><span>Gimnasio low cost</span></div>
 
 <h3 id="synergym-palma-de-mallorca">Synergym</h3>
 

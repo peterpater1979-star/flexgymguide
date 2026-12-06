@@ -6,7 +6,7 @@ zoekwoorden: "class pass classpass prijs prijzen kosten kost duur goedkoop abonn
 description: "Wat kost ClassPass, hoe werken de credits en hoe zeg je op? Alles over de sportpas in Nederland, met de steden waar je ermee terechtkunt."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "ClassPass"
 kicker: "Aanbieder: sportpas"
 ---
@@ -25,7 +25,8 @@ ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credi
 | | ClassPass |
 | --- | --- |
 | **Soort** | Sportpas met credits |
-| **Prijs per maand** | Vanaf €19 (werkt met credits) |
+| **Prijs per maand** | Standaard € 69 voor 47 credits in Amsterdam; van € 19 (11 credits) tot € 199 (140 credits) |
+| **Inschrijfkosten** | Geen |
 | **Wat kun je doen** | Yoga, pilates, boksen, spinning, krachttraining, gymbezoeken en meer |
 | **Opzeggen** | Op elk moment, zonder opzegtermijn |
 | **Uitproberen** | <span class="ja" aria-hidden="true">✓</span> Gratis proefperiode |
@@ -74,6 +75,37 @@ ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credi
 <figure><img src="/img/foto/classpass-sport/mat-pilates_02.jpg" alt="Matpilates" width="640" height="427" loading="lazy"><figcaption>Matpilates</figcaption></figure>
 <figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_05.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Foto's: ClassPass</span></span><figcaption>Gym</figcaption></figure>
 </div>
+
+<h2 id="prijzen">Abonnementen en prijzen</h2>
+
+Je kiest hoeveel credits je per maand wilt. Hoe groter het abonnement, hoe minder je per credit betaalt. Dit zijn de abonnementen in Amsterdam:
+
+| Credits per maand | Prijs per maand | Per credit |
+| --- | --- | --- |
+| **11** | € 19 | € 1,73 |
+| **30** | € 45 | € 1,50 |
+| **47** (standaard) | € 69 | € 1,47 |
+| **68** | € 99 | € 1,46 |
+| **80** | € 115 | € 1,44 |
+| **140** | € 199 | € 1,42 |
+
+<p class="klein">Bron: ClassPass, locatie Amsterdam (december 2026). In andere steden kan het standaardabonnement anders zijn; je ziet je eigen prijs bij het aanmelden. Na de proefperiode ga je automatisch over op het standaardabonnement, tenzij je een ander kiest. Meer uitleg: <a href="/nl/classpass-credits/">ClassPass-credits uitgelegd</a>.</p>
+
+<h2 id="per-jaar">Wat je in een jaar betaalt</h2>
+
+| Optie in Amsterdam | Per jaar | Zo gerekend |
+| --- | --- | --- |
+| **ClassPass** 11 credits | € 228 | 12 × € 19 |
+| **Urban Sports Club** Essential | € 420 | 12 × € 35 |
+| **Basic-Fit** Flex Comfort | € 475 | 13 × € 34,98 (per 4 weken) + € 19,99 inschrijving |
+| **ClassPass** 30 credits | € 540 | 12 × € 45 |
+| **ClassPass** standaard, 47 credits | € 828 | 12 × € 69 |
+| **Trainmore** 1 jaar, Koningin Wilhelminaplein | € 1.121 | 13 × € 84 + € 29 inschrijving |
+| **Trainmore** Flex, Koningin Wilhelminaplein | € 1.381 | 13 × € 104 + € 29 inschrijving |
+
+<p class="klein">Berekening FlexGymGuide met de prijzen van november en december 2026, zonder acties. Sportscholen rekenen vaak per 4 weken: dat is 13 keer per jaar, niet 12.</p>
+
+Ga je drie keer per week of vaker naar de gym, dan is een budgetsportschool als Basic-Fit het voordeligst. ClassPass is goedkoper dan een premium sportschool zonder contract en geeft je lessen bij studio's in de hele stad, zoals reformer-pilates, spinning en boksen. Sport je één keer per week, dan is een klein abonnement van € 19 of € 45 vaak genoeg.
 
 <h2 id="voor-wie">Voor wie is ClassPass?</h2>
 
@@ -149,12 +181,20 @@ Met de gratis proefperiode kun je ClassPass eerst testen. Zeg je in die periode 
 
 </div>
 
+<h2 id="checklist">Voordat je begint</h2>
+
+- **Automatische verlenging:** na de proefperiode betaal je elke maand. ClassPass stuurt je vóór het einde van de proefperiode een herinnering per mail. Wil je niet door, zeg dan vóór die datum op.
+- **Minder plekken in de proefperiode:** sommige lessen hebben minder plekken voor proefleden.
+- **Te laat afzeggen kost geld:** zeg je later af dan 12 uur voor de les (of de grens van de studio), of kom je niet, dan betaal je kosten.
+- **Credits schuiven beperkt door:** ongebruikte credits gaan één maand mee, daarna vervallen ze.
+- **Kijk na een paar weken naar je abonnement:** houd je credits over, kies dan een kleiner abonnement; kom je tekort, dan is een groter voordeliger per credit. Wisselen kan wanneer je wilt.
+
 ## Veelgestelde vragen
 
 <details open>
 <summary>Wat kost ClassPass per maand?</summary>
 
-In Nederland begint ClassPass vanaf €19 per maand voor 11 credits. Met meer credits per maand kun je vaker sporten. Bekijk de actuele abonnementen bij ClassPass.
+In Amsterdam kost het standaardabonnement € 69 per maand voor 47 credits. Er zijn ook abonnementen van € 19 (11 credits), € 45 (30 credits), € 99 (68 credits), € 115 (80 credits) en € 199 (140 credits) per maand (december 2026). Er zijn geen inschrijfkosten.
 
 </details>
 
@@ -189,7 +229,7 @@ Ja, overal waar ClassPass actief is: in meer dan 2.500 steden in 31 landen.
 <details>
 <summary>Is ClassPass goedkoper dan een sportschool?</summary>
 
-Dat hangt af van hoe vaak je sport. Sport je één tot drie keer per week en wil je afwisselen, dan is ClassPass vaak een goede keus. Ga je vaker naar de gym, dan is een vaste sportschool meestal voordeliger.
+Dat hangt af van hoe vaak je sport. Het standaardabonnement kost € 828 per jaar, Basic-Fit Flex ongeveer € 475. Ga je vaak naar de gym, dan is een sportschool voordeliger. Wil je lessen bij verschillende studio's, of sport je één keer per week, dan is ClassPass vaak een goede keus. Zie [Wat je in een jaar betaalt](#per-jaar).
 
 </details>
 

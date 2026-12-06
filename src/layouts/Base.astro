@@ -76,6 +76,18 @@ const cfToken = 'd03672559fa34150b63595ef88767899';
       // Ook opnieuw kijken als een uitklapblok opengaat of een tegel buiten beeld wordt opgebouwd.
       document.addEventListener('toggle', zet, true);
       document.addEventListener('contentvisibilityautostatechange', zet, true);
+      // Link naar een anker (#classpass): tegels erboven worden pas opgebouwd als ze in beeld komen en veranderen dan van hoogte, waardoor de sprong te vroeg uitkomt. Daarom een paar keer bijsturen, tot de bezoeker zelf scrolt.
+      const naarAnker = () => {
+        const doel = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+        if (!doel) return;
+        let n = 0, stop = false;
+        const zelf = () => { stop = true; };
+        ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach((e) => addEventListener(e, zelf, { once: true, passive: true }));
+        const stap = () => { if (stop) return; doel.scrollIntoView(); if (++n < 8) setTimeout(stap, 120); };
+        stap();
+      };
+      if (location.hash) addEventListener('load', naarAnker);
+      addEventListener('hashchange', naarAnker);
     </script>
     {cfToken && <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: cfToken })}></script>}
   </body>

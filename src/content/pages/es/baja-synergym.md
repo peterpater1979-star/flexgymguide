@@ -10,7 +10,7 @@ crumb: "Baja en Synergym"
 kicker: "Guía"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Gimnasio"></div>
+<div class="fotobanner smal foto-synergym-baja" role="img" aria-label="Mujer entrenando con una barra en el gimnasio"><span class="fotocredit">Foto: Vika Glitter</span></div>
 
 En Synergym todas las cuotas son sin permanencia. Te das de baja en el área de socios, entre el día 1 y el 19 del mes, y la baja vale para el mes siguiente. La cuota se cobra automáticamente el día 1 de cada mes. ¿Solo quieres parar un tiempo? Entonces la excedencia suele salir mejor.
 
@@ -40,8 +40,22 @@ Con la excedencia paras tu cuota un tiempo y conservas tus condiciones. Si te da
 
 - **Cómo:** en el área de socios, siempre para el mes siguiente.
 - **Multiclub Premium:** los tres primeros meses de excedencia son gratis.
-- **Otras cuotas:** pagas un pequeño importe por mes de excedencia. Mira el precio actual en la web de Synergym.
+- **Club Unlimited y trimestral:** 2,99 € el primer mes, 3,99 € el segundo y 4,99 € por cada mes a partir del tercero.
+- **Multiclub Premium, a partir del cuarto mes:** 4,99 € por mes.
+- **Prórroga:** pide la prórroga antes de que acabe tu excedencia. Si no haces nada, vuelve a cobrarse tu cuota normal.
 - **Anular una excedencia:** si la anulas entre el día 1 y el 15, pagas la cuota entera de ese mes; del 16 al final del mes, el 50 %. Lo ya pagado por la excedencia no se devuelve.
+
+<h3>¿Excedencia o baja? Lo que cuesta</h3>
+
+| Parar… | Con excedencia (Club Unlimited) | Con baja y alta nueva |
+| --- | --- | --- |
+| **1 mes** | 2,99 € | 30 € de matrícula al volver |
+| **2 meses** | 6,98 € | 30 € de matrícula al volver |
+| **3 meses** | 11,97 € | 30 € de matrícula al volver |
+
+Además, con la excedencia conservas tu precio. Si vuelves con una alta nueva, pagas la cuota que tenga el club en ese momento, que puede ser más alta. ¿No piensas volver o vas a pasar más de unos seis meses fuera? Entonces la baja sale mejor.
+
+<p class="klein">Cálculo FlexGymGuide con los precios de las preguntas frecuentes de synergym.es (diciembre de 2026) y 30 € de matrícula, sin ofertas.</p>
 
 <h2 id="volver">¿Volver más tarde?</h2>
 
@@ -78,6 +92,20 @@ No. Synergym solo acepta la baja desde el área de socios. La baja vale cuando r
 <summary>¿Puedo pausar mi cuota de Synergym?</summary>
 
 Sí, con la excedencia, que pides en el área de socios para el mes siguiente. Con Multiclub Premium los tres primeros meses son gratis.
+
+</details>
+
+<details>
+<summary>¿Cuánto cuesta la excedencia?</summary>
+
+Con Club Unlimited o la cuota trimestral: 2,99 € el primer mes, 3,99 € el segundo y 4,99 € cada mes a partir del tercero. Con Multiclub Premium: gratis los tres primeros meses y después 4,99 € al mes.
+
+</details>
+
+<details>
+<summary>¿Qué pasa si pido la baja el día 20 o más tarde?</summary>
+
+Entonces llegas tarde para el mes siguiente: el día 1 se cobra todavía una cuota más, y la baja vale para el mes después. Por eso conviene pedirla entre el día 1 y el 19.
 
 </details>
 

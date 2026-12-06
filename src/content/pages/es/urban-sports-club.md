@@ -5,7 +5,7 @@ path: "/es/urban-sports-club/"
 description: "Todo sobre Urban Sports Club en España: una suscripción mensual con check-ins en gimnasios y estudios asociados, planes Essential a Max, precios en Madrid y Barcelona y ciudades."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "Urban Sports Club"
 kicker: "Proveedor: pase deportivo"
 ---
@@ -44,6 +44,29 @@ Urban Sports Club es un pase deportivo con un precio fijo al mes. Con tu suscrip
 Según su web, Classic es el plan más elegido. Práctico para entrenar en casa o de viaje: los vídeos están incluidos en todos los planes.
 
 Precios de la suscripción mensual en Madrid y Barcelona en noviembre de 2026. Según el centro, puedes ir todos los días, o 4 u 8 veces al mes. Solo un check-in por centro y por día. Lo que incluye cada plan está en su web.
+
+<h2 id="permanencia">Paga menos con una suscripción de 1 o 2 años</h2>
+
+Además de la suscripción mensual, Urban Sports Club tiene una suscripción de 1 año y otra de 2 años. Tienes los mismos check-ins, pero pagas menos al mes. Sigues pagando cada mes, no todo de golpe.
+
+| Plan | Mensual | 1 año (al mes) | 2 años (al mes) |
+| --- | --- | --- | --- |
+| **Essential** | 35 € | 29 € | 24 € |
+| **Classic** | 75 € | 64 € | 59 € |
+| **Premium** | 115 € | 104 € | 99 € |
+| **Max** | 165 € | 154 € | 149 € |
+
+Con Classic pagas 900 € al año con la suscripción mensual, 768 € con la de 1 año (132 € menos) y 708 € al año con la de 2 años (192 € menos al año).
+
+**Antes de comprometerte:**
+
+- Pagas hasta el final de los 12 o 24 meses, aunque dejes de ir.
+- No puedes pausar ni pasar a un plan más barato durante ese tiempo.
+- Al terminar, la suscripción sigue sola como mensual, al precio mensual. Entonces cancelas con 3 días de preaviso.
+
+¿No sabes si vas a ser constante? Empieza con la mensual. Siempre puedes pasarte a 1 o 2 años más adelante.
+
+<p class="klein">Fuente: urbansportsclub.com, precios y condiciones en Madrid (diciembre de 2026). Cálculo FlexGymGuide. Consulta siempre los precios actuales en su web.</p>
 
 <h2 id="como-funciona">Cómo funciona</h2>
 
@@ -104,6 +127,7 @@ Urban Sports Club tiene centros asociados en 6 países europeos: Alemania, Bélg
 <h2 id="cancelar">Cancelar</h2>
 
 - **Suscripción mensual**: 3 días de preaviso antes de la renovación.
+- **Suscripción de 1 o 2 años**: tienes permanencia hasta el final; después pasa a mensual y cancelas con 3 días de preaviso.
 - **Desistimiento**: 14 días después de darte de alta, sin dar motivos.
 
 Todo el detalle: [Darse de baja en Urban Sports Club](/es/baja-urban-sports-club/).
@@ -121,6 +145,13 @@ En Madrid y Barcelona, la suscripción mensual cuesta 35 € (Essential), 75 €
 <summary>¿Urban Sports Club es sin permanencia?</summary>
 
 Sí, con la suscripción mensual: cancelas con 3 días de preaviso antes de la renovación.
+
+</details>
+
+<details>
+<summary>¿Suscripción mensual o de un año?</summary>
+
+La de un año es más barata: Classic cuesta 64 € en lugar de 75 € al mes, y con 2 años 59 € (Madrid, diciembre de 2026). Pero tienes permanencia de 12 o 24 meses, sin pausa y sin poder bajar de plan. Si dudas, empieza con la mensual. Mira [Paga menos con 1 o 2 años](#permanencia).
 
 </details>
 

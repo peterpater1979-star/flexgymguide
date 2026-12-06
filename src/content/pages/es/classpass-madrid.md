@@ -2,10 +2,10 @@
 title: "ClassPass en Madrid: estudios por barrio y por deporte"
 seoTitle: "ClassPass Madrid: estudios por barrio y prueba gratis"
 path: "/es/classpass-madrid/"
-description: "ClassPass en Madrid: estudios por barrio y por deporte, del Pilates, el barre y el yoga al HIIT, el boxeo, el cycling y el baile."
+description: "ClassPass en Madrid: todos los planes y precios, lo que pagas en un año frente a un gimnasio, y estudios por barrio y por deporte."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "ClassPass en Madrid"
 kicker: "Pase deportivo"
 ---
@@ -19,14 +19,66 @@ Madrid tiene una oferta enorme en ClassPass, repartida por toda la ciudad, con m
 
 | | ClassPass en Madrid |
 | --- | --- |
-| **Precio al mes** | Plan estándar 59 € al mes (37 créditos) |
+| **Precio al mes** | Plan estándar 59 € al mes (37 créditos); otros planes de 19 € (11 créditos) a 199 € (144 créditos) |
 | **Para probar** | 14 días gratis, 10 sesiones |
+| **Permanencia** | No. Te das de baja antes de la fecha de renovación |
 | **Dónde** | Sobre todo en Salamanca, Chamberí, Centro, Chamartín y Retiro, y también en Arganzuela y junto a Madrid Río |
 | **Qué puedes hacer** | Pilates, Lagree, barre, yoga, HIIT, bootcamp, cycling, boxeo, artes marciales, baile, running, clases al aire libre y acceso al gimnasio |
 
 </div>
 
 <p class="klein">Los precios y las condiciones cambian con frecuencia. Consulta siempre la información actual en ClassPass.</p>
+
+<h2 id="precios">Planes y precios en Madrid</h2>
+
+Eliges cuántos créditos quieres al mes. Cuantos más créditos, más barato sale cada crédito.
+
+| Plan | Precio al mes | Precio por crédito |
+| --- | --- | --- |
+| **11 créditos** | 19 € | 1,73 € |
+| **23 créditos** | 39 € | 1,70 € |
+| **37 créditos** (estándar) | 59 € | 1,59 € |
+| **61 créditos** | 89 € | 1,46 € |
+| **86 créditos** | 119 € | 1,38 € |
+| **144 créditos** | 199 € | 1,38 € |
+
+<p class="klein">Precios de ClassPass para Madrid en diciembre de 2026. Después de la prueba gratis, la suscripción pasa al plan estándar si no eliges otro. Cálculo del precio por crédito: FlexGymGuide.</p>
+
+### ¿Cuántas clases te salen?
+
+Cada clase cuesta un número de créditos distinto según el estudio, el tipo de clase y la hora. Un ejemplo con el plan estándar de 37 créditos:
+
+| Si una clase cuesta… | Clases al mes | Precio por clase |
+| --- | --- | --- |
+| **4 créditos** | 9 | unos 6,40 € |
+| **6 créditos** | 6 | unos 9,50 € |
+| **8 créditos** | 4 | unos 12,80 € |
+
+<p class="klein">Ejemplo de cálculo. Antes de reservar, la app te muestra cuántos créditos cuesta cada clase. Más sobre los créditos: <a href="/es/creditos-classpass/">Créditos de ClassPass</a>.</p>
+
+<h2 id="al-ano">Lo que pagas en un año</h2>
+
+| Opción en Madrid | Al año | Cálculo |
+| --- | --- | --- |
+| **ClassPass** 11 créditos | 228 € | 12 × 19 € |
+| **ClassPass** 23 créditos | 468 € | 12 × 39 € |
+| **Synergym** Madrid Retiro, Club Unlimited | 486 € | 12 × 37,99 € + 30 € de matrícula |
+| **Fitness Park** Classic sin permanencia | 531 € | 13 × 37 € (cada 4 semanas) + 50 € de matrícula |
+| **ClassPass** estándar, 37 créditos | 708 € | 12 × 59 € |
+
+<p class="klein">Cálculo FlexGymGuide con los precios de diciembre de 2026, sin ofertas. ClassPass no tiene matrícula.</p>
+
+Un gimnasio sale más barato si entrenas tres o más veces por semana en el mismo sitio. ClassPass compensa si quieres clases de estudio (Pilates reformer, barre, cycling, boxeo) en distintos barrios, algo que la cuota de un gimnasio no incluye. Y si vas solo una o dos veces por semana, un plan pequeño de ClassPass puede costar menos que la cuota del gimnasio.
+
+<h2 id="que-elegir">¿Qué te conviene?</h2>
+
+| Tu situación | Mejor opción |
+| --- | --- |
+| Vas al gimnasio 3 o más veces por semana, sobre todo pesas y máquinas | Un gimnasio sin permanencia. Lee [Gimnasio sin permanencia en Madrid](/es/gimnasio-sin-permanencia-madrid/) |
+| Quieres Pilates, barre, yoga o cycling, y cambiar de estudio | ClassPass estándar (37 créditos) o más |
+| Entrenas una vez por semana o te cuesta ser constante | ClassPass 11 o 23 créditos |
+| Vives entre Madrid y otra ciudad o viajas mucho | ClassPass: el plan funciona en otras ciudades de España y en el extranjero |
+| Quieres probar antes de decidir | La prueba gratis de ClassPass, y después decides |
 
 <h2 id="barrios">Por barrio</h2>
 
@@ -102,6 +154,51 @@ Para cada deporte, una selección de estudios. Haz clic en el nombre del deporte
 
 </div>
 
+<h2 id="antes">Antes de suscribirte</h2>
+
+- **Renovación automática:** después de la prueba gratis, ClassPass cobra el plan cada mes. ClassPass te avisa por correo antes de que termine la prueba. Si no quieres seguir, date de baja antes de esa fecha.
+- **Plazas en la prueba:** durante la prueba puede haber menos plazas en algunas clases.
+- **Cancelar tarde cuesta:** si no vas a una clase o la cancelas demasiado tarde, pagas una penalización. Mira el plazo de cancelación de cada estudio al reservar.
+- **Créditos que sobran:** puedes pasar créditos no usados al mes siguiente. Si tampoco los usas ese mes, caducan.
+- **Elige el plan después de unas semanas:** mira cuántos créditos gastas de verdad y cambia de plan si te sobran o te faltan. Puedes cambiar o cancelar cuando quieras.
+
+<h2 id="preguntas">Preguntas frecuentes</h2>
+
+<details>
+<summary>¿Cuánto cuesta ClassPass en Madrid?</summary>
+
+El plan estándar cuesta 59 € al mes con 37 créditos. También hay planes de 19 € (11 créditos), 39 € (23 créditos), 89 € (61 créditos), 119 € (86 créditos) y 199 € (144 créditos) al mes (diciembre de 2026).
+
+</details>
+
+<details>
+<summary>¿ClassPass tiene permanencia o matrícula?</summary>
+
+No. No hay matrícula y no te comprometes a nada: te das de baja antes de la próxima fecha de renovación y no pagas el mes siguiente. Lee [Cancelar ClassPass](/es/cancelar-classpass/).
+
+</details>
+
+<details>
+<summary>¿Es más caro que un gimnasio?</summary>
+
+Depende de cuánto entrenes. El plan estándar sale a 708 € al año; una cuota de gimnasio en Madrid, como Synergym o Fitness Park, a unos 490–530 € al año. Pero con ClassPass reservas clases de estudio en toda la ciudad, como Pilates reformer, barre o cycling. Y con un plan pequeño de 19 o 39 € al mes pagas menos que en el gimnasio.
+
+</details>
+
+<details>
+<summary>¿Puedo usar mi plan de Madrid en otras ciudades?</summary>
+
+Sí. Tus créditos sirven en toda España y en el extranjero, allí donde haya ClassPass. El número de créditos por clase puede cambiar según la ciudad. Lee [ClassPass de viaje](/es/classpass-de-viaje/).
+
+</details>
+
+<details>
+<summary>¿Qué pasa con los créditos que no uso?</summary>
+
+Puedes pasarlos al mes siguiente. Si tampoco los usas ese mes, caducan.
+
+</details>
+
 <details class="verder">
 <summary>Más para leer</summary>
 
@@ -112,6 +209,7 @@ Para cada deporte, una selección de estudios. Haz clic en el nombre del deporte
 ### Madrid
 
 - [Hacer deporte en Madrid](/es/madrid/)
+- [Gimnasio sin permanencia en Madrid](/es/gimnasio-sin-permanencia-madrid/)
 
 </div>
 
@@ -121,6 +219,8 @@ Para cada deporte, una selección de estudios. Haz clic en el nombre del deporte
 
 - [Todo sobre ClassPass](/es/classpass/)
 - [ClassPass en Barcelona](/es/classpass-barcelona/)
+- [Créditos de ClassPass](/es/creditos-classpass/)
+- [Cancelar ClassPass](/es/cancelar-classpass/)
 
 </div>
 
