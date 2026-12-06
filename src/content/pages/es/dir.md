@@ -47,6 +47,7 @@ Son precios "desde", al mes. Cada club tiene su propio precio: en DiR Gràcia pa
 - **Sin permanencia o con 12 meses:** la cuota normal es mes a mes. Si te comprometes 12 meses, tienes un 10 % de descuento sobre la cuota mensual. Si te vas antes, pagas las mensualidades que faltan.
 - **Incluido según el club:** salas de fitness, clases colectivas, taquillas, zonas termales y solárium.
 - **Con coste extra:** entrenador personal, fisioterapia, pádel y algunos servicios del club.
+- **Extras opcionales en el alta:** en la página de alta de Premium All Clubs (DiR Av. Madrid, diciembre de 2026) puedes añadir una taquilla de alquiler por 4,90 € al mes y un seguro de salud por 3,60 € al mes. DiR a Casa (clases online), piscina y toalla salen a 0 € en esa cuota.
 - **Otros clubes:** solo con Premium All Clubs entras en todos los clubes. Con las demás cuotas entrenas en tu club.
 
 <p class="klein">Precios de DiR Campus, Av. Madrid y Gràcia (Av. Madrid comprobado de nuevo en diciembre de 2026, sin cambios), sin promociones.</p>
@@ -68,6 +69,8 @@ Son precios "desde", al mes. Cada club tiene su propio precio: en DiR Gràcia pa
 
 **¿Tu horario es flexible?** Pasar de todo el día a mañana o mediodía ahorra entre 79 y 92 € al año en Av. Madrid (de 529,20 a 450,00 o 436,80 €). El fin de semana ahorra más de 230 €, pero solo sirve si entrenas sábado y domingo.
 
+**¿Y los extras?** La taquilla (4,90 €) suma 58,80 € al año y el seguro de salud (3,60 €) 43,20 €. Con los dos, Premium All Clubs sale a unos 1.171 € al año (89,10 + 4,90 + 3,60 = 97,60 € al mes). Son opcionales: añádelos solo si los necesitas.
+
 **¿Premium All Clubs merece la pena?** Cuesta unos 540 € más al año que todo el día en Av. Madrid. Solo compensa si de verdad entrenas en varios clubes de DiR.
 
 <h3>¿Qué cuota te conviene?</h3>
@@ -87,7 +90,7 @@ Son precios "desde", al mes. Cada club tiene su propio precio: en DiR Gràcia pa
 - Mira el precio de tu club y de tu edad en la página de alta de DiR: puede cambiar según el club y la edad.
 - Pregunta en el alta si hay inscripción y cuánto cuesta. Es un coste que se paga una vez y no está en los precios de arriba.
 - Elige bien la franja horaria: cambiar de cuota o de club se pide en la recepción de tu club.
-- Comprueba si tu club tiene piscina, zona termal o pistas de pádel, y si cuestan extra.
+- Comprueba si tu club tiene piscina, zona termal o pistas de pádel, y si cuestan extra. En el alta puedes añadir taquilla y seguro de salud; no son obligatorios.
 - Reserva las clases en la app MyDiR: hay límites (mira las preguntas frecuentes).
 - Apunta el día 15: es el último día para pedir la baja del mes siguiente.
 
