@@ -24,7 +24,7 @@ Keine Lust, dich ein oder zwei Jahre an ein Studio zu binden? In Wien kannst du 
 | **JOHN REED, clever fit** | Monatlich (Flex-Tarif), meist mit einem Monat Frist | Je nach Studio, siehe Website | Günstiges Gym in deiner Nähe ohne lange Bindung |
 | **Einzelstunde oder 10er-Karte** | Nicht nötig | Je nach Studio | Ab und zu ein Kurs in deinem Lieblingsstudio |
 
-<p class="klein">ClassPass: Standort Wien, Oktober 2026. myClubs und Fitness First (Club Wien Landstraße): Dezember 2026. Prüfe den aktuellen Preis immer beim Anbieter.</p>
+<p class="klein">Alle Preise: Dezember 2026. ClassPass: Standort Wien. Fitness First: Club Wien Landstraße. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 
 <h2 id="jahr">Was du in einem Jahr bezahlst</h2>
 
@@ -49,7 +49,7 @@ Bei Fitness First zahlst du für die monatliche Kündbarkeit 3 € pro Woche meh
 Mit ClassPass bekommst du jeden Monat Credits für Kurse und Gym-Besuche in Studios in ganz Wien, von Mariahilf bis zur Inneren Stadt. Du bist an nichts gebunden: Du kündigst, wann du willst, und trainierst bis zum Ende deines Monats weiter.
 
 - **Abo in Wien:** Das Standardabo hat 35 Credits für 49 € im Monat. Es gibt kleinere und größere Abos, die du in der App siehst. Mehr dazu in [ClassPass-Credits erklärt](/de/classpass-credits/).
-- **Erst ausprobieren:** 14 Tage kostenlos mit 10 Workouts. Die Workouts verfallen am Ende des Testzeitraums. Lies [ClassPass kostenlos testen](/de/classpass-probezeit/).
+- **Erst ausprobieren:** 14 Tage kostenlos mit 10 Workouts, jeweils einmal pro Studio. Die Workouts verfallen am Ende des Testzeitraums; vorher bekommst du eine Erinnerung per E-Mail. Lies [ClassPass kostenlos testen](/de/classpass-probezeit/).
 - **Pausieren:** Beim Kündigen bietet ClassPass oft eine kostenlose Pause an. Lies [ClassPass kündigen oder pausieren](/de/classpass-kuendigen/).
 
 <div class="knoppen">
