@@ -5,7 +5,7 @@ path: "/es/madrid/"
 description: "¿No quieres atarte a un solo gimnasio? En Madrid puedes usar ClassPass en estudios de toda la ciudad, o un gimnasio con o sin permanencia."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "Madrid"
 kicker: "Guía de ciudad Madrid"
 ---
@@ -323,6 +323,47 @@ VivaGym es una cadena de gimnasios española con más de 240 clubes en España. 
 
 </div>
 
+<h2 id="ano">Lo que pagas en un año en Madrid</h2>
+
+| Opción | Primer año | Permanencia |
+| --- | --- | --- |
+| **Synergym Club Unlimited** (desde) | desde 329,88 € | Sin permanencia |
+| **Basic-Fit Comfort, contrato anual** | 344,86 € | Un año |
+| **Fitness Park Classic con permanencia** (Príncipe Pío) | 381 € | 52 semanas |
+| **Basic-Fit Comfort Flex** | 409,73 € | Sin permanencia |
+| **VivaGym ONE** (Príncipe de Vergara) | 430,80 € | Sin permanencia |
+| **ON AIR Essential** (Delicias) | 455,48 € | Sin permanencia |
+| **Synergym Multiclub Premium** | 473,88 € | Sin permanencia |
+| **Fitness Park Classic sin permanencia** | 531 € | Sin permanencia |
+| **Dreamfit DREAM** (Aluche) | 559,80 € | Sin permanencia |
+| **L’Orange bleue START** | 580 € | Con permanencia |
+| **Anytime Fitness** (media) | 598,80 € | Según el club |
+| **ClassPass plan estándar** (37 créditos) | 708 € | Cancelas cuando quieras |
+| **GOfit** (Plaza Elíptica) | 772,94 € | Sin permanencia |
+
+<p class="klein">12 cuotas mensuales o 13 de 4 semanas, más la inscripción o matrícula que conocemos: Synergym 30 €, Basic-Fit 19,99 €, Fitness Park 30 € con permanencia y 50 € sin, VivaGym 29 € más 7 € de seguro, ON AIR 30 € más 10 € al año, Dreamfit 45 €, L’Orange bleue 60 € (gratis para estudiantes), GOfit 33,50 €. Anytime Fitness: cuota media sin matrícula, que fija cada club. Precios de octubre a diciembre de 2026, sin ofertas.</p>
+
+En Madrid, ir sin permanencia no siempre cuesta mucho más: Synergym, VivaGym y Dreamfit no tienen permanencia y están entre las opciones más baratas. Con Basic-Fit y Fitness Park sí pagas más sin permanencia: unos 65 € y 150 € más al año. Solo las opciones sin permanencia, con preavisos, están en [Gimnasio sin permanencia en Madrid](/es/gimnasio-sin-permanencia-madrid/).
+
+<h3>¿Qué te conviene?</h3>
+
+| Si… | Elige |
+| --- | --- |
+| quieres lo más barato y entrenar en tu club | **Synergym Club Unlimited** o **Basic-Fit Comfort** |
+| no sabes cuánto tiempo te quedas (Erasmus, prácticas) | **VivaGym**, **Synergym** o **Basic-Fit Flex**: sin permanencia |
+| quieres muchas clases colectivas | **Dreamfit** o **Fitness Park** |
+| quieres piscina y spa | **GOfit** |
+| quieres entrenar a cualquier hora | **Anytime Fitness** (24 horas) |
+| quieres variar entre estudios de pilates, yoga o boxeo | **ClassPass** |
+
+<h3>Antes de apuntarte</h3>
+
+- Prueba el club a la hora en que vas a entrenar (pase de un día o clase de prueba).
+- Suma la matrícula, el seguro o la garantía del material.
+- Mira si pagas por mes o cada 4 semanas (13 cuotas al año).
+- Comprueba hasta qué día del mes puedes darte de baja y si hay preaviso.
+- Menor de 26 o estudiante: pregunta por la cuota reducida (VivaGym, Synergym, L’Orange bleue).
+
 <h2 id="spullen">¿Te falta algo para el gimnasio?</h2>
 
 ¿Te falta algo? Con estos enlaces vas directamente a Traininn, la tienda de fitness de Tradeinn:
@@ -356,6 +397,13 @@ Sin permanencia en Madrid:
 - Dreamfit: todas las cuotas
 
 En Anytime Fitness, cada club fija su cuota y su permanencia: pregunta antes de apuntarte. L’Orange bleue solo tiene cuotas con permanencia. Un pase deportivo es aún más flexible: ClassPass lo cancelas cuando quieras. Precios y preavisos en [Gimnasio sin permanencia en Madrid](/es/gimnasio-sin-permanencia-madrid/).
+
+</details>
+
+<details>
+<summary>¿Cuánto cuesta un gimnasio en Madrid al año?</summary>
+
+Lo más barato es Synergym Club Unlimited (desde unos 330 € el primer año) o Basic-Fit con contrato anual (unos 345 €). VivaGym, ON AIR y Synergym Multiclub están entre 430 y 475 €, y gimnasios grandes como Dreamfit o GOfit entre 560 y 775 €. El detalle está en [Lo que pagas en un año en Madrid](#ano).
 
 </details>
 

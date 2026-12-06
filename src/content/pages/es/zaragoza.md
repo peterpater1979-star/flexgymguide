@@ -5,7 +5,7 @@ path: "/es/zaragoza/"
 description: "Gimnasios en Zaragoza con y sin permanencia: Basic-Fit, Fitness Park y Synergym, con sus precios. Y ClassPass en estudios de fuerza, F45, pilates y yoga."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "Zaragoza"
 kicker: "Guía de ciudad Zaragoza"
 ---
@@ -221,6 +221,30 @@ Con ClassPass recibes créditos cada mes para reservar clases y sesiones de gimn
 
 </div>
 
+<h2 id="ano">Lo que pagas en un año en Zaragoza</h2>
+
+| Opción | Primer año | Permanencia |
+| --- | --- | --- |
+| **Synergym Club Unlimited** (desde) | desde 329,88 € | Sin permanencia |
+| **Basic-Fit Comfort, contrato anual** | 344,86 € | Un año |
+| **Fitness Park Classic con permanencia** | 381 € | 52 semanas |
+| **Basic-Fit Comfort Flex** | 409,73 € | Sin permanencia |
+| **Synergym Multiclub Premium** | 473,88 € | Sin permanencia |
+| **Fitness Park Classic sin permanencia** | 531 € | Sin permanencia |
+| **ClassPass plan estándar** (30 créditos) | 588 € | Cancelas cuando quieras |
+
+<p class="klein">12 cuotas mensuales o 13 de 4 semanas, más la inscripción o matrícula: Synergym 30 €, Basic-Fit 19,99 €, Fitness Park 30 € con permanencia y 50 € sin. Fitness Park: precios del club Madrid Príncipe Pío, que pueden variar en Zaragoza. Dreamfit Los Enlaces no aparece porque no conocemos su cuota en Zaragoza (en Madrid, DREAM sale por unos 560 € al año). Precios de octubre a diciembre de 2026, sin ofertas.</p>
+
+Sin permanencia pagas más con Basic-Fit (unos 65 € al año) y con Fitness Park (unos 150 €). Synergym no tiene permanencia y aun así está entre lo más barato, por eso es una buena opción si estudias en Zaragoza solo un curso o un semestre.
+
+<h3>Antes de apuntarte</h3>
+
+- Prueba el club a la hora en que vas a entrenar (pase de un día o clase de prueba).
+- Suma la matrícula o la inscripción.
+- Mira si pagas por mes o cada 4 semanas (13 cuotas al año).
+- Comprueba qué clubes puedes usar con tu cuota: en Synergym, solo tu club o todos con Multiclub.
+- Pregunta por la cuota estudiante, que algunos clubes de Synergym tienen.
+
 ## ¿Cuál te conviene?
 
 <div class="kolommen">
@@ -284,7 +308,7 @@ Synergym (todas las cuotas), Basic-Fit con Flex y Fitness Park con la cuota sin 
 <details>
 <summary>¿Cuál es el gimnasio más barato en Zaragoza?</summary>
 
-Según nuestros precios de noviembre de 2026, Synergym Club Unlimited (desde 24,99 € al mes) y Basic-Fit (desde 24,99 € cada 4 semanas con contrato anual). Cuenta también la matrícula y si quieres permanencia o no.
+Según nuestros precios de noviembre de 2026, Synergym Club Unlimited (desde 24,99 € al mes) y Basic-Fit (desde 24,99 € cada 4 semanas con contrato anual). Cuenta también la matrícula y si quieres permanencia o no. Con matrícula, el primer año empieza en unos 330 €: lo ves en [Lo que pagas en un año en Zaragoza](#ano).
 
 </details>
 
