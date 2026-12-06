@@ -108,8 +108,6 @@ Cadena francesa con 170 clubes en España y clases colectivas. Sin permanencia d
 
 </div>
 
-<p class="meer-aanbieders">Y también: VivaGym, Synergym, Dreamfit, Club Pilates, DiR, Anytime Fitness, GOfit, L’Orange bleue, ON AIR y fit20. <a href="#otros">Ver los otros gimnasios</a></p>
-
 <div id="ciudades">
 
 ## Ciudades
