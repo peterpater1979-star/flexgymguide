@@ -11,7 +11,7 @@ kicker: "Fournisseur : salle de sport"
 zoekwoorden: "Wefit club, Wefitclub, We fit club, Wefit.club tarif"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Salle de sport"></div>
+<div class="fotobanner smal foto-wefit-club-pagina" role="img" aria-label="Cours collectif d’étirements sur des tapis"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 Wefit.club est un réseau de 57 salles de sport en franchise, surtout dans l’Ouest de la France. Ce sont des clubs à taille humaine, souvent dans des villes moyennes et petites, avec musculation, cardio, cours collectifs et des coachs. Tu choisis une formule avec ou sans engagement, et tu paies toutes les 4 semaines.
 
@@ -50,6 +50,8 @@ Après ton engagement, ton abonnement continue sans date de fin, jusqu’à ce q
 <h2 id="clubs">Ce que tu trouves dans les clubs</h2>
 
 Musculation, cardio, cours collectifs et des coachs. Tu as un accès libre de 6h à 23h, 7 jours sur 7, et avec l’accès multiclub tu peux aller dans les autres clubs du réseau. Avec l’appli, tu réserves les cours.
+
+<div class="fotobanner smal foto-wefit-club" role="img" aria-label="Cours collectif avec haltères"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 <h2 id="villes">Dans quelles villes ?</h2>
 

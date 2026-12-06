@@ -359,7 +359,7 @@ Cardio, musculation et cours collectifs selon la formule. Dès 30 € toutes les
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle conviviale</span></div>
+<div class="fotokop foto-wefit-club"><span>Salle conviviale</span></div>
 
 ### Wefit.club
 

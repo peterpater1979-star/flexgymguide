@@ -121,6 +121,9 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-magic-form { --foto: url(/img/foto/magic-form.webp); --foto-pos: 80% 35%; background-position: 80% 35%; }
 .fotobanner.smal.foto-magic-form { height: 340px; background-position: 85% 35%; }
 .foto-magic-form-pagina { --foto: url(/img/foto/magic-form-pagina.webp); }
+.foto-wefit-club { --foto: url(/img/foto/wefit-club.webp); --foto-pos: center 38%; background-position: center 38%; }
+.foto-wefit-club-pagina { --foto: url(/img/foto/wefit-club-pagina.webp); }
+.fotobanner.smal.foto-wefit-club { height: 340px; }
 .foto-kieser { --foto: url(/img/foto/kieser.webp); }
 .foto-ag-medical-fitness { --foto: url(/img/foto/ag-medical-fitness.webp); }
 .foto-puregym { --foto: url(/img/foto/puregym.webp); }
