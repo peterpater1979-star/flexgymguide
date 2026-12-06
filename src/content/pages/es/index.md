@@ -139,10 +139,6 @@ También hay estudios de ClassPass en ciudades más pequeñas y en las afueras. 
 
 </div>
 
-<h2 id="otros">Otros gimnasios y pases deportivos</h2>
-
-Otras cadenas, en menos ciudades o con menos clubes, y Urban Sports Club, un pase deportivo con precio fijo.
-
 <div class="kolommen vier">
 
 <div class="kolom kaart aanbiederkaart">
