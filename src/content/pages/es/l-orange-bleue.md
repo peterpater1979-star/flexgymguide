@@ -42,6 +42,8 @@ Todas las cuotas incluyen las clases colectivas ilimitadas, un entrenador en la 
 
 **¿Estudias?** El pack de inicio es gratis y tienes un descuento de hasta 5 € en cada pago, con tu carné de estudiante.
 
+<div class="fotobanner smal foto-l-orange-bleue-2" role="img" aria-label="Sala de fitness con cintas de correr y bicicletas"></div>
+
 <h2 id="ciudades">¿En qué ciudades?</h2>
 
 | Ciudad | Gimnasios |

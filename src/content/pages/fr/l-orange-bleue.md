@@ -82,6 +82,8 @@ Sur présentation de ta carte étudiante, tu as jusqu’à 5 € de réduction t
 
 Attention : START et BOOST ne prévoient pas de pause pour les vacances ou un stage à l’étranger ; une suspension n’est possible que si ta salle est d’accord. Si tu pars plusieurs mois, compare avec une formule sans engagement ou un pass comme ClassPass.
 
+<div class="fotobanner smal foto-l-orange-bleue-2" role="img" aria-label="Salle de musculation avec tapis de course et vélos"></div>
+
 <h2 id="salle">Comment se passe une semaine en salle</h2>
 
 - **Avec coach** : pendant les horaires d’encadrement, un coach est sur le plateau cardio et musculation. Avec BOOST et PRIME, il te fait un programme sur mesure et le suit avec toi.
