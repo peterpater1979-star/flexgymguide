@@ -49,6 +49,8 @@ Ce que chaque formule comprend en plus est indiqué sur le site de Fitness Park.
 - **Selon le club** : un espace boxe ou un espace réservé aux femmes
 - **Certains clubs** sont ouverts 24h/24
 
+<div class="fotobanner smal foto-fitness-park-2" role="img" aria-label="Femme qui s'entraîne avec un disque dans une salle de sport"><span class="fotocredit">Foto: Viridiana Or</span></div>
+
 <h2 id="villes">Dans quelles villes ?</h2>
 
 Fitness Park a des clubs entre autres dans ces villes :
