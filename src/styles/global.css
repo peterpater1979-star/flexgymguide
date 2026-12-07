@@ -153,7 +153,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-fitness-first-de { --foto: url(/img/foto/fitness-first-de.webp); }
 .foto-keepcool { --foto: url(/img/foto/keepcool.webp); }
 .foto-wellness-sport-club { --foto: url(/img/foto/wellness-sport-club.webp); }
-.foto-l-orange-bleue { --foto: url(/img/foto/l-orange-bleue.webp); }
+.foto-l-orange-bleue { --foto: url(/img/foto/l-orange-bleue.webp); --foto-pos: 50% 25%; background-position: 50% 25%; }
 .foto-ritm { --foto: url(/img/foto/ritm.webp); }
 .foto-gigafit { --foto: url(/img/foto/gigafit.webp); }
 .foto-liberty-gym { --foto: url(/img/foto/liberty-gym.webp); }
