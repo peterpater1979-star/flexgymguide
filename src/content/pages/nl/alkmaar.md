@@ -5,13 +5,13 @@ path: "/nl/alkmaar/"
 description: "Sporten in Alkmaar zonder jaarcontract: wissel met ClassPass tussen City Gym, Bluebirds en andere studio's, of kies Basic-Fit met Flex. Ook voor Heiloo."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Alkmaar"
 kicker: "Stadsgids Alkmaar"
 zoekwoorden: "alkmaar heiloo heerhugowaard bergen castricum dijk en waard noord-holland"
 ---
 
-In Alkmaar sport je flexibel met ClassPass, bij studio's in het centrum en in Heerhugowaard en Heiloo, of bij een vaste sportschool: Basic-Fit voor weinig geld, of BigGym met kracht, cardio en groepslessen. Hieronder zie je wat elk kost en hoe je opzegt. Woon je in Heiloo of Heerhugowaard? Dan zijn de studio's en clubs in Alkmaar ook voor jou dichtbij.
+In Alkmaar sport je flexibel met ClassPass, bij studio's in het centrum en in Heerhugowaard en Heiloo, of bij een vaste sportschool: Basic-Fit voor weinig geld, SportCity met sauna en groepslessen, of BigGym met kracht, cardio en groepslessen. Hieronder zie je wat elk kost en hoe je opzegt. Woon je in Heiloo of Heerhugowaard? Dan zijn de studio's en clubs in Alkmaar ook voor jou dichtbij.
 
 <h2 id="kort">In het kort</h2>
 
@@ -28,6 +28,18 @@ Pilates, yoga, krachttraining, boksen en dans met één abonnement op basis van 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Bekijk ClassPass</a>
 </div>
+
+</div>
+
+<div class="kolom kaart">
+
+<div class="fotokop foto-sportcity"><span>Gym met lessen</span></div>
+
+### SportCity
+
+Gym met groepslessen en twee clubs in Alkmaar, aan de Vondelstraat en de Bergerweg. Flex vanaf € 54,99 per 4 weken bij de Bergerweg, dagpas € 17,99.
+
+[Bekijk SportCity](/nl/sportcity/)
 
 </div>
 
@@ -113,6 +125,29 @@ In Alkmaar kost het standaardabonnement € 59 per maand voor 40 credits, en je 
 </div>
 
 </div>
+
+<h2 id="sportcity">Ook in Alkmaar: SportCity</h2>
+
+SportCity heeft twee clubs in Alkmaar. Alle live groepslessen zijn bij allebei inbegrepen.
+
+<div class="fotobanner smal foto-sportcity-3" role="img" aria-label="Krachtapparatuur en spiegels bij SportCity Alkmaar Bergerweg"><span class="fotocredit">Foto: Rachel Wood</span></div>
+
+**Bergerweg (Kees Boekestraat 2)** is een grote club met cardio- en krachtapparatuur, een functionele zone, een Booty Zone, plate-loaded apparatuur, 7 groepslesruimtes, een sauna, een zwembad, fysiotherapie en gratis parkeren. Er zijn lessen als spinning, pilates, boksen, yoga en buitenlessen. Reformer pilates zit in een aparte studio en is niet inbegrepen. Bij de Bergerweg kostte een lidmaatschap in december 2026, per 4 weken:
+
+| Looptijd | City One | City Plus (97 clubs) |
+| --- | --- | --- |
+| Flex | € 54,99 | € 59,99 |
+| 3 maanden | € 52,99 | € 57,99 |
+| 1 jaar | € 47,99 | € 49,99 |
+| 2 jaar | € 44,99 | € 46,99 |
+
+Het inschrijfgeld is normaal € 9,99 bij Flex en een dagpas kost € 17,99.
+
+**Vondelstraat 39** heeft een cardiozone, een krachtzone met EGYM-apparaten, een functionele zone, plate-loaded apparatuur en een cross-zone, plus een sauna, stoomcabine, lounge en gratis parkeren. De clubpagina noemt City One vanaf € 33,99 en City Plus vanaf € 34,99 per 4 weken.
+
+Flex is maandelijks opzegbaar en kost meer dan een contract. Reken zelf door wat een jaar kost op [de SportCity-pagina](/nl/sportcity/#jaarkosten). Eerst proberen kan met een dagpas: een dag alle faciliteiten en een groepsles.
+
+<p class="klein">Bron: de clubpagina's van SportCity Alkmaar Bergerweg en Vondelstraat (december en november 2026). Controleer de actuele prijs altijd bij SportCity.</p>
 
 <div id="basic-fit" class="aanbieder">
 

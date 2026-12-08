@@ -48,11 +48,11 @@ Sportpas met een vaste prijs per maand: je checkt in bij partnerlocaties in Amst
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-sporttas"><span>Gym met lessen</span></div>
+<div class="fotokop foto-sportcity"><span>Gym met lessen</span></div>
 
 ### SportCity
 
-Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Nederland). Flex is maandelijks opzegbaar: € 37,99 per 4 weken voor City One bij Lijnbaansgracht.
+Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Nederland). Flex vanaf € 42,99 per 4 weken bij Lijnbaansgracht; de prijs verschilt per club.
 
 [Bekijk SportCity](/nl/sportcity/)
 

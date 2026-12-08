@@ -92,6 +92,8 @@ Con permanencia pagas 10 € menos cada 4 semanas. Pero si te das de baja antes 
 | **Afluencia** | Pasa por el club a la hora en que vas a entrenar, por ejemplo después de las 18 h |
 | **La app** | Sin la app y su código QR no entras |
 
+<div class="fotobanner smal foto-fitness-park-2" role="img" aria-label="Mujer entrenando con un disco en un gimnasio"><span class="fotocredit">Foto: Viridiana Or</span></div>
+
 <h2 id="ciudades">¿En qué ciudades?</h2>
 
 <ul class="stedenlijst">

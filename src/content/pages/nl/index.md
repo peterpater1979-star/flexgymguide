@@ -4,7 +4,7 @@ path: "/nl/"
 description: "Sporten zonder jaarcontract kan op twee manieren: met een sportpas zoals ClassPass of bij een sportschoolketen met flexibele voorwaarden. Zo kies je wat past."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Nederland"
 kicker: "Landengids Nederland"
 ---
@@ -117,11 +117,11 @@ Een lidmaatschap met gym en groepslessen in 53 clubs in heel Nederland. Met een 
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-sporttas"><span>Sportschoolketen</span></div>
+<div class="fotokop foto-sportcity"><span>Sportschoolketen</span></div>
 
 ### SportCity
 
-Gym met live groepslessen in heel Nederland. Kies City One (één club) of City Plus (121 clubs), met Flex maandelijks opzegbaar of een contract van 3 maanden, 1 of 2 jaar.
+Gym met live groepslessen in heel Nederland. Kies City One (één club) of City Plus (121 clubs), met Flex maandelijks opzegbaar vanaf € 39,99 per 4 weken, of een contract van 3 maanden, 1 of 2 jaar.
 
 
 <div class="infoblok">
@@ -389,7 +389,7 @@ Eén club in Amsterdam-Noord met fitness, groepslessen van spinning tot Hyrox, s
 <li><a href="/nl/leiden/"><strong>Leiden</strong></a> <span class="klein">ClassPass · Trainmore · SportCity · fit20</span></li>
 <li><a href="/nl/eindhoven/"><strong>Eindhoven</strong></a> <span class="klein">ClassPass · Trainmore · Basic-Fit · SportCity · fit20</span></li>
 <li><a href="/nl/groningen/"><strong>Groningen</strong></a> <span class="klein">ClassPass · Trainmore · Basic-Fit · SportCity · BigGym · Rostudios · fit20</span></li>
-<li><a href="/nl/alkmaar/"><strong>Alkmaar</strong></a> <span class="klein">ClassPass · Basic-Fit · BigGym · fit20</span></li>
+<li><a href="/nl/alkmaar/"><strong>Alkmaar</strong></a> <span class="klein">ClassPass · Basic-Fit · SportCity · BigGym · fit20</span></li>
 <li><a href="/nl/arnhem/"><strong>Arnhem</strong></a> <span class="klein">ClassPass · Basic-Fit · fit20</span></li>
 <li><a href="/nl/nijmegen/"><strong>Nijmegen</strong></a> <span class="klein">ClassPass · Basic-Fit · BigGym · fit20</span></li>
 <li><a href="/nl/den-bosch/"><strong>Den Bosch</strong></a> <span class="klein">ClassPass · Basic-Fit</span></li>

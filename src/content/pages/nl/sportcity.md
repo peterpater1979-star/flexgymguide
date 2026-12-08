@@ -4,13 +4,13 @@ path: "/nl/sportcity/"
 description: "Alles over SportCity: het verschil tussen City One en City Plus, Flex of een contract, prijzen per club, inschrijfgeld, de dagpas en opzeggen."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "SportCity"
 kicker: "Aanbieder: sportschoolketen"
 zoekwoorden: "Fit For Free, FitForFree, Sport City"
 ---
 
-<div class="fotobanner smal foto-sporttas" role="img" aria-label="Sporttas"></div>
+<div class="fotobanner smal foto-sportcity-pagina" role="img" aria-label="Krachtzone met racks en halterschijven bij SportCity Alkmaar Bergerweg"><span class="fotocredit">Foto: Rachel Wood</span></div>
 
 SportCity is een sportschoolketen met clubs in heel Nederland. Met een lidmaatschap train je in de gym en doe je mee aan alle live groepslessen. Je kiest zelf hoe lang je vastzit: met Flex zeg je elke maand op.
 
@@ -23,8 +23,8 @@ SportCity is een sportschoolketen met clubs in heel Nederland. Met een lidmaatsc
 | | SportCity |
 | --- | --- |
 | **Soort** | Sportschoolketen met eigen clubs |
-| **Lidmaatschap** | City One (één club) of City Plus (121 clubs, vijf keer per maand iemand meenemen) |
-| **Prijs** | Verschilt per club, per 4 weken. Bijvoorbeeld City One Flex € 37,99 in Amsterdam Lijnbaansgracht |
+| **Lidmaatschap** | City One (één club) of City Plus (tot 121 clubs, afhankelijk van je thuisclub); bij beide kun je vijf keer per maand iemand meenemen |
+| **Prijs** | Verschilt per club, per 4 weken. City One Flex vanaf € 39,99 (onder meer Utrecht Westerdijk), € 42,99 bij Amsterdam Lijnbaansgracht |
 | **Contract** | Flex (maandelijks opzegbaar), 3 maanden, 1 jaar of 2 jaar |
 | **Groepslessen** | <span class="ja" aria-hidden="true">✓</span> Alle live groepslessen inbegrepen |
 | **Uitproberen** | <span class="ja" aria-hidden="true">✓</span> Dagpas via de club, en 14 dagen bedenktijd |
@@ -34,20 +34,58 @@ SportCity is een sportschoolketen met clubs in heel Nederland. Met een lidmaatsc
 
 <h2 id="prijzen">Prijzen per club</h2>
 
-De prijs hangt af van de club, van City One of City Plus, en van hoe lang je vastzit. Een voorbeeld: bij SportCity Amsterdam Lijnbaansgracht kostte een lidmaatschap in oktober 2026, per 4 weken:
+De prijs hangt af van de club, van City One of City Plus, en van hoe lang je vastzit. Een voorbeeld: bij SportCity Amsterdam Lijnbaansgracht kostte City One in december 2026, per 4 weken:
 
-| Looptijd | City One | City Plus |
-| --- | --- | --- |
-| Flex | € 37,99 | € 39,99 |
-| 3 maanden | € 35,99 | € 37,99 |
-| 1 jaar | € 32,99 | € 33,99 |
-| 2 jaar | € 29,99 | € 30,99 |
+| Looptijd | City One |
+| --- | --- |
+| Flex | € 42,99 |
+| 3 maanden | € 40,99 |
+| 1 jaar | € 36,99 |
+| 2 jaar | € 33,99 |
 
-Bij Flex betaal je € 9,99 inschrijfgeld. Andere clubs kunnen flink duurder zijn: bij Utrecht Wonderwoods was City Plus Flex € 69,99 per 4 weken. Bekijk de prijs van jouw club op de site van SportCity.
+City Plus kost iets meer per 4 weken; de prijs zie je bij het afrekenen voor jouw club. Het inschrijfgeld is normaal € 9,99. Andere clubs kunnen flink duurder zijn: bij Utrecht Wonderwoods was City Plus Flex € 69,99 per 4 weken. Bekijk de prijs van jouw club op de site van SportCity.
 
 **Student?** Met een studentenabonnement betaal je € 29,99 per 4 weken, met een contract van 1 jaar en zonder inschrijfgeld, vanaf 16 jaar. Lees ook [Sporten als student](/nl/sporten-als-student/).
 
-<p class="klein">Bron: <a href="https://www.sportcity.nl/lidmaatschap">sportcity.nl/lidmaatschap</a> en de inschrijfpagina's van de clubs (oktober 2026).</p>
+<p class="klein">Bron: <a href="https://www.sportcity.nl/lidmaatschap">sportcity.nl/lidmaatschap</a> en de inschrijfpagina's van de clubs (december 2026).</p>
+
+<h2 id="jaarkosten">Wat betaal je in een jaar?</h2>
+
+Een jaar telt 13 periodes van 4 weken. Met de City One-prijzen van Amsterdam Lijnbaansgracht (december 2026) kom je op ongeveer:
+
+| Looptijd | City One per jaar |
+| --- | --- |
+| Flex | € 559 + € 9,99 inschrijfgeld |
+| 3 maanden | € 533 |
+| 1 jaar | € 481 |
+| 2 jaar | € 442 |
+| Student (1 jaar) | € 390, geen inschrijfgeld |
+
+**Wat kost Flex extra?** Bij City One betaal je met Flex € 9,00 meer per 4 weken dan met een contract van 2 jaar, ongeveer € 117 per jaar. Daarvoor kun je elke maand stoppen.
+
+<p class="klein">Eigen berekening op basis van de prijzen hierboven; afgerond op hele euro's. Andere clubs kosten meer of minder, dus reken met de prijs van jouw club.</p>
+
+<h2 id="keuze">Welke variant past bij jou?</h2>
+
+| Jij bent... | Kies | Waarom |
+| --- | --- | --- |
+| Nieuw en weet niet of het bevalt | Flex, of eerst een dagpas | Je zit nergens aan vast en zegt per maand op |
+| Zeker dat je blijft | 1 of 2 jaar | Je betaalt per 4 weken het minst |
+| Student of scholier vanaf 16 jaar | Studentenabonnement | € 29,99 per 4 weken, zonder inschrijfgeld |
+| Altijd in dezelfde club | City One | Goedkoper dan City Plus |
+| Soms in een andere club (werk, vakantie) | City Plus | Je mag in meerdere clubs terecht |
+
+<h2 id="checklist">Voor je tekent</h2>
+
+- Kijk eerst naar de prijs van jouw club: die verschilt sterk per locatie.
+- Probeer de club met een dagpas voordat je tekent.
+- Reken Flex en een contract tegen elkaar door, inclusief € 9,99 inschrijfgeld bij Flex.
+- Je hebt 14 dagen bedenktijd na inschrijven.
+- Zet de opzegdatum in je agenda: na een contract vervalt je korting en ga je over in Flex, tegen de Flex-prijs.
+
+<div class="fotobanner smal foto-sportcity-2" role="img" aria-label="Machines en halterschijven bij SportCity Alkmaar Bergerweg"></div>
+
+<p class="klein">Foto's gemaakt bij SportCity Alkmaar Bergerweg door Rachel Wood (<a href="https://www.instagram.com/trains_forchocolate/" target="_blank" rel="nofollow noopener">@trains_forchocolate</a>).</p>
 
 <h2 id="opzeggen">Flex en opzeggen</h2>
 
@@ -65,7 +103,7 @@ Maandelijks opzegbaar, met een maand opzegtermijn. Je betaalt het hoogste bedrag
 
 ### 3 maanden, 1 of 2 jaar
 
-Je zegt uiterlijk een maand voor het einde van je looptijd op. Daarna gaat je lidmaatschap over in Flex. Opzeggen kan in de app, per e-mail of in de club. Lees [SportCity opzeggen](/nl/sportcity-opzeggen/).
+Je zegt uiterlijk een maand voor het einde van je looptijd op. Daarna vervalt je korting en gaat je lidmaatschap over in Flex. Opzeggen kan in de app, per e-mail of in de club. Lees [SportCity opzeggen](/nl/sportcity-opzeggen/).
 
 </div>
 
@@ -80,7 +118,15 @@ Prijzen per club en andere opties zonder lang contract vind je in:
 - [Sporten zonder contract in Den Haag](/nl/sporten-zonder-contract-den-haag/)
 - [Sporten zonder contract in Utrecht](/nl/sporten-zonder-contract-utrecht/)
 
-SportCity heeft ook clubs in [Haarlem](/nl/haarlem/) (4), [Leiden](/nl/leiden/) (5), [Eindhoven](/nl/eindhoven/) (3) en [Groningen](/nl/groningen/).
+SportCity heeft ook clubs in [Haarlem](/nl/haarlem/) (4), [Leiden](/nl/leiden/) (5), [Eindhoven](/nl/eindhoven/) (3), [Groningen](/nl/groningen/) en [Alkmaar](/nl/alkmaar/#sportcity).
+
+<h2 id="alkmaar">SportCity Alkmaar</h2>
+
+<div class="fotobanner smal foto-sportcity-plafond" role="img" aria-label="Lichtplafond met discobol bij SportCity Alkmaar Bergerweg"><span class="fotocredit">Foto: Rachel Wood</span></div>
+
+In Alkmaar zijn twee clubs. De club aan de Bergerweg (Kees Boekestraat 2) is groot: met 7 groepslesruimtes, een sauna, een zwembad, een Booty Zone, fysiotherapie en gratis parkeren. De club aan de Vondelstraat 39 heeft EGYM-apparaten, een sauna, stoomcabine en gratis parkeren. Alle live groepslessen zijn inbegrepen. Bij de Bergerweg kost City One in december 2026 € 54,99 per 4 weken met Flex en € 44,99 met 2 jaar; City Plus (97 clubs) € 59,99 met Flex en € 46,99 met 2 jaar. Bij de Vondelstraat staat City One vanaf € 33,99. Een dagpas voor de Bergerweg kostte in december 2026 € 17,99: een dag alle faciliteiten en een groepsles. Meer over de stad lees je op [Flexibel sporten in Alkmaar](/nl/alkmaar/#sportcity).
+
+<p class="klein">Bron: de clubpagina's van SportCity Alkmaar Bergerweg en Vondelstraat (december en november 2026). Controleer de actuele prijs altijd bij SportCity.</p>
 
 <h2 id="classpass">SportCity of ClassPass?</h2>
 
@@ -91,7 +137,7 @@ Ga je drie keer per week of vaker naar dezelfde gym, dan is een sportschool als 
 <details open>
 <summary>Wat is het verschil tussen City One en City Plus?</summary>
 
-Met City One train je in één club. Met City Plus train je in 121 clubs in Nederland en mag je vijf keer per maand iemand meenemen. City Plus is iets duurder.
+Met City One train je in één club. Met City Plus train je ook in andere clubs. Hoeveel, hangt af van je thuisclub: hoe duurder die club, hoe meer clubs je erbij krijgt. Bij Amsterdam Lijnbaansgracht zijn dat 91 clubs, het maximum is 121. Elke club heeft een eigen prijs en een eigen clubbereik. Bij allebei mag je vijf keer per maand iemand meenemen. City Plus is iets duurder.
 
 </details>
 
@@ -119,14 +165,44 @@ Ja, bij de club kun je een dagpas aanvragen. Schrijf je je in, dan heb je 14 dag
 <details>
 <summary>Mag ik iemand meenemen?</summary>
 
-Met City Plus mag je vijf keer per maand gratis iemand meenemen, behalve bij SportCity Amsterdam Cornelis Schuytstraat.
+Ja, bij City One en City Plus mag je vijf keer per maand iemand meenemen, behalve bij SportCity Amsterdam Cornelis Schuytstraat.
+
+</details>
+
+<details>
+<summary>Gaat mijn contract na een jaar of twee jaar door tegen de oude prijs?</summary>
+
+Nee, volgens SportCity vervalt na je gekozen looptijd de bijbehorende korting en gaat je lidmaatschap automatisch over in een Flex-lidmaatschap. Dat is een abonnement per 4 weken dat je met een maand opzegtermijn opzegt. Je betaalt dan dus de Flex-prijs, die hoger is dan je contractprijs. Welk bedrag dat precies is, noemt SportCity niet op de pagina; het is de Flex-prijs van jouw club. Over indexatie staat niets op de pagina. Zeg je een contract van 1 jaar niet uiterlijk een maand voor het einde op, dan loopt het door voor onbepaalde tijd en kun je het daarna elk moment met een maand opzegtermijn opzeggen.
+
+<p class="klein">Bron: sportcity.nl/opzeggen-herroepen en de veelgestelde vragen over lidmaatschappen (december 2026). Controleer je eigen voorwaarden altijd bij SportCity.</p>
 
 </details>
 
 <details>
 <summary>Stopt mijn lidmaatschap automatisch?</summary>
 
-Nee. Na afloop van je looptijd gaat je lidmaatschap over in Flex, dat je maandelijks opzegt. Wil je stoppen, zeg dan uiterlijk een maand voor het einde van je looptijd op. Lees [SportCity opzeggen](/nl/sportcity-opzeggen/).
+Nee. Na afloop van je looptijd vervalt de korting en gaat je lidmaatschap automatisch over in Flex, dat je maandelijks opzegt. Wil je stoppen, zeg dan uiterlijk een maand voor het einde van je looptijd op. Lees [SportCity opzeggen](/nl/sportcity-opzeggen/).
+
+</details>
+
+<details>
+<summary>Wat kost SportCity per jaar?</summary>
+
+Dat hangt van club en looptijd af. In Amsterdam Lijnbaansgracht kom je bij City One ongeveer uit op € 442 per jaar met een contract van 2 jaar en op € 559 met Flex. Zie [wat je in een jaar betaalt](#jaarkosten).
+
+</details>
+
+<details>
+<summary>Hoeveel duurder is Flex?</summary>
+
+Bij City One in Amsterdam Lijnbaansgracht € 9,00 per 4 weken ten opzichte van 2 jaar, ongeveer € 117 per jaar. Daarbovenop komt bij Flex het inschrijfgeld, normaal € 9,99.
+
+</details>
+
+<details>
+<summary>Is er een sauna bij SportCity?</summary>
+
+Dat verschilt per club. De clubs in Alkmaar (Bergerweg en Vondelstraat) hebben allebei een sauna. Kijk op de clubpagina van jouw club welke faciliteiten er zijn.
 
 </details>
 

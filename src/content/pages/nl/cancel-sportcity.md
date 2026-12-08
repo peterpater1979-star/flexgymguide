@@ -6,12 +6,12 @@ vertaling: "/nl/sportcity-opzeggen/"
 description: "How to cancel SportCity in the app, by email or in the club. The one-month notice period, the 14-day cooling-off period and flexible alternatives."
 lang: en
 land: nl
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Cancelling SportCity"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-sporttas" role="img" aria-label="Gym bag"></div>
+<div class="fotobanner smal foto-sportcity-neon" role="img" aria-label="Neon light above a plant wall at SportCity Alkmaar Bergerweg"><span class="fotocredit">Photo: Rachel Wood</span></div>
 
 You cancel SportCity in the app, by emailing your club or in the club itself. The notice period is one month. If your membership has a term of one or two years, cancel at least one month before that term ends.
 

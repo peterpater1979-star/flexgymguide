@@ -5,7 +5,7 @@ path: "/nl/rotterdam/"
 description: "Sporten in Rotterdam zonder jaarcontract: wissel met ClassPass tussen gyms en studio's, of kies Trainmore met een gratis proefles."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Rotterdam"
 kicker: "Stadsgids Rotterdam"
 ---
@@ -48,11 +48,11 @@ Sportpas met een vaste prijs per maand: je checkt in bij partnerlocaties in Rott
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-sporttas"><span>Gym met lessen</span></div>
+<div class="fotokop foto-sportcity"><span>Gym met lessen</span></div>
 
 ### SportCity
 
-Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Nederland). Flex is maandelijks opzegbaar: € 37,99 per 4 weken voor City One bij Conradstraat.
+Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Nederland). Flex vanaf € 39,99 per 4 weken bij Conradstraat; de prijs verschilt per club.
 
 [Bekijk SportCity](/nl/sportcity/)
 

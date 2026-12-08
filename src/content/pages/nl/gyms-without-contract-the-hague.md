@@ -6,7 +6,7 @@ vertaling: "/nl/sporten-zonder-contract-den-haag/"
 description: "No-contract gyms in The Hague: ClassPass, Trainmore Flex, Basic-Fit Flex and pay-as-you-go classes. Prices, cancelling and what to watch for."
 lang: en
 land: nl
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Gyms without a contract in The Hague"
 kicker: "City guide The Hague"
 ---
@@ -22,10 +22,10 @@ Working in The Hague for a while, perhaps at one of the international organisati
 | **ClassPass** | Any time, no notice period | Standard plan €59 a month (40 credits); smaller plans in the app | Variety at studios and gyms all over the city |
 | **Trainmore Flex** | Monthly | €79 to €106 per 4 weeks, depending on the club | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you often go more often too. Only a contract also gets you €1 off per workout. For example at Laan van NOI: Flex €96, 1 year €76, 2 years €69 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
 | **Basic-Fit Flex** | No minimum term, 4 weeks' notice | From €34.98 per 4 weeks, plus €19.99 joining fee | Cheap and frequent training, open 24/7 |
-| **SportCity Flex** | Monthly | €37.99 per 4 weeks at Hollands Spoor (City One), plus €9.99 joining fee; varies per club | Gym with group classes, day pass available |
+| **SportCity Flex** | Monthly | €39.99 per 4 weeks at Hollands Spoor (City One), plus €9.99 joining fee; varies per club | Gym with group classes, day pass available |
 | **Drop-in class or class card** | Not needed | Varies per studio | Now and then at a favourite studio |
 
-<p class="klein">Prices from October 2026. ClassPass: location The Hague. Trainmore: clubs Dagelijkse Groenmarkt, Laan van NOI and Savornin. SportCity: club Hollands Spoor. Basic-Fit: national prices. Always check the current price with the provider.</p>
+<p class="klein">Prices from October 2026. ClassPass: location The Hague. Trainmore: clubs Dagelijkse Groenmarkt, Laan van NOI and Savornin. SportCity: club Hollands Spoor (December 2026). Basic-Fit: national prices. Always check the current price with the provider.</p>
 
 <h2 id="classpass">ClassPass: cancel any time</h2>
 
@@ -63,20 +63,21 @@ Basic-Fit has Flex with no minimum term: €9.99 per 4 weeks more than the yearl
 
 <h2 id="sportcity">SportCity Flex: cancel monthly</h2>
 
-SportCity has clubs all over the Netherlands, including The Hague. You choose between City One (one club) and City Plus (121 clubs in the Netherlands, and bring someone along five times a month). Both come as Flex, 3 months, 1 year or 2 years, with all live group classes included and a 14-day cooling-off period.
+SportCity has clubs all over the Netherlands, including The Hague. You choose between City One (one club) and City Plus (121 clubs in the Netherlands). Both come as Flex, 3 months, 1 year or 2 years, with all live group classes included and a 14-day cooling-off period. With both you can bring someone along five times a month.
 
-This is what prices looked like in October 2026 at SportCity Den Haag Hollands Spoor, per 4 weeks:
+This is what City One cost in December 2026 at SportCity Den Haag Hollands Spoor, per 4 weeks:
 
-| Term | City One | City Plus |
-| --- | --- | --- |
-| Flex | €37.99 | €39.99 |
-| 3 months | €35.99 | €37.99 |
-| 1 year | €32.99 | €33.99 |
-| 2 years | €29.99 | €30.99 |
+| Term | City One |
+| --- | --- |
+| Flex | €39.99 |
+| 3 months | €35.99 |
+| 1 year | €32.99 |
+| 2 years | €29.99 |
 
+City Plus costs a bit more.
 With Flex you pay a €9.99 joining fee. Other clubs can be more expensive. Want to try first? You can ask the club for a day pass.
 
-<p class="klein">Source: sportcity.nl/lidmaatschap and the sign-up page for Den Haag Hollands Spoor (October 2026). Always check the current price with SportCity. Cancelling: see <a href="/nl/cancel-sportcity/">Cancelling SportCity</a>.</p>
+<p class="klein">Source: sportcity.nl/lidmaatschap and the sign-up page for Den Haag Hollands Spoor (December 2026). Always check the current price with SportCity. Cancelling: see <a href="/nl/cancel-sportcity/">Cancelling SportCity</a>.</p>
 
 ## Frequently asked questions
 

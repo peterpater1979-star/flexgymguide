@@ -6,7 +6,7 @@ vertaling: "/nl/sporten-zonder-contract-amsterdam/"
 description: "No-contract gyms in Amsterdam: ClassPass, Trainmore Flex, Basic-Fit Flex and pay-as-you-go classes. Prices, cancelling and what to watch for."
 lang: en
 land: nl
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Gyms without a contract in Amsterdam"
 kicker: "City guide Amsterdam"
 ---
@@ -22,13 +22,13 @@ Amsterdam gives you plenty of choice if you want to train without a yearly contr
 | **ClassPass** | Any time, no notice period | From €19 a month (11 credits) | Variety at studios and gyms all over the city |
 | **Trainmore Flex** | Monthly | €74 to €116 per 4 weeks, depending on the club | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you often go more often too. Only a contract also gets you €1 off per workout. For example at Koningin Wilhelminaplein: Flex €104, 1 year €84, 2 years €77 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
 | **Basic-Fit Flex** | No minimum term, 4 weeks' notice | From €34.98 per 4 weeks, plus €19.99 joining fee | Cheap and frequent training, open 24/7 |
-| **SportCity Flex** | Monthly | €37.99 per 4 weeks at Lijnbaansgracht (City One), plus €9.99 joining fee; varies per club | Gym with group classes, day pass available |
+| **SportCity Flex** | Monthly | €42.99 per 4 weeks at Lijnbaansgracht (City One), plus €9.99 joining fee; varies per club | Gym with group classes, day pass available |
 | **Saints & Stars Flex** | 4 weeks' notice | Gold €169 per 4 weeks, Premium €229; credits €15 to €20 per class | Boutique studio with small-group classes, four studios |
 | **Vondelgym** | Per 4 weeks, one period notice | Regular €84.50 per 4 weeks, gym only €61.50, students €46.50, plus €15 joining fee; day pass €19.50 | Gym with boxing and group classes, three gyms |
 | **BigGym Flex** | Every 4 weeks, 4 weeks' notice | €45 per 4 weeks, plus €10 activation; day pass €10 | Big gym with group classes and HYROX, all 16 BigGyms |
 | **Drop-in class or class card** | Not needed | Varies per studio | Now and then at a favourite studio |
 
-<p class="klein">Prices from October 2026. ClassPass: location Amsterdam. Trainmore: clubs Bos en Lommer, Koningin Wilhelminaplein and Amstelveenseweg, before discount. Basic-Fit: national prices. SportCity: club Lijnbaansgracht. Always check the current price with the provider.</p>
+<p class="klein">Prices from October 2026. ClassPass: location Amsterdam. Trainmore: clubs Bos en Lommer, Koningin Wilhelminaplein and Amstelveenseweg, before discount. Basic-Fit: national prices. SportCity: club Lijnbaansgracht (December 2026). Always check the current price with the provider.</p>
 
 <h2 id="classpass">ClassPass: cancel any time</h2>
 
@@ -62,20 +62,20 @@ Basic-Fit has Flex with no minimum term: €9.99 per 4 weeks more than the yearl
 
 <h2 id="sportcity">SportCity Flex: cancel monthly</h2>
 
-SportCity has clubs all over the Netherlands, including Amsterdam. You choose between City One (one club) and City Plus (121 clubs in the Netherlands, and bring someone along five times a month). Both come as Flex, 3 months, 1 year or 2 years, with all live group classes included and a 14-day cooling-off period.
+SportCity has clubs all over the Netherlands, including Amsterdam. You choose between City One (one club) and City Plus (121 clubs in the Netherlands). Both come as Flex, 3 months, 1 year or 2 years, with all live group classes included and a 14-day cooling-off period. With both you can bring someone along five times a month.
 
-This is what prices looked like in October 2026 at SportCity Amsterdam Lijnbaansgracht, per 4 weeks:
+This is what City One cost in December 2026 at SportCity Amsterdam Lijnbaansgracht, per 4 weeks:
 
-| Term | City One | City Plus |
-| --- | --- | --- |
-| Flex | €37.99 | €39.99 |
-| 3 months | €35.99 | €37.99 |
-| 1 year | €32.99 | €33.99 |
-| 2 years | €29.99 | €30.99 |
+| Term | City One |
+| --- | --- |
+| Flex | €42.99 |
+| 3 months | €40.99 |
+| 1 year | €36.99 |
+| 2 years | €33.99 |
 
-With Flex you pay a €9.99 joining fee. Prices differ a lot per club: at Amsterdam Weteringdwarsstraat, a few minutes away, City One started at €52.99 per 4 weeks. Want to try first? You can ask the club for a day pass.
+City Plus costs a little more. The joining fee is normally €9.99. Prices differ a lot per club: at Amsterdam Weteringdwarsstraat, a few minutes away, City One started at €52.99 per 4 weeks. Want to try first? You can ask the club for a day pass.
 
-<p class="klein">Source: sportcity.nl/lidmaatschap, the Weteringdwarsstraat club page and the sign-up page for Lijnbaansgracht (October 2026). Always check the current price with SportCity. Cancelling: see <a href="/nl/cancel-sportcity/">Cancelling SportCity</a>.</p>
+<p class="klein">Source: sportcity.nl/lidmaatschap, the Weteringdwarsstraat club page and the sign-up page for Lijnbaansgracht (December 2026). Always check the current price with SportCity. Cancelling: see <a href="/nl/cancel-sportcity/">Cancelling SportCity</a>.</p>
 
 <h2 id="saints-stars">Saints & Stars: Flex or pay per class</h2>
 

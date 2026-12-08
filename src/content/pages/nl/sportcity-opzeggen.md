@@ -5,12 +5,12 @@ path: "/nl/sportcity-opzeggen/"
 description: "Zo zeg je SportCity op via de app, per e-mail of in de club. Met de opzegtermijn van een maand, de 14 dagen bedenktijd en flexibele alternatieven."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "SportCity opzeggen"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-sporttas" role="img" aria-label="Sporttas"></div>
+<div class="fotobanner smal foto-sportcity-neon" role="img" aria-label="Neonlicht boven een wand met planten bij SportCity Alkmaar Bergerweg"><span class="fotocredit">Foto: Rachel Wood</span></div>
 
 Je zegt SportCity op in de app, per e-mail aan je club of in de club zelf. Er geldt een opzegtermijn van een maand. Heb je een lidmaatschap met een looptijd van een of twee jaar, dan zeg je uiterlijk een maand voor het einde van die looptijd op.
 

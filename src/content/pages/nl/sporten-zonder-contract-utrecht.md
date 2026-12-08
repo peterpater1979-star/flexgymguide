@@ -5,14 +5,14 @@ path: "/nl/sporten-zonder-contract-utrecht/"
 description: "Sporten in Utrecht zonder jaarcontract: ClassPass, Trainmore Flex, Basic-Fit Flex, SportCity Flex en losse lessen. Wat het kost en hoe je opzegt."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Sporten zonder contract in Utrecht"
 kicker: "Stadsgids Utrecht"
 ---
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Sportschool"></div>
 
-In Utrecht sport je zonder jaarcontract bij Trainmore (3 clubs, allemaal Black Label, zoals in het Muntgebouw), bij SportCity Wonderwoods, BigGym of Basic-Fit, of je wisselt af met ClassPass. Dit zijn de opties, met prijzen per club.
+In Utrecht sport je zonder jaarcontract bij Trainmore (3 clubs, allemaal Black Label, zoals in het Muntgebouw), bij SportCity, BigGym of Basic-Fit, of je wisselt af met ClassPass. Dit zijn de opties, met prijzen per club.
 
 <h2 id="kort">In het kort</h2>
 
@@ -21,12 +21,12 @@ In Utrecht sport je zonder jaarcontract bij Trainmore (3 clubs, allemaal Black L
 | **ClassPass** | Op elk moment, zonder opzegtermijn | Standaardabonnement € 59 p/m (40 credits); kleinere in de app | Afwisseling bij studio's en gyms in de hele stad |
 | **Trainmore Flex** | Maandelijks | € 99/4 wkn (Home+, Black Label) | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Alleen met een contract krijg je ook € 1 korting per workout. Bijvoorbeeld bij Muntgebouw: Flex € 99, 1 jaar € 79, 2 jaar € 72 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
 | **Basic-Fit Flex** | Zonder minimale looptijd, opzegtermijn 4 weken | Vanaf € 34,98/4 wkn, plus € 19,99 inschrijving | Goedkoop en vaak trainen, 24/7 open |
-| **SportCity Flex** | Maandelijks | City Plus € 69,99/4 wkn bij Wonderwoods, plus € 9,99 inschrijfgeld; verschilt per club | Gym met groepslessen, ook een dagpas |
+| **SportCity Flex** | Maandelijks | City One € 39,99/4 wkn bij Westerdijk, plus € 9,99 inschrijfgeld; verschilt per club | Gym met groepslessen, ook een dagpas |
 | **BigGym Flex** | Elke 4 weken, 4 weken opzegtermijn | € 45/4 wkn, plus € 10 activatie; dagpas € 10 | Grote gym met groepslessen en HYROX, alle 16 BigGyms |
 | **Dutch Gym Flex** | Maandabonnement, zonder contract | € 74,95 per maand, student € 64,95, plus eenmalig € 30; dagpas € 15 | 24/7 met groepslessen en sauna, alle drie de clubs |
 | **Losse les of rittenkaart** | Niet nodig | Verschilt per studio | Af en toe een les bij je favoriete studio |
 
-<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Utrecht. Basic-Fit: landelijke prijzen. SportCity: club Wonderwoods. Trainmore: club Muntgebouw, Home+. Controleer de actuele prijs altijd bij de aanbieder.</p>
+<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Utrecht. Basic-Fit: landelijke prijzen. SportCity: club Westerdijk (december 2026). Trainmore: club Muntgebouw, Home+. Controleer de actuele prijs altijd bij de aanbieder.</p>
 
 <h2 id="classpass">ClassPass: op elk moment opzeggen</h2>
 
@@ -63,20 +63,20 @@ Basic-Fit heeft Flex zonder minimale looptijd: € 9,99 per 4 weken meer dan het
 
 <h2 id="sportcity">SportCity Flex: maandelijks opzegbaar</h2>
 
-SportCity heeft clubs in heel Nederland, ook in Utrecht. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland, en vijf keer per maand iemand meenemen). Bij allebei kun je kiezen voor Flex, 3 maanden, 1 jaar of 2 jaar, met alle live groepslessen inbegrepen en 14 dagen bedenktijd.
+SportCity heeft clubs in heel Nederland, ook in Utrecht. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland). Bij allebei kun je kiezen voor Flex, 3 maanden, 1 jaar of 2 jaar, met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen.
 
-Zo zagen de prijzen van City Plus er in oktober 2026 uit bij SportCity Utrecht Wonderwoods, per 4 weken:
+Zo zag City One er in december 2026 uit bij SportCity Utrecht Westerdijk, per 4 weken:
 
-| Looptijd | City Plus |
+| Looptijd | City One |
 | --- | --- |
-| Flex | € 69,99 |
-| 3 maanden | € 66,99 |
-| 1 jaar | € 57,99 |
-| 2 jaar | € 54,99 |
+| Flex | € 39,99 |
+| 3 maanden | € 35,99 |
+| 1 jaar | € 32,99 |
+| 2 jaar | € 29,99 |
 
-Bij Flex betaal je € 14,99 inschrijfgeld. De prijs verschilt flink per club: bij Amsterdam Lijnbaansgracht was City Plus Flex € 39,99 per 4 weken. City One is goedkoper; bekijk de prijs van je club op de site van SportCity. Wil je eerst proberen? Bij de club kun je ook een dagpas aanvragen.
+Het inschrijfgeld is normaal € 9,99. De prijs verschilt flink per club: bij Utrecht Wonderwoods kostte City Plus Flex in oktober € 69,99 per 4 weken en bij Amsterdam Lijnbaansgracht kost City One Flex € 42,99. Bekijk de prijs van je club op de site van SportCity. Wil je eerst proberen? Bij de club kun je ook een dagpas aanvragen.
 
-<p class="klein">Bron: sportcity.nl/lidmaatschap en de inschrijfpagina's voor Utrecht Wonderwoods en Amsterdam Lijnbaansgracht (oktober 2026). Controleer de actuele prijs altijd bij SportCity. Opzeggen: zie <a href="/nl/sportcity-opzeggen/">SportCity opzeggen</a>.</p>
+<p class="klein">Bron: sportcity.nl/lidmaatschap en de inschrijfpagina's voor Utrecht Westerdijk en Amsterdam Lijnbaansgracht (december 2026) en Utrecht Wonderwoods (oktober 2026). Controleer de actuele prijs altijd bij SportCity. Opzeggen: zie <a href="/nl/sportcity-opzeggen/">SportCity opzeggen</a>.</p>
 
 <h2 id="big-gym">BigGym Flex: elke 4 weken opzegbaar</h2>
 
