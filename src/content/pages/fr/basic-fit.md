@@ -167,6 +167,13 @@ Avec Premium ou Ultimate, tu t’entraînes dans tous les clubs Basic-Fit en Eur
 </details>
 
 <details>
+<summary>Que se passe-t-il après la première année ?</summary>
+
+L’abonnement d’un an se prolonge automatiquement après les 52 semaines. Tu n’es plus engagé : tu peux résilier quand tu veux, avec un préavis de 4 semaines, depuis My Basic-Fit, l’appli ou le kiosk de ton club.
+
+</details>
+
+<details>
 <summary>Pourquoi Basic-Fit prélève-t-il 13 fois par an ?</summary>
 
 Parce que Basic-Fit prélève toutes les 4 semaines, et non chaque mois. Une année de 52 semaines compte donc 13 prélèvements, et la date change un peu chaque mois.
