@@ -143,11 +143,11 @@ fit20 heeft een studio in Den Haag West: één keer per week 20 minuten krachttr
 | **SportCity City One Flex** (Hollands Spoor) | € 529,86 | Maandelijks opzegbaar |
 | **Anytime Fitness, jaarabonnement** (Wateringse Veld) | € 649,35 | 1 jaar, 24/7 open |
 | **ClassPass standaard** (40 credits) | € 708 | Op elk moment opzegbaar |
-| **Trainmore, 2 jaar** (Laan van NOI) | € 897 | 2 jaar |
+| **Trainmore, 2 jaar** (Laan van NOI) | € 936 | 2 jaar |
 | **Rostudios Unlimited** | € 948 | 12 maanden |
-| **Trainmore Flex** (Laan van NOI) | € 1.277 | Maandelijks opzegbaar |
+| **Trainmore Flex** (Laan van NOI) | € 1.316 | Maandelijks opzegbaar |
 
-<p class="klein">Basic-Fit, SportCity, Anytime Fitness en Trainmore: 13 periodes van 4 weken; ClassPass en Rostudios: 12 maanden. Met eenmalige inschrijfkosten waar we ze kennen (SportCity € 9,99, Trainmore Flex € 29); Basic-Fit zonder inschrijving. Prijzen oktober tot december 2026, zonder acties.</p>
+<p class="klein">Basic-Fit, SportCity, Anytime Fitness en Trainmore: 13 periodes van 4 weken; ClassPass en Rostudios: 12 maanden. Met eenmalige inschrijfkosten waar we ze kennen (SportCity € 9,99, Trainmore Flex € 29); Basic-Fit zonder inschrijving. Prijzen oktober tot december 2026 (Trainmore: Home, december 2026), zonder acties.</p>
 
 Flex kost je in Den Haag ongeveer € 130 per jaar extra bij Basic-Fit en zo'n € 260 bij Trainmore, tegenover een jaarcontract. Weet je niet hoe lang je blijft, bijvoorbeeld tijdens je studie of een tijdelijke baan, dan is Flex of ClassPass veiliger.
 
@@ -205,7 +205,7 @@ In Den Haag kost het standaardabonnement € 59 per maand voor 40 credits, en je
 
 Trainmore heeft 56 clubs in Nederland, waarvan 3 in Den Haag. Met een lidmaatschap train je in de gym en doe je mee aan groepslessen. Twijfel je nog, plan dan eerst een gratis proefles. [Lees alles over Trainmore](/nl/trainmore/).
 
-Bij Laan van NOI betaal je € 96 per 4 weken met Flex, € 76 met een contract van 1 jaar en € 69 met 2 jaar. Met een contract krijg je daarbovenop € 1 korting per workout, maximaal één per dag. De prijs verschilt per club, afhankelijk van het label (Black, Red of Regular).
+Bij Laan van NOI betaal je € 99 per 4 weken met Flex, € 79 met een contract van 1 jaar en € 72 met 2 jaar (Home, december 2026). Daarbovenop krijg je € 1 korting per workout, maximaal één per dag, ook met Flex. De prijs verschilt per club en per toegangsniveau. Met City train je voor € 104 per 4 weken (Flex) in alle clubs in Den Haag. Na een contract loopt je lidmaatschap door tegen je eigen prijs en is het maandelijks opzegbaar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/trainmore/">Alles over Trainmore</a>
@@ -256,7 +256,7 @@ Ja. Je kunt je credits ook gebruiken in andere Nederlandse steden en in het buit
 <details>
 <summary>Wat kost een sportschool in Den Haag?</summary>
 
-Van € 24,99 per 4 weken bij Basic-Fit (jaarabonnement) tot € 96 per 4 weken bij Trainmore Flex aan de Laan van NOI. Per jaar is dat van zo'n € 325 tot € 1.277. ClassPass kost € 59 per maand voor 40 credits (oktober tot december 2026).
+Van € 24,99 per 4 weken bij Basic-Fit (jaarabonnement) tot € 99 per 4 weken bij Trainmore Flex aan de Laan van NOI. Per jaar is dat van zo'n € 325 tot € 1.316. ClassPass kost € 59 per maand voor 40 credits (oktober tot december 2026).
 
 </details>
 

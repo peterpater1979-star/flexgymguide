@@ -19,12 +19,12 @@ Werk je tijdelijk in Den Haag, bijvoorbeeld bij een internationale organisatie, 
 | | Opzeggen | Prijs | Goed voor |
 | --- | --- | --- | --- |
 | **ClassPass** | Op elk moment, zonder opzegtermijn | Standaardabonnement € 59 p/m (40 credits); kleinere in de app | Afwisseling bij studio's en gyms in de hele stad |
-| **Trainmore Flex** | Maandelijks | € 79 tot € 106/4 wkn, afhankelijk van de club | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Alleen met een contract krijg je ook € 1 korting per workout. Bijvoorbeeld bij Laan van NOI: Flex € 96, 1 jaar € 76, 2 jaar € 69 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
+| **Trainmore Flex** | Maandelijks | € 79 tot € 99/4 wkn, afhankelijk van de club | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Bijvoorbeeld bij Laan van NOI: Flex € 99, 1 jaar € 79, 2 jaar € 72 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
 | **Basic-Fit Flex** | Zonder minimale looptijd, opzegtermijn 4 weken | Vanaf € 34,98/4 wkn, plus € 19,99 inschrijving | Goedkoop en vaak trainen, 24/7 open |
 | **SportCity Flex** | Maandelijks | € 39,99/4 wkn bij Hollands Spoor (City One), plus € 9,99 inschrijfgeld; verschilt per club | Gym met groepslessen, ook een dagpas |
 | **Losse les of rittenkaart** | Niet nodig | Verschilt per studio | Af en toe een les bij je favoriete studio |
 
-<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Den Haag. Basic-Fit: landelijke prijzen. SportCity: club Hollands Spoor (december 2026). Trainmore: clubs Dagelijkse Groenmarkt, Laan van NOI en Savornin. Controleer de actuele prijs altijd bij de aanbieder.</p>
+<p class="klein">Prijzen van oktober 2026, Trainmore december 2026. ClassPass: locatie Den Haag. Basic-Fit: landelijke prijzen. SportCity: club Hollands Spoor (december 2026). Trainmore: clubs Dagelijkse Groenmarkt, Laan van NOI en Savornin. Controleer de actuele prijs altijd bij de aanbieder.</p>
 
 <h2 id="classpass">ClassPass: op elk moment opzeggen</h2>
 
@@ -39,21 +39,21 @@ Met ClassPass krijg je elke maand credits voor lessen en gymbezoeken bij studio'
 
 <h2 id="trainmore">Trainmore Flex: maandelijks opzegbaar</h2>
 
-Trainmore is een premium sportschoolketen met groepslessen en clubs in het centrum van de stad. In Den Haag zijn er onder meer clubs aan de Dagelijkse Groenmarkt (Regular), de Laan van NOI en De Savornin Lohmanplein (allebei Black Label). Naast een contract van 1 of 2 jaar is er Flex, dat je maandelijks opzegt. Flex is duurder per 4 weken, maar je zit niet vast. De prijs hangt af van het label van je club. Zo zagen de prijzen er in oktober 2026 uit, per 4 weken:
+Trainmore is een premium sportschoolketen met groepslessen en clubs in het centrum van de stad. In Den Haag zijn er onder meer clubs aan de Dagelijkse Groenmarkt (Regular), de Laan van NOI en De Savornin Lohmanplein (allebei Black Label), en in Ypenburg. Naast een contract van 1 of 2 jaar is er Flex, dat je maandelijks opzegt. Flex is duurder per 4 weken, maar je zit niet vast. Sinds november 2026 kies je een home club en daarna je toegang: Home (alleen je eigen club) of City (alle clubs in Den Haag). Zo zagen de prijzen er in december 2026 uit, per 4 weken:
 
-| Looptijd | Regular: Dagelijkse Groenmarkt (Home) | Black Label: Laan van NOI (Home+) | Black Label: Savornin (Home+) | City+ |
-| --- | --- | --- | --- | --- |
-| Flex | € 79 | € 96 | € 99 | € 106 |
-| 1 jaar | € 59 | € 76 | € 79 | € 86 |
-| 2 jaar | € 52 | € 69 | € 72 | € 79 |
+| Looptijd | Home: Dagelijkse Groenmarkt | Home: Laan van NOI of Savornin | City: alle clubs in Den Haag |
+| --- | --- | --- | --- |
+| Flex | € 79 | € 99 | € 104 |
+| 1 jaar | € 59 | € 79 | € 84 |
+| 2 jaar | € 52 | € 72 | € 77 |
 
-Bij een Regular-club train je alleen in je eigen club. Met Home+ train je ook in de andere clubs die hetzelfde of minder kosten: met Home+ bij Savornin dus ook bij Laan van NOI en in de Regular-clubs. Met City+ train je in alle clubs in Den Haag. City+ kostte bij alle drie de clubs hetzelfde.
+City kost in Den Haag maar € 5 per 4 weken meer dan Home bij Laan van NOI of Savornin.
 
-**Student?** Een studentenlidmaatschap kost € 45 per 4 weken bij Dagelijkse Groenmarkt, € 62 bij Laan van NOI en € 65 bij Savornin, met een contract van 1 jaar en zonder opstartkosten. De korting per workout geldt daar niet.
+**Student?** Studenten krijgen korting op elk toegangsniveau. Home kost met een jaarcontract € 52 bij Dagelijkse Groenmarkt en € 72 bij Laan van NOI of Savornin, zonder opstartkosten.
 
-**Korting als je vaker traint.** Met een contract van 1 of 2 jaar krijg je € 1 korting per workout, tot € 28 per 4 weken; met Flex niet. Bij Dagelijkse Groenmarkt bijvoorbeeld betaal je met een jaarcontract dan € 47 in plaats van € 59. Hoe het werkt, lees je bij [korting per workout](/nl/trainmore/#korting).
+**Korting als je vaker traint.** Je krijgt € 1 korting per workout, tot € 28 per 4 weken, ook met Flex en als student. Bij Dagelijkse Groenmarkt bijvoorbeeld betaal je met een jaarcontract en 3 workouts per week dan € 47 in plaats van € 59. Hoe het werkt, lees je bij [korting per workout](/nl/trainmore/#korting).
 
-Bij Flex krijg je geen ledenkorting bij de partnermerken van Trainmore, wel het trainingsschema in de app. Bij een contract van 2 jaar betaal je geen opstartkosten. Opzeggen kan in de app.
+Bij Flex betaal je eenmalig € 29 voor het starterpakket, bij een contract van 2 jaar niet. Na een contract van 1 of 2 jaar loopt je lidmaatschap door tegen je eigen prijs en is het maandelijks opzegbaar. Opzeggen kan in de app.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/trainmore/">Alles over Trainmore</a>
