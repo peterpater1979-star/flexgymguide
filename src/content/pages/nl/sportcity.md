@@ -122,7 +122,7 @@ SportCity heeft ook clubs in [Haarlem](/nl/haarlem/) (4), [Leiden](/nl/leiden/) 
 
 <h2 id="alkmaar">SportCity Alkmaar</h2>
 
-In Alkmaar zijn twee clubs. De club aan de Bergerweg (Kees Boekestraat 2) is groot: met 7 groepslesruimtes, een sauna, een zwembad, een Booty Zone, fysiotherapie en gratis parkeren. De club aan de Vondelstraat 39 heeft EGYM-apparaten, een sauna, stoomcabine en gratis parkeren. Alle live groepslessen zijn inbegrepen. Bij de Bergerweg kost City Plus in december 2026 € 59,99 per 4 weken met Flex en € 46,99 met een contract van 2 jaar (97 clubs); City One begint daar vanaf € 44,99. Bij de Vondelstraat staat City One vanaf € 33,99. Een dagpas voor de Bergerweg kostte in december 2026 € 17,99: een dag alle faciliteiten en een groepsles. Meer over de stad lees je op [Flexibel sporten in Alkmaar](/nl/alkmaar/#sportcity).
+In Alkmaar zijn twee clubs. De club aan de Bergerweg (Kees Boekestraat 2) is groot: met 7 groepslesruimtes, een sauna, een zwembad, een Booty Zone, fysiotherapie en gratis parkeren. De club aan de Vondelstraat 39 heeft EGYM-apparaten, een sauna, stoomcabine en gratis parkeren. Alle live groepslessen zijn inbegrepen. Bij de Bergerweg kost City One in december 2026 € 54,99 per 4 weken met Flex en € 44,99 met 2 jaar; City Plus (97 clubs) € 59,99 met Flex en € 46,99 met 2 jaar. Bij de Vondelstraat staat City One vanaf € 33,99. Een dagpas voor de Bergerweg kostte in december 2026 € 17,99: een dag alle faciliteiten en een groepsles. Meer over de stad lees je op [Flexibel sporten in Alkmaar](/nl/alkmaar/#sportcity).
 
 <p class="klein">Bron: de clubpagina's van SportCity Alkmaar Bergerweg en Vondelstraat (december en november 2026). Controleer de actuele prijs altijd bij SportCity.</p>
 
