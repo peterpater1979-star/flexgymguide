@@ -376,6 +376,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 /* Fotocredit klein in de foto, rechtsonder */
 .fotobanner:has(.fotocredit), .sportfoto-beeld { position: relative; }
 .sportfoto-beeld { display: block; }
+.fotocredit a { color: inherit; pointer-events: auto; text-decoration: underline; }
 .fotocredit { position: absolute; right: .5rem; bottom: .4rem; font-size: .68rem; line-height: 1; color: #fff; opacity: .9; text-shadow: 0 1px 3px rgba(0, 0, 0, .7); pointer-events: none; }
 /* Fitness First-tegel: knoppen compacter, derde link als tekstlink, actieblok kleiner */
 .knoppen-compact { gap: .45rem; }
