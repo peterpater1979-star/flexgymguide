@@ -37,7 +37,7 @@ Pilates, yoga, krachttraining, boksen en dans met één abonnement op basis van 
 
 ### SportCity
 
-Gym met groepslessen, sauna en stoomcabine aan de Vondelstraat. City One vanaf € 33,99 per 4 weken; Flex is maandelijks opzegbaar en duurder.
+Gym met groepslessen en twee clubs in Alkmaar, aan de Vondelstraat en de Bergerweg. City One vanaf € 33,99 per 4 weken; Flex is maandelijks opzegbaar en duurder.
 
 [Bekijk SportCity](/nl/sportcity/)
 
@@ -128,11 +128,15 @@ In Alkmaar kost het standaardabonnement € 59 per maand voor 40 credits, en je 
 
 <h2 id="sportcity">Ook in Alkmaar: SportCity</h2>
 
-SportCity zit in Alkmaar aan de Vondelstraat 39. In de club vind je een cardiozone, een krachtzone met EGYM-apparaten, een functionele zone, plate-loaded apparatuur en een cross-zone. Er zijn kleedkamers met douches en kluisjes, een sauna en stoomcabine, een lounge en gratis parkeren. Alle live groepslessen zijn inbegrepen, zoals yoga, pilates, circuittraining, fight, dans, spinning en bootcamp. Personal training kan er ook.
+SportCity heeft twee clubs in Alkmaar. Alle live groepslessen zijn bij allebei inbegrepen.
 
-De clubpagina noemt City One vanaf € 33,99 en City Plus vanaf € 34,99 per 4 weken. Dat is de laagste prijs; Flex is maandelijks opzegbaar en kost meer. Ga je er vaak heen, dan loont een langer contract. Reken zelf door wat een jaar kost op [de pagina van SportCity](/nl/sportcity/#jaarkosten). Eerst proberen kan met een dagpas.
+**Bergerweg (Kees Boekestraat 2)** is een grote club met cardio- en krachtapparatuur, een functionele zone, een Booty Zone, plate-loaded apparatuur, 7 groepslesruimtes, een sauna, een zwembad, fysiotherapie en gratis parkeren. Er zijn lessen als spinning, pilates, boksen, yoga en buitenlessen. Reformer pilates zit in een aparte studio en is niet inbegrepen. De clubpagina noemt City One vanaf € 44,99 en City Plus vanaf € 46,99 per 4 weken.
 
-<p class="klein">Bron: de clubpagina van SportCity Alkmaar Vondelstraat (november 2026). Controleer de actuele prijs altijd bij SportCity.</p>
+**Vondelstraat 39** heeft een cardiozone, een krachtzone met EGYM-apparaten, een functionele zone, plate-loaded apparatuur en een cross-zone, plus een sauna, stoomcabine, lounge en gratis parkeren. De clubpagina noemt City One vanaf € 33,99 en City Plus vanaf € 34,99 per 4 weken.
+
+Dat zijn de laagste prijzen; Flex is maandelijks opzegbaar en kost meer. Reken zelf door wat een jaar kost op [de pagina van SportCity](/nl/sportcity/#jaarkosten). Eerst proberen kan met een dagpas.
+
+<p class="klein">Bron: de clubpagina's van SportCity Alkmaar Bergerweg en Vondelstraat (december en november 2026). Controleer de actuele prijs altijd bij SportCity.</p>
 
 <div id="basic-fit" class="aanbieder">
 
