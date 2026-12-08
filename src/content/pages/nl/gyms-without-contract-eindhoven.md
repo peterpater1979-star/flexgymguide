@@ -6,7 +6,7 @@ vertaling: "/nl/sporten-zonder-contract-eindhoven/"
 description: "No-contract gyms in Eindhoven: ClassPass, Trainmore Flex, Basic-Fit Flex and pay-as-you-go classes. Prices, cancelling and what to watch for."
 lang: en
 land: nl
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Gyms without a contract in Eindhoven"
 kicker: "City guide Eindhoven"
 noindex: true

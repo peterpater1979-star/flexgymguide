@@ -6,7 +6,7 @@ vertaling: "/nl/sporten-zonder-contract-rotterdam/"
 description: "No-contract gyms in Rotterdam: ClassPass, Trainmore Flex, Basic-Fit Flex and pay-as-you-go classes. Prices, cancelling and what to watch for."
 lang: en
 land: nl
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Gyms without a contract in Rotterdam"
 kicker: "City guide Rotterdam"
 ---

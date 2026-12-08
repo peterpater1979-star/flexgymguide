@@ -5,7 +5,7 @@ path: "/nl/sporten-zonder-contract-den-haag/"
 description: "Sporten in Den Haag zonder jaarcontract: ClassPass, Trainmore Flex, Basic-Fit Flex, SportCity Flex en losse lessen. Wat het kost en hoe je opzegt."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Sporten zonder contract in Den Haag"
 kicker: "Stadsgids Den Haag"
 ---
