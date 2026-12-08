@@ -24,7 +24,7 @@ SportCity is een sportschoolketen met clubs in heel Nederland. Met een lidmaatsc
 | --- | --- |
 | **Soort** | Sportschoolketen met eigen clubs |
 | **Lidmaatschap** | City One (één club) of City Plus (121 clubs, vijf keer per maand iemand meenemen) |
-| **Prijs** | Verschilt per club, per 4 weken. Bijvoorbeeld City One Flex € 37,99 in Amsterdam Lijnbaansgracht |
+| **Prijs** | Verschilt per club, per 4 weken. Bijvoorbeeld City One Flex € 42,99 in Amsterdam Lijnbaansgracht |
 | **Contract** | Flex (maandelijks opzegbaar), 3 maanden, 1 jaar of 2 jaar |
 | **Groepslessen** | <span class="ja" aria-hidden="true">✓</span> Alle live groepslessen inbegrepen |
 | **Uitproberen** | <span class="ja" aria-hidden="true">✓</span> Dagpas via de club, en 14 dagen bedenktijd |
@@ -34,34 +34,34 @@ SportCity is een sportschoolketen met clubs in heel Nederland. Met een lidmaatsc
 
 <h2 id="prijzen">Prijzen per club</h2>
 
-De prijs hangt af van de club, van City One of City Plus, en van hoe lang je vastzit. Een voorbeeld: bij SportCity Amsterdam Lijnbaansgracht kostte een lidmaatschap in oktober 2026, per 4 weken:
+De prijs hangt af van de club, van City One of City Plus, en van hoe lang je vastzit. Een voorbeeld: bij SportCity Amsterdam Lijnbaansgracht kostte City One in december 2026, per 4 weken:
 
-| Looptijd | City One | City Plus |
-| --- | --- | --- |
-| Flex | € 37,99 | € 39,99 |
-| 3 maanden | € 35,99 | € 37,99 |
-| 1 jaar | € 32,99 | € 33,99 |
-| 2 jaar | € 29,99 | € 30,99 |
+| Looptijd | City One |
+| --- | --- |
+| Flex | € 42,99 |
+| 3 maanden | € 40,99 |
+| 1 jaar | € 36,99 |
+| 2 jaar | € 33,99 |
 
-Bij Flex betaal je € 9,99 inschrijfgeld. Andere clubs kunnen flink duurder zijn: bij Utrecht Wonderwoods was City Plus Flex € 69,99 per 4 weken. Bekijk de prijs van jouw club op de site van SportCity.
+City Plus kost iets meer per 4 weken; de prijs zie je bij het afrekenen voor jouw club. Het inschrijfgeld is normaal € 9,99. Andere clubs kunnen flink duurder zijn: bij Utrecht Wonderwoods was City Plus Flex € 69,99 per 4 weken. Bekijk de prijs van jouw club op de site van SportCity.
 
 **Student?** Met een studentenabonnement betaal je € 29,99 per 4 weken, met een contract van 1 jaar en zonder inschrijfgeld, vanaf 16 jaar. Lees ook [Sporten als student](/nl/sporten-als-student/).
 
-<p class="klein">Bron: <a href="https://www.sportcity.nl/lidmaatschap">sportcity.nl/lidmaatschap</a> en de inschrijfpagina's van de clubs (oktober 2026).</p>
+<p class="klein">Bron: <a href="https://www.sportcity.nl/lidmaatschap">sportcity.nl/lidmaatschap</a> en de inschrijfpagina's van de clubs (december 2026).</p>
 
 <h2 id="jaarkosten">Wat betaal je in een jaar?</h2>
 
-Een jaar telt 13 periodes van 4 weken. Met de prijzen van Amsterdam Lijnbaansgracht (oktober 2026) kom je op ongeveer:
+Een jaar telt 13 periodes van 4 weken. Met de City One-prijzen van Amsterdam Lijnbaansgracht (december 2026) kom je op ongeveer:
 
-| Looptijd | City One per jaar | City Plus per jaar |
-| --- | --- | --- |
-| Flex | € 494 + € 9,99 inschrijfgeld | € 520 + € 9,99 inschrijfgeld |
-| 3 maanden | € 468 | € 494 |
-| 1 jaar | € 429 | € 442 |
-| 2 jaar | € 390 | € 403 |
-| Student (1 jaar) | € 390, geen inschrijfgeld | |
+| Looptijd | City One per jaar |
+| --- | --- |
+| Flex | € 559 + € 9,99 inschrijfgeld |
+| 3 maanden | € 533 |
+| 1 jaar | € 481 |
+| 2 jaar | € 442 |
+| Student (1 jaar) | € 390, geen inschrijfgeld |
 
-**Wat kost Flex extra?** Bij City One betaal je met Flex € 8,00 meer per 4 weken dan met een contract van 2 jaar, ongeveer € 104 per jaar. Daarvoor kun je elke maand stoppen. Bij City Plus is dat € 9,00 per 4 weken, ongeveer € 117 per jaar.
+**Wat kost Flex extra?** Bij City One betaal je met Flex € 9,00 meer per 4 weken dan met een contract van 2 jaar, ongeveer € 117 per jaar. Daarvoor kun je elke maand stoppen.
 
 <p class="klein">Eigen berekening op basis van de prijzen hierboven; afgerond op hele euro's. Andere clubs kosten meer of minder, dus reken met de prijs van jouw club.</p>
 
@@ -177,14 +177,14 @@ Nee. Na afloop van je looptijd gaat je lidmaatschap over in Flex, dat je maandel
 <details>
 <summary>Wat kost SportCity per jaar?</summary>
 
-Dat hangt van club en looptijd af. In Amsterdam Lijnbaansgracht kom je bij City One ongeveer uit op € 390 per jaar met een contract van 2 jaar en op € 494 met Flex. Zie [wat je in een jaar betaalt](#jaarkosten).
+Dat hangt van club en looptijd af. In Amsterdam Lijnbaansgracht kom je bij City One ongeveer uit op € 442 per jaar met een contract van 2 jaar en op € 559 met Flex. Zie [wat je in een jaar betaalt](#jaarkosten).
 
 </details>
 
 <details>
 <summary>Hoeveel duurder is Flex?</summary>
 
-Bij City One in Amsterdam Lijnbaansgracht € 8,00 per 4 weken ten opzichte van 2 jaar, ongeveer € 104 per jaar. Daarbovenop betaal je bij Flex € 9,99 inschrijfgeld.
+Bij City One in Amsterdam Lijnbaansgracht € 9,00 per 4 weken ten opzichte van 2 jaar, ongeveer € 117 per jaar. Daarbovenop komt bij Flex het inschrijfgeld, normaal € 9,99.
 
 </details>
 
