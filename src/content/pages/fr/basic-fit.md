@@ -169,7 +169,7 @@ Avec Premium ou Ultimate, tu t’entraînes dans tous les clubs Basic-Fit en Eur
 <details>
 <summary>Que se passe-t-il après la première année ?</summary>
 
-L’abonnement d’un an se prolonge automatiquement après les 52 semaines. Tu n’es plus engagé : tu peux résilier quand tu veux, avec un préavis de 4 semaines, depuis My Basic-Fit, l’appli ou le kiosk de ton club.
+L’abonnement d’un an se prolonge automatiquement après les 52 semaines, pour une durée indéterminée. Ce n’est pas un passage en Flex : ta formule continue. Tu peux alors résilier quand tu veux, avec un préavis de 4 semaines, depuis My Basic-Fit, l’appli ou le kiosk de ton club. Si Basic-Fit augmente le prix pendant cette prolongation, il doit te prévenir par courrier 2 mois avant, et tu peux résilier.
 
 </details>
 
