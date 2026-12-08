@@ -228,7 +228,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .fotobanner.smal.foto-sportcity-pagina { --foto: url(/img/foto/sportcity-pagina.webp); height: 340px; background-position: center 55%; }
 .fotobanner.smal.foto-sportcity-neon { --foto: url(/img/foto/sportcity-neon.webp); height: 300px; background-position: center 50%; }
 .fotobanner.smal.foto-sportcity-plafond { --foto: url(/img/foto/sportcity-plafond.webp); height: 340px; background-position: center 50%; }
-.fotobanner.smal.foto-sportcity-3 { --foto: url(/img/foto/sportcity-3.webp); height: 340px; background-position: center 55%; }
+.fotobanner.smal.foto-sportcity-3 { --foto: url(/img/foto/sportcity-3.webp); height: 340px; background-position: 20% 20%; }
+@media (max-width: 640px) { .fotobanner.smal.foto-sportcity-3 { height: 200px; } }
 .fotobanner.smal.foto-sportcity-2 { --foto: url(/img/foto/sportcity-2.webp); height: 340px; background-position: center 60%; }
 .foto-sporttas { --foto: url(/img/foto/sporttas.webp); background-position: center 78%; max-width: 72ch; }
 /* Gidsen: voorlopige foto's, later te vervangen door eigen bestanden met dezelfde naam */

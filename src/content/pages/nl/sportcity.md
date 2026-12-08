@@ -83,7 +83,7 @@ Een jaar telt 13 periodes van 4 weken. Met de City One-prijzen van Amsterdam Lij
 - Je hebt 14 dagen bedenktijd na inschrijven.
 - Zet de opzegdatum in je agenda: na een contract vervalt je korting en ga je over in Flex, tegen de Flex-prijs.
 
-<div class="fotobanner smal foto-sportcity-2" role="img" aria-label="Machines en halterschijven bij SportCity Alkmaar Bergerweg"></div>
+<div class="fotobanner smal foto-sportcity-3" role="img" aria-label="Krachtapparatuur en spiegels bij SportCity Alkmaar Bergerweg"></div>
 
 <p class="klein">Foto's gemaakt bij SportCity Alkmaar Bergerweg door Rachel Wood (<a href="https://www.instagram.com/trains_forchocolate/" target="_blank" rel="nofollow noopener">@trains_forchocolate</a>).</p>
 
