@@ -21,11 +21,11 @@ In Rotterdam sport je zonder jaarcontract bij een van de 7 Trainmore-clubs, zoal
 | **ClassPass** | Op elk moment, zonder opzegtermijn | Standaardabonnement € 59 p/m (40 credits); kleinere in de app | Afwisseling bij studio's en gyms in de hele stad |
 | **Trainmore Flex** | Maandelijks | € 89 tot € 112/4 wkn, afhankelijk van de club | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Alleen met een contract krijg je ook € 1 korting per workout. Bijvoorbeeld bij Coolsingel: Flex € 89, 1 jaar € 69, 2 jaar € 62 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
 | **Basic-Fit Flex** | Zonder minimale looptijd, opzegtermijn 4 weken | Vanaf € 34,98/4 wkn, plus € 19,99 inschrijving | Goedkoop en vaak trainen, 24/7 open |
-| **SportCity Flex** | Maandelijks | € 37,99/4 wkn bij Conradstraat (City One), plus € 9,99 inschrijfgeld; verschilt per club | Gym met groepslessen, ook een dagpas |
+| **SportCity Flex** | Maandelijks | € 39,99/4 wkn bij Conradstraat (City One), plus € 9,99 inschrijfgeld; verschilt per club | Gym met groepslessen, ook een dagpas |
 | **BigGym Flex** | Elke 4 weken, 4 weken opzegtermijn | € 45/4 wkn, plus € 10 activatie; dagpas € 10 | Grote gym met groepslessen en HYROX, alle 16 BigGyms |
 | **Losse les of rittenkaart** | Niet nodig | Verschilt per studio | Af en toe een les bij je favoriete studio |
 
-<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Rotterdam. Basic-Fit: landelijke prijzen. SportCity: club Conradstraat. Trainmore: clubs Coolsingel, Meent, Blaak en Wijnhaven. Controleer de actuele prijs altijd bij de aanbieder.</p>
+<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Rotterdam. Basic-Fit: landelijke prijzen. SportCity: club Conradstraat (december 2026). Trainmore: clubs Coolsingel, Meent, Blaak en Wijnhaven. Controleer de actuele prijs altijd bij de aanbieder.</p>
 
 <h2 id="classpass">ClassPass: op elk moment opzeggen</h2>
 
@@ -68,18 +68,18 @@ Basic-Fit heeft Flex zonder minimale looptijd: € 9,99 per 4 weken meer dan het
 
 SportCity heeft clubs in heel Nederland, ook in Rotterdam. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland). Bij allebei kun je kiezen voor Flex, 3 maanden, 1 jaar of 2 jaar, met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen.
 
-Zo zagen de prijzen van City One er in oktober 2026 uit bij SportCity Rotterdam Conradstraat, per 4 weken:
+Zo zag City One er in december 2026 uit bij SportCity Rotterdam Conradstraat, per 4 weken:
 
 | Looptijd | City One |
 | --- | --- |
-| Flex | € 37,99 |
+| Flex | € 39,99 |
 | 3 maanden | € 35,99 |
 | 1 jaar | € 32,99 |
 | 2 jaar | € 29,99 |
 
-Bij Flex betaal je € 9,99 inschrijfgeld. City Plus is iets duurder; andere clubs kunnen ook duurder zijn. Wil je eerst proberen? Bij de club kun je ook een dagpas aanvragen.
+Het inschrijfgeld is normaal € 9,99. City Plus is iets duurder; andere clubs kunnen ook duurder zijn. Wil je eerst proberen? Bij de club kun je ook een dagpas aanvragen.
 
-<p class="klein">Bron: sportcity.nl/lidmaatschap en de inschrijfpagina voor Rotterdam Conradstraat (oktober 2026). Controleer de actuele prijs altijd bij SportCity. Opzeggen: zie <a href="/nl/sportcity-opzeggen/">SportCity opzeggen</a>.</p>
+<p class="klein">Bron: sportcity.nl/lidmaatschap en de inschrijfpagina voor Rotterdam Conradstraat (december 2026). Controleer de actuele prijs altijd bij SportCity. Opzeggen: zie <a href="/nl/sportcity-opzeggen/">SportCity opzeggen</a>.</p>
 
 <h2 id="big-gym">BigGym Flex: elke 4 weken opzegbaar</h2>
 

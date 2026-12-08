@@ -58,7 +58,7 @@ Basic-Fit has Flex with no minimum term: €9.99 per 4 weeks more than the yearl
 
 <h2 id="sportcity">SportCity Flex: cancel monthly</h2>
 
-SportCity has 4 clubs in Haarlem, with a gym floor and group classes. At SportCity Raaks, Flex cost €64.99 per 4 weeks in October 2026, and you cancel it monthly. With a 2-year contract it starts at €52.99. More on the chain: [SportCity](/nl/sportcity/) (in Dutch).
+SportCity has 4 clubs in Haarlem, with a gym floor and group classes. At SportCity Westergracht, City One Flex costs €39.99 per 4 weeks (December 2026), and you cancel it monthly. With a 2-year contract it is €29.99. Prices differ per club: at Raaks, Flex cost €64.99 in October 2026. More on the chain: [SportCity](/nl/sportcity/) (in Dutch).
 
 <h2 id="where">Where to train in Haarlem</h2>
 

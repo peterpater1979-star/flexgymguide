@@ -36,7 +36,7 @@ Vooral (reformer) pilates, maar ook hot yoga, kickboksen en dans, met één abon
 
 ### SportCity
 
-4 clubs in Haarlem, met gym en groepslessen. Bij Raaks vanaf € 52,99 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar voor € 64,99.
+4 clubs in Haarlem, met gym en groepslessen. Flex vanaf € 39,99 per 4 weken bij Westergracht.
 
 [Bekijk SportCity](/nl/sportcity/)
 
@@ -144,18 +144,18 @@ Bij Hortusplein betaal je € 92 per 4 weken met Flex, € 72 met een contract v
 
 <h2 id="sportcity">Ook in Haarlem: SportCity</h2>
 
-SportCity heeft 4 clubs in Haarlem: Raaks, Spaarneboog, Westergracht en Schalkwijk. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland), met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen. Zo zagen de prijzen er in oktober 2026 uit bij SportCity Haarlem Raaks, per 4 weken:
+SportCity heeft 4 clubs in Haarlem: Raaks, Spaarneboog, Westergracht en Schalkwijk. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland), met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen. Zo zag City One er in december 2026 uit bij SportCity Haarlem Westergracht, per 4 weken:
 
-| Looptijd | City One | City Plus |
-| --- | --- | --- |
-| Flex (maandelijks opzegbaar) | € 64,99 | € 69,99 |
-| 3 maanden | € 62,99 | € 66,99 |
-| 1 jaar | € 54,99 | € 57,99 |
-| 2 jaar | € 52,99 | € 54,99 |
+| Looptijd | City One |
+| --- | --- |
+| Flex | € 39,99 |
+| 3 maanden | € 35,99 |
+| 1 jaar | € 32,99 |
+| 2 jaar | € 29,99 |
 
-Bij Flex betaal je € 14,99 inschrijfgeld. Andere clubs kunnen goedkoper of duurder zijn. Meer in [Alles over SportCity](/nl/sportcity/).
+Het inschrijfgeld is normaal € 9,99. De prijs verschilt flink per club: bij Haarlem Raaks was City One Flex in oktober 2026 € 64,99 per 4 weken. Meer in [Alles over SportCity](/nl/sportcity/).
 
-<p class="klein">Bron: de inschrijfpagina van SportCity Haarlem Raaks en sportcity.nl/haarlem (oktober 2026). Controleer de actuele prijs altijd bij SportCity.</p>
+<p class="klein">Bron: de inschrijfpagina's van SportCity Haarlem Westergracht (december 2026) en Raaks (oktober 2026). Controleer de actuele prijs altijd bij SportCity.</p>
 
 <div id="basic-fit" class="aanbieder">
 

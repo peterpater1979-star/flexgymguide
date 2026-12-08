@@ -52,7 +52,7 @@ Sportpas met een vaste prijs per maand: je checkt in bij partnerlocaties in Den 
 
 ### SportCity
 
-Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Nederland). Flex is maandelijks opzegbaar: € 37,99 per 4 weken voor City One bij Hollands Spoor.
+Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Nederland). Flex vanaf € 39,99 per 4 weken bij Hollands Spoor; de prijs verschilt per club.
 
 [Bekijk SportCity](/nl/sportcity/)
 
@@ -140,7 +140,7 @@ fit20 heeft een studio in Den Haag West: één keer per week 20 minuten krachttr
 | --- | --- | --- |
 | **Basic-Fit Comfort, jaarabonnement** | € 324,87 | 1 jaar |
 | **Basic-Fit Comfort Flex** | € 454,74 | 4 weken opzegtermijn |
-| **SportCity City One Flex** (Hollands Spoor) | € 503,86 | Maandelijks opzegbaar |
+| **SportCity City One Flex** (Hollands Spoor) | € 529,86 | Maandelijks opzegbaar |
 | **Anytime Fitness, jaarabonnement** (Wateringse Veld) | € 649,35 | 1 jaar, 24/7 open |
 | **ClassPass standaard** (40 credits) | € 708 | Op elk moment opzegbaar |
 | **Trainmore, 2 jaar** (Laan van NOI) | € 897 | 2 jaar |

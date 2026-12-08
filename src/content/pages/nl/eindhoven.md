@@ -37,7 +37,7 @@ Vooral (reformer) pilates en krachttraining, maar ook yoga en kickboksen, met é
 
 ### SportCity
 
-3 clubs in Eindhoven, met gym en groepslessen. Bij Gerarduskerk vanaf € 52,99 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar voor € 64,99.
+3 clubs in Eindhoven, met gym en groepslessen. Flex vanaf € 39,99 per 4 weken bij Mecklenburgstraat.
 
 [Bekijk SportCity](/nl/sportcity/)
 
@@ -146,18 +146,18 @@ Bij Lichttoren betaal je € 87 per 4 weken met Flex, € 67 met een contract va
 
 <h2 id="sportcity">Ook in Eindhoven: SportCity</h2>
 
-SportCity heeft 3 clubs in Eindhoven: Gerarduskerk, Mecklenburgstraat en Bisschop Bekkerslaan. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland), met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen. Zo zagen de prijzen er in oktober 2026 uit bij SportCity Eindhoven Gerarduskerk, per 4 weken:
+SportCity heeft 3 clubs in Eindhoven: Gerarduskerk, Mecklenburgstraat en Bisschop Bekkerslaan. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland), met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen. Zo zag City One er in december 2026 uit bij SportCity Eindhoven Mecklenburgstraat, per 4 weken:
 
-| Looptijd | City One | City Plus |
-| --- | --- | --- |
-| Flex (maandelijks opzegbaar) | € 64,99 | € 69,99 |
-| 3 maanden | € 62,99 | € 66,99 |
-| 1 jaar | € 54,99 | € 57,99 |
-| 2 jaar | € 52,99 | € 54,99 |
+| Looptijd | City One |
+| --- | --- |
+| Flex | € 39,99 |
+| 3 maanden | € 35,99 |
+| 1 jaar | € 32,99 |
+| 2 jaar | € 29,99 |
 
-Bij Flex betaal je € 14,99 inschrijfgeld. Meer in [Alles over SportCity](/nl/sportcity/).
+Het inschrijfgeld is normaal € 9,99. De prijs verschilt flink per club: bij Eindhoven Gerarduskerk was City One Flex in oktober 2026 € 64,99 per 4 weken. Meer in [Alles over SportCity](/nl/sportcity/).
 
-<p class="klein">Bron: de inschrijfpagina van SportCity Eindhoven Gerarduskerk en sportcity.nl/eindhoven (oktober 2026). Controleer de actuele prijs altijd bij SportCity.</p>
+<p class="klein">Bron: de inschrijfpagina's van SportCity Eindhoven Mecklenburgstraat (december 2026) en Gerarduskerk (oktober 2026). Controleer de actuele prijs altijd bij SportCity.</p>
 
 <div id="basic-fit" class="aanbieder">
 

@@ -52,7 +52,7 @@ Sportpas met een vaste prijs per maand: je checkt in bij partnerlocaties in Rott
 
 ### SportCity
 
-Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Nederland). Flex is maandelijks opzegbaar: € 37,99 per 4 weken voor City One bij Conradstraat.
+Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Nederland). Flex vanaf € 39,99 per 4 weken bij Conradstraat; de prijs verschilt per club.
 
 [Bekijk SportCity](/nl/sportcity/)
 

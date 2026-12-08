@@ -36,7 +36,7 @@ Krachttraining, (reformer) pilates, boksen en vechtsport met één abonnement op
 
 ### SportCity
 
-5 clubs in Leiden, met gym en groepslessen. Bij Steenschuur vanaf € 52,99 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar voor € 64,99.
+5 clubs in Leiden, met gym en groepslessen. Flex vanaf € 39,99 per 4 weken bij Groenoord.
 
 [Bekijk SportCity](/nl/sportcity/)
 
@@ -126,18 +126,18 @@ Bij Koningin Wilhelminaplein in Amsterdam betaal je € 104 per 4 weken met Flex
 
 <h2 id="sportcity">Ook in Leiden: SportCity</h2>
 
-SportCity heeft 5 clubs in Leiden: Steenschuur, Lammenschans, Groenoord, Anthony Fokkerweg en Vlietlijn. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland), met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen. Zo zagen de prijzen er in oktober 2026 uit bij SportCity Leiden Steenschuur, per 4 weken:
+SportCity heeft 5 clubs in Leiden: Steenschuur, Lammenschans, Groenoord, Anthony Fokkerweg en Vlietlijn. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland), met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen. Zo zag City One er in december 2026 uit bij SportCity Leiden Groenoord, per 4 weken:
 
-| Looptijd | City One | City Plus |
-| --- | --- | --- |
-| Flex (maandelijks opzegbaar) | € 64,99 | € 69,99 |
-| 3 maanden | € 62,99 | € 66,99 |
-| 1 jaar | € 54,99 | € 57,99 |
-| 2 jaar | € 52,99 | € 54,99 |
+| Looptijd | City One |
+| --- | --- |
+| Flex | € 39,99 |
+| 3 maanden | € 35,99 |
+| 1 jaar | € 32,99 |
+| 2 jaar | € 29,99 |
 
-Bij Flex betaal je € 14,99 inschrijfgeld. Andere clubs kunnen goedkoper of duurder zijn. Meer in [Alles over SportCity](/nl/sportcity/).
+Het inschrijfgeld is normaal € 9,99. De prijs verschilt flink per club: bij Leiden Steenschuur was City One Flex in oktober 2026 € 64,99 per 4 weken. Meer in [Alles over SportCity](/nl/sportcity/).
 
-<p class="klein">Bron: de inschrijfpagina van SportCity Leiden Steenschuur en sportcity.nl/leiden (oktober 2026). Controleer de actuele prijs altijd bij SportCity.</p>
+<p class="klein">Bron: de inschrijfpagina's van SportCity Leiden Groenoord (december 2026) en Steenschuur (oktober 2026). Controleer de actuele prijs altijd bij SportCity.</p>
 
 <h2 id="spullen">Nog iets nodig voor de sportschool?</h2>
 

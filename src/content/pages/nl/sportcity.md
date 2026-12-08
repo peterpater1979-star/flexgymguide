@@ -24,7 +24,7 @@ SportCity is een sportschoolketen met clubs in heel Nederland. Met een lidmaatsc
 | --- | --- |
 | **Soort** | Sportschoolketen met eigen clubs |
 | **Lidmaatschap** | City One (één club) of City Plus (tot 121 clubs, afhankelijk van je thuisclub); bij beide kun je vijf keer per maand iemand meenemen |
-| **Prijs** | Verschilt per club, per 4 weken. Bijvoorbeeld City One Flex € 42,99 in Amsterdam Lijnbaansgracht |
+| **Prijs** | Verschilt per club, per 4 weken. City One Flex vanaf € 39,99 (onder meer Utrecht Westerdijk), € 42,99 bij Amsterdam Lijnbaansgracht |
 | **Contract** | Flex (maandelijks opzegbaar), 3 maanden, 1 jaar of 2 jaar |
 | **Groepslessen** | <span class="ja" aria-hidden="true">✓</span> Alle live groepslessen inbegrepen |
 | **Uitproberen** | <span class="ja" aria-hidden="true">✓</span> Dagpas via de club, en 14 dagen bedenktijd |
