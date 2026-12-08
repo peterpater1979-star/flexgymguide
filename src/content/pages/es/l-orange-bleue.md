@@ -9,7 +9,7 @@ crumb: "L’Orange bleue"
 kicker: "Proveedor: gimnasio"
 ---
 
-<div class="fotobanner smal foto-l-orange-bleue" role="img" aria-label="Gimnasio"></div>
+<div class="fotobanner smal foto-l-orange-bleue" role="img" aria-label="Hombre y entrenadora en un gimnasio"><span class="fotocredit">Foto: Jonathan Borba</span></div>
 
 L’Orange bleue es una cadena francesa de gimnasios, con unos 400 gimnasios en Francia, España y Portugal según la propia cadena. En España tiene gimnasios en Madrid, Barcelona y Valencia. Siempre hay un entrenador en la sala y las clases colectivas son ilimitadas. Ojo: las cuotas de la web tienen permanencia de uno o dos años.
 
@@ -41,6 +41,8 @@ L’Orange bleue es una cadena francesa de gimnasios, con unos 400 gimnasios en 
 Todas las cuotas incluyen las clases colectivas ilimitadas, un entrenador en la sala y la app. Además pagas 60 € de pack de inicio. Pagas cada 4 semanas, es decir, 13 veces al año.
 
 **¿Estudias?** El pack de inicio es gratis y tienes un descuento de hasta 5 € en cada pago, con tu carné de estudiante.
+
+<div class="fotobanner smal foto-l-orange-bleue-2" role="img" aria-label="Sala de fitness con cintas de correr y bicicletas"></div>
 
 <h2 id="ciudades">¿En qué ciudades?</h2>
 
