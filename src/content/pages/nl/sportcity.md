@@ -81,7 +81,7 @@ Een jaar telt 13 periodes van 4 weken. Met de City One-prijzen van Amsterdam Lij
 - Probeer de club met een dagpas voordat je tekent.
 - Reken Flex en een contract tegen elkaar door, inclusief € 9,99 inschrijfgeld bij Flex.
 - Je hebt 14 dagen bedenktijd na inschrijven.
-- Zet de opzegdatum in je agenda: na een contract ga je over in Flex.
+- Zet de opzegdatum in je agenda: na een contract vervalt je korting en ga je over in Flex, tegen de Flex-prijs.
 
 <div class="fotobanner smal foto-sportcity-2" role="img" aria-label="Machines en halterschijven bij SportCity Alkmaar Bergerweg"></div>
 
@@ -103,7 +103,7 @@ Maandelijks opzegbaar, met een maand opzegtermijn. Je betaalt het hoogste bedrag
 
 ### 3 maanden, 1 of 2 jaar
 
-Je zegt uiterlijk een maand voor het einde van je looptijd op. Daarna gaat je lidmaatschap over in Flex. Opzeggen kan in de app, per e-mail of in de club. Lees [SportCity opzeggen](/nl/sportcity-opzeggen/).
+Je zegt uiterlijk een maand voor het einde van je looptijd op. Daarna vervalt je korting en gaat je lidmaatschap over in Flex. Opzeggen kan in de app, per e-mail of in de club. Lees [SportCity opzeggen](/nl/sportcity-opzeggen/).
 
 </div>
 
@@ -170,9 +170,18 @@ Ja, bij City One en City Plus mag je vijf keer per maand iemand meenemen, behalv
 </details>
 
 <details>
+<summary>Gaat mijn contract na een jaar of twee jaar door tegen de oude prijs?</summary>
+
+Nee, volgens SportCity vervalt na je gekozen looptijd de bijbehorende korting en gaat je lidmaatschap automatisch over in een Flex-lidmaatschap. Dat is een abonnement per 4 weken dat je met een maand opzegtermijn opzegt. Je betaalt dan dus de Flex-prijs, die hoger is dan je contractprijs. Welk bedrag dat precies is, noemt SportCity niet op de pagina; het is de Flex-prijs van jouw club. Over indexatie staat niets op de pagina. Zeg je een contract van 1 jaar niet uiterlijk een maand voor het einde op, dan loopt het door voor onbepaalde tijd en kun je het daarna elk moment met een maand opzegtermijn opzeggen.
+
+<p class="klein">Bron: sportcity.nl/opzeggen-herroepen en de veelgestelde vragen over lidmaatschappen (december 2026). Controleer je eigen voorwaarden altijd bij SportCity.</p>
+
+</details>
+
+<details>
 <summary>Stopt mijn lidmaatschap automatisch?</summary>
 
-Nee. Na afloop van je looptijd gaat je lidmaatschap over in Flex, dat je maandelijks opzegt. Wil je stoppen, zeg dan uiterlijk een maand voor het einde van je looptijd op. Lees [SportCity opzeggen](/nl/sportcity-opzeggen/).
+Nee. Na afloop van je looptijd vervalt de korting en gaat je lidmaatschap automatisch over in Flex, dat je maandelijks opzegt. Wil je stoppen, zeg dan uiterlijk een maand voor het einde van je looptijd op. Lees [SportCity opzeggen](/nl/sportcity-opzeggen/).
 
 </details>
 
