@@ -117,7 +117,7 @@ Een lidmaatschap met gym en groepslessen in 53 clubs in heel Nederland. Met een 
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-sporttas"><span>Sportschoolketen</span></div>
+<div class="fotokop foto-sportcity"><span>Sportschoolketen</span></div>
 
 ### SportCity
 

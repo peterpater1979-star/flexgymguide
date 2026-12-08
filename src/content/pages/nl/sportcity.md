@@ -10,7 +10,7 @@ kicker: "Aanbieder: sportschoolketen"
 zoekwoorden: "Fit For Free, FitForFree, Sport City"
 ---
 
-<div class="fotobanner smal foto-sporttas" role="img" aria-label="Sporttas"></div>
+<div class="fotobanner smal foto-sportcity-pagina" role="img" aria-label="Krachtgedeelte met racks en halterschijven bij SportCity Alkmaar"><span class="fotocredit">Foto: Reachel Wood</span></div>
 
 SportCity is een sportschoolketen met clubs in heel Nederland. Met een lidmaatschap train je in de gym en doe je mee aan alle live groepslessen. Je kiest zelf hoe lang je vastzit: met Flex zeg je elke maand op.
 
@@ -48,6 +48,8 @@ Bij Flex betaal je € 9,99 inschrijfgeld. Andere clubs kunnen flink duurder zij
 **Student?** Met een studentenabonnement betaal je € 29,99 per 4 weken, met een contract van 1 jaar en zonder inschrijfgeld, vanaf 16 jaar. Lees ook [Sporten als student](/nl/sporten-als-student/).
 
 <p class="klein">Bron: <a href="https://www.sportcity.nl/lidmaatschap">sportcity.nl/lidmaatschap</a> en de inschrijfpagina's van de clubs (oktober 2026).</p>
+
+<div class="fotobanner smal foto-sportcity-2" role="img" aria-label="Machines en halterschijven in een SportCity-club in Alkmaar"><span class="fotocredit">Foto: Reachel Wood</span></div>
 
 <h2 id="opzeggen">Flex en opzeggen</h2>
 

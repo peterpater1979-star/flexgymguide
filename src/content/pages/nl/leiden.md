@@ -32,7 +32,7 @@ Krachttraining, (reformer) pilates, boksen en vechtsport met één abonnement op
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-sporttas"><span>Gym met lessen</span></div>
+<div class="fotokop foto-sportcity"><span>Gym met lessen</span></div>
 
 ### SportCity
 

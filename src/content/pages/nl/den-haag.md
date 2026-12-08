@@ -48,7 +48,7 @@ Sportpas met een vaste prijs per maand: je checkt in bij partnerlocaties in Den 
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-sporttas"><span>Gym met lessen</span></div>
+<div class="fotokop foto-sportcity"><span>Gym met lessen</span></div>
 
 ### SportCity
 

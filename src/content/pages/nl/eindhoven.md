@@ -33,7 +33,7 @@ Vooral (reformer) pilates en krachttraining, maar ook yoga en kickboksen, met é
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-sporttas"><span>Gym met lessen</span></div>
+<div class="fotokop foto-sportcity"><span>Gym met lessen</span></div>
 
 ### SportCity
 

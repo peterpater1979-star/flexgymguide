@@ -32,7 +32,7 @@ Vooral krachttraining en gyms, maar ook pilates, spinning, yoga en boksen, met Ã
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-sporttas"><span>Gym met lessen</span></div>
+<div class="fotokop foto-sportcity"><span>Gym met lessen</span></div>
 
 ### SportCity
 

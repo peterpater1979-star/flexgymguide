@@ -32,7 +32,7 @@ Vooral (reformer) pilates, maar ook hot yoga, kickboksen en dans, met één abon
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-sporttas"><span>Gym met lessen</span></div>
+<div class="fotokop foto-sportcity"><span>Gym met lessen</span></div>
 
 ### SportCity
 
