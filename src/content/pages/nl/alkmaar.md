@@ -11,7 +11,7 @@ kicker: "Stadsgids Alkmaar"
 zoekwoorden: "alkmaar heiloo heerhugowaard bergen castricum dijk en waard noord-holland"
 ---
 
-In Alkmaar sport je flexibel met ClassPass, bij studio's in het centrum en in Heerhugowaard en Heiloo, of bij een vaste sportschool: Basic-Fit voor weinig geld, of BigGym met kracht, cardio en groepslessen. Hieronder zie je wat elk kost en hoe je opzegt. Woon je in Heiloo of Heerhugowaard? Dan zijn de studio's en clubs in Alkmaar ook voor jou dichtbij.
+In Alkmaar sport je flexibel met ClassPass, bij studio's in het centrum en in Heerhugowaard en Heiloo, of bij een vaste sportschool: Basic-Fit voor weinig geld, SportCity met sauna en groepslessen, of BigGym met kracht, cardio en groepslessen. Hieronder zie je wat elk kost en hoe je opzegt. Woon je in Heiloo of Heerhugowaard? Dan zijn de studio's en clubs in Alkmaar ook voor jou dichtbij.
 
 <h2 id="kort">In het kort</h2>
 
@@ -28,6 +28,18 @@ Pilates, yoga, krachttraining, boksen en dans met één abonnement op basis van 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Bekijk ClassPass</a>
 </div>
+
+</div>
+
+<div class="kolom kaart">
+
+<div class="fotokop foto-sportcity"><span>Gym met lessen</span></div>
+
+### SportCity
+
+Gym met groepslessen, sauna en stoomcabine aan de Vondelstraat. City One vanaf € 33,99 per 4 weken; Flex is maandelijks opzegbaar en duurder.
+
+[Bekijk SportCity](/nl/sportcity/)
 
 </div>
 
@@ -113,6 +125,14 @@ In Alkmaar kost het standaardabonnement € 59 per maand voor 40 credits, en je 
 </div>
 
 </div>
+
+<h2 id="sportcity">Ook in Alkmaar: SportCity</h2>
+
+SportCity zit in Alkmaar aan de Vondelstraat 39. In de club vind je een cardiozone, een krachtzone met EGYM-apparaten, een functionele zone, plate-loaded apparatuur en een cross-zone. Er zijn kleedkamers met douches en kluisjes, een sauna en stoomcabine, een lounge en gratis parkeren. Alle live groepslessen zijn inbegrepen, zoals yoga, pilates, circuittraining, fight, dans, spinning en bootcamp. Personal training kan er ook.
+
+De clubpagina noemt City One vanaf € 33,99 en City Plus vanaf € 34,99 per 4 weken. Dat is de laagste prijs; Flex is maandelijks opzegbaar en kost meer. Ga je er vaak heen, dan loont een langer contract. Reken zelf door wat een jaar kost op [de pagina van SportCity](/nl/sportcity/#jaarkosten). Eerst proberen kan met een dagpas.
+
+<p class="klein">Bron: de clubpagina van SportCity Alkmaar Vondelstraat (november 2026). Controleer de actuele prijs altijd bij SportCity.</p>
 
 <div id="basic-fit" class="aanbieder">
 
