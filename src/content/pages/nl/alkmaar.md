@@ -37,7 +37,7 @@ Pilates, yoga, krachttraining, boksen en dans met één abonnement op basis van 
 
 ### SportCity
 
-Gym met groepslessen en twee clubs in Alkmaar, aan de Vondelstraat en de Bergerweg. City One vanaf € 33,99 per 4 weken; Flex is maandelijks opzegbaar en duurder.
+Gym met groepslessen en twee clubs in Alkmaar, aan de Vondelstraat en de Bergerweg. Flex is maandelijks opzegbaar. Dagpas bij de Bergerweg € 17,99.
 
 [Bekijk SportCity](/nl/sportcity/)
 
