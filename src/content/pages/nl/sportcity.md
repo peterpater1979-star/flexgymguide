@@ -49,7 +49,9 @@ Bij Flex betaal je € 9,99 inschrijfgeld. Andere clubs kunnen flink duurder zij
 
 <p class="klein">Bron: <a href="https://www.sportcity.nl/lidmaatschap">sportcity.nl/lidmaatschap</a> en de inschrijfpagina's van de clubs (oktober 2026).</p>
 
-<div class="fotobanner smal foto-sportcity-2" role="img" aria-label="Machines en halterschijven in een SportCity-club in Alkmaar"><span class="fotocredit">Foto: Rachel Wood (<a href="https://www.instagram.com/trains_forchocolate/" target="_blank" rel="nofollow noopener">@trains_forchocolate</a>)</span></div>
+<div class="fotobanner smal foto-sportcity-2" role="img" aria-label="Machines en halterschijven in een SportCity-club in Alkmaar"></div>
+
+<p class="klein">Foto's gemaakt bij SportCity Alkmaar door Rachel Wood (<a href="https://www.instagram.com/trains_forchocolate/" target="_blank" rel="nofollow noopener">@trains_forchocolate</a>).</p>
 
 <h2 id="opzeggen">Flex en opzeggen</h2>
 
