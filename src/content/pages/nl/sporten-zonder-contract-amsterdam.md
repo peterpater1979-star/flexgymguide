@@ -19,7 +19,7 @@ In Amsterdam heb je veel keus als je zonder jaarcontract wilt sporten: ClassPass
 | | Opzeggen | Prijs | Goed voor |
 | --- | --- | --- | --- |
 | **ClassPass** | Op elk moment, zonder opzegtermijn | Vanaf € 19 p/m (11 credits) | Afwisseling bij studio's en gyms in de hele stad |
-| **Trainmore Flex** | Maandelijks | € 74 tot € 116/4 wkn, afhankelijk van de club | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Alleen met een contract krijg je ook € 1 korting per workout. Bijvoorbeeld bij Koningin Wilhelminaplein: Flex € 104, 1 jaar € 84, 2 jaar € 77 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
+| **Trainmore Flex** | Maandelijks | € 74 tot € 114/4 wkn, afhankelijk van de club | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Bijvoorbeeld bij Koningin Wilhelminaplein: Flex € 104, 1 jaar € 84, 2 jaar € 77 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
 | **Basic-Fit Flex** | Zonder minimale looptijd, opzegtermijn 4 weken | Vanaf € 34,98/4 wkn, plus € 19,99 inschrijving | Goedkoop en vaak trainen, 24/7 open |
 | **SportCity Flex** | Maandelijks | € 42,99/4 wkn bij Lijnbaansgracht (City One), plus € 9,99 inschrijfgeld; verschilt per club | Gym met groepslessen, ook een dagpas |
 | **Saints & Stars Flex** | 4 weken opzegtermijn | Gold € 169/4 wkn, Premium € 229; credits € 15 tot € 20 per les | Boutique studio met lessen in kleine groepen, vier studio's |
@@ -27,7 +27,7 @@ In Amsterdam heb je veel keus als je zonder jaarcontract wilt sporten: ClassPass
 | **BigGym Flex** | Elke 4 weken, 4 weken opzegtermijn | € 45/4 wkn, plus € 10 activatie; dagpas € 10 | Grote gym met groepslessen en HYROX, alle 16 BigGyms |
 | **Losse les of rittenkaart** | Niet nodig | Verschilt per studio | Af en toe een les bij je favoriete studio |
 
-<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Amsterdam. Trainmore: clubs Bos en Lommer, Koningin Wilhelminaplein en Amstelveenseweg, vóór korting. Basic-Fit: landelijke prijzen. SportCity: club Lijnbaansgracht (december 2026). Controleer de actuele prijs altijd bij de aanbieder.</p>
+<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Amsterdam. Trainmore: december 2026, Home, van Bos en Lommer tot Buitenveldert en Koninginneweg, vóór korting. Basic-Fit: landelijke prijzen. SportCity: club Lijnbaansgracht (december 2026). Controleer de actuele prijs altijd bij de aanbieder.</p>
 
 <h2 id="classpass">ClassPass: op elk moment opzeggen</h2>
 
@@ -42,17 +42,17 @@ Met ClassPass krijg je elke maand credits voor lessen en gymbezoeken bij studio'
 
 <h2 id="trainmore">Trainmore Flex: maandelijks opzegbaar</h2>
 
-Trainmore is een premium sportschoolketen met groepslessen en clubs in het centrum van de stad. Er zijn 31 clubs in Amsterdam. Naast een contract van 1 of 2 jaar is er Flex, dat je maandelijks opzegt. Flex is duurder per 4 weken, maar je zit niet vast. De prijs hangt af van het label van de club. Zo zagen de prijzen er in oktober 2026 uit, per 4 weken:
+Trainmore is een premium sportschoolketen met groepslessen en clubs in het centrum van de stad. Er zijn 31 clubs in Amsterdam. Naast een contract van 1 of 2 jaar is er Flex, dat je maandelijks opzegt. Flex is duurder per 4 weken, maar je zit niet vast. Sinds november 2026 kies je een home club en daarna je toegang: Home (alleen je eigen club), Area (de clubs in jouw deel van Amsterdam) of City (alle clubs in Amsterdam). Zo zagen de prijzen er in december 2026 uit, per 4 weken:
 
-| Looptijd | Regular (Bos en Lommer) | Black Label (Koningin Wilhelminaplein) | Red Label (Amstelveenseweg) |
+| Looptijd | Home: Bos en Lommer | Home: Koningin Wilhelminaplein | City: alle clubs in Amsterdam |
 | --- | --- | --- | --- |
-| Flex | € 74 | € 104 | € 116 |
-| 1 jaar | € 54 | € 84 | € 96 |
-| 2 jaar | € 47 | € 77 | € 89 |
+| Flex | € 74 | € 104 | € 129 |
+| 1 jaar | € 54 | € 84 | € 109 |
+| 2 jaar | € 47 | € 77 | € 102 |
 
-**Korting als je vaker traint.** Met een contract van 1 of 2 jaar krijg je € 1 korting per workout, tot € 28 per 4 weken; met Flex niet. Bij Bos en Lommer bijvoorbeeld betaal je met een jaarcontract dan € 42 in plaats van € 54. Hoe het werkt, lees je bij [korting per workout](/nl/trainmore/#korting).
+**Korting als je vaker traint.** Je krijgt € 1 korting per workout, tot € 28 per 4 weken, ook met Flex. Bij Bos en Lommer bijvoorbeeld betaal je met Flex en 3 workouts per week dan € 62 in plaats van € 74. Hoe het werkt, lees je bij [korting per workout](/nl/trainmore/#korting).
 
-Bij een Regular-club train je alleen in je eigen club. Met een Red Label-lidmaatschap (Premium) kun je ook in alle Black Label- en Regular-clubs trainen. Bij Flex betaal je eenmalig € 29 voor het starterpakket. Studenten betalen bij Bos en Lommer € 40 per 4 weken, met een jaarcontract. Bij Flex krijg je geen ledenkorting bij de partnermerken van Trainmore, wel het trainingsschema in de app. Bij een contract van 2 jaar betaal je geen opstartkosten. Opzeggen kan in de app.
+Bij Flex betaal je eenmalig € 29 voor het starterpakket; bij een contract van 2 jaar niet. Studenten krijgen korting op elk toegangsniveau: bij Bos en Lommer € 67 met Flex en € 47 met een jaarcontract. Na een contract van 1 of 2 jaar loopt je lidmaatschap door tegen je eigen prijs en is het maandelijks opzegbaar. Opzeggen kan in de app.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/trainmore/">Alles over Trainmore</a>

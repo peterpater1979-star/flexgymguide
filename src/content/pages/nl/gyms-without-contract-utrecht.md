@@ -20,13 +20,13 @@ In Utrecht you can train without a yearly contract at Trainmore (3 clubs, all Bl
 | | Cancelling | Price | Good for |
 | --- | --- | --- | --- |
 | **ClassPass** | Any time, no notice period | Standard plan €59 a month (40 credits); smaller plans in the app | Variety at studios and gyms all over the city |
-| **Trainmore Flex** | Monthly | €99 per 4 weeks (Home+, Black Label) | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you often go more often too. Only a contract also gets you €1 off per workout. For example at Muntgebouw: Flex €99, 1 year €79, 2 years €72 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
+| **Trainmore Flex** | Monthly | €84 to €94 per 4 weeks, depending on the club | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you often go more often too. For example at Muntgebouw: Flex €94, 1 year €74, 2 years €67 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
 | **Basic-Fit Flex** | No minimum term, 4 weeks' notice | From €34.98 per 4 weeks, plus €19.99 joining fee | Cheap and frequent training, open 24/7 |
 | **SportCity Flex** | Monthly | City One €39.99 per 4 weeks at Westerdijk, plus €9.99 joining fee; varies per club | Gym with group classes, day pass available |
 | **BigGym Flex** | Every 4 weeks, 4 weeks' notice | €45 per 4 weeks, plus €10 activation; day pass €10 | Big gym with group classes and HYROX, all 16 BigGyms |
 | **Drop-in class or class card** | Not needed | Varies per studio | Now and then at a favourite studio |
 
-<p class="klein">Prices from October 2026. ClassPass: location Utrecht. Trainmore: club Muntgebouw, Home+. SportCity: club Westerdijk (December 2026). Basic-Fit: national prices. Always check the current price with the provider.</p>
+<p class="klein">Prices from October 2026. ClassPass: location Utrecht. Trainmore: December 2026, Home. SportCity: club Westerdijk (December 2026). Basic-Fit: national prices. Always check the current price with the provider.</p>
 
 <h2 id="classpass">ClassPass: cancel any time</h2>
 
@@ -42,17 +42,17 @@ With ClassPass you get credits every month for classes and gym visits at studios
 
 <h2 id="trainmore">Trainmore Flex: cancel monthly</h2>
 
-Trainmore is a premium gym chain with group classes and clubs in the city centre. It has 3 clubs in Utrecht, all Black Label. Besides a contract of 1 or 2 years there is Flex, which you cancel monthly. Flex costs more per 4 weeks, but you are not tied down. This is what prices looked like in October 2026 at Trainmore Utrecht Muntgebouw, with Home+ (your own club plus all Regular clubs), per 4 weeks:
+Trainmore is a premium gym chain with group classes and clubs in the city centre. It has 3 clubs in Utrecht: Janskerkhof, Muntgebouw and Stationsplein. Besides a contract of 1 or 2 years there is Flex, which you cancel monthly. Flex costs more per 4 weeks, but you are not tied down. Since November 2026 you pick a home club and then your access: Home (your own club only) or City (all clubs in Utrecht). This is what prices looked like in December 2026, per 4 weeks:
 
-| Term | Price |
-| --- | --- |
-| Flex | €99 |
-| 1 year | €79 |
-| 2 years | €72 |
+| Term | Home: Janskerkhof | Home: Muntgebouw | City: all clubs in Utrecht |
+| --- | --- | --- | --- |
+| Flex | €84 | €94 | €99 |
+| 1 year | €64 | €74 | €79 |
+| 2 years | €57 | €67 | €72 |
 
-**A discount when you train more.** With a 1- or 2-year contract you get €1 off per workout, up to €28 per 4 weeks; not with Flex. At Muntgebouw, for example, a 1-year contract then costs €67 instead of €79. How it works: see [Gyms without a contract in the Netherlands](/nl/gyms-without-contract/#trainmore).
+**A discount when you train more.** You get €1 off per workout, up to €28 per 4 weeks, also with Flex. At Muntgebouw, for example, a 1-year contract with 3 workouts a week then costs €62 instead of €74. How it works: see [Gyms without a contract in the Netherlands](/nl/gyms-without-contract/#trainmore).
 
-With City+ you can train at all clubs in Utrecht. With Flex you don't get the member discount at Trainmore's partner brands, but you do get the training plan in the app. With a 2-year contract there are no startup costs. You cancel in the app; see [Cancelling Trainmore](/nl/cancel-trainmore/).
+Students get a discount on every access level: €67 per 4 weeks at Muntgebouw with a 1-year contract, with no startup costs. With Flex you pay €29 one-off for the starter package; with a 2-year contract you don't. After a 1 or 2-year contract your membership continues at your own price and you can cancel it monthly. You cancel in the app; see [Cancelling Trainmore](/nl/cancel-trainmore/).
 
 <h2 id="basic-fit">Basic-Fit Flex: no minimum term</h2>
 
@@ -93,7 +93,7 @@ Yes. With ClassPass you cancel any time, Trainmore, Basic-Fit and SportCity have
 <details>
 <summary>Why is Trainmore Flex more expensive in Utrecht?</summary>
 
-All Trainmore clubs in Utrecht are Black Label, the most expensive label. At the Muntgebouw, Flex cost €99 per 4 weeks in October 2026. For something cheaper without a yearly contract, look at BigGym Flex, SportCity Flex or Basic-Fit Flex.
+All Trainmore clubs in Utrecht are Black Label, the most expensive label. In December 2026, Flex cost €84 to €94 per 4 weeks (Home), and €99 to train at all clubs in Utrecht. For something cheaper without a yearly contract, look at BigGym Flex, SportCity Flex or Basic-Fit Flex.
 
 </details>
 

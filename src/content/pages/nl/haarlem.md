@@ -134,7 +134,7 @@ In Haarlem kost het standaardabonnement € 69 per maand voor 47 credits, en je 
 
 Trainmore heeft 56 clubs in Nederland, waarvan 1 in Haarlem. Met een lidmaatschap train je in de gym en doe je mee aan groepslessen. Twijfel je nog, plan dan eerst een gratis proefles. [Lees alles over Trainmore](/nl/trainmore/).
 
-Bij Hortusplein betaal je € 92 per 4 weken met Flex, € 72 met een contract van 1 jaar en € 65 met 2 jaar. Met een contract krijg je daarbovenop € 1 korting per workout, maximaal één per dag. De prijs verschilt per club, afhankelijk van het label (Black, Red of Regular).
+Bij Hortusplein betaal je € 92 per 4 weken met Flex, € 72 met een contract van 1 jaar en € 65 met 2 jaar (Home, december 2026). Daarbovenop krijg je € 1 korting per workout, maximaal één per dag, ook met Flex. De prijs verschilt per club en per toegangsniveau. Na een contract loopt je lidmaatschap door tegen je eigen prijs en is het maandelijks opzegbaar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/trainmore/">Alles over Trainmore</a>

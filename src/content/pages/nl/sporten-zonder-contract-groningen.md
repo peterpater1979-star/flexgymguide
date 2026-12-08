@@ -5,7 +5,7 @@ path: "/nl/sporten-zonder-contract-groningen/"
 description: "Sporten in Groningen zonder jaarcontract: ClassPass, Trainmore Flex, Basic-Fit Flex en losse lessen. Wat het kost en hoe je opzegt."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Sporten zonder contract in Groningen"
 kicker: "Stadsgids Groningen"
 ---
@@ -19,12 +19,12 @@ Groningen is een echte studentenstad, en veel studenten zitten liever niet een j
 | | Opzeggen | Prijs | Goed voor |
 | --- | --- | --- | --- |
 | **ClassPass** | Op elk moment, zonder opzegtermijn | Standaardabonnement € 59 p/m (40 credits); kleinere in de app | Afwisseling bij studio's en gyms in de hele stad |
-| **Trainmore Flex** | Maandelijks | € 75/4 wkn (Regular Label) | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Alleen met een contract krijg je ook € 1 korting per workout. Bijvoorbeeld bij Munnekeholm: Flex € 75, 1 jaar € 55, 2 jaar € 48 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
+| **Trainmore Flex** | Maandelijks | € 74 tot € 84/4 wkn, afhankelijk van de club | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Bijvoorbeeld bij Munnekeholm: Flex € 74, 1 jaar € 54, 2 jaar € 47 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
 | **Basic-Fit Flex** | Zonder minimale looptijd, opzegtermijn 4 weken | Vanaf € 34,98/4 wkn, plus € 19,99 inschrijving | Goedkoop en vaak trainen, 24/7 open |
 | **BigGym Flex** | Elke 4 weken, 4 weken opzegtermijn | € 45/4 wkn, plus € 10 activatie; dagpas € 10 | Grote gym met groepslessen en HYROX, alle 16 BigGyms |
 | **Losse les of rittenkaart** | Niet nodig | Verschilt per studio | Af en toe een les bij je favoriete studio |
 
-<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Groningen. Basic-Fit: landelijke prijzen. Trainmore: club Munnekeholm. Controleer de actuele prijs altijd bij de aanbieder.</p>
+<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Groningen. Basic-Fit: landelijke prijzen. Trainmore: december 2026, Home. Controleer de actuele prijs altijd bij de aanbieder.</p>
 
 <h2 id="classpass">ClassPass: op elk moment opzeggen</h2>
 
@@ -39,17 +39,17 @@ Met ClassPass krijg je elke maand credits voor lessen en gymbezoeken bij studio'
 
 <h2 id="trainmore">Trainmore Flex: maandelijks opzegbaar</h2>
 
-Trainmore is een premium sportschoolketen met groepslessen en clubs in het centrum van de stad. Er zijn 2 clubs in Groningen. Naast een contract van 1 of 2 jaar is er Flex, dat je maandelijks opzegt. Flex is duurder per 4 weken, maar je zit niet vast. Zo zagen de prijzen er in oktober 2026 uit bij Trainmore Groningen Munnekeholm, een Regular Label-club, per 4 weken:
+Trainmore is een premium sportschoolketen met groepslessen en clubs in het centrum van de stad. Er zijn 2 clubs in Groningen: Munnekeholm en Oude Ebbinge. Naast een contract van 1 of 2 jaar is er Flex, dat je maandelijks opzegt. Flex is duurder per 4 weken, maar je zit niet vast. Sinds november 2026 kies je een home club en daarna je toegang: Home (alleen je eigen club) of City (beide clubs in Groningen). Zo zagen de prijzen er in december 2026 uit, per 4 weken:
 
-| Looptijd | Prijs |
-| --- | --- |
-| Flex | € 75 |
-| 1 jaar | € 55 |
-| 2 jaar | € 48 |
+| Looptijd | Home: Munnekeholm | Home: Oude Ebbinge | City: beide clubs |
+| --- | --- | --- | --- |
+| Flex | € 74 | € 84 | € 89 |
+| 1 jaar | € 54 | € 64 | € 69 |
+| 2 jaar | € 47 | € 57 | € 62 |
 
-**Korting als je vaker traint.** Met een contract van 1 of 2 jaar krijg je € 1 korting per workout, tot € 28 per 4 weken; met Flex niet. Bij Munnekeholm betaal je met een jaarcontract dan € 43 in plaats van € 55. Hoe het werkt, lees je bij [korting per workout](/nl/trainmore/#korting).
+**Korting als je vaker traint.** Je krijgt € 1 korting per workout, tot € 28 per 4 weken, ook met Flex en als student. Bij Munnekeholm betaal je met een jaarcontract en 3 workouts per week dan € 42 in plaats van € 54. Hoe het werkt, lees je bij [korting per workout](/nl/trainmore/#korting).
 
-Bij een Regular-club train je in je eigen club. De andere club in Groningen is een Red Label-club, met andere prijzen; bekijk die op de site van Trainmore. Studenten betalen bij Munnekeholm € 41 per 4 weken voor 1 jaar, zonder opstartkosten. Bij Flex krijg je geen ledenkorting bij de partnermerken van Trainmore, wel het trainingsschema in de app. Bij een contract van 2 jaar betaal je geen opstartkosten. Opzeggen kan in de app.
+**Student?** Studenten krijgen korting op elk toegangsniveau: bij Munnekeholm € 47 per 4 weken met een jaarcontract en € 67 met Flex, zonder opstartkosten bij het jaarcontract. Bij Flex betaal je eenmalig € 29 voor het starterpakket, bij een contract van 2 jaar niet. Na een contract van 1 of 2 jaar loopt je lidmaatschap door tegen je eigen prijs en is het maandelijks opzegbaar. Opzeggen kan in de app.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/trainmore/">Alles over Trainmore</a>

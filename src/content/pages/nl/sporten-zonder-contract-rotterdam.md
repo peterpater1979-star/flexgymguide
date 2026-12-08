@@ -19,13 +19,13 @@ In Rotterdam sport je zonder jaarcontract bij een van de 7 Trainmore-clubs, zoal
 | | Opzeggen | Prijs | Goed voor |
 | --- | --- | --- | --- |
 | **ClassPass** | Op elk moment, zonder opzegtermijn | Standaardabonnement € 59 p/m (40 credits); kleinere in de app | Afwisseling bij studio's en gyms in de hele stad |
-| **Trainmore Flex** | Maandelijks | € 89 tot € 112/4 wkn, afhankelijk van de club | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Alleen met een contract krijg je ook € 1 korting per workout. Bijvoorbeeld bij Coolsingel: Flex € 89, 1 jaar € 69, 2 jaar € 62 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
+| **Trainmore Flex** | Maandelijks | € 79 tot € 99/4 wkn, afhankelijk van de club | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Bijvoorbeeld bij Coolsingel: Flex € 92, 1 jaar € 72, 2 jaar € 65 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
 | **Basic-Fit Flex** | Zonder minimale looptijd, opzegtermijn 4 weken | Vanaf € 34,98/4 wkn, plus € 19,99 inschrijving | Goedkoop en vaak trainen, 24/7 open |
 | **SportCity Flex** | Maandelijks | € 39,99/4 wkn bij Conradstraat (City One), plus € 9,99 inschrijfgeld; verschilt per club | Gym met groepslessen, ook een dagpas |
 | **BigGym Flex** | Elke 4 weken, 4 weken opzegtermijn | € 45/4 wkn, plus € 10 activatie; dagpas € 10 | Grote gym met groepslessen en HYROX, alle 16 BigGyms |
 | **Losse les of rittenkaart** | Niet nodig | Verschilt per studio | Af en toe een les bij je favoriete studio |
 
-<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Rotterdam. Basic-Fit: landelijke prijzen. SportCity: club Conradstraat (december 2026). Trainmore: clubs Coolsingel, Meent, Blaak en Wijnhaven. Controleer de actuele prijs altijd bij de aanbieder.</p>
+<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Rotterdam. Basic-Fit: landelijke prijzen. SportCity: club Conradstraat (december 2026). Trainmore: december 2026, Home, van Middellandstraat tot Rijnhaven. Controleer de actuele prijs altijd bij de aanbieder.</p>
 
 <h2 id="classpass">ClassPass: op elk moment opzeggen</h2>
 
@@ -40,21 +40,21 @@ Met ClassPass krijg je elke maand credits voor lessen en gymbezoeken bij studio'
 
 <h2 id="trainmore">Trainmore Flex: maandelijks opzegbaar</h2>
 
-Trainmore is een premium sportschoolketen met groepslessen en clubs in het centrum van de stad. Er zijn 7 clubs in Rotterdam. Naast een contract van 1 of 2 jaar is er Flex, dat je maandelijks opzegt. Flex is duurder per 4 weken, maar je zit niet vast. De clubs in Rotterdam zijn Black Label of Red Label, en ook tussen clubs met hetzelfde label verschilt de prijs. Zo zagen de prijzen er in oktober 2026 uit bij twee Black Label-clubs, met Home+ (je eigen club plus alle Regular-clubs), per 4 weken:
+Trainmore is een premium sportschoolketen met groepslessen en clubs in het centrum van de stad. Er zijn 7 clubs in Rotterdam, en op 17 december 2026 opent Vasteland. Naast een contract van 1 of 2 jaar is er Flex, dat je maandelijks opzegt. Flex is duurder per 4 weken, maar je zit niet vast. Sinds november 2026 kies je een home club en daarna je toegang: Home (alleen je eigen club) of City (alle clubs in Rotterdam). De prijs van Home verschilt per club. Zo zagen de prijzen er in december 2026 uit, per 4 weken:
 
-| Looptijd | Coolsingel | Meent |
-| --- | --- | --- |
-| Flex | € 89 | € 95 |
-| 1 jaar | € 69 | € 75 |
-| 2 jaar | € 62 | € 68 |
+| Looptijd | Home: Coolsingel | Home: Blaak of Wijnhaven | City: alle clubs in Rotterdam |
+| --- | --- | --- | --- |
+| Flex | € 92 | € 87 | € 109 |
+| 1 jaar | € 72 | € 69 | € 89 |
+| 2 jaar | € 65 | € 60 | € 82 |
 
-**Red Label is duurder.** Bij een Red Label-club heb je één lidmaatschap, Premium: je eigen club, alle Regular-clubs en ook de Black Label-clubs. Bij Trainmore Rotterdam Blaak kostte dat in oktober 2026 € 112 per 4 weken met Flex, € 92 bij 1 jaar en € 85 bij 2 jaar. Bij Trainmore Rotterdam Wijnhaven, ook Red Label, was dat € 110, € 90 en € 83.
+De goedkoopste club is Middellandstraat (Flex € 79), de duurste Rijnhaven (Flex € 99).
 
-**Student?** Bij Coolsingel kost een studentenlidmaatschap € 55 per 4 weken, met een contract van 1 jaar en zonder opstartkosten. De korting per workout geldt daar niet.
+**Student?** Studenten krijgen korting op elk toegangsniveau. Bij Coolsingel kost Home € 85 met Flex en € 65 met een jaarcontract, zonder opstartkosten.
 
-**Korting als je vaker traint.** Met een contract van 1 of 2 jaar krijg je € 1 korting per workout, tot € 28 per 4 weken; met Flex niet. Bij Coolsingel bijvoorbeeld betaal je met een jaarcontract dan € 57 in plaats van € 69. Hoe het werkt, lees je bij [korting per workout](/nl/trainmore/#korting).
+**Korting als je vaker traint.** Je krijgt € 1 korting per workout, tot € 28 per 4 weken, ook met Flex en als student. Bij Coolsingel bijvoorbeeld betaal je met een jaarcontract en 3 workouts per week dan € 60 in plaats van € 72. Hoe het werkt, lees je bij [korting per workout](/nl/trainmore/#korting).
 
-Met City+ kun je in alle Black Label-clubs in Rotterdam trainen. Dat kost € 86 per 4 weken bij 1 jaar en € 79 bij 2 jaar; Flex is er niet bij City+. Bij Flex krijg je geen ledenkorting bij de partnermerken van Trainmore, wel het trainingsschema in de app. Bij een contract van 2 jaar betaal je geen opstartkosten. Opzeggen kan in de app.
+Bij Flex en een jaarcontract betaal je eenmalig € 29 voor het starterpakket, bij een contract van 2 jaar niet. Na een contract van 1 of 2 jaar loopt je lidmaatschap door tegen je eigen prijs en is het maandelijks opzegbaar. Opzeggen kan in de app.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/trainmore/">Alles over Trainmore</a>

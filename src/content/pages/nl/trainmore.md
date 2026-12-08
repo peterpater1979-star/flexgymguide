@@ -165,7 +165,7 @@ Met de app check je in met je persoonlijke QR-code, reserveer je lessen, plan je
 
 <h2 id="student">Studentenlidmaatschap</h2>
 
-Studenten krijgen sinds november 2026 in elke club korting op elk toegangsniveau: Home, Area, City en Country. De € 1 korting per workout geldt ook voor studenten. Je levert elk jaar een geldig bewijs van inschrijving aan; doe je dat niet, dan wordt het een gewoon lidmaatschap. Wat het in jouw club kost, zie je op de studentenpagina van Trainmore. Meer tips: [sporten als student](/nl/sporten-als-student/).
+Studenten krijgen sinds november 2026 in elke club korting op elk toegangsniveau: Home, Area, City en Country. De € 1 korting per workout geldt ook voor studenten. Bij Koningin Wilhelminaplein kost Home voor studenten € 77 per 4 weken met een jaarcontract, € 7 minder dan normaal en zonder starterpakket (december 2026). Je levert elk jaar een geldig bewijs van inschrijving aan; doe je dat niet, dan wordt het een gewoon lidmaatschap. Wat het in jouw club kost, zie je op de studentenpagina van Trainmore. Meer tips: [sporten als student](/nl/sporten-als-student/).
 
 <h2 id="opzeggen">Contract en opzeggen</h2>
 

@@ -20,13 +20,13 @@ In Rotterdam you can train without a yearly contract at one of the 7 Trainmore c
 | | Cancelling | Price | Good for |
 | --- | --- | --- | --- |
 | **ClassPass** | Any time, no notice period | Standard plan €59 a month (40 credits); smaller plans in the app | Variety at studios and gyms all over the city |
-| **Trainmore Flex** | Monthly | €89 to €112 per 4 weeks, depending on the club | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you often go more often too. Only a contract also gets you €1 off per workout. For example at Coolsingel: Flex €89, 1 year €69, 2 years €62 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
+| **Trainmore Flex** | Monthly | €79 to €99 per 4 weeks, depending on the club | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you often go more often too. For example at Coolsingel: Flex €92, 1 year €72, 2 years €65 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
 | **Basic-Fit Flex** | No minimum term, 4 weeks' notice | From €34.98 per 4 weeks, plus €19.99 joining fee | Cheap and frequent training, open 24/7 |
 | **SportCity Flex** | Monthly | €39.99 per 4 weeks at Conradstraat (City One), plus €9.99 joining fee; varies per club | Gym with group classes, day pass available |
 | **BigGym Flex** | Every 4 weeks, 4 weeks' notice | €45 per 4 weeks, plus €10 activation; day pass €10 | Big gym with group classes and HYROX, all 16 BigGyms |
 | **Drop-in class or class card** | Not needed | Varies per studio | Now and then at a favourite studio |
 
-<p class="klein">Prices from October 2026. ClassPass: location Rotterdam. Trainmore: clubs Coolsingel, Meent, Blaak and Wijnhaven. SportCity: club Conradstraat (December 2026). Basic-Fit: national prices. Always check the current price with the provider.</p>
+<p class="klein">Prices from October 2026. ClassPass: location Rotterdam. Trainmore: December 2026, Home, from Middellandstraat to Rijnhaven. SportCity: club Conradstraat (December 2026). Basic-Fit: national prices. Always check the current price with the provider.</p>
 
 <h2 id="classpass">ClassPass: cancel any time</h2>
 
@@ -42,21 +42,21 @@ With ClassPass you get credits every month for classes and gym visits at studios
 
 <h2 id="trainmore">Trainmore Flex: cancel monthly</h2>
 
-Trainmore is a premium gym chain with group classes and clubs in the city centre. It has 7 clubs in Rotterdam. Besides a contract of 1 or 2 years there is Flex, which you cancel monthly. Flex costs more per 4 weeks, but you are not tied down. The clubs in Rotterdam are Black Label or Red Label, and prices also differ between clubs with the same label. This is what prices looked like in October 2026 at two Black Label clubs, with Home+ (your own club plus all Regular clubs), per 4 weeks:
+Trainmore is a premium gym chain with group classes and clubs in the city centre. It has 7 clubs in Rotterdam, and Vasteland opens on 17 December 2026. Besides a contract of 1 or 2 years there is Flex, which you cancel monthly. Flex costs more per 4 weeks, but you are not tied down. Since November 2026 you pick a home club and then your access: Home (your own club only) or City (all clubs in Rotterdam). The Home price differs per club. This is what prices looked like in December 2026, per 4 weeks:
 
-| Term | Coolsingel | Meent |
-| --- | --- | --- |
-| Flex | €89 | €95 |
-| 1 year | €69 | €75 |
-| 2 years | €62 | €68 |
+| Term | Home: Coolsingel | Home: Blaak or Wijnhaven | City: all clubs in Rotterdam |
+| --- | --- | --- | --- |
+| Flex | €92 | €87 | €109 |
+| 1 year | €72 | €69 | €89 |
+| 2 years | €65 | €60 | €82 |
 
-**Red Label costs more.** A Red Label club has one membership, Premium: your own club, all Regular clubs and the Black Label clubs too. At Trainmore Rotterdam Blaak that was €112 per 4 weeks with Flex in October 2026, €92 for 1 year and €85 for 2 years. At Trainmore Rotterdam Wijnhaven, also Red Label, it was €110, €90 and €83.
+The cheapest club is Middellandstraat (Flex €79), the most expensive Rijnhaven (Flex €99).
 
-**Student?** At Coolsingel a student membership costs €55 per 4 weeks, with a 1-year contract and no startup costs. The discount per workout doesn't apply there.
+**Student?** Students get a discount on every access level. At Coolsingel, Home costs €85 with Flex and €65 with a 1-year contract, with no startup costs.
 
-**A discount when you train more.** With a 1- or 2-year contract you get €1 off per workout, up to €28 per 4 weeks; not with Flex. At Coolsingel, for example, a 1-year contract then costs €57 instead of €69. How it works: see [Gyms without a contract in the Netherlands](/nl/gyms-without-contract/#trainmore).
+**A discount when you train more.** You get €1 off per workout, up to €28 per 4 weeks, also with Flex and as a student. At Coolsingel, for example, a 1-year contract with 3 workouts a week then costs €60 instead of €72. How it works: see [Gyms without a contract in the Netherlands](/nl/gyms-without-contract/#trainmore).
 
-With City+ you can train at all Black Label clubs in Rotterdam. It costs €86 per 4 weeks for 1 year and €79 for 2 years; there is no Flex with City+. With Flex you don't get the member discount at Trainmore's partner brands, but you do get the training plan in the app. With a 2-year contract there are no startup costs. You cancel in the app; see [Cancelling Trainmore](/nl/cancel-trainmore/).
+With Flex and a 1-year contract you pay €29 one-off for the starter package; with a 2-year contract you don't. After a 1 or 2-year contract your membership continues at your own price and you can cancel it monthly. You cancel in the app; see [Cancelling Trainmore](/nl/cancel-trainmore/).
 
 <h2 id="basic-fit">Basic-Fit Flex: no minimum term</h2>
 
