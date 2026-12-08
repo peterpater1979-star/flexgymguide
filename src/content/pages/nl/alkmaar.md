@@ -5,7 +5,7 @@ path: "/nl/alkmaar/"
 description: "Sporten in Alkmaar zonder jaarcontract: wissel met ClassPass tussen City Gym, Bluebirds en andere studio's, of kies Basic-Fit met Flex. Ook voor Heiloo."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Alkmaar"
 kicker: "Stadsgids Alkmaar"
 zoekwoorden: "alkmaar heiloo heerhugowaard bergen castricum dijk en waard noord-holland"
