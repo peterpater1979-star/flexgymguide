@@ -167,7 +167,7 @@ Bij Munnekeholm betaal je € 75 per 4 weken met Flex, € 55 met een contract v
 
 <h2 id="sportcity">Ook in Groningen: SportCity</h2>
 
-SportCity heeft onder meer een club aan de Atoomweg. Je kiest tussen City One (één club) en City Plus (meerdere clubs, en vijf keer per maand iemand meenemen), met Flex, 3 maanden, 1 jaar of 2 jaar en alle live groepslessen inbegrepen. Bij SportCity Groningen Atoomweg begon City One in oktober 2026 bij € 29,99 en City Plus bij € 30,99 per 4 weken. Dat is de prijs bij een contract van 2 jaar; Flex is duurder. Wat Flex bij deze club kost, zie je als je lid wordt. Eerst proberen kan met een dagpas.
+SportCity heeft onder meer een club aan de Atoomweg. Je kiest tussen City One (één club) en City Plus (meerdere clubs), met Flex, 3 maanden, 1 jaar of 2 jaar en alle live groepslessen inbegrepen. Bij allebei mag je vijf keer per maand iemand meenemen. Bij SportCity Groningen Atoomweg begon City One in oktober 2026 bij € 29,99 en City Plus bij € 30,99 per 4 weken. Dat is de prijs bij een contract van 2 jaar; Flex is duurder. Wat Flex bij deze club kost, zie je als je lid wordt. Eerst proberen kan met een dagpas.
 
 <p class="klein">Bron: de clubpagina van SportCity Groningen Atoomweg (oktober 2026). Controleer de actuele prijs altijd bij SportCity.</p>
 

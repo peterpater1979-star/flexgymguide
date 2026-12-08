@@ -144,7 +144,7 @@ Bij Hortusplein betaal je € 92 per 4 weken met Flex, € 72 met een contract v
 
 <h2 id="sportcity">Ook in Haarlem: SportCity</h2>
 
-SportCity heeft 4 clubs in Haarlem: Raaks, Spaarneboog, Westergracht en Schalkwijk. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland, en vijf keer per maand iemand meenemen), met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Zo zagen de prijzen er in oktober 2026 uit bij SportCity Haarlem Raaks, per 4 weken:
+SportCity heeft 4 clubs in Haarlem: Raaks, Spaarneboog, Westergracht en Schalkwijk. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland), met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen. Zo zagen de prijzen er in oktober 2026 uit bij SportCity Haarlem Raaks, per 4 weken:
 
 | Looptijd | City One | City Plus |
 | --- | --- | --- |

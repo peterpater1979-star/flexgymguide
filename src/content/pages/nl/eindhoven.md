@@ -146,7 +146,7 @@ Bij Lichttoren betaal je € 87 per 4 weken met Flex, € 67 met een contract va
 
 <h2 id="sportcity">Ook in Eindhoven: SportCity</h2>
 
-SportCity heeft 3 clubs in Eindhoven: Gerarduskerk, Mecklenburgstraat en Bisschop Bekkerslaan. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland, en vijf keer per maand iemand meenemen), met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Zo zagen de prijzen er in oktober 2026 uit bij SportCity Eindhoven Gerarduskerk, per 4 weken:
+SportCity heeft 3 clubs in Eindhoven: Gerarduskerk, Mecklenburgstraat en Bisschop Bekkerslaan. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland), met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen. Zo zagen de prijzen er in oktober 2026 uit bij SportCity Eindhoven Gerarduskerk, per 4 weken:
 
 | Looptijd | City One | City Plus |
 | --- | --- | --- |

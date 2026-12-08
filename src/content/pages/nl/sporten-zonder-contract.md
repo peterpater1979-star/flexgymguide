@@ -21,7 +21,7 @@ Geen zin om je een jaar aan één sportschool te binden? In Nederland kun je ook
 | **Urban Sports Club** | 3 dagen voor de verlenging | Vanaf € 35 per maand (Essential) in Amsterdam en Rotterdam | Sportscholen, lessen en andere sporten met één pas |
 | **ClassPass** | Op elk moment, zonder opzegtermijn | Vanaf € 19 per maand (credits) | Afwisseling bij studio’s en gyms |
 | **Basic-Fit Flex** | 4 weken opzegtermijn | Vanaf € 34,98 per 4 weken, plus € 19,99 inschrijving | Goedkoop en vaak trainen, veel clubs 24/7 |
-| **SportCity Flex** | Maandelijks | Verschilt per club, bijvoorbeeld City One Flex € 37,99 per 4 weken in Amsterdam Lijnbaansgracht | Sportschool met alle live groepslessen |
+| **SportCity Flex** | Maandelijks | Verschilt per club, bijvoorbeeld City One Flex € 42,99 per 4 weken in Amsterdam Lijnbaansgracht | Sportschool met alle live groepslessen |
 | **Trainmore Flex** | Maandelijks | Verschilt per clublabel (Black, Red, Regular) | Premium sportschool met groepslessen |
 | **Losse les of rittenkaart** | Niet nodig | Afhankelijk van de studio | Af en toe een les in je favoriete studio |
 
@@ -96,7 +96,7 @@ Veel yoga-, pilates- en boksstudio's verkopen ook losse lessen of een kaart voor
 | **ClassPass kleinste abonnement** (11 credits, Amsterdam) | € 228 | Op elk moment |
 | **Urban Sports Club Essential** | € 420 | 3 dagen voor verlenging |
 | **Basic-Fit Comfort Flex** | € 474,73 | 4 weken opzegtermijn |
-| **SportCity City One Flex** (Amsterdam Lijnbaansgracht) | € 503,86 | Maandelijks |
+| **SportCity City One Flex** (Amsterdam Lijnbaansgracht) | € 568,86 | Maandelijks |
 | **BigGym Unlimited Flex** | € 595 | Elke 4 weken |
 | **ClassPass standaard** (47 credits, Amsterdam) | € 828 | Op elk moment |
 | **Urban Sports Club Classic** | € 900 | 3 dagen voor verlenging |
@@ -110,7 +110,7 @@ Zonder contract betaal je meer dan met een jaarcontract bij dezelfde sportschool
 
 | Sportschool | Flex per 4 weken | Jaarcontract per 4 weken | Extra per jaar met Flex |
 | --- | --- | --- | --- |
-| **SportCity** (Lijnbaansgracht) | € 37,99 | € 32,99 | ongeveer € 75, met inschrijfgeld |
+| **SportCity** (Lijnbaansgracht) | € 42,99 | € 36,99 | ongeveer € 88, met inschrijfgeld |
 | **Basic-Fit Comfort** | € 34,98 | € 24,99 | ongeveer € 130 |
 | **BigGym Unlimited** | € 45 | € 35 | ongeveer € 130 |
 | **Trainmore** (Koningin Wilhelminaplein) | € 104 | € 84 | ongeveer € 260 |
