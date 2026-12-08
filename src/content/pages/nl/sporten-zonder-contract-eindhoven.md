@@ -5,7 +5,7 @@ path: "/nl/sporten-zonder-contract-eindhoven/"
 description: "Sporten in Eindhoven zonder jaarcontract: ClassPass, Trainmore Flex, Basic-Fit Flex en losse lessen. Wat het kost en hoe je opzegt."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Sporten zonder contract in Eindhoven"
 kicker: "Stadsgids Eindhoven"
 ---
@@ -19,11 +19,11 @@ Werk of studeer je tijdelijk in Eindhoven? Dan hoef je geen jaarcontract te teke
 | | Opzeggen | Prijs | Goed voor |
 | --- | --- | --- | --- |
 | **ClassPass** | Op elk moment, zonder opzegtermijn | Standaardabonnement € 59 p/m (40 credits); kleinere in de app | Afwisseling bij studio's en gyms in de hele stad |
-| **Trainmore Flex** | Maandelijks | € 87/4 wkn (Home+, Black Label) | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Alleen met een contract krijg je ook € 1 korting per workout. Bijvoorbeeld bij Lichttoren: Flex € 87, 1 jaar € 67, 2 jaar € 60 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
+| **Trainmore Flex** | Maandelijks | € 89 tot € 94/4 wkn, afhankelijk van de club | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Bijvoorbeeld bij Lichttoren: Flex € 89, 1 jaar € 69, 2 jaar € 62 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
 | **Basic-Fit Flex** | Zonder minimale looptijd, opzegtermijn 4 weken | Vanaf € 34,98/4 wkn, plus € 19,99 inschrijving | Goedkoop en vaak trainen, 24/7 open |
 | **Losse les of rittenkaart** | Niet nodig | Verschilt per studio | Af en toe een les bij je favoriete studio |
 
-<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Eindhoven. Basic-Fit: landelijke prijzen. Trainmore: club Lichttoren, Home+. Controleer de actuele prijs altijd bij de aanbieder.</p>
+<p class="klein">Prijzen van oktober 2026. ClassPass: locatie Eindhoven. Basic-Fit: landelijke prijzen. Trainmore: december 2026, Home. Controleer de actuele prijs altijd bij de aanbieder.</p>
 
 <h2 id="classpass">ClassPass: op elk moment opzeggen</h2>
 
@@ -38,17 +38,17 @@ Met ClassPass krijg je elke maand credits voor lessen en gymbezoeken bij studio'
 
 <h2 id="trainmore">Trainmore Flex: maandelijks opzegbaar</h2>
 
-Trainmore is een premium sportschoolketen met groepslessen en clubs in het centrum van de stad. Er zijn 2 clubs in Eindhoven. Naast een contract van 1 of 2 jaar is er Flex, dat je maandelijks opzegt. Flex is duurder per 4 weken, maar je zit niet vast. Zo zagen de prijzen er in oktober 2026 uit bij Trainmore Eindhoven Lichttoren (Black Label), met Home+ (je eigen club plus alle Regular-clubs), per 4 weken:
+Trainmore is een premium sportschoolketen met groepslessen en clubs in het centrum van de stad. Er zijn 2 clubs in Eindhoven: in de Lichttoren en op Strijp-S. Naast een contract van 1 of 2 jaar is er Flex, dat je maandelijks opzegt. Flex is duurder per 4 weken, maar je zit niet vast. Sinds november 2026 kies je een home club en daarna je toegang: Home (alleen je eigen club) of City (beide clubs in Eindhoven). Zo zagen de prijzen er in december 2026 uit, per 4 weken:
 
-| Looptijd | Prijs |
-| --- | --- |
-| Flex | € 87 |
-| 1 jaar | € 67 |
-| 2 jaar | € 60 |
+| Looptijd | Home: Lichttoren | Home: Strijp-S | City: beide clubs |
+| --- | --- | --- | --- |
+| Flex | € 89 | € 94 | € 99 |
+| 1 jaar | € 69 | € 74 | € 79 |
+| 2 jaar | € 62 | € 67 | € 72 |
 
-**Korting als je vaker traint.** Met een contract van 1 of 2 jaar krijg je € 1 korting per workout, tot € 28 per 4 weken; met Flex niet. Bij Lichttoren betaal je met een jaarcontract dan € 55 in plaats van € 67. Hoe het werkt, lees je bij [korting per workout](/nl/trainmore/#korting).
+**Korting als je vaker traint.** Je krijgt € 1 korting per workout, tot € 28 per 4 weken, ook met Flex. Bij Lichttoren betaal je met een jaarcontract en 3 workouts per week dan € 57 in plaats van € 69. Hoe het werkt, lees je bij [korting per workout](/nl/trainmore/#korting).
 
-Met City+ train je in alle Black Label-clubs in Eindhoven en alle Regular-clubs: € 75 per 4 weken met 1 jaar en € 68 met 2 jaar; City+ is er niet als Flex. Studenten betalen bij Lichttoren € 53 per 4 weken voor 1 jaar Home+, zonder opstartkosten. Bij Flex krijg je geen ledenkorting bij de partnermerken van Trainmore, wel het trainingsschema in de app. Bij een contract van 2 jaar betaal je geen opstartkosten. Opzeggen kan in de app.
+Studenten krijgen korting op elk toegangsniveau: bij Lichttoren € 62 per 4 weken met een jaarcontract, zonder opstartkosten. Bij Flex betaal je eenmalig € 29 voor het starterpakket, bij een contract van 2 jaar niet. Na een contract van 1 of 2 jaar loopt je lidmaatschap door tegen je eigen prijs en is het maandelijks opzegbaar. Opzeggen kan in de app.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/trainmore/">Alles over Trainmore</a>
@@ -70,7 +70,7 @@ Ja. Met ClassPass zeg je op elk moment op, Trainmore en Basic-Fit hebben een Fle
 <details>
 <summary>Wat kost Trainmore Flex in Eindhoven?</summary>
 
-Bij Trainmore Lichttoren betaalde je in oktober 2026 € 87 per 4 weken met Flex (Home+), tegen € 67 met een jaarcontract. Flex zeg je maandelijks op, in de app.
+Bij Trainmore Lichttoren betaalde je in december 2026 € 89 per 4 weken met Flex (Home), tegen € 69 met een jaarcontract. Flex zeg je maandelijks op, in de app.
 
 </details>
 

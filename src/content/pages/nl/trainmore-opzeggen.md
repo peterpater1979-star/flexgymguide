@@ -5,7 +5,7 @@ path: "/nl/trainmore-opzeggen/"
 description: "Zo zeg je Trainmore op via de app of het online contactformulier. Met de opzegtermijn van 1 maand, bevriezen en flexibele alternatieven."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Trainmore opzeggen"
 kicker: "Gids"
 ---
@@ -55,7 +55,7 @@ Verhoogt Trainmore de prijs, dan hoor je dat 30 dagen van tevoren per e-mail of 
 
 Wil je stoppen omdat je niet meer vast wilt zitten, of omdat je meer afwisseling zoekt? Dit zijn opties zonder lang contract:
 
-- **Trainmore Flex:** wil je blijven, maar niet meer vastzitten, dan kun je na je contract overstappen op Flex. Lees [alles over Trainmore](/nl/trainmore/).
+- **Gewoon blijven na je contract:** na een contract van 1 of 2 jaar loopt je lidmaatschap door tegen je eigen tarief en zeg je het elke maand op, met 1 maand opzegtermijn. Je hoeft dus niet over te stappen op Flex, dat duurder is. Lees [alles over Trainmore](/nl/trainmore/).
 - **Maandelijks opzegbaar in jouw stad:** zie de overzichten voor [Amsterdam](/nl/sporten-zonder-contract-amsterdam/), [Rotterdam](/nl/sporten-zonder-contract-rotterdam/), [Den Haag](/nl/sporten-zonder-contract-den-haag/), [Utrecht](/nl/sporten-zonder-contract-utrecht/), [Eindhoven](/nl/sporten-zonder-contract-eindhoven/), [Groningen](/nl/sporten-zonder-contract-groningen/) en [Haarlem](/nl/sporten-zonder-contract-haarlem/).
 
 ## Veelgestelde vragen

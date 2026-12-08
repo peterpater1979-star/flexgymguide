@@ -4,7 +4,7 @@ path: "/nl/sporten-als-student/"
 description: "Welke sportopties je als student hebt, wat bij welk rooster past, waarom ClassPass geen studentenkorting heeft en hoe je toch voordelig flexibel sport."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Sporten als student"
 kicker: "Gids"
 ---
@@ -37,7 +37,7 @@ Sommige sportscholen hebben een studentenlidmaatschap met een vaste lage prijs. 
 | | Studentenprijs | Voorwaarden |
 | --- | --- | --- |
 | **SportCity** | € 29,99/4 wkn | Contract van 1 jaar, geen inschrijfgeld, vanaf 16 jaar |
-| **Trainmore** | € 40 (Amsterdam Bos en Lommer) tot € 65 (Den Haag Savornin) per 4 wkn | Contract van 1 jaar, geen opstartkosten, geen korting per workout |
+| **Trainmore** | € 43 (Bussum) tot € 87 (Amsterdam Koninginneweg) per 4 wkn | Studentenprijs met een contract van 1 jaar (Home, december 2026), geen opstartkosten, € 1 korting per workout |
 
 De prijs kan per club verschillen. Vraag bij de club welk bewijs je nodig hebt dat je student bent. Wil je niet een jaar vastzitten, kijk dan naar [sporten zonder contract](/nl/sporten-zonder-contract-amsterdam/).
 

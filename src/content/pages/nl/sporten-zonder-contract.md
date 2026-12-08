@@ -22,7 +22,7 @@ Geen zin om je een jaar aan één sportschool te binden? In Nederland kun je ook
 | **ClassPass** | Op elk moment, zonder opzegtermijn | Vanaf € 19 per maand (credits) | Afwisseling bij studio’s en gyms |
 | **Basic-Fit Flex** | 4 weken opzegtermijn | Vanaf € 34,98 per 4 weken, plus € 19,99 inschrijving | Goedkoop en vaak trainen, veel clubs 24/7 |
 | **SportCity Flex** | Maandelijks | Verschilt per club, bijvoorbeeld City One Flex € 42,99 per 4 weken in Amsterdam Lijnbaansgracht | Sportschool met alle live groepslessen |
-| **Trainmore Flex** | Maandelijks | Verschilt per clublabel (Black, Red, Regular) | Premium sportschool met groepslessen |
+| **Trainmore Flex** | Maandelijks | Verschilt per club en toegangsniveau (Home, Area, City, Country) | Premium sportschool met groepslessen |
 | **Losse les of rittenkaart** | Niet nodig | Afhankelijk van de studio | Af en toe een les in je favoriete studio |
 
 <p class="klein">Prijzen van oktober en november 2026, overgenomen van onze pagina’s over elke aanbieder. De prijs kan per club verschillen. Controleer de actuele prijs altijd bij de aanbieder.</p>
@@ -71,7 +71,7 @@ SportCity heeft Flex, maandelijks opzegbaar, naast contracten van 3 maanden, 1 o
 
 <h2 id="trainmore">Trainmore Flex: maandelijks opzegbaar</h2>
 
-Trainmore heeft 56 clubs in Nederland. Met Flex zeg je maandelijks op; een contract van 1 jaar is € 20 per 4 weken goedkoper, 2 jaar € 27. Lees [Trainmore opzeggen](/nl/trainmore-opzeggen/).
+Trainmore heeft 56 clubs in Nederland. Met Flex zeg je maandelijks op; een contract van 1 jaar is € 20 per 4 weken goedkoper, 2 jaar € 27. Na een contract loopt je lidmaatschap door tegen je eigen prijs en is het maandelijks opzegbaar. De € 1 korting per workout krijg je ook met Flex. Lees [Trainmore opzeggen](/nl/trainmore-opzeggen/).
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/trainmore/">Alles over Trainmore</a>

@@ -130,7 +130,7 @@ In Alkmaar kost het standaardabonnement € 59 per maand voor 40 credits, en je 
 
 SportCity heeft twee clubs in Alkmaar. Alle live groepslessen zijn bij allebei inbegrepen.
 
-<div class="fotobanner smal foto-sportcity-3" role="img" aria-label="Krachtapparatuur en spiegels bij SportCity Alkmaar Bergerweg"><span class="fotocredit">Foto: Rachel Wood</span></div>
+<div class="fotobanner smal foto-sportcity-2" role="img" aria-label="Machines en halterschijven bij SportCity Alkmaar Bergerweg"><span class="fotocredit">Foto: Rachel Wood</span></div>
 
 **Bergerweg (Kees Boekestraat 2)** is een grote club met cardio- en krachtapparatuur, een functionele zone, een Booty Zone, plate-loaded apparatuur, 7 groepslesruimtes, een sauna, een zwembad, fysiotherapie en gratis parkeren. Er zijn lessen als spinning, pilates, boksen, yoga en buitenlessen. Reformer pilates zit in een aparte studio en is niet inbegrepen. Bij de Bergerweg kostte een lidmaatschap in december 2026, per 4 weken:
 
