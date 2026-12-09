@@ -22,7 +22,7 @@ kicker: "Guide ville Paris"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. 14 jours gratuits avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans de nombreux studios de la ville : yoga, pilates, boxe, salle et plus. Aussi valable à l’étranger. 14 jours gratuits avec 10 séances pour essayer.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-paris">Profitez de 10 séances gratuites en 14 jours</a>
@@ -37,7 +37,7 @@ Un abonnement à crédits pour réserver dans différents studios. 14 jours grat
 
 <h3 id="urban-sports-club-paris">Urban Sports Club</h3>
 
-Urban Sports Club est aussi présent à Paris. C’est un pass sport avec un prix fixe par mois : tu fais des check-ins dans des salles et studios partenaires.
+Pass sport à prix fixe par mois, avec des check-ins dans des salles et studios partenaires à Paris.
 
 <p class="usc-plan kort"><strong>Classic</strong> · 75 € par mois · 10 check-ins par mois · résiliable chaque mois</p>
 
@@ -53,10 +53,28 @@ Urban Sports Club est aussi présent à Paris. C’est un pass sport avec un pri
 
 ### Basic-Fit
 
-Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
+Salle à petit prix, souvent ouverte 24h/24. Flex sans engagement, d’autres formules aussi disponibles.
 
 <div class="knoppen">
 <a class="knop" href="/fr/basic-fit/">Voir Basic-Fit</a>
+</div>
+
+</div>
+
+<div id="ritm" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-ritm"><span>Salle avec cours</span></div>
+
+<h3 id="ritm-paris">RITM</h3>
+
+6 clubs à Paris avec un seul abonnement. Sans engagement dès 29,99 € par semaine, d’autres formules aussi disponibles.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Séance d’essai gratuite</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/fr/ritm/">Tout sur RITM</a>
 </div>
 
 </div>
@@ -107,24 +125,6 @@ Coachs et cours en petits groupes. À Paris : notamment Bastille, Saint-Germain,
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/wellness-sport-club/">Tout sur WellNess Sport Club</a>
-</div>
-
-</div>
-
-<div id="ritm" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-ritm"><span>Salle avec cours</span></div>
-
-<h3 id="ritm-paris">RITM</h3>
-
-À Paris, RITM a cinq clubs : Champs-Élysées, Ternes, La Fontaine, La Motte-Picquet et Saint-Germain, et un sixième juste à côté, à Boulogne-Billancourt. Tu paies à la semaine : Essentiel 24,99 € avec engagement de 52 semaines, Liberté 29,99 € sans engagement, plus 90 € de frais d’inscription.
-
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Une séance d’essai offerte</p>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/fr/ritm/">Tout sur RITM</a>
 </div>
 
 </div>
@@ -217,7 +217,7 @@ Dans le 20e, Liberty Gym a une salle avec musculation, cardio et coachs dans la 
 
 <div id="neoness" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle à petit prix</span></div>
+<div class="fotokop foto-neoness"><span>Salle à petit prix</span></div>
 
 <h3 id="neoness-paris">Neoness</h3>
 
@@ -231,7 +231,7 @@ Dans le 20e, Liberty Gym a une salle avec musculation, cardio et coachs dans la 
 
 <div id="magic-form" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle avec options</span></div>
+<div class="fotokop foto-magic-form"><span>Salle avec options</span></div>
 
 <h3 id="magic-form-paris">Magic Form</h3>
 
@@ -249,7 +249,7 @@ Dans le 20e, Liberty Gym a une salle avec musculation, cardio et coachs dans la 
 
 <div id="episod" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Studio boutique</span></div>
+<div class="fotokop foto-episod"><span>Studio boutique</span></div>
 
 <h3 id="episod-paris">EPISOD</h3>
 

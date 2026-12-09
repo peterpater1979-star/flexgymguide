@@ -118,7 +118,7 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 <div id="magic-form" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle avec options</span></div>
+<div class="fotokop foto-magic-form"><span>Salle avec options</span></div>
 
 <h3 id="magic-form-angers">Magic Form</h3>
 
@@ -136,7 +136,7 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 <div id="wefit-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle conviviale avec cours collectifs</span></div>
+<div class="fotokop foto-wefit-club"><span>Salle conviviale avec cours collectifs</span></div>
 
 <h3 id="wefit-club-angers">Wefit.club</h3>
 

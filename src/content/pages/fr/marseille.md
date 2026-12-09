@@ -149,7 +149,7 @@ Coachs et cours en petits groupes. À Marseille : notamment Vieux-Port, Joliette
 
 <div id="neoness" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle à petit prix</span></div>
+<div class="fotokop foto-neoness"><span>Salle à petit prix</span></div>
 
 <h3 id="neoness-marseille">Neoness</h3>
 
@@ -163,7 +163,7 @@ Coachs et cours en petits groupes. À Marseille : notamment Vieux-Port, Joliette
 
 <div id="vita-liberte" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle accessible</span></div>
+<div class="fotokop foto-vita-liberte"><span>Salle accessible</span></div>
 
 <h3 id="vita-liberte-marseille">Vita Liberté</h3>
 

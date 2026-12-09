@@ -149,7 +149,7 @@ Coachs et cours en petits groupes. À Nice : Promenade, Garibaldi, Gorbella et �
 
 <div id="vita-liberte" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle accessible</span></div>
+<div class="fotokop foto-vita-liberte"><span>Salle accessible</span></div>
 
 <h3 id="vita-liberte-nice">Vita Liberté</h3>
 

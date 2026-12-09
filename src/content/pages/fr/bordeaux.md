@@ -149,7 +149,7 @@ Près de Bordeaux, L’Appart Fitness a une salle à Talence. L’abonnement co�
 
 <div id="magic-form" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle avec options</span></div>
+<div class="fotokop foto-magic-form"><span>Salle avec options</span></div>
 
 <h3 id="magic-form-bordeaux">Magic Form</h3>
 

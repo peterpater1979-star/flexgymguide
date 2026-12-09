@@ -11,7 +11,7 @@ kicker: "Guide"
 zoekwoorden: "résiliation Wefit club, Wefit.club résilier, préavis Wefit"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Salle de sport"></div>
+<div class="fotobanner smal foto-wefit-club" role="img" aria-label="Cours collectif avec haltères"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
 Pour résilier Wefit.club, tu envoies une lettre recommandée avec accusé de réception à ton club. Le préavis est de 8 semaines à partir de la réception de ta lettre. La résiliation est gratuite.
 

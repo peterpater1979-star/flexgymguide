@@ -52,7 +52,7 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 <div id="magic-form" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle avec options</span></div>
+<div class="fotokop foto-magic-form"><span>Salle avec options</span></div>
 
 <h3 id="magic-form-troyes">Magic Form</h3>
 

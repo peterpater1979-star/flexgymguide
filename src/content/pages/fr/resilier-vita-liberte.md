@@ -11,7 +11,7 @@ kicker: "Guide"
 zoekwoorden: "résiliation Vita Liberté, Vita Liberte résilier, préavis Vita Liberté"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Salle de sport"></div>
+<div class="fotobanner smal foto-vita-liberte" role="img" aria-label="Homme avec un kettlebell"><span class="fotocredit">Foto: Olly</span></div>
 
 Pour résilier Vita Liberté, tu envoies une lettre recommandée avec accusé de réception à ton club et tu rends ta carte de membre. Avec ETUDIANT ou FULL, tu es engagé 52 semaines, puis le préavis est de 8 semaines. Avec FREEDOM, le préavis est de 4 semaines.
 

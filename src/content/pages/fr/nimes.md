@@ -99,7 +99,7 @@ Coachs et cours en petits groupes. À Nîmes : Nîmes Centre, Nîmes Ouest et Ma
 
 <div id="neoness" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle à petit prix</span></div>
+<div class="fotokop foto-neoness"><span>Salle à petit prix</span></div>
 
 <h3 id="neoness-nimes">Neoness</h3>
 

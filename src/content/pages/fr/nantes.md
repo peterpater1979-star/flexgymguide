@@ -22,7 +22,7 @@ kicker: "Guide ville Nantes"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. 14 jours gratuits avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans de nombreux studios de la ville : yoga, pilates, boxe, salle et plus. Aussi valable à l’étranger. 14 jours gratuits avec 10 séances pour essayer.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-nantes">Profitez de 10 séances gratuites en 14 jours</a>
@@ -53,10 +53,28 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 ### Basic-Fit
 
-Salle à petit prix, certains clubs ouverts 24h/24. À Nantes : notamment à Feydeau, passage Pommeraye et rue du Calvaire. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
+Salle à petit prix, certains clubs ouverts 24h/24. Flex sans engagement, d’autres formules aussi disponibles.
 
 <div class="knoppen">
 <a class="knop" href="/fr/basic-fit/">Voir Basic-Fit</a>
+</div>
+
+</div>
+
+<div id="ritm" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-ritm"><span>Salle avec cours</span></div>
+
+<h3 id="ritm-nantes">RITM</h3>
+
+2 clubs à Nantes avec un seul abonnement. Sans engagement dès 15,99 € par semaine, d’autres formules aussi disponibles.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Séance d’essai gratuite</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/fr/ritm/">Tout sur RITM</a>
 </div>
 
 </div>
@@ -107,24 +125,6 @@ Coachs et cours en petits groupes. À Nantes : notamment Hôtel-Dieu, Saint-Mihi
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/wellness-sport-club/">Tout sur WellNess Sport Club</a>
-</div>
-
-</div>
-
-<div id="ritm" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-ritm"><span>Salle avec cours</span></div>
-
-<h3 id="ritm-nantes">RITM</h3>
-
-À Nantes, RITM a deux clubs : Canclaux et Jules Verne. Tu paies à la semaine : Essentiel 12,99 € avec engagement de 52 semaines, Liberté 15,99 € sans engagement, plus 90 € de frais d’inscription.
-
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Une séance d’essai offerte</p>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/fr/ritm/">Tout sur RITM</a>
 </div>
 
 </div>
