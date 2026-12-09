@@ -385,15 +385,15 @@ Eén club in Amsterdam-Noord met fitness, groepslessen van spinning tot Hyrox, s
 <li><a href="/nl/rotterdam/"><strong>Rotterdam</strong></a> <span class="klein">ClassPass · Urban Sports Club · Trainmore · Basic-Fit · SportCity · BigGym · Anytime Fitness · Rostudios · Go!&nbsp;Health&nbsp;Clubs · fit20 · Sportfondsen</span></li>
 <li><a href="/nl/den-haag/"><strong>Den Haag</strong></a> <span class="klein">ClassPass · Urban Sports Club · Trainmore · Basic-Fit · SportCity · Anytime Fitness · Rostudios · fit20</span></li>
 <li><a href="/nl/utrecht/"><strong>Utrecht</strong></a> <span class="klein">ClassPass · Urban Sports Club · Trainmore · Basic-Fit · SportCity · BigGym · Rostudios · Dutch&nbsp;Gym · fit20</span></li>
-<li><a href="/nl/haarlem/"><strong>Haarlem</strong></a> <span class="klein">ClassPass · Trainmore · Basic-Fit · SportCity · fit20</span></li>
-<li><a href="/nl/leiden/"><strong>Leiden</strong></a> <span class="klein">ClassPass · Trainmore · SportCity · fit20</span></li>
-<li><a href="/nl/eindhoven/"><strong>Eindhoven</strong></a> <span class="klein">ClassPass · Trainmore · Basic-Fit · SportCity · fit20</span></li>
-<li><a href="/nl/groningen/"><strong>Groningen</strong></a> <span class="klein">ClassPass · Trainmore · Basic-Fit · SportCity · BigGym · Rostudios · fit20</span></li>
-<li><a href="/nl/alkmaar/"><strong>Alkmaar</strong></a> <span class="klein">ClassPass · Basic-Fit · SportCity · BigGym · fit20</span></li>
-<li><a href="/nl/arnhem/"><strong>Arnhem</strong></a> <span class="klein">ClassPass · Basic-Fit · fit20</span></li>
-<li><a href="/nl/nijmegen/"><strong>Nijmegen</strong></a> <span class="klein">ClassPass · Basic-Fit · BigGym · fit20</span></li>
-<li><a href="/nl/den-bosch/"><strong>Den Bosch</strong></a> <span class="klein">ClassPass · Basic-Fit</span></li>
-<li><a href="/nl/breda/"><strong>Breda</strong></a> <span class="klein">ClassPass · Basic-Fit · fit20</span></li>
+<li><a href="/nl/haarlem/"><strong>Haarlem</strong></a> <span class="klein">ClassPass · Urban&nbsp;Sports&nbsp;Club · Trainmore · Basic-Fit · SportCity · fit20</span></li>
+<li><a href="/nl/leiden/"><strong>Leiden</strong></a> <span class="klein">ClassPass · Urban&nbsp;Sports&nbsp;Club · Trainmore · SportCity · fit20</span></li>
+<li><a href="/nl/eindhoven/"><strong>Eindhoven</strong></a> <span class="klein">ClassPass · Urban&nbsp;Sports&nbsp;Club · Trainmore · Basic-Fit · SportCity · fit20</span></li>
+<li><a href="/nl/groningen/"><strong>Groningen</strong></a> <span class="klein">ClassPass · Urban&nbsp;Sports&nbsp;Club · Trainmore · Basic-Fit · SportCity · BigGym · Rostudios · fit20</span></li>
+<li><a href="/nl/alkmaar/"><strong>Alkmaar</strong></a> <span class="klein">ClassPass · Urban&nbsp;Sports&nbsp;Club · Basic-Fit · SportCity · BigGym · fit20</span></li>
+<li><a href="/nl/arnhem/"><strong>Arnhem</strong></a> <span class="klein">ClassPass · Urban&nbsp;Sports&nbsp;Club · Basic-Fit · fit20</span></li>
+<li><a href="/nl/nijmegen/"><strong>Nijmegen</strong></a> <span class="klein">ClassPass · Urban&nbsp;Sports&nbsp;Club · Basic-Fit · BigGym · fit20</span></li>
+<li><a href="/nl/den-bosch/"><strong>Den Bosch</strong></a> <span class="klein">ClassPass · Urban&nbsp;Sports&nbsp;Club · Basic-Fit</span></li>
+<li><a href="/nl/breda/"><strong>Breda</strong></a> <span class="klein">ClassPass · Urban&nbsp;Sports&nbsp;Club · Basic-Fit · fit20</span></li>
 </ul>
 
 </div>
