@@ -65,6 +65,30 @@ Een vaste prijs per maand voor check-ins bij meer dan 17.200 partnerlocaties.
 
 <div class="kolom kaart aanbiederkaart">
 
+<div class="fotokop foto-sportcity"><span>Sportschoolketen</span></div>
+
+### SportCity
+
+Gym met live groepslessen in heel Nederland. Kies City One (één club) of City Plus (121 clubs), met Flex maandelijks opzegbaar vanaf € 39,99 per 4 weken, of een contract van 3 maanden, 1 of 2 jaar.
+
+
+<div class="infoblok">
+<p class="proef"><span aria-hidden="true">✓</span> Dagpas via de club</p>
+<ul>
+<li>Goed als je één vaste plek wilt</li>
+<li>Flex: maandelijks opzegbaar, met een maand opzegtermijn</li>
+<li>Prijs verschilt per club</li>
+</ul>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/nl/sportcity/">Alles over SportCity</a>
+</div>
+
+</div>
+
+<div class="kolom kaart aanbiederkaart">
+
 <div class="fotokop foto-basic-fit"><span>Voordelig sporten</span></div>
 
 ### Basic-Fit
@@ -85,6 +109,10 @@ Voordelige sportschoolketen met ongeveer 250 clubs in Nederland, veel daarvan da
 </div>
 
 </div>
+
+</div>
+
+<div class="kolommen vier">
 
 <div class="kolom kaart aanbiederkaart">
 
@@ -108,34 +136,6 @@ Een lidmaatschap met gym en groepslessen in 53 clubs in heel Nederland. Met een 
 <a class="knop knop-rand" href="/nl/trainmore/">Alles over Trainmore</a>
 </div>
 
-
-</div>
-
-</div>
-
-<div class="kolommen vier">
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-sportcity"><span>Sportschoolketen</span></div>
-
-### SportCity
-
-Gym met live groepslessen in heel Nederland. Kies City One (één club) of City Plus (121 clubs), met Flex maandelijks opzegbaar vanaf € 39,99 per 4 weken, of een contract van 3 maanden, 1 of 2 jaar.
-
-
-<div class="infoblok">
-<p class="proef"><span aria-hidden="true">✓</span> Dagpas via de club</p>
-<ul>
-<li>Goed als je één vaste plek wilt</li>
-<li>Flex: maandelijks opzegbaar, met een maand opzegtermijn</li>
-<li>Prijs verschilt per club</li>
-</ul>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/nl/sportcity/">Alles over SportCity</a>
-</div>
 
 </div>
 
