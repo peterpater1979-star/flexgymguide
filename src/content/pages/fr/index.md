@@ -254,7 +254,7 @@ Surtout en Île-de-France, avec accès à environ 270 clubs Neoness et Keepcool.
 6 clubs à Paris et Boulogne, 2 à Nantes. Tu paies à la semaine : à Paris 24,99 € avec engagement de 52 semaines, ou 29,99 € sans engagement.
 
 <div class="infoblok">
-<p class="proef"><span aria-hidden="true">✓</span> Une séance d’essai offerte</p>
+<p class="proef"><span aria-hidden="true">✓</span> Séance d’essai gratuite</p>
 <ul>
 <li>Idéal si tu veux payer à la semaine</li>
 <li>Pass jour, semaine ou mois sans abonnement</li>
