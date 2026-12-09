@@ -160,7 +160,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .fotobanner.smal.foto-l-orange-bleue-2 { --foto: url(/img/foto/l-orange-bleue-2.webp); background-position: 50% 45%; }
 .foto-l-orange-bleue { --foto: url(/img/foto/l-orange-bleue.webp); --foto-pos: 50% 25%; background-position: 50% 25%; }
 .foto-ritm { --foto: url(/img/foto/ritm.webp); }
-.fotokop.foto-ritm { --foto: url(/img/foto/ritm-tegel.webp); --foto-pos: 50% 8%; background-position: 50% 8%; }
+.fotokop.foto-ritm { --foto: url(/img/foto/ritm-tegel.webp); --foto-pos: 50% 30%; background-position: 50% 30%; }
 .fotobanner.smal.foto-ritm-2 { --foto: url(/img/foto/ritm-2.webp); height: 340px; background-position: center 60%; }
 .fotobanner.smal.foto-ritm-3 { --foto: url(/img/foto/ritm-3.webp); height: 340px; background-position: center 55%; }
 .foto-gigafit { --foto: url(/img/foto/gigafit.webp); }
