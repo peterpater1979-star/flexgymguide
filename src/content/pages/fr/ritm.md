@@ -19,7 +19,7 @@ RITM est une chaîne de salles de sport avec 6 clubs à Paris et Boulogne-Billan
 | --- | --- |
 | **Type** | Salle de sport avec musculation, cardio et cours collectifs, ouverte 7j/7 |
 | **Clubs** | 6 à Paris et Boulogne-Billancourt, 2 à Nantes |
-| **Avec engagement** | Essentiel : 24,99 € par semaine à Paris (environ 3,57 € par jour), 12,99 € à Nantes, engagement de 52 semaines |
+| **Avec engagement** | Essentiel : 24,99 € par semaine à Paris (environ 3,57 € par jour), 12,99 € à Nantes (environ 1,86 € par jour), engagement de 52 semaines |
 | **Sans engagement** | <span class="ja" aria-hidden="true">✓</span> Liberté : 29,99 € par semaine à Paris, 15,99 € à Nantes |
 | **Frais d’inscription** | 90 € |
 | **Sans abonnement** | <span class="ja" aria-hidden="true">✓</span> Pass jour, semaine ou mois, à Paris dès 30 € la journée, à Nantes dès 25 € |
@@ -113,9 +113,9 @@ ROD, ce sont des cours à haute intensité en petits groupes : HYROX Training, b
 | Ville | Clubs |
 | --- | --- |
 | [Paris](/fr/paris/) | Champs-Élysées (76 avenue des Champs-Élysées), Ternes (71 avenue des Ternes), La Fontaine (56 rue Jean de La Fontaine), La Motte-Picquet (62 avenue de La Motte-Picquet), Saint-Germain (71 boulevard Saint-Germain), et Boulogne-Billancourt juste à côté (18 rue de la Saussière) |
-| [Nantes](/fr/nantes/) | Canclaux, Jules Verne |
+| [Nantes](/fr/nantes/) | Canclaux (7 rue Clémence Royer, piscine), Jules Verne (14 boulevard Jules Verne, piscine) |
 
-À Paris, les clubs sont ouverts du lundi au vendredi de 7 h à 22 h, et le samedi et le dimanche de 9 h à 19 h. Les jours fériés aux horaires du dimanche (sauf le 1er janvier, le 1er mai et le 25 décembre).
+À Paris, les clubs sont ouverts du lundi au vendredi de 7 h à 22 h, et le samedi et le dimanche de 9 h à 19 h. À Nantes, Jules Verne est ouvert du lundi au vendredi de 9 h à 21 h 30, le samedi de 9 h à 18 h 30 et le dimanche de 9 h 30 à 13 h ; Canclaux du lundi au vendredi de 8 h 30 à 21 h 30, le samedi de 9 h à 14 h et le dimanche de 9 h 30 à 13 h. Les jours fériés aux horaires du dimanche (sauf le 1er janvier, le 1er mai et le 25 décembre).
 
 <h2 id="resilier">Suspendre et résilier</h2>
 
