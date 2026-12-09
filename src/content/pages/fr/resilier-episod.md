@@ -11,7 +11,7 @@ kicker: "Guide"
 zoekwoorden: "résiliation Episod, Episod résilier abonnement"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Studio de sport"></div>
+<div class="fotobanner smal foto-episod" role="img" aria-label="Femme en cours de barre au sol"><span class="fotocredit">Foto: Ali Alcantara</span></div>
 
 Pour résilier ton abonnement EPISOD, tu envoies une lettre recommandée avec accusé de réception ou un e-mail à EPISOD, avec un préavis de trois semaines. Pendant ton engagement de 3 ou 12 mois, la résiliation ne prend effet qu'à la fin de cet engagement.
 
