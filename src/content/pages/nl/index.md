@@ -282,30 +282,6 @@ Circuittraining van 30 minuten op slimme apparaten, met een coach erbij, in 22 p
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-dutch-gym"><span>24/7 met wellness</span></div>
-
-### Dutch Gym
-
-Drie clubs in Utrecht die dag en nacht open zijn, met groepslessen en sauna. Premium vanaf € 60,95 per 4 weken, Flex € 74,95 per maand.
-
-
-<div class="infoblok">
-<p class="proef"><span aria-hidden="true">✓</span> Dagpas € 15</p>
-<ul>
-<li>Goed als je ook wellness wilt</li>
-<li>Flex: zonder contract</li>
-<li>Alleen in Utrecht</li>
-</ul>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/nl/dutch-gym/">Alles over Dutch Gym</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
 <div class="fotokop foto-fit20"><span>Personal training</span></div>
 
 ### fit20
