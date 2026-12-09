@@ -61,6 +61,24 @@ Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaine
 
 </div>
 
+<div id="ritm" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-ritm"><span>Salle avec cours</span></div>
+
+<h3 id="ritm-paris">RITM</h3>
+
+À Paris, RITM a cinq clubs : Champs-Élysées, Ternes, La Fontaine, La Motte-Picquet et Saint-Germain, et un sixième juste à côté, à Boulogne-Billancourt. Tu paies à la semaine : Essentiel 24,99 € avec engagement de 52 semaines, Liberté 29,99 € sans engagement, plus 90 € de frais d’inscription.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Une séance d’essai offerte</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/fr/ritm/">Tout sur RITM</a>
+</div>
+
+</div>
+
 <div class="kolom kaart">
 
 <div class="fotokop foto-fitness-park"><span>Salle avec cours</span></div>
@@ -107,24 +125,6 @@ Coachs et cours en petits groupes. À Paris : notamment Bastille, Saint-Germain,
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/wellness-sport-club/">Tout sur WellNess Sport Club</a>
-</div>
-
-</div>
-
-<div id="ritm" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-ritm"><span>Salle avec cours</span></div>
-
-<h3 id="ritm-paris">RITM</h3>
-
-À Paris, RITM a cinq clubs : Champs-Élysées, Ternes, La Fontaine, La Motte-Picquet et Saint-Germain, et un sixième juste à côté, à Boulogne-Billancourt. Tu paies à la semaine : Essentiel 24,99 € avec engagement de 52 semaines, Liberté 29,99 € sans engagement, plus 90 € de frais d’inscription.
-
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Une séance d’essai offerte</p>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/fr/ritm/">Tout sur RITM</a>
 </div>
 
 </div>
