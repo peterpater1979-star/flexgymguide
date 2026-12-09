@@ -9,7 +9,7 @@ crumb: "RITM"
 kicker: "Fournisseur : salle de sport"
 ---
 
-<div class="fotobanner smal foto-ritm" role="img" aria-label="Salle de sport"></div>
+<div class="fotobanner smal foto-ritm" role="img" aria-label="Espace cardio et musculation chez RITM La Motte-Picquet, vu d’en haut"><span class="fotocredit">© RITM sportclub</span></div>
 
 RITM est une chaîne de salles de sport avec 6 clubs à Paris et Boulogne-Billancourt et 2 clubs à Nantes. Tu paies ton abonnement à la semaine, avec un engagement de 52 semaines ou sans engagement. Pas envie d’un abonnement ? Il existe aussi des pass pour un jour, une semaine ou plusieurs mois.
 
@@ -43,6 +43,8 @@ RITM est une chaîne de salles de sport avec 6 clubs à Paris et Boulogne-Billan
 
 Avec les deux abonnements, tu as accès à tous les clubs RITM de ta ville (6 à Paris, 2 à Nantes), à tous les espaces sportifs et aux cours collectifs, sauf les cours ROD (et à Nantes les cours Aqua). Tu réserves tes cours dans l’application RITM. Tu paies chaque semaine : à Paris, Liberté revient donc à environ 130 € par mois, à Nantes à environ 69 €. En plus de l’abonnement, tu paies 90 € de frais d’inscription. Tu t’inscris directement au club.
 
+<div class="fotobanner smal foto-ritm-2" role="img" aria-label="Espace fonctionnel avec piste de sprint chez RITM Champs-Élysées"><span class="fotocredit">© RITM sportclub</span></div>
+
 <h2 id="pass">Les pass, sans abonnement</h2>
 
 | Pass | Paris | Nantes |
@@ -59,6 +61,8 @@ Avec un pass, tu as accès à tous les espaces sportifs, sauf les cours ROD.
 <h2 id="rod">Le club ROD</h2>
 
 ROD, ce sont des cours à haute intensité en petits groupes : HYROX Training, bootcamp, cross-training. Ces cours ne sont pas compris dans l’abonnement : tu prends l’option Club ROD - HYROX en plus. À Paris, les cours ROD ont lieu à Ternes, Champs-Élysées, La Motte-Picquet et Saint-Germain.
+
+<div class="fotobanner smal foto-ritm-3" role="img" aria-label="Espace HYROX chez RITM Ternes"><span class="fotocredit">© RITM sportclub</span></div>
 
 <h2 id="villes">Où sont les clubs ?</h2>
 
