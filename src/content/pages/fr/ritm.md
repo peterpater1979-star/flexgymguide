@@ -23,7 +23,7 @@ RITM est une chaîne de salles de sport avec 6 clubs à Paris et Boulogne-Billan
 | **Sans engagement** | <span class="ja" aria-hidden="true">✓</span> Liberté : 29,99 € par semaine à Paris, 15,99 € à Nantes |
 | **Frais d’inscription** | 90 € |
 | **Sans abonnement** | <span class="ja" aria-hidden="true">✓</span> Pass jour, semaine ou mois, à Paris dès 30 € la journée, à Nantes dès 25 € |
-| **Essayer** | <span class="ja" aria-hidden="true">✓</span> Une séance d’essai offerte |
+| **Essayer** | <span class="ja" aria-hidden="true">✓</span> Une séance d’essai offerte, dans chaque club à Paris et à Nantes |
 | **Plusieurs clubs** | <span class="ja" aria-hidden="true">✓</span> Tous les clubs de ta ville |
 
 <p class="klein">Source : <a href="https://ritm-sport.fr/pages/tarifs-ritm-paris">ritm-sport.fr</a> (novembre 2026). Vérifie toujours les prix actuels avec RITM.</p>
@@ -31,6 +31,10 @@ RITM est une chaîne de salles de sport avec 6 clubs à Paris et Boulogne-Billan
 <div class="knoppen">
 <a class="knop knop-rand" href="https://ritm-sport.fr/">Voir le site de RITM</a>
 </div>
+
+<h2 id="essai">Essayer avant de s’inscrire</h2>
+
+RITM offre une séance d’essai dans chacun de ses clubs. Tu réserves ton créneau en ligne, tu visites le club avec l’équipe et tu t’entraînes gratuitement. L’équipe te conseille ensuite entre Essentiel, Liberté ou un pass. Réserve ta séance d’essai pour [Paris](https://essai-paris.ritm-sport.fr/) ou pour [Nantes](https://essai-nantes.ritm-sport.fr/).
 
 <h2 id="formules">Les abonnements</h2>
 
@@ -178,6 +182,13 @@ Idéal si tu aimes varier les studios et que tu fais du sport une à trois fois 
 <summary>RITM est-il sans engagement ?</summary>
 
 Oui, avec l’abonnement Hebdomadaire Liberté. Tu résilies avec un préavis d’un mois, et tu peux suspendre ton abonnement chaque mois dans l’application. L’abonnement Essentiel t’engage pour 52 semaines, sans suspension possible.
+
+</details>
+
+<details>
+<summary>Puis-je essayer RITM avant de m’inscrire ?</summary>
+
+Oui. RITM offre une séance d’essai dans chacun de ses clubs, à Paris comme à Nantes. Tu la réserves en ligne sur le site de RITM, puis tu choisis ta formule avec l’équipe du club.
 
 </details>
 
