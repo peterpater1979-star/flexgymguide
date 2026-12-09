@@ -139,52 +139,6 @@ Een lidmaatschap met gym en groepslessen in 53 clubs in heel Nederland. Met een 
 
 </div>
 
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-saints-stars"><span>Boutique studio</span></div>
-
-### Saints & Stars
-
-Lessen in kleine groepen op vier plekken in Amsterdam. Gold vanaf € 139 per 4 weken met een jaar, of per les met credits.
-
-
-<div class="infoblok">
-<p class="proef"><span aria-hidden="true">✓</span> Nieuwe klanten: 3 lessen voor € 30</p>
-<ul>
-<li>Goed als je veel lessen wilt</li>
-<li>Flex: 4 weken opzegtermijn</li>
-<li>Ook losse lessen met credits</li>
-</ul>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/nl/saints-stars/">Alles over Saints & Stars</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-vondelgym"><span>Sportschool met lessen</span></div>
-
-### Vondelgym
-
-Drie gyms in Amsterdam met kracht, (kick)boksen, yoga en hardlopen. Regular € 84,50 per 4 weken, alleen gym vanaf € 51,50.
-
-
-<div class="infoblok">
-<ul>
-<li>Goed als je van boksen en kracht houdt</li>
-<li>Per 4 weken opzegbaar</li>
-<li>Dagpas om eerst te proberen</li>
-</ul>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/nl/vondelgym/">Alles over Vondelgym</a>
-</div>
-
-</div>
 
 <div class="kolom kaart aanbiederkaart">
 
