@@ -37,7 +37,7 @@ Un abonnement à crédits pour réserver dans différents studios. 14 jours grat
 
 <h3 id="urban-sports-club-paris">Urban Sports Club</h3>
 
-Urban Sports Club est aussi présent à Paris. C’est un pass sport avec un prix fixe par mois : tu fais des check-ins dans des salles et studios partenaires.
+Pass sport à prix fixe par mois, avec des check-ins dans des salles et studios partenaires à Paris.
 
 <p class="usc-plan kort"><strong>Classic</strong> · 75 € par mois · 10 check-ins par mois · résiliable chaque mois</p>
 
@@ -53,7 +53,7 @@ Urban Sports Club est aussi présent à Paris. C’est un pass sport avec un pri
 
 ### Basic-Fit
 
-Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
+Salle à petit prix, souvent ouverte 24h/24. Flex sans engagement, d’autres formules aussi disponibles.
 
 <div class="knoppen">
 <a class="knop" href="/fr/basic-fit/">Voir Basic-Fit</a>

@@ -53,7 +53,7 @@ Pass sport à prix fixe par mois, avec des check-ins dans les salles et studios 
 
 ### Basic-Fit
 
-Salle à petit prix, certains clubs ouverts 24h/24. À Nantes : notamment à Feydeau, passage Pommeraye et rue du Calvaire. Dès 24,99 € toutes les 4 semaines sur un an, ou Flex sans engagement.
+Salle à petit prix, certains clubs ouverts 24h/24. Flex sans engagement, d’autres formules aussi disponibles.
 
 <div class="knoppen">
 <a class="knop" href="/fr/basic-fit/">Voir Basic-Fit</a>
