@@ -350,30 +350,6 @@ Zwembaden en sportcentra op ongeveer 90 plekken, een deel met fitness en groepsl
 </div>
 
 </div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-the-crunch"><span>Fitness en healthclub</span></div>
-
-### The Crunch
-
-Eén club in Amsterdam-Noord met fitness, groepslessen van spinning tot Hyrox, sauna en een fysiotherapeut. Crunch Classic € 69,95 per maand, dagkaart € 20.
-
-<div class="infoblok">
-<p class="proef"><span aria-hidden="true">✓</span> Gratis proefles</p>
-<ul>
-<li>Goed als je in Noord woont of werkt</li>
-<li>Goed als je ook sauna wilt</li>
-<li>Gratis parkeren (90 minuten)</li>
-</ul>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/nl/the-crunch/">Alles over The Crunch</a>
-</div>
-
-</div>
-
 </div>
 
 <div id="steden">
