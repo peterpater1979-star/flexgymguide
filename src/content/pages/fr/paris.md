@@ -67,7 +67,7 @@ Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaine
 
 <h3 id="ritm-paris">RITM</h3>
 
-À Paris, RITM a cinq clubs : Champs-Élysées, Ternes, La Fontaine, La Motte-Picquet et Saint-Germain, et un sixième juste à côté, à Boulogne-Billancourt. Tu paies à la semaine : Essentiel 24,99 € avec engagement de 52 semaines, Liberté 29,99 € sans engagement, plus 90 € de frais d’inscription.
+6 clubs à Paris avec un seul abonnement. Sans engagement dès 29,99 € par semaine, d’autres formules aussi disponibles.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Séance d’essai gratuite</p>

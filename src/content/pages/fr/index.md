@@ -251,14 +251,10 @@ Surtout en Île-de-France, avec accès à environ 270 clubs Neoness et Keepcool.
 
 ### RITM
 
-6 clubs à Paris et Boulogne, 2 à Nantes. Tu paies à la semaine : à Paris 24,99 € avec engagement de 52 semaines, ou 29,99 € sans engagement.
+6 clubs à Paris, 2 à Nantes. Sans engagement dès 29,99 € par semaine à Paris, d’autres formules aussi disponibles.
 
 <div class="infoblok">
 <p class="proef"><span aria-hidden="true">✓</span> Séance d’essai gratuite</p>
-<ul>
-<li>Idéal si tu veux payer à la semaine</li>
-<li>Pass jour, semaine ou mois sans abonnement</li>
-</ul>
 </div>
 
 <div class="knoppen">

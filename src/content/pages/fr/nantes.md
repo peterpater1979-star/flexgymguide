@@ -67,7 +67,7 @@ Salle à petit prix, certains clubs ouverts 24h/24. À Nantes : notamment à Fey
 
 <h3 id="ritm-nantes">RITM</h3>
 
-À Nantes, RITM a deux clubs : Canclaux et Jules Verne. Tu paies à la semaine : Essentiel 12,99 € avec engagement de 52 semaines, Liberté 15,99 € sans engagement, plus 90 € de frais d’inscription.
+2 clubs à Nantes avec un seul abonnement. Sans engagement dès 15,99 € par semaine, d’autres formules aussi disponibles.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Séance d’essai gratuite</p>
