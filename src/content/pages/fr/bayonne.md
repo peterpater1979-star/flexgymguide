@@ -83,7 +83,7 @@ Salle à petit prix, certains clubs ouverts 24h/24. À Bayonne : rue Arnaud-Dét
 
 <div id="vita-liberte" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle accessible</span></div>
+<div class="fotokop foto-vita-liberte"><span>Salle accessible</span></div>
 
 <h3 id="vita-liberte-bayonne">Vita Liberté</h3>
 

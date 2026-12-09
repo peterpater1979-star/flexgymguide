@@ -149,7 +149,7 @@ Au Mans, Gigafit a un club au nord, à Saint-Pavace : de 30 € (étudiants) à 
 
 <div id="wefit-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle conviviale avec cours collectifs</span></div>
+<div class="fotokop foto-wefit-club"><span>Salle conviviale avec cours collectifs</span></div>
 
 <h3 id="wefit-club-le-mans">Wefit.club</h3>
 

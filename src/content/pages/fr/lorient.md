@@ -118,7 +118,7 @@ Coachs et cours en petits groupes. Dès 29,99 € toutes les 4 semaines sur un a
 
 <div id="wefit-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle conviviale avec cours collectifs</span></div>
+<div class="fotokop foto-wefit-club"><span>Salle conviviale avec cours collectifs</span></div>
 
 <h3 id="wefit-club-lorient">Wefit.club</h3>
 

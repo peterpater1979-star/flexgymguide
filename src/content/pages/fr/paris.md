@@ -217,7 +217,7 @@ Dans le 20e, Liberty Gym a une salle avec musculation, cardio et coachs dans la 
 
 <div id="neoness" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle à petit prix</span></div>
+<div class="fotokop foto-neoness"><span>Salle à petit prix</span></div>
 
 <h3 id="neoness-paris">Neoness</h3>
 
@@ -231,7 +231,7 @@ Dans le 20e, Liberty Gym a une salle avec musculation, cardio et coachs dans la 
 
 <div id="magic-form" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle avec options</span></div>
+<div class="fotokop foto-magic-form"><span>Salle avec options</span></div>
 
 <h3 id="magic-form-paris">Magic Form</h3>
 
@@ -249,7 +249,7 @@ Dans le 20e, Liberty Gym a une salle avec musculation, cardio et coachs dans la 
 
 <div id="episod" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Studio boutique</span></div>
+<div class="fotokop foto-episod"><span>Studio boutique</span></div>
 
 <h3 id="episod-paris">EPISOD</h3>
 

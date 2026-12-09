@@ -84,7 +84,7 @@ Salle à petit prix, souvent ouverte 24h/24. Dès 24,99 € toutes les 4 semaine
 
 <div id="wefit-club" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Salle conviviale avec cours collectifs</span></div>
+<div class="fotokop foto-wefit-club"><span>Salle conviviale avec cours collectifs</span></div>
 
 <h3 id="wefit-club-tours">Wefit.club</h3>
 
