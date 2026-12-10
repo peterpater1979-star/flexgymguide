@@ -52,6 +52,12 @@ OP3 Studios in Rottingdean for reformer Pilates, Three Sixty Fitness in Shoreham
 
 <h2 id="types">By type of workout</h2>
 
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_01.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_01.jpg" alt="Mat pilates" width="640" height="427" loading="lazy"><figcaption>Mat pilates</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_08.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Photos: ClassPass</span></span><figcaption>Gym</figcaption></figure>
+</div>
+
 A selection of studios for each type of workout. You'll find all studios on ClassPass.
 
 - **Reformer Pilates:** among others, Reformer Collective, Humankind, Pilates@BN1, Barefoot Pilates, Reform Rituals, Align Studio, Iona Studio and OP3 Studios

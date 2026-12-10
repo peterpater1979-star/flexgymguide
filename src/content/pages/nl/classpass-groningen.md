@@ -46,6 +46,12 @@ Yoga en pilates bij Yogacentrum NovaStrada in Roden.
 
 <h2 id="sporten">Per sport</h2>
 
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/cycling_01.jpg" alt="Spinning" width="640" height="427" loading="lazy"><figcaption>Spinning</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/hiit_02.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_07.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Foto's: ClassPass</span></span><figcaption>Gym</figcaption></figure>
+</div>
+
 Per sport een selectie van studio's. Klik op de sport om alle studio's op ClassPass te zien.
 
 - **[Spinning](https://classpass.com/search/groningen/cycling-classes/6HAYfjFyxiT):** onder andere Rocycle bij Rostudios en Cyber cycle

@@ -61,6 +61,12 @@ Reformer-pilates bij Rostudios Noord aan de Klaprozenweg, yoga bij HAVEN aan de 
 
 <h2 id="sporten">Per sport</h2>
 
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/reformer_01.jpg" alt="Reformer pilates" width="640" height="427" loading="lazy"><figcaption>Reformer pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_03.jpg" alt="Spinning" width="640" height="427" loading="lazy"><figcaption>Spinning</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_06.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Foto's: ClassPass</span></span><figcaption>Gym</figcaption></figure>
+</div>
+
 Per sport een selectie van studio's. Klik op de sport om alle studio's op ClassPass te zien.
 
 - **[Pilates](https://classpass.com/search/amsterdam/pilates-classes/5CLFCLsyoY3):** onder andere PLTS, CORE40, Studio 191, PILAT3S, KC Move Studio, Rostudios (Roform), Reformé Pilates Studio en Bluebirds

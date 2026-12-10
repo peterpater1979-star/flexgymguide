@@ -57,6 +57,12 @@ TRIB3 in Beacon South Quarter and Cherrywood, hot yoga at 360 Hot Yoga, HIIT at 
 
 <h2 id="workouts">By type of workout</h2>
 
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/hiit_01.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_05.jpg" alt="Reformer pilates" width="640" height="427" loading="lazy"><figcaption>Reformer pilates</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_05.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Photos: ClassPass</span></span><figcaption>Gym</figcaption></figure>
+</div>
+
 For each type of workout, a selection of studios. Click the name of the workout to see all studios on ClassPass.
 
 - **[Yoga](https://classpass.com/search/dublin/yoga-classes/6MCuhS1qJx7):** among others yogahub, Yoga Dublin, Luuma, The Space Between, Yoga Lab Dublin, The elbowroom, Yoga Yard, 360 Hot Yoga, The Yoga Lounge and James Yoga Flow
