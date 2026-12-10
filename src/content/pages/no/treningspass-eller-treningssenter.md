@@ -11,7 +11,7 @@ crumb: "Treningspass eller senter?"
 kicker: "Guide"
 ---
 
-<div class="fotobanner foto-gewichten" role="img" aria-label="Vektskiver på et treningssenter"></div>
+<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Vektskiver på et treningssenter"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 Det finnes to måter å trene på uten å være bundet til ett lite studio: et treningspass som fungerer på mange studioer, eller et medlemskap i en treningssenterkjede med sentre over hele byen. Begge kan være riktig valg. Det avhenger mest av hvor ofte du trener og hvor mye variasjon du vil ha.
 
@@ -38,6 +38,8 @@ Med et treningspass betaler du hver måned og får kreditter. Dem bruker du til 
 - Populære timer i rushtiden koster flere kreditter
 
 [Alt om ClassPass](/no/classpass/)
+
+<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Vektskiver på et treningssenter"><span class="fotocredit">Foto: cottonbro studio</span></div>
 
 <h2 id="medlemskap">Slik fungerer et medlemskap</h2>
 

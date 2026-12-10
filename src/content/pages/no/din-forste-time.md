@@ -11,7 +11,7 @@ kicker: "Guide"
 noindex: true
 ---
 
-<div class="fotobanner smal foto-eerste-les" role="img" aria-label="Trening på treningssenter"></div>
+<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Trening på treningssenter"><span class="fotocredit">Foto: Karola G</span></div>
 
 En første time på et nytt studio kan føles litt skummelt, særlig når du prøver et treningspass eller en prøvetime og ikke kjenner stedet ennå. Med de riktige tingene i sekken og noen enkle vaner blir det første besøket mye enklere.
 
@@ -61,6 +61,8 @@ Sko med flat, fast såle til knebøy og løft. Et håndkle til benkene og klær 
 </div>
 
 </div>
+
+<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Trening på treningssenter"><span class="fotocredit">Foto: Mart Production</span></div>
 
 <h2 id="tips">Fem tips til det første besøket</h2>
 

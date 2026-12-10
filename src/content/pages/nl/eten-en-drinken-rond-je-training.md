@@ -9,7 +9,7 @@ crumb: "Eten en drinken rond je training"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-eten-en-drinken" role="img" aria-label="Halters en drinkfles"></div>
+<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Halters en drinkfles"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 Je hoeft geen voedingsschema te volgen om lekker te trainen. Met een fles water, iets kleins te eten op het juiste moment en een snack voor daarna kom je al een heel eind. In deze gids lees je wat veel sporters meenemen, en wat je gerust kunt overslaan.
 
@@ -38,6 +38,8 @@ Train je liever niet op een lege maag, eet dan een uur tot anderhalf uur van tev
 - Een muesli- of graanreep
 
 Train je 's ochtends vroeg? Dan vinden veel mensen een halve banaan of een paar slokken sap al genoeg.
+
+<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Halters en drinkfles"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 <h2 id="na">Na de training: gewoon een goede maaltijd</h2>
 

@@ -10,7 +10,7 @@ kicker: "Guide"
 noindex: true
 ---
 
-<div class="fotobanner smal foto-eten-en-drinken" role="img" aria-label="Manualer og drikkeflaske"></div>
+<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Manualer og drikkeflaske"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 Du trenger ingen kostplan for å få en god økt. En flaske vann, litt å spise til riktig tid og et mellommåltid til etterpå kommer du langt med. I denne guiden leser du hva mange tar med seg, og hva du trygt kan droppe.
 
@@ -38,6 +38,8 @@ Trener du helst ikke på tom mage, spis noe lite en til halvannen time før. Ful
 - En müslibar
 
 Trener du tidlig om morgenen? Mange synes en halv banan eller noen slurker juice holder.
+
+<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Manualer og drikkeflaske"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 <h2 id="etter">Etter treningen: bare et godt måltid</h2>
 

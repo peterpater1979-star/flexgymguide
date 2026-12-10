@@ -10,7 +10,7 @@ crumb: "Pass sport ou abonnement ?"
 kicker: "Guide"
 ---
 
-<div class="fotobanner foto-gewichten" role="img" aria-label="Disques de musculation dans une salle"></div>
+<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Disques de musculation dans une salle"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 Il y a deux façons de faire du sport sans être lié à un seul petit studio : un pass sport valable dans de nombreux studios, ou un abonnement dans une chaîne de salles présente dans toute la ville. Les deux peuvent être le bon choix. Tout dépend surtout de la fréquence de tes séances et de la variété que tu cherches.
 
@@ -42,6 +42,8 @@ Avec un pass sport, tu paies chaque mois et tu reçois des crédits. Tu les util
 - Les cours populaires aux heures de pointe coûtent plus de crédits
 
 [Tout sur ClassPass](/fr/classpass/)
+
+<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Disques de musculation dans une salle"><span class="fotocredit">Foto: cottonbro studio</span></div>
 
 <h2 id="abonnement">Comment fonctionne un abonnement en salle</h2>
 

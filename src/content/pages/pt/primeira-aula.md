@@ -10,7 +10,7 @@ crumb: "A tua primeira aula"
 kicker: "Guia"
 ---
 
-<div class="fotobanner smal foto-eerste-les" role="img" aria-label="Treino no ginásio"></div>
+<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Treino no ginásio"><span class="fotocredit">Foto: Karola G</span></div>
 
 Uma primeira aula num estúdio novo pode intimidar, sobretudo quando estás a experimentar um passe desportivo ou uma aula experimental e ainda não conheces o sítio. Com as coisas certas no saco e alguns hábitos simples, a tua primeira visita fica muito mais fácil.
 
@@ -60,6 +60,8 @@ Calçado de sola lisa e firme para agachamentos e levantamentos. Uma toalha para
 </div>
 
 </div>
+
+<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Treino no ginásio"><span class="fotocredit">Foto: Mart Production</span></div>
 
 <h2 id="dicas">Cinco dicas para a tua primeira visita</h2>
 

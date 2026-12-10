@@ -11,7 +11,7 @@ kicker: "Guide"
 noindex: true
 ---
 
-<div class="fotobanner smal foto-eerste-les" role="img" aria-label="Træning i fitnesscenter"></div>
+<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Træning i fitnesscenter"><span class="fotocredit">Foto: Karola G</span></div>
 
 En første time i et nyt studie kan virke lidt overvældende, især når du prøver et træningspas eller en prøvetime og ikke kender stedet endnu. Med de rigtige ting i tasken og nogle få enkle vaner bliver dit første besøg meget nemmere.
 
@@ -61,6 +61,8 @@ Sko med en flad, fast sål til squats og løft. Et håndklæde til bænkene og t
 </div>
 
 </div>
+
+<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Træning i fitnesscenter"><span class="fotocredit">Foto: Mart Production</span></div>
 
 <h2 id="tips">Fem tips til dit første besøg</h2>
 
