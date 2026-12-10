@@ -84,7 +84,8 @@ Per sport een selectie van studio's. Klik op de sport om alle studio's op ClassP
   - **Bachata:** Bailemos (bij CanDance Studios), Latinflow Academy en Leeslo Dance
   - **Zouk:** Leeslo Dance in Nieuw-West
   - **Tango:** Tango Circle bij het Roelof Hartplein en Tangomatter aan de De Lairessestraat (Argentijnse tango)
-  - **Latijns:** Lumos Latin Dance School aan de Rigakade en Vibe Latina by Ruanita Santos
+  - **Reggaeton:** Lumos Latin Dance School aan de Rigakade
+  - **Latijns:** Lumos Latin Dance School (ook salsa en bachata) en Vibe Latina by Ruanita Santos
   - **Samba en Braziliaanse dans:** Samba School Fidelinas, Brazilian Fitdance en Felinas Dance in Oost
   - **Braziliaanse funk:** Baile Project aan de Tussen de Bogen en bij BB Studios
   - **Afro, dancehall en hiphop:** I Love Chicas Academy (ook Zumba en soca), Move Fit en OnPoint Dancelab in Diemen en Xtreme Hip Hop with Alice in Amstelveen
