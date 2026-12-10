@@ -54,7 +54,6 @@ ClassPass er et træningspas: Du betaler et månedligt beløb og får credits ti
 
 ### Mindre egnet for
 
-- Hvis du træner mere end tre gange om ugen: Så er et fast center ofte billigere
 - Hvis du altid vil have det samme populære hold på samme tid: Det koster ofte flere credits
 
 </div>

@@ -457,3 +457,6 @@ footer :focus-visible { outline-color: #fff; }
 .fotobanner.smal.foto-gids-kuendigen-1 { --foto: url(/img/foto/gids-kuendigen-1.webp); background-position: 50% 40%; }
 .fotobanner.smal.foto-gids-kuendigen-2 { --foto: url(/img/foto/gids-kuendigen-2.webp); background-position: 50% 68%; }
 .fotobanner.smal.foto-gids-reizen-2 { --foto: url(/img/foto/gids-reizen-2.webp); background-position: 50% 40%; }
+
+.fotoheel { margin: 1rem 0; max-width: 72ch; }
+.fotoheel img { display: block; width: 100%; height: auto; border-radius: 10px; }

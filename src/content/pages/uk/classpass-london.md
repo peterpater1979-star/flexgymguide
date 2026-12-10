@@ -57,6 +57,12 @@ Outside the centre there are bhuti in Richmond and Oru Space in Sutton, plus gym
 
 <h2 id="types">By type of workout</h2>
 
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/reformer_04.jpg" alt="Reformer pilates" width="640" height="427" loading="lazy"><figcaption>Reformer pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_04.jpg" alt="Cycling" width="640" height="427" loading="lazy"><figcaption>Cycling</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_02.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Photos: ClassPass</span></span><figcaption>Gym</figcaption></figure>
+</div>
+
 A selection of studios for each type of workout. You'll find all studios on ClassPass.
 
 - **HIIT and treadmill classes:** among others, Barry's, 1Rebel, Sweat by BXR, Homerun, Milo and the Bull and F45

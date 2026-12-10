@@ -66,6 +66,12 @@ In Bilthoven zitten Trainmore (Black Label) en PILAT3S aan de Leyenseweg en yoga
 
 <h2 id="sporten">Per sport</h2>
 
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_01.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_02.jpg" alt="Reformer pilates" width="640" height="427" loading="lazy"><figcaption>Reformer pilates</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/boxing_01.jpg" alt="Boksen" width="640" height="427" loading="lazy"><span class="fotocredit">Foto's: ClassPass</span></span><figcaption>Boksen</figcaption></figure>
+</div>
+
 Per sport een selectie van studio's. Klik op de sport om alle studio's op ClassPass te zien.
 
 - **[Yoga](https://classpass.com/search/utrecht/yoga-classes/5KrYs7KBuw5):** onder andere Yoga Moves (hot yoga aan het Servaasbolwerk en de Jan van Scorelstraat), EQUAL, Balanzs, Yoga Point, De Flow Studio, Yoga Centrum Rivierenwijk, Improving You en MIKA in Bilthoven

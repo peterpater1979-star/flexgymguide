@@ -9,7 +9,7 @@ crumb: "RITM"
 kicker: "Fournisseur : salle de sport"
 ---
 
-<div class="fotobanner smal foto-ritm" role="img" aria-label="Espace cardio et musculation chez RITM La Motte-Picquet, vu d’en haut"><span class="fotocredit">© RITM sportclub</span></div>
+<figure class="fotoheel"><span class="sportfoto-beeld"><img src="/img/foto/ritm-zaal.webp" alt="La salle de RITM La Motte-Picquet, vue d’en haut : cardio et musculation sous les suspensions lumineuses" width="1400" height="933" decoding="async"><span class="fotocredit">© RITM sportclub</span></span></figure>
 
 RITM est une chaîne de salles de sport avec 6 clubs à Paris et Boulogne-Billancourt et 2 clubs à Nantes. Tu paies ton abonnement à la semaine, avec un engagement de 52 semaines ou sans engagement. Pas envie d’un abonnement ? Il existe aussi des pass pour un jour, une semaine ou plusieurs mois.
 

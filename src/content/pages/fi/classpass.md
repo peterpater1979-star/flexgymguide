@@ -54,7 +54,6 @@ ClassPass on treenipassi: maksat kuukausimaksun ja saat sen vastineeksi krediitt
 
 ### Sopii huonommin
 
-- Jos käyt salilla useammin kuin kolme kertaa viikossa: silloin tavallinen kuntosalijäsenyys on usein edullisempi
 - Jos haluat aina saman suositun tunnin samaan aikaan: se maksaa usein enemmän krediittejä
 
 </div>

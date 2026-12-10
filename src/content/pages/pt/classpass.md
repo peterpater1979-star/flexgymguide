@@ -53,7 +53,6 @@ O ClassPass é um passe desportivo: pagas uma mensalidade e recebes créditos. U
 
 ### Menos indicado para
 
-- Quem vai ao ginásio mais de três vezes por semana: uma mensalidade normal costuma ser mais barata
 - Quem quer sempre uma aula popular à mesma hora: costuma custar mais créditos
 
 </div>
