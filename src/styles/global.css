@@ -443,3 +443,5 @@ footer :focus-visible { outline-color: #fff; }
 .fotobanner.smal.foto-dir { background-position: 50% 12%; }
 .fotobanner.smal.foto-dir-2 { --foto: url(/img/foto/dir-2.webp); background-position: 50% 0%; }
 @media (min-width: 641px) { .fotobanner.smal.foto-dir, .fotobanner.smal.foto-dir-2 { height: 340px; } }
+.fotoheel { margin: 1rem 0; max-width: 72ch; }
+.fotoheel img { display: block; width: 100%; height: auto; border-radius: 10px; }
