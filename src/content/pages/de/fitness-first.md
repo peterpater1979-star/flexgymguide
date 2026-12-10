@@ -142,7 +142,7 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Mit 1 M
 - Nutz zuerst das Probetraining, am besten zu der Uhrzeit, zu der du später trainierst.
 - Lies die Kündigungsfrist im Vertrag, bevor du unterschreibst.
 
-<div class="fotobanner smal foto-fitness-first-de-2" role="img" aria-label="Frau trainiert mit einer Kurzhantel im Fitnessstudio"><span class="fotocredit">Foto: Pavlo Yarmoliuk</span></div>
+<div class="fotobanner smal foto-fitness-first-de-2" role="img" aria-label="Frau trainiert mit einer Kurzhantel im Fitnessstudio"></div>
 
 <h2 id="ausstattung">Ausstattung</h2>
 
