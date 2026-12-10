@@ -75,7 +75,7 @@ McFit hat mehrere Studios in Düsseldorf. Mit Flex zahlst du 49,90 € im Monat 
 
 - **FitX:** 5 Studios (Derendorf, Flingern, Friedrichstadt, Holthausen und Lörick), 24 Stunden geöffnet, 29 € im Monat, monatlich kündbar.
 - **JOHN REED:** 3 Clubs, Flex 60 bis 80 € im Monat, monatlich kündbar.
-- **Holmes Place:** 3 Premium-Clubs; Laufzeit und Preis erfährst du beim Besuch.
+- **Holmes Place:** 3 Premium-Clubs; kürzeste Laufzeit 6 Monate (Flexi Premium, im Schnitt 145,72 bis 155,70 € im Monat), danach monatlich kündbar.
 
 <p class="klein">Preise von Oktober und November 2026, von unseren Seiten über die einzelnen Ketten. Prüfe den aktuellen Preis und die Bedingungen immer beim Studio.</p>
 

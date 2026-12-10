@@ -199,7 +199,7 @@ Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Mo
 
 ### Holmes Place
 
-Premium-Fitnessclub mit Service, Kursen und Wellness, mit 6 Clubs in Berlin. Den Preis erfährst du bei einem Besuch im Club; dort kannst du dich auch beraten lassen.
+Premium-Fitnessclub mit Service, Kursen und Wellness, mit 6 Clubs in Berlin. Die Preise pro Club stehen online; Mindestlaufzeit 6, 12 oder 24 Monate.
 
 <div class="knoppen">
 <a class="knop" href="/de/holmes-place/">Holmes Place ansehen</a>
@@ -398,7 +398,7 @@ Flex kostet 49,90 € im Monat, mit 12 Monaten Laufzeit 29,90 € und mit 24 Mon
 
 ## Holmes Place in Berlin
 
-Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland, davon 6 in Berlin. Die Clubs setzen auf Service, Kurse und Entspannung. Den Preis nennt Holmes Place nicht online; du erfährst ihn bei einem Besuch im Club.
+Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland, davon 6 in Berlin. Die Clubs setzen auf Service, Kurse und Entspannung. Laut Holmes Place zahlst du hier im Schnitt 75,72 € (Lifestyle, Bismarckstraße) bis 175,70 € (Flexi, Potsdamer Platz) im Monat, je nach Club und Laufzeit, plus einmalig 199 € Anmeldegebühr. Die Off-Peak-Mitgliedschaft (werktags bis 15 Uhr) ist günstiger.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/holmes-place/">Alles über Holmes Place</a>

@@ -244,7 +244,7 @@ Boutique-Studio für Reformer Pilates und Strength, in Berlin, Köln, Hamburg un
 
 ### Holmes Place
 
-Premium-Fitnessclub mit 14 Clubs in sechs deutschen Städten, mit Service, Kursen und Wellness. Den Preis erfährst du bei einem Besuch im Club.
+Premium-Fitnessclub mit 14 Clubs in sechs deutschen Städten, mit Service, Kursen und Wellness. Im Schnitt rund 50 bis 176 € im Monat, je nach Club und Laufzeit.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/holmes-place/">Alles über Holmes Place</a>

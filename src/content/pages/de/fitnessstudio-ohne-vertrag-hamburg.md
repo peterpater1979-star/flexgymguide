@@ -117,7 +117,7 @@ McFit hat mehrere Studios in Hamburg. Mit Flex zahlst du 49,90 € im Monat und 
 - **EASYFITNESS:** 4 Studios, ab 27,99 € im Monat, mit Flex-Tarif.
 - **JOHN REED:** 2 Clubs (Harburg und Wandsbek), Flex 60 bis 80 € im Monat.
 - **Basic-Fit:** 1 Club in Barmbek, Flex 9,99 € mehr pro 4 Wochen als der Jahresvertrag.
-- **Holmes Place:** 2 Premium-Clubs; Laufzeit und Preis erfährst du beim Besuch.
+- **Holmes Place:** 2 Premium-Clubs; kürzeste Laufzeit 6 Monate (Flexi Premium, im Schnitt 155,70 € im Monat), danach monatlich kündbar.
 - **YTTP:** 2 Reformer-Studios (Neustadt und Ottensen), Memberships ab 65 € im Monat, monatlich kündbar, oder pro Kurs ohne Vertrag.
 - **BEAT81:** Workouts in Uhlenhorst, in der Schanze und in der Neustadt, ab 49 € im Monat für 4 Workouts, Kündigung einen Monat vorher.
 - **Drops Barre, Rostudios und YOUPILA:** Abos mit Laufzeit, aber auch Einzelstunden oder Karten ohne Vertrag. Preise siehst du unter [Weitere Fitnessstudios in Hamburg](/de/hamburg/#andere).

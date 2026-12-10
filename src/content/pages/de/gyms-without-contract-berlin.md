@@ -117,7 +117,7 @@ McFit has several gyms in Berlin. With Flex you pay €49.90 a month and cancel 
 - **JOHN REED:** several clubs, Flex from €60 to €80 a month, cancel monthly.
 - **Basic-Fit:** several clubs, Flex €34.98 per 4 weeks (€9.99 more than the yearly contract), 4 weeks notice, plus a €19.99 joining fee.
 - **clever fit:** several gyms, most with a monthly plan.
-- **Holmes Place:** 6 premium clubs in Berlin; ask about the terms during a visit.
+- **Holmes Place:** 6 premium clubs in Berlin; shortest minimum term 6 months (Flexi Premium, on average €145.72 to €175.70 a month), then monthly.
 
 <p class="klein">Prices from November and December 2026, from our pages about each chain. Always check the current price and terms with the gym.</p>
 

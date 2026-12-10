@@ -74,7 +74,7 @@ McFit hat mehrere Studios in Köln. Mit Flex zahlst du 49,90 € im Monat und k�
 <h2 id="weitere">Weitere Studios in Köln mit flexiblem Tarif</h2>
 
 - **Basic-Fit:** Clubs in der Spichernstraße und der Peter-Huppertz-Straße, Flex 9,99 € mehr pro 4 Wochen als der Jahresvertrag.
-- **Holmes Place:** 1 Premium-Club; Laufzeit und Preis erfährst du beim Besuch.
+- **Holmes Place:** 1 Premium-Club; kürzeste Laufzeit 6 Monate (Flexi Premium, im Schnitt 155,70 € im Monat), danach monatlich kündbar.
 - **Mrs.Sporty:** mehrere Clubs nur für Frauen; die Preise legt jeder Club selbst fest.
 
 <p class="klein">Preise von Oktober und November 2026, von unseren Seiten über die einzelnen Ketten. Prüfe den aktuellen Preis und die Bedingungen immer beim Studio.</p>

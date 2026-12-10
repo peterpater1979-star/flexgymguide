@@ -2,17 +2,17 @@
 title: "EASYFITNESS: Flex-Tarif, Laufzeiten, Preise und Studios"
 seoTitle: "EASYFITNESS: Preise, Flex-Tarif und Kündigung"
 path: "/de/easyfitness/"
-description: "Alles über EASYFITNESS: über 200 Studios, monatlich kündbarer Flex-Tarif oder 12 und 24 Monate, Beiträge ab 27,99 € im Monat und Studios in deiner Stadt."
+description: "Alles über EASYFITNESS: über 200 Studios, Training Only ab 29,99 € oder All-Inklusive Premium, Flex-Tarif, Studententarif, Jahreskosten, Kündigung und Studios in deiner Stadt."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "EASYFITNESS"
 kicker: "Anbieter: Fitnesskette"
 ---
 
 <div class="fotobanner smal foto-easyfitness" role="img" aria-label="Fitnessstudio"></div>
 
-EASYFITNESS ist eine Fitnesskette mit über 200 Studios in Deutschland, viele davon in Norddeutschland. Du trainierst an Geräten, im Cardio- und im Functional-Bereich. Es gibt einen monatlich kündbaren Flex-Tarif und günstigere Tarife mit 12 oder 24 Monaten Laufzeit.
+EASYFITNESS ist eine Fitnesskette mit über 200 Studios in Deutschland, viele davon in Norddeutschland. Du trainierst an Geräten, im Cardio- und im Functional-Bereich. Jedes Studio wird von einem eigenen Franchisepartner geführt und legt seine Preise selbst fest. In vielen Studios zahlst du 29,99 € im Monat mit 12 Monaten Laufzeit oder 33,99 € mit dem monatlich kündbaren Flex-Tarif.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="#staedte">EASYFITNESS in deiner Stadt</a>
@@ -24,21 +24,76 @@ EASYFITNESS ist eine Fitnesskette mit über 200 Studios in Deutschland, viele da
 | --- | --- |
 | **Art** | Fitnesskette mit Franchise-Studios |
 | **Studios** | Über 200 in Deutschland |
-| **Preis** | Ab 27,99 € im Monat, je nach Studio und Laufzeit |
-| **Vertrag** | Flex (monatlich kündbar), 12 oder 24 Monate |
-| **Extras** | Je nach Studio Getränke, Massageliegen und Solarium |
+| **Preis** | In vielen Studios Training Only 29,99 € (12 Monate) oder 33,99 € (Flex), All-Inklusive Premium 34,99 € oder 38,99 € |
+| **Einmalig** | Aufnahmegebühr, zum Beispiel 49,99 € |
+| **Vertrag** | 12 Monate oder Flex (monatlich kündbar), je nach Studio auch andere Laufzeiten |
+| **Studenten** | Schüler- und Studententarif, 2 € im Monat günstiger |
+| **Extras** | Mit All-Inklusive Premium Getränke, Solarium, Massageliege und Kurse |
+| **Gilt in** | Allen klassischen EASYFITNESS-Studios in Deutschland |
 
-<p class="klein">Preise und Bedingungen ändern sich regelmäßig und hängen vom Studio ab. Prüfe den Preis immer auf der Seite deines Studios.</p>
+<p class="klein">Preise und Bedingungen hängen vom Studio ab. Prüfe den Preis immer auf der Seite deines Studios.</p>
 
 <h2 id="preise">Was kostet EASYFITNESS?</h2>
 
-Jedes Studio zeigt seine Tarife auf der eigenen Seite. Laut EASYFITNESS beginnen die Beiträge bei 27,99 € im Monat. Das ist meist der Preis mit der längsten Laufzeit; mit Flex zahlst du mehr. Frag auch nach einer Startgebühr.
+Jedes Studio zeigt seine Tarife auf der eigenen Studioseite. In der Online-Anmeldung wählst du drei Dinge: Standard- oder Studententarif, 12 Monate oder Flex, und Training Only oder All-Inklusive Premium. So sah das im Dezember 2026 in Bielefeld (Bahnhofstraße) und Hamburg-Altona aus:
 
-Mit der normalen Mitgliedschaft trainierst du in den klassischen EASYFITNESS-Studios. Die Formate EMS, The Smart Gym und Premium gehören nicht automatisch dazu.
+| Pro Monat | 12 Monate | Flex (monatlich kündbar) |
+| --- | --- | --- |
+| **Training Only** | 29,99 € | 33,99 € |
+| **All-Inklusive Premium** | 34,99 € | 38,99 € |
+| **Training Only, Schüler und Studenten** | 27,99 € | 31,99 € |
+| **All-Inklusive Premium, Schüler und Studenten** | 32,99 € | 36,99 € |
+| **Aufnahmegebühr** (einmalig) | 49,99 € | 49,99 € |
 
-<p class="klein">Quelle: <a href="https://easyfitness.club/">easyfitness.club</a> (November 2026).</p>
+**Training Only oder All-Inklusive Premium?** Mit Training Only nutzt du Geräte, Cardio, Freihanteln und Functional-Bereich. Mit All-Inklusive Premium kommen eine Getränke-Flat, Solarium- und Massageliegen-Flat und die Kurse dazu, für 5 € mehr im Monat. Die Aufnahmegebühr umfasst Geräteeinweisung, Ersteinweisung, Körperanalyse und Transponder. Laut der Anmeldung gibt es keine Aktivierungsgebühr und keine Servicegebühren.
+
+**Nicht jedes Studio ist gleich.** EASYFITNESS-Studios werden von Franchisepartnern geführt. Ein Beispiel: In Rostock (Walter-Stoecker-Straße) ist das Studio ein "The Smart Gym" mit eigenen Preisen: 29,99 € (Standard) oder 34,99 € (All Inclusive) mit 12 Monaten, Flex 44,99 €, dazu 39 € Anmeldegebühr und 20 € für den Transponder. Eine Tageskarte kostet dort 9,99 €.
+
+**Wo du trainieren kannst:** Mit einer normalen Mitgliedschaft trainierst du in allen klassischen EASYFITNESS-Studios in Deutschland. Die Formate The Smart Gym, EMS und Premium gehören nicht dazu.
+
+<p class="klein">Quelle: Online-Anmeldung und Studioseiten auf <a href="https://easyfitness.club/">easyfitness.club</a> für Bielefeld, Hamburg-Altona und Rostock (Dezember 2026). Zeitlich begrenzte Angebote, zum Beispiel eine reduzierte Aufnahmegebühr, lassen wir weg.</p>
+
+<h2 id="jahr">Was du in einem Jahr zahlst</h2>
+
+| Tarif | 12 Monate | Flex, ein ganzes Jahr |
+| --- | --- | --- |
+| **Training Only** | 409,87 € | 457,87 € |
+| **All-Inklusive Premium** | 469,87 € | 517,87 € |
+| **Training Only, Studententarif** | 385,87 € | 433,87 € |
+
+<p class="klein">Rechnung FlexGymGuide mit den Preisen von Bielefeld und Hamburg-Altona (Dezember 2026): 12 Monatsbeiträge plus 49,99 € Aufnahmegebühr.</p>
+
+**Was kostet die Freiheit von Flex?** Bleibst du ein ganzes Jahr, zahlst du mit Flex 48 € mehr als mit 12 Monaten Laufzeit.
+
+<h3 id="ab-wann">Ab wann lohnt sich ein Vertrag?</h3>
+
+Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Flex ist günstiger, wenn du höchstens **10 Monate** bleibst. Ab 11 Monaten lohnen sich die 12 Monate Laufzeit. Das gilt für Training Only und All-Inklusive Premium.
+
+<p class="klein">Rechnung FlexGymGuide: gezahlte Monate, Aufnahmegebühr bei beiden gleich.</p>
+
+<h2 id="wahl">Was passt zu dir?</h2>
+
+| Du … | Dann passt am besten |
+| --- | --- |
+| trainierst vor allem an Geräten und willst wenig zahlen | Training Only mit 12 Monaten |
+| willst Kurse, Getränke und Solarium | All-Inklusive Premium |
+| bist Schüler oder studierst | Den Studententarif, 2 € günstiger im Monat |
+| bleibst nur ein paar Monate | Flex, monatlich kündbar |
+| willst erst testen | Ein Probetraining; einen Termin vereinbarst du online |
+| willst auch in anderen Städten trainieren | Die normale Mitgliedschaft; sie gilt in allen klassischen Studios |
+
+<h3>Bevor du abschließt</h3>
+
+- Schau auf die Seite deines Studios: Die Preise legt jedes Studio selbst fest.
+- Prüf, ob dein Studio ein klassisches EASYFITNESS-Studio ist oder ein The Smart Gym, EMS- oder Premium-Studio.
+- Rechne die Aufnahmegebühr mit ein.
+- Kommst du ohne Kurse und Solarium aus? Dann reicht Training Only.
+- Lies die Kündigungsfrist bei 12 Monaten: mindestens einen Monat vor Ablauf.
 
 <h2 id="kuendigen">Vertrag und Kündigung</h2>
+
+<details class="lees-meer">
+<summary>So kündigst du bei EASYFITNESS</summary>
 
 <div class="kolommen">
 
@@ -46,13 +101,13 @@ Mit der normalen Mitgliedschaft trainierst du in den klassischen EASYFITNESS-Stu
 
 ### Flex-Tarif
 
-Monatlich kündbar, ohne lange Bindung. Dafür zahlst du mehr pro Monat.
+Monatlich kündbar, ohne lange Bindung. Dafür zahlst du 4 € mehr pro Monat.
 
 </div>
 
 <div class="kolom">
 
-### 12 oder 24 Monate
+### 12 Monate
 
 Günstiger pro Monat. Kündige mindestens einen Monat vor Ende der Laufzeit, sonst verlängert sich der Vertrag.
 
@@ -63,8 +118,12 @@ Günstiger pro Monat. Kündige mindestens einen Monat vor Ende der Laufzeit, son
 <h3>So kündigst du</h3>
 
 1. **Schau in deinen Vertrag:** Welcher Tarif, und wann endet die Laufzeit?
-2. **Kündige bei deinem Studio**, per E-Mail, Brief oder auf dem Weg, den dein Studio angibt.
+2. **Kündige bei deinem Studio**, über den Link "Mitgliedschaft kündigen" auf easyfitness.club oder per E-Mail an dein Studio. Die E-Mail-Adresse steht auf der Studioseite.
 3. **Bewahr die Bestätigung auf** und prüf, zu welchem Datum dein Vertrag endet.
+
+Hast du online abgeschlossen, kannst du innerhalb von 14 Tagen widerrufen.
+
+</details>
 
 <h2 id="staedte">EASYFITNESS in deiner Stadt</h2>
 
@@ -96,14 +155,35 @@ Du kannst ClassPass 1 Monat gratis mit 10 Workouts testen.
 <details open>
 <summary>Kann ich EASYFITNESS monatlich kündigen?</summary>
 
-Ja, mit dem Flex-Tarif. Er ist monatlich kündbar.
+Ja, mit dem Flex-Tarif. Er kostet in vielen Studios 33,99 € im Monat (Training Only), 4 € mehr als mit 12 Monaten Laufzeit.
 
 </details>
 
 <details>
 <summary>Was kostet EASYFITNESS?</summary>
 
-Ab 27,99 € im Monat. Der genaue Preis hängt vom Studio und von der Laufzeit ab.
+In vielen Studios 29,99 € im Monat mit 12 Monaten Laufzeit, mit dem Studententarif 27,99 €. All-Inklusive Premium kostet 5 € mehr. Dazu kommt einmalig eine Aufnahmegebühr, zum Beispiel 49,99 €. Der genaue Preis hängt vom Studio ab.
+
+</details>
+
+<details>
+<summary>Was kostet EASYFITNESS im Jahr?</summary>
+
+Mit Training Only und 12 Monaten Laufzeit rund 410 € im ersten Jahr, mit Aufnahmegebühr. Mit All-Inklusive Premium sind es rund 470 €. Mit Flex zahlst du im Jahr 48 € mehr.
+
+</details>
+
+<details>
+<summary>Gibt es bei EASYFITNESS einen Studententarif?</summary>
+
+Ja. Schüler und Studenten zahlen 2 € weniger im Monat, zum Beispiel 27,99 € für Training Only mit 12 Monaten.
+
+</details>
+
+<details>
+<summary>Kann ich in allen EASYFITNESS-Studios trainieren?</summary>
+
+In allen klassischen EASYFITNESS-Studios in Deutschland, ja. Die Studios von The Smart Gym, EMS und Premium sind ausgenommen.
 
 </details>
 

@@ -77,7 +77,7 @@ McFit has several gyms in Cologne. With Flex you pay €49.90 a month and cancel
 <h2 id="other">Other gyms in Cologne with a flexible plan</h2>
 
 - **Basic-Fit:** clubs in Spichernstraße and Peter-Huppertz-Straße, Flex €9.99 more per 4 weeks than the yearly contract.
-- **Holmes Place:** 1 premium club; ask about the terms during a visit.
+- **Holmes Place:** 1 premium club; shortest minimum term 6 months (Flexi Premium, on average €155.70 a month), then monthly.
 - **Mrs.Sporty:** several women-only clubs; prices are set per club.
 
 <p class="klein">Prices from October and November 2026, from our pages about each chain. Always check the current price and terms with the gym.</p>

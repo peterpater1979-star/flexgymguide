@@ -112,7 +112,7 @@ McFit hat mehrere Studios in Berlin. Mit Flex zahlst du 49,90 € im Monat und k
 - **JOHN REED:** mehrere Clubs, Flex 60 bis 80 € im Monat, monatlich kündbar.
 - **Basic-Fit:** mehrere Clubs, Flex 9,99 € mehr pro 4 Wochen als der Jahresvertrag.
 - **clever fit:** mehrere Studios, meist mit monatlich kündbarem Tarif.
-- **Holmes Place:** 6 Premium-Clubs; Laufzeit und Preis erfährst du beim Besuch.
+- **Holmes Place:** 6 Premium-Clubs; kürzeste Laufzeit 6 Monate (Flexi Premium, im Schnitt 145,72 bis 175,70 € im Monat), danach monatlich kündbar.
 
 <p class="klein">Preise von Oktober und November 2026, von unseren Seiten über die einzelnen Ketten. Prüfe den aktuellen Preis und die Bedingungen immer beim Studio.</p>
 
