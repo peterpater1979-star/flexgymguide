@@ -10,7 +10,7 @@ crumb: "Dein erstes Training"
 kicker: "Ratgeber"
 ---
 
-<div class="fotobanner smal foto-eerste-les" role="img" aria-label="Training im Fitnessstudio"></div>
+<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Training im Fitnessstudio"><span class="fotocredit">Foto: Karola G</span></div>
 
 Ein erster Kurs in einem neuen Studio kann aufregend sein, vor allem wenn du einen Sportpass oder ein Probetraining ausprobierst und den Ort noch nicht kennst. Mit den richtigen Sachen in der Tasche und ein paar einfachen Gewohnheiten wird dein erster Besuch viel leichter.
 
@@ -60,6 +60,8 @@ Schuhe mit flacher, fester Sohle für Kniebeugen und Heben. Ein Handtuch für di
 </div>
 
 </div>
+
+<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Training im Fitnessstudio"><span class="fotocredit">Foto: Mart Production</span></div>
 
 <h2 id="tipps">Fünf Tipps für deinen ersten Besuch</h2>
 

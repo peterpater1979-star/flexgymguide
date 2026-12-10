@@ -96,16 +96,12 @@ Je kiest hoeveel credits je per maand wilt. Hoe groter het abonnement, hoe minde
 | Optie in Amsterdam | Per jaar | Zo gerekend |
 | --- | --- | --- |
 | **ClassPass** 11 credits | € 228 | 12 × € 19 |
-| **Urban Sports Club** Essential | € 420 | 12 × € 35 |
-| **Basic-Fit** Flex Comfort | € 475 | 13 × € 34,98 (per 4 weken) + € 19,99 inschrijving |
 | **ClassPass** 30 credits | € 540 | 12 × € 45 |
 | **ClassPass** standaard, 47 credits | € 828 | 12 × € 69 |
-| **Trainmore** 1 jaar, Koningin Wilhelminaplein | € 1.121 | 13 × € 84 + € 29 inschrijving |
-| **Trainmore** Flex, Koningin Wilhelminaplein | € 1.381 | 13 × € 104 + € 29 inschrijving |
 
-<p class="klein">Berekening FlexGymGuide met de prijzen van november en december 2026, zonder acties. Sportscholen rekenen vaak per 4 weken: dat is 13 keer per jaar, niet 12.</p>
+<p class="klein">Berekening FlexGymGuide met de prijzen van december 2026, zonder acties.</p>
 
-Ga je drie keer per week of vaker naar de gym, dan is een budgetsportschool als Basic-Fit het voordeligst. ClassPass is goedkoper dan een premium sportschool zonder contract en geeft je lessen bij studio's in de hele stad, zoals reformer-pilates, spinning en boksen. Sport je één keer per week, dan is een klein abonnement van € 19 of € 45 vaak genoeg.
+Sport je één keer per week, dan is een klein abonnement van € 19 of € 45 vaak genoeg. Sport je vaker, dan kies je een groter pakket credits.
 
 <h2 id="voor-wie">Voor wie is ClassPass?</h2>
 
@@ -126,14 +122,11 @@ Ga je drie keer per week of vaker naar de gym, dan is een budgetsportschool als 
 
 ### Minder geschikt voor
 
-- Wie vaker dan drie keer per week naar de gym gaat: dan is een vaste sportschool vaak voordeliger
 - Wie altijd op hetzelfde vaste tijdstip in een populaire les wil: die kost vaak meer credits
 
 </div>
 
 </div>
-
-Train je vooral in de gym en meerdere keren per week? Kijk dan ook naar [Trainmore](/nl/trainmore/), een sportschoolketen met eigen clubs.
 
 <h2 id="steden">ClassPass in jouw stad</h2>
 
@@ -226,13 +219,6 @@ Ja, overal waar ClassPass actief is: in meer dan 2.500 steden in 31 landen.
 
 </details>
 
-<details>
-<summary>Is ClassPass goedkoper dan een sportschool?</summary>
-
-Dat hangt af van hoe vaak je sport. Het standaardabonnement kost € 828 per jaar, Basic-Fit Flex ongeveer € 475. Ga je vaak naar de gym, dan is een sportschool voordeliger. Wil je lessen bij verschillende studio's, of sport je één keer per week, dan is ClassPass vaak een goede keus. Zie [Wat je in een jaar betaalt](#per-jaar).
-
-</details>
-
 <details class="verder">
 <summary>Verder lezen</summary>
 
@@ -243,7 +229,6 @@ Dat hangt af van hoe vaak je sport. Het standaardabonnement kost € 828 per jaa
 ### Meer over Nederland
 
 - [Flexibel sporten in Nederland](/nl/)
-- [Trainmore](/nl/trainmore/)
 
 </div>
 
@@ -252,7 +237,6 @@ Dat hangt af van hoe vaak je sport. Het standaardabonnement kost € 828 per jaa
 ### Uitgelegd
 
 - [How ClassPass works (EN)](/guides/how-classpass-works/)
-- [Urban Sports Club en ClassPass: de verschillen](/nl/urban-sports-club-en-classpass/)
 
 </div>
 

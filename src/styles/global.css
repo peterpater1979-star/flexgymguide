@@ -155,6 +155,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-west-wood-club { --foto: url(/img/foto/west-wood-club.webp); }
 .foto-elixia { --foto: url(/img/foto/elixia.webp); }
 .foto-fitness-first-de { --foto: url(/img/foto/fitness-first-de.webp); }
+.fotobanner.smal.foto-fitness-first-de-2 { --foto: url(/img/foto/fitness-first-de-2.webp); height: 340px; background-position: 50% 55%; }
+@media (max-width: 640px) { .fotobanner.smal.foto-fitness-first-de-2 { height: 240px; } }
 .foto-keepcool { --foto: url(/img/foto/keepcool.webp); }
 .foto-wellness-sport-club { --foto: url(/img/foto/wellness-sport-club.webp); }
 .fotobanner.smal.foto-l-orange-bleue-2 { --foto: url(/img/foto/l-orange-bleue-2.webp); background-position: 50% 45%; }
@@ -443,3 +445,20 @@ footer :focus-visible { outline-color: #fff; }
 .fotobanner.smal.foto-dir { background-position: 50% 12%; }
 .fotobanner.smal.foto-dir-2 { --foto: url(/img/foto/dir-2.webp); background-position: 50% 0%; }
 @media (min-width: 641px) { .fotobanner.smal.foto-dir, .fotobanner.smal.foto-dir-2 { height: 340px; } }
+
+/* Algemene gidsen (10-12-2026): twee foto's per gids, dezelfde in alle taalversies */
+.fotobanner.smal.foto-gids-eten-1 { --foto: url(/img/foto/gids-eten-1.webp); background-position: 50% 68%; }
+.fotobanner.smal.foto-gids-eten-2 { --foto: url(/img/foto/gids-eten-2.webp); background-position: 50% 12%; }
+.fotobanner.smal.foto-gids-eerste-les-1 { --foto: url(/img/foto/gids-eerste-les-1.webp); background-position: 50% 100%; }
+.fotobanner.smal.foto-gids-eerste-les-2 { --foto: url(/img/foto/gids-eerste-les-2.webp); background-position: 50% 45%; }
+.fotobanner.smal.foto-gids-sportpas-1 { --foto: url(/img/foto/gids-sportpas-1.webp); background-position: 50% 50%; }
+.fotobanner.smal.foto-gids-sportpas-2 { --foto: url(/img/foto/gids-sportpas-2.webp); background-position: 50% 50%; }
+.fotobanner.smal.foto-gids-student-1 { --foto: url(/img/foto/gids-student-2.webp); background-position: 50% 55%; }
+.fotobanner.smal.foto-gids-student-2 { --foto: url(/img/foto/gids-student-1.webp); background-position: 50% 0%; }
+.fotobanner.smal.foto-gids-usc-2 { --foto: url(/img/foto/gids-usc-2.webp); background-position: 50% 45%; }
+.fotobanner.smal.foto-gids-kuendigen-1 { --foto: url(/img/foto/gids-kuendigen-1.webp); background-position: 50% 40%; }
+.fotobanner.smal.foto-gids-kuendigen-2 { --foto: url(/img/foto/gids-kuendigen-2.webp); background-position: 50% 68%; }
+.fotobanner.smal.foto-gids-reizen-2 { --foto: url(/img/foto/gids-reizen-2.webp); background-position: 50% 40%; }
+
+.fotoheel { margin: 1rem 0; max-width: 72ch; }
+.fotoheel img { display: block; width: 100%; height: auto; border-radius: 10px; }

@@ -30,6 +30,22 @@ Vooral (reformer) pilates, maar ook hot yoga, kickboksen en dans, met één abon
 
 </div>
 
+<div id="urban-sports-club" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-urban-sports"><span>Eén sportpas</span></div>
+
+<h3>Urban Sports Club</h3>
+
+Sportpas met een vaste prijs per maand: je checkt in bij partnerlocaties in Haarlem. Per maand opzegbaar.
+
+<p class="usc-plan kort"><strong>Classic</strong> · € 75 per maand · 10 check-ins per maand · maandelijks opzegbaar</p>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/nl/urban-sports-club/">Alles over Urban Sports Club</a>
+</div>
+
+</div>
+
 <div class="kolom kaart">
 
 <div class="fotokop foto-sportcity"><span>Gym met lessen</span></div>

@@ -9,7 +9,7 @@ crumb: "Gym pass or gym membership?"
 kicker: "Guide"
 ---
 
-<div class="fotobanner foto-gewichten" role="img" aria-label="Weight plates in a gym"></div>
+<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Weight plates in a gym"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 There are two ways to train without being tied to one small studio: a fitness pass that works at many studios, or a membership at a gym chain with clubs across the city. Both can be the right choice. It mostly depends on how often you train and how much variety you want.
 
@@ -50,6 +50,8 @@ With a membership at a gym chain you pay a fixed monthly fee and can go as often
 - Good if you like a fixed routine in one place
 - Often cheaper per visit if you go often
 - Check the minimum term and notice period before you sign
+
+<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Weight plates in a gym"><span class="fotocredit">Foto: cottonbro studio</span></div>
 
 <h2 id="choose">Three questions that help you choose</h2>
 

@@ -10,7 +10,7 @@ crumb: "Sportpass oder Mitgliedschaft?"
 kicker: "Ratgeber"
 ---
 
-<div class="fotobanner foto-gewichten" role="img" aria-label="Hantelscheiben im Fitnessstudio"></div>
+<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Hantelscheiben im Fitnessstudio"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 Du kannst auf zwei Arten flexibel trainieren: mit einem Sportpass, der in vielen Studios funktioniert, oder mit einer Mitgliedschaft bei einer Fitnessstudiokette mit Clubs in der ganzen Stadt. Beides kann die richtige Wahl sein. Es hängt vor allem davon ab, wie oft du trainierst und wie viel Abwechslung du willst.
 
@@ -53,6 +53,8 @@ Mit einer Mitgliedschaft bei einer Fitnessstudiokette zahlst du einen festen Mon
 - Prüfe Vertragslaufzeit und Kündigungsfrist vor dem Abschluss
 
 [Alles über Fitness First](/de/fitness-first/)
+
+<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Hantelscheiben im Fitnessstudio"><span class="fotocredit">Foto: cottonbro studio</span></div>
 
 <h2 id="waehlen">Drei Fragen für deine Wahl</h2>
 

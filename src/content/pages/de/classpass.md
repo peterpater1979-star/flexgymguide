@@ -110,7 +110,6 @@ In München und Frankfurt gibt es außerdem drei Abos mit unbegrenztem Gym-Zugan
 
 ### Weniger geeignet für
 
-- Alle, die öfter als dreimal pro Woche ins Gym gehen: Dann ist ein festes Studio meist günstiger
 - Alle, die immer zur gleichen beliebten Zeit in einen Kurs wollen: Der kostet oft mehr Credits
 
 </div>
@@ -216,13 +215,6 @@ Ja, überall dort, wo ClassPass aktiv ist: in über 2.500 Städten in 31 Länder
 
 </details>
 
-<details>
-<summary>Ist ClassPass günstiger als ein Fitnessstudio?</summary>
-
-Das hängt davon ab, wie oft du trainierst. Trainierst du ein- bis dreimal pro Woche und willst abwechseln, ist ClassPass oft eine gute Wahl. Gehst du öfter ins Gym, ist ein festes Studio meist günstiger.
-
-</details>
-
 <details class="verder">
 <summary>Weiterlesen</summary>
 
@@ -242,7 +234,6 @@ Das hängt davon ab, wie oft du trainierst. Trainierst du ein- bis dreimal pro W
 ### Erklärt
 
 - [How ClassPass works (EN)](/guides/how-classpass-works/)
-- [Urban Sports Club und ClassPass: die Unterschiede](/de/urban-sports-club-und-classpass/)
 
 </div>
 

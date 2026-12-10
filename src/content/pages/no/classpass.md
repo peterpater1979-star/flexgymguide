@@ -54,7 +54,6 @@ ClassPass er et treningspass: Du betaler en månedspris og får kreditter i bytt
 
 ### Passer mindre for
 
-- Deg som trener mer enn tre ganger i uken: Da er et fast treningssenter ofte billigere
 - Deg som alltid vil ha den samme populære timen til samme tid: Den koster ofte flere kreditter
 
 </div>

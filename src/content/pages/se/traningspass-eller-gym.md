@@ -11,7 +11,7 @@ crumb: "Träningspass eller gym?"
 kicker: "Guide"
 ---
 
-<div class="fotobanner foto-gewichten" role="img" aria-label="Viktskivor på ett gym"></div>
+<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Viktskivor på ett gym"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 Det finns två sätt att träna utan att vara bunden till en enda liten studio: ett träningspass som fungerar på många studior, eller ett medlemskap på en gymkedja med anläggningar över hela staden. Båda kan vara rätt val. Det beror mest på hur ofta du tränar och hur mycket variation du vill ha.
 
@@ -38,6 +38,8 @@ Med ett träningspass betalar du varje månad och får krediter. Med dem bokar d
 - Populära klasser på rusningstid kostar fler krediter
 
 [Allt om ClassPass](/se/classpass/)
+
+<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Viktskivor på ett gym"><span class="fotocredit">Foto: cottonbro studio</span></div>
 
 <h2 id="gymkort">Så fungerar ett gymkort</h2>
 

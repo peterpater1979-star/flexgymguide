@@ -52,7 +52,6 @@ ClassPass es un pase deportivo: pagas una cuota mensual y recibes créditos. Los
 
 ### Menos adecuado para
 
-- Quien va al gimnasio más de tres veces por semana: un gimnasio fijo suele salir más barato
 - Quien quiere siempre una clase popular a la misma hora: suele costar más créditos
 
 </div>

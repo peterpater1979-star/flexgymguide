@@ -61,6 +61,12 @@ Reformer-pilates bij Rostudios Noord aan de Klaprozenweg, yoga bij HAVEN aan de 
 
 <h2 id="sporten">Per sport</h2>
 
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/reformer_01.jpg" alt="Reformer pilates" width="640" height="427" loading="lazy"><figcaption>Reformer pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_03.jpg" alt="Spinning" width="640" height="427" loading="lazy"><figcaption>Spinning</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_06.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Foto's: ClassPass</span></span><figcaption>Gym</figcaption></figure>
+</div>
+
 Per sport een selectie van studio's. Klik op de sport om alle studio's op ClassPass te zien.
 
 - **[Pilates](https://classpass.com/search/amsterdam/pilates-classes/5CLFCLsyoY3):** onder andere PLTS, CORE40, Studio 191, PILAT3S, KC Move Studio, Rostudios (Roform), Reformé Pilates Studio en Bluebirds
@@ -76,15 +82,23 @@ Per sport een selectie van studio's. Klik op de sport om alle studio's op ClassP
   - **Paaldans:** Pole Dance Factory en Dance For Your Pole
   - **Salsa:** Salsa te Gusta in Oost, Noord, Bos en Lommer en aan het Zeeburgerpad, en Leeslo Dance in Nieuw-West
   - **Bachata:** Bailemos (bij CanDance Studios), Latinflow Academy en Leeslo Dance
-  - **Zouk:** Leeslo Dance in Nieuw-West
-  - **Samba en Braziliaanse dans:** Samba School Fidelinas en Brazilian Fitdance
+  - **Zouk en NeoZouk:** Leeslo Dance in Nieuw-West (zouk) en Vibe Latina by Ruanita Santos (NeoZouk)
+  - **Tango:** Tango Circle bij het Roelof Hartplein en Tangomatter aan de De Lairessestraat (Argentijnse tango)
+  - **Reggaeton:** Lumos Latin Dance School aan de Rigakade
+  - **Latijns:** Lumos Latin Dance School (ook salsa en bachata) en Vibe Latina by Ruanita Santos
+  - **Samba en Braziliaanse dans:** Samba School Fidelinas, Brazilian Fitdance en Felinas Dance in Oost
+  - **Braziliaanse funk:** Baile Project aan de Tussen de Bogen en bij BB Studios
+  - **Afro, dancehall en hiphop:** I Love Chicas Academy (ook Zumba en soca), Move Fit en OnPoint Dancelab in Diemen en Xtreme Hip Hop with Alice in Amstelveen
+  - **Swing en jazzdans:** Stampij in Noord (lindy hop en solo jazz)
+  - **Ecstatic dance:** Odessa Amsterdam Ecstatic Dance aan de Veemkade
+  - **Dansen voor vrouwen:** SHEMUSE.DANCESPACE en Euphoria Dance Academy in Oost
   - **Dansworkouts:** The Jungle Body, Danceout en Happy Vibes Dance Workout aan de Overtoom
   - **Buikdans:** Alyza Bellydance
   - **Afrikaanse moderne dans:** African Contemporary dance
   - **Ballet:** English Ballet School in Zuid
   - **Shuffle:** BeatZone NDSM
   - **Hoepelen:** Dam Hoops
-  - **Verschillende stijlen:** Chassé Dance Studios, Amsterdam Dance Centre en Wladimir Dance Studios
+  - **Verschillende stijlen:** Chassé Dance Studios, Amsterdam Dance Centre (ook in IJburg), Zhembrovskyy, Dans Dansen, Lucia Marthas Institute for Performing Arts en Wladimir Dance Studios (streetdance en moderne dans)
 - **[Hardlopen](https://classpass.com/search/amsterdam/running-classes/4jmdMWcx2zB):** onder andere BallinFit en Trainen met Wendy
 - **[Buitensporten](https://classpass.com/search/amsterdam/outdoors-classes/5YRTtPKhz5u):** onder andere Fitmundo in het Noorderpark, het Oosterpark en aan de IJpromenade, IMOOV en Fostering Fitness in het Vondelpark en Train with Tommy bij het Olympiaplein
 - **[Open gym](https://classpass.com/search/amsterdam/gym-time-classes/5srvjYtRtoR):** ruim twintig clubs van [Trainmore](/nl/trainmore/), plus Vondelgym West en Zuid, Sportstudio 79 en Underground Sportclub

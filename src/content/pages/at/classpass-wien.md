@@ -69,6 +69,12 @@ Beyond Pilates in Klosterneuburg, Mrs. Sporty (für Frauen) in Mödling und Wolk
 
 <h2 id="sportarten">Nach Sportart</h2>
 
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_01.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_05.jpg" alt="Cycling" width="640" height="427" loading="lazy"><figcaption>Cycling</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_01.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Fotos: ClassPass</span></span><figcaption>Gym</figcaption></figure>
+</div>
+
 Pro Sportart eine Auswahl an Studios. Klick auf die Sportart, um alle Studios bei ClassPass zu sehen.
 
 - **[Pilates und Lagree](https://classpass.com/search/vienna/pilates-classes/4CVtiHHZ9YT):** unter anderem DIE DER Studio, Beyond Pilates, MOVEHAUS Lagree, BÅL Studios und die Yogagalerie

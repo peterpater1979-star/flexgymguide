@@ -51,7 +51,7 @@ Fitness First hat 5 Clubs in Düsseldorf, und du kannst ohne Mindestlaufzeit ein
 
 Studierende, Schüler und Azubis zahlen weniger: im BLACK-Club Derendorf im Lighthouse 23,90 € pro Woche ohne Mindestlaufzeit, 17,90 € mit 12 Monaten und 15,90 € mit 24 Monaten. Im RED-Club In der Kö-Galerie waren es 14,90 € ohne Mindestlaufzeit, 11,90 € mit 12 Monaten und 9,90 € mit 24 Monaten.
 
-Ohne Mindestlaufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED, BLACK, BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Unsicher? Buch zuerst ein kostenloses Probetraining.
+Bei jeder Laufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED, BLACK, BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Unsicher? Buch zuerst ein kostenloses Probetraining.
 
 <p class="klein">Quelle: die Clubseiten Düsseldorf In der Kö-Galerie und Düsseldorf Derendorf im Lighthouse und fitnessfirst.de/mitgliedschaft/1m (Oktober 2026). Prüfe den aktuellen Preis immer beim Club. Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
 

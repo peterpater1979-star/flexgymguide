@@ -57,7 +57,7 @@ Ohne Laufzeit zahlst du mehr pro Monat als mit einem Vertrag über 12 oder 24 Mo
 | --- | --- | --- | --- |
 | **McFit** | 638 € (Flex) | 348 € (24 Monate, 696,60 € gesamt) | rund 290 € |
 | **Basic-Fit** Comfort | 475 € (Flex) | 345 € (Jahresvertrag, 13 × 24,99 € + 19,99 €) | rund 130 € |
-| **Fitness First** RED Schöneberg | 892 € (1 Monat) | 593 € (24 Monate, ohne Startgebühr) | rund 300 € |
+| **Fitness First** RED Schöneberg | 892 € (1 Monat) | 632 € (24 Monate, auch mit Startgebühr und Trainingspaket) | rund 260 € |
 
 <p class="klein">Berechnung FlexGymGuide mit den regulären Preisen vom Dezember 2026, ohne Aktionen wie Gratiswochen.</p>
 
@@ -87,7 +87,7 @@ Mit ClassPass bekommst du jeden Monat Credits für Kurse und Gym-Besuche in Stud
 
 Fitness First hat 217 Clubs in Deutschland, mit Geräten, einem großen Kursprogramm und Wellnessbereich, in einigen Clubs auch mit Schwimmbad. Neben der Mitgliedschaft über 24 Monate gibt es eine über 12 Monate und eine ohne Mindestlaufzeit, die du monatlich kündigst. Fitness First rechnet pro Woche ab, und der Preis hängt vom Club ab: Es gibt RED- und BLACK-Clubs. In einem RED-Club wählst du zwischen BASIC und ALL-IN; ALL-IN enthält unter anderem Kurse, Getränke und Wellnessbereich.
 
-Ohne Mindestlaufzeit zahlst du eine einmalige Startgebühr von 39 €. Dazu kommt ein Trainingspaket von 39 € oder 49 €, das alle sechs Monate fällig wird. Zwei Beispiele aus Berlin, pro Woche:
+Bei jeder Laufzeit zahlst du eine einmalige Startgebühr von 39 €. Dazu kommt ein Trainingspaket von 39 € oder 49 €, das alle sechs Monate fällig wird. Zwei Beispiele aus Berlin, pro Woche:
 
 | Laufzeit | RED Schöneberg | BLACK Gendarmenmarkt |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ Ohne Mindestlaufzeit zahlst du eine einmalige Startgebühr von 39 €. Dazu komm
 | **12 Monate** | 11,90 € | 20,90 € |
 | **24 Monate** | 9,90 € | 18,90 € |
 
-Bei 24 Monaten entfällt die Startgebühr, und du kannst kostenlos bis zu 12 Wochen pausieren. Studierende bis 25 Jahre zahlen weniger. Die Preise pro Club findest du auf unseren Stadtseiten, und du kannst zuerst kostenlos probetrainieren.
+Bei 24 Monaten kannst du kostenlos bis zu 12 Wochen pausieren. Nur in Aktionen entfällt manchmal die Startgebühr. Studierende bis 25 Jahre zahlen weniger. Die Preise pro Club findest du auf unseren Stadtseiten, und du kannst zuerst kostenlos probetrainieren.
 
 <p class="klein">Quelle: fitnessfirst.de/mitgliedschaft/1m und Clubseiten (Dezember 2026), reguläre Preise ohne Aktion. Prüfe den aktuellen Preis immer beim Club. Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
 

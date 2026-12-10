@@ -92,7 +92,6 @@ ClassPass is a fitness pass: you pay one monthly fee and get credits in return. 
 
 ### Less suited to
 
-- Going to the gym more than three times a week: a regular gym is usually cheaper
 - Always wanting the same popular class time: those often cost more credits
 
 </div>
@@ -199,13 +198,6 @@ Unused credits roll over for one month. If you don't use them that month, they e
 <summary>Can I use ClassPass abroad?</summary>
 
 Yes, wherever ClassPass is active: in more than 2,500 cities in 31 countries, at that country's prices.
-
-</details>
-
-<details>
-<summary>Is ClassPass cheaper than a gym?</summary>
-
-That depends on how often you train. If you train one to three times a week and like variety, ClassPass is often a good choice. If you go to the gym more often, a regular gym is usually cheaper.
 
 </details>
 

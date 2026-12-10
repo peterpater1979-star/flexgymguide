@@ -52,7 +52,6 @@ ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credi
 
 ### Minder geschikt voor
 
-- Wie vaker dan drie keer per week naar de gym gaat: dan is een vaste sportschool vaak voordeliger
 - Wie altijd op hetzelfde tijdstip in een populaire les wil: die kost vaak meer credits
 
 </div>

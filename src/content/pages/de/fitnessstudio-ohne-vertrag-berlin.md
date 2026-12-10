@@ -48,9 +48,9 @@ So viel kostet ein Jahr Training ohne Mindestlaufzeit ungefähr, wenn du das gan
 | RED ALL-IN (Schöneberg) | 14,90 € | 11,90 € | 9,90 € | 156 € mehr als 12 Monate |
 | BLACK (Gendarmenmarkt) | 26,90 € | 20,90 € | 18,90 € | 312 € mehr als 12 Monate |
 
-Dazu kommen beim Tarif ohne Mindestlaufzeit eine Startgebühr (39 €) und ein Trainingspaket (39 € pro Halbjahr). Bleibst du sicher ein Jahr oder länger, ist die lange Laufzeit günstiger. Bist du nur für ein Semester oder ein paar Monate in Berlin, zahlst du mit 1 Monat Laufzeit trotzdem deutlich weniger, weil du nach dem Umzug einfach kündigst.
+Dazu kommen bei jeder Laufzeit eine Startgebühr (39 €) und ein Trainingspaket (39 € pro Halbjahr). Bleibst du sicher ein Jahr oder länger, ist die lange Laufzeit günstiger. Bist du nur für ein Semester oder ein paar Monate in Berlin, zahlst du mit 1 Monat Laufzeit trotzdem deutlich weniger, weil du nach dem Umzug einfach kündigst.
 
-<p class="klein">Ein Jahr = 52 Wochen bei Fitness First, 12 Monate bei den anderen. Einmalige Gebühren nicht eingerechnet. Fitness First Startgebühr und Trainingspaket: Tarif 1 Monat, Dezember 2026.</p>
+<p class="klein">Ein Jahr = 52 Wochen bei Fitness First, 12 Monate bei den anderen. Einmalige Gebühren nicht eingerechnet. Fitness First: Startgebühr und Trainingspaket bei jeder Laufzeit (Dezember 2026).</p>
 
 <h2 id="classpass">ClassPass: jederzeit kündbar</h2>
 
@@ -77,7 +77,7 @@ Fitness First hat 15 Clubs in Berlin, und du kannst ohne Mindestlaufzeit einstei
 
 Studierende, Schüler und Azubis zahlen weniger: im RED-Club Schöneberg 12,90 € pro Woche ohne Mindestlaufzeit, im BLACK-Club Gendarmenmarkt 23,90 €.
 
-Ohne Mindestlaufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED, BLACK, BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Unsicher? Buch zuerst ein kostenloses Probetraining.
+Bei jeder Laufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED, BLACK, BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Unsicher? Buch zuerst ein kostenloses Probetraining.
 
 <p class="klein">Quelle: die Clubseiten Berlin Schöneberg und Gendarmenmarkt und fitnessfirst.de/mitgliedschaft/1m (Dezember 2026). Prüfe den aktuellen Preis immer beim Club. Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
 
@@ -154,7 +154,7 @@ Von den großen Ketten ist FitX am günstigsten: 29 € im Monat, monatlich kün
 <details>
 <summary>Wie viel mehr zahle ich ohne Vertrag bei Fitness First in Berlin?</summary>
 
-Im RED-Club Schöneberg 3 € pro Woche mehr als mit 12 Monaten Laufzeit, also 156 € im Jahr; im BLACK-Club Gendarmenmarkt 6 € pro Woche, also 312 € im Jahr. Dazu kommen beim Tarif ohne Mindestlaufzeit Startgebühr und Trainingspaket (Dezember 2026).
+Im RED-Club Schöneberg 3 € pro Woche mehr als mit 12 Monaten Laufzeit, also 156 € im Jahr; im BLACK-Club Gendarmenmarkt 6 € pro Woche, also 312 € im Jahr. Startgebühr und Trainingspaket zahlst du bei jeder Laufzeit (Dezember 2026).
 
 </details>
 

@@ -27,6 +27,8 @@ Urban Sports Club en ClassPass zijn allebei sportpassen: met één abonnement sp
 
 <p class="klein">Bronnen: onze pagina's over <a href="/nl/urban-sports-club/">Urban Sports Club</a> en <a href="/nl/classpass/">ClassPass</a> (november 2026). Prijzen en voorwaarden veranderen, check ze altijd bij de aanbieder.</p>
 
+<div class="fotobanner smal foto-gids-usc-2" role="img" aria-label="Groepsles in een studio"><span class="fotocredit">Foto: SilverKblack</span></div>
+
 <h2 id="verschil">Het belangrijkste verschil</h2>
 
 **Urban Sports Club** rekent in bezoeken. Je weet vooraf hoe vaak je kunt sporten, en welke locaties je kunt gebruiken hangt af van je abonnement. Hoe vaak je naar dezelfde locatie mag, bepaalt elke locatie zelf.

@@ -62,13 +62,11 @@ Cada clase cuesta un número de créditos distinto según el estudio, el tipo de
 | --- | --- | --- |
 | **ClassPass** 11 créditos | 228 € | 12 × 19 € |
 | **ClassPass** 23 créditos | 468 € | 12 × 39 € |
-| **Synergym** Madrid Retiro, Club Unlimited | 486 € | 12 × 37,99 € + 30 € de matrícula |
-| **Fitness Park** Classic sin permanencia | 531 € | 13 × 37 € (cada 4 semanas) + 50 € de matrícula |
 | **ClassPass** estándar, 37 créditos | 708 € | 12 × 59 € |
 
 <p class="klein">Cálculo FlexGymGuide con los precios de diciembre de 2026, sin ofertas. ClassPass no tiene matrícula.</p>
 
-Un gimnasio sale más barato si entrenas tres o más veces por semana en el mismo sitio. ClassPass compensa si quieres clases de estudio (Pilates reformer, barre, cycling, boxeo) en distintos barrios, algo que la cuota de un gimnasio no incluye. Y si vas solo una o dos veces por semana, un plan pequeño de ClassPass puede costar menos que la cuota del gimnasio.
+Si vas solo una o dos veces por semana, un plan pequeño de ClassPass suele ser suficiente. Si vas más, elige un plan con más créditos.
 
 <h2 id="que-elegir">¿Qué te conviene?</h2>
 

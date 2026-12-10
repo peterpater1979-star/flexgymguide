@@ -54,7 +54,6 @@ ClassPass är ett träningspass: du betalar en månadsavgift och får krediter i
 
 ### Passar mindre bra för
 
-- Dig som går till gymmet oftare än tre gånger i veckan: då är ett vanligt gymkort ofta billigare
 - Dig som alltid vill ha samma populära pass vid samma tid: det kostar ofta fler krediter
 
 </div>

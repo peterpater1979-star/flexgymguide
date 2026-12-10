@@ -53,7 +53,6 @@ ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür C
 
 ### Weniger geeignet für
 
-- Wer öfter als dreimal pro Woche ins Gym geht: Dann ist ein festes Studio oft günstiger
 - Wer immer zur selben Zeit einen beliebten Kurs will: Der kostet oft mehr Credits
 
 </div>

@@ -10,7 +10,7 @@ crumb: "Your first class"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-eerste-les" role="img" aria-label="Workout at the gym"></div>
+<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Workout at the gym"><span class="fotocredit">Foto: Karola G</span></div>
 
 A first class at a new studio can feel a bit daunting, especially when you're trying a fitness pass or a free trial and don't know the place yet. With the right things in your bag and a few simple habits, your first visit is a lot easier.
 
@@ -60,6 +60,8 @@ Shoes with a flat, firm sole for squats and lifts. A towel to put on benches, an
 </div>
 
 </div>
+
+<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Workout at the gym"><span class="fotocredit">Foto: Mart Production</span></div>
 
 <h2 id="tips">Five tips for your first visit</h2>
 

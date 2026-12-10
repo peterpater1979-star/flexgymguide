@@ -11,7 +11,7 @@ crumb: "Treenipassi vai sali?"
 kicker: "Opas"
 ---
 
-<div class="fotobanner foto-gewichten" role="img" aria-label="Levypainoja kuntosalilla"></div>
+<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Levypainoja kuntosalilla"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 Voit treenata kahdella tavalla ilman, että olet sidottu yhteen pieneen studioon: treenipassilla, joka käy monessa studiossa, tai jäsenyydellä kuntosaliketjussa, jolla on saleja ympäri kaupunkia. Kumpikin voi olla oikea valinta. Se riippuu lähinnä siitä, kuinka usein treenaat ja kuinka paljon vaihtelua haluat.
 
@@ -38,6 +38,8 @@ Treenipassilla maksat kuukausimaksun ja saat krediittejä. Niillä varaat tuntej
 - Suositut tunnit ruuhka-aikaan maksavat enemmän krediittejä
 
 [Kaikki ClassPassista](/fi/classpass/)
+
+<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Levypainoja kuntosalilla"><span class="fotocredit">Foto: cottonbro studio</span></div>
 
 <h2 id="jasenyys">Näin salijäsenyys toimii</h2>
 

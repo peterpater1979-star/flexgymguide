@@ -11,7 +11,7 @@ crumb: "Træningspas eller fitness?"
 kicker: "Guide"
 ---
 
-<div class="fotobanner foto-gewichten" role="img" aria-label="Vægtskiver i et fitnesscenter"></div>
+<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Vægtskiver i et fitnesscenter"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 Der er to måder at træne på uden at være bundet til ét lille studie: et træningspas, der virker i mange studier, eller et medlemskab i en fitnesskæde med centre over hele byen. Begge kan være det rigtige valg. Det afhænger mest af, hvor tit du træner, og hvor meget variation du vil have.
 
@@ -38,6 +38,8 @@ Med et træningspas betaler du hver måned og får credits. Dem bruger du til at
 - Populære hold i myldretiden koster flere credits
 
 [Alt om ClassPass](/dk/classpass/)
+
+<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Vægtskiver i et fitnesscenter"><span class="fotocredit">Foto: cottonbro studio</span></div>
 
 <h2 id="medlemskab">Sådan fungerer et fitnessmedlemskab</h2>
 

@@ -39,6 +39,8 @@ In Europa werkt ClassPass in 14 landen:
 
 Buiten Europa werkt het onder meer in de Verenigde Staten, Canada, Australië, Nieuw-Zeeland, Japan, Singapore, Hongkong, Thailand, Maleisië, de Filipijnen, Indonesië, India, de Verenigde Arabische Emiraten, Brazilië en Chili. ClassPass breidt steeds uit; de nieuwste lijst zie je in de app.
 
+<div class="fotobanner smal foto-gids-reizen-2" role="img" aria-label="Yoga op het strand"><span class="fotocredit">Foto: FBYF Studio</span></div>
+
 <h2 id="letop">Waar je op let</h2>
 
 - **Andere waarde van credits.** Elke stad is anders: dezelfde soort les kan in de ene stad meer credits kosten dan in de andere. Kijk dus even voordat je boekt.

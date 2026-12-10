@@ -67,7 +67,7 @@ Fitness First hat in Dortmund 1 Club, in der Brauhausstraße 7 in der Innenstadt
 | ALL-IN | 10,90 € | 8,90 € | 104 € mehr als 24 Monate |
 | Studierende, Schüler und Azubis | 9,90 € | 7,90 € | 104 € mehr als 24 Monate |
 
-Ohne Mindestlaufzeit kommen eine Startgebühr (39 €) und ein Trainingspaket (39 € pro Halbjahr) dazu; wie BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Weil der Unterschied in Dortmund nur 2 € pro Woche beträgt, lohnt sich die lange Laufzeit erst, wenn du sicher länger als ein Jahr bleibst. Unsicher? Buch zuerst ein kostenloses Probetraining.
+Bei jeder Laufzeit kommen eine Startgebühr (39 €) und ein Trainingspaket (39 € pro Halbjahr) dazu; wie BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Weil der Unterschied in Dortmund nur 2 € pro Woche beträgt, lohnt sich die lange Laufzeit erst, wenn du sicher länger als ein Jahr bleibst. Unsicher? Buch zuerst ein kostenloses Probetraining.
 
 <p class="klein">Quelle: die Clubseite Fitness First Dortmund und fitnessfirst.de/mitgliedschaft/1m (Dezember 2026), ohne Aktionen. Prüfe den aktuellen Preis immer beim Club. Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
 
@@ -138,12 +138,12 @@ Ohne Laufzeit zahlst du pro Monat mehr, mit Laufzeit zahlst du die ganze Laufzei
 
 | Anbieter | Ohne Laufzeit günstiger, wenn du höchstens … bleibst | Verglichen mit |
 | --- | --- | --- |
-| Fitness First BASIC | etwa 14 Monate (63 Wochen) | 24 Monate für 6,90 € pro Woche |
+| Fitness First BASIC | etwa 18 Monate (80 Wochen) | 24 Monate für 6,90 € pro Woche |
 | all inclusive Fitness | 9 Monate | 12 Monate für 39,95 € im Monat |
 | McFit | 6 Monate | 12 Monate für 29,90 € im Monat |
 | Basic-Fit Comfort | 9 × 4 Wochen (etwa 8 Monate) | Jahresvertrag für 24,99 € pro 4 Wochen |
 
-<p class="klein">Rechnung FlexGymGuide mit den Preisen von November und Dezember 2026, ohne Aktionen. Fitness First ohne Laufzeit mit Startgebühr (39 €) und Trainingspaket (39 € pro Halbjahr), beim Tarif mit Laufzeit ohne einmalige Gebühren. McFit Flex mit 39 € Anmeldegebühr. Starterpaket all inclusive Fitness und Anmeldegebühr Basic-Fit (19,99 €) bei beiden Tarifen gleich. FitX hat nur einen monatlich kündbaren Tarif.</p>
+<p class="klein">Rechnung FlexGymGuide mit den Preisen von November und Dezember 2026, ohne Aktionen. Fitness First mit Startgebühr (39 €) und Trainingspaket (39 € pro Halbjahr) bei beiden Tarifen. McFit Flex mit 39 € Anmeldegebühr. Starterpaket all inclusive Fitness und Anmeldegebühr Basic-Fit (19,99 €) bei beiden Tarifen gleich. FitX hat nur einen monatlich kündbaren Tarif.</p>
 
 <h2 id="wahl">Was passt zu dir?</h2>
 
@@ -182,7 +182,7 @@ FitX: 29 € im Monat, monatlich kündbar, plus 29 € Anmeldegebühr, in 3 Stud
 <details>
 <summary>Wie viel mehr zahle ich ohne Vertrag bei Fitness First in Dortmund?</summary>
 
-2 € pro Woche mehr als mit 24 Monaten Laufzeit, also 104 € im Jahr, plus Startgebühr und Trainingspaket (Dezember 2026). Bleibst du kürzer als etwa 14 Monate, ist 1 Monat Laufzeit günstiger.
+2 € pro Woche mehr als mit 24 Monaten Laufzeit, also 104 € im Jahr; Startgebühr und Trainingspaket zahlst du bei beiden (Dezember 2026). Bleibst du kürzer als etwa 18 Monate, ist 1 Monat Laufzeit günstiger.
 
 </details>
 

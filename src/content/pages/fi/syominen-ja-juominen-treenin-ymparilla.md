@@ -11,7 +11,7 @@ kicker: "Opas"
 noindex: true
 ---
 
-<div class="fotobanner smal foto-eten-en-drinken" role="img" aria-label="Käsipainot ja juomapullo"></div>
+<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Käsipainot ja juomapullo"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 Hyvä treeni ei vaadi ruokavaliosuunnitelmaa. Vesipullo, jotain pientä syötävää oikeaan aikaan ja välipala treenin jälkeen riittävät pitkälle. Tästä oppaasta näet, mitä moni ottaa mukaan ja minkä voit hyvin jättää väliin.
 
@@ -39,6 +39,8 @@ Jos et halua treenata tyhjällä vatsalla, syö jotain pientä tunnista puoleent
 - Mysli- tai viljapatukka
 
 Treenaatko aikaisin aamulla? Monelle riittää puolikas banaani tai muutama kulaus mehua.
+
+<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Käsipainot ja juomapullo"><span class="fotocredit">Foto: Alesia Kozik</span></div>
 
 <h2 id="jalkeen">Treenin jälkeen: ihan tavallinen ateria</h2>
 
