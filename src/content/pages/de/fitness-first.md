@@ -28,7 +28,7 @@ Fitness First ist eine Fitnessstudiokette mit 217 Clubs in Deutschland und 12 Cl
 | **Preis** | Pro Woche, je nach Club, Mitgliedschaft und Laufzeit |
 | **Mitgliedschaft** | RED oder BLACK |
 | **Laufzeit** | 24, 12 oder 1 Monat |
-| **Einmalig** | Startgebühr 39 € und Trainingspaket 39 €, danach 39 € pro Halbjahr |
+| **Einmalig** | Startgebühr 39 € und Trainingspaket 39 €, danach 39 € pro Halbjahr (in einigen Clubs 49 €) |
 | **Kurse** | <span class="ja" aria-hidden="true">✓</span> Inklusive bei ALL-IN und BLACK |
 | **Wellness** | Sauna und Dampfbad, in BLACK-Clubs oft auch ein Pool |
 | **Rabatt** | Für Studierende, Schüler:innen und Azubis bis 25 |
@@ -86,6 +86,8 @@ Zum Wochenbeitrag kommen bei jeder Laufzeit einmalige Kosten und Pauschalen dazu
 | **Trainingspaket** | 39 € zum Start |
 | **Trainingspaket Update** | 39 € alle 6 Monate |
 
+In einigen Clubs kostet das Trainingspaket 49 € statt 39 €.
+
 Das Trainingspaket umfasst zweimal im Jahr eine Anamnese und eine Körperanalyse. Fitness First verzichtet in Aktionen manchmal auf die Startgebühr, das Trainingspaket bleibt aber.
 
 Mit RED BASIC kannst du Extras für je 2 € pro Woche dazubuchen: EGYM (chipgesteuerte Kraftgeräte), PERFORMANCE (Freihantel und Plate Loaded), Getränke-Flat und Massage-Flat. Bei RED ALL-IN und BLACK ist mehr inklusive, etwa Kurse und die Getränke-Flat. Ein einziges Extra kostet schon so viel wie der Aufpreis von BASIC auf ALL-IN (2 € pro Woche).
@@ -134,7 +136,7 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Mit 1 M
 <h3>Bevor du abschließt</h3>
 
 - Prüf, ob dein Club RED oder BLACK ist, und ob es ein Ladies Club ist.
-- Rechne mit Startgebühr und Trainingspaket: Im ersten Jahr kommen 117 € dazu.
+- Rechne mit Startgebühr und Trainingspaket: Im ersten Jahr kommen 117 € dazu, in Clubs mit 49-€-Paket 137 €.
 - Vergleich BASIC plus Extras mit ALL-IN.
 - Prüf die Öffnungszeiten und ob dein Club Sauna, Pool oder Kinderbetreuung hat.
 - Nutz zuerst das Probetraining, am besten zu der Uhrzeit, zu der du später trainierst.
@@ -362,7 +364,7 @@ Fitness First rechnet pro Woche ab, nicht pro Monat. Der Preis hängt vom Club, 
 <details>
 <summary>Welche einmaligen Kosten kommen bei Fitness First dazu?</summary>
 
-Eine Startgebühr von 39 € und ein Trainingspaket von 39 €, danach alle 6 Monate ein Trainingspaket Update für 39 €. Im ersten Jahr sind das zusammen 117 €. In Aktionen entfällt manchmal die Startgebühr.
+Eine Startgebühr von 39 € und ein Trainingspaket von 39 €, danach alle 6 Monate ein Trainingspaket Update für 39 €. Im ersten Jahr sind das zusammen 117 €. In einigen Clubs kostet das Trainingspaket 49 €. In Aktionen entfällt manchmal die Startgebühr.
 
 </details>
 
