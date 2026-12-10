@@ -456,3 +456,4 @@ footer :focus-visible { outline-color: #fff; }
 .fotobanner.smal.foto-gids-usc-2 { --foto: url(/img/foto/gids-usc-2.webp); background-position: 50% 45%; }
 .fotobanner.smal.foto-gids-kuendigen-1 { --foto: url(/img/foto/gids-kuendigen-1.webp); background-position: 50% 40%; }
 .fotobanner.smal.foto-gids-kuendigen-2 { --foto: url(/img/foto/gids-kuendigen-2.webp); background-position: 50% 68%; }
+.fotobanner.smal.foto-gids-reizen-2 { --foto: url(/img/foto/gids-reizen-2.webp); background-position: 50% 40%; }
