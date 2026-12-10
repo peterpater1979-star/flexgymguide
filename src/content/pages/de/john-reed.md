@@ -5,7 +5,7 @@ path: "/de/john-reed/"
 description: "Alles über JOHN REED: Fitnessclubs mit Design, Musik und Kursen, Flex monatlich kündbar ab 60 € im Monat, McFit-Studios inklusive, und Clubs in deiner Stadt."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "JOHN REED"
 kicker: "Anbieter: Fitnessclub"
 ---
@@ -24,7 +24,8 @@ JOHN REED ist eine Kette von Fitnessclubs mit auffälligem Design, Musik und Kur
 | --- | --- |
 | **Art** | Fitnessclub mit Design, Musik und Kursen |
 | **Clubs** | 47 in 8 Ländern |
-| **Preis** | Flex 60 bis 80 € im Monat, je nach Club-Kategorie |
+| **Preis** | Flex 60 bis 80 € im Monat, mit 24 Monaten 30 bis 50 €, je nach Club-Kategorie |
+| **Einmalig** | Anmeldegebühr 50 € (Cluster 3: 100 €) |
 | **Vertrag** | Flex (monatlich kündbar), 12 oder 24 Monate |
 | **Kurse** | <span class="ja" aria-hidden="true">✓</span> Live-Kurse und Group Workouts |
 | **Ausprobieren** | Day Pass für 15 bis 30 €, je nach Club |
@@ -49,23 +50,76 @@ Nicht jeder Club hat alles. Prüfe vor dem Abschluss, was dein Club bietet.
 
 <h2 id="preise">Preise und Club-Kategorien</h2>
 
-JOHN REED teilt die Clubs in Kategorien (Cluster) ein. Je höher die Kategorie, desto mehr Clubs kannst du nutzen und desto mehr zahlst du. So sahen die Flex-Preise im November 2026 aus:
+JOHN REED teilt die Clubs in Kategorien (Cluster) ein. Mit deiner Mitgliedschaft trainierst du in allen Clubs deines Clusters und der Cluster darunter, dazu in allen McFit-Studios und bei Gold's Gym. Je höher die Kategorie, desto mehr Clubs kannst du nutzen und desto mehr zahlst du. So sehen die Preise im Dezember 2026 aus:
 
-| Kategorie | Flex pro Monat |
+| Pro Monat | Cluster 1 | Cluster 2 | Cluster 3 |
+| --- | --- | --- | --- |
+| **Flex** (monatlich kündbar) | 60 € | 70 € | 80 € |
+| **12 Monate** | 40 € | 50 € | 60 € |
+| **24 Monate** | 30 € | 40 € | 50 € |
+| **Anmeldegebühr** (einmalig) | 50 € | 50 € | 100 € |
+| **Trainings- und Servicepauschale** | 15 € pro Halbjahr | 15 € pro Halbjahr | 30 € pro Halbjahr |
+
+Bei Flex fällt keine Trainings- und Servicepauschale an. Mit 12 oder 24 Monaten läuft der Vertrag danach monatlich weiter, zum gleichen Beitrag und mit einem Monat Frist. Nach 12 Monaten kann der Monatsbeitrag pro Vertragsjahr um 2 € steigen.
+
+**Was ist dabei?** In jedem Cluster das komplette Trainingsangebot mit Kursen und die Friends-Option: einmal im Monat am Wochenende eine Freundin oder einen Freund mitbringen. Ab Cluster 2 je nach Club auch Wellness, Getränke-Flat und Kids Club. Reformer Pilates ist nicht im Beitrag enthalten.
+
+**Welcher Club in welchem Cluster?** Ein paar Beispiele: Cluster 1 sind unter anderem Berlin Kreuzberg, Prenzlauer Berg und Gesundbrunnen, Hamburg Harburg und Wandsbek, Düsseldorf Bilk, Dortmund, Bonn, Dresden und Mannheim. Cluster 2 sind unter anderem Düsseldorf Friedrichstadt, Essen, Duisburg, Leipzig, Augsburg, Regensburg und Potsdam. Cluster 3 sind Berlin Charlottenburg, Düsseldorf Arcaden, Hannover und Stuttgart. Höher eingestuft sind Berlin Friedrichshain und der Women's Club in Berlin (Cluster 4) sowie Berlin Bötzow (Cluster 8); deren Preise siehst du bei der Anmeldung auf der Website.
+
+<p class="klein">Quelle: Online-Anmeldung auf <a href="https://johnreed.fitness/">johnreed.fitness</a> für Düsseldorf Bilk, Friedrichstadt und Arcaden, und die Übersicht der Club-Kategorien (Dezember 2026).</p>
+
+<h2 id="jahr">Was du in einem Jahr zahlst</h2>
+
+| Vertrag | Cluster 1 | Cluster 2 | Cluster 3 |
+| --- | --- | --- | --- |
+| **Flex** | 770 € | 890 € | 1.060 € |
+| **12 Monate** | 560 € | 680 € | 880 € |
+| **24 Monate** (erstes Jahr) | 440 € | 560 € | 760 € |
+
+<p class="klein">Rechnung FlexGymGuide mit den Preisen von Dezember 2026: 12 Monatsbeiträge plus Anmeldegebühr, bei 12 und 24 Monaten plus zwei Trainings- und Servicepauschalen. Mit 24 Monaten bist du zwei Jahre gebunden: in Cluster 1 zahlst du über die ganze Laufzeit 830 €.</p>
+
+**Was kostet die Freiheit von Flex?** Bleibst du ein ganzes Jahr, zahlst du mit Flex 210 € mehr als mit 12 Monaten (Cluster 1 und 2) oder 180 € mehr (Cluster 3).
+
+<h3 id="ab-wann">Ab wann lohnt sich ein Vertrag?</h3>
+
+Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Flex ist trotzdem günstiger, wenn du höchstens so lange bleibst:
+
+| Cluster | Flex günstiger bis | Danach günstiger |
+| --- | --- | --- |
+| **Cluster 1** | 8 Monate | 12 Monate |
+| **Cluster 2** | 8 Monate (bei 9 Monaten gleich teuer) | 12 Monate |
+| **Cluster 3** | 9 Monate | 12 Monate |
+
+<p class="klein">Rechnung FlexGymGuide: gezahlte Monate inklusive Kündigungsfrist, Anmeldegebühr bei beiden gleich.</p>
+
+<h2 id="wahl">Was passt zu dir?</h2>
+
+| Du … | Dann passt am besten |
 | --- | --- |
-| Cluster 1 | 60 € |
-| Cluster 2 | 70 € |
-| Cluster 3 | 80 € |
+| bist nur ein paar Monate in der Stadt | Flex im günstigsten Club in deiner Nähe |
+| trainierst vor allem an Geräten und willst wenig zahlen | Cluster 1 mit 24 Monaten, dazu alle McFit-Studios |
+| willst Sauna, Getränke und Kids Club | Ein Club ab Cluster 2, je nach Standort |
+| willst in möglichst vielen JOHN REED Clubs trainieren | Ein höherer Cluster; welche Clubs dazugehören, zeigt JOHN REED in der Cluster-Übersicht |
+| willst erst testen | Day Pass, der beim Abschluss verrechnet wird |
 
-Mit einem Vertrag über 12 oder 24 Monate zahlst du weniger pro Monat. Diese Preise und die Anmeldegebühr nennt JOHN REED pro Club bei der Anmeldung. Nach 12 Monaten kann der Monatsbeitrag pro Vertragsjahr um 2 € steigen.
+<h3>Bevor du abschließt</h3>
 
-<p class="klein">Quelle: <a href="https://johnreed.fitness/">johnreed.fitness</a> (November 2026). Welche Clubs in welcher Kategorie sind, steht in der Übersicht der Club-Kategorien bei JOHN REED.</p>
+- Prüf, in welchem Cluster dein Lieblingsclub ist: Er bestimmt deinen Preis.
+- Rechne Anmeldegebühr und Servicepauschale mit ein.
+- Prüf, ob Sauna, Pool oder Kids Club in deinem Club wirklich da sind.
+- Teste zuerst mit dem Day Pass oder einer Club Tour.
+- Lies die Kündigungsfrist: Auch Flex hat einen Monat Frist.
 
 <h2 id="ausprobieren">Ausprobieren</h2>
 
 Mit einem Day Pass trainierst du einen Tag lang. Du buchst ihn online und zahlst im Club: 15 € in Cluster 1, 20 € in Cluster 2 und 3, 25 € in Cluster 4 und 30 € in den höheren Kategorien. Schließt du danach einen längeren Vertrag ab, wird der Betrag verrechnet. Unter 15 Jahren geht es nicht, mit 15 bis 17 Jahren brauchst du die schriftliche Zustimmung deiner Eltern.
 
+Lieber erst schauen? In Clubs ab Cluster 2 kannst du online eine kostenlose Club Tour mit dem Team buchen.
+
 <h2 id="kuendigen">Vertrag und Kündigung</h2>
+
+<details class="lees-meer">
+<summary>So kündigst du bei JOHN REED</summary>
 
 <div class="kolommen">
 
@@ -81,7 +135,7 @@ Keine feste Laufzeit. Du kündigst mit einem Monat Frist zum Ende des Trainingsz
 
 ### 12 oder 24 Monate
 
-Günstiger pro Monat, dafür bist du länger gebunden. Prüf vor dem Abschluss, wann und mit welcher Frist du kündigen kannst.
+Günstiger pro Monat, dafür bist du länger gebunden. Nach der Mindestlaufzeit läuft der Vertrag monatlich weiter, und du kündigst mit einem Monat Frist.
 
 </div>
 
@@ -92,6 +146,8 @@ Günstiger pro Monat, dafür bist du länger gebunden. Prüf vor dem Abschluss, 
 1. **Schau in deinen Vertrag:** Flex oder eine feste Laufzeit?
 2. **Füll das Kündigungsformular aus** im Hilfebereich auf der Website von JOHN REED.
 3. **Bewahr die Bestätigung auf** und prüf, zu welchem Datum dein Vertrag endet.
+
+</details>
 
 <h2 id="staedte">JOHN REED in deiner Stadt</h2>
 
@@ -153,6 +209,20 @@ Ja, je nach Club-Kategorie trainierst du auch in den McFit-Studios (außer KLUB 
 <summary>Warum gibt es verschiedene Preise?</summary>
 
 JOHN REED teilt die Clubs in Kategorien ein. Wie viel du zahlst, hängt von der Kategorie deines Clubs ab.
+
+</details>
+
+<details>
+<summary>Was kostet JOHN REED im Jahr?</summary>
+
+In Cluster 1 zahlst du im ersten Jahr 440 € mit 24 Monaten, 560 € mit 12 Monaten und 770 € mit Flex, jeweils inklusive Anmeldegebühr und Servicepauschale (Dezember 2026). In Cluster 3 sind es 760 €, 880 € und 1.060 €.
+
+</details>
+
+<details>
+<summary>Welche Gebühren kommen zum Monatsbeitrag dazu?</summary>
+
+Eine einmalige Anmeldegebühr von 50 € (in Cluster 3: 100 €). Mit 12 oder 24 Monaten kommt alle 6 Monate eine Trainings- und Servicepauschale dazu: 15 € in Cluster 1 und 2, 30 € in Cluster 3. Bei Flex gibt es diese Pauschale nicht.
 
 </details>
 

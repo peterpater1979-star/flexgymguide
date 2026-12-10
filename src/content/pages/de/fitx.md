@@ -5,7 +5,7 @@ path: "/de/fitx/"
 description: "Alles über FitX: eine Mitgliedschaft für 29 € im Monat, monatlich kündbar, 24 Stunden geöffnet, Kurse und Studios in deiner Stadt."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "FitX"
 kicker: "Anbieter: Fitnesskette"
 ---
@@ -49,7 +49,42 @@ Im ersten Monat zahlst du also 58 € (29 € plus Anmeldegebühr), danach 29 �
 - In jedem Studio ein Lady Gym, ein eigener Trainingsbereich für Frauen
 - Meist kostenlose Parkplätze (nicht in Berlin-Mitte und München-Lenbachplatz)
 
-<p class="klein">Quelle: <a href="https://www.fitx.de/mitgliedschaft">fitx.de/mitgliedschaft</a> (November 2026).</p>
+<p class="klein">Quelle: <a href="https://www.fitx.de/mitgliedschaft">fitx.de/mitgliedschaft</a> (Dezember 2026).</p>
+
+<h2 id="jahr">Was du in einem Jahr zahlst</h2>
+
+Bei FitX gibt es keinen günstigeren Tarif mit langer Laufzeit. Du zahlst also keinen Aufpreis dafür, dass du monatlich kündigen kannst.
+
+| | Betrag |
+| --- | --- |
+| **Erstes Jahr** | 377 € (12 × 29 € plus 29 € Anmeldegebühr) |
+| **Jedes weitere Jahr** | 348 € |
+| **Pro Training bei 2-mal pro Woche** | etwa 3,60 € im ersten Jahr |
+| **Pro Training bei 3-mal pro Woche** | etwa 2,40 € im ersten Jahr |
+
+Zum Vergleich, auch monatlich kündbar (erstes Jahr, Dezember 2026): [JOHN REED](/de/john-reed/) Flex in Cluster 1 kostet 770 €, [Fitness First](/de/fitness-first/) RED BASIC mit 1 Monat Laufzeit in Frankfurt etwa 840 €. Dafür bekommst du dort je nach Club Sauna oder Wellness, die FitX nicht bietet.
+
+**Tagespass oder Mitgliedschaft?** Der Tagespass kostet 10 €. Gehst du dreimal im Monat oder öfter, ist die Mitgliedschaft günstiger. Im ersten Monat, mit Anmeldegebühr, lohnt sie sich ab sechs Besuchen.
+
+<p class="klein">Rechnung FlexGymGuide mit den Preisen von Dezember 2026.</p>
+
+<h2 id="wahl">Passt FitX zu dir?</h2>
+
+| Du … | FitX? |
+| --- | --- |
+| willst günstig an Geräte und Hanteln, auch spät abends oder nachts | Ja, die Studios sind rund um die Uhr geöffnet |
+| willst Kurse ohne Aufpreis | Ja, mindestens 37 Live-Kurse pro Woche |
+| willst als Frau auch mal für dich trainieren | Ja, jedes Studio hat ein Lady Gym |
+| willst nach dem Training in die Sauna | Eher nicht, schau dir [Fitness First](/de/fitness-first/) oder [JOHN REED](/de/john-reed/) an |
+| bist nur ein paar Monate in der Stadt | Ja, du kündigst mit einem Monat Frist |
+| willst Yoga, Boxen oder Reformer-Pilates in Studios | Eher ein Sportpass, siehe unten |
+
+<h3>Bevor du abschließt</h3>
+
+- Mach das kostenlose Probetraining, am besten zu der Uhrzeit, zu der du später trainierst.
+- Prüf, wann Personal im Studio ist (9 bis 21 Uhr) und ob dir das reicht.
+- Rechne im ersten Monat mit 58 €.
+- Unter 18? Dann schließt du den Vertrag im Studio ab, mit Zustimmung deiner Eltern.
 
 <div class="fotobanner smal foto-fitx-pagina" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: FitX</span></div>
 
@@ -66,6 +101,9 @@ Im ersten Monat zahlst du also 58 € (29 € plus Anmeldegebühr), danach 29 �
 <p class="klein">Quelle: <a href="https://www.fitx.de/probetraining">fitx.de/probetraining</a> und <a href="https://www.fitx.de/unternehmen/agb">AGB von FitX</a> (November 2026).</p>
 
 <h2 id="kuendigen">Vertrag und Kündigung</h2>
+
+<details class="lees-meer">
+<summary>So kündigst du bei FitX</summary>
 
 <div class="kolommen">
 
@@ -90,6 +128,8 @@ Du kündigst in Textform oder in der FitX-App. Ziehst du um und gibt es kein Fit
 <p class="klein">Quelle: <a href="https://www.fitx.de/mitgliedschaft">fitx.de/mitgliedschaft</a> und <a href="https://www.fitx.de/unternehmen/agb">AGB von FitX</a> (November 2026).</p>
 
 Schritt für Schritt: [FitX kündigen](/de/fitx-kuendigen/).
+
+</details>
 
 <h2 id="staedte">FitX in deiner Stadt</h2>
 
@@ -155,6 +195,27 @@ Ja. Neue Verträge haben keine Mindestlaufzeit von 12 Monaten, du kündigst jede
 <summary>Was kostet FitX im Monat?</summary>
 
 29 € im Monat und einmalig 29 € Anmeldegebühr. Im ersten Monat zahlst du also 58 €, danach 29 €. Kurse sind im Preis enthalten.
+
+</details>
+
+<details>
+<summary>Was kostet FitX im Jahr?</summary>
+
+Im ersten Jahr 377 €: zwölfmal 29 € plus 29 € Anmeldegebühr. Danach 348 € pro Jahr. Einen günstigeren Tarif mit langer Laufzeit gibt es nicht.
+
+</details>
+
+<details>
+<summary>Lohnt sich der Tagespass von FitX?</summary>
+
+Der Tagespass kostet 10 €, ohne Vertrag. Trainierst du höchstens zweimal im Monat, ist er günstiger. Ab drei Besuchen im Monat lohnt sich die Mitgliedschaft für 29 €.
+
+</details>
+
+<details>
+<summary>Kann ich meinen FitX-Vertrag pausieren?</summary>
+
+Ja, laut AGB bis zu 3 Monate innerhalb von 12 Monaten ab Vertragsbeginn. Der Vertrag bleibt dabei mit einem Monat Frist kündbar.
 
 </details>
 
