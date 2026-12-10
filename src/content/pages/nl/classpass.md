@@ -122,7 +122,6 @@ Sport je één keer per week, dan is een klein abonnement van € 19 of € 45 v
 
 ### Minder geschikt voor
 
-- Wie vaker dan drie keer per week naar de gym gaat: dan is een vaste sportschool vaak voordeliger
 - Wie altijd op hetzelfde vaste tijdstip in een populaire les wil: die kost vaak meer credits
 
 </div>

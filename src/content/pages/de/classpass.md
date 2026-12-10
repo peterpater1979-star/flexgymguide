@@ -110,7 +110,6 @@ In München und Frankfurt gibt es außerdem drei Abos mit unbegrenztem Gym-Zugan
 
 ### Weniger geeignet für
 
-- Alle, die öfter als dreimal pro Woche ins Gym gehen: Dann ist ein festes Studio meist günstiger
 - Alle, die immer zur gleichen beliebten Zeit in einen Kurs wollen: Der kostet oft mehr Credits
 
 </div>

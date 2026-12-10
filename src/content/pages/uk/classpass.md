@@ -92,7 +92,6 @@ ClassPass is a fitness pass: you pay one monthly fee and get credits in return. 
 
 ### Less suited to
 
-- Going to the gym more than three times a week: a regular gym is usually cheaper
 - Always wanting the same popular class time: those often cost more credits
 
 </div>

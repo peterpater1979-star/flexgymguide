@@ -53,7 +53,6 @@ ClassPass est un pass sport : tu paies un abonnement mensuel et tu reçois des c
 
 ### Moins adapté pour
 
-- Ceux qui vont à la salle plus de trois fois par semaine : un abonnement classique est souvent moins cher
 - Ceux qui veulent toujours un cours populaire au même horaire : il coûte souvent plus de crédits
 
 </div>
