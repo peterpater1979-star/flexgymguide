@@ -9,7 +9,7 @@ crumb: "Working out as a student"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-student" role="img" aria-label="Two people working out at the gym"></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Working out at home with a laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 As a student you want to work out without spending much and without being tied down for long. Your timetable changes every term, you may be away in summer and you have little time during exams. These are your options.
 
@@ -38,6 +38,8 @@ ClassPass has no student discount. It can still suit you if you want variety: yo
 - **Then choose a small plan.** Plans differ by city; you'll see the smallest one in the app.
 - **Train off-peak.** Daytime classes often cost fewer credits than evening ones.
 - **Cancel or pause over the summer.** Your plan runs month to month, so you're not tied down for long.
+
+<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Working out at home with a laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 <h2 id="gratis">Working out for free</h2>
 

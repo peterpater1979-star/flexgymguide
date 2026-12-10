@@ -9,7 +9,7 @@ crumb: "Kündigen wegen Umzug"
 kicker: "Guide"
 ---
 
-<div class="fotobanner foto-fitness-first-de" role="img" aria-label="Fitnessstudio"></div>
+<div class="fotobanner smal foto-gids-kuendigen-1" role="img" aria-label="Yoga zu Hause"><span class="fotocredit">Foto: Anthony Shkraba</span></div>
 
 Ein Umzug allein ist in der Regel kein Grund, deinen Fitnessstudio-Vertrag vorzeitig zu kündigen. Das hat der Bundesgerichtshof 2016 entschieden. Trotzdem gibt es Wege: Manche Studios haben eine Umzugsregel in ihren Bedingungen, viele Ketten lassen dich in einem Club am neuen Ort weitertrainieren, und nach der Mindestlaufzeit kommst du schneller raus als früher.
 
@@ -28,6 +28,8 @@ Ein Umzug allein ist in der Regel kein Grund, deinen Fitnessstudio-Vertrag vorze
 <h2 id="warum">Warum ein Umzug meist nicht reicht</h2>
 
 Der Bundesgerichtshof sieht einen Umzug als etwas, das in deinen eigenen Bereich fällt: Du entscheidest selbst, wohin du ziehst. Deshalb musst du einen Vertrag mit fester Laufzeit in der Regel bis zum Ende erfüllen, auch wenn du das Studio nicht mehr erreichst. Anders ist es bei Gründen, die du nicht beeinflussen kannst, etwa einer längeren Krankheit, die Training unmöglich macht. Dafür brauchst du meist ein ärztliches Attest.
+
+<div class="fotobanner smal foto-gids-kuendigen-2" role="img" aria-label="Gruppentraining im Studio"><span class="fotocredit">Foto: Yan Krukov</span></div>
 
 <h2 id="was-tun">Was du tun kannst</h2>
 
