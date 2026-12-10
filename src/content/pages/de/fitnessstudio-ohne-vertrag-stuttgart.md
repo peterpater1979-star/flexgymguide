@@ -51,7 +51,7 @@ Fitness First hat 4 Clubs in Stuttgart, und du kannst ohne Mindestlaufzeit einst
 
 Studierende, Schüler und Azubis zahlen weniger: im BLACK-Club Esslingen-Hengstenberg 20,90 € pro Woche ohne Mindestlaufzeit, 14,90 € mit 12 Monaten und 12,90 € mit 24 Monaten. Im RED-Club Hauptstätter Straße waren es 14,90 € ohne Mindestlaufzeit, 11,90 € mit 12 Monaten und 9,90 € mit 24 Monaten.
 
-Ohne Mindestlaufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED, BLACK, BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Unsicher? Buch zuerst ein kostenloses Probetraining.
+Bei jeder Laufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED, BLACK, BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Unsicher? Buch zuerst ein kostenloses Probetraining.
 
 <p class="klein">Quelle: die Clubseiten Stuttgart Hauptstätter Straße und Esslingen-Hengstenberg und fitnessfirst.de/mitgliedschaft/1m (Oktober 2026). Prüfe den aktuellen Preis immer beim Club. Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
 

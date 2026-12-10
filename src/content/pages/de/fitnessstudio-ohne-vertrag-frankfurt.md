@@ -49,9 +49,9 @@ So viel kostet ein Jahr Training ohne Mindestlaufzeit ungefähr, wenn du das gan
 | RED ALL-IN (Preungesheim) | 13,90 € | 10,90 € | 8,90 € | 156 € mehr als 12 Monate |
 | BLACK (Opernplatz) | 25,90 € | 19,90 € | 17,90 € | 312 € mehr als 12 Monate |
 
-Dazu kommen beim Tarif ohne Mindestlaufzeit eine Startgebühr (39 €) und ein Trainingspaket (39 € pro Halbjahr). Bleibst du sicher ein Jahr oder länger, ist die lange Laufzeit günstiger. Bist du nur für ein Projekt, ein Semester oder ein paar Monate in Frankfurt, zahlst du mit 1 Monat Laufzeit trotzdem deutlich weniger, weil du danach einfach kündigst.
+Dazu kommen bei jeder Laufzeit eine Startgebühr (39 €) und ein Trainingspaket (39 € pro Halbjahr). Bleibst du sicher ein Jahr oder länger, ist die lange Laufzeit günstiger. Bist du nur für ein Projekt, ein Semester oder ein paar Monate in Frankfurt, zahlst du mit 1 Monat Laufzeit trotzdem deutlich weniger, weil du danach einfach kündigst.
 
-<p class="klein">Ein Jahr = 52 Wochen bei Fitness First, 13 × 4 Wochen bei Basic-Fit, 12 Monate bei den anderen. Einmalige Gebühren nicht eingerechnet. Fitness First Startgebühr und Trainingspaket: Tarif 1 Monat, Dezember 2026. Basic-Fit und ELEMENTS: Preise von November und Dezember 2026, von unseren Seiten über die Anbieter.</p>
+<p class="klein">Ein Jahr = 52 Wochen bei Fitness First, 13 × 4 Wochen bei Basic-Fit, 12 Monate bei den anderen. Einmalige Gebühren nicht eingerechnet. Fitness First: Startgebühr und Trainingspaket bei jeder Laufzeit (Dezember 2026). Basic-Fit und ELEMENTS: Preise von November und Dezember 2026, von unseren Seiten über die Anbieter.</p>
 
 
 <h2 id="classpass">ClassPass: jederzeit kündbar</h2>
@@ -79,7 +79,7 @@ Fitness First hat 11 Clubs in Frankfurt, und du kannst ohne Mindestlaufzeit eins
 
 Studierende, Schüler und Azubis zahlen weniger: im BLACK-Club am Opernplatz 22,90 € pro Woche ohne Mindestlaufzeit, 16,90 € mit 12 Monaten und 14,90 € mit 24 Monaten. Im RED-Club Preungesheim waren es 11,90 € ohne Mindestlaufzeit, 8,90 € mit 12 Monaten und 7,90 € mit 24 Monaten.
 
-Ohne Mindestlaufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED, BLACK, BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Unsicher? Buch zuerst ein kostenloses Probetraining.
+Bei jeder Laufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED, BLACK, BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Unsicher? Buch zuerst ein kostenloses Probetraining.
 
 <p class="klein">Quelle: die Clubseiten Frankfurt-Preungesheim und Frankfurt Opernplatz und fitnessfirst.de/mitgliedschaft/1m (Dezember 2026). Prüfe den aktuellen Preis immer beim Club. Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
 
@@ -135,12 +135,12 @@ Ohne Laufzeit zahlst du pro Monat mehr, mit Laufzeit zahlst du die ganze Laufzei
 
 | Anbieter | Ohne Laufzeit günstiger, wenn du höchstens … bleibst | Verglichen mit |
 | --- | --- | --- |
-| Fitness First RED BASIC (Preungesheim) | etwa 6 bis 7 Monate (29 Wochen) | 12 Monate für 8,90 € pro Woche |
-| Fitness First BLACK (Opernplatz) | etwa 8 Monate (35 Wochen) | 12 Monate für 19,90 € pro Woche |
+| Fitness First RED BASIC (Preungesheim) | etwa 9 Monate (38 Wochen) | 12 Monate für 8,90 € pro Woche |
+| Fitness First BLACK (Opernplatz) | etwa 9 Monate (40 Wochen) | 12 Monate für 19,90 € pro Woche |
 | McFit | 6 Monate | 12 Monate für 29,90 € im Monat |
 | Basic-Fit Comfort | 9 × 4 Wochen (etwa 8 Monate) | Jahresvertrag für 24,99 € pro 4 Wochen |
 
-<p class="klein">Rechnung FlexGymGuide mit den Preisen von Dezember 2026, ohne Aktionen. Fitness First ohne Laufzeit mit Startgebühr (39 €) und Trainingspaket (39 € pro Halbjahr), beim Tarif mit Laufzeit ohne einmalige Gebühren. McFit Flex mit 39 € Anmeldegebühr. Basic-Fit mit 19,99 € Anmeldegebühr bei beiden Tarifen.</p>
+<p class="klein">Rechnung FlexGymGuide mit den Preisen von Dezember 2026, ohne Aktionen. Fitness First mit Startgebühr (39 €) und Trainingspaket (39 € pro Halbjahr) bei beiden Tarifen. McFit Flex mit 39 € Anmeldegebühr. Basic-Fit mit 19,99 € Anmeldegebühr bei beiden Tarifen.</p>
 
 <h2 id="wahl">Was passt zu dir?</h2>
 
@@ -187,7 +187,7 @@ Von den großen Ketten ist Basic-Fit Flex am günstigsten: 34,98 € pro 4 Woche
 <details>
 <summary>Wie viel mehr zahle ich ohne Vertrag bei Fitness First in Frankfurt?</summary>
 
-Im RED-Club Preungesheim 3 € pro Woche mehr als mit 12 Monaten Laufzeit, also 156 € im Jahr; im BLACK-Club am Opernplatz 6 € pro Woche, also 312 € im Jahr. Dazu kommen beim Tarif ohne Mindestlaufzeit Startgebühr und Trainingspaket (Dezember 2026).
+Im RED-Club Preungesheim 3 € pro Woche mehr als mit 12 Monaten Laufzeit, also 156 € im Jahr; im BLACK-Club am Opernplatz 6 € pro Woche, also 312 € im Jahr. Startgebühr und Trainingspaket zahlst du bei jeder Laufzeit (Dezember 2026).
 
 </details>
 

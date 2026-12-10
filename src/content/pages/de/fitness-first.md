@@ -2,10 +2,10 @@
 title: "Fitness First: Clubs, Mitgliedschaft, Probetraining und Kündigung"
 seoTitle: "Fitness First Preise: RED und BLACK, Laufzeit, Kündigung"
 path: "/de/fitness-first/"
-description: "Fitness First Preise in Deutschland: was RED und BLACK pro Woche kosten, Laufzeit 24, 12 oder 1 Monat, Studentenrabatt, Kündigung und kostenloses Probetraining."
+description: "Fitness First Preise in Deutschland: was RED und BLACK pro Woche und im Jahr kosten, Startgebühr, Laufzeit 24, 12 oder 1 Monat, Studentenrabatt, Kündigung und Probetraining."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Fitness First"
 kicker: "Anbieter: Fitnessstudiokette"
 zoekwoorden: "FIT ONE, Smile X"
@@ -28,6 +28,7 @@ Fitness First ist eine Fitnessstudiokette mit 217 Clubs in Deutschland und 12 Cl
 | **Preis** | Pro Woche, je nach Club, Mitgliedschaft und Laufzeit |
 | **Mitgliedschaft** | RED oder BLACK |
 | **Laufzeit** | 24, 12 oder 1 Monat |
+| **Einmalig** | Startgebühr 39 € und Trainingspaket 39 €, danach 39 € pro Halbjahr (in einigen Clubs 49 €) |
 | **Kurse** | <span class="ja" aria-hidden="true">✓</span> Inklusive bei ALL-IN und BLACK |
 | **Wellness** | Sauna und Dampfbad, in BLACK-Clubs oft auch ein Pool |
 | **Rabatt** | Für Studierende, Schüler:innen und Azubis bis 25 |
@@ -61,11 +62,37 @@ Fitness First rechnet pro Woche ab. Der Preis hängt vom Club (RED oder BLACK), 
 | **12 Monate** | 20,90 € | 17,90 € |
 | **24 Monate** | 18,90 € | 15,90 € |
 
-Im RED Club Berlin Schöneberg zahlen Studierende 12,90 € pro Woche bei 1 Monat Laufzeit, 9,90 € bei 12 Monaten und 7,90 € bei 24 Monaten (Oktober 2026). RED ist also deutlich günstiger als BLACK. Den aktuellen Preis für deinen Club siehst du auf der Website von Fitness First.
+Im RED Club Berlin Schöneberg zahlen Studierende 12,90 € pro Woche bei 1 Monat Laufzeit, 9,90 € bei 12 Monaten und 7,90 € bei 24 Monaten (Oktober 2026). RED ist also deutlich günstiger als BLACK.
+
+Ein zweites Beispiel aus Frankfurt, mit allen drei Varianten (Dezember 2026, ohne Aktionen):
+
+| Laufzeit | RED BASIC (Bockenheim) | RED ALL-IN (Bockenheim) | BLACK (Westend) |
+| --- | --- | --- | --- |
+| **1 Monat** | 13,90 € | 15,90 € | 25,90 € |
+| **12 Monate** | 10,90 € | 12,90 € | 19,90 € |
+| **24 Monate** | 8,90 € | 10,90 € | 17,90 € |
+
+<p class="klein">Preise pro Woche. Quelle: Online-Anmeldung auf fitnessfirst.de für die Clubs Frankfurt Bockenheim und Frankfurt Westend (Dezember 2026). Den aktuellen Preis für deinen Club siehst du auf der Website von Fitness First.</p>
 
 <h3>Laufzeit und Extras</h3>
 
-Du wählst eine Laufzeit von 24, 12 oder 1 Monat. Je kürzer die Laufzeit, desto höher der Wochenpreis. Bei 24 Monaten entfällt die einmalige Startgebühr, und du kannst deinen Vertrag jederzeit kostenlos bis zu 12 Wochen pausieren. Dazu kommt ein Trainingspaket, das halbjährlich berechnet wird: zweimal im Jahr eine Anamnese und eine Körperanalyse.
+Du wählst eine Laufzeit von 24, 12 oder 1 Monat. Je kürzer die Laufzeit, desto höher der Wochenpreis. Mit 24 Monaten kannst du deinen Vertrag jederzeit kostenlos bis zu 12 Wochen pausieren.
+
+Zum Wochenbeitrag kommen bei jeder Laufzeit einmalige Kosten und Pauschalen dazu:
+
+| | Betrag |
+| --- | --- |
+| **Startgebühr** | 39 € einmalig |
+| **Trainingspaket** | 39 € zum Start |
+| **Trainingspaket Update** | 39 € alle 6 Monate |
+
+In einigen Clubs kostet das Trainingspaket 49 € statt 39 €.
+
+Das Trainingspaket umfasst zweimal im Jahr eine Anamnese und eine Körperanalyse. Fitness First verzichtet in Aktionen manchmal auf die Startgebühr, das Trainingspaket bleibt aber.
+
+Mit RED BASIC kannst du Extras für je 2 € pro Woche dazubuchen: EGYM (chipgesteuerte Kraftgeräte), PERFORMANCE (Freihantel und Plate Loaded), Getränke-Flat und Massage-Flat. Bei RED ALL-IN und BLACK ist mehr inklusive, etwa Kurse und die Getränke-Flat. Ein einziges Extra kostet schon so viel wie der Aufpreis von BASIC auf ALL-IN (2 € pro Woche).
+
+<p class="klein">Quelle: Online-Anmeldung auf fitnessfirst.de (Dezember 2026).</p>
 
 <div data-ff-actie></div>
 
@@ -74,6 +101,48 @@ Du wählst eine Laufzeit von 24, 12 oder 1 Monat. Je kürzer die Laufzeit, desto
 </div>
 
 <div data-ff-banner></div>
+
+<h2 id="jahr">Was du in einem Jahr zahlst</h2>
+
+Rechnen wir das erste Jahr durch: 52 Wochenbeiträge plus Startgebühr, Trainingspaket und ein Update nach 6 Monaten (zusammen 117 €).
+
+| Laufzeit | RED BASIC | RED ALL-IN | BLACK |
+| --- | --- | --- | --- |
+| **1 Monat** | 840 € | 944 € | 1.464 € |
+| **12 Monate** | 684 € | 788 € | 1.152 € |
+| **24 Monate** | 580 € | 684 € | 1.048 € |
+
+<p class="klein">Rechnung FlexGymGuide mit den Frankfurter Preisen von Dezember 2026 (Bockenheim und Westend), ohne Aktionen und ohne Extras, gerundet. Mit 24 Monaten bist du zwei Jahre gebunden: Über die ganze Laufzeit zahlst du bei RED BASIC etwa 1.120 €.</p>
+
+**Was kostet die Freiheit ohne Vertrag?** Mit 1 Monat Laufzeit zahlst du bei RED etwa 156 € im Jahr mehr als mit 12 Monaten, bei BLACK etwa 312 €. Gegenüber 24 Monaten sind es bei RED BASIC sogar 260 € im Jahr.
+
+<h3 id="ab-wann">Ab wann lohnt sich eine längere Laufzeit?</h3>
+
+Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Mit 1 Monat Laufzeit zahlst du nur, solange du bleibst. Bei den Frankfurter Preisen ist 1 Monat Laufzeit günstiger, wenn du höchstens etwa 9 Monate (rund 40 Wochen) trainierst. Bleibst du länger, spart der Vertrag über 12 Monate Geld.
+
+<p class="klein">Rechnung FlexGymGuide: einmalige Kosten bei beiden Laufzeiten gleich; die Wochen zählen bis zum Ende der Kündigungsfrist. Gilt für RED BASIC, RED ALL-IN und BLACK fast gleich.</p>
+
+<h2 id="wahl">Was passt zu dir?</h2>
+
+| Du … | Dann passt am besten |
+| --- | --- |
+| trainierst vor allem an Geräten und Cardio | RED BASIC, eventuell mit einem Extra |
+| willst Kurse, Getränke und Freihantel ohne Aufpreis | RED ALL-IN |
+| willst Pool, große Wellnessbereiche und Handtücher | BLACK |
+| bist nur ein paar Monate in der Stadt | 1 Monat Laufzeit: teurer pro Woche, aber mit einem Monat Frist kündbar |
+| weißt, dass du mindestens zwei Jahre bleibst | 24 Monate: niedrigster Wochenpreis und bis zu 12 Wochen Pause |
+| bist Student:in, Schüler:in oder Azubi bis 25 | Studententarif, siehe [Studentenrabatt](#studenten) |
+
+<h3>Bevor du abschließt</h3>
+
+- Prüf, ob dein Club RED oder BLACK ist, und ob es ein Ladies Club ist.
+- Rechne mit Startgebühr und Trainingspaket: Im ersten Jahr kommen 117 € dazu, in Clubs mit 49-€-Paket 137 €.
+- Vergleich BASIC plus Extras mit ALL-IN.
+- Prüf die Öffnungszeiten und ob dein Club Sauna, Pool oder Kinderbetreuung hat.
+- Nutz zuerst das Probetraining, am besten zu der Uhrzeit, zu der du später trainierst.
+- Lies die Kündigungsfrist im Vertrag, bevor du unterschreibst.
+
+<div class="fotobanner smal foto-fitness-first-de-2" role="img" aria-label="Frau trainiert mit einer Kurzhantel im Fitnessstudio"></div>
 
 <h2 id="ausstattung">Ausstattung</h2>
 
@@ -100,7 +169,18 @@ Du trainierst nicht gern allein? Laut Fitness First kannst du jeden Freitag kost
 
 <h2 id="kuendigung">Vertrag und Kündigung</h2>
 
-Vertragslaufzeit und Kündigungsfrist hängen von deiner Mitgliedschaft ab. Prüfe sie vor dem Abschluss auf der Website oder im Club. Gekündigt wird online über das Kündigungsformular; statt zu kündigen kannst du auch 4, 8 oder 12 Wochen pausieren. Alles dazu in [Fitness First kündigen](/de/fitness-first-kuendigen/).
+<details class="lees-meer">
+<summary>So kündigst oder pausierst du</summary>
+
+- **Während der Laufzeit:** Du bist bis zum Ende von 12 oder 24 Monaten gebunden. Die Frist steht in deinem Vertrag.
+- **Nach der Laufzeit:** Bei Verträgen seit März 2022 läuft der Vertrag monatlich weiter, und du kündigst jederzeit mit einem Monat Frist.
+- **Wie:** online über das Kündigungsformular auf fitnessfirst.de. Du bekommst eine Bestätigung per E-Mail.
+- **Pause statt Kündigung:** 4, 8 oder 12 Wochen ohne Beiträge. Die Laufzeit verlängert sich um die Pause.
+- **Online abgeschlossen?** Dann hast du 14 Tage Widerrufsrecht.
+
+Alles dazu in [Fitness First kündigen](/de/fitness-first-kuendigen/).
+
+</details>
 
 <h2 id="fuer-wen">Für wen ist Fitness First?</h2>
 
@@ -279,7 +359,28 @@ Noch unsicher? Buch online ein kostenloses Probetraining, einlösbar in allen Fi
 <details open>
 <summary>Was kostet Fitness First im Monat?</summary>
 
-Fitness First rechnet pro Woche ab, nicht pro Monat. Der Preis hängt vom Club, von der Mitgliedschaft (RED oder BLACK) und von der Laufzeit ab. Im BLACK Club Berlin Gendarmenmarkt waren es im November 2026 zum Beispiel 26,90 € pro Woche bei 1 Monat Laufzeit und 18,90 € bei 24 Monaten. Den aktuellen Preis siehst du auf der Website von Fitness First beim Club deiner Wahl.
+Fitness First rechnet pro Woche ab, nicht pro Monat. Der Preis hängt vom Club, von der Mitgliedschaft (RED oder BLACK) und von der Laufzeit ab. In Frankfurt kostet RED BASIC im Dezember 2026 zum Beispiel 8,90 bis 13,90 € pro Woche, BLACK 17,90 bis 25,90 €. Pro Monat sind das etwa 39 bis 60 € bei RED BASIC und 78 bis 112 € bei BLACK, plus Startgebühr und Trainingspaket. Den aktuellen Preis siehst du auf der Website von Fitness First beim Club deiner Wahl.
+
+</details>
+
+<details>
+<summary>Welche einmaligen Kosten kommen bei Fitness First dazu?</summary>
+
+Eine Startgebühr von 39 € und ein Trainingspaket von 39 €, danach alle 6 Monate ein Trainingspaket Update für 39 €. Im ersten Jahr sind das zusammen 117 €. In einigen Clubs kostet das Trainingspaket 49 €. In Aktionen entfällt manchmal die Startgebühr.
+
+</details>
+
+<details>
+<summary>Was kostet Fitness First im Jahr?</summary>
+
+In Frankfurt zahlst du im ersten Jahr mit RED BASIC etwa 580 € (24 Monate) bis 840 € (1 Monat Laufzeit), mit BLACK etwa 1.048 € bis 1.464 €, jeweils inklusive Startgebühr und Trainingspaket (Dezember 2026). In anderen Clubs kann es etwas mehr oder weniger sein.
+
+</details>
+
+<details>
+<summary>RED BASIC oder RED ALL-IN?</summary>
+
+ALL-IN kostet 2 € pro Woche mehr als BASIC und enthält unter anderem Kurse und die Getränke-Flat. Bei BASIC kostet jedes Extra 2 € pro Woche. Willst du nur Geräte und Cardio, reicht BASIC. Willst du Kurse, nimm ALL-IN. Was genau dabei ist, siehst du bei der Anmeldung für deinen Club.
 
 </details>
 

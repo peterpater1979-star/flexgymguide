@@ -51,7 +51,7 @@ Fitness First hat 8 Clubs in München, und du kannst ohne Mindestlaufzeit einste
 
 Studierende, Schüler und Azubis zahlen weniger: im BLACK-Club am Marienplatz 24,90 € pro Woche ohne Mindestlaufzeit, 18,90 € mit 12 Monaten und 16,90 € mit 24 Monaten. Im RED-Club Moosach waren es 12,90 € ohne Mindestlaufzeit, 9,90 € mit 12 Monaten und 7,90 € mit 24 Monaten.
 
-Ohne Mindestlaufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED, BLACK, BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Unsicher? Buch zuerst ein kostenloses Probetraining.
+Bei jeder Laufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED, BLACK, BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Unsicher? Buch zuerst ein kostenloses Probetraining.
 
 <p class="klein">Quelle: die Clubseiten München-Moosach und München Innenstadt am Marienplatz und fitnessfirst.de/mitgliedschaft/1m (Oktober 2026). Prüfe den aktuellen Preis immer beim Club. Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
 

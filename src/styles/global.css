@@ -155,6 +155,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-west-wood-club { --foto: url(/img/foto/west-wood-club.webp); }
 .foto-elixia { --foto: url(/img/foto/elixia.webp); }
 .foto-fitness-first-de { --foto: url(/img/foto/fitness-first-de.webp); }
+.fotobanner.smal.foto-fitness-first-de-2 { --foto: url(/img/foto/fitness-first-de-2.webp); height: 340px; background-position: 50% 55%; }
+@media (max-width: 640px) { .fotobanner.smal.foto-fitness-first-de-2 { height: 240px; } }
 .foto-keepcool { --foto: url(/img/foto/keepcool.webp); }
 .foto-wellness-sport-club { --foto: url(/img/foto/wellness-sport-club.webp); }
 .fotobanner.smal.foto-l-orange-bleue-2 { --foto: url(/img/foto/l-orange-bleue-2.webp); background-position: 50% 45%; }

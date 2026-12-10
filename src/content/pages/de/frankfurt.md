@@ -351,16 +351,16 @@ Jeder Club ist ein RED Club oder ein BLACK Club. Mit einer BLACK-Mitgliedschaft 
 | **Basic-Fit Comfort, Jahresvertrag** | 324,87 € | 52 Wochen |
 | **McFit, 12 Monate** | 358,80 € | 12 Monate |
 | **Basic-Fit Comfort Flex** | 454,74 € | 4 Wochen Kündigungsfrist |
-| **Fitness First RED BASIC, 12 Monate** (Preungesheim) | 462,80 € | 12 Monate |
+| **Fitness First RED BASIC, 12 Monate** (Preungesheim) | 579,80 € | 12 Monate |
 | **McFit Flex** | 637,80 € | Monatlich kündbar |
 | **ClassPass Standard** (42 Credits) | 708 € | Jederzeit kündbar |
 | **Fitness First RED BASIC, ohne Laufzeit** (Preungesheim) | 735,80 € | Monatlich kündbar |
-| **Fitness First BLACK, 12 Monate** (Opernplatz) | 1.034,80 € | 12 Monate, alle Clubs |
+| **Fitness First BLACK, 12 Monate** (Opernplatz) | 1.151,80 € | 12 Monate, alle Clubs |
 | **ELEMENTS, 24 Monate** | 1.317 € | 24 Monate |
 
-<p class="klein">McFit, ClassPass und ELEMENTS: 12 Monate; Basic-Fit: 13 Mal 4 Wochen; Fitness First: 52 Wochen. Mit Startgebühren, soweit wir sie kennen (McFit Flex 39 €, Fitness First ohne Laufzeit 39 € Startgebühr plus 2 × 39 € Trainingspaket, ELEMENTS 69 €); Basic-Fit ohne Startgebühr. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+<p class="klein">McFit, ClassPass und ELEMENTS: 12 Monate; Basic-Fit: 13 Mal 4 Wochen; Fitness First: 52 Wochen. Mit Startgebühren, soweit wir sie kennen (McFit Flex 39 €, Fitness First bei jeder Laufzeit 39 € Startgebühr plus 2 × 39 € Trainingspaket, ELEMENTS 69 €); Basic-Fit ohne Startgebühr. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
 
-Ohne Vertrag zahlst du in Frankfurt deutlich mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten Laufzeit, bei Fitness First RED BASIC rund 270 €, bei Basic-Fit rund 130 €. Bleibst du sicher ein Jahr, lohnt sich die Laufzeit. Bist du nur ein paar Monate in Frankfurt, etwa für ein Praktikum, ist Flex oder ClassPass am Ende günstiger.
+Ohne Vertrag zahlst du in Frankfurt deutlich mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten Laufzeit, bei Fitness First RED BASIC rund 160 €, bei Basic-Fit rund 130 €. Bleibst du sicher ein Jahr, lohnt sich die Laufzeit. Bist du nur ein paar Monate in Frankfurt, etwa für ein Praktikum, ist Flex oder ClassPass am Ende günstiger.
 
 <h3>Bevor du dich anmeldest</h3>
 
