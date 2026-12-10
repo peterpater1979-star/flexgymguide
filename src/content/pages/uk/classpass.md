@@ -202,13 +202,6 @@ Yes, wherever ClassPass is active: in more than 2,500 cities in 31 countries, at
 
 </details>
 
-<details>
-<summary>Is ClassPass cheaper than a gym?</summary>
-
-That depends on how often you train. If you train one to three times a week and like variety, ClassPass is often a good choice. If you go to the gym more often, a regular gym is usually cheaper.
-
-</details>
-
 <details class="verder">
 <summary>Further reading</summary>
 

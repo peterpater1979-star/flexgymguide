@@ -216,13 +216,6 @@ Ja, überall dort, wo ClassPass aktiv ist: in über 2.500 Städten in 31 Länder
 
 </details>
 
-<details>
-<summary>Ist ClassPass günstiger als ein Fitnessstudio?</summary>
-
-Das hängt davon ab, wie oft du trainierst. Trainierst du ein- bis dreimal pro Woche und willst abwechseln, ist ClassPass oft eine gute Wahl. Gehst du öfter ins Gym, ist ein festes Studio meist günstiger.
-
-</details>
-
 <details class="verder">
 <summary>Weiterlesen</summary>
 
@@ -242,7 +235,6 @@ Das hängt davon ab, wie oft du trainierst. Trainierst du ein- bis dreimal pro W
 ### Erklärt
 
 - [How ClassPass works (EN)](/guides/how-classpass-works/)
-- [Urban Sports Club und ClassPass: die Unterschiede](/de/urban-sports-club-und-classpass/)
 
 </div>
 
