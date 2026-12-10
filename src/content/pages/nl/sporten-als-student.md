@@ -9,7 +9,7 @@ crumb: "Sporten als student"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Thuis sporten met een laptop"></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Thuis sporten met een laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 Als student wil je sporten zonder veel geld uit te geven en zonder lang vast te zitten. Je rooster verandert per periode, in de zomer ben je misschien weg en in de tentamenweken heb je weinig tijd. Dit zijn je opties.
 
@@ -41,7 +41,7 @@ Sommige sportscholen hebben een studentenlidmaatschap met een vaste lage prijs. 
 
 De prijs kan per club verschillen. Vraag bij de club welk bewijs je nodig hebt dat je student bent. Wil je niet een jaar vastzitten, kijk dan naar [sporten zonder contract](/nl/sporten-zonder-contract-amsterdam/).
 
-<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Thuis sporten met een laptop"></div>
+<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Thuis sporten met een laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 <h2 id="classpass">ClassPass</h2>
 

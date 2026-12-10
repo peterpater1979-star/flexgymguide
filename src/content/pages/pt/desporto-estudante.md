@@ -9,7 +9,7 @@ crumb: "Desporto para estudantes"
 kicker: "Guia"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Treino em casa com o portátil"></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Treino em casa com o portátil"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 Como estudante queres fazer desporto sem gastar muito e sem ficar preso durante muito tempo. O teu horário muda a cada semestre, no verão talvez vás embora e na época de exames tens pouco tempo. Estas são as tuas opções.
 
@@ -39,7 +39,7 @@ O ClassPass não tem desconto para estudantes. Mesmo assim pode servir-te se gos
 - **Treina fora das horas de ponta.** As aulas durante o dia custam muitas vezes menos créditos do que à noite.
 - **Cancela ou faz uma pausa no verão.** O teu plano é mensal, por isso não ficas preso durante muito tempo.
 
-<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Treino em casa com o portátil"></div>
+<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Treino em casa com o portátil"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 <h2 id="gratis">Fazer desporto de graça</h2>
 

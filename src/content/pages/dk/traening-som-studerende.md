@@ -10,7 +10,7 @@ crumb: "Træning som studerende"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Træning derhjemme med laptop"></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Træning derhjemme med laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 Som studerende vil du gerne træne uden at bruge mange penge og uden at binde dig længe. Dit skema ændrer sig hvert semester, om sommeren er du måske væk, og i eksamensperioden har du ikke meget tid. Her er dine muligheder.
 
@@ -31,7 +31,7 @@ Mange universiteter og uddannelsessteder har deres eget idrætstilbud. Som stude
 
 Et lavprisfitnesscenter er ofte billigt pr. måned og har mange centre. Tjek dog kontrakten: nogle har en bindingsperiode eller et opsigelsesvarsel. Træner du tre gange om ugen eller mere samme sted, er et almindeligt medlemskab ofte billigere. Læs også [Træningspas eller fitness?](/dk/traeningspas-eller-fitness/)
 
-<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Træning derhjemme med laptop"></div>
+<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Træning derhjemme med laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 <h2 id="classpass">ClassPass</h2>
 

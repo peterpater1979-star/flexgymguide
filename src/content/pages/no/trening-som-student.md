@@ -10,7 +10,7 @@ crumb: "Trening som student"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Trening hjemme med laptop"></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Trening hjemme med laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 Som student vil du trene uten å bruke mye penger og uten å binde deg lenge. Timeplanen endrer seg hvert semester, om sommeren er du kanskje borte, og i eksamensperioden har du lite tid. Her er mulighetene dine.
 
@@ -31,7 +31,7 @@ Mange universiteter og høyskoler har et eget treningstilbud, ofte gjennom stude
 
 Et lavpris treningssenter er ofte billig per måned og har mange sentre. Sjekk likevel avtalen: noen har bindingstid eller oppsigelsestid. Trener du tre ganger i uka eller mer på samme sted, blir et vanlig medlemskap ofte billigere. Les også [Treningspass eller treningssenter?](/no/treningspass-eller-treningssenter/)
 
-<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Trening hjemme med laptop"></div>
+<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Trening hjemme med laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 <h2 id="classpass">ClassPass</h2>
 

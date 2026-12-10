@@ -10,7 +10,7 @@ crumb: "Liikunta opiskelijana"
 kicker: "Opas"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Kotitreeni kannettavan kanssa"></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Kotitreeni kannettavan kanssa"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 Opiskelijana haluat liikkua kuluttamatta paljon rahaa ja sitoutumatta pitkäksi aikaa. Lukujärjestys vaihtuu joka periodi, kesällä olet ehkä poissa ja tenttiviikoilla aikaa on vähän. Nämä ovat vaihtoehtosi.
 
@@ -31,7 +31,7 @@ Monilla yliopistoilla ja ammattikorkeakouluilla on omat liikuntapalvelut. Opiske
 
 Halpakuntosali on usein edullinen kuukaudessa, ja sillä on paljon toimipisteitä. Tarkista kuitenkin sopimus: joissakin on määräaikaisuus tai irtisanomisaika. Jos treenaat kolme kertaa viikossa tai useammin samassa paikassa, tavallinen jäsenyys tulee usein edullisemmaksi. Lue myös [Treenipassi vai salijäsenyys?](/fi/treenipassi-vai-salijasenyys/)
 
-<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Kotitreeni kannettavan kanssa"></div>
+<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Kotitreeni kannettavan kanssa"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 <h2 id="classpass">ClassPass</h2>
 

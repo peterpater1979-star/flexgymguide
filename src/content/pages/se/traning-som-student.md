@@ -10,7 +10,7 @@ crumb: "Träna som student"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Träning hemma med laptop"></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Träning hemma med laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 Som student vill du träna utan att lägga mycket pengar och utan att binda dig länge. Ditt schema ändras varje termin, på sommaren är du kanske borta och under tentaperioden har du lite tid. Här är dina alternativ.
 
@@ -31,7 +31,7 @@ Många universitet och högskolor har ett eget idrottsutbud. Som student betalar
 
 Ett lågprisgym är ofta billigt per månad och har många anläggningar. Kolla dock avtalet: vissa har bindningstid eller uppsägningstid. Tränar du tre gånger i veckan eller mer på samma ställe blir ett vanligt medlemskap ofta billigare. Läs också [Träningspass eller gym?](/se/traningspass-eller-gym/)
 
-<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Träning hemma med laptop"></div>
+<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Träning hemma med laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
 
 <h2 id="classpass">ClassPass</h2>
 
