@@ -82,7 +82,7 @@ Per sport een selectie van studio's. Klik op de sport om alle studio's op ClassP
   - **Paaldans:** Pole Dance Factory en Dance For Your Pole
   - **Salsa:** Salsa te Gusta in Oost, Noord, Bos en Lommer en aan het Zeeburgerpad, en Leeslo Dance in Nieuw-West
   - **Bachata:** Bailemos (bij CanDance Studios), Latinflow Academy en Leeslo Dance
-  - **Zouk:** Leeslo Dance in Nieuw-West
+  - **Zouk en NeoZouk:** Leeslo Dance in Nieuw-West (zouk) en Vibe Latina by Ruanita Santos (NeoZouk)
   - **Tango:** Tango Circle bij het Roelof Hartplein en Tangomatter aan de De Lairessestraat (Argentijnse tango)
   - **Reggaeton:** Lumos Latin Dance School aan de Rigakade
   - **Latijns:** Lumos Latin Dance School (ook salsa en bachata) en Vibe Latina by Ruanita Santos
