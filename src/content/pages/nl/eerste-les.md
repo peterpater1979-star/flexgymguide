@@ -10,7 +10,7 @@ crumb: "Je eerste les"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Training in de sportschool"><span class="fotocredit">Foto: Karola G</span></div>
+<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Training in de sportschool"></div>
 
 Een eerste les in een nieuwe studio kan spannend zijn, zeker als je een sportpas of proefles uitprobeert en de plek nog niet kent. Met de juiste spullen in je tas en een paar eenvoudige gewoontes gaat je eerste bezoek een stuk makkelijker.
 
@@ -61,7 +61,7 @@ Schoenen met een vlakke, stevige zool voor squats en tillen. Een handdoek voor o
 
 </div>
 
-<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Training in de sportschool"><span class="fotocredit">Foto: Mart Production</span></div>
+<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Training in de sportschool"></div>
 
 <h2 id="tips">Vijf tips voor je eerste bezoek</h2>
 

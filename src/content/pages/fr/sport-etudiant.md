@@ -9,7 +9,7 @@ crumb: "Sport étudiant"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Séance à la maison avec un ordinateur"><span class="fotocredit">Foto: Marta Wave</span></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Séance à la maison avec un ordinateur"></div>
 
 Quand tu es étudiant, tu veux faire du sport sans dépenser beaucoup et sans t'engager longtemps. Ton emploi du temps change chaque semestre, tu pars peut-être l'été et tu as peu de temps pendant les examens. Voici tes options.
 
@@ -30,7 +30,7 @@ Beaucoup d'universités et d'écoles ont leur propre service des sports. En tant
 
 Une salle low cost est souvent bon marché par mois et compte beaucoup de clubs. Mais attention au contrat : certaines ont une durée minimale ou un préavis. Si tu t'entraînes trois fois par semaine ou plus au même endroit, un abonnement classique revient souvent moins cher. Lis aussi [Pass sport ou abonnement ?](/fr/pass-sport-ou-abonnement/)
 
-<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Séance à la maison avec un ordinateur"><span class="fotocredit">Foto: Marta Wave</span></div>
+<div class="fotobanner smal foto-gids-student-2" role="img" aria-label="Séance à la maison avec un ordinateur"></div>
 
 <h2 id="classpass">ClassPass</h2>
 

@@ -10,7 +10,7 @@ crumb: "Mad og drikke"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Håndvægte og drikkedunk"><span class="fotocredit">Foto: Alesia Kozik</span></div>
+<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Håndvægte og drikkedunk"></div>
 
 Du behøver ikke en kostplan for at få en god træning. En flaske vand, lidt at spise på det rigtige tidspunkt og en snack til bagefter rækker langt. I denne guide kan du læse, hvad mange tager med, og hvad du roligt kan springe over.
 
@@ -39,7 +39,7 @@ Træner du helst ikke på tom mave, så spis noget lille en til halvanden time f
 
 Træner du tidligt om morgenen? Mange synes, at en halv banan eller et par slurke juice er nok.
 
-<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Håndvægte og drikkedunk"><span class="fotocredit">Foto: Alesia Kozik</span></div>
+<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Håndvægte og drikkedunk"></div>
 
 <h2 id="efter">Efter træningen: bare et godt måltid</h2>
 

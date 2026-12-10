@@ -27,7 +27,7 @@ Urban Sports Club und ClassPass sind beide Sportpässe: Mit einer Mitgliedschaft
 
 <p class="klein">Quellen: unsere Seiten über <a href="/de/urban-sports-club/">Urban Sports Club</a> und <a href="/de/classpass/">ClassPass</a> (November 2026). Preise und Bedingungen ändern sich, prüf sie immer beim Anbieter.</p>
 
-<div class="fotobanner smal foto-gids-usc-2" role="img" aria-label="Gruppenkurs im Studio"><span class="fotocredit">Foto: SilverKblack</span></div>
+<div class="fotobanner smal foto-gids-usc-2" role="img" aria-label="Gruppenkurs im Studio"></div>
 
 <h2 id="unterschied">Der wichtigste Unterschied</h2>
 

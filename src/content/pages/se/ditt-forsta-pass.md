@@ -11,7 +11,7 @@ kicker: "Guide"
 noindex: true
 ---
 
-<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Träning på gym"><span class="fotocredit">Foto: Karola G</span></div>
+<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Träning på gym"></div>
 
 En första klass på en ny studio kan kännas nervös, särskilt när du testar ett träningspass eller en provklass och inte känner till stället än. Med rätt saker i väskan och några enkla vanor blir ditt första besök mycket lättare.
 
@@ -62,7 +62,7 @@ Skor med platt, stadig sula för knäböj och lyft. En handduk till bänkarna oc
 
 </div>
 
-<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Träning på gym"><span class="fotocredit">Foto: Mart Production</span></div>
+<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Träning på gym"></div>
 
 <h2 id="tips">Fem tips för ditt första besök</h2>
 
