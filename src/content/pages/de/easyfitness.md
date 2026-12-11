@@ -53,6 +53,8 @@ Jedes Studio zeigt seine Tarife auf der eigenen Studioseite. In der Online-Anmel
 
 <p class="klein">Quelle: Online-Anmeldung und Studioseiten auf <a href="https://easyfitness.club/">easyfitness.club</a> für Bielefeld, Hamburg-Altona und Rostock (Dezember 2026). Zeitlich begrenzte Angebote, zum Beispiel eine reduzierte Aufnahmegebühr, lassen wir weg.</p>
 
+<div class="fotobanner smal foto-easyfitness-2" role="img" aria-label="Training mit Kurzhanteln"><span class="fotocredit">Foto: Olly</span></div>
+
 <h2 id="jahr">Was du in einem Jahr zahlst</h2>
 
 | Tarif | 12 Monate | Flex, ein ganzes Jahr |
