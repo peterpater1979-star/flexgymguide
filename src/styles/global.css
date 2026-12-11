@@ -243,7 +243,9 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-myclubs { --foto: url(/img/foto/myclubs.webp); background-position: center 35%; }
 .foto-gewichten { --foto: url(/img/foto/gewichten.webp); background-position: center 25%; }
 .foto-barrys { --foto: url(/img/foto/barrys.webp); background-position: center 30%; }
-.foto-beat81 { --foto: url(/img/foto/beat81-tegel.webp); background-position: center 35%; }
+.foto-beat81 { --foto: url(/img/foto/beat81-tegel.webp); --foto-pos: center 8%; background-position: center 8%; }
+.foto-beat81-ride { --foto: url(/img/foto/beat81-ride.webp); background-position: center 40%; }
+.foto-beat81-ride-2 { --foto: url(/img/foto/beat81-ride-2.webp); background-position: center 45%; }
 .foto-beat81-banner { --foto: url(/img/foto/beat81-banner.webp); background-position: center 40%; }
 .foto-beat81-2 { --foto: url(/img/foto/beat81-2.webp); background-position: center 45%; }
 .foto-shapesty { --foto: url(/img/foto/shapesty.webp); background-position: center 35%; }
