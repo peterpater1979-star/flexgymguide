@@ -24,7 +24,7 @@ clever fit ist nach Zahl der Studios die größte Fitnesskette Deutschlands, mit
 | --- | --- |
 | **Art** | Günstige Fitnesskette mit Franchise-Studios |
 | **Studios** | Über 500 in Deutschland und Europa |
-| **Preis** | Je nach Studio, zum Beispiel 44,90 € alle 4 Wochen (Black Label, 12 Monate) |
+| **Preis** | Je nach Studio, zum Beispiel 29,90 € bis 34,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate) |
 | **Vertrag** | In den meisten Studios monatlich kündbar oder 6 bis 24 Monate |
 | **Extra-Kosten** | Oft eine Aktivierungspauschale und eine Servicepauschale |
 | **Andere Studios** | Mit Cross Check-in in vielen Studios bis zu viermal im Monat in anderen clever fit Studios |
@@ -33,36 +33,7 @@ clever fit ist nach Zahl der Studios die größte Fitnesskette Deutschlands, mit
 
 <h2 id="preise">Was kostet clever fit?</h2>
 
-Einen Einheitspreis gibt es nicht. Jedes Studio zeigt seine Tarife auf der eigenen Seite. Ein Beispiel aus Berlin-Charlottenburg (November 2026):
-
-| | Black Label Tarif |
-| --- | --- |
-| **Beitrag** | 44,90 € alle 4 Wochen |
-| **Erstlaufzeit** | 12 Monate |
-| **Aktivierungspauschale** | 59,90 € einmalig |
-| **Service- und Trainerpauschale** | 29,90 € alle sechs Monate |
-| **Flex-Tarif** | Monatlich kündbar, mit einem Monat Frist |
-
-Achte auf die Pauschalen: Mit Aktivierung und Servicepauschale zahlst du im ersten Jahr in diesem Studio rund 703 € (13 × 44,90 € plus 59,90 € plus zweimal 29,90 €). Andere Studios können günstiger oder teurer sein.
-
-<p class="klein">Quelle: <a href="https://www.clever-fit.com/de/fitnessstudio/berlin-charlottenburg/">clever fit Berlin-Charlottenburg</a> (November 2026).</p>
-
-<h3>Flex oder 12 Monate? Das Beispiel Charlottenburg</h3>
-
-Im selben Studio kostet der Flex-Tarif laut Studioseite 49,90 € alle 4 Wochen (Stand Dezember 2026), dazu kommen dieselben Pauschalen:
-
-| | Black Label, 12 Monate | Flex |
-| --- | --- | --- |
-| **Beitrag alle 4 Wochen** | 44,90 € | 49,90 € |
-| **Aktivierungspauschale** | 59,90 € | 59,90 € |
-| **Servicepauschale alle 6 Monate** | 29,90 € | 29,90 € |
-| **Im ersten Jahr** | rund 703 € | rund 768 € |
-
-Flex kostet im ersten Jahr also etwa 65 € mehr. Dafür kündigst du mit einem Monat Frist. Bleibst du weniger als etwa 10 Monate (11 Mal 4 Wochen), ist Flex insgesamt günstiger, weil beim 12-Monats-Vertrag die ganze Laufzeit fällig wird.
-
-<h3>Zum Vergleich: Berlin-Marzahn</h3>
-
-Ein anderes Studio in derselben Stadt rechnet anders: Der Beitrag gilt pro Monat, die Pauschalen sind anders, und der Preis steigt nach der Erstlaufzeit (Dezember 2026, laut Studioseite):
+Einen Einheitspreis gibt es nicht. Jedes Studio zeigt seine Tarife auf der eigenen Seite, manche Studios nennen sie nur vor Ort (die Tageskarte kostet zum Beispiel in Berlin-Charlottenburg 14,90 € und gibt es nur im Studio). Ein Beispiel aus Berlin-Marzahn (Dezember 2026, laut Studioseite):
 
 | | Tarif mit Solarium und Massageliege | Tarif ohne Solarium und Massageliege |
 | --- | --- | --- |
