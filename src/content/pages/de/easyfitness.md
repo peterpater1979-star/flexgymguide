@@ -82,6 +82,11 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Flex is
 | willst erst testen | Ein Probetraining; einen Termin vereinbarst du online |
 | willst auch in anderen Städten trainieren | Die normale Mitgliedschaft; sie gilt in allen klassischen Studios |
 
+<div class="tabel-foto">
+<div class="foto foto-easyfitness-3" role="img" aria-label="Training mit Kurzhantel"><span class="fotocredit">Foto: Olly</span></div>
+
+<div>
+
 <h3>Bevor du abschließt</h3>
 
 - Schau auf die Seite deines Studios: Die Preise legt jedes Studio selbst fest.
@@ -90,7 +95,9 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Flex is
 - Kommst du ohne Kurse und Solarium aus? Dann reicht Training Only.
 - Lies die Kündigungsfrist bei 12 Monaten: mindestens einen Monat vor Ablauf.
 
-<div class="fotobanner smal foto-easyfitness-3" role="img" aria-label="Training mit Kurzhantel"><span class="fotocredit">Foto: Olly</span></div>
+</div>
+
+</div>
 
 <h2 id="kuendigen">Vertrag und Kündigung</h2>
 

@@ -208,11 +208,10 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-fitx { --foto: url(/img/foto/fitx.webp); }
 .foto-john-reed { --foto: url(/img/foto/john-reed.webp); }
 .foto-clever-fit { --foto: url(/img/foto/clever-fit.webp); }
-.foto-easyfitness { --foto: url(/img/foto/easyfitness.webp); }
+.foto-easyfitness { --foto: url(/img/foto/easyfitness-2.webp); --foto-pos: 60% 15%; }
 .fotobanner.smal.foto-easyfitness-2 { --foto: url(/img/foto/easyfitness-2.webp); height: 340px; background-position: 50% 35%; }
 @media (max-width: 640px) { .fotobanner.smal.foto-easyfitness-2 { height: 240px; } }
-.fotobanner.smal.foto-easyfitness-3 { --foto: url(/img/foto/easyfitness-3.webp); height: 440px; background-position: 50% 50%; }
-@media (max-width: 640px) { .fotobanner.smal.foto-easyfitness-3 { height: 240px; } }
+.foto.foto-easyfitness-3 { --foto: url(/img/foto/easyfitness-3.webp); }
 .foto-mrs-sporty { --foto: url(/img/foto/mrs-sporty.webp); }
 .foto-anytime-fitness { --foto: url(/img/foto/anytime-fitness.webp); }
 .foto-village-gym { --foto: url(/img/foto/village-gym.webp); }
@@ -275,6 +274,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .tabel-foto { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.5rem; align-items: stretch; margin: 1.5rem 0; }
 .tabel-foto > .foto { order: 2; align-self: start; aspect-ratio: 3 / 2; border-radius: var(--radius); background: var(--foto, none) center / cover, var(--accent); }
 .tabel-foto > table, .tabel-foto > div { margin: 0; }
+.tabel-foto > .foto:has(.fotocredit) { position: relative; }
 @media (max-width: 760px) { .tabel-foto { grid-template-columns: 1fr; } .tabel-foto > .foto { order: 0; } }
 .prose details.meer-steden { background: none; box-shadow: none; padding: 0; margin: 0 0 1rem; max-width: none; }
 .prose details.meer-steden summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: .5rem 0; }
