@@ -101,6 +101,21 @@ Omdat Rostudios elke 28 dagen afschrijft, zijn het 13 afschrijvingen per jaar, n
 
 In Amsterdam kost Unlimited evenveel als het lidmaatschap met 8 lessen. Ga je vaker dan acht keer per 28 dagen, dan is Unlimited goedkoper. Ga je minder vaak, dan past het credits-lidmaatschap met 4 lessen of een pakket beter, want dan zit je niet 12 maanden vast.
 
+<h3>Prijzen in Utrecht</h3>
+
+In Utrecht zijn de credits en pakketten goedkoper dan in Amsterdam, Unlimited kost hetzelfde (december 2026):
+
+| Aanbod | Utrecht | Amsterdam |
+| --- | --- | --- |
+| **Unlimited** per 28 dagen | € 79 | € 79 |
+| **4 lessen per cyclus** | € 40 | € 44 |
+| **8 lessen per cyclus** | € 72 | € 79 |
+| **1 les (drop-in)** | € 12 | € 14 |
+| **Pakket met 4 lessen** | € 44 | € 54 |
+| **Pakket met 8 lessen** | € 80 | € 104 |
+
+Per jaar (13 cycli) kost het 8-lessen-lidmaatschap in Utrecht € 936 en het 4-lessen-lidmaatschap € 520. Dat is € 9,00 en € 10,00 per les. Unlimited (€ 1.027 per jaar) loont in Utrecht pas als je meer dan 8 keer per 28 dagen gaat.
+
 <h2 id="opzeggen">Opzeggen</h2>
 
 In het eerste jaar kun je Unlimited niet opzeggen. Daarna loopt het lidmaatschap door voor onbepaalde tijd en zeg je op elk moment op met 1 maand opzegtermijn, via je account of per e-mail. Wil je nergens aan vastzitten, koop dan losse lessen of een pakket. Stap voor stap: [Rostudios opzeggen](/nl/rostudios-opzeggen/).
