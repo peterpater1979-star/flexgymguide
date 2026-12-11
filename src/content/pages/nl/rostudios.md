@@ -10,8 +10,6 @@ crumb: "Rostudios"
 kicker: "Aanbieder: boutique studio"
 ---
 
-<div class="fotobanner smal foto-rostudios" role="img" aria-label="Indoor cycling"></div>
-
 Rostudios is een boutique studio met twee soorten lessen: Rocycle, indoor cycling op muziek, en Roform, een les op de reformer die op pilates lijkt. Het merk heette eerst Rocycle en heeft studio's in Nederland, België en Duitsland. Je boekt alles in de app van Rostudios, met een Unlimited-lidmaatschap of per les.
 
 <h2 id="kort">In het kort</h2>
@@ -48,6 +46,8 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 
 </div>
 
+<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor cycling in de studio"><span class="fotocredit">Foto: Munbaik</span></div>
+
 <h2 id="studios">De studio's in Nederland</h2>
 
 | Studio | Adres | Lessen |
@@ -66,6 +66,8 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 | **Groningen City** | Boterdiep 5-7 | Rocycle en Roform |
 
 De studio's in Amsterdam zijn elke dag open van 6.30 tot 21.15 uur. Er komen studio's bij, onder meer in Eindhoven. Het actuele overzicht zie je op de site van Rostudios.
+
+<div class="fotobanner smal foto-rostudios-roform" role="img" aria-label="Reformer pilates"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 <h2 id="prijzen">Lidmaatschap, credits en losse lessen</h2>
 
@@ -119,6 +121,8 @@ In Utrecht zijn de credits en pakketten goedkoper dan in Amsterdam, Unlimited ko
 | **Pakket met 8 lessen** | € 80 | € 104 |
 
 Per jaar (13 cycli) kost het 8-lessen-lidmaatschap in Utrecht € 936 en het 4-lessen-lidmaatschap € 520. Dat is € 9,00 en € 10,00 per les. Unlimited (€ 1.027 per jaar) loont in Utrecht pas als je meer dan 8 keer per 28 dagen gaat.
+
+<div class="fotobanner smal foto-rostudios-bridge" role="img" aria-label="Reformer pilates, brug"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 <h2 id="opzeggen">Opzeggen</h2>
 

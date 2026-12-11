@@ -10,8 +10,6 @@ crumb: "Rostudios"
 kicker: "Aanbieder: boutique studio"
 ---
 
-<div class="fotobanner smal foto-rostudios" role="img" aria-label="Indoor cycling"></div>
-
 Rostudios is een boutique studio met twee soorten lessen: Rocycle, indoor cycling op muziek, en Roform, een les op de reformer die op pilates lijkt. Het merk heette eerst Rocycle en heeft studio's in België, Nederland en Duitsland. In België train je in Brussel (Elsene) en Antwerpen. Je boekt alles in de app van Rostudios, met een Unlimited-lidmaatschap of per les.
 
 <h2 id="kort">In het kort</h2>
@@ -47,6 +45,8 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 
 </div>
 
+<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor cycling in de studio"><span class="fotocredit">Foto: Munbaik</span></div>
+
 <h2 id="studios">De studio's in België</h2>
 
 | Studio | Adres | Lessen |
@@ -55,6 +55,8 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 | **Antwerpen Theaterbuurt** | Frankrijklei 114 | Roform, twee zalen |
 
 Het actuele overzicht zie je op de site van Rostudios.
+
+<div class="fotobanner smal foto-rostudios-roform" role="img" aria-label="Reformer pilates"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 <h2 id="prijzen">Unlimited en losse lessen</h2>
 
@@ -81,6 +83,8 @@ Nieuwe klanten betalen in Brussel **€ 20** voor de eerste 2 lessen, zonder con
 <h3>Wat je per jaar betaalt</h3>
 
 Rostudios schrijft elke 28 dagen af, dus 13 keer per jaar, niet 12. Unlimited kost in Brussel dan € 1.027 per jaar, het lidmaatschap met 8 lessen € 936 en dat met 4 lessen € 520. Unlimited loont pas als je vaker dan acht keer per 28 dagen gaat. Ga je minder vaak, dan zit je met een lidmaatschap met lessen of een pakket niet 12 maanden vast.
+
+<div class="fotobanner smal foto-rostudios-bridge" role="img" aria-label="Reformer pilates, brug"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 <h2 id="opzeggen">Opzeggen</h2>
 
