@@ -43,7 +43,7 @@ Ein Abo auf Credit-Basis für Reformer-Pilates, Indoor-Cycling und Yoga, vor all
 
 <div class="knoppen knoppen-compact">
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-muenchen">Mitgliedschaft abschließen</a>
-<a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-muenchen-probe">Kostenloses Probetraining buchen</a>
+<a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-muenchen-probe">Kostenloses Termin buchen</a>
 <a class="kaartlink" href="/de/fitness-first/">Fitness First ansehen →</a>
 </div>
 
@@ -234,7 +234,7 @@ clever fit hat in München mehrere Studios, unter anderem in Giesing, Aubing und
 Fitnessclubs mit Geräten und Kursen, in manchen Centern mit Sauna oder Pool. Den Monatspreis erfährst du im Center. In München: 9 Centers.
 
 <div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Probetraining mit Rundgang, 45 Min., 25 €</p>
+<p class="proef"><span aria-hidden="true">✓</span> Kostenlose Führung oder Probetraining (25 €)</p>
 </div>
 
 <div class="knoppen">
