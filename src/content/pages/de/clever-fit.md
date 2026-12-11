@@ -91,7 +91,7 @@ Schritt für Schritt: [clever fit kündigen](/de/clever-fit-kuendigen/).
 
 <h2 id="staedte">clever fit in deiner Stadt</h2>
 
-clever fit hat Studios in diesen Städten aus unserem Ratgeber:
+Das Studio in deiner Nähe findest du direkt bei [clever fit](https://www.clever-fit.com/de/fitnessstudio/). In diesen Städten aus unserem Ratgeber gibt es Studios:
 
 - [Berlin](/de/berlin/#clever-fit): unter anderem Charlottenburg, Marzahn, Pankow, Zehlendorf und Marienfelde
 - [Frankfurt am Main](/de/frankfurt/#clever-fit): Höchst
