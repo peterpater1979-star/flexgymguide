@@ -91,6 +91,8 @@ Du kündigst zum Ende der Mindestlaufzeit, in der Regel mit einem Monat Frist. D
 
 <h2 id="staedte">McFit in deiner Stadt</h2>
 
+Das Studio in deiner Nähe findest du auf der [McFit-Website](https://www.mcfit.com/de/fitnessstudios/).
+
 McFit-Preise und andere Möglichkeiten ohne lange Laufzeit findest du in:
 
 - [Fitnessstudio ohne Vertrag in Berlin](/de/fitnessstudio-ohne-vertrag-berlin/)
