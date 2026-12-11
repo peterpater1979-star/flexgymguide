@@ -10,7 +10,7 @@ crumb: "¿Pase o gimnasio?"
 kicker: "Guía"
 ---
 
-<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Discos de pesas en un gimnasio"><span class="fotocredit">Foto: Alesia Kozik</span></div>
+<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Discos de pesas en un gimnasio"></div>
 
 Hay dos formas de entrenar sin atarte a un solo estudio pequeño: un pase deportivo que funciona en muchos estudios, o una cuota en una cadena de gimnasios con centros por toda la ciudad. Las dos pueden ser la elección correcta. Depende sobre todo de cuántas veces entrenas y de cuánta variedad quieres.
 
@@ -43,7 +43,7 @@ Con un pase deportivo pagas una cuota mensual y recibes créditos. Con ellos res
 
 [Todo sobre ClassPass](/es/classpass/)
 
-<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Discos de pesas en un gimnasio"><span class="fotocredit">Foto: cottonbro studio</span></div>
+<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Discos de pesas en un gimnasio"></div>
 
 <h2 id="cuota">Cómo funciona una cuota de gimnasio</h2>
 

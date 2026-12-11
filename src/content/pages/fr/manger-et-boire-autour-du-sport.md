@@ -11,7 +11,7 @@ kicker: "Guide"
 noindex: true
 ---
 
-<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Haltères et gourde"><span class="fotocredit">Foto: Alesia Kozik</span></div>
+<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Haltères et gourde"></div>
 
 Pas besoin d’un programme alimentaire pour bien t’entraîner. Une bouteille d’eau, un petit quelque chose au bon moment et une collation pour après, c’est déjà beaucoup. Dans ce guide, tu verras ce que beaucoup de sportifs emportent, et ce dont tu peux te passer.
 
@@ -40,7 +40,7 @@ Tu n’aimes pas t’entraîner le ventre vide ? Mange quelque chose de léger u
 
 Tu t’entraînes tôt le matin ? Une demi-banane ou quelques gorgées de jus suffisent souvent.
 
-<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Haltères et gourde"><span class="fotocredit">Foto: Alesia Kozik</span></div>
+<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Haltères et gourde"></div>
 
 <h2 id="apres">Après l’entraînement : un bon repas, tout simplement</h2>
 

@@ -40,7 +40,7 @@ I Europa finns ClassPass i 14 länder:
 
 Utanför Europa fungerar det bland annat i USA, Kanada, Australien, Nya Zeeland, Japan, Singapore, Hongkong, Thailand, Malaysia, Filippinerna, Indonesien, Indien, Förenade Arabemiraten, Brasilien och Chile. ClassPass växer hela tiden; den senaste listan ser du i appen.
 
-<div class="fotobanner smal foto-gids-reizen-2" role="img" aria-label="Yoga på stranden"><span class="fotocredit">Foto: FBYF Studio</span></div>
+<div class="fotobanner smal foto-gids-reizen-2" role="img" aria-label="Yoga på stranden"></div>
 
 <h2 id="letop">Det här ska du tänka på</h2>
 

@@ -10,7 +10,7 @@ crumb: "Passe ou ginásio?"
 kicker: "Guia"
 ---
 
-<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Discos de pesos num ginásio"><span class="fotocredit">Foto: Alesia Kozik</span></div>
+<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Discos de pesos num ginásio"></div>
 
 Há duas formas de treinar sem ficares preso a um só estúdio pequeno: um passe desportivo que funciona em muitos estúdios, ou uma mensalidade numa cadeia de ginásios com espaços por toda a cidade. Ambas podem ser a escolha certa. Depende sobretudo de quantas vezes treinas e de quanta variedade queres.
 
@@ -43,7 +43,7 @@ Com um passe desportivo pagas uma mensalidade e recebes créditos. Usas esses cr
 
 [Tudo sobre o ClassPass](/pt/classpass/)
 
-<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Discos de pesos num ginásio"><span class="fotocredit">Foto: cottonbro studio</span></div>
+<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Discos de pesos num ginásio"></div>
 
 <h2 id="mensalidade">Como funciona uma mensalidade de ginásio</h2>
 

@@ -10,7 +10,7 @@ crumb: "Tu primera clase"
 kicker: "Guía"
 ---
 
-<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Entrenamiento en el gimnasio"><span class="fotocredit">Foto: Karola G</span></div>
+<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Entrenamiento en el gimnasio"></div>
 
 Una primera clase en un estudio nuevo puede imponer, sobre todo si estás probando un pase deportivo o una clase de prueba y aún no conoces el sitio. Con lo necesario en la mochila y unos hábitos sencillos, tu primera visita es mucho más fácil.
 
@@ -61,7 +61,7 @@ Calzado de suela plana y firme para sentadillas y levantamientos. Una toalla par
 
 </div>
 
-<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Entrenamiento en el gimnasio"><span class="fotocredit">Foto: Mart Production</span></div>
+<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Entrenamiento en el gimnasio"></div>
 
 <h2 id="consejos">Cinco consejos para tu primera visita</h2>
 
