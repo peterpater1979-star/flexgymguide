@@ -5,7 +5,7 @@ path: "/de/beat81/"
 description: "Alles über BEAT81 in Berlin, Hamburg, Köln und München: Functional Training in der Gruppe, mit RIDE (Cycling) und HYBRID (Kraft und Cardio). Studios, Monatsabos ab 49 €, Kündigen."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "BEAT81"
 kicker: "Anbieter: Boutique-Studio"
 ---
