@@ -33,6 +33,28 @@ EASYFITNESS ist eine Fitnesskette mit über 200 Studios in Deutschland, viele da
 
 <p class="klein">Preise und Bedingungen hängen vom Studio ab. Prüfe den Preis immer auf der Seite deines Studios.</p>
 
+<h2 id="studios">Was dich im Studio erwartet</h2>
+
+<div class="tabel-foto">
+<div class="foto foto-easyfitness-6" role="img" aria-label="Training mit Schlingentrainer"><span class="fotocredit">Foto: Olly</span></div>
+
+<div>
+
+Die klassischen Studios haben Geräte, einen Cardio-, Freihantel- und Functional-Bereich. Je nach Studio kommen zum Beispiel Plate-Loaded-Geräte, ein Zirkel (FIT22), Vibrationstraining, Schlingentraining, Ruderergometer und Kurse dazu, außerdem Getränke, Solarium und eine Wassermassageliege.
+
+</div>
+
+</div>
+
+Öffnungszeiten, zwei Beispiele:
+
+| | Hamburg-Altona | Bielefeld |
+| --- | --- | --- |
+| **Montag bis Freitag** | 7 bis 23 Uhr | 6 bis 24 Uhr |
+| **Wochenende und Feiertage** | 8 bis 21 Uhr | 7 bis 21 Uhr |
+
+<p class="klein">Quelle: Studioseiten auf <a href="https://easyfitness.club/">easyfitness.club</a> (Dezember 2026). Ausstattung und Öffnungszeiten unterscheiden sich pro Studio.</p>
+
 <h2 id="preise">Was kostet EASYFITNESS?</h2>
 
 Jedes Studio zeigt seine Tarife auf der eigenen Studioseite. In der Online-Anmeldung wählst du drei Dinge: Standard- oder Studententarif, 12 Monate oder Flex, und Training Only oder All-Inklusive Premium. So sah das im Dezember 2026 in Bielefeld (Bahnhofstraße) und Hamburg-Altona aus:
@@ -45,7 +67,16 @@ Jedes Studio zeigt seine Tarife auf der eigenen Studioseite. In der Online-Anmel
 | **All-Inklusive Premium, Schüler und Studenten** | 32,99 € | 36,99 € |
 | **Aufnahmegebühr** (einmalig) | 49,99 € | 49,99 € |
 
+<div class="tabel-foto foto-links">
+<div class="foto foto-easyfitness-4" role="img" aria-label="Dehnen im Kursraum"><span class="fotocredit">Foto: Olly</span></div>
+
+<div>
+
 **Training Only oder All-Inklusive Premium?** Mit Training Only nutzt du Geräte, Cardio, Freihanteln und Functional-Bereich. Mit All-Inklusive Premium kommen eine Getränke-Flat, Solarium- und Massageliegen-Flat und die Kurse dazu, für 5 € mehr im Monat. Die Aufnahmegebühr umfasst Geräteeinweisung, Ersteinweisung, Körperanalyse und Transponder. Laut der Anmeldung gibt es keine Aktivierungsgebühr und keine Servicegebühren.
+
+</div>
+
+</div>
 
 **Nicht jedes Studio ist gleich.** EASYFITNESS-Studios werden von Franchisepartnern geführt. Ein Beispiel: In Rostock (Walter-Stoecker-Straße) ist das Studio ein "The Smart Gym" mit eigenen Preisen: 29,99 € (Standard) oder 34,99 € (All Inclusive) mit 12 Monaten, Flex 44,99 €, dazu 39 € Anmeldegebühr und 20 € für den Transponder. Eine Tageskarte kostet dort 9,99 €.
 
@@ -94,6 +125,21 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Flex is
 - Rechne die Aufnahmegebühr mit ein.
 - Kommst du ohne Kurse und Solarium aus? Dann reicht Training Only.
 - Lies die Kündigungsfrist bei 12 Monaten: mindestens einen Monat vor Ablauf.
+
+</div>
+
+</div>
+
+<h2 id="ausprobieren">Ausprobieren</h2>
+
+<div class="tabel-foto foto-links">
+<div class="foto foto-easyfitness-5" role="img" aria-label="Im Fitnessstudio mit Sporttasche"><span class="fotocredit">Foto: Olly</span></div>
+
+<div>
+
+Auf vielen Studioseiten kannst du online einen Termin für ein Probetraining vereinbaren. Ob es etwas kostet, steht auf der Seite deines Studios. Manche Studios bieten auch eine Tageskarte an, in Rostock zum Beispiel für 9,99 €.
+
+Beim Probetraining siehst du, ob Geräte, Kurse und Öffnungszeiten zu dir passen, bevor du einen Vertrag abschließt.
 
 </div>
 
