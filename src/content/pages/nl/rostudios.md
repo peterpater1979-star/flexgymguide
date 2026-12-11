@@ -64,7 +64,7 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 | **Utrecht Hoog Catharijne** | Smakkelaarsveld 15, bij het station | Roform |
 | **Utrecht Moreelsepark** | Moreelsepark 11, bij het station | Roform |
 | **Groningen City** | Boterdiep 5-7 | Rocycle en Roform |
-| **Eindhoven City** | Zie de site van Rostudios | Roform |
+| **Eindhoven City** | Deken van Somerenstraat 370 | Roform |
 
 De studio's in Amsterdam zijn elke dag open van 6.30 tot 21.15 uur. Er komen meer studio's bij. Het actuele overzicht zie je op de site van Rostudios.
 
