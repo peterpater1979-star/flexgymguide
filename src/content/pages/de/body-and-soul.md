@@ -10,6 +10,8 @@ crumb: "body + soul"
 kicker: "Anbieter: Fitnessclub"
 ---
 
+<div class="fotobanner smal foto-body-and-soul-2" role="img" aria-label="Training im Fitnessclub"><span class="fotocredit">Foto: Mikhail Nilov</span></div>
+
 body + soul wurde 1995 in Ottobrunn gegründet und ist ein Fitnessanbieter mit Centern in München und im Umland. Du trainierst an Kraft- und Ausdauergeräten und in Kursen, in manchen Centern gibt es auch Saunen, Sportpools und Kletterwände. Was genau es gibt, hängt vom Center ab. Das Center in der Sonnenstraße hat zum Beispiel eine große Functional-Zone für HYROX-Training.
 
 <h3 id="zahlen">body + soul in Zahlen</h3>
@@ -63,6 +65,8 @@ Nicht jedes Münchner Center hat alles. Laut body + soul gibt es im Center Münc
 | **Erding** | Erding | Johann-Auer-Straße 4, 85435 Erding |
 
 Das Kursprogramm pro Center siehst du auf der Website von body + soul.
+
+<div class="fotobanner smal foto-body-and-soul-3" role="img" aria-label="Functional Training mit Schlingentrainer"><span class="fotocredit">Foto: Mikhail Nilov</span></div>
 
 <h2 id="preise">Preise</h2>
 

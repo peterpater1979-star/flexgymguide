@@ -227,7 +227,7 @@ clever fit hat in München mehrere Studios, unter anderem in Giesing, Aubing und
 
 <div id="body-and-soul" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Fitnessclub</span></div>
+<div class="fotokop foto-body-and-soul"><span>Fitnessclub</span></div>
 
 <h3>body + soul</h3>
 
