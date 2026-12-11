@@ -184,7 +184,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-rostudios-tegel { --foto: url(/img/foto/rostudios-roform.webp); background-size: auto, 135% auto, auto; background-position: 0 0, 62% 100%, 0 0; }
 .foto-rostudios-bridge { --foto: url(/img/foto/rostudios-bridge.webp); background-position: center bottom; }
 .foto-rostudios-rocycle { --foto: url(/img/foto/rostudios-rocycle.webp); background-position: center 30%; }
-.foto-rostudios-roform { --foto: url(/img/foto/rostudios-roform.webp); background-position: center 85%; }
+.foto-rostudios-roform { --foto: url(/img/foto/rostudios-roform.webp); background-position: center 100%; }
 .foto-yttp { --foto: url(/img/foto/yttp.webp); background-position: center 35%; }
 .foto-yttp-2 { --foto: url(/img/foto/yttp-2.webp); --foto-pos: center 25%; }
 .foto-yttp-4 { --foto: url(/img/foto/yttp-4.webp); background-position: center 30%; }
