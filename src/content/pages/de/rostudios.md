@@ -52,6 +52,9 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 
 <h2 id="studios">Die Studios in Deutschland</h2>
 
+<details>
+<summary>Alle 18 Studios in Deutschland anzeigen</summary>
+
 | Studio | Adresse | Kurse |
 | --- | --- | --- |
 | **Berlin Mitte** | Linienstraße 41 | Rocycle |
@@ -72,6 +75,8 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 | **Düsseldorf Pempelfort** | Nordstraße 27 | Roform |
 | **Stuttgart Mitte** | Lautenschlagerstraße 21/23 (Eingang Stephanstraße 30) | Roform |
 | **[Münster City](/de/muenster/)** | Aegidiistraße 30 | Roform |
+
+</details>
 
 <div class="fotobanner smal foto-rostudios-roform" role="img" aria-label="Reformer Pilates"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
