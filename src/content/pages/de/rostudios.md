@@ -20,11 +20,11 @@ Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien un
 | --- | --- |
 | **Art** | Boutique-Studio mit Kursen: Indoor-Cycling (Rocycle) und Reformer (Roform) |
 | **Studios** | Sechs in Berlin, drei in Köln, je zwei in Hamburg, Düsseldorf und München, dazu Frankfurt, Münster und Stuttgart |
-| **Unlimited** | 79 € alle 28 Tage, ein Kurs pro Tag, 12 Monate Laufzeit (Berlin) |
-| **Mit Credits** | 4 Kurse 44 € oder 8 Kurse 79 € alle 28 Tage (Berlin) |
-| **Pro Kurs** | <span class="ja" aria-hidden="true">✓</span> 1 Kurs 14 €, 4 Kurse 52 €, 8 Kurse 96 € (Berlin) |
+| **Unlimited** | 79 € alle 28 Tage, ein Kurs pro Tag, 12 Monate Laufzeit (Berlin und Köln) |
+| **Mit Credits** | 4 Kurse 44 € oder 8 Kurse 79 € alle 28 Tage (Berlin und Köln) |
+| **Pro Kurs** | <span class="ja" aria-hidden="true">✓</span> 1 Kurs 14 €, 4 Kurse 52 €, 8 Kurse 96 € (Berlin und Köln) |
 
-<p class="klein">Quelle: ro-studios.com, die Berliner Preisseite (Dezember 2026). In anderen Städten können die Preise abweichen. Prüfe den aktuellen Preis immer bei Rostudios.</p>
+<p class="klein">Quelle: ro-studios.com, die Preisseiten von Berlin und Köln (Dezember 2026), die gleiche Preise zeigen. In anderen Städten können die Preise abweichen. Prüfe den aktuellen Preis immer bei Rostudios.</p>
 
 <h2 id="kurse">Rocycle und Roform</h2>
 
@@ -77,7 +77,7 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 
 <h2 id="preise">Mitgliedschaft, Credits und Einzelkurse</h2>
 
-Rostudios nennt die Preise pro Stadt. Das sind die Preise für Berlin (Dezember 2026), abgerechnet in 28-Tage-Zyklen:
+Rostudios nennt die Preise pro Stadt. Das sind die Preise für Berlin und Köln, die auf beiden Preisseiten gleich sind (Dezember 2026), abgerechnet in 28-Tage-Zyklen:
 
 | Angebot | Preis | Gilt |
 | --- | --- | --- |
@@ -107,7 +107,7 @@ Weil Rostudios alle 28 Tage abbucht, sind es 13 Abbuchungen im Jahr, nicht 12:
 | Paket mit 4 Kursen | 52 € einmalig | nach Bedarf | 13,00 € |
 | 1 Kurs | 14 € | nach Bedarf | 14,00 € |
 
-In Berlin kostet Unlimited so viel wie die Mitgliedschaft mit 8 Kursen. Trainierst du öfter als achtmal in 28 Tagen, ist Unlimited günstiger. Gehst du seltener, passt die Credit-Mitgliedschaft mit 4 Kursen oder ein Paket besser, weil du dich nicht 12 Monate bindest.
+In Berlin und Köln kostet Unlimited so viel wie die Mitgliedschaft mit 8 Kursen. Trainierst du öfter als achtmal in 28 Tagen, ist Unlimited günstiger. Gehst du seltener, passt die Credit-Mitgliedschaft mit 4 Kursen oder ein Paket besser, weil du dich nicht 12 Monate bindest.
 
 <h2 id="kuendigen">Kündigen</h2>
 
@@ -118,7 +118,7 @@ Im ersten Jahr kannst du Unlimited nicht kündigen. Danach läuft die Mitgliedsc
 <details open>
 <summary>Was kostet Rostudios?</summary>
 
-Unlimited kostet in Berlin 79 € alle 28 Tage bei mindestens 12 Monaten Laufzeit, das sind 13 Abbuchungen im Jahr. Ein Einzelkurs kostet 14 €, 4 Kurse 52 € und 8 Kurse 96 € (Berlin, Dezember 2026). In anderen Städten können die Preise abweichen.
+Unlimited kostet in Berlin und Köln 79 € alle 28 Tage bei mindestens 12 Monaten Laufzeit, das sind 13 Abbuchungen im Jahr. Ein Einzelkurs kostet 14 €, 4 Kurse 52 € und 8 Kurse 96 € (Berlin und Köln, Dezember 2026). In anderen Städten können die Preise abweichen.
 
 </details>
 
