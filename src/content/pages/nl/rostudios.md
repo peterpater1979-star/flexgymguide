@@ -86,6 +86,10 @@ Rostudios noemt de prijzen per stad. Dit zijn de prijzen voor Amsterdam (decembe
 - **Te laat afmelden:** afmelden kan tot 12 uur voor de les. Meld je je met Unlimited later af of kom je niet, dan betaal je € 10.
 - **Cadeaubon:** cadeaukaarten gaan van € 20 tot € 500.
 
+<h3>Kennismakingsaanbod</h3>
+
+Nieuwe klanten betalen voor de eerste 2 lessen een instapprijs, zonder contract en 1 maand geldig: **€ 22** in Amsterdam en **€ 18** in Utrecht (december 2026). De actie geldt tijdelijk.
+
 <h3>Wat je per jaar betaalt</h3>
 
 Omdat Rostudios elke 28 dagen afschrijft, zijn het 13 afschrijvingen per jaar, niet 12:

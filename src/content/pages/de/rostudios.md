@@ -94,6 +94,10 @@ Rostudios nennt die Preise pro Stadt. Das sind die Preise für Berlin und Köln,
 - **Zu spät abgesagt:** Absagen geht bis 12 Stunden vor dem Kurs. Sagst du mit Unlimited später ab oder kommst nicht, zahlst du 10 €.
 - **Gutschein:** Geschenkkarten gibt es von 20 € bis 500 €.
 
+<h3>Kennenlern-Angebot</h3>
+
+Für Neukunden gibt es die ersten 2 Kurse zum Einstiegspreis, ohne Vertrag und 1 Monat gültig: **22 €** in Berlin und Köln, **24 €** in München (Dezember 2026). Das Angebot gilt nur befristet.
+
 <h3>Was du im Jahr zahlst</h3>
 
 Weil Rostudios alle 28 Tage abbucht, sind es 13 Abbuchungen im Jahr, nicht 12:

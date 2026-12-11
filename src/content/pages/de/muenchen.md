@@ -181,7 +181,11 @@ Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In München: 1 
 
 <h3>Rostudios</h3>
 
-Rostudios hat in München Roform (Reformer) in Schwabing und Rocycle (Indoor-Cycling) in der Maxvorstadt. Unlimited kostet 79 € pro Monat bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+Rostudios hat in München Roform (Reformer) in Schwabing und Rocycle (Indoor-Cycling) in der Maxvorstadt. Unlimited kostet 79 € alle 28 Tage bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Die ersten 2 Kurse für Neukunden: 24 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>

@@ -171,7 +171,11 @@ Basic-Fit hat in Berlin mehrere Clubs, unter anderem in der Oranienburger Straß
 
 <h3>Rostudios</h3>
 
-Rostudios hat sechs Studios in Berlin: Rocycle (Indoor-Cycling) in Mitte, Friedrichshain und am Ku’damm, Roform (Reformer) in Charlottenburg, Prenzlauer Berg und Schöneberg. Unlimited 79 € pro Monat.
+Rostudios hat sechs Studios in Berlin: Rocycle (Indoor-Cycling) in Mitte, Friedrichshain und am Ku’damm, Roform (Reformer) in Charlottenburg, Prenzlauer Berg und Schöneberg. Unlimited 79 € alle 28 Tage.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Die ersten 2 Kurse für Neukunden: 22 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>

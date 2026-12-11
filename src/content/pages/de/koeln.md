@@ -149,7 +149,11 @@ Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Köln: 1 Stu
 
 <h3>Rostudios</h3>
 
-Rostudios hat in Köln Rocycle (Indoor-Cycling) am Friesenplatz und Roform (Reformer) am Ebertplatz und in Lindenthal. Unlimited kostet 79 € pro Monat bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+Rostudios hat in Köln Rocycle (Indoor-Cycling) am Friesenplatz und Roform (Reformer) am Ebertplatz und in Lindenthal. Unlimited kostet 79 € alle 28 Tage bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Die ersten 2 Kurse für Neukunden: 22 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>

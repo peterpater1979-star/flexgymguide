@@ -154,7 +154,11 @@ Anytime Fitness heeft in Amsterdam een club op de Zuidas, die 24 uur per dag ope
 
 <h3>Rostudios</h3>
 
-Rostudios heeft vijf studio's in Amsterdam: Rocycle (indoor cycling) bij het Leidseplein, in De Pijp, Oost en op de Zuidas, en Roform (reformer) in Noord. Unlimited kost € 79 per maand met 12 maanden looptijd.
+Rostudios heeft vijf studio's in Amsterdam: Rocycle (indoor cycling) bij het Leidseplein, in De Pijp, Oost en op de Zuidas, en Roform (reformer) in Noord. Unlimited kost € 79 per 28 dagen met 12 maanden looptijd.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Eerste 2 lessen voor nieuwe klanten: € 22</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/rostudios/">Alles over Rostudios</a>

@@ -74,6 +74,10 @@ Het actuele overzicht zie je op de site van Rostudios.
 | Pakket 4 lessen | € 48 eenmalig | 3 maanden | € 12,00 |
 | 1 les | € 13 | 1 maand | € 13,00 |
 
+<h3>Kennismakingsaanbod</h3>
+
+Nieuwe klanten betalen in Brussel **€ 20** voor de eerste 2 lessen, zonder contract en 1 maand geldig (december 2026). De actie geldt tijdelijk.
+
 <h3>Wat je per jaar betaalt</h3>
 
 Rostudios schrijft elke 28 dagen af, dus 13 keer per jaar, niet 12. Unlimited kost in Brussel dan € 1.027 per jaar, het lidmaatschap met 8 lessen € 936 en dat met 4 lessen € 520. Unlimited loont pas als je vaker dan acht keer per 28 dagen gaat. Ga je minder vaak, dan zit je met een lidmaatschap met lessen of een pakket niet 12 maanden vast.
