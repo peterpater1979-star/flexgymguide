@@ -287,9 +287,9 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 
 | Angebot | Im Jahr | Bindung |
 | --- | --- | --- |
-| **McFit, 24 Monate** | 298,80 € | 24 Monate |
-| **McFit, 12 Monate** | 358,80 € | 12 Monate |
+| **McFit, 24 Monate** | 348,30 € | 24 Monate |
 | **FitX** | 377 € | Monatlich kündbar |
+| **McFit, 12 Monate** | 427,80 € | 12 Monate |
 | **all inclusive Fitness, 23 Monate** | 464,40 € | 23 Monate |
 | **clever fit, 12 Monate** (Beispiel) | 583,70 € | 12 Monate |
 | **McFit Flex** | 637,80 € | Monatlich kündbar |
