@@ -60,6 +60,20 @@ Im selben Studio kostet der Flex-Tarif laut Studioseite 49,90 € alle 4 Wochen 
 
 Flex kostet im ersten Jahr also etwa 65 € mehr. Dafür kündigst du mit einem Monat Frist. Bleibst du weniger als etwa 10 Monate (11 Mal 4 Wochen), ist Flex insgesamt günstiger, weil beim 12-Monats-Vertrag die ganze Laufzeit fällig wird.
 
+<h3>Zum Vergleich: Berlin-Marzahn</h3>
+
+Ein anderes Studio in derselben Stadt rechnet anders: Der Beitrag gilt pro Monat, die Pauschalen sind anders, und der Preis steigt nach der Erstlaufzeit (Dezember 2026, laut Studioseite):
+
+| | Tarif mit Solarium und Massageliege | Tarif ohne Solarium und Massageliege |
+| --- | --- | --- |
+| **Beitrag pro Monat** | 34,90 € | 29,90 € |
+| **Laufzeit** | 12 oder 24 Monate | 12 oder 24 Monate |
+| **Preis ab Vertragsverlängerung** | 39,90 € | 34,90 € |
+| **Einmalige Kosten** | 49,80 € (Chipband 19,90 € plus Verwaltungsgebühr 29,90 €) | 49,80 € |
+| **Im ersten Jahr** | rund 469 € | rund 409 € |
+
+Das Beispiel zeigt zwei Dinge. Der Preis steigt nach der Erstlaufzeit um 5 € pro Monat, und die einmaligen Kosten gibt es auch hier. Kündigen kannst du zum ersten Mal zum Ende der Erstlaufzeit, mit einer Frist von einem Monat. Danach läuft der Vertrag unbefristet weiter, mit derselben Frist.
+
 <h3>Das solltest du vor dem Abschluss prüfen</h3>
 
 - Preis, Aktivierungs- und Servicepauschale auf der Seite deines Studios
