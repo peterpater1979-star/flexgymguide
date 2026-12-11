@@ -10,7 +10,7 @@ crumb: "BEAT81"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal foto-beat81-banner" role="img" aria-label="Lächelnde Teilnehmerin beim RIDE-Kurs im BEAT81 Studio"><span class="fotocredit">Foto: BEAT81</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 22%"><img src="/img/foto/beat81-ride-teilnehmerin-lacht.webp" alt="Lächelnde Teilnehmerin mit Kopfhörern beim RIDE-Kurs im BEAT81 Studio" width="1000" height="667"><span class="fotocredit">Foto: BEAT81</span></div>
 
 BEAT81 ist ein Anbieter für Functional Training in der Gruppe. Es gibt Kurse mit RIDE (Cycling) und HYBRID (Kraft und Cardio). Du buchst mit einem Monatsabo, das in allen Studios und für alle Kurse gilt.
 
@@ -46,7 +46,7 @@ Das 20er-Paket ist nur 30 Tage gültig: Es lohnt sich, wenn du in dieser Zeit wi
 <a class="knop knop-rand" href="https://www.beat81.com/">Zur Website von BEAT81</a>
 </div>
 
-<div class="fotobanner smal foto-beat81-ride" role="img" aria-label="RIDE-Kurs mit Kopfhörern im BEAT81 Studio"><span class="fotocredit">Foto: BEAT81</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 40%"><img src="/img/foto/beat81-ride-kurs-gruppe.webp" alt="Volle RIDE-Klasse mit Kopfhörern auf den Bikes im BEAT81 Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: BEAT81</span></div>
 
 <h2 id="studios">Die Studios</h2>
 
@@ -69,7 +69,7 @@ Das 20er-Paket ist nur 30 Tage gültig: Es lohnt sich, wenn du in dieser Zeit wi
 
 Mehr zu deiner Stadt findest du unter [Flexibel trainieren in Berlin](/de/berlin/) und [Flexibel trainieren in Hamburg](/de/hamburg/), [Flexibel trainieren in Köln](/de/koeln/), und [Flexibel trainieren in München](/de/muenchen/).
 
-<div class="fotobanner smal foto-beat81-2" role="img" aria-label="Coaches und Mitglieder an der Hantelbank im BEAT81 Studio"><span class="fotocredit">Foto: BEAT81</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 45%"><img src="/img/foto/beat81-hybrid-hantelbank-coaches.webp" alt="Coaches und Mitglieder wechseln die Hanteln an der Hantelbank im BEAT81 Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: BEAT81</span></div>
 
 <h2 id="preise">Monatsabos</h2>
 
@@ -105,7 +105,7 @@ Rechne mit deinem Rhythmus: Einmal pro Woche trainierst du mit dem 4er-Abo. Zwei
 
 <p class="klein">Preise von Dezember 2026, laut BEAT81. Prüfe den aktuellen Preis immer bei BEAT81.</p>
 
-<div class="fotobanner smal foto-beat81-ride-2" role="img" aria-label="Training am Rudergerät mit Hantelübung im BEAT81 Studio"><span class="fotocredit">Foto: BEAT81</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 45%"><img src="/img/foto/beat81-hybrid-rudergeraet-training.webp" alt="Mitglied am Rudergerät und Mitglied mit Kurzhantel beim HYBRID-Training im BEAT81 Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: BEAT81</span></div>
 
 ## Häufige Fragen
 

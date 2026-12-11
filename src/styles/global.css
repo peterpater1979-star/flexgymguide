@@ -244,10 +244,6 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-gewichten { --foto: url(/img/foto/gewichten.webp); background-position: center 25%; }
 .foto-barrys { --foto: url(/img/foto/barrys.webp); background-position: center 30%; }
 .foto-beat81 { --foto: url(/img/foto/beat81-tegel.webp); --foto-pos: center 8%; background-position: center 8%; }
-.foto-beat81-ride { --foto: url(/img/foto/beat81-ride.webp); background-position: center 40%; }
-.foto-beat81-ride-2 { --foto: url(/img/foto/beat81-ride-2.webp); background-position: center 45%; }
-.foto-beat81-banner { --foto: url(/img/foto/beat81-banner.webp); background-position: center 22%; }
-.foto-beat81-2 { --foto: url(/img/foto/beat81-2.webp); background-position: center 45%; }
 .foto-shapesty { --foto: url(/img/foto/shapesty.webp); background-position: center 35%; }
 .foto-sportcity { --foto: url(/img/foto/sportcity.webp); background-position: center 45%; }
 .fotobanner.smal.foto-sportcity-pagina { --foto: url(/img/foto/sportcity-pagina.webp); height: 340px; background-position: center 55%; }
@@ -486,3 +482,9 @@ footer :focus-visible { outline-color: #fff; }
 
 .fotoheel { margin: 1rem 0; max-width: 72ch; }
 .fotoheel img { display: block; width: 100%; height: auto; border-radius: 10px; }
+
+/* Foto's als echte afbeelding (alt-tekst, beschrijvende bestandsnaam) */
+.fotobanner.met-img { position: relative; overflow: hidden; background: var(--accent); }
+.fotobanner.met-img > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, center); }
+.fotobanner.met-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(1, 122, 120, .1), rgba(1, 90, 88, .25)); pointer-events: none; }
+.fotobanner.met-img > .fotocredit { z-index: 1; }
