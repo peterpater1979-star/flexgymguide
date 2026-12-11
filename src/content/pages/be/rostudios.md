@@ -56,6 +56,8 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 
 Het actuele overzicht zie je op de site van Rostudios.
 
+<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor cycling in de studio"><span class="fotocredit">Foto: Munbaik</span></div>
+
 <h2 id="prijzen">Unlimited en losse lessen</h2>
 
 - **Unlimited Brussel:** € 79 per 28 dagen, voor Rocycle en Roform.
@@ -77,8 +79,6 @@ Het actuele overzicht zie je op de site van Rostudios.
 <h3>Kennismakingsaanbod</h3>
 
 Nieuwe klanten betalen in Brussel **€ 20** voor de eerste 2 lessen, zonder contract en 1 maand geldig (december 2026). De actie geldt tijdelijk.
-
-<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor cycling in de studio"><span class="fotocredit">Foto: Munbaik</span></div>
 
 <h3>Wat je per jaar betaalt</h3>
 

@@ -67,6 +67,8 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 
 De studio's in Amsterdam zijn elke dag open van 6.30 tot 21.15 uur. Er komen studio's bij, onder meer in Eindhoven. Het actuele overzicht zie je op de site van Rostudios.
 
+<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor cycling in de studio"><span class="fotocredit">Foto: Munbaik</span></div>
+
 <h2 id="prijzen">Lidmaatschap, credits en losse lessen</h2>
 
 Rostudios noemt de prijzen per stad. Dit zijn de prijzen voor Amsterdam (december 2026), gerekend in cycli van 28 dagen:
@@ -89,8 +91,6 @@ Rostudios noemt de prijzen per stad. Dit zijn de prijzen voor Amsterdam (decembe
 <h3>Kennismakingsaanbod</h3>
 
 Nieuwe klanten betalen voor de eerste 2 lessen een instapprijs, zonder contract en 1 maand geldig: **€ 22** in Amsterdam en **€ 18** in Utrecht (december 2026). De actie geldt tijdelijk.
-
-<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor cycling in de studio"><span class="fotocredit">Foto: Munbaik</span></div>
 
 <h3>Wat je per jaar betaalt</h3>
 

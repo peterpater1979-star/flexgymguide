@@ -76,6 +76,8 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 
 </details>
 
+<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor-Cycling im Studio"><span class="fotocredit">Foto: Munbaik</span></div>
+
 <h2 id="preise">Mitgliedschaft, Credits und Einzelkurse</h2>
 
 Rostudios nennt die Preise pro Stadt. Das sind die Preise für Berlin und Köln, die auf beiden Preisseiten gleich sind (Dezember 2026), abgerechnet in 28-Tage-Zyklen. Die Mitgliedschaften kosten in München genauso viel, nur die Kurspakete sind dort teurer (siehe Klammern):
@@ -98,8 +100,6 @@ Rostudios nennt die Preise pro Stadt. Das sind die Preise für Berlin und Köln,
 <h3>Kennenlern-Angebot</h3>
 
 Für Neukunden gibt es die ersten 2 Kurse zum Einstiegspreis, ohne Vertrag und 1 Monat gültig: **22 €** in Berlin und Köln, **24 €** in München (Dezember 2026). Das Angebot gilt nur befristet.
-
-<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor-Cycling im Studio"><span class="fotocredit">Foto: Munbaik</span></div>
 
 <h3>Was du im Jahr zahlst</h3>
 
