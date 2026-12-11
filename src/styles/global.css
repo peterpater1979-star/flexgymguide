@@ -185,7 +185,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-yttp-2 { --foto: url(/img/foto/yttp-2.webp); --foto-pos: center 25%; }
 .foto-yttp-4 { --foto: url(/img/foto/yttp-4.webp); background-position: center 30%; }
 .foto-yttp-strength { --foto: url(/img/foto/yttp-strength.webp); --foto-pos: center 8%; }
-.foto-body-and-soul { --foto: url(/img/foto/body-and-soul.webp); --foto-pos: 50% 52%; background-position: 50% 52%; }
+.foto-body-and-soul { --foto: url(/img/foto/body-and-soul.webp); --foto-pos: 50% 64%; background-position: 50% 64%; }
 .foto-body-and-soul-2 { --foto: url(/img/foto/body-and-soul-2.webp); background-position: center 40%; }
 .foto-body-and-soul-3 { --foto: url(/img/foto/body-and-soul-3.webp); background-position: center 68%; }
 .foto-classy-pilates { --foto: url(/img/foto/classy-pilates.webp); --foto-pos: center 40%; background-position: center 40%; }
