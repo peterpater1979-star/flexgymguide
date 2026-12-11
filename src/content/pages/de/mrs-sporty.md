@@ -45,6 +45,24 @@ Mrs.Sporty passt zu dir, wenn du lieber unter Frauen trainierst und kurze, feste
 
 Einen Einheitspreis gibt es nicht. Jeder Club legt seine eigenen Preise fest. Du findest sie auf der Seite deines Clubs oder bei einem Probetraining. Frag nach der Laufzeit, der Kündigungsfrist und ob ein Initialservice dazukommt.
 
+<h2 id="vergleich">Mrs.Sporty, Gym oder Sportpass?</h2>
+
+| | Mrs.Sporty | Großes Gym | Sportpass wie ClassPass |
+| --- | --- | --- | --- |
+| **Trainingszeit** | 30 Minuten, feste Einheiten | frei, so lange du willst | je nach Kurs |
+| **Wie oft** | zwei- bis dreimal pro Woche | beliebig | je nach Abo |
+| **Preis** | je nach Club | meist ein klarer Monatspreis | Credits pro Monat |
+| **Wo** | in deinem Club | in deinem Studio | in vielen Studios |
+| **Nur für Frauen** | <span class="ja" aria-hidden="true">✓</span> | meist nicht | nein |
+
+<h3>Was du beim Probetraining fragen solltest</h3>
+
+- Was der Monatsbeitrag ist und welche Laufzeit der Vertrag hat
+- Ob ein Initialservice oder eine andere einmalige Gebühr dazukommt
+- Wie lange die Kündigungsfrist ist und ob du schriftlich kündigen musst
+- Ob du Training, Smart Trainer und Online-Training im selben Beitrag hast
+- Ob dein Club bei ClassPass mitmacht (die Antwort steht in der App)
+
 <h2 id="kuendigen">So kündigst du</h2>
 
 1. **Schau in deinen Vertrag.** Weil du meist im Club abgeschlossen hast, liegt dein Vertrag auf Papier vor. Darin stehen Laufzeit und Frist.

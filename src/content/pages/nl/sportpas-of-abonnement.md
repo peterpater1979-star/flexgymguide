@@ -10,7 +10,7 @@ crumb: "Sportpas of abonnement?"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Gewichten in een sportschool"><span class="fotocredit">Foto: Alesia Kozik</span></div>
+<div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Gewichten in een sportschool"></div>
 
 Je kunt op twee manieren flexibel sporten: met een sportpas die bij veel studio's werkt, of met een abonnement bij een sportschoolketen met clubs door de hele stad. Allebei kan een goede keuze zijn. Het hangt vooral af van hoe vaak je traint en hoeveel afwisseling je wilt.
 
@@ -66,7 +66,7 @@ Met een abonnement bij een sportschoolketen betaal je een vast bedrag per maand 
 
 Wil je niet lang vastzitten? Lees [Sporten zonder contract](/nl/sporten-zonder-contract/).
 
-<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Gewichten in een sportschool"><span class="fotocredit">Foto: cottonbro studio</span></div>
+<div class="fotobanner smal foto-gids-sportpas-2" role="img" aria-label="Gewichten in een sportschool"></div>
 
 <h2 id="kiezen">Drie vragen die helpen bij je keuze</h2>
 

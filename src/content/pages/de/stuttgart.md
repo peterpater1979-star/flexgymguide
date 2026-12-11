@@ -66,6 +66,24 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Stuttgart ein.
 
 </div>
 
+<div id="all-inclusive-fitness" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-all-inclusive-fitness"><span>Fitnesskette</span></div>
+
+<h3>all inclusive Fitness</h3>
+
+Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Stuttgart: 1 Studio: Degerloch.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
+</div>
+
+</div>
+
 <div id="elements" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-gymketen"><span>Premium-Club</span></div>
@@ -94,24 +112,6 @@ JOHN REED hat einen neuen Club in Stuttgart, mit Design, Musik und Kursen. Flex 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/john-reed/">Alles über JOHN REED</a>
-</div>
-
-</div>
-
-<div id="all-inclusive-fitness" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-all-inclusive-fitness"><span>Fitnesskette</span></div>
-
-<h3>all inclusive Fitness</h3>
-
-Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Stuttgart: 1 Studio: Degerloch.
-
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
 </div>
 
 </div>
@@ -186,7 +186,7 @@ clever fit hat in Stuttgart ein Studio in Vaihingen. Preise je nach Studio, zum 
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique-Studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutique-Studio</span></div>
 
 <h3>Rostudios</h3>
 

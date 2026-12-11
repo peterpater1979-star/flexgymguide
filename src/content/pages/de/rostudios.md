@@ -10,7 +10,7 @@ crumb: "Rostudios"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal foto-rostudios-reformer" role="img" aria-label="Reformer"></div>
+<div class="fotobanner smal foto-rostudios-roform" role="img" aria-label="Reformer Pilates"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien und Deutschland und zwei Kursarten: Rocycle, Indoor-Cycling zu Musik, und Roform, ein Kurs auf dem Reformer, ähnlich wie Pilates. In Deutschland gibt es Studios in Berlin, Köln, Hamburg, Düsseldorf, Frankfurt, München, Münster und Stuttgart. Du buchst alles in der App von Rostudios, mit einer Unlimited-Mitgliedschaft oder pro Kurs.
 
@@ -20,10 +20,11 @@ Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien un
 | --- | --- |
 | **Art** | Boutique-Studio mit Kursen: Indoor-Cycling (Rocycle) und Reformer (Roform) |
 | **Studios** | Sechs in Berlin, drei in Köln, je zwei in Hamburg, Düsseldorf und München, dazu Frankfurt, Münster und Stuttgart |
-| **Unlimited** | 79 € pro Monat, ein Kurs pro Tag, 12 Monate Laufzeit |
-| **Pro Kurs** | <span class="ja" aria-hidden="true">✓</span> Einzelkurse und Kurspakete, Preis in der App |
+| **Unlimited** | 79 € alle 28 Tage, ein Kurs pro Tag, 12 Monate Laufzeit (Berlin und Köln) |
+| **Mit Credits** | 4 Kurse 44 € oder 8 Kurse 79 € alle 28 Tage (Berlin und Köln) |
+| **Pro Kurs** | <span class="ja" aria-hidden="true">✓</span> 1 Kurs 14 €, 4 Kurse 52 €, 8 Kurse 96 € (Berlin und Köln) |
 
-<p class="klein">Quelle: ro-studios.com, die Seiten zu Studios und Unlimited (November 2026). Prüfe den aktuellen Preis immer bei Rostudios.</p>
+<p class="klein">Quelle: ro-studios.com, die Preisseiten von Berlin und Köln (Dezember 2026), die gleiche Preise zeigen. In München sind die Mitgliedschaften gleich, die Pakete teurer. In anderen Städten können die Preise abweichen. Prüfe den aktuellen Preis immer bei Rostudios.</p>
 
 <h2 id="kurse">Rocycle und Roform</h2>
 
@@ -49,6 +50,9 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 
 <h2 id="studios">Die Studios in Deutschland</h2>
 
+<details>
+<summary>Alle 18 Studios in Deutschland anzeigen</summary>
+
 | Studio | Adresse | Kurse |
 | --- | --- | --- |
 | **Berlin Mitte** | Linienstraße 41 | Rocycle |
@@ -70,12 +74,49 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 | **Stuttgart Mitte** | Lautenschlagerstraße 21/23 (Eingang Stephanstraße 30) | Roform |
 | **[Münster City](/de/muenster/)** | Aegidiistraße 30 | Roform |
 
-<h2 id="preise">Unlimited und Einzelkurse</h2>
+</details>
 
-- **Unlimited:** 79 € pro Monat. Du buchst höchstens einen Kurs pro Tag und bis zu drei Wochen im Voraus. Die Laufzeit ist 12 Monate, abgebucht wird alle 28 Tage.
-- **Pro Kurs:** Du kaufst Einzelkurse oder ein Paket in der App. Es gibt auch Monats- und Jahresmitgliedschaften. Die Preise siehst du in der App von Rostudios.
+<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor-Cycling im Studio"><span class="fotocredit">Foto: Munbaik</span></div>
+
+<h2 id="preise">Mitgliedschaft, Credits und Einzelkurse</h2>
+
+Rostudios nennt die Preise pro Stadt. Das sind die Preise für Berlin und Köln, die auf beiden Preisseiten gleich sind (Dezember 2026), abgerechnet in 28-Tage-Zyklen. Die Mitgliedschaften kosten in München genauso viel, nur die Kurspakete sind dort teurer (siehe Klammern):
+
+| Angebot | Preis | Gilt |
+| --- | --- | --- |
+| **Unlimited** | 79 € alle 28 Tage | 1 Kurs pro Tag, mindestens 12 Monate |
+| **4 Kurse pro Zyklus** | 44 € alle 28 Tage | Credits für 28 Tage, verlängert sich automatisch |
+| **8 Kurse pro Zyklus** | 79 € alle 28 Tage | Credits für 28 Tage, verlängert sich automatisch |
+| **1 Kurs (Drop-in)** | 14 € (München 15 €) | 1 Monat |
+| **4 Kurse** | 52 € (München 56 €) | 3 Monate |
+| **8 Kurse** | 96 € (München 104 €) | 6 Monate |
+
+- **Unlimited:** Du buchst höchstens einen Kurs pro Tag. Unlimited-Mitglieder buchen bis zu drei Wochen im Voraus und haben eine Woche Vorsprung bei der Buchung. Die Laufzeit ist mindestens 12 Monate, danach kündbar.
+- **Credit-Mitgliedschaft:** Du bekommst alle 28 Tage eine feste Zahl Credits, die du in Rocycle und Roform einsetzt. Die Mitgliedschaft verlängert sich automatisch.
+- **Kurspakete:** Du zahlst pro Kurs, ohne Abo. Weitere Paketgrößen siehst du in der App.
 - **Zu spät abgesagt:** Absagen geht bis 12 Stunden vor dem Kurs. Sagst du mit Unlimited später ab oder kommst nicht, zahlst du 10 €.
-- **Gültigkeit der Pakete:** ein Einzelkurs 1 Monat, 4 Kurse 3 Monate, 8 Kurse 6 Monate, 16 Kurse 9 Monate, 30 Kurse 12 Monate.
+- **Gutschein:** Geschenkkarten gibt es von 20 € bis 500 €.
+
+<h3>Kennenlern-Angebot</h3>
+
+Für Neukunden gibt es die ersten 2 Kurse zum Einstiegspreis, ohne Vertrag und 1 Monat gültig: **22 €** in Berlin und Köln, **24 €** in München (Dezember 2026). Das Angebot gilt nur befristet.
+
+<h3>Was du im Jahr zahlst</h3>
+
+Weil Rostudios alle 28 Tage abbucht, sind es 13 Abbuchungen im Jahr, nicht 12:
+
+| Angebot | Pro Zyklus | Im Jahr (13 Zyklen) | Pro Kurs |
+| --- | --- | --- | --- |
+| Unlimited | 79 € | 1.027 € | je nach Nutzung |
+| 8 Kurse pro Zyklus | 79 € | 1.027 € | 9,88 € |
+| 4 Kurse pro Zyklus | 44 € | 572 € | 11,00 € |
+| Paket mit 8 Kursen | 96 € einmalig (München 104 €) | nach Bedarf | 12,00 € (München 13,00 €) |
+| Paket mit 4 Kursen | 52 € einmalig (München 56 €) | nach Bedarf | 13,00 € (München 14,00 €) |
+| 1 Kurs | 14 € (München 15 €) | nach Bedarf | 14,00 € (München 15,00 €) |
+
+In Berlin und Köln kostet Unlimited so viel wie die Mitgliedschaft mit 8 Kursen. Trainierst du öfter als achtmal in 28 Tagen, ist Unlimited günstiger. Gehst du seltener, passt die Credit-Mitgliedschaft mit 4 Kursen oder ein Paket besser, weil du dich nicht 12 Monate bindest.
+
+<div class="fotobanner smal foto-rostudios-bridge" role="img" aria-label="Reformer Pilates, Brücke"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 <h2 id="kuendigen">Kündigen</h2>
 
@@ -86,7 +127,7 @@ Im ersten Jahr kannst du Unlimited nicht kündigen. Danach läuft die Mitgliedsc
 <details open>
 <summary>Was kostet Rostudios?</summary>
 
-Unlimited kostet 79 € pro Monat bei 12 Monaten Laufzeit. Einzelkurse und Pakete kaufst du in der App (November 2026).
+Unlimited kostet in Berlin und Köln 79 € alle 28 Tage bei mindestens 12 Monaten Laufzeit, das sind 13 Abbuchungen im Jahr. Ein Einzelkurs kostet 14 €, 4 Kurse 52 € und 8 Kurse 96 € (Berlin und Köln; in München 15 €, 56 € und 104 €, Dezember 2026). In anderen Städten können die Preise abweichen.
 
 </details>
 

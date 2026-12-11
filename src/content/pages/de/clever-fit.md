@@ -47,6 +47,26 @@ Achte auf die Pauschalen: Mit Aktivierung und Servicepauschale zahlst du im erst
 
 <p class="klein">Quelle: <a href="https://www.clever-fit.com/de/fitnessstudio/berlin-charlottenburg/">clever fit Berlin-Charlottenburg</a> (November 2026).</p>
 
+<h3>Flex oder 12 Monate? Das Beispiel Charlottenburg</h3>
+
+Im selben Studio kostet der Flex-Tarif laut Studioseite 49,90 € alle 4 Wochen (Stand Dezember 2026), dazu kommen dieselben Pauschalen:
+
+| | Black Label, 12 Monate | Flex |
+| --- | --- | --- |
+| **Beitrag alle 4 Wochen** | 44,90 € | 49,90 € |
+| **Aktivierungspauschale** | 59,90 € | 59,90 € |
+| **Servicepauschale alle 6 Monate** | 29,90 € | 29,90 € |
+| **Im ersten Jahr** | rund 703 € | rund 768 € |
+
+Flex kostet im ersten Jahr also etwa 65 € mehr. Dafür kündigst du mit einem Monat Frist. Bleibst du weniger als etwa 10 Monate (11 Mal 4 Wochen), ist Flex insgesamt günstiger, weil beim 12-Monats-Vertrag die ganze Laufzeit fällig wird.
+
+<h3>Das solltest du vor dem Abschluss prüfen</h3>
+
+- Preis, Aktivierungs- und Servicepauschale auf der Seite deines Studios
+- Ob dein Studio Flex anbietet und wie lang die Kündigungsfrist ist
+- Ob Cross Check-in dabei ist und in welchen Studios du ihn nutzen kannst
+- Ob ein Probetraining kostenlos ist oder verrechnet wird
+
 <h2 id="dabei">Was ist dabei?</h2>
 
 Das hängt vom Studio ab. In vielen Studios gehören dazu:

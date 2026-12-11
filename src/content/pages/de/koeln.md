@@ -65,20 +65,6 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Köln ein. Mon
 
 </div>
 
-<div id="mrs-sporty" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-mrs-sporty"><span>Nur für Frauen</span></div>
-
-<h3>Mrs.Sporty</h3>
-
-Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit mehreren Clubs in Köln. 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
-</div>
-
-</div>
-
 <div id="all-inclusive-fitness" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-all-inclusive-fitness"><span>Fitnesskette</span></div>
@@ -93,6 +79,20 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
+</div>
+
+</div>
+
+<div id="mrs-sporty" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-mrs-sporty"><span>Nur für Frauen</span></div>
+
+<h3>Mrs.Sporty</h3>
+
+Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit mehreren Clubs in Köln. 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
 </div>
 
 </div>
@@ -145,11 +145,15 @@ Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Köln: 1 Stu
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique-Studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutique-Studio</span></div>
 
 <h3>Rostudios</h3>
 
-Rostudios hat in Köln Rocycle (Indoor-Cycling) am Friesenplatz und Roform (Reformer) am Ebertplatz und in Lindenthal. Unlimited kostet 79 € pro Monat bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+Rostudios hat in Köln Rocycle (Indoor-Cycling) am Friesenplatz und Roform (Reformer) am Ebertplatz und in Lindenthal. Unlimited kostet 79 € alle 28 Tage bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Die ersten 2 Kurse für Neukunden: 22 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
@@ -177,7 +181,7 @@ Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Mo
 
 ### Holmes Place
 
-Premium-Fitnessclub mit Service, Kursen und Wellness, mit 1 Club in Köln. Den Preis erfährst du bei einem Besuch im Club; dort kannst du dich auch beraten lassen.
+Premium-Fitnessclub mit Service, Kursen und Wellness, mit 1 Club in Köln. Die Preise pro Club stehen online; Mindestlaufzeit 6, 12 oder 24 Monate.
 
 <div class="knoppen">
 <a class="knop" href="/de/holmes-place/">Holmes Place ansehen</a>
@@ -310,7 +314,7 @@ Flex kostet 49,90 € im Monat, mit 12 Monaten Laufzeit 29,90 € und mit 24 Mon
 
 ## Holmes Place in Köln
 
-Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland, davon 1 in Köln. Die Clubs setzen auf Service, Kurse und Entspannung. Den Preis nennt Holmes Place nicht online; du erfährst ihn bei einem Besuch im Club.
+Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland, davon 1 in Köln. Die Clubs setzen auf Service, Kurse und Entspannung. Laut Holmes Place zahlst du hier im Schnitt 80,71 € (Lifestyle, 24 Monate) bis 155,70 € (Flexi, 6 Monate) im Monat, je nach Club und Laufzeit, plus einmalig 199 € Anmeldegebühr. Die Off-Peak-Mitgliedschaft (werktags bis 15 Uhr) ist günstiger.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/holmes-place/">Alles über Holmes Place</a>

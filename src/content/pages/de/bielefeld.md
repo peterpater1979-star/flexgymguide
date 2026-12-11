@@ -81,6 +81,20 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 </div>
 
+<div id="easyfitness" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-easyfitness"><span>Fitnesskette</span></div>
+
+<h3>EASYFITNESS</h3>
+
+EASYFITNESS hat in Bielefeld ein Studio in der Bahnhofstraße. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
+</div>
+
+</div>
+
 <div id="mcfit" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-mcfit"><span>Für kleines Budget</span></div>
@@ -145,20 +159,6 @@ clever fit hat in Bielefeld 1 Studio. Preise je nach Studio, oft auch monatlich 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/clever-fit/">Alles über clever fit</a>
-</div>
-
-</div>
-
-<div id="easyfitness" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-easyfitness"><span>Fitnesskette</span></div>
-
-<h3>EASYFITNESS</h3>
-
-EASYFITNESS hat in Bielefeld ein Studio in der Bahnhofstraße. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
 </div>
 
 </div>

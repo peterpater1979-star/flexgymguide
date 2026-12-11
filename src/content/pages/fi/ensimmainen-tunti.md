@@ -11,7 +11,7 @@ kicker: "Opas"
 noindex: true
 ---
 
-<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Treeni kuntosalilla"><span class="fotocredit">Foto: Karola G</span></div>
+<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Treeni kuntosalilla"></div>
 
 Ensimmäinen tunti uudessa studiossa voi jännittää, varsinkin kun kokeilet treenipassia tai kokeilutuntia etkä vielä tunne paikkaa. Kun laukussa on oikeat tavarat ja muistat muutaman yksinkertaisen asian, ensimmäinen käynti on paljon helpompi.
 
@@ -62,7 +62,7 @@ Kengät, joissa on tasainen ja tukeva pohja kyykkyihin ja nostoihin. Pyyhe penke
 
 </div>
 
-<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Treeni kuntosalilla"><span class="fotocredit">Foto: Mart Production</span></div>
+<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Treeni kuntosalilla"></div>
 
 <h2 id="vinkit">Viisi vinkkiä ensimmäiselle käynnille</h2>
 

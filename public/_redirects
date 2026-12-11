@@ -717,6 +717,8 @@
 /go/classpass/  Country=se  /go/classpass-se/  302
 /go/classpass/  Country=no  /go/classpass-no/  302
 /go/classpass/  Country=fi  /go/classpass-fi/  302
+# Terugval voor alle andere landen (en bezoekers zonder landgegeven): anders geeft /go/classpass/ een 404.
+/go/classpass/  https://classpass.com/  302
 
 # Fase B (na goedkeuring bij Awin, label in clickref):
 # /go/trainmore/          clickref=:ref  https://www.awin1.com/cread.php?awinmid=[ID]&awinaffid=371173&clickref=:ref  302

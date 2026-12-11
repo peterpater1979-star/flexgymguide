@@ -127,7 +127,7 @@ Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Frankfurt: 1
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-reformer"><span>Reformer-Studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Reformer-Studio</span></div>
 
 <h3>Rostudios</h3>
 

@@ -77,7 +77,7 @@ McFit has several gyms in Düsseldorf. With Flex you pay €49.90 a month and ca
 
 - **FitX:** 5 gyms (Derendorf, Flingern, Friedrichstadt, Holthausen and Lörick), open 24 hours, €29 a month, cancel monthly.
 - **JOHN REED:** 3 clubs, Flex from €60 to €80 a month, cancel monthly.
-- **Holmes Place:** 3 premium clubs; ask about the terms during a visit.
+- **Holmes Place:** 3 premium clubs; shortest minimum term 6 months (Flexi Premium, on average €145.72 to €155.70 a month), then monthly.
 
 <p class="klein">Prices from October and November 2026, from our pages about each chain. Always check the current price and terms with the gym.</p>
 

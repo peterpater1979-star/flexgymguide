@@ -65,6 +65,24 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Berlin ein. Mo
 
 </div>
 
+<div id="all-inclusive-fitness" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-all-inclusive-fitness"><span>Fitnesskette</span></div>
+
+<h3>all inclusive Fitness</h3>
+
+Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Berlin: 1 Studio: Moabit.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
+</div>
+
+</div>
+
 <div id="john-reed" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
@@ -93,24 +111,6 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit mehreren Clubs in Berlin. 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
-</div>
-
-</div>
-
-<div id="all-inclusive-fitness" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-all-inclusive-fitness"><span>Fitnesskette</span></div>
-
-<h3>all inclusive Fitness</h3>
-
-Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Berlin: 1 Studio: Moabit.
-
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
 </div>
 
 </div>
@@ -167,11 +167,15 @@ Basic-Fit hat in Berlin mehrere Clubs, unter anderem in der Oranienburger Straß
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique-Studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutique-Studio</span></div>
 
 <h3>Rostudios</h3>
 
-Rostudios hat sechs Studios in Berlin: Rocycle (Indoor-Cycling) in Mitte, Friedrichshain und am Ku’damm, Roform (Reformer) in Charlottenburg, Prenzlauer Berg und Schöneberg. Unlimited 79 € pro Monat.
+Rostudios hat sechs Studios in Berlin: Rocycle (Indoor-Cycling) in Mitte, Friedrichshain und am Ku’damm, Roform (Reformer) in Charlottenburg, Prenzlauer Berg und Schöneberg. Unlimited 79 € alle 28 Tage.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Die ersten 2 Kurse für Neukunden: 22 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
@@ -199,7 +203,7 @@ Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Mo
 
 ### Holmes Place
 
-Premium-Fitnessclub mit Service, Kursen und Wellness, mit 6 Clubs in Berlin. Den Preis erfährst du bei einem Besuch im Club; dort kannst du dich auch beraten lassen.
+Premium-Fitnessclub mit Service, Kursen und Wellness, mit 6 Clubs in Berlin. Die Preise pro Club stehen online; Mindestlaufzeit 6, 12 oder 24 Monate.
 
 <div class="knoppen">
 <a class="knop" href="/de/holmes-place/">Holmes Place ansehen</a>
@@ -398,7 +402,7 @@ Flex kostet 49,90 € im Monat, mit 12 Monaten Laufzeit 29,90 € und mit 24 Mon
 
 ## Holmes Place in Berlin
 
-Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland, davon 6 in Berlin. Die Clubs setzen auf Service, Kurse und Entspannung. Den Preis nennt Holmes Place nicht online; du erfährst ihn bei einem Besuch im Club.
+Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland, davon 6 in Berlin. Die Clubs setzen auf Service, Kurse und Entspannung. Laut Holmes Place zahlst du hier im Schnitt 75,72 € (Lifestyle, Bismarckstraße) bis 175,70 € (Flexi, Potsdamer Platz) im Monat, je nach Club und Laufzeit, plus einmalig 199 € Anmeldegebühr. Die Off-Peak-Mitgliedschaft (werktags bis 15 Uhr) ist günstiger.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/holmes-place/">Alles über Holmes Place</a>

@@ -2,10 +2,10 @@
 title: "all inclusive Fitness: Studios, Leistungen und Probetraining"
 seoTitle: "all inclusive Fitness: Studios, Leistungen und Probetraining"
 path: "/de/all-inclusive-fitness/"
-description: "Alles über all inclusive Fitness (AI Fitness): ALL IN ab 34,95 € im Monat, flexibel für 49,95 €, über 200 Studios, Leistungen wie Kurse, Sauna und Getränke, Probetraining."
+description: "Alles über all inclusive Fitness (AI Fitness): ALL IN ab 34,95 € im Monat, flexibel für 49,95 €, über 200 Studios, Leistungen wie Kurse, Sauna und Getränke, was du im Jahr zahlst und kostenloses Probetraining."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "all inclusive Fitness"
 kicker: "Anbieter: Fitnesskette"
 zoekwoorden: "AI Fitness, ai-fitness"
@@ -29,7 +29,7 @@ all inclusive Fitness, kurz AI Fitness, ist eine Fitnesskette mit über 200 Stud
 | **Vertrag** | Mindestlaufzeit 1, 12 oder 23 Monate, danach jederzeit mit einem Monat Frist kündbar |
 | **Öffnungszeiten** | Je nach Studio, meist täglich bis Mitternacht |
 | **Ausstattung** | Je nach Studio, zum Beispiel Freihanteln, Kursraum, Vibrationsplatte, Sauna, Solarium und Massage |
-| **Ausprobieren** | Probetraining online buchbar |
+| **Ausprobieren** | Kostenloses Probetraining, online buchbar |
 | **Im Ausland** | Nur in Deutschland |
 
 <p class="klein">Preise und Bedingungen ändern sich regelmäßig. Prüfe die aktuellen Angaben immer bei all inclusive Fitness.</p>
@@ -54,7 +54,7 @@ Schau vor dem Vertrag auf die Seite deines Studios: Dort stehen Öffnungszeiten,
 
 <p class="klein">Quelle: <a href="https://www.ai-fitness.de/studios">ai-fitness.de/studios</a> (November 2026).</p>
 
-<h2 id="preise">Preis, Laufzeit und Kündigung</h2>
+<h2 id="preise">Preis und Laufzeit</h2>
 
 | Tarif | Preis pro Monat | Mindestlaufzeit |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ Schau vor dem Vertrag auf die Seite deines Studios: Dort stehen Öffnungszeiten,
 | ALL IN 23 Monate | 34,95 € | 23 Monate |
 | Starterpaket | 45 € einmalig, bei allen Tarifen | – |
 
-Alle Tarife enthalten alle Leistungen, nur die Laufzeit und der Preis unterscheiden sich. Das Starterpaket umfasst Transpondergebühr, Aktivierung, Einweisung und Trainingsplan. Beim Tarif Flex (49,95 €) sind Service-, Hygiene- und Energiepauschale im Monatspreis enthalten. Bei den Tarifen mit 12 und 23 Monaten kommt diese Pauschale laut AGB alle 3 Monate dazu. Wie hoch sie ist, steht in der Preisübersicht der Kette. Der Vertrag beginnt am Ersten des Monats nach dem Abschluss. Für die Zeit dazwischen zahlst du anteilig den Monatsbeitrag (Vorabnutzungsgebühr).
+Alle Tarife enthalten alle Leistungen, nur die Laufzeit und der Preis unterscheiden sich. Das Starterpaket umfasst Transpondergebühr, Aktivierung, Einweisung und Trainingsplan. Beim Tarif Flex (49,95 €) sind Service-, Hygiene- und Energiepauschale im Monatspreis enthalten. Bei den Tarifen mit 12 und 23 Monaten kommt diese Pauschale laut AGB alle 3 Monate dazu. Wie hoch sie ist, nennt die Kette online nicht. Der Vertrag beginnt am Ersten des Monats nach dem Abschluss. Für die Zeit dazwischen zahlst du anteilig den Monatsbeitrag (Vorabnutzungsgebühr).
 
 **Was ist in jedem Tarif enthalten?**
 
@@ -72,7 +72,62 @@ Alle Tarife enthalten alle Leistungen, nur die Laufzeit und der Preis unterschei
 - Training in über 200 Studios, persönliche Trainingsbetreuung, Bodycheck und Ernährungsberatung
 - Massageliege, Solarium und Sauna (Kurse, Solarium, Sauna und Wellness nicht an allen Standorten gleichermaßen, Solarium erst ab 18 Jahren)
 
-<h3 id="kuendigen">Vertrag, Kündigung und Widerruf</h3>
+<p class="klein">Quelle: <a href="https://www.ai-fitness.de/preise">ai-fitness.de/preise</a> und <a href="https://www.ai-fitness.de/agb">AGB von all inclusive Fitness</a> (Dezember 2026). Preise und Bedingungen können je nach Studio abweichen. Prüfe sie vor dem Abschluss.</p>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.ai-fitness.de/preise">Preise bei all inclusive Fitness</a>
+</div>
+
+<h2 id="jahr">Was du in einem Jahr zahlst</h2>
+
+| Tarif | Erstes Jahr | Dazu kommt |
+| --- | --- | --- |
+| **ALL IN Flex** | 644,40 € | Nichts, die Pauschale ist enthalten |
+| **ALL IN 12 Monate** | 524,40 € | 4 vierteljährliche Pauschalen |
+| **ALL IN 23 Monate** | 464,40 € | 4 vierteljährliche Pauschalen |
+
+<p class="klein">Rechnung FlexGymGuide mit den Preisen von Dezember 2026: 12 Monatsbeiträge plus 45 € Starterpaket, ohne die anteilige Vorabnutzungsgebühr im ersten Monat. Die Höhe der Service-, Hygiene- und Energiepauschale nennt all inclusive Fitness online nicht; frag im Studio danach. Mit 23 Monaten bist du fast zwei Jahre gebunden: Ohne Pauschale zahlst du dann über die ganze Laufzeit 848,85 €.</p>
+
+**Was kostet die Freiheit von Flex?** Bleibst du ein ganzes Jahr, zahlst du mit Flex 120 € mehr als mit 12 Monaten, abzüglich der vier Pauschalen, die bei Flex schon im Preis stecken. Je höher die Pauschale, desto kleiner der Unterschied.
+
+<h3 id="ab-wann">Ab wann lohnt sich ein Vertrag?</h3>
+
+Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Flex ist günstiger, wenn du höchstens **9 Monate** bleibst. Weil bei 12 Monaten noch die Pauschale dazukommt, lohnt sich Flex oft auch noch etwas länger.
+
+<p class="klein">Rechnung FlexGymGuide: gezahlte Monatsbeiträge, Starterpaket bei beiden gleich, ohne Pauschale.</p>
+
+<h2 id="wahl">Was passt zu dir?</h2>
+
+| Du … | Dann passt am besten |
+| --- | --- |
+| willst das Studio erst kennenlernen | Das kostenlose Probetraining |
+| bleibst nur ein paar Monate | ALL IN Flex, monatlich kündbar, Pauschale inklusive |
+| trainierst sicher ein Jahr | ALL IN 12 Monate |
+| willst den niedrigsten Monatspreis und bleibst lange | ALL IN 23 Monate |
+| willst Sauna, Solarium und Kurse | Ein Studio, das sie hat; alle Tarife enthalten alle Leistungen |
+| bist oft in anderen Städten | Jede Mitgliedschaft, du trainierst in allen Studios der Kette |
+
+<h3>Bevor du abschließt</h3>
+
+- Schau auf die Seite deines Studios: Sauna, Solarium und Kurse gibt es nicht überall.
+- Frag bei 12 und 23 Monaten nach der Höhe der vierteljährlichen Pauschale.
+- Rechne das Starterpaket von 45 € und die anteilige Vorabnutzungsgebühr im ersten Monat mit ein.
+- Kündige spätestens einen Monat vor Ende der Mindestlaufzeit, sonst läuft der Vertrag weiter.
+- Mach zuerst das kostenlose Probetraining.
+
+<h2 id="ausprobieren">Ausprobieren</h2>
+
+Das Probetraining ist laut all inclusive Fitness kostenlos und unverbindlich. Du wählst online dein Studio und einen Termin. Vor Ort zeigt dir das Team das Studio, und du trainierst mit einem Trainer oder nach einer kurzen Führung allein.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.ai-fitness.de/preise/probetraining">Probetraining bei all inclusive Fitness</a>
+</div>
+
+<h2 id="kuendigen">Vertrag, Kündigung und Widerruf</h2>
+
+<details class="lees-meer">
+<summary>So kündigst du bei all inclusive Fitness</summary>
+
 
 | | So ist es bei all inclusive Fitness |
 | --- | --- |
@@ -86,11 +141,9 @@ Alle Tarife enthalten alle Leistungen, nur die Laufzeit und der Preis unterschei
 
 Schritt für Schritt: [all inclusive Fitness kündigen](/de/all-inclusive-fitness-kuendigen/). Mehr zum Kündigen bei einem Umzug: [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
 
-<p class="klein">Quelle: <a href="https://www.ai-fitness.de/preise">ai-fitness.de/preise</a> und <a href="https://www.ai-fitness.de/agb">AGB von all inclusive Fitness</a> (November 2026). Preise und Bedingungen können je nach Studio abweichen. Prüfe sie vor dem Abschluss.</p>
+<p class="klein">Quelle: <a href="https://www.ai-fitness.de/agb">AGB von all inclusive Fitness</a> (Dezember 2026).</p>
 
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.ai-fitness.de/preise">Preise bei all inclusive Fitness</a>
-</div>
+</details>
 
 <h2 id="staedte">all inclusive Fitness in deiner Stadt</h2>
 
@@ -184,7 +237,21 @@ Ab 14 Jahren. Zwischen 14 und 18 Jahren brauchst du die schriftliche Einverstän
 <details>
 <summary>Kann ich ein Probetraining machen?</summary>
 
-Ja, das Probetraining buchst du online auf der Website der Kette. Wähle dort dein Studio aus.
+Ja, und es ist laut all inclusive Fitness kostenlos und unverbindlich. Du buchst es online auf der Website der Kette und wählst dort dein Studio aus.
+
+</details>
+
+<details>
+<summary>Was kostet all inclusive Fitness im Jahr?</summary>
+
+Mit Flex 644,40 € im ersten Jahr, mit Starterpaket und Pauschale. Mit 12 Monaten sind es 524,40 €, mit 23 Monaten 464,40 €, jeweils plus vier vierteljährliche Pauschalen.
+
+</details>
+
+<details>
+<summary>Was ist die Service-, Hygiene- und Energiepauschale?</summary>
+
+Eine Gebühr, die bei den Tarifen mit 12 und 23 Monaten alle 3 Monate zum Monatsbeitrag dazukommt. Beim Tarif Flex ist sie im Preis enthalten. Die Höhe nennt all inclusive Fitness online nicht; frag im Studio danach.
 
 </details>
 

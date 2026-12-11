@@ -10,7 +10,7 @@ crumb: "Rostudios kündigen"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-rostudios-reformer" role="img" aria-label="Reformer"></div>
+<div class="fotobanner smal foto-rostudios-roform" role="img" aria-label="Reformer pilates"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 Wie du Rostudios kündigst, hängt von deiner Mitgliedschaft ab. Unlimited hat eine feste Laufzeit von 12 Monaten. Danach kündigst du jederzeit mit einem Monat Frist, in deinem Konto auf der Website oder in der App oder per E-Mail. Eine Standard-Mitgliedschaft kündigst du vor dem nächsten Verlängerungsdatum. Credits und Kurspakete laufen von selbst aus.
 

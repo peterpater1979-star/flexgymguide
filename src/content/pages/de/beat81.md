@@ -1,8 +1,8 @@
 ---
-title: "BEAT81: Functional Training in Berlin und Hamburg"
-seoTitle: "BEAT81: Preise, Kurse und Studios in Berlin und Hamburg"
+title: "BEAT81: Functional Training in Berlin, Hamburg, Köln und München"
+seoTitle: "BEAT81: Preise, Kurse und Studios in vier Städten"
 path: "/de/beat81/"
-description: "Alles über BEAT81 in Berlin und Hamburg: Functional Training in der Gruppe, mit RIDE (Cycling) und HYBRID (Kraft und Cardio). Studios, Monatsabos ab 49 €, Kündigen."
+description: "Alles über BEAT81 in Berlin, Hamburg, Köln und München: Functional Training in der Gruppe, mit RIDE (Cycling) und HYBRID (Kraft und Cardio). Studios, Monatsabos ab 49 €, Kündigen."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"
@@ -23,13 +23,7 @@ BEAT81 ist ein Anbieter für Functional Training in der Gruppe. Es gibt Kurse mi
 | **Studios in Hamburg** | Uhlenhorst, Schanze und Neustadt |
 | **Studios in Köln** | Rudi, Zülpi, Lindenthal und Sülz |
 | **Studios in München** | Olympia, Sendling, Haidhausen und Hackerbrücke |
-| **München** | Olympia | Petra-Kelly-Straße 5, 80797 München |
-| **München** | Sendling | Implerstraße, 81371 München |
-| **München** | Haidhausen | Schyrenstraße 8, 81543 München |
-| **München** | Hackerbrücke | Klaus-Mann-Platz 1, München |
-| **4 Workouts** | 49 € pro Monat |
-| **8 Workouts** | 79 € pro Monat |
-| **Unbegrenzt** | 99 € pro Monat |
+| **Abos** | 4 Workouts 49 €, 8 Workouts 79 €, unbegrenzt 99 € pro Monat |
 | **Gültig** | In allen Studios und für alle Kurse |
 | **Kündigen** | Monatlich abgerechnet, Kündigung 1 Monat vorher |
 
@@ -68,6 +62,17 @@ Mehr zu deiner Stadt findest du unter [Flexibel trainieren in Berlin](/de/berlin
 - **Unbegrenzt:** 99 € pro Monat.
 - **Gültigkeit:** Alle Abos gelten in allen Studios und für alle Kurse.
 - **Abrechnung:** monatlich. Du kannst 1 Monat vorher kündigen.
+
+<h3>Welches Abo lohnt sich?</h3>
+
+| Abo | Pro Monat | Pro Workout | Im Jahr |
+| --- | --- | --- | --- |
+| 4 Workouts | 49 € | 12,25 € | 588 € |
+| 8 Workouts | 79 € | 9,88 € | 948 € |
+| Unbegrenzt | 99 € | 7,62 € bei 13 Workouts | 1.188 € |
+
+Rechne mit deinem Rhythmus: Einmal pro Woche trainierst du mit dem 4er-Abo. Zweimal pro Woche passt das 8er-Abo. Ab etwa 10 Workouts im Monat lohnt sich unbegrenzt, weil ein Workout dann weniger kostet als im 8er-Abo (9,88 €). Eine feste Laufzeit gibt es nicht: Du kündigst mit einem Monat Frist.
+
 
 <p class="klein">Preise von November 2026, laut BEAT81. Prüfe den aktuellen Preis immer bei BEAT81.</p>
 

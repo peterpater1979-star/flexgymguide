@@ -39,7 +39,7 @@ En Europe, ClassPass est présent dans 14 pays :
 
 Hors d'Europe, il fonctionne entre autres aux États-Unis, au Canada, en Australie, en Nouvelle-Zélande, au Japon, à Singapour, à Hong Kong, en Thaïlande, en Malaisie, aux Philippines, en Indonésie, en Inde, aux Émirats arabes unis, au Brésil et au Chili. ClassPass s'agrandit sans cesse ; la liste la plus récente est dans l'appli.
 
-<div class="fotobanner smal foto-gids-reizen-2" role="img" aria-label="Yoga sur la plage"><span class="fotocredit">Foto: FBYF Studio</span></div>
+<div class="fotobanner smal foto-gids-reizen-2" role="img" aria-label="Yoga sur la plage"></div>
 
 <h2 id="letop">À quoi faire attention</h2>
 

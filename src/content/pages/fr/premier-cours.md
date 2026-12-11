@@ -10,7 +10,7 @@ crumb: "Ton premier cours"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Séance en salle de sport"><span class="fotocredit">Foto: Karola G</span></div>
+<div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Séance en salle de sport"></div>
 
 Un premier cours dans un nouveau studio peut impressionner, surtout quand tu testes un pass sport ou une séance d’essai et que tu ne connais pas encore les lieux. Avec les bonnes affaires dans ton sac et quelques habitudes simples, ta première visite devient beaucoup plus facile.
 
@@ -61,7 +61,7 @@ Des chaussures à semelle plate et ferme pour les squats et les levées. Une ser
 
 </div>
 
-<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Séance en salle de sport"><span class="fotocredit">Foto: Mart Production</span></div>
+<div class="fotobanner smal foto-gids-eerste-les-2" role="img" aria-label="Séance en salle de sport"></div>
 
 <h2 id="conseils">Cinq conseils pour ta première visite</h2>
 

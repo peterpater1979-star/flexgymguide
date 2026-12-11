@@ -104,11 +104,15 @@ BigGym heeft in Utrecht een grote gym aan de Proostwetering, met kracht, cardio,
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-reformer"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
 
 <h3>Rostudios</h3>
 
-Rostudios heeft drie studio's in Utrecht: Rocycle (indoor cycling) aan de Kaatstraat, en Roform (reformer) bij Hoog Catharijne en aan het Moreelsepark. Unlimited kost € 79 per maand.
+Rostudios heeft drie studio's in Utrecht: Rocycle (indoor cycling) aan de Kaatstraat, en Roform (reformer) bij Hoog Catharijne en aan het Moreelsepark. Unlimited kost € 79 per 28 dagen.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Eerste 2 lessen voor nieuwe klanten: € 18</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/rostudios/">Alles over Rostudios</a>

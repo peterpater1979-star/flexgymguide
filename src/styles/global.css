@@ -141,6 +141,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-basic-fit { --foto: url(/img/foto/basic-fit.webp); }
 .foto-sats { --foto: url(/img/foto/sats.webp); }
 .foto-holmes-place { --foto: url(/img/foto/holmes-place.webp); }
+.fotobanner.smal.foto-holmes-place-2 { --foto: url(/img/foto/holmes-place-2.webp); height: 340px; background-position: 50% 70%; }
+@media (max-width: 640px) { .fotobanner.smal.foto-holmes-place-2 { height: 240px; } }
 .foto-mcfit { --foto: url(/img/foto/mcfit.webp); }
 .fotobanner.smal.foto-fitness-park-2 { --foto: url(/img/foto/fitness-park-2.webp); height: 440px; background-position: 50% 0%; }
 @media (max-width: 640px) { .fotobanner.smal.foto-fitness-park-2 { height: 300px; } }
@@ -179,10 +181,18 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-youpila { --foto: url(/img/foto/youpila.webp); --foto-pos: center 60%; background-position: center 60%; }
 .foto-rostudios { --foto: url(/img/foto/rostudios.webp); }
 .foto-rostudios-reformer { --foto: url(/img/foto/rostudios-reformer.webp); }
+.foto-rostudios-tegel { --foto: url(/img/foto/rostudios-roform.webp); background-size: auto, 135% auto, auto; background-position: 0 0, 62% 100%, 0 0; }
+.foto-rostudios-bridge { --foto: url(/img/foto/rostudios-bridge.webp); background-position: center bottom; }
+.foto-rostudios-rocycle { --foto: url(/img/foto/rostudios-rocycle.webp); background-position: center 30%; }
+.foto-rostudios-roform { --foto: url(/img/foto/rostudios-roform.webp); background-position: center 100%; }
+@media (max-width: 640px) { .foto-rostudios-roform { background-position: center 62%; } }
 .foto-yttp { --foto: url(/img/foto/yttp.webp); background-position: center 35%; }
 .foto-yttp-2 { --foto: url(/img/foto/yttp-2.webp); --foto-pos: center 25%; }
 .foto-yttp-4 { --foto: url(/img/foto/yttp-4.webp); background-position: center 30%; }
 .foto-yttp-strength { --foto: url(/img/foto/yttp-strength.webp); --foto-pos: center 8%; }
+.foto-body-and-soul { --foto: url(/img/foto/body-and-soul.webp); --foto-pos: 50% 64%; background-position: 50% 64%; }
+.foto-body-and-soul-2 { --foto: url(/img/foto/body-and-soul-2.webp); background-position: center 40%; }
+.foto-body-and-soul-3 { --foto: url(/img/foto/body-and-soul-3.webp); background-position: center 68%; }
 .foto-classy-pilates { --foto: url(/img/foto/classy-pilates.webp); --foto-pos: center 40%; background-position: center 40%; }
 .foto-classy-pilates-2 { --foto: url(/img/foto/classy-pilates-2.webp); --foto-pos: center 50%; background-position: center 50%; }
 .foto-classy-pilates-3 { --foto: url(/img/foto/classy-pilates-3.webp); --foto-pos: center 60%; background-position: center 60%; }
@@ -206,7 +216,13 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-fitx { --foto: url(/img/foto/fitx.webp); }
 .foto-john-reed { --foto: url(/img/foto/john-reed.webp); }
 .foto-clever-fit { --foto: url(/img/foto/clever-fit.webp); }
-.foto-easyfitness { --foto: url(/img/foto/easyfitness.webp); }
+.foto-easyfitness { --foto: url(/img/foto/easyfitness-2.webp); --foto-pos: 60% 15%; }
+.fotobanner.smal.foto-easyfitness-2 { --foto: url(/img/foto/easyfitness-2.webp); height: 340px; background-position: 50% 35%; }
+@media (max-width: 640px) { .fotobanner.smal.foto-easyfitness-2 { height: 240px; } }
+.foto.foto-easyfitness-3 { --foto: url(/img/foto/easyfitness-3.webp); }
+.foto.foto-easyfitness-6 { --foto: url(/img/foto/easyfitness-6.webp); background-position: 50% 20%; }
+.foto.foto-easyfitness-4 { --foto: url(/img/foto/easyfitness-4.webp); }
+.foto.foto-easyfitness-5 { --foto: url(/img/foto/easyfitness-5.webp); background-position: 50% 25%; }
 .foto-mrs-sporty { --foto: url(/img/foto/mrs-sporty.webp); }
 .foto-anytime-fitness { --foto: url(/img/foto/anytime-fitness.webp); }
 .foto-village-gym { --foto: url(/img/foto/village-gym.webp); }
@@ -269,6 +285,10 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .tabel-foto { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.5rem; align-items: stretch; margin: 1.5rem 0; }
 .tabel-foto > .foto { order: 2; align-self: start; aspect-ratio: 3 / 2; border-radius: var(--radius); background: var(--foto, none) center / cover, var(--accent); }
 .tabel-foto > table, .tabel-foto > div { margin: 0; }
+.tabel-foto > .foto:has(.fotocredit) { position: relative; }
+.tabel-foto.foto-links { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+.tabel-foto.foto-links > .foto { order: 0; }
+@media (max-width: 760px) { .tabel-foto.foto-links { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { .tabel-foto { grid-template-columns: 1fr; } .tabel-foto > .foto { order: 0; } }
 .prose details.meer-steden { background: none; box-shadow: none; padding: 0; margin: 0 0 1rem; max-width: none; }
 .prose details.meer-steden summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: .5rem 0; }
@@ -452,7 +472,7 @@ footer :focus-visible { outline-color: #fff; }
 .fotobanner.smal.foto-gids-eerste-les-1 { --foto: url(/img/foto/gids-eerste-les-1.webp); background-position: 50% 100%; }
 .fotobanner.smal.foto-gids-eerste-les-2 { --foto: url(/img/foto/gids-eerste-les-2.webp); background-position: 50% 45%; }
 .fotobanner.smal.foto-gids-sportpas-1 { --foto: url(/img/foto/gids-sportpas-1.webp); background-position: 50% 50%; }
-.fotobanner.smal.foto-gids-sportpas-2 { --foto: url(/img/foto/gids-sportpas-2.webp); background-position: 50% 50%; }
+.fotobanner.smal.foto-gids-sportpas-2 { --foto: url(/img/foto/gids-sportpas-2.webp); background-position: 50% 30%; }
 .fotobanner.smal.foto-gids-student-1 { --foto: url(/img/foto/gids-student-2.webp); background-position: 50% 55%; }
 .fotobanner.smal.foto-gids-student-2 { --foto: url(/img/foto/gids-student-1.webp); background-position: 50% 0%; }
 .fotobanner.smal.foto-gids-usc-2 { --foto: url(/img/foto/gids-usc-2.webp); background-position: 50% 45%; }

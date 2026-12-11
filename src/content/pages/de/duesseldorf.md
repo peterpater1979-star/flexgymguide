@@ -65,24 +65,6 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Düsseldorf ei
 
 </div>
 
-<div id="john-reed" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
-
-<h3>JOHN REED</h3>
-
-JOHN REED hat in Düsseldorf Clubs in Bilk, Friedrichstadt und in den Düsseldorf Arcaden, mit Design, Musik und Kursen. Flex ist monatlich kündbar und kostet je nach Club-Kategorie 60 bis 80 € im Monat; McFit-Studios sind inklusive.
-
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/john-reed/">Alles über JOHN REED</a>
-</div>
-
-</div>
-
 <div id="all-inclusive-fitness" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-all-inclusive-fitness"><span>Fitnesskette</span></div>
@@ -97,6 +79,24 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
+</div>
+
+</div>
+
+<div id="john-reed" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
+
+<h3>JOHN REED</h3>
+
+JOHN REED hat in Düsseldorf Clubs in Bilk, Friedrichstadt und in den Düsseldorf Arcaden, mit Design, Musik und Kursen. Flex ist monatlich kündbar und kostet je nach Club-Kategorie 60 bis 80 € im Monat; McFit-Studios sind inklusive.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/john-reed/">Alles über JOHN REED</a>
 </div>
 
 </div>
@@ -135,7 +135,7 @@ FitX hat in Düsseldorf 5 Studios in Derendorf, Flingern, Friedrichstadt, Holtha
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-reformer"><span>Reformer-Studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Reformer-Studio</span></div>
 
 <h3>Rostudios</h3>
 
@@ -167,7 +167,7 @@ Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Mo
 
 ### Holmes Place
 
-Premium-Fitnessclub mit Service, Kursen und Wellness, mit 3 Clubs in Düsseldorf. Den Preis erfährst du bei einem Besuch im Club; dort kannst du dich auch beraten lassen.
+Premium-Fitnessclub mit Service, Kursen und Wellness, mit 3 Clubs in Düsseldorf. Die Preise pro Club stehen online; Mindestlaufzeit 6, 12 oder 24 Monate.
 
 <div class="knoppen">
 <a class="knop" href="/de/holmes-place/">Holmes Place ansehen</a>
@@ -304,7 +304,7 @@ Flex kostet 49,90 € im Monat, mit 12 Monaten Laufzeit 29,90 € und mit 24 Mon
 
 ## Holmes Place in Düsseldorf
 
-Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland, davon 3 in Düsseldorf. Die Clubs setzen auf Service, Kurse und Entspannung. Den Preis nennt Holmes Place nicht online; du erfährst ihn bei einem Besuch im Club.
+Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland, davon 3 in Düsseldorf. Die Clubs setzen auf Service, Kurse und Entspannung. Laut Holmes Place zahlst du hier im Schnitt 75,72 € (Lifestyle, Am Seestern) bis 155,70 € (Flexi) im Monat, je nach Club und Laufzeit, plus einmalig 199 € Anmeldegebühr. Die Off-Peak-Mitgliedschaft (werktags bis 15 Uhr) ist günstiger.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/holmes-place/">Alles über Holmes Place</a>

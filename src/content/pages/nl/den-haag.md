@@ -100,7 +100,7 @@ Anytime Fitness heeft in Den Haag een club in Wateringse Veld, die 24 uur per da
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-reformer"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
 
 <h3>Rostudios</h3>
 

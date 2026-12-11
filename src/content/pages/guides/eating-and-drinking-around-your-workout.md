@@ -11,7 +11,7 @@ kicker: "Guide"
 noindex: true
 ---
 
-<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Dumbbells and water bottle"><span class="fotocredit">Foto: Alesia Kozik</span></div>
+<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Dumbbells and water bottle"></div>
 
 You don't need a meal plan to enjoy your workout. A bottle of water, something small to eat at the right time and a snack for afterwards will get you a long way. This guide covers what many people bring, and what you can safely skip.
 
@@ -36,7 +36,7 @@ If you'd rather not train on an empty stomach, eat something small an hour to an
 
 Training early in the morning? Many people find half a banana or a few sips of juice enough.
 
-<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Dumbbells and water bottle"><span class="fotocredit">Foto: Alesia Kozik</span></div>
+<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Dumbbells and water bottle"></div>
 
 <h2 id="after">After your workout: just a good meal</h2>
 

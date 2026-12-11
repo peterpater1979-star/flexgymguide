@@ -79,7 +79,7 @@ McFit has several gyms in Hamburg. With Flex you pay €49.90 a month and cancel
 - **EASYFITNESS:** 4 gyms, from €27.99 a month, with a Flex plan.
 - **JOHN REED:** 2 clubs (Harburg and Wandsbek), Flex from €60 to €80 a month.
 - **Basic-Fit:** 1 club in Barmbek, Flex €9.99 more per 4 weeks than the yearly contract.
-- **Holmes Place:** 2 premium clubs; ask about the terms during a visit.
+- **Holmes Place:** 2 premium clubs; shortest minimum term 6 months (Flexi Premium, on average €155.70 a month), then monthly.
 
 <p class="klein">Prices from October and November 2026, from our pages about each chain. Always check the current price and terms with the gym.</p>
 

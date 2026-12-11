@@ -43,7 +43,7 @@ Ein Abo auf Credit-Basis für Reformer-Pilates, Indoor-Cycling und Yoga, vor all
 
 <div class="knoppen knoppen-compact">
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-muenchen">Mitgliedschaft abschließen</a>
-<a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-muenchen-probe">Kostenloses Probetraining buchen</a>
+<a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-muenchen-probe">Kostenloses Termin buchen</a>
 <a class="kaartlink" href="/de/fitness-first/">Fitness First ansehen →</a>
 </div>
 
@@ -61,6 +61,24 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in München ein. 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
+</div>
+
+</div>
+
+<div id="all-inclusive-fitness" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-all-inclusive-fitness"><span>Fitnesskette</span></div>
+
+<h3>all inclusive Fitness</h3>
+
+Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In München: 11 Studios, u. a. Giesing, Pasing und Schwabing.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
 </div>
 
 </div>
@@ -89,24 +107,6 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit mehreren Clubs in München
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
-</div>
-
-</div>
-
-<div id="all-inclusive-fitness" class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-all-inclusive-fitness"><span>Fitnesskette</span></div>
-
-<h3>all inclusive Fitness</h3>
-
-Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In München: 11 Studios, u. a. Giesing, Pasing und Schwabing.
-
-<div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
 </div>
 
 </div>
@@ -177,11 +177,15 @@ Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In München: 1 
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique-Studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutique-Studio</span></div>
 
 <h3>Rostudios</h3>
 
-Rostudios hat in München Roform (Reformer) in Schwabing und Rocycle (Indoor-Cycling) in der Maxvorstadt. Unlimited kostet 79 € pro Monat bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+Rostudios hat in München Roform (Reformer) in Schwabing und Rocycle (Indoor-Cycling) in der Maxvorstadt. Unlimited kostet 79 € alle 28 Tage bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Die ersten 2 Kurse für Neukunden: 24 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
@@ -227,13 +231,18 @@ clever fit hat in München mehrere Studios, unter anderem in Giesing, Aubing und
 
 <div id="body-and-soul" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-gymketen"><span>Fitnessclub</span></div>
+<div class="fotokop foto-body-and-soul"><span>Fitnessclub</span></div>
 
 <h3>body + soul</h3>
 
 Fitnessclubs mit Geräten und Kursen, in manchen Centern mit Sauna oder Pool. Den Monatspreis erfährst du im Center. In München: 9 Centers.
 
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenlose Führung oder Probetraining (25 €)</p>
+</div>
+
 <div class="knoppen">
+<a class="knop knop-rand" href="https://www.bodyandsoul.de/probetraining-beratung/">Termin buchen</a>
 <a class="knop knop-rand" href="/de/body-and-soul/">Alles über body + soul</a>
 </div>
 

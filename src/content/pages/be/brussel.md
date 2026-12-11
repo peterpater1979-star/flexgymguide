@@ -82,11 +82,15 @@ Sportschoolketen met 8 clubs in Brussel, met fitness en groepslessen met een coa
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
 
 <h3>Rostudios</h3>
 
-Rostudios heeft in Elsene een studio met Rocycle (indoor cycling) en Roform (reformer). Unlimited kost € 79 per maand met 12 maanden looptijd, of je betaalt per les.
+Rostudios heeft in Elsene een studio met Rocycle (indoor cycling) en Roform (reformer). Unlimited kost € 79 per 28 dagen met 12 maanden looptijd, of je betaalt per les.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Eerste 2 lessen voor nieuwe klanten: € 20</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/be/rostudios/">Alles over Rostudios</a>
