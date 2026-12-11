@@ -108,6 +108,20 @@ Ein fester Preis pro Monat für Check-ins an über 17.200 Partnerstandorten.
 
 <div class="kolom kaart aanbiederkaart">
 
+<div class="fotokop foto-easyfitness"><span>Fitnesskette</span></div>
+
+### EASYFITNESS
+
+Über 200 Studios, vor allem in Norddeutschland, mit Geräten, Cardio und Functional-Bereich. Ab 27,99 € im Monat, mit Flex-Tarif monatlich kündbar.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
+</div>
+
+</div>
+
+<div class="kolom kaart aanbiederkaart">
+
 <div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
 
 ### JOHN REED
@@ -242,20 +256,6 @@ Nach Zahl der Studios die größte Fitnesskette Deutschlands, mit über 500 Stud
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/clever-fit/">Alles über clever fit</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-easyfitness"><span>Fitnesskette</span></div>
-
-### EASYFITNESS
-
-Über 200 Studios, vor allem in Norddeutschland, mit Geräten, Cardio und Functional-Bereich. Ab 27,99 € im Monat, mit Flex-Tarif monatlich kündbar.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
 </div>
 
 </div>

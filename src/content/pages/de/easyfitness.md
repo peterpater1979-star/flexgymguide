@@ -191,7 +191,7 @@ EASYFITNESS hat Studios in diesen Städten aus unserem Ratgeber:
 - [Regensburg](/de/regensburg/#easyfitness): Rudolf-Vogt-Straße
 - [Rostock](/de/rostock/#easyfitness): Walter-Stoecker-Straße und Groß Klein
 
-Weitere Studios gibt es unter anderem in Hannover, Hildesheim und Lübeck. Alle Studios findest du bei [EASYFITNESS](https://easyfitness.club/studios/).
+Weitere Studios gibt es unter anderem in Hannover, Hildesheim, Peine und Lübeck. Alle Studios findest du bei [EASYFITNESS](https://easyfitness.club/studios/).
 
 <h2 id="classpass">EASYFITNESS oder ClassPass?</h2>
 
