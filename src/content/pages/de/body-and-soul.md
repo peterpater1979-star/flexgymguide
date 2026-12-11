@@ -36,7 +36,7 @@ body + soul wurde 1995 in Ottobrunn gegründet und ist ein Fitnessanbieter mit C
 | **Mitgliedschaft** | Preis auf Anfrage im Center, Laufzeit 1, 12 oder 18 Monate |
 | **Startgebühr** | Einmalig, die Höhe steht im Vertrag |
 | **1 Monat inklusive Startgebühr** | 143 € (Gutschein) |
-| **Probetraining** | Day Pass für 25 €, mit persönlicher Beratung; dazu eine kostenlose Führung durch das Center ([Termin bei body + soul](https://www.bodyandsoul.de/probetraining-beratung/)) |
+| **Probetraining** | 25 €, 45 Minuten mit Coach, Rundgang und Einweisung ([online buchen](https://www.bodyandsoul.de/probetraining-beratung/)); kostenlose Beratung im Center |
 | **Alter** | Ab 18 Jahren, ab 16 Jahren mit Zustimmung der Eltern |
 | **Kündigen** | Schriftlich, mit einem Monat Frist zum Monatsende nach der Grundlaufzeit |
 
@@ -73,8 +73,9 @@ Das Kursprogramm pro Center siehst du auf der Website von body + soul.
 - **Mitgliedschaft:** Den Monatsbeitrag nennt body + soul auf der Website nicht. Frag im Center nach dem aktuellen Preis. Die Laufzeit ist 1, 12 oder 18 Monate.
 - **Startgebühr:** Einmalig, die Höhe steht in deinem Vertrag. Sie wird nicht erstattet.
 - **1 Monat zum Ausprobieren:** Der 1-Monats-Gutschein kostet 143 € und enthält einen Monat Mitgliedschaft mit Monatsbeitrag und einmaliger Startgebühr. Bei einer direkten Folgemitgliedschaft entfällt die Startgebühr. Der Gutschein ist übertragbar, nicht erstattbar und nicht mit Aktionen kombinierbar. Unter 18 Jahren brauchst du die schriftliche Einwilligung der Eltern.
+- **Probetraining mit Coach:** Für 25 € bekommst du 45 Minuten mit einem Coach, mit persönlichem Rundgang durch Trainings- und Regenerationsbereiche und einer Einweisung an passenden Geräten. Danach probierst du das Center in Ruhe aus. [Online buchen bei body + soul](https://www.bodyandsoul.de/probetraining-beratung/).
 - **Probetraining mit Day Pass:** Für 25 € trainierst du einen Tag in einem Center deiner Wahl, mit Trainingsfläche, Classes und je nach Center Sportpool, Kletterwand oder Kids Club. Eine persönliche Beratung ist inklusive. Der Day Pass gilt für einen einmaligen Eintritt; am selben Tag kommst du nicht noch einmal hinein. Du kaufst ihn im Online-Shop.
-- **Kostenlose Führung und Beratung im Center:** Du buchst einen Termin für dein Center online ([Termin bei body + soul](https://www.bodyandsoul.de/probetraining-beratung/)), ein Mitarbeiter zeigt dir das Center und beantwortet deine Fragen.
+- **Beratung im Center:** Kostenlos. Du buchst einen Termin für dein Center online, ein Mitarbeiter zeigt dir das Center und beantwortet deine Fragen.
 - **Bezahlen:** Per SEPA-Lastschrift. Der Monatsbeitrag wird im Voraus berechnet.
 - **Kinder:** Der Kids Club ist für Mitglieder kostenlos, für Kinder von 3 Monaten bis 6 Jahren.
 
@@ -87,7 +88,7 @@ Das Kursprogramm pro Center siehst du auf der Website von body + soul.
 | **ein Center einmal testen** | Day Pass 25 € | du nur ein- oder zweimal kommen willst |
 | **einen Monat ohne Vertrag trainieren** | 1-Monats-Gutschein 143 € | du mindestens 6 Mal gehst (6 Day Passes kosten schon 150 €) |
 | **danach Mitglied werden** | Startgebühr entfällt nach dem Gutschein | du direkt im Anschluss eine Mitgliedschaft abschließt |
-| **erst nur Fragen stellen** | Beratung und Führung kostenlos ([Termin buchen](https://www.bodyandsoul.de/probetraining-beratung/)) | du dir das Center ohne Training anschauen willst |
+| **erst nur Fragen stellen** | Beratung kostenlos | du dir das Center ohne Training anschauen willst |
 
 <h3>Welche Laufzeit passt zu dir?</h3>
 
