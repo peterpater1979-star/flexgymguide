@@ -198,48 +198,6 @@ Fast 100 Clubs in Deutschland und über 1.700 in Europa. Ab 24,99 € pro 4 Woch
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-drops-barre-2"><span>Boutique-Studio</span></div>
-
-### Drops Barre
-
-Boutique-Studio für Barre-Kurse, in München, Frankfurt, Köln und Hamburg. Unlimited ab 89 € pro Monat.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/drops-barre/">Alles über Drops Barre</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-rostudios"><span>Boutique-Studio</span></div>
-
-### Rostudios
-
-Boutique-Studio für Indoor-Cycling (Rocycle) und Reformer (Roform), in Berlin, Köln, Hamburg, Düsseldorf, Frankfurt und München. Unlimited 79 € pro Monat.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-yttp-2"><span>Boutique-Studio</span></div>
-
-### YTTP
-
-Boutique-Studio für Reformer Pilates und Strength, in Berlin, Köln, Hamburg und Düsseldorf. Memberships ab 65 € pro Monat, monatlich kündbar.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
 <div class="fotokop foto-holmes-place"><span>Premium-Club</span></div>
 
 ### Holmes Place
@@ -303,6 +261,8 @@ Nach Zahl der Studios die größte Fitnesskette Deutschlands, mit über 500 Stud
 </div>
 
 </div>
+
+<p class="klein"><strong>Boutique-Studios in bestimmten Städten:</strong> <a href="/de/rostudios/">Rostudios</a> (Rocycle und Roform), <a href="/de/yttp/">YTTP</a> (Reformer Pilates und Strength) und <a href="/de/drops-barre/">Drops Barre</a> (Barre). Welche Studios es in deiner Stadt gibt, siehst du unten bei den Städten.</p>
 
 <div id="steden">
 
