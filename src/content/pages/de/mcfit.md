@@ -32,29 +32,32 @@ McFit ist nach Mitgliederzahl die größte Fitnessstudiokette Deutschlands, mit 
 
 <h2 id="preise">Tarife und Preise</h2>
 
-So sahen die Preise im Oktober 2026 aus, pro Monat:
+So sahen die Preise im Dezember 2026 aus, pro Monat:
 
 | Tarif | Preis | Laufzeit |
 | --- | --- | --- |
 | Flex | 49,90 € | Keine feste Laufzeit |
 | 12 Monate Standard | 29,90 € | 12 Monate |
+| 12 Monate Premium | 39,90 € | 12 Monate |
 | 24 Monate Standard | 24,90 € | 24 Monate |
 
-Im ersten Monat zahlst du bei Flex insgesamt 88,90 € (Gesamtpreis laut McFit). Flex kostet also fast das Doppelte eines 24-Monats-Vertrags, dafür bist du nicht gebunden. Mit allen Tarifen trainierst du in über 230 McFit-Studios in Europa.
+Im ersten Monat zahlst du bei Flex insgesamt 88,90 € (Gesamtpreis laut McFit). Flex kostet also fast das Doppelte eines 24-Monats-Vertrags, dafür bist du nicht gebunden. Mit allen Tarifen trainierst du in über 230 McFit-Studios in Europa. Premium enthält zusätzlich alle JOHN REED Clubs der Cluster 1 und alle Gold's Gyms der Kategorie 1, dazu einen Freund pro Monat am Wochenende.
 
-<p class="klein">Quelle: <a href="https://www.mcfit.com/de/mitgliedschaft">mcfit.com/mitgliedschaft</a> (Oktober 2026).</p>
+Die Gesamtpreise laut McFit für die Mindestlaufzeit: 12 Monate Standard 427,80 € (Durchschnitt 35,65 € pro Monat), 12 Monate Premium 547,80 € (45,65 €), 24 Monate Standard 696,60 € (29,03 €). Darin stecken einmalige Kosten für Aktivierung und Karte.
+
+<p class="klein">Quelle: <a href="https://www.mcfit.com/mitgliedschaft">mcfit.com/mitgliedschaft</a> (Dezember 2026).</p>
 
 <h2 id="jahr">Was du in einem Jahr zahlst</h2>
 
-Auf Basis der Preise oben, ohne mögliche weitere Gebühren der Laufzeitverträge (die nennt McFit im Anmeldeprozess):
+Auf Basis der Gesamtpreise laut McFit (inklusive einmaliger Kosten):
 
 | Tarif | Pro Monat | Im ersten Jahr | Mehrpreis gegenüber 24 Monaten |
 | --- | --- | --- | --- |
-| Flex | 49,90 € | 637,80 € (12 × 49,90 € plus 39 € im ersten Monat) | etwa 339 € mehr |
-| 12 Monate | 29,90 € | 358,80 € | 60 € mehr |
-| 24 Monate | 24,90 € | 298,80 € | — |
+| Flex | 49,90 € | 637,80 € (12 × 49,90 € plus 39 € im ersten Monat) | etwa 289 € mehr |
+| 12 Monate | 29,90 € | 427,80 € | etwa 79 € mehr |
+| 24 Monate | 24,90 € | 348,30 € (696,60 € über 24 Monate, im Schnitt pro Jahr) | — |
 
-Flex ist die richtige Wahl, wenn du nur kurz bleibst. Wer weniger als etwa 6 Monate trainiert, zahlt mit Flex weniger als mit 12 Monaten. Gegenüber einem 24-Monats-Vertrag lohnt sich Flex bis etwa 11 Monate. Bleibst du länger, ist ein Laufzeitvertrag günstiger.
+Flex ist die richtige Wahl, wenn du nur kurz bleibst. Wer höchstens etwa 7 Monate trainiert, zahlt mit Flex weniger als mit 12 Monaten. Gegenüber einem 24-Monats-Vertrag lohnt sich Flex bis etwa 13 Monate. Bleibst du länger, ist ein Laufzeitvertrag günstiger.
 
 <h3>Was passt zu dir?</h3>
 
@@ -90,6 +93,8 @@ Du kündigst zum Ende der Mindestlaufzeit, in der Regel mit einem Monat Frist. D
 </div>
 
 <h2 id="staedte">McFit in deiner Stadt</h2>
+
+Das Studio in deiner Nähe findest du auf der [McFit-Website](https://www.mcfit.com/studios).
 
 McFit-Preise und andere Möglichkeiten ohne lange Laufzeit findest du in:
 

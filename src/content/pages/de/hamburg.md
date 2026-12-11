@@ -241,7 +241,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Hamburg: 
 
 <h3>clever fit</h3>
 
-clever fit hat in Hamburg ein Studio in Finkenwerder, mit Sauna und Les-Mills-Kursen. Preise je nach Studio, zum Beispiel 44,90 € alle 4 Wochen mit 12 Monaten Laufzeit; in den meisten Studios gibt es auch einen monatlich kündbaren Tarif.
+clever fit hat in Hamburg ein Studio in Finkenwerder, mit Sauna und Les-Mills-Kursen. Preise je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate); in den meisten Studios gibt es auch einen monatlich kündbaren Tarif.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -434,7 +434,7 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **[Rostudios](/de/rostudios/)** | Unlimited 79 €, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 2 Studios (Rocycle und Roform) |
 | **[YTTP](/de/yttp/)** | Memberships ab 65 €, oder pro Kurs | Monatlich kündbar, oder pro Kurs ohne Vertrag | 2 Reformer-Studios (Neustadt, Ottensen) |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 6 Studios |
-| **[clever fit](/de/clever-fit/)** | Je nach Studio, zum Beispiel 44,90 € pro 4 Wochen | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio (Finkenwerder) |
+| **[clever fit](/de/clever-fit/)** | Je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn) | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio (Finkenwerder) |
 | **[EASYFITNESS](/de/easyfitness/)** | Ab 27,99 € | Flex, 12 oder 24 Monate | 4 Studios |
 | **[YOUPILA](/de/youpila/)** | ONE Abo 120 €, oder Karten ab 25 € pro Kurs | Abo mindestens 12 Monate. Karten ohne Vertrag | 1 Reformer-Studio (Hoheluft) |
 | **[BEAT81](/de/beat81/)** | Ab 49 € pro Monat (4 Workouts) | Monatlich abgerechnet, Kündigung 1 Monat vorher | Studios in Uhlenhorst, Schanze und Neustadt |
@@ -445,11 +445,11 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 
 | Angebot | Im Jahr | Bindung |
 | --- | --- | --- |
-| **McFit, 24 Monate** | 298,80 € | 24 Monate |
 | **Basic-Fit Comfort, Jahresvertrag** | 324,87 € | 52 Wochen |
 | **EASYFITNESS** (ab) | ab 335,88 € | Je nach Studio und Laufzeit |
-| **McFit, 12 Monate** | 358,80 € | 12 Monate |
+| **McFit, 24 Monate** | 348,30 € | 24 Monate |
 | **FitX** | 377 € | Monatlich kündbar |
+| **McFit, 12 Monate** | 427,80 € | 12 Monate |
 | **Basic-Fit Comfort Flex** | 454,74 € | 4 Wochen Kündigungsfrist |
 | **clever fit, 12 Monate** (Beispiel) | 583,70 € | 12 Monate |
 | **BEAT81** (4 Workouts im Monat) | 588 € | Kündigung 1 Monat vorher |

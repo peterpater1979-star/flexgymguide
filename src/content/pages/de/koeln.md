@@ -380,9 +380,9 @@ Jeder Club ist ein RED Club oder ein BLACK Club. Mit einer BLACK-Mitgliedschaft 
 
 | Angebot | Im Jahr | Bindung |
 | --- | --- | --- |
-| **McFit, 24 Monate** | 298,80 € | 24 Monate |
 | **Basic-Fit Comfort, Jahresvertrag** | 324,87 € | 52 Wochen |
-| **McFit, 12 Monate** | 358,80 € | 12 Monate |
+| **McFit, 24 Monate** | 348,30 € | 24 Monate |
+| **McFit, 12 Monate** | 427,80 € | 12 Monate |
 | **Basic-Fit Comfort Flex** | 454,74 € | 4 Wochen Kündigungsfrist |
 | **all inclusive Fitness, 23 Monate** | 464,40 € | 23 Monate |
 | **BEAT81** (4 Workouts im Monat) | 588 € | Kündigung 1 Monat vorher |

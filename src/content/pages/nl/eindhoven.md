@@ -103,6 +103,24 @@ fit20 heeft een studio in Eindhoven Centrum: één keer per week 20 minuten krac
 
 </div>
 
+<div id="rostudios" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
+
+<h3>Rostudios</h3>
+
+Rostudios heeft in Eindhoven City een studio voor Roform, lessen op de reformer die op pilates lijken. Unlimited kost € 79 per 28 dagen met 12 maanden looptijd, of je betaalt per les.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Eerste 2 lessen voor nieuwe klanten: € 22</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/nl/rostudios/">Alles over Rostudios</a>
+</div>
+
+</div>
+
 </div>
 
 <p class="klein">Prijzen en voorwaarden veranderen regelmatig. Controleer de actuele situatie altijd bij de aanbieder.</p>
