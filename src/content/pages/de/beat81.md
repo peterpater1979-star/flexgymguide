@@ -25,7 +25,7 @@ BEAT81 ist ein Anbieter für Functional Training in der Gruppe. Es gibt Kurse mi
 | **Studios in München** | Olympia, Sendling, Haidhausen und Hackerbrücke |
 | **Abos** | 4 Workouts 49 €, 8 Workouts 79 €, unbegrenzt 99 € pro Monat |
 | **Gültig** | In allen Studios und für alle Kurse |
-| **Kündigen** | Monatlich abgerechnet, Kündigung 1 Monat vorher |
+| **Kündigen** | Monatsabo: Kündigung 1 Monat vorher. Jahresabo: 12 Monate Mindestlaufzeit |
 
 <h3>Workout-Pakete ohne Abo</h3>
 
@@ -40,7 +40,7 @@ Du willst dich nicht monatlich binden? Dann kaufst du Workouts im Paket. Sie gel
 
 Das 20er-Paket ist nur 30 Tage gültig: Es lohnt sich, wenn du in dieser Zeit wirklich oft trainierst. Das 10er-Paket kostet pro Workout mehr als das 8er-Abo (9,88 €), dafür gibt es keine monatliche Bindung. Studierende bekommen 20 % Rabatt auf die Mitgliedschaften, nach Nachweis mit Studierendenausweis in der BEAT81-App; er lässt sich nicht mit anderen Rabatten kombinieren.
 
-<p class="klein">Preise von November 2026, laut BEAT81. Prüfe den aktuellen Preis immer bei BEAT81.</p>
+<p class="klein">Preise von Dezember 2026, laut BEAT81. Prüfe den aktuellen Preis immer bei BEAT81.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.beat81.com/">Zur Website von BEAT81</a>
@@ -84,24 +84,36 @@ Mehr zu deiner Stadt findest du unter [Flexibel trainieren in Berlin](/de/berlin
 | 8 Workouts | 79 € | 9,88 € | 948 € |
 | Unbegrenzt | 99 € | 7,62 € bei 13 Workouts | 1.188 € |
 
-Rechne mit deinem Rhythmus: Einmal pro Woche trainierst du mit dem 4er-Abo. Zweimal pro Woche passt das 8er-Abo. Ab etwa 10 Workouts im Monat lohnt sich unbegrenzt, weil ein Workout dann weniger kostet als im 8er-Abo (9,88 €). Eine feste Laufzeit gibt es nicht: Du kündigst mit einem Monat Frist.
+<h3>Jahresabo: günstiger, aber 12 Monate</h3>
+
+BEAT81 bietet die Abos auch mit 12 Monaten Mindestlaufzeit an. Du zahlst weiter monatlich, sparst aber pro Monat (Dezember 2026, laut BEAT81):
+
+| Jahresabo | Pro Monat | Pro Workout | Im Jahr | Ersparnis pro Monat |
+| --- | --- | --- | --- | --- |
+| 4 Workouts | 39 € | 9,75 € | 468 € | 10 € |
+| 8 Workouts | 65 € | 8,13 € | 780 € | 14 € |
+| Unbegrenzt | 79 € | 6,08 € bei 13 Workouts | 948 € | 20 € |
+
+Laut BEAT81 kannst du jederzeit im Jahr für das kommende Jahr kündigen. Die Ersparnis gilt im Vergleich zum Monatsabo; bleibst du weniger als ein Jahr, ist das Monatsabo flexibler.
+
+Rechne mit deinem Rhythmus: Einmal pro Woche trainierst du mit dem 4er-Abo. Zweimal pro Woche passt das 8er-Abo. Ab etwa 10 Workouts im Monat lohnt sich unbegrenzt, weil ein Workout dann weniger kostet als im 8er-Abo (9,88 €). Beim Monatsabo gibt es keine feste Laufzeit: Du kündigst mit einem Monat Frist.
 
 
-<p class="klein">Preise von November 2026, laut BEAT81. Prüfe den aktuellen Preis immer bei BEAT81.</p>
+<p class="klein">Preise von Dezember 2026, laut BEAT81. Prüfe den aktuellen Preis immer bei BEAT81.</p>
 
 ## Häufige Fragen
 
 <details open>
 <summary>Was kostet BEAT81?</summary>
 
-Ein Monatsabo kostet 49 € (4 Workouts), 79 € (8 Workouts) oder 99 € (unbegrenzt). Alle Angaben von November 2026.
+Ein Monatsabo kostet 49 € (4 Workouts), 79 € (8 Workouts) oder 99 € (unbegrenzt). Alle Angaben von Dezember 2026. Mit einem Jahresabo (12 Monate Mindestlaufzeit) zahlst du 39 €, 65 € oder 79 € pro Monat.
 
 </details>
 
 <details>
 <summary>Wie kündige ich BEAT81?</summary>
 
-Das Abo wird monatlich abgerechnet. Laut Website kannst du 1 Monat vorher kündigen.
+Das Monatsabo wird monatlich abgerechnet. Laut Website kannst du 1 Monat vorher kündigen. Beim Jahresabo gilt eine Mindestlaufzeit von 12 Monaten; du kannst jederzeit im Jahr für das kommende Jahr kündigen.
 
 </details>
 
