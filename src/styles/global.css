@@ -246,7 +246,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-beat81 { --foto: url(/img/foto/beat81-tegel.webp); --foto-pos: center 8%; background-position: center 8%; }
 .foto-beat81-ride { --foto: url(/img/foto/beat81-ride.webp); background-position: center 40%; }
 .foto-beat81-ride-2 { --foto: url(/img/foto/beat81-ride-2.webp); background-position: center 45%; }
-.foto-beat81-banner { --foto: url(/img/foto/beat81-banner.webp); background-position: center 40%; }
+.foto-beat81-banner { --foto: url(/img/foto/beat81-banner.webp); background-position: center 22%; }
 .foto-beat81-2 { --foto: url(/img/foto/beat81-2.webp); background-position: center 45%; }
 .foto-shapesty { --foto: url(/img/foto/shapesty.webp); background-position: center 35%; }
 .foto-sportcity { --foto: url(/img/foto/sportcity.webp); background-position: center 45%; }

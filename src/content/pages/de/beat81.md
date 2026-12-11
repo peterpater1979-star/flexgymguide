@@ -10,7 +10,7 @@ crumb: "BEAT81"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal foto-beat81-banner" role="img" aria-label="Training am Rudergerät mit Hantelübung im BEAT81 Studio"><span class="fotocredit">Foto: BEAT81</span></div>
+<div class="fotobanner smal foto-beat81-banner" role="img" aria-label="Lächelnde Teilnehmerin beim RIDE-Kurs im BEAT81 Studio"><span class="fotocredit">Foto: BEAT81</span></div>
 
 BEAT81 ist ein Anbieter für Functional Training in der Gruppe. Es gibt Kurse mit RIDE (Cycling) und HYBRID (Kraft und Cardio). Du buchst mit einem Monatsabo, das in allen Studios und für alle Kurse gilt.
 
@@ -46,7 +46,7 @@ Das 20er-Paket ist nur 30 Tage gültig: Es lohnt sich, wenn du in dieser Zeit wi
 <a class="knop knop-rand" href="https://www.beat81.com/">Zur Website von BEAT81</a>
 </div>
 
-<div class="fotobanner smal foto-beat81-ride" role="img" aria-label="RIDE-Coach auf dem Bike vor den Leaderboards im BEAT81 Studio"><span class="fotocredit">Foto: BEAT81</span></div>
+<div class="fotobanner smal foto-beat81-ride" role="img" aria-label="RIDE-Kurs mit Kopfhörern im BEAT81 Studio"><span class="fotocredit">Foto: BEAT81</span></div>
 
 <h2 id="studios">Die Studios</h2>
 
@@ -105,7 +105,7 @@ Rechne mit deinem Rhythmus: Einmal pro Woche trainierst du mit dem 4er-Abo. Zwei
 
 <p class="klein">Preise von Dezember 2026, laut BEAT81. Prüfe den aktuellen Preis immer bei BEAT81.</p>
 
-<div class="fotobanner smal foto-beat81-ride-2" role="img" aria-label="Gruppe beim RIDE-Training mit Kopfhörern im BEAT81 Studio"><span class="fotocredit">Foto: BEAT81</span></div>
+<div class="fotobanner smal foto-beat81-ride-2" role="img" aria-label="Training am Rudergerät mit Hantelübung im BEAT81 Studio"><span class="fotocredit">Foto: BEAT81</span></div>
 
 ## Häufige Fragen
 
