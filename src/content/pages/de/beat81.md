@@ -50,22 +50,51 @@ Das 20er-Paket ist nur 30 Tage gültig: Es lohnt sich, wenn du in dieser Zeit wi
 
 <h2 id="studios">Die Studios</h2>
 
-| Stadt | Studio | Adresse |
-| --- | --- | --- |
-| **Berlin** | Kudamm | Kurfürstendamm 102, 10711 Berlin |
-| **Berlin** | Hackescher Markt | Dircksenstraße 47, 10178 Berlin |
-| **Berlin** | Kreuzberg | Zeughofstraße 20, 10997 Berlin |
-| **Hamburg** | Uhlenhorst | Winterhuder Weg 62, 22085 Hamburg |
-| **Hamburg** | Schanze | Neuer Pferdemarkt 34, 20359 Hamburg |
-| **Hamburg** | Neustadt | Kaiser-Wilhelm-Straße 14, 20355 Hamburg |
-| **Köln** | Rudi | Habsburgerring 1, 50674 Köln |
-| **Köln** | Zülpi | Hohenstaufenring 44-46, 50674 Köln |
-| **Köln** | Lindenthal | Hans-Sachs-Straße 18, 50931 Köln |
-| **Köln** | Sülz | Sülzburgstraße 104, 50937 Köln |
-| **München** | Olympia | Petra-Kelly-Straße 5, 80797 München |
-| **München** | Sendling | Implerstraße, 81371 München |
-| **München** | Haidhausen | Schyrenstraße 8, 81543 München |
-| **München** | Hackerbrücke | Klaus-Mann-Platz 1, München |
+<details>
+<summary>Berlin (3 Studios)</summary>
+
+| Studio | Adresse |
+| --- | --- |
+| **Kudamm** | Kurfürstendamm 102, 10711 Berlin |
+| **Hackescher Markt** | Dircksenstraße 47, 10178 Berlin |
+| **Kreuzberg** | Zeughofstraße 20, 10997 Berlin |
+
+</details>
+
+<details>
+<summary>Hamburg (3 Studios)</summary>
+
+| Studio | Adresse |
+| --- | --- |
+| **Uhlenhorst** | Winterhuder Weg 62, 22085 Hamburg |
+| **Schanze** | Neuer Pferdemarkt 34, 20359 Hamburg |
+| **Neustadt** | Kaiser-Wilhelm-Straße 14, 20355 Hamburg |
+
+</details>
+
+<details>
+<summary>Köln (4 Studios)</summary>
+
+| Studio | Adresse |
+| --- | --- |
+| **Rudi** | Habsburgerring 1, 50674 Köln |
+| **Zülpi** | Hohenstaufenring 44-46, 50674 Köln |
+| **Lindenthal** | Hans-Sachs-Straße 18, 50931 Köln |
+| **Sülz** | Sülzburgstraße 104, 50937 Köln |
+
+</details>
+
+<details>
+<summary>München (4 Studios)</summary>
+
+| Studio | Adresse |
+| --- | --- |
+| **Olympia** | Petra-Kelly-Straße 5, 80797 München |
+| **Sendling** | Implerstraße, 81371 München |
+| **Haidhausen** | Schyrenstraße 8, 81543 München |
+| **Hackerbrücke** | Klaus-Mann-Platz 1, München |
+
+</details>
 
 Mehr zu deiner Stadt findest du unter [Flexibel trainieren in Berlin](/de/berlin/) und [Flexibel trainieren in Hamburg](/de/hamburg/), [Flexibel trainieren in Köln](/de/koeln/), und [Flexibel trainieren in München](/de/muenchen/).
 
