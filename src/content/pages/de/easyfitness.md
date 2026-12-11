@@ -92,6 +92,8 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Flex is
 - Kommst du ohne Kurse und Solarium aus? Dann reicht Training Only.
 - Lies die Kündigungsfrist bei 12 Monaten: mindestens einen Monat vor Ablauf.
 
+<div class="fotobanner smal foto-easyfitness-3" role="img" aria-label="Training mit Kurzhantel"><span class="fotocredit">Foto: Olly</span></div>
+
 <h2 id="kuendigen">Vertrag und Kündigung</h2>
 
 <details class="lees-meer">

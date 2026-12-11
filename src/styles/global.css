@@ -211,6 +211,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-easyfitness { --foto: url(/img/foto/easyfitness.webp); }
 .fotobanner.smal.foto-easyfitness-2 { --foto: url(/img/foto/easyfitness-2.webp); height: 340px; background-position: 50% 35%; }
 @media (max-width: 640px) { .fotobanner.smal.foto-easyfitness-2 { height: 240px; } }
+.fotobanner.smal.foto-easyfitness-3 { --foto: url(/img/foto/easyfitness-3.webp); height: 440px; background-position: 50% 50%; }
+@media (max-width: 640px) { .fotobanner.smal.foto-easyfitness-3 { height: 240px; } }
 .foto-mrs-sporty { --foto: url(/img/foto/mrs-sporty.webp); }
 .foto-anytime-fitness { --foto: url(/img/foto/anytime-fitness.webp); }
 .foto-village-gym { --foto: url(/img/foto/village-gym.webp); }
