@@ -44,6 +44,27 @@ Im ersten Monat zahlst du bei Flex insgesamt 88,90 € (Gesamtpreis laut McFit).
 
 <p class="klein">Quelle: <a href="https://www.mcfit.com/de/mitgliedschaft">mcfit.com/mitgliedschaft</a> (Oktober 2026).</p>
 
+<h2 id="jahr">Was du in einem Jahr zahlst</h2>
+
+Auf Basis der Preise oben, ohne mögliche weitere Gebühren der Laufzeitverträge (die nennt McFit im Anmeldeprozess):
+
+| Tarif | Pro Monat | Im ersten Jahr | Mehrpreis gegenüber 24 Monaten |
+| --- | --- | --- | --- |
+| Flex | 49,90 € | 637,80 € (12 × 49,90 € plus 39 € im ersten Monat) | etwa 339 € mehr |
+| 12 Monate | 29,90 € | 358,80 € | 60 € mehr |
+| 24 Monate | 24,90 € | 298,80 € | — |
+
+Flex ist die richtige Wahl, wenn du nur kurz bleibst. Wer weniger als etwa 6 Monate trainiert, zahlt mit Flex weniger als mit 12 Monaten. Gegenüber einem 24-Monats-Vertrag lohnt sich Flex bis etwa 11 Monate. Bleibst du länger, ist ein Laufzeitvertrag günstiger.
+
+<h3>Was passt zu dir?</h3>
+
+| Du … | Dann |
+| --- | --- |
+| weißt nicht, ob du dranbleibst | Flex |
+| gehst sicher ein Jahr regelmäßig ins Gym | 12 Monate |
+| trainierst langfristig und willst den niedrigsten Preis | 24 Monate |
+| ziehst bald um oder studierst nur kurz in der Stadt | Flex |
+
 <div class="fotobanner smal foto-mcfit-pagina" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: RSG Group</span></div>
 
 <h2 id="kuendigen">Vertrag und Kündigung</h2>
