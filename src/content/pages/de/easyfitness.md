@@ -10,7 +10,7 @@ crumb: "EASYFITNESS"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-<div class="fotobanner smal foto-easyfitness" role="img" aria-label="Fitnessstudio"></div>
+<div class="fotobanner smal foto-easyfitness-2" role="img" aria-label="Training mit Kurzhanteln"><span class="fotocredit">Foto: Olly</span></div>
 
 EASYFITNESS ist eine Fitnesskette mit über 200 Studios in Deutschland, viele davon in Norddeutschland. Du trainierst an Geräten, im Cardio- und im Functional-Bereich. Jedes Studio wird von einem eigenen Franchisepartner geführt und legt seine Preise selbst fest. In vielen Studios zahlst du 29,99 € im Monat mit 12 Monaten Laufzeit oder 33,99 € mit dem monatlich kündbaren Flex-Tarif.
 
@@ -52,8 +52,6 @@ Jedes Studio zeigt seine Tarife auf der eigenen Studioseite. In der Online-Anmel
 **Wo du trainieren kannst:** Mit einer normalen Mitgliedschaft trainierst du in allen klassischen EASYFITNESS-Studios in Deutschland. Die Formate The Smart Gym, EMS und Premium gehören nicht dazu.
 
 <p class="klein">Quelle: Online-Anmeldung und Studioseiten auf <a href="https://easyfitness.club/">easyfitness.club</a> für Bielefeld, Hamburg-Altona und Rostock (Dezember 2026). Zeitlich begrenzte Angebote, zum Beispiel eine reduzierte Aufnahmegebühr, lassen wir weg.</p>
-
-<div class="fotobanner smal foto-easyfitness-2" role="img" aria-label="Training mit Kurzhanteln"><span class="fotocredit">Foto: Olly</span></div>
 
 <h2 id="jahr">Was du in einem Jahr zahlst</h2>
 
