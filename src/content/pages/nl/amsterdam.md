@@ -150,7 +150,7 @@ Anytime Fitness heeft in Amsterdam een club op de Zuidas, die 24 uur per dag ope
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
 
 <h3>Rostudios</h3>
 

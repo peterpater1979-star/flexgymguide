@@ -186,7 +186,7 @@ clever fit hat in Stuttgart ein Studio in Vaihingen. Preise je nach Studio, zum 
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique-Studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutique-Studio</span></div>
 
 <h3>Rostudios</h3>
 

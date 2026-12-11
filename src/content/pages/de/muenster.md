@@ -115,7 +115,7 @@ FitX hat in Münster 2 Studios: Kinderhaus und Berg Fidel, alle 24 Stunden geöf
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-reformer"><span>Reformer-Studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Reformer-Studio</span></div>
 
 <h3>Rostudios</h3>
 

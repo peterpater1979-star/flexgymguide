@@ -82,7 +82,7 @@ Sportschoolketen met 8 clubs in Brussel, met fitness en groepslessen met een coa
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
 
 <h3>Rostudios</h3>
 

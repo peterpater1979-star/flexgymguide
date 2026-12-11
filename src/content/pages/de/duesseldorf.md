@@ -135,7 +135,7 @@ FitX hat in Düsseldorf 5 Studios in Derendorf, Flingern, Friedrichstadt, Holtha
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-reformer"><span>Reformer-Studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Reformer-Studio</span></div>
 
 <h3>Rostudios</h3>
 

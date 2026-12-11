@@ -104,7 +104,7 @@ BigGym heeft in Groningen een grote gym aan de Protonstraat, met kracht, cardio,
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
 
 <h3>Rostudios</h3>
 

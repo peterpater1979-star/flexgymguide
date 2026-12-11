@@ -104,7 +104,7 @@ BigGym heeft in Utrecht een grote gym aan de Proostwetering, met kracht, cardio,
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-reformer"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
 
 <h3>Rostudios</h3>
 
