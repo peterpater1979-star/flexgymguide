@@ -48,8 +48,6 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 
 </div>
 
-<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor-Cycling im Studio"><span class="fotocredit">Foto: Munbaik</span></div>
-
 <h2 id="studios">Die Studios in Deutschland</h2>
 
 <details>
@@ -78,8 +76,6 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 
 </details>
 
-<div class="fotobanner smal foto-rostudios-roform" role="img" aria-label="Reformer Pilates"><span class="fotocredit">Foto: Maria Charizani</span></div>
-
 <h2 id="preise">Mitgliedschaft, Credits und Einzelkurse</h2>
 
 Rostudios nennt die Preise pro Stadt. Das sind die Preise für Berlin und Köln, die auf beiden Preisseiten gleich sind (Dezember 2026), abgerechnet in 28-Tage-Zyklen. Die Mitgliedschaften kosten in München genauso viel, nur die Kurspakete sind dort teurer (siehe Klammern):
@@ -103,6 +99,8 @@ Rostudios nennt die Preise pro Stadt. Das sind die Preise für Berlin und Köln,
 
 Für Neukunden gibt es die ersten 2 Kurse zum Einstiegspreis, ohne Vertrag und 1 Monat gültig: **22 €** in Berlin und Köln, **24 €** in München (Dezember 2026). Das Angebot gilt nur befristet.
 
+<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor-Cycling im Studio"><span class="fotocredit">Foto: Munbaik</span></div>
+
 <h3>Was du im Jahr zahlst</h3>
 
 Weil Rostudios alle 28 Tage abbucht, sind es 13 Abbuchungen im Jahr, nicht 12:
@@ -117,6 +115,8 @@ Weil Rostudios alle 28 Tage abbucht, sind es 13 Abbuchungen im Jahr, nicht 12:
 | 1 Kurs | 14 € (München 15 €) | nach Bedarf | 14,00 € (München 15,00 €) |
 
 In Berlin und Köln kostet Unlimited so viel wie die Mitgliedschaft mit 8 Kursen. Trainierst du öfter als achtmal in 28 Tagen, ist Unlimited günstiger. Gehst du seltener, passt die Credit-Mitgliedschaft mit 4 Kursen oder ein Paket besser, weil du dich nicht 12 Monate bindest.
+
+<div class="fotobanner smal foto-rostudios-roform" role="img" aria-label="Reformer Pilates"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 <h2 id="kuendigen">Kündigen</h2>
 
