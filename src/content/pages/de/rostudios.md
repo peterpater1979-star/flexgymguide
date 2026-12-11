@@ -10,7 +10,7 @@ crumb: "Rostudios"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal foto-rostudios-bridge" role="img" aria-label="Reformer Pilates, Brücke"><span class="fotocredit">Foto: Maria Charizani</span></div>
+<div class="fotobanner smal foto-rostudios-roform" role="img" aria-label="Reformer Pilates"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien und Deutschland und zwei Kursarten: Rocycle, Indoor-Cycling zu Musik, und Roform, ein Kurs auf dem Reformer, ähnlich wie Pilates. In Deutschland gibt es Studios in Berlin, Köln, Hamburg, Düsseldorf, Frankfurt, München, Münster und Stuttgart. Du buchst alles in der App von Rostudios, mit einer Unlimited-Mitgliedschaft oder pro Kurs.
 
@@ -116,7 +116,7 @@ Weil Rostudios alle 28 Tage abbucht, sind es 13 Abbuchungen im Jahr, nicht 12:
 
 In Berlin und Köln kostet Unlimited so viel wie die Mitgliedschaft mit 8 Kursen. Trainierst du öfter als achtmal in 28 Tagen, ist Unlimited günstiger. Gehst du seltener, passt die Credit-Mitgliedschaft mit 4 Kursen oder ein Paket besser, weil du dich nicht 12 Monate bindest.
 
-<div class="fotobanner smal foto-rostudios-roform" role="img" aria-label="Reformer Pilates"><span class="fotocredit">Foto: Maria Charizani</span></div>
+<div class="fotobanner smal foto-rostudios-bridge" role="img" aria-label="Reformer Pilates, Brücke"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 <h2 id="kuendigen">Kündigen</h2>
 
