@@ -10,7 +10,7 @@ crumb: "BEAT81"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal foto-beat81" role="img" aria-label="Gruppentraining mit Medizinbällen"></div>
+<div class="fotobanner smal foto-beat81-banner" role="img" aria-label="Training am Rudergerät mit Hantelübung im BEAT81 Studio"><span class="fotocredit">Foto: BEAT81</span></div>
 
 BEAT81 ist ein Anbieter für Functional Training in der Gruppe. Es gibt Kurse mit RIDE (Cycling) und HYBRID (Kraft und Cardio). Du buchst mit einem Monatsabo, das in allen Studios und für alle Kurse gilt.
 
@@ -66,6 +66,8 @@ Das 20er-Paket ist nur 30 Tage gültig: Es lohnt sich, wenn du in dieser Zeit wi
 | **München** | Hackerbrücke | Klaus-Mann-Platz 1, München |
 
 Mehr zu deiner Stadt findest du unter [Flexibel trainieren in Berlin](/de/berlin/) und [Flexibel trainieren in Hamburg](/de/hamburg/), [Flexibel trainieren in Köln](/de/koeln/), und [Flexibel trainieren in München](/de/muenchen/).
+
+<div class="fotobanner smal foto-beat81-2" role="img" aria-label="Coaches und Mitglieder an der Hantelbank im BEAT81 Studio"><span class="fotocredit">Foto: BEAT81</span></div>
 
 <h2 id="preise">Monatsabos</h2>
 
