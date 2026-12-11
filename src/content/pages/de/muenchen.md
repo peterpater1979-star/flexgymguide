@@ -238,7 +238,7 @@ Fitnessclubs mit Geräten und Kursen, in manchen Centern mit Sauna oder Pool. De
 </div>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.bodyandsoul.de/probetraining-beratung/">Probetraining buchen</a>
+<a class="knop knop-rand" href="https://www.bodyandsoul.de/probetraining-beratung/">Termin buchen</a>
 <a class="knop knop-rand" href="/de/body-and-soul/">Alles über body + soul</a>
 </div>
 
