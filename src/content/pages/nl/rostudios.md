@@ -20,10 +20,11 @@ Rostudios is een boutique studio met twee soorten lessen: Rocycle, indoor cyclin
 | --- | --- |
 | **Soort** | Boutique studio met groepslessen: indoor cycling (Rocycle) en reformer (Roform) |
 | **Studio's** | Vijf in Amsterdam, drie in Utrecht, twee in Rotterdam, en verder Den Haag en Groningen |
-| **Unlimited** | € 79 per maand, één les per dag, 12 maanden vast |
-| **Per les** | <span class="ja" aria-hidden="true">✓</span> Losse lessen en lespakketten, prijs in de app |
+| **Unlimited** | € 79 per 28 dagen, één les per dag, 12 maanden vast (Amsterdam) |
+| **Met credits** | 4 lessen € 44 of 8 lessen € 79 per 28 dagen (Amsterdam) |
+| **Per les** | <span class="ja" aria-hidden="true">✓</span> 1 les € 14, 4 lessen € 54, 8 lessen € 104 (Amsterdam) |
 
-<p class="klein">Bron: ro-studios.com, de pagina's over studio's en Unlimited (november 2026). Controleer de actuele prijs altijd bij Rostudios.</p>
+<p class="klein">Bron: ro-studios.com, de prijspagina van Amsterdam (december 2026). In andere steden kunnen de prijzen afwijken. Controleer de actuele prijs altijd bij Rostudios.</p>
 
 <h2 id="lessen">Rocycle en Roform</h2>
 
@@ -66,11 +67,39 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 
 De studio's in Amsterdam zijn elke dag open van 6.30 tot 21.15 uur. Er komen studio's bij, onder meer in Eindhoven. Het actuele overzicht zie je op de site van Rostudios.
 
-<h2 id="prijzen">Unlimited en losse lessen</h2>
+<h2 id="prijzen">Lidmaatschap, credits en losse lessen</h2>
 
-- **Unlimited:** € 79 per maand. Je boekt maximaal één les per dag en tot drie weken vooruit. Je zit 12 maanden vast en je betaalt elke 28 dagen.
-- **Per les:** je koopt losse lessen of een pakket in de app. Er zijn ook maand- en jaarlidmaatschappen. De prijzen zie je in de app van Rostudios.
+Rostudios noemt de prijzen per stad. Dit zijn de prijzen voor Amsterdam (december 2026), gerekend in cycli van 28 dagen:
+
+| Aanbod | Prijs | Geldig |
+| --- | --- | --- |
+| **Unlimited** | € 79 per 28 dagen | 1 les per dag, minimaal 12 maanden |
+| **4 lessen per cyclus** | € 44 per 28 dagen | Credits voor 28 dagen, verlengt automatisch |
+| **8 lessen per cyclus** | € 79 per 28 dagen | Credits voor 28 dagen, verlengt automatisch |
+| **1 les (drop-in)** | € 14 | 1 maand |
+| **4 lessen** | € 54 | 3 maanden |
+| **8 lessen** | € 104 | 6 maanden |
+
+- **Unlimited:** je boekt maximaal één les per dag. Unlimited-leden boeken tot drie weken vooruit en krijgen een week eerder toegang tot de boeking. De looptijd is minimaal 12 maanden, daarna opzegbaar.
+- **Credits-lidmaatschap:** je krijgt elke 28 dagen een vast aantal credits voor Rocycle en Roform. Het lidmaatschap verlengt automatisch.
+- **Lespakketten:** je betaalt per les, zonder abonnement.
 - **Te laat afmelden:** afmelden kan tot 12 uur voor de les. Meld je je met Unlimited later af of kom je niet, dan betaal je € 10.
+- **Cadeaubon:** cadeaukaarten gaan van € 20 tot € 500.
+
+<h3>Wat je per jaar betaalt</h3>
+
+Omdat Rostudios elke 28 dagen afschrijft, zijn het 13 afschrijvingen per jaar, niet 12:
+
+| Aanbod | Per cyclus | Per jaar (13 cycli) | Per les |
+| --- | --- | --- | --- |
+| Unlimited | € 79 | € 1.027 | hangt af van gebruik |
+| 8 lessen per cyclus | € 79 | € 1.027 | € 9,88 |
+| 4 lessen per cyclus | € 44 | € 572 | € 11,00 |
+| Pakket met 8 lessen | € 104 eenmalig | naar gebruik | € 13,00 |
+| Pakket met 4 lessen | € 54 eenmalig | naar gebruik | € 13,50 |
+| 1 les | € 14 | naar gebruik | € 14,00 |
+
+In Amsterdam kost Unlimited evenveel als het lidmaatschap met 8 lessen. Ga je vaker dan acht keer per 28 dagen, dan is Unlimited goedkoper. Ga je minder vaak, dan past het credits-lidmaatschap met 4 lessen of een pakket beter, want dan zit je niet 12 maanden vast.
 
 <h2 id="opzeggen">Opzeggen</h2>
 
@@ -81,7 +110,7 @@ In het eerste jaar kun je Unlimited niet opzeggen. Daarna loopt het lidmaatschap
 <details open>
 <summary>Wat kost Rostudios?</summary>
 
-Unlimited kost € 79 per maand met een looptijd van 12 maanden. Losse lessen en pakketten koop je in de app (november 2026).
+Unlimited kost in Amsterdam € 79 per 28 dagen met een looptijd van minimaal 12 maanden, dat zijn 13 afschrijvingen per jaar. Een losse les kost € 14, 4 lessen € 54 en 8 lessen € 104 (Amsterdam, december 2026). In andere steden kunnen de prijzen afwijken.
 
 </details>
 
