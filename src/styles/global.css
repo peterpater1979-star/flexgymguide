@@ -141,6 +141,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-basic-fit { --foto: url(/img/foto/basic-fit.webp); }
 .foto-sats { --foto: url(/img/foto/sats.webp); }
 .foto-holmes-place { --foto: url(/img/foto/holmes-place.webp); }
+.fotobanner.smal.foto-holmes-place-2 { --foto: url(/img/foto/holmes-place-2.webp); height: 340px; background-position: 50% 70%; }
+@media (max-width: 640px) { .fotobanner.smal.foto-holmes-place-2 { height: 240px; } }
 .foto-mcfit { --foto: url(/img/foto/mcfit.webp); }
 .fotobanner.smal.foto-fitness-park-2 { --foto: url(/img/foto/fitness-park-2.webp); height: 440px; background-position: 50% 0%; }
 @media (max-width: 640px) { .fotobanner.smal.foto-fitness-park-2 { height: 300px; } }

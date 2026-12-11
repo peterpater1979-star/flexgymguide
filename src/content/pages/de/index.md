@@ -90,6 +90,24 @@ Ein fester Preis pro Monat für Check-ins an über 17.200 Partnerstandorten.
 
 <div class="kolom kaart aanbiederkaart">
 
+<div class="fotokop foto-all-inclusive-fitness"><span>Fitnesskette</span></div>
+
+### all inclusive Fitness
+
+Über 200 Studios in Deutschland, Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €.
+
+<div class="infoblok">
+<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
+</div>
+
+</div>
+
+<div class="kolom kaart aanbiederkaart">
+
 <div class="fotokop foto-john-reed"><span>Fitnessclub</span></div>
 
 ### JOHN REED
@@ -116,24 +134,6 @@ Fitnessstudio nur für Frauen mit über 250 Clubs. 30 Minuten Training in einer 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-all-inclusive-fitness"><span>Fitnesskette</span></div>
-
-### all inclusive Fitness
-
-Über 200 Studios in Deutschland, Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €.
-
-<div class="infoblok">
-<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/all-inclusive-fitness/">Alles über all inclusive Fitness</a>
 </div>
 
 </div>

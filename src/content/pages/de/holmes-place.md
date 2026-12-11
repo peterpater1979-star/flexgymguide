@@ -83,6 +83,8 @@ In jeder Mitgliedschaft enthalten sind Pool, Sauna und Recovery Zone (wo es sie 
 
 <p class="klein">Quelle: <a href="https://www.holmesplace.de/mitgliedschaften-und-preise">holmesplace.de</a> und Online-Anmeldung für Berlin Gendarmenmarkt und Neue Welt (Dezember 2026). Holmes Place zeigt oft zeitlich begrenzte Angebote, zum Beispiel eine niedrigere Anmeldegebühr; die lassen wir hier weg.</p>
 
+<div class="fotobanner smal foto-holmes-place-2" role="img" aria-label="Yoga im Kursraum"><span class="fotocredit">Foto: Yan Krukov</span></div>
+
 <h2 id="jahr">Was du in einem Jahr zahlst</h2>
 
 Drei Beispiele: der günstigste Club (Köln), ein typischer Berliner Club (Gendarmenmarkt) und der teuerste (Potsdamer Platz).
