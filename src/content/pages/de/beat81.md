@@ -169,12 +169,12 @@ Auf ClassPass haben wir BEAT81 in Berlin, Hamburg, Köln und München gefunden. 
 <h2 id="fotos">Fotos aus den Studios</h2>
 
 <div class="galerie">
+<img src="/img/foto/beat81-galerie-empfang-crew.webp" alt="Crew-Mitglied übergibt ein Handtuch am Empfang eines BEAT81 Studios" width="800" height="534" loading="lazy">
 <img src="/img/foto/beat81-galerie-coach-am-rudergeraet.webp" alt="Coach gibt Anweisungen an einem Mitglied am Rudergerät im BEAT81 Studio" width="800" height="534" loading="lazy">
 <img src="/img/foto/beat81-galerie-gruppe-lacht.webp" alt="Lachende Gruppe mit Coach vor dem Leaderboard im BEAT81 Studio" width="800" height="534" loading="lazy">
 <img src="/img/foto/beat81-galerie-coach-von-hinten.webp" alt="Coach mit erhobenen Armen vor der Gruppe im BEAT81 Studio" width="800" height="534" loading="lazy">
 <img src="/img/foto/beat81-galerie-ride-coach-leaderboards.webp" alt="RIDE-Coach auf dem Bike vor den Leaderboards im BEAT81 Studio" width="800" height="534" loading="lazy">
 <img src="/img/foto/beat81-galerie-ride-gruppe-von-hinten.webp" alt="RIDE-Gruppe mit Kopfhörern von hinten im BEAT81 Studio" width="800" height="534" loading="lazy">
-<img src="/img/foto/beat81-galerie-empfang-crew.webp" alt="Crew-Mitglied übergibt ein Handtuch am Empfang eines BEAT81 Studios" width="800" height="534" loading="lazy">
 <img src="/img/foto/beat81-galerie-kettlebell-swing.webp" style="object-position: center top" alt="Zwei Mitglieder trainieren mit Kettlebells im BEAT81 Studio" width="600" height="899" loading="lazy">
 <img src="/img/foto/beat81-galerie-hanteltraining.webp" style="object-position: center 30%" alt="Zwei Mitglieder trainieren mit Kurzhanteln vor dem BEAT81 Neonlogo" width="600" height="899" loading="lazy">
 </div>
