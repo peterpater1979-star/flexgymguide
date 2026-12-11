@@ -27,6 +27,19 @@ BEAT81 ist ein Anbieter für Functional Training in der Gruppe. Es gibt Kurse mi
 | **Gültig** | In allen Studios und für alle Kurse |
 | **Kündigen** | Monatlich abgerechnet, Kündigung 1 Monat vorher |
 
+<h3>Workout-Pakete ohne Abo</h3>
+
+Du willst dich nicht monatlich binden? Dann kaufst du Workouts im Paket. Sie gelten in allen Studios und für alle Kurse (Dezember 2026, laut BEAT81):
+
+| Paket | Preis | Pro Workout | Gültigkeit |
+| --- | --- | --- | --- |
+| 1 Workout | 15 € | 15 € | 12 Monate |
+| 5 Workouts | 59 € | 11,80 € | 12 Monate |
+| 10 Workouts | 109 € | 10,90 € | 12 Monate |
+| 20 Workouts | 200 € | 10 € | 30 Tage nach dem Kauf |
+
+Das 20er-Paket ist nur 30 Tage gültig: Es lohnt sich, wenn du in dieser Zeit wirklich oft trainierst. Das 10er-Paket kostet pro Workout mehr als das 8er-Abo (9,88 €), dafür gibt es keine monatliche Bindung. Studierende bekommen 20 % Rabatt auf die Mitgliedschaften, nach Nachweis mit Studierendenausweis in der BEAT81-App; er lässt sich nicht mit anderen Rabatten kombinieren.
+
 <p class="klein">Preise von November 2026, laut BEAT81. Prüfe den aktuellen Preis immer bei BEAT81.</p>
 
 <div class="knoppen">
