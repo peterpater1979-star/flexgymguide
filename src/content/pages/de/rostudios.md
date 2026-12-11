@@ -24,7 +24,7 @@ Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien un
 | **Mit Credits** | 4 Kurse 44 € oder 8 Kurse 79 € alle 28 Tage (Berlin und Köln) |
 | **Pro Kurs** | <span class="ja" aria-hidden="true">✓</span> 1 Kurs 14 €, 4 Kurse 52 €, 8 Kurse 96 € (Berlin und Köln) |
 
-<p class="klein">Quelle: ro-studios.com, die Preisseiten von Berlin und Köln (Dezember 2026), die gleiche Preise zeigen. In anderen Städten können die Preise abweichen. Prüfe den aktuellen Preis immer bei Rostudios.</p>
+<p class="klein">Quelle: ro-studios.com, die Preisseiten von Berlin und Köln (Dezember 2026), die gleiche Preise zeigen. In München sind die Mitgliedschaften gleich, die Pakete teurer. In anderen Städten können die Preise abweichen. Prüfe den aktuellen Preis immer bei Rostudios.</p>
 
 <h2 id="kurse">Rocycle und Roform</h2>
 
@@ -77,16 +77,16 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 
 <h2 id="preise">Mitgliedschaft, Credits und Einzelkurse</h2>
 
-Rostudios nennt die Preise pro Stadt. Das sind die Preise für Berlin und Köln, die auf beiden Preisseiten gleich sind (Dezember 2026), abgerechnet in 28-Tage-Zyklen:
+Rostudios nennt die Preise pro Stadt. Das sind die Preise für Berlin und Köln, die auf beiden Preisseiten gleich sind (Dezember 2026), abgerechnet in 28-Tage-Zyklen. Die Mitgliedschaften kosten in München genauso viel, nur die Kurspakete sind dort teurer (siehe Klammern):
 
 | Angebot | Preis | Gilt |
 | --- | --- | --- |
 | **Unlimited** | 79 € alle 28 Tage | 1 Kurs pro Tag, mindestens 12 Monate |
 | **4 Kurse pro Zyklus** | 44 € alle 28 Tage | Credits für 28 Tage, verlängert sich automatisch |
 | **8 Kurse pro Zyklus** | 79 € alle 28 Tage | Credits für 28 Tage, verlängert sich automatisch |
-| **1 Kurs (Drop-in)** | 14 € | 1 Monat |
-| **4 Kurse** | 52 € | 3 Monate |
-| **8 Kurse** | 96 € | 6 Monate |
+| **1 Kurs (Drop-in)** | 14 € (München 15 €) | 1 Monat |
+| **4 Kurse** | 52 € (München 56 €) | 3 Monate |
+| **8 Kurse** | 96 € (München 104 €) | 6 Monate |
 
 - **Unlimited:** Du buchst höchstens einen Kurs pro Tag. Unlimited-Mitglieder buchen bis zu drei Wochen im Voraus und haben eine Woche Vorsprung bei der Buchung. Die Laufzeit ist mindestens 12 Monate, danach kündbar.
 - **Credit-Mitgliedschaft:** Du bekommst alle 28 Tage eine feste Zahl Credits, die du in Rocycle und Roform einsetzt. Die Mitgliedschaft verlängert sich automatisch.
@@ -103,9 +103,9 @@ Weil Rostudios alle 28 Tage abbucht, sind es 13 Abbuchungen im Jahr, nicht 12:
 | Unlimited | 79 € | 1.027 € | je nach Nutzung |
 | 8 Kurse pro Zyklus | 79 € | 1.027 € | 9,88 € |
 | 4 Kurse pro Zyklus | 44 € | 572 € | 11,00 € |
-| Paket mit 8 Kursen | 96 € einmalig | nach Bedarf | 12,00 € |
-| Paket mit 4 Kursen | 52 € einmalig | nach Bedarf | 13,00 € |
-| 1 Kurs | 14 € | nach Bedarf | 14,00 € |
+| Paket mit 8 Kursen | 96 € einmalig (München 104 €) | nach Bedarf | 12,00 € (München 13,00 €) |
+| Paket mit 4 Kursen | 52 € einmalig (München 56 €) | nach Bedarf | 13,00 € (München 14,00 €) |
+| 1 Kurs | 14 € (München 15 €) | nach Bedarf | 14,00 € (München 15,00 €) |
 
 In Berlin und Köln kostet Unlimited so viel wie die Mitgliedschaft mit 8 Kursen. Trainierst du öfter als achtmal in 28 Tagen, ist Unlimited günstiger. Gehst du seltener, passt die Credit-Mitgliedschaft mit 4 Kursen oder ein Paket besser, weil du dich nicht 12 Monate bindest.
 
@@ -118,7 +118,7 @@ Im ersten Jahr kannst du Unlimited nicht kündigen. Danach läuft die Mitgliedsc
 <details open>
 <summary>Was kostet Rostudios?</summary>
 
-Unlimited kostet in Berlin und Köln 79 € alle 28 Tage bei mindestens 12 Monaten Laufzeit, das sind 13 Abbuchungen im Jahr. Ein Einzelkurs kostet 14 €, 4 Kurse 52 € und 8 Kurse 96 € (Berlin und Köln, Dezember 2026). In anderen Städten können die Preise abweichen.
+Unlimited kostet in Berlin und Köln 79 € alle 28 Tage bei mindestens 12 Monaten Laufzeit, das sind 13 Abbuchungen im Jahr. Ein Einzelkurs kostet 14 €, 4 Kurse 52 € und 8 Kurse 96 € (Berlin und Köln; in München 15 €, 56 € und 104 €, Dezember 2026). In anderen Städten können die Preise abweichen.
 
 </details>
 
