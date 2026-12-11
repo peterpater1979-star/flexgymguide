@@ -47,6 +47,8 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 
 </div>
 
+<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor-Cycling im Studio"><span class="fotocredit">Foto: Munbaik</span></div>
+
 <h2 id="studios">Die Studios in Deutschland</h2>
 
 | Studio | Adresse | Kurse |
@@ -69,6 +71,8 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 | **Düsseldorf Pempelfort** | Nordstraße 27 | Roform |
 | **Stuttgart Mitte** | Lautenschlagerstraße 21/23 (Eingang Stephanstraße 30) | Roform |
 | **[Münster City](/de/muenster/)** | Aegidiistraße 30 | Roform |
+
+<div class="fotobanner smal foto-rostudios-roform" role="img" aria-label="Reformer Pilates"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 <h2 id="preise">Unlimited und Einzelkurse</h2>
 
