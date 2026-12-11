@@ -234,11 +234,11 @@ clever fit hat in München mehrere Studios, unter anderem in Giesing, Aubing und
 Fitnessclubs mit Geräten und Kursen, in manchen Centern mit Sauna oder Pool. Den Monatspreis erfährst du im Center. In München: 9 Centers.
 
 <div class="infoblok kort">
-<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+<p class="proef"><span aria-hidden="true">✓</span> Kostenlose Führung durch das Center</p>
 </div>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.bodyandsoul.de/probetraining-beratung/">Kostenloses Probetraining anfragen</a>
+<a class="knop knop-rand" href="https://www.bodyandsoul.de/probetraining-beratung/">Kostenlose Führung buchen</a>
 <a class="knop knop-rand" href="/de/body-and-soul/">Alles über body + soul</a>
 </div>
 
