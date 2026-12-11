@@ -122,7 +122,11 @@ Anytime Fitness heeft in Rotterdam een club op de Kop van Zuid, die 24 uur per d
 
 <h3>Rostudios</h3>
 
-Rostudios heeft Rocycle (indoor cycling) en Roform (reformer) aan de Mariniersweg, en Roform aan de Bredestraathof. Unlimited kost € 79 per maand met 12 maanden looptijd.
+Rostudios heeft Rocycle (indoor cycling) en Roform (reformer) aan de Mariniersweg, en Roform aan de Bredestraathof. Unlimited kost € 79 per 28 dagen met 12 maanden looptijd.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Eerste 2 lessen voor nieuwe klanten: € 22</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/rostudios/">Alles over Rostudios</a>
