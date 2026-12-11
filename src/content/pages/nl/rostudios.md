@@ -2,7 +2,7 @@
 title: "Rostudios: indoor cycling en reformer in Nederland"
 seoTitle: "Rostudios: Rocycle en Roform, prijzen en studio's"
 path: "/nl/rostudios/"
-description: "Alles over Rostudios in Nederland: Rocycle (indoor cycling) en Roform (reformer) in Amsterdam, Rotterdam, Den Haag, Utrecht en Groningen. Unlimited, losse lessen en opzeggen."
+description: "Alles over Rostudios in Nederland: Rocycle (indoor cycling) en Roform (reformer) in Amsterdam, Rotterdam, Den Haag, Utrecht, Groningen en Eindhoven. Unlimited, losse lessen en opzeggen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"
@@ -19,7 +19,7 @@ Rostudios is een boutique studio met twee soorten lessen: Rocycle, indoor cyclin
 | | Rostudios |
 | --- | --- |
 | **Soort** | Boutique studio met groepslessen: indoor cycling (Rocycle) en reformer (Roform) |
-| **Studio's** | Vijf in Amsterdam, drie in Utrecht, twee in Rotterdam, en verder Den Haag en Groningen |
+| **Studio's** | Vijf in Amsterdam, drie in Utrecht, twee in Rotterdam, en verder Den Haag, Groningen en Eindhoven |
 | **Unlimited** | € 79 per 28 dagen, één les per dag, 12 maanden vast (Amsterdam) |
 | **Met credits** | 4 lessen € 44 of 8 lessen € 79 per 28 dagen (Amsterdam) |
 | **Per les** | <span class="ja" aria-hidden="true">✓</span> 1 les € 14, 4 lessen € 54, 8 lessen € 104 (Amsterdam) |
@@ -64,8 +64,9 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 | **Utrecht Hoog Catharijne** | Smakkelaarsveld 15, bij het station | Roform |
 | **Utrecht Moreelsepark** | Moreelsepark 11, bij het station | Roform |
 | **Groningen City** | Boterdiep 5-7 | Rocycle en Roform |
+| **Eindhoven City** | Zie de site van Rostudios | Roform |
 
-De studio's in Amsterdam zijn elke dag open van 6.30 tot 21.15 uur. Er komen studio's bij, onder meer in Eindhoven. Het actuele overzicht zie je op de site van Rostudios.
+De studio's in Amsterdam zijn elke dag open van 6.30 tot 21.15 uur. Er komen meer studio's bij. Het actuele overzicht zie je op de site van Rostudios.
 
 <div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor cycling in de studio"><span class="fotocredit">Foto: Munbaik</span></div>
 
@@ -90,7 +91,7 @@ Rostudios noemt de prijzen per stad. Dit zijn de prijzen voor Amsterdam (decembe
 
 <h3>Kennismakingsaanbod</h3>
 
-Nieuwe klanten betalen voor de eerste 2 lessen een instapprijs, zonder contract en 1 maand geldig: **€ 22** in Amsterdam, Rotterdam en Den Haag en **€ 18** in Utrecht en Groningen (december 2026). De actie geldt tijdelijk.
+Nieuwe klanten betalen voor de eerste 2 lessen een instapprijs, zonder contract en 1 maand geldig: **€ 22** in Amsterdam, Rotterdam, Den Haag en Eindhoven en **€ 18** in Utrecht en Groningen (december 2026). De actie geldt tijdelijk.
 
 <h3>Wat je per jaar betaalt</h3>
 
@@ -111,14 +112,14 @@ In Amsterdam kost Unlimited evenveel als het lidmaatschap met 8 lessen. Ga je va
 
 De prijzen verschillen per stad. Unlimited kost overal hetzelfde, de credits en pakketten niet (december 2026):
 
-| Aanbod | Amsterdam | Rotterdam | Den Haag | Utrecht | Groningen |
-| --- | --- | --- | --- | --- | --- |
-| **Unlimited** per 28 dagen | € 79 | € 79 | € 79 | € 79 | € 79 |
-| **4 lessen per cyclus** | € 44 | € 44 | € 44 | € 40 | € 40 |
-| **8 lessen per cyclus** | € 79 | € 79 | € 79 | € 72 | € 72 |
-| **1 les (drop-in)** | € 14 | € 14 | € 14 | € 12 | € 12 |
-| **Pakket met 4 lessen** | € 54 | € 52 | € 52 | € 44 | € 44 |
-| **Pakket met 8 lessen** | € 104 | € 104 | € 96 | € 80 | € 80 |
+| Aanbod | Amsterdam | Rotterdam | Den Haag | Eindhoven | Utrecht | Groningen |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Unlimited** per 28 dagen | € 79 | € 79 | € 79 | € 79 | € 79 | € 79 |
+| **4 lessen per cyclus** | € 44 | € 44 | € 44 | € 44 | € 40 | € 40 |
+| **8 lessen per cyclus** | € 79 | € 79 | € 79 | € 79 | € 72 | € 72 |
+| **1 les (drop-in)** | € 14 | € 14 | € 14 | € 15 | € 12 | € 12 |
+| **Pakket met 4 lessen** | € 54 | € 52 | € 52 | € 52 | € 44 | € 44 |
+| **Pakket met 8 lessen** | € 104 | € 104 | € 96 | € 96 | € 80 | € 80 |
 
 In Utrecht en Groningen kost het 8-lessen-lidmaatschap per jaar (13 cycli) € 936 en het 4-lessen-lidmaatschap € 520. Dat is € 9,00 en € 10,00 per les. Unlimited (€ 1.027 per jaar) loont daar pas als je meer dan 8 keer per 28 dagen gaat.
 
