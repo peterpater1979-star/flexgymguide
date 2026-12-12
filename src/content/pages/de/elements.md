@@ -23,7 +23,7 @@ ELEMENTS ist eine Kette von Premium-Fitnessclubs mit sieben Studios in München,
 | **Studios** | 7: 3 in München, 2 in Frankfurt, 1 in Eschborn, 1 in Stuttgart |
 | **Preis** | 104 bis 139 € pro Monat, je nach Laufzeit |
 | **Einmalig** | Startpaket Basic 69 € |
-| **Laufzeit** | 1, 7, 14 oder 24 Monate, danach monatlich kündbar |
+| **Laufzeit** | 1, 7, 14 oder 24 Monate (Stuttgart: 14 oder 24), danach monatlich kündbar |
 | **Studententarif** | 84 € pro Monat, 14 Monate (16 bis 26 Jahre, mit Nachweis) |
 | **Kurse** | <span class="ja" aria-hidden="true">✓</span> Alle Gruppenkurse inklusive |
 
@@ -35,14 +35,14 @@ ELEMENTS ist eine Kette von Premium-Fitnessclubs mit sieben Studios in München,
 
 <h2 id="preise">Was kostet ELEMENTS?</h2>
 
-Die Preise gelten pro Monat und sind in allen Studios gleich. Nur in Stuttgart nennt ELEMENTS die Preise für 7 und 1 Monat nicht öffentlich.
+Die Preise gelten pro Monat und sind in allen Studios gleich. In Stuttgart bietet ELEMENTS online nur 14 und 24 Monate an.
 
 | Laufzeit | München, Frankfurt, Eschborn | Stuttgart |
 | --- | --- | --- |
 | **24 Monate** | 104 € | 104 € |
 | **14 Monate** | 114 € | 114 € |
-| **7 Monate** | 124 € | siehe Website |
-| **1 Monat** | 139 € | siehe Website |
+| **7 Monate** | 124 € | nicht im Angebot |
+| **1 Monat** | 139 € | nicht im Angebot |
 
 - **Startpaket Basic:** Einmalig 69 €. Darin sind das Getränke-Flat, regelmäßige Trainertermine und die Geräteeinweisung.
 - **Startpaket Plus:** Optional 149 €, mit einer Stunde Personal Training und einem Monat Stilllegungsoption.
@@ -51,7 +51,7 @@ Die Preise gelten pro Monat und sind in allen Studios gleich. Nur in Stuttgart n
 - **Handtuch und Spind:** Zusätzlich buchbar beim Abschluss im Studio. In München und Stuttgart kostet ein privater Spind 10 € (mit Laufzeit) oder 15 € (monatlich kündbar), der Handtuchservice 35 € oder 45 €. In Frankfurt und Eschborn kostet der Spind 20 € oder 25 €, der Handtuchservice 35 € oder 45 €.
 - **Rechenbeispiel:** Mit 24 Monaten in München zu 104 € zahlst du 2.496 € plus 69 € Startpaket.
 
-<p class="klein">Preise von November 2026, laut elements.com. Die Preise für München, Frankfurt und Eschborn stehen so auf elements.com. In Stuttgart haben wir 24 und 14 Monate geprüft; für 7 und 1 Monat siehe Website von ELEMENTS. Der Studententarif gilt mit 84 € als Richtwert; ob Stuttgart abweicht, prüfst du bei ELEMENTS. Die Preise der Extras stehen ohne Einheit auf der Website; wir gehen von Euro pro Monat aus. Prüfe sie vor dem Abschluss.</p>
+<p class="klein">Preise von November 2026, laut elements.com. Die Preise für München, Frankfurt und Eschborn stehen so auf elements.com. In Stuttgart haben wir 24 und 14 Monate geprüft; 7 und 1 Monat gibt es dort online nicht. Der Studententarif gilt mit 84 € als Richtwert; ob Stuttgart abweicht, prüfst du bei ELEMENTS. Die Preise der Extras stehen ohne Einheit auf der Website; wir gehen von Euro pro Monat aus. Prüfe sie vor dem Abschluss.</p>
 
 <h2 id="studios">Die Studios</h2>
 
@@ -93,8 +93,8 @@ Kinderbetreuung und Pool gibt es nicht in jedem Studio. Prüfe das Angebot deine
 | --- | --- | --- |
 | **24 Monate** | 104 € | 1.317 € |
 | **14 Monate** | 114 € | 1.437 € |
-| **7 Monate** | 124 € (nicht Stuttgart) | 1.557 € |
-| **1 Monat** | 139 € (nicht Stuttgart) | 1.737 € |
+| **7 Monate** | 124 € (nicht in Stuttgart) | 1.557 € |
+| **1 Monat** | 139 € (nicht in Stuttgart) | 1.737 € |
 | **YOUplus (Studenten)** | 84 € | 1.077 € |
 
 <p class="klein">Eigene Rechnung: 12 Monatsbeiträge plus 69 € Startpaket Basic, ohne Extras wie Spind (ab 10 € pro Monat) oder Handtuchservice. Bei 24 Monaten bindest du dich länger; die Rechnung zeigt nur das erste Jahr.</p>
@@ -185,7 +185,7 @@ Ja, YOUplus für 16 bis 26 Jahre: 84 € pro Monat bei 14 Monaten Laufzeit, plus
 <details>
 <summary>Sind die Preise in Stuttgart anders als in München?</summary>
 
-Für 24 und 14 Monate nicht: Die Monatspreise sind in allen Studios gleich. Für 7 und 1 Monat zeigt ELEMENTS in Stuttgart keinen öffentlichen Preis, siehe Website.
+Für 24 und 14 Monate nicht: Die Monatspreise sind in allen Studios gleich. Verträge mit 7 und 1 Monat Laufzeit bietet ELEMENTS in Stuttgart online nicht an.
 
 </details>
 
