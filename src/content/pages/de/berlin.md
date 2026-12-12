@@ -189,7 +189,7 @@ Rostudios hat sechs Studios in Berlin: Rocycle (Indoor-Cycling) in Mitte, Friedr
 
 <h3>YTTP</h3>
 
-Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Berlin: 4 Studios (Reformer).
+Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Berlin: 4 Studios (Reformer). Einzelstunde 18 €, Power Passes ab 69 € für 4 Kurse, Membership L unbegrenzt für 139 €.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>
@@ -253,7 +253,7 @@ clever fit hat in Berlin mehrere Studios, unter anderem in Charlottenburg, Marza
 
 <h3>Open Studios Berlin</h3>
 
-Yoga, Pilates, Sculpt, Sound und Red Light in 7 Studios in Berlin, mit Einzelstunde ab 22 €, Karten und Mitgliedschaft.
+Yoga, Pilates, Sculpt, Sound und Red Light in 7 Studios in Berlin, mit Einzelstunde ab 22 €, Karten und Mitgliedschaft. Die Probestunde kostet 20 €, die Open Membership ab 79 € pro Monat bei 6 Monaten Mindestlaufzeit.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/open-studios-berlin/">Alles über Open Studios Berlin</a>
@@ -267,7 +267,7 @@ Yoga, Pilates, Sculpt, Sound und Red Light in 7 Studios in Berlin, mit Einzelstu
 
 <h3>Shapesty</h3>
 
-Lagree auf dem Megaformer, 2 Studios in Berlin (Mitte, Charlottenburg). Ab 96 € pro Monat.
+Lagree auf dem Megaformer, 2 Studios in Berlin (Mitte, Charlottenburg). Ab 96 € pro Monat. Einzelkurs 35 €, Kurspakete ab 28 € pro Kurs ohne Bindung, Mitgliedschaft mit mindestens 6 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Neukunden: 2 Kurse für 35 €</p>
@@ -303,7 +303,7 @@ Functional Training in der Gruppe (RIDE und HYBRID), 3 Studios in Berlin (Kurfü
 
 <h3>Barry's</h3>
 
-HIIT mit Laufband und Krafttraining, 1 Studio in Berlin (Friedrichstraße 83). Ab 180 € pro 30 Tage.
+HIIT mit Laufband und Krafttraining, 1 Studio in Berlin (Friedrichstraße 83). Ab 180 € pro 30 Tage. Einzelkurs 29 €, 10er-Karte 270 €, die Mitgliedschaft ist jederzeit kündbar.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Neukunden: 2 Kurse für 29 €</p>

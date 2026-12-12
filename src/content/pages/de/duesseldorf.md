@@ -153,7 +153,7 @@ Rostudios hat in Flingern-Nord und Pempelfort zwei Studios für Roform, Reformer
 
 <h3>YTTP</h3>
 
-Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Düsseldorf: 1 Reformer-Studio (Unterbilk).
+Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Düsseldorf: 1 Reformer-Studio (Unterbilk). Einzelstunde 18 €, Power Passes ab 69 € für 4 Kurse, Membership L unbegrenzt für 139 €.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>

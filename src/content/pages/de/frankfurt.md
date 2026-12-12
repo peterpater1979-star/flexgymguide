@@ -71,7 +71,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Frankfurt ein.
 
 <h3>ELEMENTS</h3>
 
-Premium-Fitnessclub mit Kursen und Wellnessbereich. In Frankfurt: 2 Studios (Eschenheimer Turm, Henninger Turm), dazu 1 in Eschborn. 24 Monate Laufzeit: 104 € pro Monat, plus 69 € Startpaket.
+Premium-Fitnessclub mit Kursen und Wellnessbereich. In Frankfurt: 2 Studios (Eschenheimer Turm, Henninger Turm), dazu 1 in Eschborn. 24 Monate Laufzeit: 104 € pro Monat, plus 69 € Startpaket. Dazu gehören alle Gruppenkurse, ein Wellnessbereich und eine Geräteeinweisung. Mit 14 Monaten Laufzeit zahlst du 114 € pro Monat.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/elements/">Alles über ELEMENTS</a>
@@ -117,7 +117,7 @@ Basic-Fit hat in Frankfurt Clubs am Grüneburgweg und an der Europa-Allee. Ab 24
 
 <h3>Drops Barre</h3>
 
-Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Frankfurt: 1 Studio (Barre).
+Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Frankfurt: 1 Studio (Barre). Einzelstunde 20 €, Karten ab 72 € für 4 Stunden, zum Kennenlernen First Drop für 15 €.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/drops-barre/">Alles über Drops Barre</a>
@@ -181,7 +181,7 @@ clever fit hat in Frankfurt ein Studio in Höchst. Preise je nach Studio, zum Be
 
 <h3>Classy Pilates</h3>
 
-Classy Pilates hat in Frankfurt 6 Studios für Reformer Pilates und Powerformer, vom Bahnhofsviertel bis Bornheim. Karten ab 19,95 € pro Kurs, Einzelkurs 28 €.
+Classy Pilates hat in Frankfurt 6 Studios für Reformer Pilates und Powerformer, vom Bahnhofsviertel bis Bornheim. Karten ab 19,95 € pro Kurs, Einzelkurs 28 €. Die Mitgliedschaft gibt es nur auf Anfrage, Karten gelten je nach Größe 30 Tage bis 9 Monate.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/classy-pilates/">Alles über Classy Pilates</a>
@@ -195,7 +195,7 @@ Classy Pilates hat in Frankfurt 6 Studios für Reformer Pilates und Powerformer,
 
 <h3>Barry's</h3>
 
-HIIT mit Laufband und Krafttraining, 1 Studio in Frankfurt (Opernplatz 14). Ab 180 € pro 30 Tage.
+HIIT mit Laufband und Krafttraining, 1 Studio in Frankfurt (Opernplatz 14). Ab 180 € pro 30 Tage. Einzelkurs 29 €, 10er-Karte 270 €, die Mitgliedschaft ist jederzeit kündbar.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Neukunden: 2 Kurse für 29 €</p>

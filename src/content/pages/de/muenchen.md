@@ -89,7 +89,7 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <h3>ELEMENTS</h3>
 
-Premium-Fitnessclub mit Kursen und Wellnessbereich. In München: 3 Studios (Balanstraße, Donnersbergerbrücke, Siemensallee). 24 Monate Laufzeit: 104 € pro Monat, plus 69 € Startpaket.
+Premium-Fitnessclub mit Kursen und Wellnessbereich. In München: 3 Studios (Balanstraße, Donnersbergerbrücke, Siemensallee). 24 Monate Laufzeit: 104 € pro Monat, plus 69 € Startpaket. Dazu gehören alle Gruppenkurse, ein Wellnessbereich und eine Geräteeinweisung. Mit 14 Monaten Laufzeit zahlst du 114 € pro Monat.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/elements/">Alles über ELEMENTS</a>
@@ -167,7 +167,7 @@ Basic-Fit hat in München Clubs in der Marsstraße und der Moosacher Straße. Ab
 
 <h3>Drops Barre</h3>
 
-Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In München: 1 Studio (Barre).
+Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In München: 1 Studio (Barre). Einzelstunde 20 €, Karten ab 72 € für 4 Stunden, zum Kennenlernen First Drop für 15 €.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/drops-barre/">Alles über Drops Barre</a>

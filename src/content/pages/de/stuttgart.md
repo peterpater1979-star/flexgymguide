@@ -90,7 +90,7 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <h3>ELEMENTS</h3>
 
-Premium-Fitnessclub mit Kursen und Wellnessbereich, mit Hamam. In Stuttgart: 1 Studio an der Paulinenbrücke. 24 Monate Laufzeit: 104 € pro Monat, plus 69 € Startpaket.
+Premium-Fitnessclub mit Kursen und Wellnessbereich, mit Hamam. In Stuttgart: 1 Studio an der Paulinenbrücke. 24 Monate Laufzeit: 104 € pro Monat, plus 69 € Startpaket. Dazu gehören alle Gruppenkurse, ein Wellnessbereich und eine Geräteeinweisung. Mit 14 Monaten Laufzeit zahlst du 114 € pro Monat.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/elements/">Alles über ELEMENTS</a>
