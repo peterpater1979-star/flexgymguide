@@ -5,7 +5,7 @@ path: "/de/barrys/"
 description: "Alles über Barry's in Berlin und Frankfurt: HIIT-Kurse mit Laufband und Krafttraining. Studios, Preise für Einzelkurs, Kurspakete und Mitgliedschaft, Kündigen."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Barry's"
 kicker: "Anbieter: Boutique-Studio"
 ---
@@ -49,6 +49,26 @@ Mehr zu deiner Stadt findest du unter [Flexibel trainieren in Berlin](/de/berlin
 - **Kündigen:** Die Mitgliedschaft ist jederzeit kündbar.
 
 <p class="klein">Preise von Oktober und November 2026, laut Barry's. Prüfe den aktuellen Preis immer bei Barry's.</p>
+
+<h2 id="rechnen">Was kostet ein Kurs je nach Variante?</h2>
+
+| Variante | Pro Kurs | Bindung |
+| --- | --- | --- |
+| **Einzelkurs** | 29 € | keine |
+| **10er-Paket** | 27 € | ein Jahr gültig |
+| **Mitgliedschaft, 16 Kurse** | rund 18 € | jederzeit kündbar |
+| **Mitgliedschaft, 12 Kurse** | rund 20 € | jederzeit kündbar |
+| **Mitgliedschaft, 8 Kurse** | rund 23 € | jederzeit kündbar |
+
+<p class="klein">Eigene Rechnung aus den Preisen oben: Preis geteilt durch die Zahl der Kurse, gerundet. Die Mitgliedschaft gilt pro 30 Tage. Prüfe die Preise bei Barry's, sie unterscheiden sich je nach Land.</p>
+
+<h2 id="wahl">Welche Variante passt zu dir?</h2>
+
+| Du … | Dann |
+| --- | --- |
+| willst Barry's erst einmal ausprobieren | Neukunden-Angebot: 2 Kurse für 29 € |
+| gehst ab und zu | 10er-Paket, ein Jahr gültig |
+| gehst zwei- bis viermal pro Woche | Mitgliedschaft mit 12 oder 16 Kursen pro 30 Tage |
 
 ## Häufige Fragen
 

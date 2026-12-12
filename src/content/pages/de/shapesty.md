@@ -5,7 +5,7 @@ path: "/de/shapesty/"
 description: "Alles über Shapesty in Berlin: Lagree-Kurse auf dem Megaformer. Studios in Mitte und Charlottenburg, Preise für Einzelkurs, Pakete und Mitgliedschaft, Laufzeit."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Shapesty"
 kicker: "Anbieter: Boutique-Studio"
 ---
@@ -53,6 +53,32 @@ Mehr zur Stadt findest du unter [Flexibel trainieren in Berlin](/de/berlin/).
 - **Privatstunden:** Auf Anfrage bei Shapesty.
 
 <p class="klein">Preise von November 2026, laut Shapesty. Prüfe den aktuellen Preis immer bei Shapesty.</p>
+
+<h2 id="rechnen">Was kostet ein Kurs je nach Variante?</h2>
+
+| Variante | Pro Kurs | Bindung |
+| --- | --- | --- |
+| **Einzelkurs** | 35 € | keine |
+| **5er-Paket** | 33 € | 3 Monate gültig |
+| **10er-Paket** | 31 € | 6 Monate gültig |
+| **20er-Paket** | 28 € | 12 Monate gültig |
+| **Mitgliedschaft, 4 Kurse** | 24 € | mindestens 6 Monate |
+| **Mitgliedschaft, 8 Kurse** | 22 € | mindestens 6 Monate |
+| **Mitgliedschaft, 12 Kurse** | 19 € | mindestens 6 Monate |
+
+<p class="klein">Preise pro Kurs laut Shapesty (Stand Dezember 2026). Bei der Mitgliedschaft zahlst du den Monatsbeitrag auch, wenn du die Kurse nicht nutzt; mindestens 6 Monate ergeben zum Beispiel bei 8 Kursen 1.056 €.</p>
+
+<h2 id="wahl">Welche Variante passt zu dir?</h2>
+
+| Du … | Dann |
+| --- | --- |
+| willst Lagree erst einmal ausprobieren | Neukunden-Angebot: 2 Kurse für 35 € |
+| gehst ein- bis zweimal pro Woche und willst keinen Vertrag | 10er- oder 20er-Paket, mit 6 oder 12 Monaten Gültigkeit |
+| gehst sicher mehr als einmal pro Woche | Mitgliedschaft mit 8 bis 12 Kursen, ab 19 € pro Kurs |
+| gehst fast täglich | Unbegrenzt: 270 bis 339 € pro Monat, je nach Laufzeit |
+
+- **Privatstunden:** Eine Einzelstunde kostet 150 €, eine Doppelstunde 170 €. 5 Einzelstunden kosten 700 €, 10 kosten 1.300 €.
+- **Neues Studio:** Laut Website von Shapesty soll ein weiteres Studio im KaDeWe eröffnen. Es ist noch in Planung.
 
 ## Häufige Fragen
 

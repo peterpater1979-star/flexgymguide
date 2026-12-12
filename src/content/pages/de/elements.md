@@ -5,7 +5,7 @@ path: "/de/elements/"
 description: "Alles über ELEMENTS: 7 Premium-Fitnessclubs in München, Frankfurt, Eschborn und Stuttgart. Preise je Laufzeit, Studententarif, Startpaket, Probetraining und Kündigung."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "ELEMENTS"
 kicker: "Anbieter: Premium-Club"
 zoekwoorden: "ELEMENTS Fitness Preise, ELEMENTS Fitnessstudio München, ELEMENTS Kündigen"
@@ -21,13 +21,13 @@ ELEMENTS ist eine Kette von Premium-Fitnessclubs mit sieben Studios in München,
 | --- | --- |
 | **Art** | Premium-Fitnessclub mit Kursen und Wellnessbereich |
 | **Studios** | 7: 3 in München, 2 in Frankfurt, 1 in Eschborn, 1 in Stuttgart |
-| **Preis** | 99 bis 139 € pro Monat, je nach Laufzeit und Studio (Stuttgart günstiger) |
+| **Preis** | 104 bis 139 € pro Monat, je nach Laufzeit |
 | **Einmalig** | Startpaket Basic 69 € |
 | **Laufzeit** | 1, 7, 14 oder 24 Monate, danach monatlich kündbar |
-| **Studententarif** | 79 € (Stuttgart) oder 84 € pro Monat, 14 Monate (16 bis 26 Jahre, mit Nachweis) |
+| **Studententarif** | 84 € pro Monat, 14 Monate (16 bis 26 Jahre, mit Nachweis) |
 | **Kurse** | <span class="ja" aria-hidden="true">✓</span> Alle Gruppenkurse inklusive |
 
-<p class="klein">Quelle: <a href="https://www.elements.com/mitgliedschaft/">elements.com</a> (November 2026). Die Preise unterscheiden sich je nach Studio. Prüfe den aktuellen Preis immer bei ELEMENTS.</p>
+<p class="klein">Quelle: <a href="https://www.elements.com/mitgliedschaft/">elements.com</a> (November 2026). Prüfe den aktuellen Preis immer bei ELEMENTS.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.elements.com/">Zur Website von ELEMENTS</a>
@@ -35,23 +35,23 @@ ELEMENTS ist eine Kette von Premium-Fitnessclubs mit sieben Studios in München,
 
 <h2 id="preise">Was kostet ELEMENTS?</h2>
 
-Stuttgart ist günstiger als die anderen Studios. Alle Preise gelten pro Monat.
+Die Preise gelten pro Monat und sind in allen Studios gleich. Nur in Stuttgart nennt ELEMENTS die Preise für 7 und 1 Monat nicht öffentlich.
 
 | Laufzeit | München, Frankfurt, Eschborn | Stuttgart |
 | --- | --- | --- |
-| **24 Monate** | 104 € | 99 € |
-| **14 Monate** | 114 € | 109 € |
+| **24 Monate** | 104 € | 104 € |
+| **14 Monate** | 114 € | 114 € |
 | **7 Monate** | 124 € | siehe Website |
 | **1 Monat** | 139 € | siehe Website |
 
 - **Startpaket Basic:** Einmalig 69 €. Darin sind das Getränke-Flat, regelmäßige Trainertermine und die Geräteeinweisung.
 - **Startpaket Plus:** Optional 149 €, mit einer Stunde Personal Training und einem Monat Stilllegungsoption.
-- **Studententarif (YOUplus):** 84 € pro Monat (Stuttgart 79 €) mit 14 Monaten Laufzeit, plus Startpaket Basic. Du bist zwischen 16 und 26 Jahre alt und weist dein Studium oder deine Ausbildung nach. In Stuttgart brauchst du einen Wohnsitz in den PLZ-Gebieten 70, 71 oder 73.
+- **Studententarif (YOUplus):** 84 € pro Monat mit 14 Monaten Laufzeit, plus Startpaket Basic. Du bist zwischen 16 und 26 Jahre alt und weist dein Studium oder deine Ausbildung nach. In Stuttgart brauchst du einen Wohnsitz in den PLZ-Gebieten 70, 71 oder 73.
 - **Jugendabo (YOUabo):** Für 14 bis 17 Jahre, 12 Monate Laufzeit, ohne Wellnessbereich. Es endet automatisch mit dem 18. Geburtstag. Die Aufnahmegebühr beträgt 90 €.
 - **Handtuch und Spind:** Zusätzlich buchbar beim Abschluss im Studio. In München und Stuttgart kostet ein privater Spind 10 € (mit Laufzeit) oder 15 € (monatlich kündbar), der Handtuchservice 35 € oder 45 €. In Frankfurt und Eschborn kostet der Spind 20 € oder 25 €, der Handtuchservice 35 € oder 45 €.
 - **Rechenbeispiel:** Mit 24 Monaten in München zu 104 € zahlst du 2.496 € plus 69 € Startpaket.
 
-<p class="klein">Preise von November 2026, laut elements.com. Die Preise für München, Frankfurt und Eschborn stehen so auf elements.com. Für Stuttgart haben wir 24 und 14 Monate geprüft; für 7 und 1 Monat siehe Website von ELEMENTS. Die Preise der Extras stehen ohne Einheit auf der Website; wir gehen von Euro pro Monat aus. Prüfe sie vor dem Abschluss.</p>
+<p class="klein">Preise von November 2026, laut elements.com. Die Preise für München, Frankfurt und Eschborn stehen so auf elements.com. In Stuttgart haben wir 24 und 14 Monate geprüft; für 7 und 1 Monat siehe Website von ELEMENTS. Der Studententarif gilt mit 84 € als Richtwert; ob Stuttgart abweicht, prüfst du bei ELEMENTS. Die Preise der Extras stehen ohne Einheit auf der Website; wir gehen von Euro pro Monat aus. Prüfe sie vor dem Abschluss.</p>
 
 <h2 id="studios">Die Studios</h2>
 
@@ -84,6 +84,35 @@ Kinderbetreuung und Pool gibt es nicht in jedem Studio. Prüfe das Angebot deine
 - **Umzug?** Die AGB nennen dafür kein Sonderkündigungsrecht. Was gesetzlich gilt, liest du in [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
 
 <p class="klein">Quelle: AGB von ELEMENTS, Stand Oktober 2026, und elements.com. Die AGB gelten für Verträge, die du im Studio abschließt; für Online-Verträge gelten andere AGB. Prüfe immer deinen eigenen Vertrag.</p>
+
+<h2 id="jahr">Was zahlst du in einem Jahr?</h2>
+
+| Variante | Monatspreis | 12 Monate plus Startpaket Basic |
+| --- | --- | --- |
+| **24 Monate** | 104 € | 1.317 € |
+| **14 Monate** | 114 € | 1.437 € |
+| **7 Monate** | 124 € (nicht Stuttgart) | 1.557 € |
+| **1 Monat** | 139 € (nicht Stuttgart) | 1.737 € |
+| **YOUplus (Studenten)** | 84 € | 1.077 € |
+
+<p class="klein">Eigene Rechnung: 12 Monatsbeiträge plus 69 € Startpaket Basic, ohne Extras wie Spind (ab 10 € pro Monat) oder Handtuchservice. Bei 24 Monaten bindest du dich länger; die Rechnung zeigt nur das erste Jahr.</p>
+
+<h2 id="wahl">Welche Laufzeit passt zu dir?</h2>
+
+| Du … | Dann |
+| --- | --- |
+| bleibst sicher zwei Jahre im selben Studio | 24 Monate, der niedrigste Monatspreis |
+| willst dich nicht zwei Jahre binden | 14 Monate, 10 € mehr pro Monat |
+| ziehst bald um oder bist unsicher | 1 Monat, 35 € mehr als bei 24 Monaten, dafür mit 14 Tagen Frist kündbar |
+| bist 16 bis 26 und studierst oder machst eine Ausbildung | YOUplus mit Nachweis, 14 Monate |
+
+<h2 id="checkliste">Checkliste vor dem Abschluss</h2>
+
+- Probetraining in deinem Studio buchen und Kursplan, Sauna und Auslastung zur eigenen Trainingszeit ansehen.
+- Beim Preis nach dem Gesamtbetrag fragen: Monatsbeitrag mal Laufzeit plus Startpaket, Spind und Handtuchservice.
+- Die Laufzeit mit Kalendertag notieren: Du kündigst einen Monat vor Ende, sonst läuft der Vertrag weiter.
+- Vertrag im Studio oder online? Dafür gelten unterschiedliche AGB. Lies die, die zu deinem Vertrag gehören.
+- Zeitlich begrenzte Aktionen auf der Website von ELEMENTS gelten oft nur für neue Mitglieder. Rechne mit dem normalen Preis.
 
 <h2 id="passt">ELEMENTS, eine Fitnesskette oder ClassPass?</h2>
 
@@ -126,7 +155,7 @@ Gut, wenn du Abwechslung willst und ein- bis dreimal pro Woche trainierst. Jeder
 <details open>
 <summary>Was kostet ELEMENTS?</summary>
 
-Je nach Laufzeit und Studio zwischen 99 und 139 € pro Monat, plus einmalig 69 € Startpaket Basic. Für Studenten gibt es den Tarif YOUplus ab 79 € pro Monat (Stuttgart) mit 14 Monaten Laufzeit.
+Je nach Laufzeit und Studio zwischen 104 und 139 € pro Monat, plus einmalig 69 € Startpaket Basic. Für Studenten gibt es den Tarif YOUplus ab 84 € pro Monat mit 14 Monaten Laufzeit.
 
 </details>
 
@@ -141,6 +170,27 @@ In München (3 Studios), Frankfurt (2), Eschborn (1) und Stuttgart (1).
 <summary>Kann ich ELEMENTS monatlich kündigen?</summary>
 
 Mit der Laufzeit von 1 Monat ja: Der Vertrag läuft weiter und du kündigst mit 14 Tagen Frist. Dafür zahlst du den höchsten Monatspreis. Bei längeren Laufzeiten kündigst du mit einem Monat Frist vor dem Ende der Laufzeit.
+
+</details>
+
+<details>
+<summary>Gibt es bei ELEMENTS einen Studententarif?</summary>
+
+Ja, YOUplus für 16 bis 26 Jahre: 84 € pro Monat bei 14 Monaten Laufzeit, plus Startpaket Basic. Du brauchst einen Nachweis über Studium oder Ausbildung.
+
+</details>
+
+<details>
+<summary>Sind die Preise in Stuttgart anders als in München?</summary>
+
+Für 24 und 14 Monate nicht: Die Monatspreise sind in allen Studios gleich. Für 7 und 1 Monat zeigt ELEMENTS in Stuttgart keinen öffentlichen Preis, siehe Website.
+
+</details>
+
+<details>
+<summary>Was kostet ELEMENTS im ersten Jahr insgesamt?</summary>
+
+Mit 24 Monaten Laufzeit 1.317 € (12 mal 104 € plus 69 € Startpaket Basic), mit 14 Monaten 1.437 €. Spind und Handtuchservice kommen dazu, wenn du sie buchst.
 
 </details>
 
