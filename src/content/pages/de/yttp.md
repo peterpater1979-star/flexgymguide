@@ -5,7 +5,7 @@ path: "/de/yttp/"
 description: "Alles über YTTP in Deutschland: Reformer Pilates und Strength in Berlin, Köln, Hamburg und Düsseldorf. Studios, Memberships S, M und L, Einzelstunden und Kündigen."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "YTTP"
 kicker: "Anbieter: Boutique-Studio"
 ---
@@ -95,6 +95,38 @@ Weitere Studios und neue Eröffnungen siehst du auf der Website von YTTP. Die St
 Willst du dich gar nicht binden, kauf Einzelstunden oder Power Passes.
 
 <p class="klein">Quelle: AGB von YTTP, Stand März 2026. Die vollständigen Bedingungen stehen auf yttp.de.</p>
+
+<h2 id="rechnen">Was kostet ein Kurs je nach Variante?</h2>
+
+| Variante | Preis | Pro Kurs |
+| --- | --- | --- |
+| **Einzelstunde** | 18 € | 18 € |
+| **Membership S** | 65 € pro Monat, 4 Kurse | rund 16,25 € |
+| **Membership M** | 119 € pro Monat, 8 Kurse | rund 14,90 € |
+| **Power Pass 4 Kurse** | 69 € | rund 17,25 € |
+| **Power Pass 12 Kurse** | 169 € | rund 14,10 € |
+| **Power Pass 24 Kurse** | 299 € | rund 12,45 € |
+| **Membership L** | 139 € pro Monat, unbegrenzt | ab 10 Kursen unter 14 € |
+
+<p class="klein">Eigene Rechnung aus den Preisen oben: Preis geteilt durch die Zahl der Kurse, gerundet. Bei den Memberships verfallen nicht genutzte Kurse am Monatsende nicht automatisch; prüfe die Regeln in deinem Konto.</p>
+
+<h2 id="jahr">Was zahlst du in einem Jahr?</h2>
+
+| Variante | Rechnung | 12 Monate |
+| --- | --- | --- |
+| **Membership S** | 12 mal 65 € | 780 € |
+| **Membership M** | 12 mal 119 € | 1.428 € |
+| **Membership L** | 12 mal 139 € | 1.668 € |
+| **24 Kurse per Power Pass** | einmal 299 € | 299 € (nur 24 Kurse) |
+
+<h2 id="wahl">Was passt zu dir?</h2>
+
+| Du … | Dann |
+| --- | --- |
+| willst YTTP erst kennenlernen | 2 Kurse für 29 € |
+| gehst ein- bis zweimal pro Woche | Membership S oder M, monatlich kündbar |
+| gehst ab und zu, ohne feste Zahl | Power Pass 12 oder 24 Kurse |
+| gehst mehr als dreimal pro Woche | Membership L |
 
 ## Häufige Fragen
 
