@@ -108,7 +108,7 @@ Willst du dich gar nicht binden, kauf Einzelstunden oder Power Passes.
 | **Power Pass 24 Kurse** | 299 € | rund 12,45 € |
 | **Membership L** | 139 € pro Monat, unbegrenzt | ab 10 Kursen unter 14 € |
 
-<p class="klein">Eigene Rechnung aus den Preisen oben: Preis geteilt durch die Zahl der Kurse, gerundet. Bei den Memberships verfallen nicht genutzte Kurse am Monatsende nicht automatisch; prüfe die Regeln in deinem Konto.</p>
+<p class="klein">Eigene Rechnung aus den Preisen oben: Preis geteilt durch die Zahl der Kurse, gerundet. Bei den Memberships S und M verfällt das Kursguthaben laut AGB, wenn du zu spät stornierst oder nicht erscheinst.</p>
 
 <h2 id="jahr">Was zahlst du in einem Jahr?</h2>
 
