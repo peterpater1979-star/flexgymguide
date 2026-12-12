@@ -65,6 +65,8 @@ Die Preise gelten pro Monat und sind in allen Studios gleich. Nur in Stuttgart n
 | Eschborn | Eschborn | Katharina-Paulus-Straße 2, 65760 Eschborn |
 | [Stuttgart](/de/stuttgart/) | Paulinenbrücke | Feinstraße 4, 70178 Stuttgart |
 
+**Beispiel Stuttgart Paulinenbrücke:** Laut ELEMENTS gibt es dort mehr als 150 Trainingsgeräte für Kraft und Cardio, einen elektronisch gesteuerten Krafttrainingszirkel, einen Functional-Bereich, einen Boxbereich und ein Kursprogramm in 3 Kursräumen, darunter ein Bikeraum. Dazu kommen Trainingsberatung sowie Fitnesstests und Körperanalysen. Personal Training ist ein Extra.
+
 Kinderbetreuung und Pool gibt es nicht in jedem Studio. Prüfe das Angebot deines Studios bei ELEMENTS.
 
 <h2 id="training">Probetraining und Mitgliedschaft</h2>
