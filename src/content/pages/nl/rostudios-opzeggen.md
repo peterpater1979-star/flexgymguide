@@ -10,7 +10,7 @@ crumb: "Rostudios opzeggen"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-rostudios-roform" role="img" aria-label="Reformer pilates"><span class="fotocredit">Foto: Maria Charizani</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 100%"><img src="/img/foto/rostudios-reformer-pilates-omgekeerde-v.webp" alt="Reformer pilates: vrouw in omgekeerde V-houding op de reformer" width="1000" height="595"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 Hoe je Rostudios opzegt, hangt af van je lidmaatschap. Unlimited zit een jaar vast. Daarna zeg je op elk moment op met 1 maand opzegtermijn, via je account op de website of in de app, of per e-mail. Een Standaard lidmaatschap zeg je op vóór de volgende verlenging. Losse lessen en lespakketten verlopen vanzelf.
 

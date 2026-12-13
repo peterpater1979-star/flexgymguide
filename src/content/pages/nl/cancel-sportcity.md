@@ -11,7 +11,7 @@ crumb: "Cancelling SportCity"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-sportcity-neon" role="img" aria-label="Neon light above a plant wall at SportCity Alkmaar Bergerweg"><span class="fotocredit">Photo: Rachel Wood</span></div>
+<div class="fotobanner smal met-img h300" style="--pos: center 50%"><img src="/img/foto/sportcity-alkmaar-neon-plantenwand.webp" alt="Neon sign “Life is the most epic show on earth” on a plant wall at SportCity Alkmaar Bergerweg" width="1000" height="600"><span class="fotocredit">Photo: Rachel Wood</span></div>
 
 You cancel SportCity in the app, by emailing your club or in the club itself. The notice period is one month. If your membership has a term of one or two years, cancel at least one month before that term ends.
 
