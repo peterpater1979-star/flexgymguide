@@ -19,7 +19,7 @@ noindex: true
 
 | | Sin permanencia | Matrícula | Baja |
 | --- | --- | --- | --- |
-| **[ClassPass](/es/classpass/)** | 49 € al mes (30 créditos), en Madrid y Barcelona 59 € (37 créditos) | No | Cuando quieras, antes de la renovación |
+| **[ClassPass](/es/classpass/)** | Desde 19 € al mes (11 créditos); 59 € por 37 créditos; hasta 199 € (144 créditos) | No | Cuando quieras, antes de la renovación |
 | **[Urban Sports Club](/es/urban-sports-club/)** | Essential 35 €, Classic 75 €, Premium 115 €, Max 165 € al mes | No | 3 días de preaviso |
 | **[VivaGym](/es/vivagym/)** | ONE 32,90 €, FLEX 35,90 €, PRIME 37,90 € al mes | 29 € | Antes del día 20, vale a final de mes |
 | **[Synergym](/es/synergym/)** | Club Unlimited 24,99 a 30,99 € según el club, Multiclub Premium 36,99 € al mes | 30 € | Preaviso hasta el día 19 |
@@ -40,7 +40,7 @@ Con un pase deportivo no te atas a un solo gimnasio. Reservas clases o sesiones 
 
 Recibes cada mes créditos para clases y sesiones de gimnasio. Cancelas cuando quieras, y tu plan también funciona cuando viajas.
 
-- **Plan estándar:** 30 créditos por 49 € al mes en la mayoría de ciudades, 37 créditos por 59 € en Madrid y Barcelona. Hay planes más pequeños y más grandes en la app. Lee [Los créditos de ClassPass](/es/creditos-classpass/).
+- **Planes:** de 19 € al mes (11 créditos) a 199 € al mes (144 créditos); el de 37 créditos cuesta 59 €. Lee [Los créditos de ClassPass](/es/creditos-classpass/).
 - **Pruébalo primero:** 14 días gratis con 10 sesiones, para nuevos miembros. Lee [Probar ClassPass gratis](/es/prueba-classpass/).
 - **Darse de baja:** en cualquier momento, antes de la renovación. Lee [Cancelar o pausar ClassPass](/es/cancelar-classpass/).
 
