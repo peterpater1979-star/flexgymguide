@@ -116,11 +116,11 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 /* Foto's voor de fotokoppen: hier wisselen, dan verandert het op alle pagina's */
 .foto-classpass { --foto: url(/img/foto/classpass.webp); }
 .foto-gymketen { --foto: url(/img/foto/gymketen.webp); }
-.foto-neoness { --foto: url(/img/foto/neoness.webp); --foto-pos: center 30%; background-position: center 30%; }
-.fotobanner.smal.foto-neoness-2 { --foto: url(/img/foto/neoness-2.webp); height: 340px; background-position: 35% 70%; }
-.foto-magic-form { --foto: url(/img/foto/magic-form.webp); --foto-pos: 80% 35%; background-position: 80% 35%; }
+.foto-neoness { --foto: url(/img/foto/neoness-vrouw-latrekmachine.webp); --foto-pos: center 30%; background-position: center 30%; }
+.fotobanner.smal.foto-neoness-2 { --foto: url(/img/foto/neoness-vrouw-beenpers.webp); height: 340px; background-position: 35% 70%; }
+.foto-magic-form { --foto: url(/img/foto/magic-form-vrouw-loopband.webp); --foto-pos: 80% 35%; background-position: 80% 35%; }
 .fotobanner.smal.foto-magic-form { height: 340px; background-position: 85% 50%; }
-.foto-magic-form-pagina { --foto: url(/img/foto/magic-form-pagina.webp); background-position: 50% 40%; }
+.foto-magic-form-pagina { --foto: url(/img/foto/magic-form-vrouw-dumbbells.webp); background-position: 50% 40%; }
 .foto-wefit-club { --foto: url(/img/foto/wefit-club.webp); --foto-pos: center 38%; background-position: center 38%; }
 .foto-wefit-club-pagina { --foto: url(/img/foto/wefit-club-pagina.webp); background-position: 50% 60%; }
 .fotobanner.smal.foto-wefit-club { height: 340px; background-position: 50% 45%; }
@@ -165,8 +165,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-l-orange-bleue { --foto: url(/img/foto/l-orange-bleue.webp); --foto-pos: 50% 25%; background-position: 50% 25%; }
 .foto-ritm { --foto: url(/img/foto/ritm.webp); }
 .fotokop.foto-ritm { --foto: url(/img/foto/ritm-tegel.webp); --foto-pos: 50% 20%; background-position: 50% 20%; }
-.fotobanner.smal.foto-ritm-2 { --foto: url(/img/foto/ritm-2.webp); height: 340px; background-position: center 60%; }
-.fotobanner.smal.foto-ritm-3 { --foto: url(/img/foto/ritm-3.webp); height: 340px; background-position: center 55%; }
+.fotobanner.smal.foto-ritm-2 { --foto: url(/img/foto/ritm-champs-elysees-sprintbaan.webp); height: 340px; background-position: center 60%; }
+.fotobanner.smal.foto-ritm-3 { --foto: url(/img/foto/ritm-ternes-zone-hyrox.webp); height: 340px; background-position: center 55%; }
 .foto-gigafit { --foto: url(/img/foto/gigafit.webp); }
 .foto-liberty-gym { --foto: url(/img/foto/liberty-gym.webp); }
 .foto-big-gym { --foto: url(/img/foto/big-gym.webp); }
@@ -181,18 +181,18 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-youpila { --foto: url(/img/foto/youpila.webp); --foto-pos: center 60%; background-position: center 60%; }
 .foto-rostudios { --foto: url(/img/foto/rostudios.webp); }
 .foto-rostudios-reformer { --foto: url(/img/foto/rostudios-reformer.webp); }
-.foto-rostudios-tegel { --foto: url(/img/foto/rostudios-roform.webp); background-size: auto, 135% auto, auto; background-position: 0 0, 62% 100%, 0 0; }
-.foto-rostudios-bridge { --foto: url(/img/foto/rostudios-bridge.webp); background-position: center bottom; }
-.foto-rostudios-rocycle { --foto: url(/img/foto/rostudios-rocycle.webp); background-position: center 30%; }
-.foto-rostudios-roform { --foto: url(/img/foto/rostudios-roform.webp); background-position: center 100%; }
+.foto-rostudios-tegel { --foto: url(/img/foto/rostudios-reformer-pilates-omgekeerde-v.webp); background-size: auto, 135% auto, auto; background-position: 0 0, 62% 100%, 0 0; }
+.foto-rostudios-bridge { --foto: url(/img/foto/rostudios-reformer-pilates-brug.webp); background-position: center bottom; }
+.foto-rostudios-rocycle { --foto: url(/img/foto/rostudios-indoor-cycling-rook.webp); background-position: center 30%; }
+.foto-rostudios-roform { --foto: url(/img/foto/rostudios-reformer-pilates-omgekeerde-v.webp); background-position: center 100%; }
 @media (max-width: 640px) { .foto-rostudios-roform { background-position: center 62%; } }
 .foto-yttp { --foto: url(/img/foto/yttp.webp); background-position: center 35%; }
 .foto-yttp-2 { --foto: url(/img/foto/yttp-2.webp); --foto-pos: center 25%; }
 .foto-yttp-4 { --foto: url(/img/foto/yttp-4.webp); background-position: center 30%; }
 .foto-yttp-strength { --foto: url(/img/foto/yttp-strength.webp); --foto-pos: center 8%; }
 .foto-body-and-soul { --foto: url(/img/foto/body-and-soul.webp); --foto-pos: 50% 64%; background-position: 50% 64%; }
-.foto-body-and-soul-2 { --foto: url(/img/foto/body-and-soul-2.webp); background-position: center 40%; }
-.foto-body-and-soul-3 { --foto: url(/img/foto/body-and-soul-3.webp); background-position: center 68%; }
+.foto-body-and-soul-2 { --foto: url(/img/foto/body-and-soul-planks-trainerin.webp); background-position: center 40%; }
+.foto-body-and-soul-3 { --foto: url(/img/foto/body-and-soul-schlingentrainer.webp); background-position: center 68%; }
 .foto-classy-pilates { --foto: url(/img/foto/classy-pilates.webp); --foto-pos: center 40%; background-position: center 40%; }
 .foto-classy-pilates-2 { --foto: url(/img/foto/classy-pilates-2.webp); --foto-pos: center 50%; background-position: center 50%; }
 .foto-classy-pilates-3 { --foto: url(/img/foto/classy-pilates-3.webp); --foto-pos: center 60%; background-position: center 60%; }
@@ -205,10 +205,10 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-jetts-2 { --foto: url(/img/foto/jetts-2.webp); --foto-pos: center 12%; background-position: center 12%; }
 .foto-drops-barre { --foto: url(/img/foto/drops-barre.webp); background-position: center 72%; }
 .foto-drops-barre-2 { --foto: url(/img/foto/drops-barre-2.webp); --foto-pos: center 35%; }
-.foto-open-studios-berlin { --foto: url(/img/foto/open-studios-berlin.webp); --foto-pos: center 40%; background-position: center 40%; }
+.foto-open-studios-berlin { --foto: url(/img/foto/open-studios-berlin-core-training-matte.webp); --foto-pos: center 40%; background-position: center 40%; }
 .foto-go-health-clubs { --foto: url(/img/foto/go-health-clubs.webp); }
 .foto-dutch-gym { --foto: url(/img/foto/dutch-gym.webp); }
-.foto-fit20 { --foto: url(/img/foto/fit20.webp); background-position: center 30%; }
+.foto-fit20 { --foto: url(/img/foto/fit20-trainer-begleitet-frau-krafttraining.webp); background-position: center 30%; }
 .foto-the-crunch { --foto: url(/img/foto/the-crunch.webp); }
 .foto-sportfondsen { --foto: url(/img/foto/sportfondsen.webp); }
 .foto-on-air { --foto: url(/img/foto/on-air.webp); }
@@ -350,8 +350,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 /* JOHN REED: tegel en bovenkant pagina's = clubhal, tweede foto op de aanbiederpagina = gang met street art (persfoto's JOHN REED / RSG Group, credit "JOHN REED" alleen op de pagina's) */
 .foto-john-reed-pagina { --foto: url(/img/foto/john-reed-pagina.webp); }
 /* all inclusive Fitness: tegel en bovenkant pagina's = sledebaan, tweede foto op de aanbiederpagina = lounge (foto's all inclusive Fitness, credit alleen op de pagina's) */
-.foto-all-inclusive-fitness { --foto: url(/img/foto/all-inclusive-fitness.webp); }
-.foto-all-inclusive-fitness-pagina { --foto: url(/img/foto/all-inclusive-fitness-pagina.webp); }
+.foto-all-inclusive-fitness { --foto: url(/img/foto/all-inclusive-fitness-sled-kunstrasen.webp); }
+.foto-all-inclusive-fitness-pagina { --foto: url(/img/foto/all-inclusive-fitness-lounge-eingang.webp); }
 /* ClassPass: foto's uit de mediakit van ClassPass, verspreid over de eigen ClassPass-pagina's (credit alleen op de pagina's, tegels houden classpass.jpg) */
 .foto-classpass-yoga_01 { --foto: url(/img/foto/classpass-yoga_01.webp); }
 .foto-classpass-cycling_02 { --foto: url(/img/foto/classpass-cycling_02.webp); }
@@ -488,3 +488,4 @@ footer :focus-visible { outline-color: #fff; }
 @media (max-width: 640px) { .galerie { grid-template-columns: repeat(2, 1fr); gap: .4rem; } }
 @media (min-width: 641px) { .fotobanner.smal.met-img.h340 { height: 340px; } .fotobanner.smal.met-img.h300 { height: 300px; } }
 @media (max-width: 640px) { .fotobanner.smal.korter-mob { height: 200px; } }
+@media (min-width: 641px) { .fotobanner.smal.met-img.h340 { height: 340px; } }

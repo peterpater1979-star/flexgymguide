@@ -10,7 +10,7 @@ crumb: "Open Studios Berlin"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal foto-open-studios-berlin" role="img" aria-label="Training auf der Matte im Studio"></div>
+<div class="fotobanner smal met-img" style="--pos: center 40%"><img src="/img/foto/open-studios-berlin-core-training-matte.webp" alt="Frauen trainieren Core-Übungen im Unterarmstütz auf Matten, Schwarz-Weiß-Foto" width="1000" height="563"></div>
 
 Open Studios Berlin, kurz OPEN, ist ein Boutique-Anbieter für Yoga, Pilates und Red-Light-Kurse mit 7 Studios in Berlin. Du buchst die Kurse online und kannst mit einer Karte in allen Studios trainieren.
 

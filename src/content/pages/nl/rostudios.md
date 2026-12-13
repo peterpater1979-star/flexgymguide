@@ -10,7 +10,7 @@ crumb: "Rostudios"
 kicker: "Aanbieder: boutique studio"
 ---
 
-<div class="fotobanner smal foto-rostudios-roform" role="img" aria-label="Reformer pilates"><span class="fotocredit">Foto: Maria Charizani</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 100%"><img src="/img/foto/rostudios-reformer-pilates-omgekeerde-v.webp" alt="Reformer pilates: vrouw in omgekeerde V-houding op de reformer" width="1000" height="595"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 Rostudios is een boutique studio met twee soorten lessen: Rocycle, indoor cycling op muziek, en Roform, een les op de reformer die op pilates lijkt. Het merk heette eerst Rocycle en heeft studio's in Nederland, België en Duitsland. Je boekt alles in de app van Rostudios, met een Unlimited-lidmaatschap of per les.
 
@@ -68,7 +68,7 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 
 De studio's in Amsterdam zijn elke dag open van 6.30 tot 21.15 uur. Er komen meer studio's bij. Het actuele overzicht zie je op de site van Rostudios.
 
-<div class="fotobanner smal foto-rostudios-rocycle" role="img" aria-label="Indoor cycling in de studio"><span class="fotocredit">Foto: Munbaik</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 30%"><img src="/img/foto/rostudios-indoor-cycling-rook.webp" alt="Vrouw op een spinningfiets in rook en lichteffecten tijdens een indoor cyclingles" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: Munbaik</span></div>
 
 <h2 id="prijzen">Lidmaatschap, credits en losse lessen</h2>
 
@@ -123,7 +123,7 @@ De prijzen verschillen per stad. Unlimited kost overal hetzelfde, de credits en 
 
 In Utrecht en Groningen kost het 8-lessen-lidmaatschap per jaar (13 cycli) € 936 en het 4-lessen-lidmaatschap € 520. Dat is € 9,00 en € 10,00 per les. Unlimited (€ 1.027 per jaar) loont daar pas als je meer dan 8 keer per 28 dagen gaat.
 
-<div class="fotobanner smal foto-rostudios-bridge" role="img" aria-label="Reformer pilates, brug"><span class="fotocredit">Foto: Maria Charizani</span></div>
+<div class="fotobanner smal met-img" style="--pos: center bottom"><img src="/img/foto/rostudios-reformer-pilates-brug.webp" alt="Vrouw in brugpositie met één been omhoog op een reformer" width="1300" height="539" loading="lazy"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 <h2 id="opzeggen">Opzeggen</h2>
 

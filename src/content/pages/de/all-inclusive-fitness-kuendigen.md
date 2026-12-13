@@ -10,7 +10,7 @@ crumb: "all inclusive Fitness kündigen"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-all-inclusive-fitness" role="img" aria-label="Fitnessstudio"><span class="fotocredit">© all inclusive Fitness</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 50%"><img src="/img/foto/all-inclusive-fitness-sled-kunstrasen.webp" alt="Trainingsbahn mit Kunstrasen und Schlitten im all inclusive Fitness Studio" width="900" height="600"><span class="fotocredit">© all inclusive Fitness</span></div>
 
 Bei all inclusive Fitness, kurz AI Fitness, hängt die Kündigung von deinem Tarif ab: Es gibt eine Mindestlaufzeit von 1, 12 oder 23 Monaten. Danach läuft der Vertrag weiter und du kündigst mit einer Frist von einem Monat. Hier steht, wie du kündigst und worauf du achten solltest.
 

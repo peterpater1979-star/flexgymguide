@@ -47,7 +47,7 @@ RITM offre une séance d’essai dans chacun de ses clubs. Tu réserves ton cré
 
 Avec les deux abonnements, tu as accès à tous les clubs RITM de ta ville (6 à Paris, 2 à Nantes), à tous les espaces sportifs et aux cours collectifs, sauf les cours ROD (et à Nantes les cours Aqua). Tu réserves tes cours dans l’application RITM. Tu paies chaque semaine : à Paris, Liberté revient donc à environ 130 € par mois, à Nantes à environ 69 €. En plus de l’abonnement, tu paies 90 € de frais d’inscription. Tu t’inscris directement au club.
 
-<div class="fotobanner smal foto-ritm-2" role="img" aria-label="Espace fonctionnel avec piste de sprint chez RITM Champs-Élysées"><span class="fotocredit">© RITM sportclub</span></div>
+<div class="fotobanner smal met-img h340" style="--pos: center 60%"><img src="/img/foto/ritm-champs-elysees-sprintbaan.webp" alt="Zone fonctionnelle avec piste de sprint verte au club RITM Champs-Élysées" width="1000" height="667" loading="lazy"><span class="fotocredit">© RITM sportclub</span></div>
 
 <h2 id="pass">Les pass, sans abonnement</h2>
 
@@ -91,7 +91,7 @@ Pour quelques semaines seulement, un pass est plus simple. Dès que tu restes pl
 
 ROD, ce sont des cours à haute intensité en petits groupes : HYROX Training, bootcamp, cross-training. Ces cours ne sont pas compris dans l’abonnement : tu prends l’option Club ROD - HYROX en plus. À Paris, les cours ROD ont lieu à Ternes, Champs-Élysées, La Motte-Picquet et Saint-Germain.
 
-<div class="fotobanner smal foto-ritm-3" role="img" aria-label="Espace HYROX chez RITM Ternes"><span class="fotocredit">© RITM sportclub</span></div>
+<div class="fotobanner smal met-img h340" style="--pos: center 55%"><img src="/img/foto/ritm-ternes-zone-hyrox.webp" alt="Espace HYROX Training Club au club RITM Ternes" width="1000" height="667" loading="lazy"><span class="fotocredit">© RITM sportclub</span></div>
 
 <h2 id="profil">Quelle formule pour quel profil ?</h2>
 

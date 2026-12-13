@@ -11,7 +11,7 @@ kicker: "Anbieter: Fitnesskette"
 zoekwoorden: "AI Fitness, ai-fitness"
 ---
 
-<div class="fotobanner smal foto-all-inclusive-fitness" role="img" aria-label="Fitnessstudio"><span class="fotocredit">© all inclusive Fitness</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 50%"><img src="/img/foto/all-inclusive-fitness-sled-kunstrasen.webp" alt="Trainingsbahn mit Kunstrasen und Schlitten im all inclusive Fitness Studio" width="900" height="600"><span class="fotocredit">© all inclusive Fitness</span></div>
 
 all inclusive Fitness, kurz AI Fitness, ist eine Fitnesskette mit über 200 Studios in Deutschland, vor allem in Nordrhein-Westfalen, Bayern, Niedersachsen und im Rhein-Main-Gebiet. Die Studios sind klassische Gyms mit Geräten, Freihanteln und Kursraum. Je nach Studio kommen zum Beispiel Sauna, Solarium und Massage dazu.
 
@@ -34,7 +34,7 @@ all inclusive Fitness, kurz AI Fitness, ist eine Fitnesskette mit über 200 Stud
 
 <p class="klein">Preise und Bedingungen ändern sich regelmäßig. Prüfe die aktuellen Angaben immer bei all inclusive Fitness.</p>
 
-<div class="fotobanner smal foto-all-inclusive-fitness-pagina" role="img" aria-label="Fitnessstudio"><span class="fotocredit">© all inclusive Fitness</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 50%"><img src="/img/foto/all-inclusive-fitness-lounge-eingang.webp" alt="Lounge mit Sofas und Logo im Eingangsbereich eines all inclusive Fitness Studios" width="1000" height="666" loading="lazy"><span class="fotocredit">© all inclusive Fitness</span></div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.ai-fitness.de/preise">Preise bei all inclusive Fitness</a>

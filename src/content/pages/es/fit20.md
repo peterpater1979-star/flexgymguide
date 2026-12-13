@@ -10,7 +10,7 @@ crumb: "fit20"
 kicker: "Proveedor: entrenamiento personal"
 ---
 
-<div class="fotobanner smal foto-fit20" role="img" aria-label="Un entrenador acompaña a una mujer sonriente en un ejercicio de fuerza en un estudio de fit20"></div>
+<div class="fotobanner smal met-img" style="--pos: center 30%"><img src="/img/foto/fit20-trainer-begleitet-frau-krafttraining.webp" alt="Un entrenador acompaña a una mujer sonriente en un ejercicio de fuerza en un estudio de fit20" width="1000" height="667"></div>
 
 fit20 es entrenamiento personal en un estudio pequeño: una vez por semana entrenas 20 minutos de fuerza, siempre con un entrenador a tu lado. Tienes una cita fija cada semana y entrenas con ropa de calle. fit20 es una franquicia: cada estudio es de un empresario propio y fija sus propias condiciones, así que la baja depende de tu estudio.
 

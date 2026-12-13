@@ -10,7 +10,7 @@ crumb: "fit20"
 kicker: "Anbieter: Personal Training"
 ---
 
-<div class="fotobanner smal foto-fit20" role="img" aria-label="Ein Trainer begleitet eine lächelnde Frau beim Krafttraining an einem Gerät in einem fit20 Studio"></div>
+<div class="fotobanner smal met-img" style="--pos: center 30%"><img src="/img/foto/fit20-trainer-begleitet-frau-krafttraining.webp" alt="Ein Trainer begleitet eine lächelnde Frau beim Krafttraining an einem Gerät in einem fit20 Studio" width="1000" height="667"></div>
 
 fit20 ist Personal Training in einem kleinen Studio: Einmal pro Woche trainierst du 20 Minuten Kraft, immer mit einem Trainer an deiner Seite. Du hast einen festen Termin pro Woche und trainierst in normaler Kleidung. fit20 ist ein Franchise: Jedes Studio gehört einem eigenen Unternehmer, daher kann es Unterschiede zwischen den Studios geben.
 
