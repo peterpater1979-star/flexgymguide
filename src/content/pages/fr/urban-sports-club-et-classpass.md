@@ -5,7 +5,7 @@ path: "/fr/urban-sports-club-et-classpass/"
 description: "Urban Sports Club et ClassPass côte à côte : prix fixe avec check-ins ou crédits par cours, prix, résiliation, pause et étranger. Ce qui correspond à ta façon de t’entraîner."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Urban Sports Club et ClassPass"
 kicker: "Guide"
 ---
@@ -34,6 +34,39 @@ Urban Sports Club et ClassPass sont deux pass sport : avec un seul abonnement, t
 **Urban Sports Club** compte en visites. Tu sais à l’avance combien de fois tu peux t’entraîner, et les lieux accessibles dépendent de ta formule. Chaque lieu fixe lui-même combien de fois tu peux y aller.
 
 **ClassPass** compte en crédits. Un cours calme en journée coûte souvent moins de crédits qu’un cours populaire le soir. C’est donc toi qui choisis : plus de cours bon marché ou moins de cours chers. Lis [Les crédits ClassPass](/fr/credits-classpass/).
+
+<h2 id="annee">Combien tu paies en un an</h2>
+
+Les deux pass sont sans engagement. Sur douze mois, avec les prix de Paris de décembre 2026 :
+
+| Formule | Par mois | Sur 12 mois | Ce qui est inclus |
+| --- | --- | --- | --- |
+| **Urban Sports Club Essential** | 35 € | 420 € | 4 visites par mois |
+| **Urban Sports Club Classic** | 75 € | 900 € | 10 visites par mois, la plus choisie |
+| **Urban Sports Club Premium** | 115 € | 1 380 € | 14 visites, plus de lieux |
+| **Urban Sports Club Max** | 165 € | 1 980 € | 18 visites, le plus de lieux |
+| **ClassPass, formule standard à Paris** | 75 € | 900 € | 47 crédits |
+
+Urban Sports Club propose aussi des durées de 1 ou 2 ans à un prix mensuel plus bas ; tout est détaillé dans notre [guide d’Urban Sports Club](/fr/urban-sports-club/). Pour ClassPass, le prix dépend de ta ville et de la formule choisie ; les autres formules sont sur [la page ClassPass](/fr/classpass/).
+
+<h2 id="profils">Quel pass pour quel profil ?</h2>
+
+| Tu … | Plutôt | Pourquoi |
+| --- | --- | --- |
+| t’entraînes une fois par semaine | **Urban Sports Club Essential** | 4 visites par mois à prix fixe |
+| veux 2 à 3 séances par semaine, dans plusieurs lieux | **Urban Sports Club Classic** | 10 visites par mois, sans calculer de crédits |
+| veux choisir toi-même ce que tu dépenses | **ClassPass** | Les crédits par cours varient selon le studio et l’heure |
+| voyages souvent | **ClassPass** | Plus de 2 500 villes dans 31 pays |
+| veux t’entraîner aussi chez toi | **Urban Sports Club** | Vidéos incluses dans toutes les formules |
+| veux d’abord essayer | **ClassPass** | Essai gratuit de 14 jours avec 10 séances |
+
+<h2 id="liste">Liste avant de choisir</h2>
+
+- [ ] Combien de fois par mois t’entraînes-tu vraiment ?
+- [ ] Les lieux que tu vises sont-ils sur les deux applis ? Regarde avant de t’inscrire.
+- [ ] Si tu vas trois fois par semaine dans la même salle, vérifie l’abonnement de la salle.
+- [ ] Quand est le renouvellement ? Urban Sports Club : préavis de 3 jours ; ClassPass : au moins 48 heures avant.
+- [ ] Voyages-tu ? ClassPass fonctionne à l’étranger.
 
 <h2 id="pour-qui">Lequel te correspond ?</h2>
 

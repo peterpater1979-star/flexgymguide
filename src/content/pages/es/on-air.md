@@ -4,7 +4,7 @@ path: "/es/on-air/"
 description: "Todo sobre ON AIR Fitness en España: gimnasios en Madrid, Barcelona, Málaga y Valencia, cuotas Essential, Original y Ultra sin permanencia, 4 semanas de preaviso y matrícula."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "ON AIR"
 kicker: "Proveedor: gimnasio"
 ---
@@ -25,7 +25,7 @@ ON AIR Fitness es una cadena francesa de gimnasios grandes y de gama alta, con m
 | **Probar** | <span class="ja" aria-hidden="true">✓</span> Sesión de prueba con cita previa |
 | **Varios gimnasios** | <span class="ja" aria-hidden="true">✓</span> Acceso a todos los clubes ON AIR |
 
-<p class="klein">Fuente: <a href="https://www.onairfitness.es/suscripciones/">onairfitness.es</a> y sus condiciones generales (noviembre de 2026). Comprueba siempre la información actual con ON AIR.</p>
+<p class="klein">Fuente: <a href="https://www.onairfitness.es/suscripciones/">onairfitness.es</a> y sus condiciones generales (diciembre de 2026, precios sin cambios). Comprueba siempre la información actual con ON AIR.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.onairfitness.es/">Ir a la web de ON AIR</a>
@@ -40,6 +40,45 @@ ON AIR Fitness es una cadena francesa de gimnasios grandes y de gama alta, con m
 | **Ultra** | 43,96 € | 10,99 € | Como Original, y compartes tu tarjeta con alguien de tu casa |
 
 Pagas cada 4 semanas, es decir, 13 veces al año. Además pagas 30 € de matrícula y 10 € al año de garantía del material.
+
+<h2 id="ano">Cuánto pagas en un año</h2>
+
+Pagas cada 4 semanas, 13 cuotas al año. A eso se suman 30 € de matrícula y 10 € al año de garantía del material. El cálculo con los precios de la web:
+
+| | Essential | Original | Ultra |
+| --- | --- | --- | --- |
+| **Cuota cada 4 semanas** | 31,96 € | 39,96 € | 43,96 € |
+| **13 cuotas** | 415,48 € | 519,48 € | 571,48 € |
+| **Primer año con matrícula y garantía** | 455,48 € | 559,48 € | 611,48 € |
+| **Media al mes (primer año)** | unos 38 € | unos 47 € | unos 51 € |
+| **Segundo año (13 cuotas y garantía)** | 425,48 € | 529,48 € | 581,48 € |
+
+Como la cuota es cada 4 semanas y no cada mes, el año tiene una cuota más que 12. Si comparas con un gimnasio que cobra mensualmente, usa la media al mes de la tabla.
+
+<h2 id="perfil">¿Qué cuota te conviene?</h2>
+
+| Tu caso | Cuota | Por qué |
+| --- | --- | --- |
+| Entrenas solo en libre acceso y no necesitas más | **Essential** | Acceso ilimitado a todos los clubes, la más barata |
+| Quieres servicios extra | **Original** | Servicios extra según el club; pregunta cuáles en el tuyo |
+| Vives con alguien que también entrenaría | **Ultra** | Puedes compartir la tarjeta con una persona de tu hogar |
+| No sabes si te quedarás | cualquiera: no hay permanencia | Te das de baja con 4 semanas de preaviso |
+
+<h2 id="clubes">Cómo son los clubes</h2>
+
+- **Tamaño:** de 900 a 5.000 m², según ON AIR.
+- **Equipamiento:** máquinas de marcas como Technogym, Hammer Strength, Eleiko, Life Fitness y Gym80.
+- **Zonas:** fuerza, musculación guiada, cardio, boxeo, halterofilia y un espacio para mujeres con máquinas pensadas para ellas.
+- **Clases colectivas:** algunos gimnasios ofrecen zumba, yoga, pilates, body pump y RPM; no todos.
+- **Duchas y taquillas individuales**, gratis, y una app para tus programas y seguimiento.
+
+<h2 id="lista">Lista antes de apuntarte</h2>
+
+- [ ] Has reservado una sesión de prueba con cita previa en tu gimnasio
+- [ ] Sabes qué clubes te quedan a mano (Madrid y Barcelona tienen uno cada una)
+- [ ] Has comprobado si tu club ofrece clases colectivas, si las quieres
+- [ ] Has leído las condiciones sobre matrícula (30 €) y garantía del material (10 € al año)
+- [ ] Sabes cómo darte de baja: área de socio o carta certificada, 4 semanas de preaviso
 
 <h2 id="ciudades">¿En qué ciudades?</h2>
 
@@ -112,6 +151,34 @@ No. Las cuotas son sin permanencia: te das de baja con 4 semanas de preaviso.
 <summary>¿Cuánto cuesta ON AIR?</summary>
 
 Essential cuesta 31,96 €, Original 39,96 € y Ultra 43,96 € cada 4 semanas, más 30 € de matrícula y 10 € al año de garantía del material (noviembre de 2026).
+
+</details>
+
+<details>
+<summary>¿Cuánto pago al año en ON AIR?</summary>
+
+En el primer año, 455,48 € con Essential, 559,48 € con Original y 611,48 € con Ultra, incluidas 13 cuotas, la matrícula de 30 € y la garantía de 10 € (diciembre de 2026).
+
+</details>
+
+<details>
+<summary>¿Puedo probar ON AIR antes de apuntarme?</summary>
+
+Sí: puedes reservar una sesión de prueba con cita previa en tu gimnasio desde la web de ON AIR.
+
+</details>
+
+<details>
+<summary>¿Puedo entrenar en todos los clubes?</summary>
+
+Sí. Con la tarjeta tienes acceso ilimitado a todos los clubes ON AIR.
+
+</details>
+
+<details>
+<summary>¿Hay clases colectivas?</summary>
+
+Algunos gimnasios ofrecen clases como zumba, yoga, pilates, body pump y RPM, pero no todos. Pregunta en el tuyo.
 
 </details>
 

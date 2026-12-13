@@ -4,7 +4,7 @@ path: "/es/l-orange-bleue/"
 description: "Todo sobre L’Orange bleue en España: gimnasios en Madrid, Barcelona y Valencia, cuotas START, BOOST y PRIME, pack de inicio, descuento para estudiantes, sesión de prueba y la baja."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "L’Orange bleue"
 kicker: "Proveedor: gimnasio"
 ---
@@ -24,7 +24,7 @@ L’Orange bleue es una cadena francesa de gimnasios, con unos 400 gimnasios en 
 | **Pack de inicio** | 60 €, gratis para estudiantes |
 | **Probar** | <span class="ja" aria-hidden="true">✓</span> Primera sesión gratis |
 
-<p class="klein">Fuente: <a href="https://www.lorangebleue.es/tarifas/">lorangebleue.es</a> (noviembre de 2026). El precio puede variar según el gimnasio. Comprueba siempre la información actual con tu gimnasio.</p>
+<p class="klein">Fuente: <a href="https://www.lorangebleue.es/tarifas/">lorangebleue.es</a> (diciembre de 2026, precios sin cambios). El precio puede variar según el gimnasio. Comprueba siempre la información actual con tu gimnasio.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.lorangebleue.es/">Ir a la web de L’Orange bleue</a>
@@ -44,13 +44,60 @@ Todas las cuotas incluyen las clases colectivas ilimitadas, un entrenador en la 
 
 <div class="fotobanner smal foto-l-orange-bleue-2" role="img" aria-label="Sala de fitness con cintas de correr y bicicletas"></div>
 
+<h2 id="ano">Cuánto pagas</h2>
+
+Pagas cada 4 semanas, 13 veces al año, más 60 € de pack de inicio (gratis para estudiantes). El cálculo con los precios de la web:
+
+| | START | BOOST | PRIME |
+| --- | --- | --- | --- |
+| **Cuota cada 4 semanas** | 40 € | 45 € | 45 € |
+| **Primer año con pack de inicio** | 580 € | 645 € | 645 € |
+| **Permanencia** | 1 año | 1 año | 2 años |
+| **Total de la permanencia** | 580 € | 645 € | 1.230 € |
+| **Media al mes (primer año)** | unos 48 € | unos 54 € | unos 54 € |
+
+Si estudias, el pack de inicio es gratis y tienes un descuento de hasta 5 € en cada pago con el carné de estudiante (no acumulable con la oferta del momento). Con START, el primer año te sale entonces en 520 € antes del descuento.
+
+Si te vas antes de que acabe la permanencia, sigues pagando hasta el final, salvo motivos médicos o un traslado de trabajo a más de 20 km. Piénsalo antes de firmar PRIME: son dos años seguidos.
+
+<h2 id="que-incluye">Qué incluye cada cuota</h2>
+
+| | START | BOOST | PRIME |
+| --- | --- | --- | --- |
+| **Clases dirigidas ilimitadas** | <span class="ja" aria-hidden="true">✓</span> | <span class="ja" aria-hidden="true">✓</span> | <span class="ja" aria-hidden="true">✓</span> |
+| **Entrenador en la sala y app** | <span class="ja" aria-hidden="true">✓</span> | <span class="ja" aria-hidden="true">✓</span> | <span class="ja" aria-hidden="true">✓</span> |
+| **Planes de entrenamiento** | Estándar | 4 al año, personalizados | Personalizados, ilimitados |
+| **Análisis corporal (bioimpedancia)** | No | 1 al año | 4 al año |
+| **Tienda** | No | 20 € | −10 % |
+| **Invitar a un amigo** | No | 1 vez al mes | Sí, como BOOST |
+| **Pausa de suscripción** | No | No | 4 semanas |
+| **Seguimiento nutricional y recetas** | No | No | <span class="ja" aria-hidden="true">✓</span> |
+
+<h2 id="perfil">¿Qué cuota te conviene?</h2>
+
+| Tu caso | Cuota | Por qué |
+| --- | --- | --- |
+| Quieres clases y un entrenador en la sala, sin extras | **START** | La más barata y la permanencia es de solo un año |
+| Quieres un plan personal y seguir tu composición corporal | **BOOST** | 4 planes al año y un análisis corporal, por 5 € más |
+| Estás seguro de quedarte dos años y quieres seguimiento y pausa | **PRIME** | Planes ilimitados, 4 análisis al año y 4 semanas de pausa |
+| No quieres permanencia | **otra opción** | Pregunta en tu gimnasio si hay una opción sin permanencia |
+| Eres estudiante | **START o BOOST** | Pack de inicio gratis y horario ampliado de 6:00 a 23:00 |
+
+<h2 id="lista">Lista antes de firmar</h2>
+
+- [ ] Has hecho tu primera sesión gratis en el gimnasio
+- [ ] Has confirmado qué cuota te corresponde y la permanencia (1 o 2 años)
+- [ ] Sabes qué clases hay en tu gimnasio y a qué horas
+- [ ] Has preguntado si hay un horario ampliado en tu gimnasio (los estudiantes tienen de 6:00 a 23:00 según la web)
+- [ ] Sabes cómo darte de baja: burofax o carta certificada, con 4 semanas de preaviso
+
 <h2 id="ciudades">¿En qué ciudades?</h2>
 
 | Ciudad | Gimnasios |
 | --- | --- |
 | [Madrid](/es/madrid/) | Cuatro Caminos, Ciudad Lineal, Valverde y Vicálvaro, y Fuenlabrada |
 | [Barcelona](/es/barcelona/) | Nou Barris y Guinardó |
-| [Valencia](/es/valencia/) | La Zaidía |
+| [Valencia](/es/valencia/) | La Zaidía y Extramuros |
 | Castellón de la Plana | Un gimnasio |
 
 Todos los gimnasios están en [lorangebleue.es](https://www.lorangebleue.es/nuestros-gimnasios/).
@@ -116,6 +163,27 @@ Las cuotas de la web tienen permanencia: START y BOOST de un año, PRIME de dos 
 <summary>¿Cuánto cuesta L’Orange bleue?</summary>
 
 START cuesta 40 €, BOOST y PRIME 45 € cada 4 semanas, más 60 € de pack de inicio (noviembre de 2026).
+
+</details>
+
+<details>
+<summary>¿Cuánto pago en el primer año?</summary>
+
+Con START, 580 €; con BOOST o PRIME, 645 €. Es el cálculo de 13 pagos de 4 semanas más 60 € de pack de inicio (diciembre de 2026). Si estudias, el pack de inicio es gratis.
+
+</details>
+
+<details>
+<summary>¿Qué diferencia hay entre START, BOOST y PRIME?</summary>
+
+START tiene planes de entrenamiento estándar. BOOST añade 4 planes personalizados al año, un análisis corporal y 20 € en la tienda. PRIME añade planes ilimitados, 4 análisis al año, −10 % en la tienda, una pausa de 4 semanas y seguimiento nutricional, pero con permanencia de dos años.
+
+</details>
+
+<details>
+<summary>¿Puedo ir a cualquier gimnasio?</summary>
+
+La web habla de acceso a más de 400 clubes. Pregunta en tu gimnasio qué reglas se aplican al entrenar en otro.
 
 </details>
 
