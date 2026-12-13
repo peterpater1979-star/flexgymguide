@@ -5,7 +5,7 @@ path: "/de/erstes-training/"
 description: "Zum ersten Mal in ein neues Studio oder Fitnessstudio? Was du für Yoga, Boxen, Spinning und Krafttraining mitnimmst und wie der erste Besuch abläuft."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Dein erstes Training"
 kicker: "Ratgeber"
 ---
@@ -71,6 +71,46 @@ Schuhe mit flacher, fester Sohle für Kniebeugen und Heben. Ein Handtuch für di
 4. **Starte auf deinem Niveau.** Niemand erwartet, dass du im ersten Kurs mit den Stammgästen mithältst.
 5. **Prüfe die Stornoregeln.** Mit einem Sportpass oder Probetraining kann eine späte Absage Credits oder eine Gebühr kosten.
 
+<h2 id="ablauf">So läuft dein erster Besuch ab</h2>
+
+| Schritt | Im Gym | In einem Kurs im Studio |
+| --- | --- | --- |
+| **Vorher** | Öffnungszeiten und Probetraining-Regeln prüfen, Termin vereinbaren, wenn nötig | Kurs buchen, Stornoregeln lesen, Ort in der Karte nachsehen |
+| **Ankommen** | Am Empfang melden, Spind suchen, Einweisung abfragen | Zehn Minuten früher da sein, einchecken, Matte oder Rad zuweisen lassen |
+| **Training** | Erst aufwärmen, dann Geräte der Reihe nach, beim Personal nachfragen | Hinten im Raum anfangen, leichtere Varianten nutzen, Pausen erlaubt |
+| **Danach** | Geräte abwischen, Hanteln zurücklegen, Fragen zu Vertrag und Preis notieren | Matte abwischen, Fragen an den Trainer, nächsten Kurs gleich buchen |
+
+<h2 id="etikette">Kleine Regeln, die jeder im Gym kennt</h2>
+
+- **Geräte abwischen**, wenn du fertig bist, mit dem Handtuch oder den Tüchern vor Ort.
+- **Hanteln und Scheiben zurücklegen.** Das sparst du anderen viel Zeit.
+- **Nicht blockieren.** Wenn du zwischen den Sätzen am Handy bist, lass andere zwischendurch ans Gerät.
+- **Fragen ist erlaubt.** Wenn du ein Gerät nicht kennst, frag das Personal. Niemand erwartet, dass du alles weißt.
+- **Handy leise stellen**, besonders im Kurs.
+
+<h2 id="packliste">Checkliste für deine Tasche</h2>
+
+- [ ] Sportkleidung und passende Schuhe
+- [ ] Trinkflasche, gefüllt
+- [ ] Kleines Handtuch
+- [ ] Vorhängeschloss für den Spind
+- [ ] Handy mit Buchung oder Mitgliedschaft in der App
+- [ ] Ausweis oder Vertragsunterlagen, falls du ein Probetraining machst
+- [ ] Kleingeld oder Karte für Getränke und Spind
+- [ ] Wechselkleidung, falls du danach duschst
+
+<h2 id="probetraining">Fragen für dein Probetraining</h2>
+
+Nutzt du ein Probetraining, um ein Studio auszuwählen, stell diese Fragen, bevor du etwas unterschreibst:
+
+1. Wie hoch sind Monatsbeitrag und Startgebühr, und was kommt später dazu?
+2. Wie lange läuft der Vertrag, und wie kündige ich?
+3. Gibt es Zeiten, zu denen es sehr voll ist?
+4. Ist ein Kurs- oder Sauna-Angebot enthalten, oder kostet es extra?
+5. Kann ich pausieren, wenn ich verreise oder krank bin?
+
+Mehr dazu, wie du Verträge vergleichst, steht auf unserer Seite zu [Fitnessstudios ohne Vertrag](/de/fitnessstudio-ohne-vertrag/).
+
 <h2 id="ausruestung">Noch etwas nötig?</h2>
 
 Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
@@ -112,6 +152,20 @@ Nein. Bequeme Kleidung, in der du dich bewegen und schwitzen kannst, reicht für
 <summary>Kann ich im Studio duschen?</summary>
 
 Die meisten Fitnessstudios und viele Studios haben Duschen, aber nicht alle. Schau vorher auf der Studioseite in der App oder auf der Website nach.
+
+</details>
+
+<details>
+<summary>Wie lange dauert ein erster Besuch?</summary>
+
+Plane für ein Gym eine Stunde ein, inklusive Ankommen, Umziehen und Einweisung. Ein Kurs dauert meist 45 bis 60 Minuten, dazu kommen zehn Minuten früher Ankommen und Umziehen.
+
+</details>
+
+<details>
+<summary>Muss ich im Kurs jemanden kennen?</summary>
+
+Nein. Die meisten Kurse sind offen für Einsteiger, und viele Teilnehmende kommen allein. Sag dem Trainer, dass du neu bist, dann achtet er auf dich.
 
 </details>
 
