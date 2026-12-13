@@ -146,7 +146,7 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 | | ClassPass | Basic-Fit |
 | --- | --- | --- |
 | **Tipo** | Pase deportivo con créditos | Gimnasio económico |
-| **Precio** | Desde 19 € al mes (11 créditos) hasta 199 € (144 créditos); 59 € por 37 créditos | Desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 € |
+| **Precio** | Plan estándar 59 € al mes (37 créditos); otros planes de 19 € (11 créditos) a 199 € (144 créditos) | Desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 € |
 | **Permanencia** | Ninguna, cancelas cuando quieras | Un año, o Flex con 4 semanas de preaviso |
 | **Probar** | <span class="ja" aria-hidden="true">✓</span> 14 días gratis, 10 sesiones | Según el club |
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Sí, en 31 países | Con Premium o Ultimate, en todos los clubes de 6 países |
@@ -166,7 +166,7 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 
 ## ClassPass en Málaga
 
-En Málaga, los planes van de 19 € al mes (11 créditos) a 199 € (144 créditos), con 59 € por 37 créditos, y puedes probar 14 días gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
+En Málaga, el plan estándar cuesta 59 € al mes por 37 créditos (los planes van de 19 € con 11 créditos a 199 € con 144 créditos), y puedes probar 14 días gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
 
 <details class="lees-meer">
 <summary>Leer más</summary>

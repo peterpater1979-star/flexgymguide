@@ -21,7 +21,7 @@ Los nuevos miembros pueden probar ClassPass primero. Visitas varios estudios y g
 | **Qué recibes** | En España, 10 entrenamientos, una vez por estudio. Lo que no uses caduca al final |
 | **Cuánto dura** | En España, 14 días |
 | **¿Gratis?** | En España, sí. En algunas otras zonas es un descuento en tu primer periodo |
-| **Después** | Pasas automáticamente a un plan mensual que varía según la ciudad: en Madrid, Valencia, Sevilla y Málaga ahora hay planes de 19 € (11 créditos) a 199 € (144 créditos) al mes, con 59 € por 37 créditos |
+| **Después** | Pasas automáticamente al plan estándar: en las ciudades españolas con página en FlexGymGuide son 37 créditos por 59 € al mes (diciembre de 2026). También hay planes de 19 € (11 créditos) a 199 € (144 créditos) |
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-prueba-classpass">Prueba 10 sesiones gratis en 14 días</a>

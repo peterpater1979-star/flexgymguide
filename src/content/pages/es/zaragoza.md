@@ -116,7 +116,7 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 | | Basic-Fit | Fitness Park | ClassPass |
 | --- | --- | --- | --- |
 | **Tipo** | Gimnasio económico | Gimnasio con clases colectivas | Pase deportivo con créditos |
-| **Precio** | Desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 € | Sin permanencia Classic 37 €, Ultimate 57 € cada 4 semanas; con permanencia desde 27 € | Desde 19 € al mes (11 créditos) hasta 199 € (144 créditos); 59 € por 37 créditos |
+| **Precio** | Desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 € | Sin permanencia Classic 37 €, Ultimate 57 € cada 4 semanas; con permanencia desde 27 € | Plan estándar 59 € al mes (37 créditos); otros planes de 19 € (11 créditos) a 199 € (144 créditos) |
 | **Permanencia** | Un año, o Flex con 4 semanas de preaviso | Con o sin permanencia | Ninguna, cancelas cuando quieras |
 | **Probar** | Según el club | Según el club | <span class="ja" aria-hidden="true">✓</span> 14 días gratis, 10 sesiones |
 | **Más información** | [Todo sobre Basic-Fit](/es/basic-fit/) | [Todo sobre Fitness Park](/es/fitness-park/) | [Todo sobre ClassPass](/es/classpass/) |
@@ -231,7 +231,7 @@ Con ClassPass recibes créditos cada mes para reservar clases y sesiones de gimn
 | **Basic-Fit Comfort Flex** | 409,73 € | Sin permanencia |
 | **Synergym Multiclub Premium** | 473,88 € | Sin permanencia |
 | **Fitness Park Classic sin permanencia** | 531 € | Sin permanencia |
-| **ClassPass** plan de 37 créditos | 708 € | Cancelas cuando quieras |
+| **ClassPass** plan estándar, 37 créditos | 708 € | Cancelas cuando quieras |
 
 <p class="klein">12 cuotas mensuales o 13 de 4 semanas, más la inscripción o matrícula: Synergym 30 €, Basic-Fit 19,99 €, Fitness Park 30 € con permanencia y 50 € sin. Fitness Park: precios del club Madrid Príncipe Pío, que pueden variar en Zaragoza. Dreamfit Los Enlaces no aparece porque no conocemos su cuota en Zaragoza (en Madrid, DREAM sale por unos 560 € al año). Precios de octubre a diciembre de 2026, sin ofertas.</p>
 
