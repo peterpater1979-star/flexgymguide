@@ -23,9 +23,11 @@ Open Studios Berlin, kurz OPEN, ist ein Boutique-Anbieter für Yoga, Pilates und
 | **Karten** | Einzelstunde, Karten mit 2, 3, 5 oder 10 Stunden, Unlimited-Monat und Flatrates |
 | **Mitgliedschaft** | Open Membership ab 79 € pro Monat für ein Studio, 99 € für alle Studios, 6 Monate Mindestlaufzeit |
 | **Einzelstunde** | Drop-in 22 €, Probestunde 20 € |
+| **Sprache** | Alle Kurse werden auf Englisch gegeben |
+| **Buchen** | Online über Eversports, oder mit ClassPass, Urban Sports Club oder Wellpass |
 | **Kündigen** | Karten und Flatrates laufen von selbst ab, die Mitgliedschaft verlängert sich nach 6 Monaten um 6 Monate |
 
-<p class="klein">Quelle: openstudiosberlin.com, die Seiten zu Studios und AGB. Prüfe den aktuellen Preis immer bei Open Studios.</p>
+<p class="klein">Quelle: openstudiosberlin.com, die Seiten zu Studios und AGB sowie die Bestätigungsmail von Open Studios (Dezember 2026). Prüfe den aktuellen Preis immer bei Open Studios.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://openstudiosberlin.com/">Zur Website von Open Studios Berlin</a>
@@ -64,6 +66,7 @@ Laut AGB gelten Karten an allen Standorten. Bei den Preisen unten ist oft ein be
 - **Unlimited-Monat:** 89 € für einen Monat.
 - **Flatrates:** 3 Monate 237 €, 6 Monate 474 €, 1 Jahr 828 €.
 - **Open Membership:** 79 € pro Monat für ein Studio, 99 € pro Monat für alle Studios, jeweils mit 6 Monaten Mindestlaufzeit und unbegrenzt vielen Kursen im jeweiligen Studio, ohne Workshops und Events.
+- **Kaufen:** Karten, Flatrates und die Open Membership kaufst du online über Eversports, das Buchungssystem von Open Studios.
 - **Bezahlen:** Du zahlst vorab online, vor Ort gibt es keinen Kartenverkauf und kein Bargeld.
 
 <p class="klein">Preise von November 2026, laut dem Buchungsbereich von Open Studios, Stand Dezember 2026 bestätigt für Charlottenburg, Kreuzberg, Sonnenallee und Wedding: Karten und Flatrates kosten dort gleich viel, nur die Gültigkeit der Probestunde und der Drop-in-Stunde unterscheidet sich. Jede Karte ist im Buchungsbereich nach Studio benannt (zum Beispiel „for Wedding Studio“). Die Open Membership gibt es für 79 € pro Monat für ein einzelnes Studio (Mitte, Kreuzberg, Friedrichshain, Neukölln oder das Loft) oder für 99 € für alle Studios. Für Wedding und Sonnenallee gibt es keine Membership nur für ein Studio, dort bleibt die Variante für alle Studios. Für die übrigen Studios haben wir die Preise nicht einzeln geprüft. Prüfe den aktuellen Preis immer bei Open Studios.</p>
@@ -146,9 +149,9 @@ In Mitte, Wedding, Charlottenburg, Neukölln, Sonnenallee, Kreuzberg und Friedri
 </details>
 
 <details>
-<summary>Ist Open Studios Berlin auf ClassPass?</summary>
+<summary>Kann ich Open Studios Berlin mit ClassPass, Urban Sports Club oder Wellpass buchen?</summary>
 
-Ja, wir haben alle sieben Studios bei ClassPass gefunden: Mitte, Wedding, Charlottenburg, Neukölln, Sonnenallee, Kreuzberg und Friedrichshain.
+Ja. Open Studios nennt in der Bestätigungsmail, dass du auch über ClassPass, Urban Sports Club oder Wellpass buchen kannst, und zwar in allen sieben Studios: Mitte, Wedding, Charlottenburg, Neukölln, Sonnenallee, Kreuzberg und Friedrichshain. Suche in der App nach dem Studio, zum Beispiel „Open Studios – Kreuzberg“. Mehr dazu in unserem Überblick zu [ClassPass](/de/classpass/) und zu [Urban Sports Club](/de/urban-sports-club/). Alternativ kaufst du eine eigene Karte oder Membership über Eversports.
 
 </details>
 
