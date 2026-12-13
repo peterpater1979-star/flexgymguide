@@ -10,7 +10,7 @@ kicker: "Aanbieder: sportschoolketen"
 zoekwoorden: "Fit For Free, FitForFree, Sport City"
 ---
 
-<div class="fotobanner smal foto-sportcity-pagina" role="img" aria-label="Krachtzone met racks en halterschijven bij SportCity Alkmaar Bergerweg"><span class="fotocredit">Foto: Rachel Wood</span></div>
+<div class="fotobanner smal met-img h340" style="--pos: center 55%"><img src="/img/foto/sportcity-alkmaar-krachtzone-racks.webp" alt="Krachtzone met squatracks, halterschijven en blauw ledlicht bij SportCity Alkmaar Bergerweg" width="1000" height="697"><span class="fotocredit">Foto: Rachel Wood</span></div>
 
 SportCity is een sportschoolketen met clubs in heel Nederland. Met een lidmaatschap train je in de gym en doe je mee aan alle live groepslessen. Je kiest zelf hoe lang je vastzit: met Flex zeg je elke maand op.
 
@@ -83,7 +83,7 @@ Een jaar telt 13 periodes van 4 weken. Met de City One-prijzen van Amsterdam Lij
 - Je hebt 14 dagen bedenktijd na inschrijven.
 - Zet de opzegdatum in je agenda: na een contract vervalt je korting en ga je over in Flex, tegen de Flex-prijs.
 
-<div class="fotobanner smal foto-sportcity-3" role="img" aria-label="Krachtapparatuur en spiegels bij SportCity Alkmaar Bergerweg"></div>
+<div class="fotobanner smal met-img korter-mob h340" style="--pos: 20% 20%"><img src="/img/foto/sportcity-alkmaar-beenpers-spiegel.webp" alt="Beenpersmachines voor een grote spiegel in de krachtruimte" width="1000" height="750" loading="lazy"></div>
 
 <p class="klein">Foto's gemaakt bij SportCity Alkmaar Bergerweg door Rachel Wood (<a href="https://www.instagram.com/trains_forchocolate/" target="_blank" rel="nofollow noopener">@trains_forchocolate</a>).</p>
 
@@ -122,7 +122,7 @@ SportCity heeft ook clubs in [Haarlem](/nl/haarlem/) (4), [Leiden](/nl/leiden/) 
 
 <h2 id="alkmaar">SportCity Alkmaar</h2>
 
-<div class="fotobanner smal foto-sportcity-plafond" role="img" aria-label="Lichtplafond met discobol bij SportCity Alkmaar Bergerweg"><span class="fotocredit">Foto: Rachel Wood</span></div>
+<div class="fotobanner smal met-img h340" style="--pos: center 50%"><img src="/img/foto/sportcity-alkmaar-led-plafond.webp" alt="Plafond met gekleurde ledlijnen in een stervorm" width="1000" height="600" loading="lazy"><span class="fotocredit">Foto: Rachel Wood</span></div>
 
 In Alkmaar zijn twee clubs. De club aan de Bergerweg (Kees Boekestraat 2) is groot: met 7 groepslesruimtes, een sauna, een zwembad, een Booty Zone, fysiotherapie en gratis parkeren. De club aan de Vondelstraat 39 heeft EGYM-apparaten, een sauna, stoomcabine en gratis parkeren. Alle live groepslessen zijn inbegrepen. Bij de Bergerweg kost City One in december 2026 € 54,99 per 4 weken met Flex en € 44,99 met 2 jaar; City Plus (97 clubs) € 59,99 met Flex en € 46,99 met 2 jaar. Bij de Vondelstraat staat City One vanaf € 33,99. Een dagpas voor de Bergerweg kostte in december 2026 € 17,99: een dag alle faciliteiten en een groepsles. Meer over de stad lees je op [Flexibel sporten in Alkmaar](/nl/alkmaar/#sportcity).
 

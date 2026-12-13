@@ -246,12 +246,6 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-beat81 { --foto: url(/img/foto/beat81-tegel.webp); --foto-pos: center 8%; background-position: center 8%; }
 .foto-shapesty { --foto: url(/img/foto/shapesty.webp); background-position: center 35%; }
 .foto-sportcity { --foto: url(/img/foto/sportcity.webp); background-position: center 45%; }
-.fotobanner.smal.foto-sportcity-pagina { --foto: url(/img/foto/sportcity-pagina.webp); height: 340px; background-position: center 55%; }
-.fotobanner.smal.foto-sportcity-neon { --foto: url(/img/foto/sportcity-neon.webp); height: 300px; background-position: center 50%; }
-.fotobanner.smal.foto-sportcity-plafond { --foto: url(/img/foto/sportcity-plafond.webp); height: 340px; background-position: center 50%; }
-.fotobanner.smal.foto-sportcity-3 { --foto: url(/img/foto/sportcity-3.webp); height: 340px; background-position: 20% 20%; }
-@media (max-width: 640px) { .fotobanner.smal.foto-sportcity-3 { height: 200px; } }
-.fotobanner.smal.foto-sportcity-2 { --foto: url(/img/foto/sportcity-2.webp); height: 340px; background-position: center 60%; }
 .foto-sporttas { --foto: url(/img/foto/sporttas.webp); background-position: center 78%; max-width: 72ch; }
 /* Gidsen: voorlopige foto's, later te vervangen door eigen bestanden met dezelfde naam */
 .foto-eerste-les { --foto: url(/img/foto/eerste-les.webp); }
@@ -492,3 +486,5 @@ footer :focus-visible { outline-color: #fff; }
 .galerie { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; margin: 0 0 .5rem; }
 .galerie img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
 @media (max-width: 640px) { .galerie { grid-template-columns: repeat(2, 1fr); gap: .4rem; } }
+@media (min-width: 641px) { .fotobanner.smal.met-img.h340 { height: 340px; } .fotobanner.smal.met-img.h300 { height: 300px; } }
+@media (max-width: 640px) { .fotobanner.smal.korter-mob { height: 200px; } }
