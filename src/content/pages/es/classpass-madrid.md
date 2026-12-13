@@ -63,10 +63,13 @@ Cada clase cuesta un número de créditos distinto según el estudio, el tipo de
 | **ClassPass** 11 créditos | 228 € | 12 × 19 € |
 | **ClassPass** 23 créditos | 468 € | 12 × 39 € |
 | **ClassPass** estándar, 37 créditos | 708 € | 12 × 59 € |
+| **ClassPass** 61 créditos | 1.068 € | 12 × 89 € |
+| **ClassPass** 86 créditos | 1.428 € | 12 × 119 € |
+| **ClassPass** 144 créditos | 2.388 € | 12 × 199 € |
 
 <p class="klein">Cálculo FlexGymGuide con los precios de diciembre de 2026, sin ofertas. ClassPass no tiene matrícula.</p>
 
-Si vas solo una o dos veces por semana, un plan pequeño de ClassPass suele ser suficiente. Si vas más, elige un plan con más créditos.
+Si vas solo una o dos veces por semana, un plan pequeño de ClassPass suele ser suficiente. Si vas más, elige un plan con más créditos: los planes grandes bajan el precio por crédito de 1,73 € a 1,38 €.
 
 <h2 id="que-elegir">¿Qué te conviene?</h2>
 
@@ -75,6 +78,7 @@ Si vas solo una o dos veces por semana, un plan pequeño de ClassPass suele ser 
 | Vas al gimnasio 3 o más veces por semana, sobre todo pesas y máquinas | Un gimnasio sin permanencia. Lee [Gimnasio sin permanencia en Madrid](/es/gimnasio-sin-permanencia-madrid/) |
 | Quieres Pilates, barre, yoga o cycling, y cambiar de estudio | ClassPass estándar (37 créditos) o más |
 | Entrenas una vez por semana o te cuesta ser constante | ClassPass 11 o 23 créditos |
+| Entrenas casi a diario o reservas clases de varios créditos | ClassPass 61, 86 o 144 créditos: cada crédito sale más barato |
 | Vives entre Madrid y otra ciudad o viajas mucho | ClassPass: el plan funciona en otras ciudades de España y en el extranjero |
 | Quieres probar antes de decidir | La prueba gratis de ClassPass, y después decides |
 
@@ -187,6 +191,13 @@ Depende de cuánto entrenes. El plan estándar sale a 708 € al año; una cuota
 <summary>¿Puedo usar mi plan de Madrid en otras ciudades?</summary>
 
 Sí. Tus créditos sirven en toda España y en el extranjero, allí donde haya ClassPass. El número de créditos por clase puede cambiar según la ciudad. Lee [ClassPass de viaje](/es/classpass-de-viaje/).
+
+</details>
+
+<details>
+<summary>¿Qué plan de ClassPass me conviene en Madrid?</summary>
+
+Con 11 o 23 créditos al mes tienes para una o dos clases por semana. El plan estándar de 37 créditos da para unas 6 a 9 clases al mes con clases de 4 a 6 créditos. Con 61, 86 o 144 créditos reservas mucho más y pagas menos por crédito. Si dudas, empieza por el estándar y cambia de plan después de unas semanas.
 
 </details>
 

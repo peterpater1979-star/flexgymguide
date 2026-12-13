@@ -19,7 +19,7 @@ noindex: true
 
 | | Baja | Precio | Ideal para |
 | --- | --- | --- | --- |
-| **ClassPass** | En cualquier momento, sin preaviso | Plan estándar 49 € al mes (30 créditos); más pequeños en la app | Variar entre estudios y gimnasios por todo Valencia |
+| **ClassPass** | En cualquier momento, sin preaviso | Desde 19 € al mes (11 créditos); 59 € por 37 créditos; hasta 199 € (144 créditos) | Variar entre estudios y gimnasios por todo Valencia |
 | **Urban Sports Club** | Suscripción mensual: 3 días de preaviso | Essential 35 €, Classic 75 €, Premium 115 €, Max 165 € al mes | Un precio fijo al mes, con check-ins en gimnasios y estudios asociados |
 | **Synergym** | Aviso como tarde el día 19 del mes | Club Unlimited 24,99 a 30,99 €, Multiclub Premium 36,99 € al mes, más 30 € de matrícula | Un gimnasio barato cerca de casa |
 | **VivaGym** | Antes del día 20 (en algunos clubes el 15), sale a final de mes | ONE 32,90 €, FLEX 35,90 €, PRIME 37,90 € al mes | Un gimnasio con clases colectivas |
@@ -34,7 +34,7 @@ noindex: true
 
 Con ClassPass recibes cada mes créditos para clases y sesiones de gimnasio en estudios de todo Valencia. No te atas a nada: cancelas cuando quieras y sigues entrenando hasta el final de tu mes.
 
-- **Plan en Valencia:** el plan estándar es de 30 créditos por 49 € al mes. Hay planes más pequeños y más grandes en la app. Mira [Los créditos de ClassPass](/es/creditos-classpass/).
+- **Plan en Valencia:** los planes van de 19 € al mes (11 créditos) a 199 € al mes (144 créditos); el de 37 créditos cuesta 59 €. Mira [Los créditos de ClassPass](/es/creditos-classpass/).
 - **Pruébalo primero:** 14 días gratis con 10 entrenamientos. Lee [Probar ClassPass gratis](/es/prueba-classpass/).
 - **Los estudios:** mira [ClassPass en Valencia](/es/classpass-valencia/), por barrio y por deporte.
 
