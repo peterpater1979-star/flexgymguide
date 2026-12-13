@@ -5,14 +5,14 @@ path: "/de/youpila/"
 description: "Alles über YOUPILA in Deutschland: Reformer Pilates und Barre in Düsseldorf (Unterbilk, Pempelfort) und Hamburg (Hoheluft). Studios, Kurse, Abo und Karten, Laufzeit und Kündigen."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "YOUPILA"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
 <div class="fotobanner smal foto-youpila" role="img" aria-label="Reformer-Studio"></div>
 
-YOUPILA ist ein Boutique-Studio für Reformer Pilates und Barre mit Studios in Düsseldorf und Hamburg. Du buchst Kurse mit Credits, die du als Abo oder als Karte kaufst. Das Angebot ist je nach Standort unterschiedlich.
+YOUPILA ist ein Boutique-Studio für Reformer Pilates und Barre mit Studios in Düsseldorf und Hamburg. Die Marke begann 2016 mit Barre Workout, klassischem Pilates und Kursen für Schwangere und Mütter. Heute trainierst du auf Allegro Reformern von Balanced Body, und die Trainerinnen bildet YOUPILA über die eigene Academy aus. Du buchst Kurse mit Credits, die du als Abo oder als Karte kaufst. Das Angebot ist je nach Standort unterschiedlich.
 
 <h2 id="kurz">Kurz und knapp</h2>
 
@@ -77,6 +77,39 @@ Um bei YOUPILA zu trainieren, brauchst du Credits, als Karte oder als Abo. Die T
 - **Credits:** Bei einem Abo werden die Credits jeden Monat freigeschaltet. Sie sind nicht übertragbar und verfallen, wenn du sie nicht nutzt.
 - **Bezahlen:** per Kreditkarte, SEPA-Lastschrift oder PayPal.
 
+<h2 id="rechnen">Was kostet ein Kurs, und wann lohnt sich das Abo?</h2>
+
+| Option | Preis | Pro Kurs | Gültig |
+| --- | --- | --- | --- |
+| **One Trial** (nur Neukunden) | 20 € | 20 € | 4 Wochen ab Kauf |
+| **1er Karte** | 25 € | 25 € | 6 Monate |
+| **5er Karte** | 110 € | 22 € | 6 Monate |
+| **10er Karte** | 185 € | 18,50 € | 6 Monate |
+| **20er Karte** | 320 € | 16 € | 6 Monate |
+| **ONE Abo** | 120 € pro Monat | 120 € geteilt durch deine Kurse | mindestens 12 Monate |
+
+Die Rechnung für das ONE Abo: Mit 4 Kursen im Monat zahlst du 30 € pro Kurs, mit 8 Kursen 15 €, mit 12 Kursen 10 €. Gegenüber der 20er Karte (16 € pro Kurs) lohnt sich das Abo ab 8 Kursen im Monat. Gegenüber der 10er Karte (18,50 €) lohnt es sich ab 7 Kursen im Monat.
+
+Auf ein Jahr gerechnet kostet das ONE Abo mindestens 1.440 € (12 × 120 €). Mit Karten bleibst du flexibel: Zwei 20er Karten (640 €) reichen für 40 Kurse, also rund 3 pro Monat.
+
+<h2 id="profil">Welcher Tarif passt zu dir?</h2>
+
+| Du … | Dann eher | Warum |
+| --- | --- | --- |
+| willst YOUPILA erst einmal testen | **One Trial (20 €)** | Ein Kurs, ohne Vertrag, nur für Neukunden |
+| gehst ein- bis zweimal im Monat | **1er oder 5er Karte** | Keine Bindung, 6 Monate Zeit |
+| gehst ein- bis zweimal pro Woche | **10er oder 20er Karte** | Der Preis pro Kurs sinkt auf 16 bis 18,50 € |
+| gehst mindestens zweimal pro Woche und bleibst ein Jahr | **ONE Abo** | Unbegrenzt Kurse, ab etwa 8 pro Monat günstiger als Karten |
+| trainierst lieber allein oder mit einer Freundin | **Privattraining (Hamburg)** | 1er Karte 99 €, DUO Karte 129 € |
+
+<h2 id="checkliste">Checkliste vor dem ersten Kurs</h2>
+
+- [ ] Studio und Standort gewählt: Reformer oder Barre, Düsseldorf oder Hamburg
+- [ ] One Trial gekauft (nur für Neukunden, 4 Wochen gültig)
+- [ ] Grip-Socken eingepackt oder vor Ort gekauft
+- [ ] Kurs gebucht und die Absagefrist notiert (12 Stunden vorher)
+- [ ] Vor einem Abo geprüft: Laufzeit mindestens 12 Monate, dann 30 Tage Kündigungsfrist
+
 <h2 id="kuendigen">Kündigen</h2>
 
 Das ONE Abo in Düsseldorf und in Hamburg läuft mindestens 12 Monate. Du kannst es mit einer Frist von 30 Tagen nach Ablauf der Mindestlaufzeit schriftlich kündigen. Ohne Kündigung verlängert es sich auf unbestimmte Zeit. Danach kündigst du jederzeit mit einer Frist von 30 Tagen zum nächsten Monatswechsel. Vorzeitig beenden geht nur aus wichtigem Grund und im beiderseitigen Einverständnis, zum Beispiel bei Schwangerschaft oder Umzug in eine andere Stadt. Einen Kurs sagst du bis 12 Stunden vorher ab. Willst du dich gar nicht binden, kauf eine Karte statt eines Abos. Die vollständigen Bedingungen stehen auf youpila.de.
@@ -96,6 +129,20 @@ In Düsseldorf kostet das ONE Abo 120 € pro Monat. Karten kosten 25 € (1 Kur
 <summary>Kann ich bei YOUPILA ohne Vertrag trainieren?</summary>
 
 Ja, mit einer Karte. Sie gilt 6 Monate ab Kauf und bindet dich nicht. Das ONE Abo in Düsseldorf und Hamburg hat eine Mindestlaufzeit von 12 Monaten und verlängert sich danach automatisch auf unbestimmte Zeit, mit 30 Tagen Frist zum Monatswechsel kündbar.
+
+</details>
+
+<details>
+<summary>Ab wie vielen Kursen lohnt sich das ONE Abo?</summary>
+
+Ab etwa 8 Kursen im Monat: Dann zahlst du 15 € pro Kurs, weniger als bei der 20er Karte (16 €). Gegenüber der 10er Karte lohnt es sich ab 7 Kursen im Monat. Bedenke die Mindestlaufzeit von 12 Monaten.
+
+</details>
+
+<details>
+<summary>Muss ich Anfängerin sein oder Vorkenntnisse haben?</summary>
+
+Nein. YOUPILA schreibt, dass jede Person willkommen ist, egal ob du zum ersten Mal auf einem Reformer trainierst oder schon lange Pilates und Barre machst.
 
 </details>
 
