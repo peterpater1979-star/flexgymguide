@@ -5,7 +5,7 @@ path: "/de/classy-pilates/"
 description: "Alles über Classy Pilates in Frankfurt am Main: Reformer Pilates, Powerformer und Mat Pilates. Studios, Kartenpreise, Gültigkeit, Kündigen und Stornieren."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Classy Pilates"
 kicker: "Anbieter: Boutique-Studio"
 ---
@@ -83,6 +83,34 @@ Aktuelle Zeiten siehst du bei der Buchung auf der Website von Classy Pilates. Me
 Eine Mitgliedschaft hat eine Mindestlaufzeit von 1, 6 oder 12 Monaten und verlängert sich danach automatisch um dieselbe Zeit. Laut AGB kündigst du spätestens am dritten Werktag eines Monats zum Monatsende, und zwar schriftlich im Original per Post. Mündlich, telefonisch, per E-Mail oder per Fax geht es nach den AGB nicht. Eine außerordentliche Kündigung ist zum Beispiel bei Umzug von mehr als 50 km oder bei Schließung des Studios möglich, bei Krankheit oder Schwangerschaft mit Attest. Einen Kurs sagst du bis 12 Stunden vorher ab, sonst wird er von deiner Karte abgezogen. Willst du dich gar nicht binden, kauf eine Karte. Bei Online-Käufen gilt ein Widerrufsrecht von 14 Tagen. Die vollständigen Bedingungen stehen in den AGB auf classypilates.de.
 
 <p class="klein">Quelle: AGB von Classy Pilates (Terms and Conditions), November 2026.</p>
+
+<h2 id="rechnen">Was kostet ein Kurs je nach Karte?</h2>
+
+| Karte | Preis | Pro Kurs | Gültigkeit |
+| --- | --- | --- | --- |
+| **1 Kurs** | 28 € | 28 € | 30 Tage |
+| **5 Kurse** | 119 € | 23,80 € | 90 Tage |
+| **10 Kurse** | 219 € | 21,90 € | 6 Monate |
+| **20 Kurse** | 399 € | 19,95 € | 9 Monate |
+
+<p class="klein">Preise laut classypilates.de (Dezember 2026 geprüft: Einzelkurs, 10 und 20 Kurse). Die Gültigkeit stammt aus unserer Prüfung im November 2026 und steht nicht auf der Startseite, frag sie vor dem Kauf nach.</p>
+
+<h2 id="wahl">Welche Karte passt zu dir?</h2>
+
+| Du … | Dann |
+| --- | --- |
+| willst erst einmal ausprobieren | 1 Kurs für 28 € |
+| gehst ein- bis zweimal pro Woche | 10er-Karte, 6 Monate gültig, rund 4 Kurse pro Monat |
+| gehst mehr als zweimal pro Woche | 20er-Karte, 9 Monate gültig, unter 20 € pro Kurs |
+| willst keine Karte verfallen lassen | Rechne vorher: Kurse pro Woche mal Wochen der Gültigkeit |
+
+<h2 id="checkliste">Checkliste vor dem Kauf</h2>
+
+- Such dir das Studio nach Kursart aus: Reformer im Bahnhofsviertel, in Bornheim und in Sachsenhausen, Powerformer in Mid und Oval.
+- Frag nach dem Preis der Mitgliedschaft, bevor du dich bindest. Er steht nicht auf der Website.
+- Notiere dir das Ende der Gültigkeit deiner Karte, sie verfällt danach.
+- Sag Kurse bis 12 Stunden vorher ab, sonst wird der Kurs abgezogen.
+- Die Kündigung einer Mitgliedschaft geht nur schriftlich per Post, spätestens am dritten Werktag des Monats.
 
 ## Häufige Fragen
 

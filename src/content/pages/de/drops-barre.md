@@ -5,7 +5,7 @@ path: "/de/drops-barre/"
 description: "Alles über Drops Barre in Deutschland: Barre-Kurse in München, Frankfurt, Köln und Hamburg. Studios, Preise, Kündigen und Stornieren."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Drops Barre"
 kicker: "Anbieter: Boutique-Studio"
 ---
@@ -74,6 +74,38 @@ Alle vier Studios haben wir auch bei ClassPass gefunden.
 Willst du dich gar nicht binden, kauf eine Einzelstunde, eine Karte oder Unlimited für einen Monat.
 
 <p class="klein">Quelle: AGB von Drops Barre, Stand März 2026. Die vollständigen Bedingungen stehen auf drops-barre.de.</p>
+
+<h2 id="rechnen">Was kostet ein Kurs je nach Variante?</h2>
+
+| Variante | Preis | Pro Kurs |
+| --- | --- | --- |
+| **Einzelstunde** | 20 € | 20 € |
+| **First 3 Drops** | 36 € | 12 € |
+| **Karte 4 Stunden** | 72 € | 18 € |
+| **Karte 8 Stunden** | 136 € | 17 € |
+| **Karte 12 Stunden** | 180 € | 15 € |
+
+<p class="klein">Eigene Rechnung aus den Preisen unten. Das Angebot First 3 Drops gilt nur einmal zum Kennenlernen.</p>
+
+<h2 id="jahr">Was zahlst du in einem Jahr mit Unlimited?</h2>
+
+| Variante | Rechnung | 12 Monate |
+| --- | --- | --- |
+| **Unlimited, 12 Monate Laufzeit** | 12 mal 89 € | 1.068 € |
+| **Unlimited, 6 Monate Laufzeit** | 12 mal 109 € | 1.308 € |
+| **Unlimited, 1 Monat** | 12 mal 119 € | 1.428 € |
+
+<p class="klein">Mit 6 Monaten Laufzeit bindest du dich für mindestens 654 €, mit 12 Monaten für 1.068 €.</p>
+
+<h2 id="wahl">Was passt zu dir?</h2>
+
+| Du … | Dann |
+| --- | --- |
+| willst Barre erst ausprobieren | First Drop für 15 € oder First 3 Drops für 36 € |
+| gehst ein- bis zweimal pro Monat | Einzelstunden oder Karte mit 4 Stunden |
+| gehst ein- bis zweimal pro Woche | Karte mit 12 Stunden, 12 Monate gültig |
+| gehst dreimal pro Woche oder öfter | Unlimited mit 12 Monaten, 89 € pro Monat |
+| willst dich nicht lange binden | Unlimited für einen Monat, 119 € |
 
 ## Häufige Fragen
 

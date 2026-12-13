@@ -38,6 +38,9 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Dresden ist das Angebot 
 <h3>Fitness First</h3>
 
 217 Clubs in Deutschland, davon 3 Clubs in Dresden. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -119,7 +122,7 @@ FitX hat in Dresden 1 Studio: Freiberger Straße, alle 24 Stunden geöffnet. 29 
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Dresden: 2 Studios: Gruna und Neustadt.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Dresden: 2 Studios: Gruna und Neustadt. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

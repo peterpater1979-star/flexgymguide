@@ -90,7 +90,10 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <h3>ELEMENTS</h3>
 
-Premium-Fitnessclub mit Kursen und Wellnessbereich, mit Hamam. In Stuttgart: 1 Studio an der Paulinenbrücke. 24 Monate Laufzeit: 99 € pro Monat, plus 69 € Startpaket.
+Premium-Fitnessclub mit Kursen und Wellnessbereich, mit Hamam. In Stuttgart: 1 Studio an der Paulinenbrücke. 24 Monate Laufzeit: 104 € pro Monat, plus 69 € Startpaket.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/elements/">Alles über ELEMENTS</a>
@@ -154,7 +157,7 @@ Basic-Fit hat in Stuttgart einen Club in der Wiener Straße in Feuerbach. Ab 24,
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Stuttgart: 2 Studios (Mitte, Feuerbach), 1 in Fellbach.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Stuttgart: 2 Studios (Mitte, Feuerbach), 1 in Fellbach. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -309,7 +312,7 @@ Alle vier Clubs sind RED Clubs. Mit einer RED-Mitgliedschaft trainierst du in al
 
 | Anbieter | Preis pro Monat | Laufzeit | In Stuttgart |
 | --- | --- | --- | --- |
-| **[ELEMENTS](/de/elements/)** | 24 Monate: 99 €, 14 Monate: 109 €, plus einmalig 69 € Startpaket | 1, 7, 14 oder 24 Monate | 1 Studio (Paulinenbrücke) |
+| **[ELEMENTS](/de/elements/)** | 24 Monate: 104 €, 14 Monate: 114 €, plus einmalig 69 € Startpaket | 14 oder 24 Monate | 1 Studio (Paulinenbrücke) |
 | **[JOHN REED](/de/john-reed/)** | Flex 60 bis 80 € je nach Club | Flex, 12 oder 24 Monate | 1 Club |
 | **[all inclusive Fitness](/de/all-inclusive-fitness/)** | Flex 49,95 €, mit 12 Monaten 39,95 €, mit 23 Monaten 34,95 € (zzgl. Pauschale), plus einmalig 45 € Starterpaket | Flex, 12 oder 23 Monate | 1 Studio: Degerloch |
 | **[Basic-Fit](/de/basic-fit/)** | Ab 24,99 € pro 4 Wochen, Flex 9,99 € mehr | 52 Wochen oder Flex | 1 Club (Feuerbach) |

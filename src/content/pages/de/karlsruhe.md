@@ -83,7 +83,7 @@ FitX hat in Karlsruhe 1 Studio: Oststadt, alle 24 Stunden geöffnet. 29 € im M
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Karlsruhe: 1 Studio.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Karlsruhe: 1 Studio. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

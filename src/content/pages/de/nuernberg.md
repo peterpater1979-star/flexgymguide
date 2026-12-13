@@ -38,6 +38,9 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Nürnberg gibt es vor al
 <h3>Fitness First</h3>
 
 217 Clubs in Deutschland, davon 1 Club in Nürnberg. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -119,7 +122,7 @@ FitX hat in Nürnberg 2 Studios: Zabo und Maxfeld, alle 24 Stunden geöffnet. 29
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Nürnberg: 2 Studios: Gleißhammer und Rosenau.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Nürnberg: 2 Studios: Gleißhammer und Rosenau. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

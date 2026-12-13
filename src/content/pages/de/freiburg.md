@@ -23,6 +23,9 @@ In Freiburg trainierst du bei Fitness First in 1 Club, dazu gibt es Kieser. Auß
 <h3>Fitness First</h3>
 
 217 Clubs in Deutschland, davon 1 Club in Freiburg. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -86,7 +89,7 @@ Basic-Fit hat in Freiburg einen Club (Zita-Kaiser-Straße). Ab 24,99 € pro 4 W
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Freiburg.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Freiburg. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

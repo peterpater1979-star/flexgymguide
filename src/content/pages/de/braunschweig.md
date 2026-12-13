@@ -23,6 +23,9 @@ In Braunschweig trainierst du bei Fitness First in 1 Club. Außerdem findest du 
 <h3>Fitness First</h3>
 
 217 Clubs in Deutschland, davon 1 Club in Braunschweig. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -68,7 +71,7 @@ Günstige Kette mit 1 Studio in Braunschweig. Flex 49,90 € im Monat, mit Laufz
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Braunschweig (Frankfurter Straße).
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Braunschweig (Frankfurter Straße). Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

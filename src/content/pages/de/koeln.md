@@ -136,6 +136,9 @@ Basic-Fit hat in Köln Clubs in der Spichernstraße und der Peter-Huppertz-Stra�
 <h3>Drops Barre</h3>
 
 Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Köln: 1 Studio (Barre).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Zum Kennenlernen: First Drop für 15 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/drops-barre/">Alles über Drops Barre</a>
@@ -168,6 +171,9 @@ Rostudios hat in Köln Rocycle (Indoor-Cycling) am Friesenplatz und Roform (Refo
 <h3>YTTP</h3>
 
 Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Köln: 4 Studios (Reformer, Pilates und Strength).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kennenlernen: 2 Kurse für 29 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>
@@ -195,7 +201,7 @@ Premium-Fitnessclub mit Service, Kursen und Wellness, mit 1 Club in Köln. Die P
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Köln: 4 Studios.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Köln: 4 Studios. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

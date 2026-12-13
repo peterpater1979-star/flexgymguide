@@ -90,6 +90,9 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 <h3>ELEMENTS</h3>
 
 Premium-Fitnessclub mit Kursen und Wellnessbereich. In München: 3 Studios (Balanstraße, Donnersbergerbrücke, Siemensallee). 24 Monate Laufzeit: 104 € pro Monat, plus 69 € Startpaket.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/elements/">Alles über ELEMENTS</a>
@@ -168,6 +171,9 @@ Basic-Fit hat in München Clubs in der Marsstraße und der Moosacher Straße. Ab
 <h3>Drops Barre</h3>
 
 Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In München: 1 Studio (Barre).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Zum Kennenlernen: First Drop für 15 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/drops-barre/">Alles über Drops Barre</a>
@@ -199,7 +205,7 @@ Rostudios hat in München Roform (Reformer) in Schwabing und Rocycle (Indoor-Cyc
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In München: 7 Studios.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In München: 7 Studios. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

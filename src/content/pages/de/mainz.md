@@ -38,6 +38,9 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Mainz gibt es vor allem 
 <h3>Fitness First</h3>
 
 217 Clubs in Deutschland, davon 1 Club in Mainz. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -101,7 +104,7 @@ FitX hat in Mainz 2 Studios: Hechtsheim und Mombach (in Planung), rund um die Uh
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Mainz (Große Bleiche).
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Mainz (Große Bleiche). Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

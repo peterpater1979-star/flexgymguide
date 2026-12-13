@@ -119,7 +119,7 @@ FitX hat in Duisburg 3 Studios: Hafen, Rheinhausen und Hamborn, alle 24 Stunden 
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Duisburg: 1 Studio.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Duisburg: 1 Studio. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

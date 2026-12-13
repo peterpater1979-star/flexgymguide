@@ -38,6 +38,9 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Essen ist das Angebot no
 <h3>Fitness First</h3>
 
 217 Clubs in Deutschland, davon 1 Club in Essen. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -155,7 +158,7 @@ Basic-Fit hat in Essen 4 Clubs. Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Essen: 2 Studios: Rüttenscheid und Zentrum.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Essen: 2 Studios: Rüttenscheid und Zentrum. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

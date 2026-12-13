@@ -139,7 +139,7 @@ FitX hat in Leipzig Studios in Mockau und Neulindenau, alle 24 Stunden geöffnet
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Leipzig: 1 Studio (Mitte).
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Leipzig: 1 Studio (Mitte). Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

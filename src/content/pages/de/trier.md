@@ -23,6 +23,9 @@ In Trier trainierst du bei Fitness First in 3 Clubs. Außerdem findest du hier U
 <h3>Fitness First</h3>
 
 217 Clubs in Deutschland, davon 3 Clubs in Trier. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -86,7 +89,7 @@ Basic-Fit hat in Trier einen Club (Über Brücken, rund um die Uhr geöffnet). A
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Trier (Herzogenbuscher Straße).
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Trier (Herzogenbuscher Straße). Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

@@ -38,6 +38,9 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Potsdam ist das Angebot 
 <h3>Fitness First</h3>
 
 217 Clubs in Deutschland, davon 1 Club in Potsdam. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -87,7 +90,7 @@ JOHN REED hat in Potsdam einen Club (Breite Straße), mit Design, Musik und Kurs
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt 2 Studios in Potsdam: Babelsberg und Nedlitz.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt 2 Studios in Potsdam: Babelsberg und Nedlitz. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

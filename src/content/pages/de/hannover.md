@@ -38,6 +38,9 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Hannover ist das Angebot
 <h3>Fitness First</h3>
 
 217 Clubs in Deutschland, davon 2 Clubs in Hannover. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -137,7 +140,7 @@ FitX hat in Hannover ein Studio in Vahrenheide, 24 Stunden geöffnet. Ein zweite
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Hannover: 2 Studios: Calenberger Neustadt und Südstadt.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Hannover: 2 Studios: Calenberger Neustadt und Südstadt. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

@@ -168,6 +168,9 @@ Basic-Fit hat in Hamburg einen Club in der Fuhlsbüttler Straße in Barmbek. Ab 
 <h3>Drops Barre</h3>
 
 Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Hamburg: 1 Studio (Barre).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Zum Kennenlernen: First Drop für 15 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/drops-barre/">Alles über Drops Barre</a>
@@ -196,6 +199,9 @@ Rostudios hat in Hamburg Roform (Reformer) in Altona und Rocycle (Indoor-Cycling
 <h3>YTTP</h3>
 
 Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Hamburg: 2 Reformer-Studios (Neustadt, Ottensen).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kennenlernen: 2 Kurse für 29 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>
@@ -223,7 +229,7 @@ Premium-Fitnessclub mit Service, Kursen und Wellness, mit 2 Clubs in Hamburg. Di
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Hamburg: 6 Studios.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Hamburg: 6 Studios. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -260,6 +266,9 @@ clever fit hat in Hamburg ein Studio in Finkenwerder, mit Sauna und Les-Mills-Ku
 <h3>YOUPILA</h3>
 
 Studio für Reformer Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro Kurs. In Hamburg: 1 Reformer-Studio (Hoheluft).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Neukunden: One Trial für 20 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/youpila/">Alles über YOUPILA</a>

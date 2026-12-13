@@ -190,6 +190,9 @@ Rostudios hat sechs Studios in Berlin: Rocycle (Indoor-Cycling) in Mitte, Friedr
 <h3>YTTP</h3>
 
 Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Berlin: 4 Studios (Reformer).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kennenlernen: 2 Kurse für 29 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>
@@ -217,7 +220,7 @@ Premium-Fitnessclub mit Service, Kursen und Wellness, mit 6 Clubs in Berlin. Die
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Berlin: 9 Studios.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Berlin: 9 Studios. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -254,6 +257,9 @@ clever fit hat in Berlin mehrere Studios, unter anderem in Charlottenburg, Marza
 <h3>Open Studios Berlin</h3>
 
 Yoga, Pilates, Sculpt, Sound und Red Light in 7 Studios in Berlin, mit Einzelstunde ab 22 €, Karten und Mitgliedschaft.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Probestunde für 20 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/open-studios-berlin/">Alles über Open Studios Berlin</a>

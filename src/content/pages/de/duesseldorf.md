@@ -154,6 +154,9 @@ Rostudios hat in Flingern-Nord und Pempelfort zwei Studios für Roform, Reformer
 <h3>YTTP</h3>
 
 Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Düsseldorf: 1 Reformer-Studio (Unterbilk).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kennenlernen: 2 Kurse für 29 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>
@@ -181,7 +184,7 @@ Premium-Fitnessclub mit Service, Kursen und Wellness, mit 3 Clubs in Düsseldorf
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Düsseldorf: 2 Studios (Oberkassel, Wehrhahn).
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Düsseldorf: 2 Studios (Oberkassel, Wehrhahn). Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -200,6 +203,9 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Düsseldo
 <h3>YOUPILA</h3>
 
 Studio für Reformer Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro Kurs. In Düsseldorf: 4 Studios (Reformer und Barre in Unterbilk und Pempelfort).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Neukunden: One Trial für 20 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/youpila/">Alles über YOUPILA</a>
