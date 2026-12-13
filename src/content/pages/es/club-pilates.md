@@ -5,7 +5,7 @@ path: "/es/club-pilates/"
 description: "Club Pilates en España: pilates reformer en más de 40 estudios, clase de introducción gratis y precios de ejemplo: 4 clases 85 €, 8 clases 149 €, ilimitada 199 € al mes."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "Club Pilates"
 kicker: "Proveedor: estudio de pilates"
 ---
@@ -54,6 +54,62 @@ Estos son los precios del estudio de **Terrassa Nord** (cerca de Barcelona). Otr
 - **Clases privadas:** 70 € la clase, 5 clases 335 €, 10 clases 630 €.
 
 <p class="klein">Fuente: la página de suscripciones del estudio de Terrassa Nord (noviembre de 2026). Comprueba siempre el precio de tu estudio.</p>
+
+<h2 id="clases">Tipos de clase y niveles</h2>
+
+Según Club Pilates, hay nueve tipos de clase y cuatro niveles. Los instructores han hecho más de 500 horas de formación en pilates.
+
+| Tipo de clase | Qué es |
+| --- | --- |
+| **Clase de introducción** | 30 minutos gratis para conocer el método y los aparatos |
+| **Reformer Flow** | Pilates de cuerpo entero con reformer, springboard, silla EXO y esterilla |
+| **Circuit** | Tres rondas con fuerza, movilidad y algo de cardio |
+| **F.I.T.** | Estilo boot camp: intervalos, cardio y fuerza; para quien ya conoce el pilates |
+| **Cardio Sculpt** | Cardio de bajo impacto sobre la plataforma de salto |
+| **Center + Balance** | Estiramientos activos con los aparatos |
+| **Control** | Piernas y glúteos, con movimientos funcionales de pie |
+| **Restore** | Foam rolling y liberación miofascial con TriggerPoint |
+| **Suspend** | Reformer con entrenamiento en suspensión TRX |
+| **Teen** | Para jóvenes de 14 a 19 años, solo en algunos estudios |
+
+| Nivel | Para quién |
+| --- | --- |
+| **Nivel 1, Básico** | Principiantes; se centra en la forma y la alineación |
+| **Nivel 1.5, Progresión** | Requiere experiencia en el nivel 1; más movimientos y aparatos |
+| **Nivel 2, Evolución** | Ritmo moderado-rápido; requiere experiencia en el nivel 1.5 |
+| **Nivel 2.5, Dominio** | El más avanzado; requiere al menos 3 meses en el nivel 2 o la aprobación del instructor |
+
+Algunas clases tienen recomendaciones: F.I.T. y Cardio Sculpt son para quien ya conoce el pilates; Restore no se recomienda en casos como embarazo, osteoporosis, diabetes, hipertensión o varices. Si tienes una lesión, el estudio ofrece entrenamiento privado, con una evaluación inicial gratis.
+
+<h2 id="ano">Cuánto pagas en un año</h2>
+
+Con los precios de Terrassa Nord (otros estudios pueden variar), pagando mes a mes con inscripción de 40 €:
+
+| Cuota | Al año | Por clase al mes |
+| --- | --- | --- |
+| **4 clases al mes** (85 €) | 1.060 € | unos 21 € |
+| **8 clases al mes** (149 €) | 1.828 € | unos 19 € |
+| **Ilimitada** (199 €) | 2.428 € | desde unos 12 € si vas 4 veces por semana |
+
+<p class="klein">Cálculo FlexGymGuide: 12 meses de cuota más 40 € de inscripción, con los precios de noviembre de 2026 de Terrassa Nord. Club Pilates también ofrece pago anual; pregunta su precio en tu estudio. Las clases por mes en «ilimitada» son una estimación de unas 16 clases.</p>
+
+<h2 id="perfil">¿Qué cuota te conviene?</h2>
+
+| Tu caso | Cuota | Por qué |
+| --- | --- | --- |
+| Quieres empezar con una clase por semana | **4 clases** | La más barata, 4 clases al mes |
+| Quieres ir dos veces por semana | **8 clases** | Menor precio por clase que con 4 |
+| Vas tres veces por semana o más | **Ilimitada** | Si llegas a unas 11 clases al mes, ya sale a cuenta frente a 8 clases |
+| No sabes si te gustará | **Clase de introducción** | Es gratis, de 30 minutos, y se reserva online |
+| Quieres un solo mes sin renovar | **Mes sin renovación** | 125 €, 189 € o 239 € según la cuota, sin inscripción |
+
+<h2 id="lista">Lista antes de apuntarte</h2>
+
+- [ ] Has hecho la clase de introducción gratis de 30 minutos
+- [ ] Has confirmado el precio de tu estudio (el ejemplo es de Terrassa Nord)
+- [ ] Sabes qué nivel te corresponde: casi siempre el nivel 1 si empiezas
+- [ ] Has preguntado por la permanencia y el plazo de baja (no los hemos encontrado en su web)
+- [ ] Has mirado el horario de clases de tu estudio y si hay plazas en las horas que te van bien
 
 <h2 id="ciudades">¿En qué ciudades?</h2>
 
@@ -118,6 +174,27 @@ Sí. Todos los estudios ofrecen una clase de introducción gratuita de 30 minuto
 <summary>¿Cuánto cuesta Club Pilates?</summary>
 
 Depende del estudio. En Terrassa Nord, 4 clases al mes cuestan 85 €, 8 clases 149 € e ilimitada 199 €, más 40 € de inscripción (noviembre de 2026). La ilimitada reduce el precio por clase. Pregunta el precio actual en tu estudio.
+
+</details>
+
+<details>
+<summary>¿Qué nivel me corresponde si empiezo?</summary>
+
+El nivel 1, Básico. Para pasar al 1.5 (Progresión) hace falta experiencia en el nivel 1, y así sucesivamente hasta el 2.5 (Dominio), que requiere al menos 3 meses en el nivel 2.
+
+</details>
+
+<details>
+<summary>¿Cuánto cuesta Club Pilates en un año?</summary>
+
+En Terrassa Nord, pagando mes a mes, 1.060 € con 4 clases, 1.828 € con 8 clases y 2.428 € con ilimitada, incluida la inscripción de 40 € (noviembre de 2026). Otros estudios pueden tener otros precios.
+
+</details>
+
+<details>
+<summary>¿Hay clases para jóvenes?</summary>
+
+Sí, Club Pilates tiene la clase Teen para jóvenes de 14 a 19 años, pero solo en algunos estudios. Consulta con el tuyo.
 
 </details>
 

@@ -5,7 +5,7 @@ path: "/es/fit20/"
 description: "fit20 en España: una sesión de 20 minutos de fuerza por semana con un entrenador personal, en estudios pequeños. Estudios en Barcelona, El Masnou y Plaça Molina, y cómo probar."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "fit20"
 kicker: "Proveedor: entrenamiento personal"
 ---
@@ -26,7 +26,7 @@ fit20 es entrenamiento personal en un estudio pequeño: una vez por semana entre
 | **Probar** | <span class="ja" aria-hidden="true">✓</span> Primer entrenamiento gratis |
 | **Horario** | Con cita |
 
-<p class="klein">Fuente: fit20.com y las páginas de los estudios (noviembre de 2026). Comprueba siempre el precio y las condiciones con tu estudio.</p>
+<p class="klein">Fuente: fit20.com y las páginas de los estudios (diciembre de 2026, precios sin cambios). Comprueba siempre el precio y las condiciones con tu estudio.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.fit20.com/">Ir a la web de fit20</a>
@@ -43,6 +43,38 @@ Estos son los precios recomendados por persona y al mes. Tu estudio puede aplica
 | **Duo:** entrenas con otra persona | 75 € |
 
 Al inscribirte pagas una sola vez 59 € para configurar la cuenta y las herramientas de fit20. El pago se hace por domiciliación bancaria; no se acepta efectivo ni tarjeta. Tu primer entrenamiento es gratis. Con la cuota recibes un entrenador certificado por fit20, tu cita semanal y tus resultados en el móvil.
+
+<h2 id="ano">Cuánto pagas en un año</h2>
+
+Además de la cuota mensual pagas una sola vez 59 € de inscripción. fit20 no menciona otras tarifas en su web. Con los precios recomendados:
+
+| | Solo | Flex | Duo (por persona) |
+| --- | --- | --- | --- |
+| **Cuota al mes** | 125 € | 85 € | 75 € |
+| **Primer año con inscripción** | 1.559 € | 1.079 € | 959 € |
+| **Segundo año** (12 meses) | 1.500 € | 1.020 € | 900 € |
+| **Por sesión** (unas 4,3 al mes) | unos 29 € | unos 20 € | unos 17 € |
+
+La diferencia entre Solo y Duo es de 50 € al mes, 600 € al año. Si entrenas con una pareja, un amigo o una compañera, Duo es la forma más barata de tener entrenador personal.
+
+<h2 id="perfil">¿Qué cuota te conviene?</h2>
+
+| Tu caso | Cuota | Por qué |
+| --- | --- | --- |
+| Quieres atención total del entrenador y no te importa pagar más | **Solo** | Entrenas tú solo con tu entrenador los 20 minutos |
+| Tu agenda cambia (turnos, viajes) | **Flex** | Más flexibilidad para planificar y reprogramar tu cita |
+| Entrenas con otra persona | **Duo** | El precio más bajo por persona |
+| No sabes si te encajará | primero el **primer entrenamiento gratis** | Ves cómo es una sesión antes de pagar nada |
+
+fit20 es una cita fija por semana. Si quieres entrenar tres veces por semana o hacer clases, un gimnasio normal te encaja mejor: mira [Entrenar en Barcelona con flexibilidad](/es/barcelona/).
+
+<h2 id="lista">Lista antes de firmar</h2>
+
+- [ ] Has hecho el primer entrenamiento gratis y has hablado con el entrenador de tu objetivo
+- [ ] Has confirmado el precio con el estudio (125/85/75 € son precios recomendados)
+- [ ] Sabes la permanencia mínima y cómo darte de baja, porque depende del estudio
+- [ ] Sabes cómo y hasta cuándo puedes reprogramar tu cita
+- [ ] Has configurado la domiciliación bancaria (no se paga en efectivo ni con tarjeta)
 
 <h2 id="estudios">Los estudios</h2>
 
@@ -73,6 +105,27 @@ fit20 es para quien tiene poco tiempo y quiere ganar fuerza con un entrenador qu
 <summary>¿Cuánto cuesta fit20 en España?</summary>
 
 Los precios recomendados son 125 € al mes para Solo, 85 € para Flex y 75 € por persona para Duo, más 59 € de inscripción una sola vez (noviembre de 2026). Tu estudio puede aplicar algo distinto: pregunta el precio actual en el de tu barrio.
+
+</details>
+
+<details>
+<summary>¿Cuánto cuesta fit20 el primer año?</summary>
+
+Con los precios recomendados, 1.559 € con Solo, 1.079 € con Flex y 959 € por persona con Duo, incluidos 12 pagos mensuales y 59 € de inscripción (diciembre de 2026).
+
+</details>
+
+<details>
+<summary>¿Puedo pagar en efectivo o con tarjeta?</summary>
+
+No. En todos los estudios de fit20 el pago se hace por domiciliación bancaria.
+
+</details>
+
+<details>
+<summary>¿Bastan 20 minutos por semana?</summary>
+
+Depende de tu objetivo. fit20 se basa en una cita fija cada semana y en aprovechar al máximo ese rato con el entrenador. Para fuerza general puede ser un buen punto de partida; si buscas resistencia, clases o varias sesiones por semana, necesitarás algo más.
 
 </details>
 

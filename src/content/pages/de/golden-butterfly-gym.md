@@ -5,7 +5,7 @@ path: "/de/golden-butterfly-gym/"
 description: "Alles über Golden Butterfly Gym in Augsburg und Gersthofen: 3 Standorte, Gerätetraining, Reformer Pilates, ZenTaoYoga, DanceFit, Preise, Probetraining und Kündigen."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Golden Butterfly Gym"
 kicker: "Anbieter: Studio mit Kursen"
 ---
@@ -25,7 +25,7 @@ Golden Butterfly Gym ist ein Studio mit Kursen und Gerätetraining in Augsburg u
 | **Vertrag** | Frag nach: Laufzeit und Kündigungsfrist stehen nicht auf der Website |
 | **Ausprobieren** | Frag nach einem Probetraining |
 
-<p class="klein">Quelle: die Website von Golden Butterfly Gym (November 2026). Prüfe die aktuellen Angaben immer beim Studio.</p>
+<p class="klein">Quelle: die Website von Golden Butterfly Gym (Dezember 2026). Prüfe die aktuellen Angaben immer beim Studio.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://zentaoyogamiddleway.com/">Zur Website von Golden Butterfly Gym</a>
@@ -47,9 +47,25 @@ Das Gerätetraining nennt die Website beim Standort in Gersthofen. Die Kurszeite
 
 <div class="kolom kaart">
 
-### Reformer Pilates und ZenTaoYoga
+### Gerätetraining am Sonnenhof
 
-Reformer Pilates nennt die Website beim Standort Pfersee. ZenTaoYoga gibt es an allen drei Standorten.
+Das Gerätetraining gibt es am Standort Gersthofen. Die Website nennt Matrix-Geräte für Kraft, Ausdauer und Körperformung, eine Einweisung mit persönlichem Trainingsplan und einen eigenen Ladies-Only-Bereich. Als Mitglied nutzt du dort die Sauna ohne Aufpreis; sonntags ist Wellness Day nur für Frauen. Personal Training (1:1) ist ebenfalls möglich.
+
+</div>
+
+<div class="kolom kaart">
+
+### ZenTaoYoga
+
+ZenTaoYoga Middleway® ist ein Yogasystem des Gründers Ibrahim Jakić, das östliche Lehren mit Sportwissenschaft verbindet. Die Kurse sind laut Website für alle offen, unabhängig vom Erfahrungsstand, und werden an allen drei Standorten angeboten.
+
+</div>
+
+<div class="kolom kaart">
+
+### Reformer Pilates
+
+Laut Website der „einzige komplette Reformer Tower“ in Augsburg, in kleinen Gruppen, nach dem ZenTaoYoga-Middleway-Konzept. Du findest ihn am Standort Pfersee.
 
 </div>
 
@@ -57,13 +73,40 @@ Reformer Pilates nennt die Website beim Standort Pfersee. ZenTaoYoga gibt es an 
 
 ### SuperCoach und DanceFit
 
-SuperCoach ist Functional Training. GB DanceFit ist ein Tanzfitness-Kurs. Beides nennt die Website in Pfersee und in Gersthofen.
+SuperCoach Methods™ ist Functional Training mit mentalem Coaching und dokumentiertem Fortschritt; es ist auch als Personal Training buchbar. GB DanceFit gibt es in zwei Formaten: World (von Latin bis Afrobeats) und Balkan. Tanzerfahrung ist nicht nötig. Beides nennt die Website in Pfersee und Gersthofen.
 
 </div>
 
 </div>
 
-Dazu kommen Rehasport, der laut Website mit ärztlicher Verordnung kostenlos ist, und die ZPP-Rückenschule, ein Kurs über 9 Wochen. Welche Kurse gerade laufen, steht auf der Website des Studios.
+<h3>Rehasport, Rückenschule und mehr</h3>
+
+- **Rehasport** läuft an allen drei Standorten. Mit ärztlicher Verordnung (Formular 56) übernimmt die gesetzliche Krankenkasse die Kosten; Privatversicherte schließen einen Behandlungsvertrag ab, der je nach Versicherung ganz oder teilweise erstattet wird.
+- **ZPP-Rückenschule:** ein 9-wöchiger Kurs in Pfersee und Gersthofen. Die Kasse erstattet laut Studio meist 60 bis 80 % der Kursgebühr, die Techniker Krankenkasse 100 %. Prüfe die Erstattung vorab bei deiner Kasse.
+- **EMP Chair Pro** (elektromagnetisches Beckenbodentraining) am Sonnenhof: eine Sitzung dauert 28 Minuten, empfohlen sind 6 bis 10 Sitzungen im Abstand von 2 bis 3 Tagen.
+- **Lymphdrainage Boots** (Kompression nach dem Training) in Pfersee und Gersthofen sowie Therapiemassage in Kooperation mit Alpha Zone.
+
+Welche Kurse gerade laufen, steht auf der Website des Studios.
+
+<h2 id="wahl">Welcher Standort passt zu dir?</h2>
+
+| Du suchst … | Dann eher … | Warum |
+| --- | --- | --- |
+| Gerätetraining mit Sauna | **Sonnenhof, Gersthofen** | Dort gibt es laut Website das Gerätetraining und die Sauna |
+| Reformer Pilates oder DanceFit in Augsburg | **Pfersee** | Beides steht beim Standort Pfersee |
+| Yoga oder Rehasport in Wohnnähe in Haunstetten | **Haunstetten** | Der Kursraum bietet ZenTaoYoga und Rehasport |
+| ein Training nur unter Frauen | **Pfersee oder Sonnenhof** | Beide haben einen Ladies-Only-Bereich |
+
+<h2 id="checkliste">Checkliste für dein erstes Gespräch</h2>
+
+Weil die Website keine Preise nennt, helfen diese Fragen beim Besuch:
+
+- [ ] Welche Mitgliedschaft passt zu meinem Ziel, und was kostet sie im Monat?
+- [ ] Gibt es eine Aufnahmegebühr oder eine einmalige Gebühr?
+- [ ] Welche Standorte und Kurse sind im Preis enthalten?
+- [ ] Ist die Sauna am Sonnenhof im Beitrag enthalten (die Website sagt: ohne Aufpreis)?
+- [ ] Wie lange läuft der Vertrag und wie kündige ich?
+- [ ] Brauche ich für Rehasport die Verordnung schon beim ersten Termin?
 
 <h2 id="preise">Preise und Probetraining</h2>
 
@@ -73,7 +116,7 @@ Golden Butterfly Gym veröffentlicht auf der Website keine Preise und keine Mitg
 
 Auf der Website stehen keine AGB und keine Angaben zu Laufzeit oder Kündigungsfrist. Frag vor dem Abschluss nach der Mindestlaufzeit und der Kündigungsfrist, und lies den Vertrag, bevor du unterschreibst. Hast du online oder außerhalb des Studios abgeschlossen, gilt in der Regel ein Widerrufsrecht von 14 Tagen.
 
-<p class="klein">Quelle: die Website von Golden Butterfly Gym (November 2026).</p>
+<p class="klein">Quelle: die Website von Golden Butterfly Gym (Dezember 2026).</p>
 
 ## Häufige Fragen
 
@@ -88,6 +131,27 @@ Die Website nennt keine Preise. Frag im Studio nach dem aktuellen Preis.
 <summary>Wo gibt es Golden Butterfly Gym?</summary>
 
 An drei Standorten: Pfersee und Haunstetten in Augsburg und am Sonnenhof in Gersthofen.
+
+</details>
+
+<details>
+<summary>Ist die Sauna im Preis enthalten?</summary>
+
+Laut Website ja: Als Mitglied nutzt du die Sauna am Sonnenhof in Gersthofen ohne Aufpreis. Sonntags ist dort Wellness Day nur für Frauen. Bestätige das beim Abschluss im Vertrag.
+
+</details>
+
+<details>
+<summary>Gibt es einen Bereich nur für Frauen?</summary>
+
+Ja, in Pfersee und am Sonnenhof nennt die Website einen Ladies-Only-Bereich, am Sonnenhof auch Ladies-Only-Functional-Training.
+
+</details>
+
+<details>
+<summary>Wer bezahlt Rehasport?</summary>
+
+Mit ärztlicher Verordnung (Formular 56) übernimmt die gesetzliche Krankenkasse die Kosten. Das Studio hilft bei der Beantragung.
 
 </details>
 

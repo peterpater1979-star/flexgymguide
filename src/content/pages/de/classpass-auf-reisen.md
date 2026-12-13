@@ -5,7 +5,7 @@ path: "/de/classpass-auf-reisen/"
 description: "So nutzt du ClassPass im Urlaub oder auf Geschäftsreise: in welchen Ländern es funktioniert, was bei Credits und Stornierung anders ist, und Tipps."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "ClassPass auf Reisen"
 kicker: "Ratgeber"
 ---
@@ -38,6 +38,38 @@ In Europa gibt es ClassPass in 14 Ländern:
 [Niederlande](/nl/classpass/) · [Belgien](/be/classpass/) · [Deutschland](/de/classpass/) · [Österreich](/at/classpass/) · [Schweiz](/ch/classpass/) · [Vereinigtes Königreich](/uk/classpass/) · [Irland](/ie/classpass/) · [Frankreich](/fr/classpass/) · [Spanien](/es/classpass/) · [Portugal](/pt/classpass/) · [Dänemark](/dk/classpass/) · [Schweden](/se/classpass/) · [Norwegen](/no/classpass/) · [Finnland](/fi/classpass/)
 
 Außerhalb Europas unter anderem in den USA, Kanada, Australien, Neuseeland, Japan, Singapur, Hongkong, Thailand, Malaysia, auf den Philippinen, in Indonesien, Indien, den Vereinigten Arabischen Emiraten, Brasilien und Chile. ClassPass wächst ständig; die neueste Liste siehst du in der App.
+
+<h2 id="preise-staedte">Was ein Credit in verschiedenen Städten kostet</h2>
+
+Der Preis deines Abos hängt von der Stadt ab, in der du dich anmeldest. Als Anhaltspunkt: das Standard-Abo in fünf Städten, Stand Dezember 2026.
+
+| Stadt | Standard-Abo pro Monat | Credits | Preis pro Credit |
+| --- | --- | --- | --- |
+| [Berlin](/de/classpass-berlin/) | 59 € | 42 | rund 1,40 € |
+| [Wien](/at/classpass-wien/) | 49 € | 35 | rund 1,40 € |
+| [Amsterdam](/nl/classpass-amsterdam/) | 69 € | 47 | rund 1,47 € |
+| [Madrid](/es/classpass-madrid/) | 59 € | 37 | rund 1,59 € |
+| Paris | 75 € | 47 | rund 1,60 € |
+
+Das heißt nicht, dass dein Urlaub teurer wird. Du buchst im Ausland mit den Credits deines eigenen Abos. Wichtig ist nur, wie viele Credits ein Kurs dort kostet, und das siehst du in der App vor der Buchung.
+
+<h2 id="budget">So planst du dein Credit-Budget für die Reise</h2>
+
+1. **Schau dein Guthaben an.** Teile es durch die Wochen bis zum Ende deines Abozeitraums. So siehst du, wie viele Credits pro Woche frei sind.
+2. **Suche dein Reiseziel schon zu Hause** und notiere dir zwei oder drei Kurse mit ihrem Preis in Credits.
+3. **Rechne einen Puffer ein.** Beliebte Kurse am Abend sind oft teurer als ruhige am Vormittag; dann bleiben dir mehr Credits für weitere Besuche.
+4. **Sieh nach, was nicht verbraucht wird.** Ungenutzte Credits gehen im Rahmen deines Abos in den nächsten Monat über.
+
+<h2 id="zielorte">Passende Ziele für den Einstieg</h2>
+
+In diesen Städten haben wir Studios nach Stadtteil und Sportart zusammengestellt:
+
+- [Berlin](/de/classpass-berlin/), [Hamburg](/de/classpass-hamburg/), [München](/de/classpass-muenchen/) und [Köln](/de/classpass-koeln/) in Deutschland
+- [Wien](/at/classpass-wien/) in Österreich
+- [Amsterdam](/nl/classpass-amsterdam/) in den Niederlanden
+- [Madrid](/es/classpass-madrid/) und [Barcelona](/es/classpass-barcelona/) in Spanien
+- [Paris](/fr/classpass-paris/) in Frankreich
+- [London](/uk/classpass-london/) im Vereinigten Königreich
 
 <div class="fotobanner smal foto-gids-reizen-2" role="img" aria-label="Yoga am Strand"></div>
 
@@ -93,6 +125,20 @@ Nein. Es gibt keinen Aufschlag, und du buchst mit den Credits deines eigenen Abo
 <summary>Muss ich mein Abo umstellen, wenn ich verreise?</summary>
 
 Nein. Du suchst in der App dort, wo du bist, und buchst dort. Dein Abo bleibt gleich.
+
+</details>
+
+<details>
+<summary>Wie viele Kurse kann ich im Urlaub besuchen?</summary>
+
+So viele, wie deine Credits zulassen. Jeder Kurs zeigt dir in der App, wie viele Credits er kostet. Plane vorab dein Budget, wie im Abschnitt oben beschrieben.
+
+</details>
+
+<details>
+<summary>Kann ich im Ausland kostenlos stornieren?</summary>
+
+Bis 12 Stunden vor Beginn ja, außer das Studio hat eine frühere Frist. Danach fällt eine Gebühr an, die je nach Land verschieden ist. Die Credits bekommst du zurück.
 
 </details>
 

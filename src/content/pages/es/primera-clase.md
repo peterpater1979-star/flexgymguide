@@ -5,7 +5,7 @@ path: "/es/primera-clase/"
 description: "¿Vas por primera vez a un estudio o gimnasio nuevo? Qué llevar para yoga, boxeo, spinning y fuerza, y cómo hacer que tu primera visita sea fácil."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "Tu primera clase"
 kicker: "Guía"
 ---
@@ -71,6 +71,46 @@ Calzado de suela plana y firme para sentadillas y levantamientos. Una toalla par
 4. **Empieza a tu nivel.** Nadie espera que sigas el ritmo de los habituales en tu primera clase.
 5. **Revisa las reglas de cancelación.** Con un pase deportivo o una clase de prueba, cancelar tarde puede costar créditos o una penalización.
 
+<h2 id="desarrollo">Cómo es tu primera visita paso a paso</h2>
+
+| Paso | En el gimnasio | En una clase en un estudio |
+| --- | --- | --- |
+| **Antes** | Mira el horario, pregunta cómo funciona la sesión de prueba y pide cita si hace falta | Reserva la clase, lee las normas de cancelación y mira dónde está el estudio |
+| **Al llegar** | Te registras en recepción, buscas una taquilla y preguntas si hay una introducción | Llegas diez minutos antes, haces el registro y te asignan esterilla o bici |
+| **Entrenando** | Primero calienta, luego pasa por las máquinas y pregunta al personal si dudas | Colócate al fondo, usa las variantes más fáciles y descansa cuando lo necesites |
+| **Después** | Limpia la máquina, devuelve las pesas y apunta tus dudas sobre contrato y precio | Limpia la esterilla, habla con el monitor y reserva la siguiente clase |
+
+<h2 id="normas">Normas básicas que todo el mundo conoce</h2>
+
+- **Limpia el aparato** cuando acabes, con la toalla o las toallitas del gimnasio.
+- **Devuelve las pesas y los discos** a su sitio.
+- **No bloquees las máquinas.** Si estás con el móvil entre series, deja que otros usen el aparato.
+- **Pregunta sin miedo.** Si no conoces una máquina, pregunta al personal. Nadie espera que lo sepas todo.
+- **Pon el móvil en silencio**, sobre todo en clase.
+
+<h2 id="lista">Lista para la mochila</h2>
+
+- [ ] Ropa deportiva y calzado adecuado
+- [ ] Botella de agua llena
+- [ ] Toalla pequeña
+- [ ] Candado para la taquilla
+- [ ] Móvil con la reserva o la suscripción en la app
+- [ ] DNI o documentos, si haces una sesión de prueba
+- [ ] Monedas o tarjeta para bebidas o taquilla
+- [ ] Ropa de recambio, si te duchas después
+
+<h2 id="prueba">Preguntas para tu sesión de prueba</h2>
+
+Si usas una sesión de prueba para elegir gimnasio, pregunta esto antes de firmar nada:
+
+1. ¿Cuánto cuestan la cuota y la matrícula, y qué más se añade después?
+2. ¿Cuánto dura el contrato y cómo me doy de baja?
+3. ¿A qué horas hay más gente?
+4. ¿Las clases o la sauna están incluidas o se pagan aparte?
+5. ¿Puedo pausar la cuota si viajo o me lesiono?
+
+Para comparar contratos, lee [Gimnasio sin permanencia en Madrid](/es/gimnasio-sin-permanencia-madrid/) o [en Barcelona](/es/gimnasio-sin-permanencia-barcelona/).
+
 <h2 id="spullen">¿Te falta algo?</h2>
 
 ¿Te falta algo? Con estos enlaces vas directamente a Traininn, la tienda de fitness de Tradeinn:
@@ -113,6 +153,20 @@ No. Para una primera clase basta con ropa cómoda en la que puedas moverte y sud
 <summary>¿Puedo ducharme en el estudio?</summary>
 
 La mayoría de gimnasios y muchos estudios tienen duchas, pero no todos. Mira la página del estudio en la app o en su web antes de ir.
+
+</details>
+
+<details>
+<summary>¿Cuánto dura una primera visita?</summary>
+
+Para un gimnasio, cuenta una hora entre llegar, cambiarte y la introducción. Una clase suele durar de 45 a 60 minutos, y a eso se suman unos diez minutos antes para llegar y cambiarte.
+
+</details>
+
+<details>
+<summary>¿Tengo que conocer a alguien en la clase?</summary>
+
+No. La mayoría de las clases están abiertas a principiantes y mucha gente va sola. Dile al monitor que es tu primera vez y estará pendiente de ti.
 
 </details>
 

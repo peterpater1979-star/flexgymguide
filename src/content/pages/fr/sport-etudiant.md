@@ -4,7 +4,7 @@ path: "/fr/sport-etudiant/"
 description: "Les options sportives quand tu es étudiant, ce qui convient à ton emploi du temps et comment rester flexible sans trop dépenser, même sans réduction."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Sport étudiant"
 kicker: "Guide"
 ---
@@ -40,6 +40,37 @@ ClassPass n'a pas de réduction étudiante. Il peut quand même te convenir si t
 - **Choisis ensuite un petit abonnement.** Les abonnements varient selon la ville ; tu vois le plus petit dans l'appli.
 - **Entraîne-toi en heures creuses.** Les cours en journée coûtent souvent moins de crédits que le soir.
 - **Résilie ou fais une pause l'été.** Ton abonnement est mensuel, tu n'es donc pas engagé longtemps.
+
+<h2 id="tarifs">Quelles salles ont un tarif étudiant ?</h2>
+
+Voici les salles de ce guide qui indiquent un tarif ou un avantage étudiant. Les prix varient selon le club : vérifie dans ta salle et sur présentation de ta carte d’étudiant.
+
+| Salle | Avantage étudiant | Plus d’infos |
+| --- | --- | --- |
+| **L’Appart Fitness** | 5 € de moins toutes les 4 semaines | [Tarifs](/fr/l-appart-fitness/) |
+| **L’Orange bleue** | Pack de départ gratuit (60 € sinon) et jusqu’à 5 € de réduction par paiement | [Tarifs](/fr/l-orange-bleue/) |
+| **Liberty Gym** | Formule Étudiant dès 19,95 € par mois, engagement 12 mois, pas dans tous les clubs | [Tarifs](/fr/liberty-gym/) |
+| **Planète Fitness** | Formule étudiante sans engagement, 24,50 € de frais d’inscription | [Tarifs](/fr/planete-fitness/) |
+| **EPISOD** | Tarifs réduits sur les sessions et les packs, sur présentation de la carte | [Tarifs](/fr/episod/) |
+| **Gigafit** | Formule Étudiant si ton club en a une (par exemple Le Mans Nord, 30 €) | [Tarifs](/fr/gigafit/) |
+
+<h2 id="annee">Ce que ça coûte sur une année</h2>
+
+| Option | Sur 12 mois | Calcul |
+| --- | --- | --- |
+| **Liberty Gym Étudiant** (dès 19,95 €) | 239 € | 12 × 19,95 € |
+| **L’Appart Fitness avec engagement, tarif étudiant** | environ 454 € plus 49 € d’inscription | 13 × (39,96 € − 5 €) |
+| **Sport en plein air** | 0 € | Course, vélo, street workout |
+
+Les deux premières lignes sont des prix indicatifs : ils changent d’un club à l’autre et l’inscription peut s’y ajouter. Pour les étés et les stages, une formule sans engagement évite de payer des mois que tu n’utilises pas.
+
+<h2 id="liste">Checklist avant de signer</h2>
+
+- [ ] J’ai ma carte d’étudiant sur moi pour demander le tarif
+- [ ] J’ai demandé le prix exact dans mon club, avec les frais d’inscription
+- [ ] Je sais combien de temps dure l’engagement et si je peux suspendre l’été
+- [ ] Je connais le préavis de résiliation
+- [ ] J’ai vérifié si le tarif étudiant se renouvelle automatiquement ou si je dois présenter une nouvelle carte
 
 <h2 id="gratis">Faire du sport gratuitement</h2>
 

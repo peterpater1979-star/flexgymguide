@@ -5,7 +5,7 @@ path: "/fr/premier-cours/"
 description: "Première visite dans un studio ou une salle ? Quoi emporter pour le yoga, la boxe, le spinning et la musculation, et comment bien vivre ta première séance."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Ton premier cours"
 kicker: "Guide"
 ---
@@ -71,6 +71,46 @@ Des chaussures à semelle plate et ferme pour les squats et les levées. Une ser
 4. **Commence à ton niveau.** Personne ne s’attend à ce que tu suives les habitués dès ton premier cours.
 5. **Vérifie les règles d’annulation.** Avec un pass sport ou une séance d’essai, une annulation tardive peut coûter des crédits ou des frais.
 
+<h2 id="deroule">Comment se déroule ta première visite</h2>
+
+| Étape | En salle de sport | Dans un cours en studio |
+| --- | --- | --- |
+| **Avant** | Regarde les horaires, demande comment fonctionne la séance d’essai et prends rendez-vous si besoin | Réserve le cours, lis les règles d’annulation et repère le studio |
+| **À l’arrivée** | Présente-toi à l’accueil, trouve un casier, demande une présentation | Arrive dix minutes avant, enregistre-toi, on te place sur un tapis ou un vélo |
+| **Pendant** | Échauffe-toi, passe sur les machines l’une après l’autre, demande au personnel en cas de doute | Place-toi au fond, prends les variantes plus faciles, fais des pauses |
+| **Après** | Essuie la machine, range les poids, note tes questions sur le contrat et le prix | Essuie ton tapis, parle au coach, réserve le cours suivant |
+
+<h2 id="regles">Les règles que tout le monde connaît</h2>
+
+- **Essuie l’appareil** quand tu as fini, avec ta serviette ou les lingettes de la salle.
+- **Range les haltères et les disques** à leur place.
+- **Ne bloque pas les machines.** Si tu es sur ton téléphone entre deux séries, laisse les autres s’en servir.
+- **Pose des questions.** Si tu ne connais pas une machine, demande au personnel. Personne ne s’attend à ce que tu saches tout.
+- **Mets ton téléphone en silencieux**, surtout en cours.
+
+<h2 id="sac">Checklist pour ton sac</h2>
+
+- [ ] Tenue de sport et chaussures adaptées
+- [ ] Gourde pleine
+- [ ] Petite serviette
+- [ ] Cadenas pour le casier
+- [ ] Téléphone avec la réservation ou l’abonnement dans l’appli
+- [ ] Pièce d’identité, si tu fais une séance d’essai
+- [ ] Un peu de monnaie ou une carte pour une boisson ou un casier
+- [ ] Des vêtements de rechange si tu te douches après
+
+<h2 id="essai-questions">Questions pour ta séance d’essai</h2>
+
+Si tu utilises une séance d’essai pour choisir une salle, pose ces questions avant de signer :
+
+1. Combien coûtent l’abonnement et les frais d’inscription, et que s’ajoute-t-il ensuite ?
+2. Quelle est la durée du contrat et comment résilier ?
+3. À quelles heures y a-t-il le plus de monde ?
+4. Les cours ou le sauna sont-ils inclus ou payants ?
+5. Puis-je suspendre mon abonnement si je pars en voyage ou me blesse ?
+
+Pour comparer les contrats, lis [Salle de sport sans engagement à Paris](/fr/salle-de-sport-sans-engagement-paris/).
+
 <h2 id="equipement">Il te manque quelque chose ?</h2>
 
 Ces liens t’emmènent directement sur Traininn, la boutique de fitness de Tradeinn :
@@ -100,6 +140,20 @@ Tu ne sais pas encore quel sport te convient ? Avec un pass sport comme ClassPas
 Que manger et boire autour de ta séance ? Lis [Manger et boire autour de ton entraînement](/fr/manger-et-boire-autour-du-sport/).
 
 ## Questions fréquentes
+
+<details>
+<summary>Combien de temps dure une première visite ?</summary>
+
+Pour une salle de sport, compte une heure entre l’arrivée, le changement et la présentation. Un cours dure en général 45 à 60 minutes, auquel s’ajoutent dix minutes avant pour arriver et te changer.
+
+</details>
+
+<details>
+<summary>Dois-je connaître quelqu’un dans le cours ?</summary>
+
+Non. La plupart des cours sont ouverts aux débutants, et beaucoup de gens viennent seuls. Dis au coach que c’est ta première fois, il fera attention à toi.
+
+</details>
 
 <details open>
 <summary>Faut-il des vêtements de sport spéciaux ?</summary>

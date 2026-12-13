@@ -5,7 +5,7 @@ path: "/de/mrs-sporty/"
 description: "Alles über Mrs.Sporty: Fitnessstudio nur für Frauen mit über 250 Clubs, 30 Minuten Training zwei- bis dreimal pro Woche, lokale Preise und Clubs in deiner Stadt."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Mrs.Sporty"
 kicker: "Anbieter: Fitnessclub für Frauen"
 ---
@@ -25,10 +25,11 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit über 250 Clubs in Europa.
 | **Art** | Fitnessclub nur für Frauen |
 | **Clubs** | Über 250 in Europa |
 | **Training** | 30 Minuten, zwei- bis dreimal pro Woche |
-| **Preis** | Je nach Club, steht auf der Seite deines Clubs |
+| **Preis** | Active ab 40 €, Unlimited ab 65 €, All In ab 85 € pro Monat (12 Monate Laufzeit), je nach Club |
+| **Öffnungszeiten** | Fast alle Clubs täglich von 6 bis 22 Uhr |
 | **Startkosten** | Manche Clubs berechnen einmalig einen Initialservice |
 
-<p class="klein">Quelle: <a href="https://www.mrssporty.de/preise-angebote/">mrssporty.de/preise-angebote</a> (November 2026).</p>
+<p class="klein">Quelle: <a href="https://www.mrssporty.de/preise-angebote/">mrssporty.de/preise-angebote</a> (Dezember 2026).</p>
 
 <h2 id="training">So trainierst du bei Mrs.Sporty</h2>
 
@@ -37,13 +38,44 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit über 250 Clubs in Europa.
 - **MyPelvi:** Beckenbodentraining
 - **Online-Training:** auch von zu Hause
 
-Mrs.Sporty passt zu dir, wenn du lieber unter Frauen trainierst und kurze, feste Einheiten magst.
+Mrs.Sporty passt zu dir, wenn du lieber unter Frauen trainierst und kurze, feste Einheiten magst. Zum Training gehört ein individueller Trainingsplan, der auf dein Ziel zugeschnitten ist, etwa Abnehmen, Straffen oder weniger Rückenschmerzen. Außerdem gibt es täglich einen Kurs nur für Frauen.
 
 <div class="fotobanner smal foto-mrs-sporty-pagina" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: Mrs.Sporty</span></div>
 
 <h2 id="preise">Was kostet Mrs.Sporty?</h2>
 
-Einen Einheitspreis gibt es nicht. Jeder Club legt seine eigenen Preise fest. Du findest sie auf der Seite deines Clubs oder bei einem Probetraining. Frag nach der Laufzeit, der Kündigungsfrist und ob ein Initialservice dazukommt.
+Einen Einheitspreis gibt es nicht, denn jeder Club legt seine Preise selbst fest. Mrs.Sporty nennt aber drei Mitgliedschaften mit Richtpreisen:
+
+| Mitgliedschaft | Was du bekommst | Ab, bei 12 Monaten Laufzeit | Ab, monatlich kündbar |
+| --- | --- | --- | --- |
+| **Active** | 4 Trainings im Monat | 40 € | 55 € |
+| **Unlimited** | Unbegrenzt trainieren | 65 € | 80 € |
+| **All In** | Unbegrenzt trainieren, Ernährungs- und Coachingprogramm, Gesundheitscheck alle 3 Monate | 85 € | 100 € |
+
+Das sind Mindestpreise („ab“). Welchen Preis dein Club verlangt, steht auf der Seite deines Clubs. Dazu kann ein einmaliger Initialservice kommen, wenn dein Club ihn erhebt, und halbjährlich digitale Services wie die App.
+
+<h3>Was du in einem Jahr zahlst</h3>
+
+Die Rechnung mit den Richtpreisen, ohne Initialservice und digitale Services:
+
+| | Active | Unlimited | All In |
+| --- | --- | --- | --- |
+| **12 Monate Laufzeit** | ab 480 € | ab 780 € | ab 1.020 € |
+| **Monatlich kündbar** | ab 660 € | ab 960 € | ab 1.200 € |
+| **Mehrpreis für die Freiheit** | 180 € | 180 € | 180 € |
+
+Monatlich kündbar kostet also bei jeder Mitgliedschaft 15 € mehr im Monat. Das lohnt sich, wenn du nicht sicher bist, ob du ein Jahr durchhältst. Bleibst du ohnehin ein Jahr, sparst du mit der festen Laufzeit.
+
+<h2 id="profil">Welche Mitgliedschaft passt zu dir?</h2>
+
+| Du … | Dann eher | Warum |
+| --- | --- | --- |
+| willst zweimal pro Woche trainieren und mehr nicht | **Active** | 4 Trainings im Monat sind gut zwei pro Woche |
+| willst zwei- bis dreimal pro Woche kommen oder öfter | **Unlimited** | Du zählst nicht mit und trainierst, wann du willst |
+| brauchst Hilfe bei der Ernährung und willst deine Werte verfolgen | **All In** | Ernährungs- und Coachingprogramm und alle 3 Monate ein Gesundheitscheck |
+| bist unsicher, ob du bleibst | eine **monatlich kündbare** Variante | 15 € mehr im Monat, dafür kein Jahresvertrag |
+
+Mrs.Sporty empfiehlt zwei bis drei Einheiten pro Woche à 30 Minuten. Rechne also: Mit Active kommst du auf gut zwei Einheiten, mit drei Einheiten pro Woche brauchst du Unlimited.
 
 <h2 id="vergleich">Mrs.Sporty, Gym oder Sportpass?</h2>
 
@@ -104,9 +136,30 @@ Ja, Mrs.Sporty ist ein Fitnessstudio nur für Frauen.
 </details>
 
 <details>
-<summary>Warum steht kein Preis auf der Website?</summary>
+<summary>Warum steht kein fester Preis auf der Website?</summary>
 
-Jeder Club wird von einer Franchisepartnerin oder einem Franchisepartner geführt und legt seine Preise selbst fest. Du findest sie auf der Seite deines Clubs.
+Jeder Club wird von einer Franchisepartnerin oder einem Franchisepartner geführt und legt seine Preise selbst fest. Mrs.Sporty nennt nur Richtpreise (ab 40, 65 und 85 € bei 12 Monaten Laufzeit). Den Preis deines Clubs findest du auf der Seite deines Clubs.
+
+</details>
+
+<details>
+<summary>Was bringe ich zum Probetraining mit?</summary>
+
+Laut Mrs.Sporty brauchst du nur Sportkleidung und Sportschuhe.
+
+</details>
+
+<details>
+<summary>Wann kann ich bei Mrs.Sporty trainieren?</summary>
+
+Fast alle Clubs bieten täglich von 6 bis 22 Uhr Training an. Beratung und Anmeldung haben eigene Zeiten, die im Club abweichen können. Die genauen Zeiten stehen auf der Seite deines Clubs.
+
+</details>
+
+<details>
+<summary>Wie viele Einheiten pro Woche brauche ich?</summary>
+
+Mrs.Sporty rechnet mit zwei bis drei Einheiten pro Woche à 30 Minuten. Bei der Active-Mitgliedschaft sind vier Trainings im Monat enthalten, das sind etwas mehr als zwei pro Woche.
 
 </details>
 
