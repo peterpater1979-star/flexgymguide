@@ -133,7 +133,7 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 | | ClassPass | Basic-Fit | Fitness Park |
 | --- | --- | --- | --- |
 | **Tipo** | Pase deportivo con créditos | Gimnasio económico | Gimnasio con clases colectivas |
-| **Precio** | Plan estándar 49 € al mes (30 créditos) | Desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 € | Sin permanencia Classic 37 €, Ultimate 57 € cada 4 semanas; con permanencia desde 27 € |
+| **Precio** | Desde 19 € al mes (11 créditos) hasta 199 € (144 créditos); 59 € por 37 créditos | Desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 € | Sin permanencia Classic 37 €, Ultimate 57 € cada 4 semanas; con permanencia desde 27 € |
 | **Permanencia** | Ninguna, cancelas cuando quieras | Un año, o Flex con 4 semanas de preaviso | Con o sin permanencia |
 | **Probar** | <span class="ja" aria-hidden="true">✓</span> 14 días gratis, 10 sesiones | Según el club | Según el club |
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Sí, en 31 países | Con Premium o Ultimate, en todos los clubes de 6 países | Más de 300 clubes en Francia |
@@ -153,7 +153,7 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 
 ## ClassPass en Alicante
 
-En Alicante, el plan estándar cuesta 49 € al mes por 30 créditos, y puedes probar 14 días gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
+En Alicante, los planes van de 19 € al mes (11 créditos) a 199 € (144 créditos), con 59 € por 37 créditos, y puedes probar 14 días gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
 
 <details class="lees-meer">
 <summary>Leer más</summary>

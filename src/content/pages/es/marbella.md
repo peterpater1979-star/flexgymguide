@@ -75,7 +75,7 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 | | ClassPass |
 | --- | --- |
 | **Tipo** | Pase deportivo con créditos |
-| **Precio** | Plan estándar 49 € al mes (30 créditos) |
+| **Precio** | Desde 19 € al mes (11 créditos) hasta 199 € (144 créditos); 59 € por 37 créditos |
 | **Permanencia** | Ninguna, cancelas cuando quieras |
 | **Probar** | <span class="ja" aria-hidden="true">✓</span> 14 días gratis, 10 sesiones |
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Sí, en 31 países |
@@ -125,7 +125,7 @@ En el centro, la Milla de Oro, Nueva Andalucía y San Pedro Alcántara, y a lo l
 ### Qué tienes
 
 - Créditos cada mes para clases y sesiones de gimnasio
-- Plan estándar 49 € al mes (30 créditos)
+- Planes de 19 € al mes (11 créditos) a 199 € (144 créditos); 59 € por 37 créditos
 - 14 días gratis con 10 sesiones para probar
 - Funciona también en más de 2.500 ciudades de 31 países
 
@@ -182,7 +182,7 @@ Elige ClassPass. Tu suscripción funciona también en los demás países donde e
 1. **Regístrate** con el botón de arriba. Ves la oferta de prueba al registrarte.
 2. **Reserva tus sesiones.** Puedes ir una vez a cada estudio o gimnasio, por ejemplo una clase de yoga, una de Pilates y una de barre en estudios distintos.
 3. **Cancela a tiempo.** Si cancelas tarde o no vas, pagas la tarifa habitual, también durante la prueba.
-4. **Al final** recibes un recordatorio por e-mail. Si no cancelas, pasas al plan estándar: 30 créditos por 49 € al mes.
+4. **Al final** recibes un recordatorio por e-mail. Si no cancelas, ClassPass sigue cobrándote el plan cada mes.
 
 La prueba es solo para nuevos miembros. Todos los detalles en [Probar ClassPass gratis](/es/prueba-classpass/).
 
