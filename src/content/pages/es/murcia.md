@@ -84,7 +84,7 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 | | Basic-Fit | Fitness Park | ClassPass |
 | --- | --- | --- | --- |
 | **Tipo** | Gimnasio económico | Gimnasio con clases colectivas | Pase deportivo con créditos |
-| **Precio** | Desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 € | Sin permanencia Classic 37 €, Ultimate 57 € cada 4 semanas; con permanencia desde 27 € | Plan estándar 49 € al mes (30 créditos) |
+| **Precio** | Desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 € | Sin permanencia Classic 37 €, Ultimate 57 € cada 4 semanas; con permanencia desde 27 € | Desde 19 € al mes (11 créditos) hasta 199 € (144 créditos); 59 € por 37 créditos |
 | **Permanencia** | Un año, o Flex con 4 semanas de preaviso | Con o sin permanencia | Ninguna, cancelas cuando quieras |
 | **Probar** | Según el club | Según el club | <span class="ja" aria-hidden="true">✓</span> 14 días gratis, 10 sesiones |
 | **Más información** | [Todo sobre Basic-Fit](/es/basic-fit/) | [Todo sobre Fitness Park](/es/fitness-park/) | [Todo sobre ClassPass](/es/classpass/) |
