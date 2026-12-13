@@ -19,7 +19,7 @@ Barcelona tiene una oferta enorme en ClassPass, repartida por toda la ciudad, co
 
 | | ClassPass en Barcelona |
 | --- | --- |
-| **Precio al mes** | Plan estándar 59 € al mes (37 créditos) |
+| **Precio al mes** | Plan estándar 59 € al mes (37 créditos); otros planes de 19 € (11 créditos) a 199 € (144 créditos) |
 | **Para probar** | 14 días gratis, 10 sesiones |
 | **Dónde** | Sobre todo en l'Eixample, Sant Gervasi, Gràcia, el Born y Poblenou, y también junto a la playa |
 | **Qué puedes hacer** | Pilates, barre, yoga, HIIT, bootcamp, cycling, boxeo, artes marciales, baile, running, remo y paddle surf, clases al aire libre y acceso al gimnasio |
