@@ -162,7 +162,7 @@ Para cada deporte, una selección de estudios. Haz clic en el nombre del deporte
 - **Plazas en la prueba:** durante la prueba puede haber menos plazas en algunas clases.
 - **Cancelar tarde cuesta:** si no vas a una clase o la cancelas demasiado tarde, pagas una penalización. Mira el plazo de cancelación de cada estudio al reservar.
 - **Créditos que sobran:** puedes pasar créditos no usados al mes siguiente. Si tampoco los usas ese mes, caducan.
-- **Elige el plan después de unas semanas:** mira cuántos créditos gastas de verdad y cambia de plan si te sobran o te faltan. Puedes cambiar o cancelar cuando quieras.
+- **Elige el plan después de unas semanas:** mira cuántos créditos gastas de verdad. Puedes cancelar cuando quieras; para cambiar a un plan más pequeño, mira en tu cuenta de ClassPass cuándo se aplica el cambio.
 
 <h2 id="preguntas">Preguntas frecuentes</h2>
 
@@ -197,7 +197,7 @@ Sí. Tus créditos sirven en toda España y en el extranjero, allí donde haya C
 <details>
 <summary>¿Qué plan de ClassPass me conviene en Madrid?</summary>
 
-Con 11 o 23 créditos al mes tienes para una o dos clases por semana. El plan estándar de 37 créditos da para unas 6 a 9 clases al mes con clases de 4 a 6 créditos. Con 61, 86 o 144 créditos reservas mucho más y pagas menos por crédito. Si dudas, empieza por el estándar y cambia de plan después de unas semanas.
+Con 11 o 23 créditos al mes tienes para una o dos clases por semana. El plan estándar de 37 créditos da para unas 6 a 9 clases al mes con clases de 4 a 6 créditos. Con 61, 86 o 144 créditos reservas mucho más y pagas menos por crédito. Si dudas, empieza por el estándar.
 
 </details>
 
