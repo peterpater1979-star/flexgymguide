@@ -162,7 +162,7 @@ Para cada deporte, una selección de estudios. Haz clic en el nombre del deporte
 - **Plazas en la prueba:** durante la prueba puede haber menos plazas en algunas clases.
 - **Cancelar tarde cuesta:** si no vas a una clase o la cancelas demasiado tarde, pagas una penalización. Mira el plazo de cancelación de cada estudio al reservar.
 - **Créditos que sobran:** puedes pasar créditos no usados al mes siguiente. Si tampoco los usas ese mes, caducan.
-- **Elige el plan después de unas semanas:** mira cuántos créditos gastas de verdad. Puedes cancelar cuando quieras; para cambiar a un plan más pequeño, mira en tu cuenta de ClassPass cuándo se aplica el cambio.
+- **Elige el plan después de unas semanas:** mira cuántos créditos gastas de verdad. Puedes cancelar cuando quieras; un plan con más créditos puedes activarlo enseguida, pero un plan más pequeño se aplica a partir del siguiente ciclo de facturación.
 
 <h2 id="preguntas">Preguntas frecuentes</h2>
 
