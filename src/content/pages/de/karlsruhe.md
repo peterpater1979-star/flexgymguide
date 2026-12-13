@@ -37,7 +37,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Karlsruhe gibt es vor al
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Karlsruhe ein, von Yoga bis Bouldern. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Karlsruhe ein, von Yoga bis Bouldern. Monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
@@ -51,7 +51,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Karlsruhe ein,
 
 <h3>Mrs.Sporty</h3>
 
-Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit einem Club in Karlsruhe (Weststadt). 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest. Es gibt über 250 Clubs in Europa, manche Clubs berechnen einmalig einen Initialservice.
+Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit einem Club in Karlsruhe (Weststadt). 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
@@ -65,7 +65,7 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit einem Club in Karlsruhe (W
 
 <h3>FitX</h3>
 
-FitX hat in Karlsruhe 1 Studio: Oststadt, alle 24 Stunden geöffnet. 29 € im Monat, monatlich kündbar, plus einmalig 29 € Anmeldegebühr. Live-Kurse mit Coaches sind im Preis enthalten, der Tagespass kostet 10 €.
+FitX hat in Karlsruhe 1 Studio: Oststadt, alle 24 Stunden geöffnet. 29 € im Monat, monatlich kündbar, plus einmalig 29 € Anmeldegebühr.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Einmal kostenloses Probetraining</p>
@@ -83,7 +83,7 @@ FitX hat in Karlsruhe 1 Studio: Oststadt, alle 24 Stunden geöffnet. 29 € im M
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Karlsruhe: 1 Studio. Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Karlsruhe: 1 Studio. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -101,7 +101,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Karlsruhe
 
 <h3>clever fit</h3>
 
-clever fit hat in Karlsruhe 1 Studio. Preise je nach Studio, oft auch monatlich kündbar. Oft kommen eine Aktivierungspauschale und eine Servicepauschale dazu. Mit Cross Check-in trainierst du in vielen Studios bis zu viermal im Monat in anderen clever fit Studios.
+clever fit hat in Karlsruhe 1 Studio. Preise je nach Studio, oft auch monatlich kündbar.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>

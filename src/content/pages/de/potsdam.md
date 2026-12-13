@@ -37,7 +37,10 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Potsdam ist das Angebot 
 
 <h3>Fitness First</h3>
 
-217 Clubs in Deutschland, davon 1 Club in Potsdam. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate. Du wählst RED oder BLACK, Kurse sind bei ALL-IN und BLACK inklusive. Dazu kommen Startgebühr 39 € und Trainingspaket 39 €. Rabatt für Studierende und Azubis bis 25.
+217 Clubs in Deutschland, davon 1 Club in Potsdam. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -55,7 +58,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Potsdam ist das Angebot 
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Potsdam ein, vom Gym bis zum Yoga. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Potsdam ein, vom Gym bis zum Yoga. Monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
@@ -69,7 +72,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Potsdam ein, v
 
 <h3>JOHN REED</h3>
 
-JOHN REED hat in Potsdam einen Club (Breite Straße), mit Design, Musik und Kursen. Flex 60 bis 80 € im Monat je nach Club, McFit-Studios inklusive. Dazu kommt eine Anmeldegebühr von 50 €. Live-Kurse und Group Workouts sind dabei, Mindestalter 15 Jahre.
+JOHN REED hat in Potsdam einen Club (Breite Straße), mit Design, Musik und Kursen. Flex 60 bis 80 € im Monat je nach Club, McFit-Studios inklusive.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
@@ -87,7 +90,7 @@ JOHN REED hat in Potsdam einen Club (Breite Straße), mit Design, Musik und Kurs
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt 2 Studios in Potsdam: Babelsberg und Nedlitz. Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt 2 Studios in Potsdam: Babelsberg und Nedlitz. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

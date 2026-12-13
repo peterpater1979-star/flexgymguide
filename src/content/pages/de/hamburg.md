@@ -55,7 +55,7 @@ Ein Abo auf Credit-Basis für Pilates, Barre, Yoga und Bootcamp, vor allem in Ep
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Hamburg ein. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Hamburg ein. Monatlich kündbar.
 
 <p class="usc-plan kort"><strong>Classic</strong> · 1 Check-in pro Tag · monatlich kündbar</p>
 
@@ -71,7 +71,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Hamburg ein. M
 
 <h3>JOHN REED</h3>
 
-JOHN REED hat in Hamburg Clubs in Harburg und Wandsbek, mit Design, Musik und Kursen. Flex ist monatlich kündbar und kostet je nach Club-Kategorie 60 bis 80 € im Monat; McFit-Studios sind inklusive. Dazu kommt eine Anmeldegebühr von 50 €. Live-Kurse und Group Workouts sind dabei, Mindestalter 15 Jahre.
+JOHN REED hat in Hamburg Clubs in Harburg und Wandsbek, mit Design, Musik und Kursen. Flex ist monatlich kündbar und kostet je nach Club-Kategorie 60 bis 80 € im Monat; McFit-Studios sind inklusive.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
@@ -89,7 +89,7 @@ JOHN REED hat in Hamburg Clubs in Harburg und Wandsbek, mit Design, Musik und Ku
 
 <h3>Mrs.Sporty</h3>
 
-Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit mehreren Clubs in Hamburg. 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest. Es gibt über 250 Clubs in Europa, manche Clubs berechnen einmalig einen Initialservice.
+Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit mehreren Clubs in Hamburg. 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
@@ -117,7 +117,7 @@ Günstige Kette, auch in Hamburg. Flex 49,90 € im Monat, mit Laufzeit ab 24,90
 
 <h3>FitX</h3>
 
-FitX hat in Hamburg Studios in Altona, Bahrenfeld, Steilshoop und am Flughafen, alle 24 Stunden geöffnet. Die Mitgliedschaft kostet 29 € im Monat und ist monatlich kündbar, plus einmalig 29 € Anmeldegebühr. Live-Kurse mit Coaches sind im Preis enthalten, der Tagespass kostet 10 €.
+FitX hat in Hamburg Studios in Altona, Bahrenfeld, Steilshoop und am Flughafen, alle 24 Stunden geöffnet. Die Mitgliedschaft kostet 29 € im Monat und ist monatlich kündbar, plus einmalig 29 € Anmeldegebühr.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Einmal kostenloses Probetraining</p>
@@ -135,7 +135,7 @@ FitX hat in Hamburg Studios in Altona, Bahrenfeld, Steilshoop und am Flughafen, 
 
 <h3>EASYFITNESS</h3>
 
-EASYFITNESS hat in Hamburg Studios in Altona, Rahlstedt, Wandsbek und Jenfeld. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar. Mit All-Inklusive Premium sind Getränke, Solarium, Massageliege und Kurse dabei. Es gibt einen Schüler- und Studententarif, der 2 € im Monat günstiger ist.
+EASYFITNESS hat in Hamburg Studios in Altona, Rahlstedt, Wandsbek und Jenfeld. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
@@ -149,7 +149,7 @@ EASYFITNESS hat in Hamburg Studios in Altona, Rahlstedt, Wandsbek und Jenfeld. A
 
 <h3>Basic-Fit</h3>
 
-Basic-Fit hat in Hamburg einen Club in der Fuhlsbüttler Straße in Barmbek. Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit Flex ohne lange Bindung 9,99 € mehr. Über 30 Clubs in Deutschland sind rund um die Uhr geöffnet, der Tagespass kostet 11,99 €. Mit Premium oder Ultimate trainierst du in allen Clubs in sechs Ländern.
+Basic-Fit hat in Hamburg einen Club in der Fuhlsbüttler Straße in Barmbek. Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit Flex ohne lange Bindung 9,99 € mehr.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Tagespass für 11,99 €</p>
@@ -167,7 +167,10 @@ Basic-Fit hat in Hamburg einen Club in der Fuhlsbüttler Straße in Barmbek. Ab 
 
 <h3>Drops Barre</h3>
 
-Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Hamburg: 1 Studio (Barre). Einzelstunde 20 €, Karten ab 72 € für 4 Stunden, zum Kennenlernen First Drop für 15 €.
+Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Hamburg: 1 Studio (Barre).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Zum Kennenlernen: First Drop für 15 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/drops-barre/">Alles über Drops Barre</a>
@@ -195,7 +198,10 @@ Rostudios hat in Hamburg Roform (Reformer) in Altona und Rocycle (Indoor-Cycling
 
 <h3>YTTP</h3>
 
-Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Hamburg: 2 Reformer-Studios (Neustadt, Ottensen). Einzelstunde 18 €, Power Passes ab 69 € für 4 Kurse, Membership L unbegrenzt für 139 €.
+Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Hamburg: 2 Reformer-Studios (Neustadt, Ottensen).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kennenlernen: 2 Kurse für 29 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>
@@ -223,7 +229,7 @@ Premium-Fitnessclub mit Service, Kursen und Wellness, mit 2 Clubs in Hamburg. Di
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Hamburg: 6 Studios. Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Hamburg: 6 Studios. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -241,7 +247,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Hamburg: 
 
 <h3>clever fit</h3>
 
-clever fit hat in Hamburg ein Studio in Finkenwerder, mit Sauna und Les-Mills-Kursen. Preise je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate); in den meisten Studios gibt es auch einen monatlich kündbaren Tarif. Oft kommen eine Aktivierungspauschale und eine Servicepauschale dazu. Mit Cross Check-in trainierst du in vielen Studios bis zu viermal im Monat in anderen clever fit Studios.
+clever fit hat in Hamburg ein Studio in Finkenwerder, mit Sauna und Les-Mills-Kursen. Preise je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate); in den meisten Studios gibt es auch einen monatlich kündbaren Tarif.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -259,7 +265,10 @@ clever fit hat in Hamburg ein Studio in Finkenwerder, mit Sauna und Les-Mills-Ku
 
 <h3>YOUPILA</h3>
 
-Studio für Reformer Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro Kurs. In Hamburg: 1 Reformer-Studio (Hoheluft). Das Abo läuft mindestens 12 Monate, Karten binden dich nicht. Zum Kennenlernen gibt es One Trial für 20 €.
+Studio für Reformer Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro Kurs. In Hamburg: 1 Reformer-Studio (Hoheluft).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Neukunden: One Trial für 20 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/youpila/">Alles über YOUPILA</a>
@@ -273,7 +282,7 @@ Studio für Reformer Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro K
 
 <h3>BEAT81</h3>
 
-Functional Training in der Gruppe (RIDE und HYBRID), Studios in Uhlenhorst, Schanze und Neustadt. Ab 49 € pro Monat. Abos: 4 Workouts 49 €, 8 Workouts 79 €, unbegrenzt 99 € pro Monat, gültig in allen Studios.
+Functional Training in der Gruppe (RIDE und HYBRID), Studios in Uhlenhorst, Schanze und Neustadt. Ab 49 € pro Monat.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Neukunden: die ersten 2 Workouts für 20 €</p>

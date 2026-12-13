@@ -57,7 +57,7 @@ Ein Abo auf Credit-Basis für Yoga, Reformer-Pilates und Aerial in der Region, u
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Darmstadt ein. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Darmstadt ein. Monatlich kündbar.
 
 <p class="usc-plan kort"><strong>Classic</strong> · 1 Check-in pro Tag · monatlich kündbar</p>
 
@@ -73,7 +73,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Darmstadt ein.
 
 <h3>all inclusive Fitness</h3>
 
-Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Darmstadt: 1 Studio. Mit 12 Monaten 39,95 €, plus einmalig 45 € Starterpaket. Die Öffnungszeiten sind je nach Studio meist bis Mitternacht.
+Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Darmstadt: 1 Studio.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -91,7 +91,7 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <h3>McFit</h3>
 
-McFit hat in Darmstadt ein Studio in der Pallaswiesenstraße, 24 Stunden geöffnet. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €. Mit 12 Monaten kostet es 29,90 € im Monat. Live-Kurse gibt es in den teilnehmenden Studios, dazu kommt eine einmalige Anmeldegebühr.
+McFit hat in Darmstadt ein Studio in der Pallaswiesenstraße, 24 Stunden geöffnet. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mcfit/">Alles über McFit</a>
@@ -105,7 +105,7 @@ McFit hat in Darmstadt ein Studio in der Pallaswiesenstraße, 24 Stunden geöffn
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Darmstadt: 1 Studio. Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Darmstadt: 1 Studio. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -123,7 +123,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Darmstadt
 
 <h3>clever fit</h3>
 
-clever fit hat in Darmstadt ein Studio in der Pallaswiesenstraße. Preise je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate); in den meisten Studios gibt es auch einen monatlich kündbaren Tarif. Oft kommen eine Aktivierungspauschale und eine Servicepauschale dazu. Mit Cross Check-in trainierst du in vielen Studios bis zu viermal im Monat in anderen clever fit Studios.
+clever fit hat in Darmstadt ein Studio in der Pallaswiesenstraße. Preise je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate); in den meisten Studios gibt es auch einen monatlich kündbaren Tarif.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>

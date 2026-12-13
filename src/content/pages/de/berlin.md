@@ -55,7 +55,7 @@ Ein Abo auf Credit-Basis für Studios in ganz Berlin, von Lagree in Mitte bis Bo
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Berlin ein. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Berlin ein. Monatlich kündbar.
 
 <p class="usc-plan kort"><strong>Classic</strong> · 75 € im Monat · 1 Check-in pro Tag · monatlich kündbar</p>
 
@@ -71,7 +71,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Berlin ein. Mo
 
 <h3>all inclusive Fitness</h3>
 
-Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Berlin: 1 Studio: Moabit. Mit 12 Monaten 39,95 €, plus einmalig 45 € Starterpaket. Die Öffnungszeiten sind je nach Studio meist bis Mitternacht.
+Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Berlin: 1 Studio: Moabit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -89,7 +89,7 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <h3>JOHN REED</h3>
 
-JOHN REED hat in Berlin Clubs in Kreuzberg, Prenzlauer Berg, Friedrichshain, Charlottenburg und Gesundbrunnen, mit Design, Musik und Kursen. Flex ist monatlich kündbar und kostet je nach Club-Kategorie 60 bis 80 € im Monat; McFit-Studios sind inklusive. Dazu kommt eine Anmeldegebühr von 50 €. Live-Kurse und Group Workouts sind dabei, Mindestalter 15 Jahre.
+JOHN REED hat in Berlin Clubs in Kreuzberg, Prenzlauer Berg, Friedrichshain, Charlottenburg und Gesundbrunnen, mit Design, Musik und Kursen. Flex ist monatlich kündbar und kostet je nach Club-Kategorie 60 bis 80 € im Monat; McFit-Studios sind inklusive.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
@@ -107,7 +107,7 @@ JOHN REED hat in Berlin Clubs in Kreuzberg, Prenzlauer Berg, Friedrichshain, Cha
 
 <h3>Mrs.Sporty</h3>
 
-Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit mehreren Clubs in Berlin. 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest. Es gibt über 250 Clubs in Europa, manche Clubs berechnen einmalig einen Initialservice.
+Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit mehreren Clubs in Berlin. 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
@@ -135,7 +135,7 @@ Günstige Kette, auch in Berlin. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 
 
 <h3>FitX</h3>
 
-FitX hat in Berlin über zehn Studios, unter anderem am Alexanderplatz, in Moabit, Schöneberg und am Ku'damm, alle 24 Stunden geöffnet. Die Mitgliedschaft kostet 29 € im Monat und ist monatlich kündbar, plus einmalig 29 € Anmeldegebühr. Live-Kurse mit Coaches sind im Preis enthalten, der Tagespass kostet 10 €.
+FitX hat in Berlin über zehn Studios, unter anderem am Alexanderplatz, in Moabit, Schöneberg und am Ku'damm, alle 24 Stunden geöffnet. Die Mitgliedschaft kostet 29 € im Monat und ist monatlich kündbar, plus einmalig 29 € Anmeldegebühr.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Einmal kostenloses Probetraining</p>
@@ -153,7 +153,7 @@ FitX hat in Berlin über zehn Studios, unter anderem am Alexanderplatz, in Moabi
 
 <h3>Basic-Fit</h3>
 
-Basic-Fit hat in Berlin mehrere Clubs, unter anderem in der Oranienburger Straße und der Gerichtstraße. Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit Flex ohne lange Bindung 9,99 € mehr. Über 30 Clubs in Deutschland sind rund um die Uhr geöffnet, der Tagespass kostet 11,99 €. Mit Premium oder Ultimate trainierst du in allen Clubs in sechs Ländern.
+Basic-Fit hat in Berlin mehrere Clubs, unter anderem in der Oranienburger Straße und der Gerichtstraße. Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit Flex ohne lange Bindung 9,99 € mehr.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Tagespass für 11,99 €</p>
@@ -189,7 +189,10 @@ Rostudios hat sechs Studios in Berlin: Rocycle (Indoor-Cycling) in Mitte, Friedr
 
 <h3>YTTP</h3>
 
-Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Berlin: 4 Studios (Reformer). Einzelstunde 18 €, Power Passes ab 69 € für 4 Kurse, Membership L unbegrenzt für 139 €.
+Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Berlin: 4 Studios (Reformer).
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kennenlernen: 2 Kurse für 29 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/yttp/">Alles über YTTP</a>
@@ -217,7 +220,7 @@ Premium-Fitnessclub mit Service, Kursen und Wellness, mit 6 Clubs in Berlin. Die
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Berlin: 9 Studios. Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Berlin: 9 Studios. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -235,7 +238,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Berlin: 9
 
 <h3>clever fit</h3>
 
-clever fit hat in Berlin mehrere Studios, unter anderem in Charlottenburg, Marzahn, Pankow und Zehlendorf. Preise je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate); in den meisten Studios gibt es auch einen monatlich kündbaren Tarif. Oft kommen eine Aktivierungspauschale und eine Servicepauschale dazu. Mit Cross Check-in trainierst du in vielen Studios bis zu viermal im Monat in anderen clever fit Studios.
+clever fit hat in Berlin mehrere Studios, unter anderem in Charlottenburg, Marzahn, Pankow und Zehlendorf. Preise je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate); in den meisten Studios gibt es auch einen monatlich kündbaren Tarif.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -253,7 +256,10 @@ clever fit hat in Berlin mehrere Studios, unter anderem in Charlottenburg, Marza
 
 <h3>Open Studios Berlin</h3>
 
-Yoga, Pilates, Sculpt, Sound und Red Light in 7 Studios in Berlin, mit Einzelstunde ab 22 €, Karten und Mitgliedschaft. Die Probestunde kostet 20 €, die Open Membership ab 79 € pro Monat bei 6 Monaten Mindestlaufzeit.
+Yoga, Pilates, Sculpt, Sound und Red Light in 7 Studios in Berlin, mit Einzelstunde ab 22 €, Karten und Mitgliedschaft.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Probestunde für 20 €</p>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/open-studios-berlin/">Alles über Open Studios Berlin</a>
@@ -267,7 +273,7 @@ Yoga, Pilates, Sculpt, Sound und Red Light in 7 Studios in Berlin, mit Einzelstu
 
 <h3>Shapesty</h3>
 
-Lagree auf dem Megaformer, 2 Studios in Berlin (Mitte, Charlottenburg). Ab 96 € pro Monat. Einzelkurs 35 €, Kurspakete ab 28 € pro Kurs ohne Bindung, Mitgliedschaft mit mindestens 6 Monaten Laufzeit.
+Lagree auf dem Megaformer, 2 Studios in Berlin (Mitte, Charlottenburg). Ab 96 € pro Monat.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Neukunden: 2 Kurse für 35 €</p>
@@ -285,7 +291,7 @@ Lagree auf dem Megaformer, 2 Studios in Berlin (Mitte, Charlottenburg). Ab 96 �
 
 <h3>BEAT81</h3>
 
-Functional Training in der Gruppe (RIDE und HYBRID), 3 Studios in Berlin (Kurfürstendamm, Hackescher Markt, Kreuzberg). Ab 49 € pro Monat. Abos: 4 Workouts 49 €, 8 Workouts 79 €, unbegrenzt 99 € pro Monat, gültig in allen Studios.
+Functional Training in der Gruppe (RIDE und HYBRID), 3 Studios in Berlin (Kurfürstendamm, Hackescher Markt, Kreuzberg). Ab 49 € pro Monat.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Neukunden: die ersten 2 Workouts für 20 €</p>
@@ -303,7 +309,7 @@ Functional Training in der Gruppe (RIDE und HYBRID), 3 Studios in Berlin (Kurfü
 
 <h3>Barry's</h3>
 
-HIIT mit Laufband und Krafttraining, 1 Studio in Berlin (Friedrichstraße 83). Ab 180 € pro 30 Tage. Einzelkurs 29 €, 10er-Karte 270 €, die Mitgliedschaft ist jederzeit kündbar.
+HIIT mit Laufband und Krafttraining, 1 Studio in Berlin (Friedrichstraße 83). Ab 180 € pro 30 Tage.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Neukunden: 2 Kurse für 29 €</p>

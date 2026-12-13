@@ -22,7 +22,10 @@ In Braunschweig trainierst du bei Fitness First in 1 Club. Außerdem findest du 
 
 <h3>Fitness First</h3>
 
-217 Clubs in Deutschland, davon 1 Club in Braunschweig. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate. Du wählst RED oder BLACK, Kurse sind bei ALL-IN und BLACK inklusive. Dazu kommen Startgebühr 39 € und Trainingspaket 39 €. Rabatt für Studierende und Azubis bis 25.
+217 Clubs in Deutschland, davon 1 Club in Braunschweig. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -40,7 +43,7 @@ In Braunschweig trainierst du bei Fitness First in 1 Club. Außerdem findest du 
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Braunschweig ein, vom Gym bis zum Yoga. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Braunschweig ein, vom Gym bis zum Yoga. Monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
@@ -54,7 +57,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Braunschweig e
 
 <h3>McFit</h3>
 
-Günstige Kette mit 1 Studio in Braunschweig. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €. Mit 12 Monaten kostet es 29,90 € im Monat. Live-Kurse gibt es in den teilnehmenden Studios, dazu kommt eine einmalige Anmeldegebühr.
+Günstige Kette mit 1 Studio in Braunschweig. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mcfit/">Alles über McFit</a>
@@ -68,7 +71,7 @@ Günstige Kette mit 1 Studio in Braunschweig. Flex 49,90 € im Monat, mit Laufz
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Braunschweig (Frankfurter Straße). Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Braunschweig (Frankfurter Straße). Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -86,7 +89,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein 
 
 <h3>EASYFITNESS</h3>
 
-EASYFITNESS hat in Braunschweig 2 Studios: Münchenstraße und Lamme. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar. Mit All-Inklusive Premium sind Getränke, Solarium, Massageliege und Kurse dabei. Es gibt einen Schüler- und Studententarif, der 2 € im Monat günstiger ist.
+EASYFITNESS hat in Braunschweig 2 Studios: Münchenstraße und Lamme. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>

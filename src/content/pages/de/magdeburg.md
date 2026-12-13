@@ -37,7 +37,10 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Magdeburg ist das Angebo
 
 <h3>Fitness First</h3>
 
-217 Clubs in Deutschland, davon 2 Clubs in Magdeburg. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate. Du wählst RED oder BLACK, Kurse sind bei ALL-IN und BLACK inklusive. Dazu kommen Startgebühr 39 € und Trainingspaket 39 €. Rabatt für Studierende und Azubis bis 25.
+217 Clubs in Deutschland, davon 2 Clubs in Magdeburg. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -55,7 +58,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Magdeburg ist das Angebo
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Magdeburg ein, vom Gym bis zum Yoga. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Magdeburg ein, vom Gym bis zum Yoga. Monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
@@ -69,7 +72,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Magdeburg ein,
 
 <h3>Mrs.Sporty</h3>
 
-Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit einem Club in Magdeburg (Stadtfeld). 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest. Es gibt über 250 Clubs in Europa, manche Clubs berechnen einmalig einen Initialservice.
+Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit einem Club in Magdeburg (Stadtfeld). 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
@@ -83,7 +86,7 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit einem Club in Magdeburg (S
 
 <h3>EASYFITNESS</h3>
 
-EASYFITNESS hat in Magdeburg ein Studio in der Otto-von-Guericke-Straße. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar. Mit All-Inklusive Premium sind Getränke, Solarium, Massageliege und Kurse dabei. Es gibt einen Schüler- und Studententarif, der 2 € im Monat günstiger ist.
+EASYFITNESS hat in Magdeburg ein Studio in der Otto-von-Guericke-Straße. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
@@ -97,7 +100,7 @@ EASYFITNESS hat in Magdeburg ein Studio in der Otto-von-Guericke-Straße. Ab 27,
 
 <h3>McFit</h3>
 
-Günstige Kette mit 2 Studios in Magdeburg. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €. Mit 12 Monaten kostet es 29,90 € im Monat. Live-Kurse gibt es in den teilnehmenden Studios, dazu kommt eine einmalige Anmeldegebühr.
+Günstige Kette mit 2 Studios in Magdeburg. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mcfit/">Alles über McFit</a>
@@ -111,7 +114,7 @@ Günstige Kette mit 2 Studios in Magdeburg. Flex 49,90 € im Monat, mit Laufzei
 
 <h3>FitX</h3>
 
-FitX hat in Magdeburg 1 Studio: Sudenburg, rund um die Uhr geöffnet. 29 € im Monat, monatlich kündbar, plus einmalig 29 € Anmeldegebühr. Live-Kurse mit Coaches sind im Preis enthalten, der Tagespass kostet 10 €.
+FitX hat in Magdeburg 1 Studio: Sudenburg, rund um die Uhr geöffnet. 29 € im Monat, monatlich kündbar, plus einmalig 29 € Anmeldegebühr.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Einmal kostenloses Probetraining</p>
@@ -129,7 +132,7 @@ FitX hat in Magdeburg 1 Studio: Sudenburg, rund um die Uhr geöffnet. 29 € im 
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Magdeburg (Breiter Weg). Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Magdeburg (Breiter Weg). Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

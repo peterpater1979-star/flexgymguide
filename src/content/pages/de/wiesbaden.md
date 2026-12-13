@@ -37,7 +37,10 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Wiesbaden gibt es vor al
 
 <h3>Fitness First</h3>
 
-217 Clubs in Deutschland, davon 2 Clubs in Wiesbaden. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate. Du wählst RED oder BLACK, Kurse sind bei ALL-IN und BLACK inklusive. Dazu kommen Startgebühr 39 € und Trainingspaket 39 €. Rabatt für Studierende und Azubis bis 25.
+217 Clubs in Deutschland, davon 2 Clubs in Wiesbaden. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -55,7 +58,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Wiesbaden gibt es vor al
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Wiesbaden ein, von Yoga bis Bouldern. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Wiesbaden ein, von Yoga bis Bouldern. Monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
@@ -69,7 +72,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Wiesbaden ein,
 
 <h3>all inclusive Fitness</h3>
 
-Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Wiesbaden: 1 Studio. Mit 12 Monaten 39,95 €, plus einmalig 45 € Starterpaket. Die Öffnungszeiten sind je nach Studio meist bis Mitternacht.
+Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Wiesbaden: 1 Studio.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -87,7 +90,7 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <h3>McFit</h3>
 
-Günstige Kette mit einem Studio in Wiesbaden. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €. Mit 12 Monaten kostet es 29,90 € im Monat. Live-Kurse gibt es in den teilnehmenden Studios, dazu kommt eine einmalige Anmeldegebühr.
+Günstige Kette mit einem Studio in Wiesbaden. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mcfit/">Alles über McFit</a>
@@ -101,7 +104,7 @@ Günstige Kette mit einem Studio in Wiesbaden. Flex 49,90 € im Monat, mit Lauf
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Wiesbaden: 1 Studio: Biebrich. Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Wiesbaden: 1 Studio: Biebrich. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -119,7 +122,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Wiesbaden
 
 <h3>clever fit</h3>
 
-clever fit hat in Wiesbaden 1 Studio. Preise je nach Studio, oft auch monatlich kündbar. Oft kommen eine Aktivierungspauschale und eine Servicepauschale dazu. Mit Cross Check-in trainierst du in vielen Studios bis zu viermal im Monat in anderen clever fit Studios.
+clever fit hat in Wiesbaden 1 Studio. Preise je nach Studio, oft auch monatlich kündbar.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -137,7 +140,7 @@ clever fit hat in Wiesbaden 1 Studio. Preise je nach Studio, oft auch monatlich 
 
 <h3>AG Medical Fitness</h3>
 
-In Wiesbaden hat AG Medical Fitness 2 Studios: Delkenheim und Mainz-Kostheim. Monatlich kündbar 25 € pro Woche, mit 12 Monaten 19 € pro Woche. Insgesamt 17 Standorte, vor allem in Mainz, Wiesbaden und Rhein-Main, dazu einmalig 29 € Aktivierungsgebühr.
+In Wiesbaden hat AG Medical Fitness 2 Studios: Delkenheim und Mainz-Kostheim. Monatlich kündbar 25 € pro Woche, mit 12 Monaten 19 € pro Woche.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/ag-medical-fitness/">Alles über AG Medical Fitness</a>

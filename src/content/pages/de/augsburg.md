@@ -37,7 +37,10 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Augsburg ist das Angebot
 
 <h3>Fitness First</h3>
 
-217 Clubs in Deutschland, davon 1 Club in Augsburg. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate. Du wählst RED oder BLACK, Kurse sind bei ALL-IN und BLACK inklusive. Dazu kommen Startgebühr 39 € und Trainingspaket 39 €. Rabatt für Studierende und Azubis bis 25.
+217 Clubs in Deutschland, davon 1 Club in Augsburg. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
+</div>
 
 <div data-ff-actie></div>
 
@@ -55,7 +58,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Augsburg ist das Angebot
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Augsburg ein, von Yoga bis Bouldern. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Augsburg ein, von Yoga bis Bouldern. Monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
@@ -69,7 +72,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Augsburg ein, 
 
 <h3>all inclusive Fitness</h3>
 
-Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Augsburg: 2 Studios: Haunstetten und Stadtbergen. Mit 12 Monaten 39,95 €, plus einmalig 45 € Starterpaket. Die Öffnungszeiten sind je nach Studio meist bis Mitternacht.
+Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Augsburg: 2 Studios: Haunstetten und Stadtbergen.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -87,7 +90,7 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <h3>JOHN REED</h3>
 
-JOHN REED hat in Augsburg einen Club (Innenstadt), mit Design, Musik und Kursen. Flex 60 bis 80 € im Monat je nach Club, McFit-Studios inklusive. Dazu kommt eine Anmeldegebühr von 50 €. Live-Kurse und Group Workouts sind dabei, Mindestalter 15 Jahre.
+JOHN REED hat in Augsburg einen Club (Innenstadt), mit Design, Musik und Kursen. Flex 60 bis 80 € im Monat je nach Club, McFit-Studios inklusive.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
@@ -105,7 +108,7 @@ JOHN REED hat in Augsburg einen Club (Innenstadt), mit Design, Musik und Kursen.
 
 <h3>McFit</h3>
 
-Günstige Kette mit 2 Studios in Augsburg. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €. Mit 12 Monaten kostet es 29,90 € im Monat. Live-Kurse gibt es in den teilnehmenden Studios, dazu kommt eine einmalige Anmeldegebühr.
+Günstige Kette mit 2 Studios in Augsburg. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mcfit/">Alles über McFit</a>
@@ -119,7 +122,7 @@ Günstige Kette mit 2 Studios in Augsburg. Flex 49,90 € im Monat, mit Laufzeit
 
 <h3>FitX</h3>
 
-FitX hat in Augsburg 1 Studio: Lechhausen, alle 24 Stunden geöffnet. 29 € im Monat, monatlich kündbar, plus einmalig 29 € Anmeldegebühr. Live-Kurse mit Coaches sind im Preis enthalten, der Tagespass kostet 10 €.
+FitX hat in Augsburg 1 Studio: Lechhausen, alle 24 Stunden geöffnet. 29 € im Monat, monatlich kündbar, plus einmalig 29 € Anmeldegebühr.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Einmal kostenloses Probetraining</p>
@@ -137,7 +140,7 @@ FitX hat in Augsburg 1 Studio: Lechhausen, alle 24 Stunden geöffnet. 29 € im 
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Augsburg: 1 Studio. Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Augsburg: 1 Studio. Ab 69 € im Monat mit 24 Monaten Laufzeit.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -155,7 +158,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Augsburg:
 
 <h3>clever fit</h3>
 
-clever fit hat in Augsburg 3 Studios. Preise je nach Studio, oft auch monatlich kündbar. Oft kommen eine Aktivierungspauschale und eine Servicepauschale dazu. Mit Cross Check-in trainierst du in vielen Studios bis zu viermal im Monat in anderen clever fit Studios.
+clever fit hat in Augsburg 3 Studios. Preise je nach Studio, oft auch monatlich kündbar.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -173,7 +176,7 @@ clever fit hat in Augsburg 3 Studios. Preise je nach Studio, oft auch monatlich 
 
 <h3>Golden Butterfly Gym</h3>
 
-Studio mit Gerätetraining, Reformer Pilates, ZenTaoYoga und DanceFit. In Augsburg: Haunstetten und Pfersee, dazu Gersthofen. Preis: frag nach. Dazu gibt es Rehasport und SuperCoach Functional Training. Laufzeit und Probetraining erfährst du im Studio.
+Studio mit Gerätetraining, Reformer Pilates, ZenTaoYoga und DanceFit. In Augsburg: Haunstetten und Pfersee, dazu Gersthofen. Preis: frag nach.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/golden-butterfly-gym/">Alles über Golden Butterfly Gym</a>
