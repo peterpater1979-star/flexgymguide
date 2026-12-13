@@ -55,7 +55,7 @@ Ein Abo auf Credit-Basis für Reformer-Pilates, Barre und Yoga, von Pempelfort b
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Düsseldorf ein. Monatlich kündbar.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Düsseldorf ein. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
 
 <p class="usc-plan kort"><strong>Classic</strong> · 1 Check-in pro Tag · monatlich kündbar</p>
 
@@ -71,7 +71,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Düsseldorf ei
 
 <h3>all inclusive Fitness</h3>
 
-Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Düsseldorf: 2 Studios: Flingern und Oberbilk.
+Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Düsseldorf: 2 Studios: Flingern und Oberbilk. Mit 12 Monaten 39,95 €, plus einmalig 45 € Starterpaket. Die Öffnungszeiten sind je nach Studio meist bis Mitternacht.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -89,7 +89,7 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <h3>JOHN REED</h3>
 
-JOHN REED hat in Düsseldorf Clubs in Bilk, Friedrichstadt und in den Düsseldorf Arcaden, mit Design, Musik und Kursen. Flex ist monatlich kündbar und kostet je nach Club-Kategorie 60 bis 80 € im Monat; McFit-Studios sind inklusive.
+JOHN REED hat in Düsseldorf Clubs in Bilk, Friedrichstadt und in den Düsseldorf Arcaden, mit Design, Musik und Kursen. Flex ist monatlich kündbar und kostet je nach Club-Kategorie 60 bis 80 € im Monat; McFit-Studios sind inklusive. Dazu kommt eine Anmeldegebühr von 50 €. Live-Kurse und Group Workouts sind dabei, Mindestalter 15 Jahre.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
@@ -121,7 +121,7 @@ Günstige Kette, auch in Düsseldorf. Flex 49,90 € im Monat, mit Laufzeit ab 2
 
 <h3>FitX</h3>
 
-FitX hat in Düsseldorf 5 Studios in Derendorf, Flingern, Friedrichstadt, Holthausen und Lörick, alle 24 Stunden geöffnet. Die Mitgliedschaft kostet 29 € im Monat und ist monatlich kündbar, plus einmalig 29 € Anmeldegebühr.
+FitX hat in Düsseldorf 5 Studios in Derendorf, Flingern, Friedrichstadt, Holthausen und Lörick, alle 24 Stunden geöffnet. Die Mitgliedschaft kostet 29 € im Monat und ist monatlich kündbar, plus einmalig 29 € Anmeldegebühr. Live-Kurse mit Coaches sind im Preis enthalten, der Tagespass kostet 10 €.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Einmal kostenloses Probetraining</p>
@@ -181,7 +181,7 @@ Premium-Fitnessclub mit Service, Kursen und Wellness, mit 3 Clubs in Düsseldorf
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Düsseldorf: 2 Studios (Oberkassel, Wehrhahn).
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Düsseldorf: 2 Studios (Oberkassel, Wehrhahn). Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -199,7 +199,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Düsseldo
 
 <h3>YOUPILA</h3>
 
-Studio für Reformer Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro Kurs. In Düsseldorf: 4 Studios (Reformer und Barre in Unterbilk und Pempelfort).
+Studio für Reformer Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro Kurs. In Düsseldorf: 4 Studios (Reformer und Barre in Unterbilk und Pempelfort). Das Abo läuft mindestens 12 Monate, Karten binden dich nicht. Zum Kennenlernen gibt es One Trial für 20 €.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/youpila/">Alles über YOUPILA</a>

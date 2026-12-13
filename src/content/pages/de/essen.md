@@ -37,7 +37,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Essen ist das Angebot no
 
 <h3>Fitness First</h3>
 
-217 Clubs in Deutschland, davon 1 Club in Essen. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+217 Clubs in Deutschland, davon 1 Club in Essen. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate. Du wählst RED oder BLACK, Kurse sind bei ALL-IN und BLACK inklusive. Dazu kommen Startgebühr 39 € und Trainingspaket 39 €. Rabatt für Studierende und Azubis bis 25.
 
 <div data-ff-actie></div>
 
@@ -55,7 +55,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Essen ist das Angebot no
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Essen ein, von Yoga bis Bouldern. Monatlich kündbar.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Essen ein, von Yoga bis Bouldern. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
@@ -69,7 +69,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Essen ein, von
 
 <h3>all inclusive Fitness</h3>
 
-Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Essen: 4 Studios: Borbeck, Altenessen, Bergerhausen und Kray.
+Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Essen: 4 Studios: Borbeck, Altenessen, Bergerhausen und Kray. Mit 12 Monaten 39,95 €, plus einmalig 45 € Starterpaket. Die Öffnungszeiten sind je nach Studio meist bis Mitternacht.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -87,7 +87,7 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <h3>JOHN REED</h3>
 
-JOHN REED hat in Essen einen Club (Rüttenscheid (Rüttenscheider Stern)), mit Design, Musik und Kursen. Flex 60 bis 80 € im Monat je nach Club, McFit-Studios inklusive.
+JOHN REED hat in Essen einen Club (Rüttenscheid (Rüttenscheider Stern)), mit Design, Musik und Kursen. Flex 60 bis 80 € im Monat je nach Club, McFit-Studios inklusive. Dazu kommt eine Anmeldegebühr von 50 €. Live-Kurse und Group Workouts sind dabei, Mindestalter 15 Jahre.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
@@ -105,7 +105,7 @@ JOHN REED hat in Essen einen Club (Rüttenscheid (Rüttenscheider Stern)), mit D
 
 <h3>McFit</h3>
 
-Günstige Kette mit 3 Studios in Essen. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €.
+Günstige Kette mit 3 Studios in Essen. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €. Mit 12 Monaten kostet es 29,90 € im Monat. Live-Kurse gibt es in den teilnehmenden Studios, dazu kommt eine einmalige Anmeldegebühr.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mcfit/">Alles über McFit</a>
@@ -119,7 +119,7 @@ Günstige Kette mit 3 Studios in Essen. Flex 49,90 € im Monat, mit Laufzeit ab
 
 <h3>FitX</h3>
 
-FitX hat in Essen 3 Studios: Nordviertel, Bergerhausen und Limbecker Platz, alle 24 Stunden geöffnet. 29 € im Monat, monatlich kündbar, plus einmalig 29 € Anmeldegebühr.
+FitX hat in Essen 3 Studios: Nordviertel, Bergerhausen und Limbecker Platz, alle 24 Stunden geöffnet. 29 € im Monat, monatlich kündbar, plus einmalig 29 € Anmeldegebühr. Live-Kurse mit Coaches sind im Preis enthalten, der Tagespass kostet 10 €.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Einmal kostenloses Probetraining</p>
@@ -137,7 +137,7 @@ FitX hat in Essen 3 Studios: Nordviertel, Bergerhausen und Limbecker Platz, alle
 
 <h3>Basic-Fit</h3>
 
-Basic-Fit hat in Essen 4 Clubs. Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit Flex ohne lange Bindung 9,99 € mehr.
+Basic-Fit hat in Essen 4 Clubs. Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit Flex ohne lange Bindung 9,99 € mehr. Über 30 Clubs in Deutschland sind rund um die Uhr geöffnet, der Tagespass kostet 11,99 €. Mit Premium oder Ultimate trainierst du in allen Clubs in sechs Ländern.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Tagespass für 11,99 €</p>
@@ -155,7 +155,7 @@ Basic-Fit hat in Essen 4 Clubs. Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Essen: 2 Studios: Rüttenscheid und Zentrum.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Essen: 2 Studios: Rüttenscheid und Zentrum. Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

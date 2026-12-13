@@ -55,7 +55,7 @@ Ein Abo auf Credit-Basis für Reformer-Pilates, Indoor-Cycling und Yoga, vor all
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in München ein. Monatlich kündbar.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in München ein. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
 
 <p class="usc-plan kort"><strong>Classic</strong> · 1 Check-in pro Tag · monatlich kündbar</p>
 
@@ -71,7 +71,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in München ein. 
 
 <h3>all inclusive Fitness</h3>
 
-Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In München: 11 Studios, u. a. Giesing, Pasing und Schwabing.
+Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In München: 11 Studios, u. a. Giesing, Pasing und Schwabing. Mit 12 Monaten 39,95 €, plus einmalig 45 € Starterpaket. Die Öffnungszeiten sind je nach Studio meist bis Mitternacht.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -103,7 +103,7 @@ Premium-Fitnessclub mit Kursen und Wellnessbereich. In München: 3 Studios (Bala
 
 <h3>Mrs.Sporty</h3>
 
-Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit mehreren Clubs in München. 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest.
+Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit mehreren Clubs in München. 30 Minuten Training, zwei- bis dreimal pro Woche. Die Preise legt jeder Club selbst fest. Es gibt über 250 Clubs in Europa, manche Clubs berechnen einmalig einen Initialservice.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mrs-sporty/">Alles über Mrs.Sporty</a>
@@ -131,7 +131,7 @@ Günstige Kette, auch in München. Flex 49,90 € im Monat, mit Laufzeit ab 24,9
 
 <h3>FitX</h3>
 
-FitX hat in München Studios am Lenbachplatz, in Schwabing-Freimann, Neuperlach und Sendling-Westpark, alle 24 Stunden geöffnet. Die Mitgliedschaft kostet 29 € im Monat und ist monatlich kündbar, plus einmalig 29 € Anmeldegebühr.
+FitX hat in München Studios am Lenbachplatz, in Schwabing-Freimann, Neuperlach und Sendling-Westpark, alle 24 Stunden geöffnet. Die Mitgliedschaft kostet 29 € im Monat und ist monatlich kündbar, plus einmalig 29 € Anmeldegebühr. Live-Kurse mit Coaches sind im Preis enthalten, der Tagespass kostet 10 €.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Einmal kostenloses Probetraining</p>
@@ -149,7 +149,7 @@ FitX hat in München Studios am Lenbachplatz, in Schwabing-Freimann, Neuperlach 
 
 <h3>Basic-Fit</h3>
 
-Basic-Fit hat in München Clubs in der Marsstraße und der Moosacher Straße. Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit Flex ohne lange Bindung 9,99 € mehr.
+Basic-Fit hat in München Clubs in der Marsstraße und der Moosacher Straße. Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit Flex ohne lange Bindung 9,99 € mehr. Über 30 Clubs in Deutschland sind rund um die Uhr geöffnet, der Tagespass kostet 11,99 €. Mit Premium oder Ultimate trainierst du in allen Clubs in sechs Ländern.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Tagespass für 11,99 €</p>
@@ -199,7 +199,7 @@ Rostudios hat in München Roform (Reformer) in Schwabing und Rocycle (Indoor-Cyc
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In München: 7 Studios.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In München: 7 Studios. Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -217,7 +217,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In München:
 
 <h3>clever fit</h3>
 
-clever fit hat in München mehrere Studios, unter anderem in Giesing, Aubing und Berg am Laim. Preise je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate); in den meisten Studios gibt es auch einen monatlich kündbaren Tarif.
+clever fit hat in München mehrere Studios, unter anderem in Giesing, Aubing und Berg am Laim. Preise je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate); in den meisten Studios gibt es auch einen monatlich kündbaren Tarif. Oft kommen eine Aktivierungspauschale und eine Servicepauschale dazu. Mit Cross Check-in trainierst du in vielen Studios bis zu viermal im Monat in anderen clever fit Studios.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -235,7 +235,7 @@ clever fit hat in München mehrere Studios, unter anderem in Giesing, Aubing und
 
 <h3>body + soul</h3>
 
-Fitnessclubs mit Geräten und Kursen, in manchen Centern mit Sauna oder Pool. Den Monatspreis erfährst du im Center. In München: 9 Centers.
+Fitnessclubs mit Geräten und Kursen, in manchen Centern mit Sauna oder Pool. Den Monatspreis erfährst du im Center. In München: 9 Centers. Laufzeit 1, 12 oder 18 Monate, ab 18 Jahren. Eine Führung mit Beratung ist kostenlos, ein Probetraining kostet 25 €.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenlose Führung oder Probetraining (25 €)</p>
@@ -254,7 +254,7 @@ Fitnessclubs mit Geräten und Kursen, in manchen Centern mit Sauna oder Pool. De
 
 <h3>BEAT81</h3>
 
-Functional Training in der Gruppe (RIDE und HYBRID), 4 Studios in München (Olympia, Sendling, Haidhausen, Hackerbrücke). Ab 49 € pro Monat.
+Functional Training in der Gruppe (RIDE und HYBRID), 4 Studios in München (Olympia, Sendling, Haidhausen, Hackerbrücke). Ab 49 € pro Monat. Abos: 4 Workouts 49 €, 8 Workouts 79 €, unbegrenzt 99 € pro Monat, gültig in allen Studios.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Neukunden: die ersten 2 Workouts für 20 €</p>

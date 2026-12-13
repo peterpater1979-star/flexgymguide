@@ -55,7 +55,7 @@ Ein Abo auf Credit-Basis mit besonders viel Reformer-Pilates, dazu HIIT, Boxen u
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Frankfurt ein. Monatlich kündbar.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Frankfurt ein. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
 
 <p class="usc-plan kort"><strong>Classic</strong> · 1 Check-in pro Tag · monatlich kündbar</p>
 
@@ -99,7 +99,7 @@ Günstige Kette, auch in Frankfurt. Flex 49,90 € im Monat, mit Laufzeit ab 24,
 
 <h3>Basic-Fit</h3>
 
-Basic-Fit hat in Frankfurt Clubs am Grüneburgweg und an der Europa-Allee. Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit Flex ohne lange Bindung 9,99 € mehr.
+Basic-Fit hat in Frankfurt Clubs am Grüneburgweg und an der Europa-Allee. Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit Flex ohne lange Bindung 9,99 € mehr. Über 30 Clubs in Deutschland sind rund um die Uhr geöffnet, der Tagespass kostet 11,99 €. Mit Premium oder Ultimate trainierst du in allen Clubs in sechs Ländern.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Tagespass für 11,99 €</p>
@@ -145,7 +145,7 @@ Rostudios hat in Bornheim ein Studio für Roform, Reformer-Kurse ähnlich wie Pi
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Frankfurt: 3 Studios.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Frankfurt: 3 Studios. Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -163,7 +163,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Frankfurt
 
 <h3>clever fit</h3>
 
-clever fit hat in Frankfurt ein Studio in Höchst. Preise je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate); in den meisten Studios gibt es auch einen monatlich kündbaren Tarif.
+clever fit hat in Frankfurt ein Studio in Höchst. Preise je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate); in den meisten Studios gibt es auch einen monatlich kündbaren Tarif. Oft kommen eine Aktivierungspauschale und eine Servicepauschale dazu. Mit Cross Check-in trainierst du in vielen Studios bis zu viermal im Monat in anderen clever fit Studios.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>

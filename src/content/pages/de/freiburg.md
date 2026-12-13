@@ -22,7 +22,7 @@ In Freiburg trainierst du bei Fitness First in 1 Club, dazu gibt es Kieser. Auß
 
 <h3>Fitness First</h3>
 
-217 Clubs in Deutschland, davon 1 Club in Freiburg. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+217 Clubs in Deutschland, davon 1 Club in Freiburg. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate. Du wählst RED oder BLACK, Kurse sind bei ALL-IN und BLACK inklusive. Dazu kommen Startgebühr 39 € und Trainingspaket 39 €. Rabatt für Studierende und Azubis bis 25.
 
 <div data-ff-actie></div>
 
@@ -40,7 +40,7 @@ In Freiburg trainierst du bei Fitness First in 1 Club, dazu gibt es Kieser. Auß
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Freiburg ein, vom Gym bis zum Yoga. Monatlich kündbar.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Freiburg ein, vom Gym bis zum Yoga. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
@@ -54,7 +54,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Freiburg ein, 
 
 <h3>McFit</h3>
 
-Günstige Kette mit 1 Studio in Freiburg. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €.
+Günstige Kette mit 1 Studio in Freiburg. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €. Mit 12 Monaten kostet es 29,90 € im Monat. Live-Kurse gibt es in den teilnehmenden Studios, dazu kommt eine einmalige Anmeldegebühr.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mcfit/">Alles über McFit</a>
@@ -68,7 +68,7 @@ Günstige Kette mit 1 Studio in Freiburg. Flex 49,90 € im Monat, mit Laufzeit 
 
 <h3>Basic-Fit</h3>
 
-Basic-Fit hat in Freiburg einen Club (Zita-Kaiser-Straße). Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit Flex ohne lange Bindung 9,99 € mehr.
+Basic-Fit hat in Freiburg einen Club (Zita-Kaiser-Straße). Ab 24,99 € pro 4 Wochen mit Jahresvertrag, mit Flex ohne lange Bindung 9,99 € mehr. Über 30 Clubs in Deutschland sind rund um die Uhr geöffnet, der Tagespass kostet 11,99 €. Mit Premium oder Ultimate trainierst du in allen Clubs in sechs Ländern.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Tagespass für 11,99 €</p>
@@ -86,7 +86,7 @@ Basic-Fit hat in Freiburg einen Club (Zita-Kaiser-Straße). Ab 24,99 € pro 4 W
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Freiburg.
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Freiburg. Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>

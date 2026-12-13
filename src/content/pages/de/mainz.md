@@ -37,7 +37,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Mainz gibt es vor allem 
 
 <h3>Fitness First</h3>
 
-217 Clubs in Deutschland, davon 1 Club in Mainz. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+217 Clubs in Deutschland, davon 1 Club in Mainz. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate. Du wählst RED oder BLACK, Kurse sind bei ALL-IN und BLACK inklusive. Dazu kommen Startgebühr 39 € und Trainingspaket 39 €. Rabatt für Studierende und Azubis bis 25.
 
 <div data-ff-actie></div>
 
@@ -55,7 +55,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Mainz gibt es vor allem 
 
 <h3>Urban Sports Club</h3>
 
-Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Mainz ein, vom Gym bis zum Yoga. Monatlich kündbar.
+Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Mainz ein, vom Gym bis zum Yoga. Monatlich kündbar. Zur Wahl stehen Essential, Classic, Premium und Max, dazu Live-Onlinekurse und Videos on demand.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
@@ -69,7 +69,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Mainz ein, vom
 
 <h3>McFit</h3>
 
-Günstige Kette mit 2 Studios in Mainz. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €.
+Günstige Kette mit 2 Studios in Mainz. Flex 49,90 € im Monat, mit Laufzeit ab 24,90 €. Mit 12 Monaten kostet es 29,90 € im Monat. Live-Kurse gibt es in den teilnehmenden Studios, dazu kommt eine einmalige Anmeldegebühr.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mcfit/">Alles über McFit</a>
@@ -83,7 +83,7 @@ Günstige Kette mit 2 Studios in Mainz. Flex 49,90 € im Monat, mit Laufzeit ab
 
 <h3>FitX</h3>
 
-FitX hat in Mainz 2 Studios: Hechtsheim und Mombach (in Planung), rund um die Uhr geöffnet. 29 € im Monat, monatlich kündbar, plus einmalig 29 € Anmeldegebühr.
+FitX hat in Mainz 2 Studios: Hechtsheim und Mombach (in Planung), rund um die Uhr geöffnet. 29 € im Monat, monatlich kündbar, plus einmalig 29 € Anmeldegebühr. Live-Kurse mit Coaches sind im Preis enthalten, der Tagespass kostet 10 €.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Einmal kostenloses Probetraining</p>
@@ -101,7 +101,7 @@ FitX hat in Mainz 2 Studios: Hechtsheim und Mombach (in Planung), rund um die Uh
 
 <h3>Kieser</h3>
 
-Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Mainz (Große Bleiche).
+Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein Studio in Mainz (Große Bleiche). Mit 12 Monaten 89 € im Monat, mit 24 Monaten 69 €, plus Einführung ab 199 €. Kürzere Laufzeiten nur auf Anfrage.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
@@ -119,7 +119,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein 
 
 <h3>AG Medical Fitness</h3>
 
-In Mainz hat AG Medical Fitness 3 Studios: Finthen, Gonsenheim und Hechtsheim. Monatlich kündbar 25 € pro Woche, mit 12 Monaten 19 € pro Woche.
+In Mainz hat AG Medical Fitness 3 Studios: Finthen, Gonsenheim und Hechtsheim. Monatlich kündbar 25 € pro Woche, mit 12 Monaten 19 € pro Woche. Insgesamt 17 Standorte, vor allem in Mainz, Wiesbaden und Rhein-Main, dazu einmalig 29 € Aktivierungsgebühr.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/ag-medical-fitness/">Alles über AG Medical Fitness</a>
