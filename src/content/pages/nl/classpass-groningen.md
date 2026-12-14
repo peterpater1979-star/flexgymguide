@@ -28,6 +28,20 @@ Groningen heeft op ClassPass een compact aanbod, bijna helemaal in en rond de bi
 
 <p class="klein">Prijzen en voorwaarden veranderen regelmatig. Controleer de actuele gegevens altijd bij ClassPass.</p>
 
+<h2 id="kosten">Wat kost een les in Groningen?</h2>
+
+Na de gratis proefperiode loopt je abonnement automatisch door als standaardabonnement: in Groningen 40 credits voor € 59 per maand. Dat is ongeveer € 1,48 per credit. Wil je meer of minder credits, dan kun je je abonnement altijd wijzigen of opzeggen.
+
+| Als een les zoveel kost… | Lessen per maand | Prijs per les |
+| --- | --- | --- |
+| **4 credits** | 10 | ongeveer € 5,90 |
+| **6 credits** | 6 | ongeveer € 8,85 |
+| **8 credits** | 5 | ongeveer € 11,80 |
+
+Met het standaardabonnement betaal je € 708 per jaar (12 × € 59). ClassPass heeft geen inschrijfgeld.
+
+<p class="klein">Rekenvoorbeeld van FlexGymGuide met de prijs van december 2026. Hoeveel credits een les kost, zie je in de app voordat je boekt.</p>
+
 <h2 id="buurten">Per buurt</h2>
 
 Een paar voorbeelden per buurt. Klik hieronder op een sport voor de volledige lijst op ClassPass.
