@@ -19,7 +19,7 @@ New members can try ClassPass first. You visit a number of studios and gyms, eac
 | --- | --- |
 | **Who for** | New members only, once per person |
 | **What you get** | In the UK and Ireland 10 workouts, at each studio once. Anything you don't use expires at the end |
-| **How long** | In the UK and Ireland 14 days |
+| **How long** | In the UK 14 days, in Ireland 1 month |
 | **Free?** | In the UK and Ireland, yes. In some other areas it's a discount on your first period |
 | **Afterwards** | You move automatically to a monthly plan that differs by city: in London currently 52 credits for £69 a month, in Manchester (Salford) 36 credits for £49, in Ireland 33 credits for €49 |
 
