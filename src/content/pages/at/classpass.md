@@ -24,6 +24,8 @@ ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür C
 | | ClassPass |
 | --- | --- |
 | **Art** | Sportpass mit Credits |
+| **Preis pro Monat** | In Wien Standard-Abo 49 € (35 Credits); Abos von 15 bis 89 € |
+| **Ausprobieren** | 14 Tage gratis, 10 Workouts |
 | **Was du machen kannst** | Yoga, Pilates, Boxen, Spinning, Krafttraining, Gym-Besuche und mehr |
 | **Kündigung** | Jederzeit, vor deinem Verlängerungsdatum |
 | **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Ja, in über 2.500 Städten in 31 Ländern |

@@ -23,6 +23,8 @@ ClassPass es un pase deportivo: pagas una cuota mensual y recibes créditos. Los
 | | ClassPass |
 | --- | --- |
 | **Tipo** | Pase deportivo con créditos |
+| **Precio al mes** | Plan estándar 59 € (37 créditos) en Madrid y Barcelona, 49 € (30 créditos) en Valencia y Murcia; planes de 19 a 199 € |
+| **Prueba** | 14 días gratis con 10 sesiones |
 | **Actividades** | Yoga, pilates, boxeo, spinning, fuerza, gimnasio y más |
 | **Baja** | En cualquier momento, antes de la fecha de renovación |
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Sí, en más de 2.500 ciudades de 31 países |
@@ -73,6 +75,17 @@ ClassPass es un pase deportivo: pagas una cuota mensual y recibes créditos. Los
 <figure><img src="/img/foto/classpass-sport/mat-pilates_02.jpg" alt="Pilates mat" width="640" height="427" loading="lazy"><figcaption>Pilates mat</figcaption></figure>
 <figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_07.jpg" alt="Gimnasio" width="640" height="427" loading="lazy"><span class="fotocredit">Fotos: ClassPass</span></span><figcaption>Gimnasio</figcaption></figure>
 </div>
+
+<h2 id="precios">Precios en España</h2>
+
+El precio depende de la ciudad. Después de la prueba gratis pasas automáticamente al plan estándar de tu ciudad y luego puedes cambiar de plan o darte de baja cuando quieras.
+
+| Ciudad | Plan estándar | Otros planes |
+| --- | --- | --- |
+| **[Madrid](/es/classpass-madrid/) y [Barcelona](/es/classpass-barcelona/)** | 37 créditos, 59 € al mes | De 11 créditos (19 €) a 144 créditos (199 €) |
+| **[Valencia](/es/classpass-valencia/) y Murcia** | 30 créditos, 49 € al mes | Consulta la app |
+
+<p class="klein">Precios de ClassPass en diciembre de 2026. Más sobre los planes: <a href="/es/creditos-classpass/">Créditos de ClassPass</a>.</p>
 
 <h2 id="ciudades">Dónde usar ClassPass en España</h2>
 
