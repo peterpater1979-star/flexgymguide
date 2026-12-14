@@ -4,7 +4,7 @@ path: "/nl/classpass-amsterdam/"
 description: "ClassPass in Amsterdam: studio's per buurt en per sport, van pilates, yoga en spinning tot HIIT, boksen, dans en open gym."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "ClassPass in Amsterdam"
 kicker: "Aanbieder: sportpas"
 ---
@@ -18,7 +18,7 @@ Amsterdam heeft op ClassPass een heel groot aanbod, verspreid over de hele stad.
 
 | | ClassPass in Amsterdam |
 | --- | --- |
-| **Prijs per maand** | Standaardabonnement € 69 per maand (47 credits) |
+| **Prijs per maand** | Standaardabonnement € 69 per maand (47 credits), zes abonnementen van € 19 tot € 199 |
 | **Uitproberen** | 14 dagen gratis, 10 workouts |
 | **Waar** | In de hele stad, van het Centrum en de Jordaan tot De Pijp, Oost, Zuid en Noord |
 | **Wat je kunt doen** | Pilates, yoga, spinning, roeien, HIIT, bootcamp, boksen, vechtsport, dansen, hardlopen, buitensporten en open gym |
@@ -26,6 +26,23 @@ Amsterdam heeft op ClassPass een heel groot aanbod, verspreid over de hele stad.
 </div>
 
 <p class="klein">Prijzen en voorwaarden veranderen regelmatig. Controleer de actuele gegevens altijd bij ClassPass.</p>
+
+<h2 id="abonnementen">Welk abonnement past bij jou in Amsterdam?</h2>
+
+Na de gratis proefperiode ga je automatisch over op het standaardabonnement van Amsterdam: 47 credits voor € 69 per maand. Daarna kies je in de app een kleiner of groter abonnement wanneer je wilt, of je zegt op.
+
+| Hoe vaak je sport | Abonnement | Per maand | Per jaar |
+| --- | --- | --- | --- |
+| Af en toe, een of twee keer per maand | 11 credits | € 19 | € 228 |
+| Ongeveer één keer per week | 30 credits | € 45 | € 540 |
+| Een tot twee keer per week | 47 credits (standaard) | € 69 | € 828 |
+| Twee tot drie keer per week | 68 credits | € 99 | € 1.188 |
+| Drie keer per week | 80 credits | € 115 | € 1.380 |
+| Bijna elke dag | 140 credits | € 199 | € 2.388 |
+
+<p class="klein">ClassPass-prijzen voor Amsterdam, december 2026. De koppeling met hoe vaak je sport is een schatting van FlexGymGuide met ongeveer 6 credits per les; in de app zie je per les hoeveel credits hij kost. Geen inschrijfgeld. Meer: <a href="/nl/classpass-credits/">ClassPass-credits uitgelegd</a>.</p>
+
+Vanaf 30 credits kost een credit ongeveer € 1,45 tot € 1,50. Het kleinste abonnement is per credit het duurst (€ 1,73).
 
 <h2 id="buurten">Per buurt</h2>
 
