@@ -60,7 +60,7 @@ Cancelling during the trial takes effect immediately. You lose any trial workout
 <details open>
 <summary>Is the trial really free?</summary>
 
-In the UK and Ireland, yes: 14 days with 10 workouts, at no cost if you cancel in time. In some other areas it's a discount on your first period instead of a free trial. You see what you get when you sign up.
+In the UK and Ireland, yes: 10 workouts, for 14 days in the UK and a month in Ireland, at no cost if you cancel in time. In some other areas it's a discount on your first period instead of a free trial. You see what you get when you sign up.
 
 </details>
 
