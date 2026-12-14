@@ -19,7 +19,7 @@ Dublin has a big choice on ClassPass, spread across the city and out to the coas
 | | ClassPass in Dublin |
 | --- | --- |
 | **Price per month** | Standard plan 33 credits for €49, six plans from €13 to €169 |
-| **Try it** | 14 days free, 10 workouts |
+| **Try it** | 1 month free, 10 workouts |
 | **Where** | Mostly in the city centre, Portobello, Rathmines, Ranelagh and Ballsbridge, and also in Stoneybatter, Clontarf, Sandyford and Dún Laoghaire |
 | **What you can do** | Yoga, Pilates, barre, HIIT, bootcamp, cycling, boxing, martial arts, dance, running, outdoor classes and gym visits, plus wellness and beauty appointments |
 
