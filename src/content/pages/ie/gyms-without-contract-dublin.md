@@ -31,7 +31,7 @@ Just moved to Dublin, here for a semester, or simply don't want to sign up for a
 With ClassPass you get credits every month for classes and gym visits at studios across Dublin. You are not tied down: you cancel whenever you want and keep training until the end of your month.
 
 - **Plans in Dublin:** the standard plan is 33 credits for €49 a month. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
-- **Try it first:** 14 days free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
+- **Try it first:** 1 month free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
 - **Pausing:** when you cancel, ClassPass often offers a free pause. Read [Cancelling or pausing ClassPass](/guides/cancel-or-pause-classpass/).
 - **Travelling a lot?** Your plan also works in other cities. Read [ClassPass while travelling](/guides/classpass-while-travelling/).
 

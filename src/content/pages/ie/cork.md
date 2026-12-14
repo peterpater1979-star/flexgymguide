@@ -82,7 +82,7 @@ Prices and terms change regularly. Always check the latest details with the prov
 | **Price per month** | Standard plan 33 credits for €49 | €38 for one gym, €41 for all gyms (Flye Roaming) |
 | **Locations** | Studios and gyms across Cork | 1 gym in Cork (22 in Ireland) |
 | **Cancelling** | Change or cancel any time | No contract |
-| **Try it first** | <span class="ja" aria-hidden="true">✓</span> 14 days free, 10 workouts | Day pass €14 |
+| **Try it first** | <span class="ja" aria-hidden="true">✓</span> 1 month free, 10 workouts | Day pass €14 |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> Yes, in 31 countries | <span class="nee" aria-hidden="true">✗</span> No, Ireland only |
 | **Find out more** | [All about ClassPass](/ie/classpass/) | [All about Flyefit](/ie/flyefit/) |
 
@@ -119,7 +119,7 @@ A small choice, in the city centre, Shandon, Ballintemple and Douglas. Mostly st
 
 - Monthly credits for classes and gym visits
 - Standard plan: 33 credits for €49 a month
-- 14 days free with 10 workouts to try it
+- 1 month free with 10 workouts to try it
 - Use it in more than 2,500 other cities in 31 countries
 
 ### Watch out for
@@ -186,7 +186,7 @@ Gym Plus has a club in Cork with a gym and classes. Membership in Cork is €59 
 
 <h2 id="trial">Try ClassPass in Cork</h2>
 
-New to ClassPass? You start with 14 days free and 10 workouts.
+New to ClassPass? You start with a free month and 10 workouts.
 
 1. **Sign up** with the ClassPass button above. You see the trial offer when you sign up.
 2. **Book your workouts.** You can visit each studio or gym once, for example a strength session in the city centre, a boxing class and a gym visit in Douglas.
