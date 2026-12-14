@@ -5,7 +5,7 @@ path: "/be/fit20/"
 description: "fit20 in België: één keer per week 20 minuten krachttraining met een eigen trainer, in acht studio's onder meer in Gent, Kortrijk en Sint-Niklaas. Startgeld, looptijd en opzegtermijn."
 lang: nl
 land: be
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "fit20"
 kicker: "Aanbieder: personal training"
 ---
@@ -26,7 +26,7 @@ fit20 is personal training in een kleine studio: één keer per week train je 20
 | **Uitproberen** | <span class="ja" aria-hidden="true">✓</span> Eerst gratis ervaren |
 | **Openingstijden** | Op afspraak |
 
-<p class="klein">Bron: fit20.com, de pagina's over studio's en lidmaatschap (november 2026). Controleer de actuele voorwaarden altijd bij je studio.</p>
+<p class="klein">Bron: fit20.com, de pagina's over studio's en lidmaatschap (december 2026). Controleer de actuele voorwaarden altijd bij je studio.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.fit20.com/be/studios">Naar de website van fit20</a>
@@ -34,9 +34,24 @@ fit20 is personal training in een kleine studio: één keer per week train je 20
 
 <h2 id="abonnementen">Abonnementen</h2>
 
-fit20 biedt drie vormen aan: **Solo** (je traint alleen met je trainer), **Flex** (je plant je afspraak flexibeler) en **Duo** (je traint met z'n tweeën). De prijs per maand hangt af van de studio, dus vraag die bij het studio in jouw buurt.
+fit20 biedt drie vormen aan: **Solo** (je traint alleen met je trainer), **Duo** (je traint met een vaste trainingspartner) en **Flex** (je traint ook samen, maar kunt je afspraak verzetten zonder rekening te houden met je partner). De prijs per maand hangt af van de studio, dus vraag die bij het studio in jouw buurt.
 
 Je gaat het lidmaatschap aan voor 6 of 12 maanden, daarna geldt een opzegtermijn van 1 maand. Bij inschrijving betaal je eenmalig € 99 startgeld voor het inrichten van de trainersapp en de administratie. Met je abonnement krijg je een door fit20 gecertificeerde trainer, je wekelijkse afspraak en je resultaten op je mobiel.
+
+<h2 id="verloop">Zo verloopt het</h2>
+
+| Stap | Wat gebeurt er |
+| --- | --- |
+| **Proeftraining** | Je maakt kennis met de methode en de studio en ervaart zelf hoe intensief 20 minuten is |
+| **Intake** | Je bespreekt je doelen, mogelijkheden en eventuele klachten (rug, knie, schouder) |
+| **Test** | Een korte test waarmee de trainer je schema op maat maakt |
+| **Wekelijks** | Eén afspraak van 20 minuten, langzame en gecontroleerde bewegingen met relatief zware gewichten |
+
+Je zweet nauwelijks, want de studio is bewust koel. Je hoeft je dus niet om te kleden. Volgens fit20 merken de meeste mensen na 6 tot 8 weken meer kracht, een betere houding en minder klachten.
+
+<h2 id="prijs-vergelijking">Is fit20 duur?</h2>
+
+fit20 vraagt je om de prijs te vergelijken met personal training en niet met een sportschool, omdat je elke training begeleid wordt. fit20 zelf noemt voor personal training gemiddeld € 160 tot € 320 per 4 weken. Wat je werkelijk betaalt, hoor je bij je studio. Er zijn volgens fit20 geen verborgen kosten: de apparatuur is inbegrepen.
 
 <h2 id="studios">De studio's</h2>
 
@@ -62,7 +77,7 @@ fit20 past bij wie weinig tijd heeft en met een trainer sterker wil worden: het 
 <details open>
 <summary>Wat kost fit20 in België?</summary>
 
-Dat verschilt per studio, vraag de actuele prijs aan je studio. Bij inschrijving betaal je eenmalig € 99 startgeld (november 2026).
+Dat verschilt per studio, vraag de actuele prijs aan je studio. Bij inschrijving betaal je eenmalig € 99 startgeld (december 2026).
 
 </details>
 
@@ -77,6 +92,27 @@ Je gaat het lidmaatschap aan voor 6 of 12 maanden, daarna geldt 1 maand opzegter
 <summary>Kan ik fit20 eerst proberen?</summary>
 
 Ja, je kunt fit20 eerst gratis ervaren.
+
+</details>
+
+<details>
+<summary>Is 20 minuten per week genoeg?</summary>
+
+Volgens fit20 wel: je traint kort maar heel intensief, en je spieren herstellen en worden sterker in de rustperiode. Heb je vooral conditie nodig voor een sport zoals hardlopen, dan train je die apart.
+
+</details>
+
+<details>
+<summary>Moet ik sportervaring hebben?</summary>
+
+Nee. fit20 is volgens het bedrijf bedoeld voor beginners en herstarters, drukke mensen, senioren en mensen met rug-, knie- of gewrichtsklachten. Meld klachten bij de intake.
+
+</details>
+
+<details>
+<summary>Wat is het verschil tussen Solo, Duo en Flex?</summary>
+
+Bij Solo train je alleen. Bij Duo train je met een vaste partner. Bij Flex train je ook samen, maar kun je je afspraak verzetten zonder rekening te houden met je partner.
 
 </details>
 

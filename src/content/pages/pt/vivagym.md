@@ -5,7 +5,7 @@ path: "/pt/vivagym/"
 description: "Tudo sobre o VivaGym em Portugal, o antigo Fitness Hut: mais de 40 ginásios, planos ONE, FLEX e PRIME sem fidelização, entrada avulso e cancelamento."
 lang: pt
 land: pt
-byline: "Atualizado em novembro de 2026"
+byline: "Atualizado em dezembro de 2026"
 crumb: "VivaGym"
 kicker: "Fornecedor: ginásio"
 ---
@@ -26,7 +26,7 @@ O VivaGym é uma cadeia de ginásios espanhola com mais de 40 ginásios em Portu
 | **Menos de 26 anos** | 2 € de desconto por mês (ONE Student) |
 | **No estrangeiro** | <span class="ja" aria-hidden="true">✓</span> Com PRIME também em Espanha |
 
-<p class="klein">Fonte: <a href="https://www.vivagym.com/pt-pt/">vivagym.com</a> e as <a href="https://www.vivagym.com/pt-pt/perguntas-mais-frequentes/">perguntas frequentes</a> (outubro de 2026). Confirma sempre a situação atual com o VivaGym.</p>
+<p class="klein">Fonte: <a href="https://www.vivagym.com/pt-pt/">vivagym.com</a> e as <a href="https://www.vivagym.com/pt-pt/perguntas-mais-frequentes/">perguntas frequentes</a> (dezembro de 2026). Confirma sempre a situação atual com o VivaGym.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.vivagym.com/pt-pt/">Ir para o site da VivaGym</a>
@@ -38,9 +38,21 @@ O VivaGym é uma cadeia de ginásios espanhola com mais de 40 ginásios em Portu
 | --- | --- | --- | --- |
 | **Ginásios** | O teu ginásio | Os ginásios da tua zona | Ginásios em Portugal e Espanha |
 | **Aulas** | 1 por dia, reserva 2 horas antes | 1 por dia, reserva 48 horas antes | 2 por dia, reserva 7 dias antes |
-| **Convites** | <span class="nee" aria-hidden="true">✗</span> | 15 convites de fim de semana | Convites de fim de semana |
+| **Convites** | <span class="nee" aria-hidden="true">✗</span> | 15 convites de fim de semana | 20 convites de fim de semana |
+| **Água vitaminada** | Opcional, 4,90 € por mês | Opcional, 4,90 € por mês | Opcional, 4,90 € por mês |
 
 Nos ginásios do Algarve pagas também um seguro de acidentes quando te inscreves (10 €, a partir de julho 1 € menos por mês).
+
+<h2 id="quanto">Quanto custa?</h2>
+
+O VivaGym não mostra um preço único. Cada ginásio tem o seu: na página do ginásio vês o valor mensal e, muitas vezes, uma oferta de inscrição. No ginásio Almirante Reis, em Lisboa, a página mostra "27,90 €/mês" (dezembro de 2026). Nos outros ginásios de Lisboa, a página mostra só a oferta de inscrição, por isso o preço mensal só o vês no processo de inscrição.
+
+| Pergunta | Resposta |
+| --- | --- |
+| Há fidelização? | Não, em ONE, FLEX e PRIME |
+| Quantas aulas? | Mais de 80 por semana, incluídas em todas as mensalidades |
+| Quando está aberto? | 363 dias por ano, a maioria dos ginásios com horário alargado |
+| Posso experimentar? | Sim: um dia grátis com convite, ou entrada avulso por 11,90 € |
 
 <h2 id="cancelar">Cancelar</h2>
 
@@ -49,6 +61,9 @@ Cancelas na app ou na área de cliente. Se pedires até ao dia 20, o cancelament
 Passo a passo: [Cancelar o VivaGym](/pt/cancelar-vivagym/).
 
 <h2 id="cidades">Em que cidades?</h2>
+
+Lisboa tem mais de 25 ginásios, o Porto mais de 5 e o Algarve 5.
+
 
 <ul class="stedenlijst">
 <li><a href="https://www.vivagym.com/pt-pt/ginasios/lisboa/"><strong>Lisboa</strong></a> <span class="klein">mais de 25 ginásios</span></li>
@@ -99,6 +114,20 @@ Sim. O VivaGym comprou o Fitness Hut em 2018. Desde o fim de 2024, todos os gin�
 <summary>O VivaGym tem fidelização?</summary>
 
 Não. Os planos ONE, FLEX e PRIME são sem fidelização. Cancelas até ao dia 20 para sair no fim do mês.
+
+</details>
+
+<details>
+<summary>Posso treinar um dia antes de me inscrever?</summary>
+
+Sim. O VivaGym dá um dia de treino grátis se deixares o teu contacto no site. Também podes comprar uma entrada avulso por 11,90 €.
+
+</details>
+
+<details>
+<summary>Quantas aulas posso fazer?</summary>
+
+Com ONE e FLEX, uma aula por dia. Com PRIME, duas. Todas as mensalidades incluem as aulas, mais de 80 por semana.
 
 </details>
 
