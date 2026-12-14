@@ -4,7 +4,7 @@ path: "/uk/classpass-brighton/"
 description: "ClassPass in Brighton and Hove: studios by area and by type of workout, from reformer Pilates and hot yoga to indoor cycling and boxing."
 lang: en
 land: uk
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "ClassPass in Brighton"
 kicker: "Provider: fitness pass"
 ---
@@ -68,6 +68,17 @@ A selection of studios for each type of workout. You'll find all studios on Clas
 - **Outdoor:** among others, SEAGYM on the beach and Be Outdoor Fit in Preston Park, Hove Park and at Hove Lagoon
 - **Gyms:** among others, Kings Gym, Fitness Bar, Snap Fitness and the Freedom Leisure centres
 
+<h2 id="who">Who ClassPass suits in Brighton</h2>
+
+| Your situation | What it looks like in Brighton |
+| --- | --- |
+| You live or work in the centre or North Laine | Most studios are a short walk away: Reformer Collective, Pilates@BN1, Humankind Hot X TheBox, F45 and Yoga in the Lanes |
+| You live in Hove | Hove has its own cluster of reformer Pilates, yoga and cycling studios around Western Road and Palmeira Square |
+| You want to train by the sea | SEAGYM on the beach, Luna Wave Yoga and Powerwatts at Sea Lanes, and Be Outdoor Fit at Hove Lagoon |
+| You mainly like reformer Pilates | Brighton has a lot of it, from Old Steine and Kemp Town to Hove and Rottingdean |
+| You want a leisure centre | Freedom Leisure centres in Withdean, Moulsecoomb and Portslade, and the Prince Regent Swimming Complex |
+| You want the same gym several times a week | ClassPass suits you less. It works best if you want to mix studios and workouts |
+
 <h2 id="tips">Tips</h2>
 
 - Popular studios in Hove and the city centre book up fast, especially early mornings and after work. Book a few days ahead.
@@ -78,6 +89,43 @@ A selection of studios for each type of workout. You'll find all studios on Clas
 <a class="knop knop-rand" href="/uk/classpass/">All about ClassPass</a>
 <a class="knop knop-rand" href="/uk/brighton/">Flexible fitness in Brighton</a>
 </div>
+
+<h2 id="faq">Frequently asked questions</h2>
+
+<details>
+<summary>Does ClassPass cover Hove as well as Brighton?</summary>
+
+Yes. Hove has many of the studios on this page, from Reformer Collective at Palmeira Square to Rox Life on Western Road. Shoreham, Lancing, Rottingdean and Lewes have studios too.
+
+</details>
+
+<details>
+<summary>Are there outdoor classes in Brighton?</summary>
+
+Yes. SEAGYM trains on the beach at Sea Lanes, and Be Outdoor Fit runs classes in Preston Park, Hove Park and at Hove Lagoon.
+
+</details>
+
+<details>
+<summary>Can I use leisure centres with ClassPass in Brighton?</summary>
+
+Yes. The Freedom Leisure centres in Withdean, Moulsecoomb and Portslade and the Prince Regent Swimming Complex in the centre are on ClassPass. Check in the app what you can book there.
+
+</details>
+
+<details>
+<summary>What happens to credits I don't use?</summary>
+
+Unused credits roll over for one month. If you don't use them that month, they expire.
+
+</details>
+
+<details>
+<summary>Can I use my plan in London?</summary>
+
+Yes. Your plan works in London, the rest of the UK and abroad, wherever ClassPass is available. See [ClassPass in London](/uk/classpass-london/).
+
+</details>
 
 <details class="verder">
 <summary>Further reading</summary>

@@ -5,7 +5,7 @@ path: "/fr/classpass-toulouse/"
 description: "ClassPass à Toulouse : les studios par quartier et par sport, du Pilates, du yoga et de la barre au HYROX, au bootcamp, à la pole dance et aux arts martiaux."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "ClassPass à Toulouse"
 kicker: "Pass sport"
 ---
@@ -30,7 +30,7 @@ kicker: "Pass sport"
 
 <h2 id="quartiers">Par quartier</h2>
 
-Quelques exemples par quartier. Il y a plus de studios que ceux cités ici : clique sur un sport plus bas pour voir la liste complète sur ClassPass.
+Quelques exemples par quartier. Il y a plus de studios que ceux cités ici : la liste complète est sur ClassPass.
 
 ### Centre (Carmes, Capitole, Grand-Rond)
 
@@ -54,7 +54,7 @@ Pilates chez Ren Studio avenue Jean-Rieux, renforcement chez Swedish Fit rue de 
 
 <h2 id="sports">Par sport</h2>
 
-Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour voir tous les studios sur ClassPass.
+Pour chaque sport, une sélection de studios. Tous les studios sont sur ClassPass.
 
 - **Pilates :** entre autres Body Pilates, Ora Club, PYC Studio, Ren Studio, Noya Studio, Nala Studio (réservé aux femmes), LØFTE, Reflect Studio à Balma, Kaizen Pilates Club et FloorS Pilates
 - **Yoga :** entre autres Sattva Yoga Shala, Body Pilates, PYC Studio et le hot yoga chez Holistique Academia à Balma
@@ -64,6 +64,17 @@ Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour vo
 - **Arts martiaux et boxe :** entre autres Martial Art Family
 - **Danse :** entre autres la pole dance chez Miss Pole, rue Boulbonne et rue d’Alsace-Lorraine
 - **Accès à la salle :** entre autres GARY’S à Montaudran
+
+<h2 id="pour-qui">Pour qui ClassPass est fait à Toulouse ?</h2>
+
+| Ta situation | Ce que ça donne à Toulouse |
+| --- | --- |
+| Tu habites ou travailles dans le centre | La plupart des studios sont à pied ou à vélo, entre les Carmes, le Capitole et le Grand-Rond : Ora Club, PYC Studio, H Training Club, Grand Rond Athletic |
+| Tu prends le train ou le métro à Matabiau | Sattva Yoga Shala et Body Pilates sont à deux pas de la gare, Martial Art Family rue Roquelaine |
+| Tu aimes surtout le Pilates | C’est le sport le plus présent : au sol dans le centre, en Reformer chez Reflect Studio à Balma |
+| Tu cherches du cardio intense | HYROX chez H Training Club, entraînement hybride chez Grand Rond Athletic, F45 Training à Balma |
+| Tu habites en périphérie | Balma, L’Union, Tournefeuille et Plaisance-du-Touch ont chacun au moins un studio |
+| Tu veux surtout aller à la salle plusieurs fois par semaine | Peu de salles en accès libre à Toulouse sur ClassPass (GARY’S à Montaudran). ClassPass convient mieux pour des cours en studio |
 
 <div class="tips-banner">
 
@@ -92,6 +103,43 @@ Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour vo
 </figure>
 
 </div>
+
+<h2 id="avant">Avant de t’abonner</h2>
+
+- **Pendant l’essai, un studio = une séance.** Tu peux aller une fois dans chaque studio. À Toulouse, ça te laisse le temps de tester par exemple le Pilates chez Body Pilates, la barre chez Ora Club et le HYROX chez H Training Club.
+- **L’abonnement continue tout seul.** Après l’essai, ClassPass passe à l’abonnement mensuel. Si tu ne veux pas continuer, arrête avant la date indiquée dans l’appli.
+- **Annuler trop tard coûte des frais.** En dessous de 12 heures avant le cours ou si tu ne viens pas, tu paies des frais. Le délai exact est indiqué au moment de réserver.
+- **Les crédits qui restent passent au mois suivant,** dans la limite de ton abonnement. Au-delà, ils expirent.
+
+<h2 id="questions">Questions fréquentes</h2>
+
+<details>
+<summary>Combien coûte ClassPass à Toulouse ?</summary>
+
+L’abonnement standard coûte 59 € par mois pour 37 crédits. Le nombre de crédits par cours dépend du studio et de l’heure, donc le nombre de cours que tu fais avec varie. Plus d’infos : [Les crédits ClassPass expliqués](/fr/credits-classpass/).
+
+</details>
+
+<details>
+<summary>Est-ce qu’il y a des studios près de la gare Matabiau ?</summary>
+
+Oui. Sattva Yoga Shala est boulevard Matabiau, Body Pilates boulevard Lazare-Carnot et Martial Art Family rue Roquelaine, tous à quelques minutes à pied de la gare.
+
+</details>
+
+<details>
+<summary>Y a-t-il des cours réservés aux femmes ?</summary>
+
+Oui, Nala Studio rue de la Pomme propose du Pilates réservé aux femmes. C’est indiqué dans la description du studio sur ClassPass.
+
+</details>
+
+<details>
+<summary>Puis-je utiliser mon abonnement en dehors de Toulouse ?</summary>
+
+Oui. Il marche à Balma, L’Union, Tournefeuille et Plaisance-du-Touch, mais aussi dans les autres villes de France et à l’étranger, partout où il y a ClassPass. Lis [ClassPass en voyage](/fr/classpass-en-voyage/).
+
+</details>
 
 <details class="verder">
 <summary>À lire aussi</summary>

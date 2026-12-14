@@ -5,7 +5,7 @@ path: "/de/classpass-muenchen/"
 description: "ClassPass in München: Studios nach Viertel und Sportart, von Reformer-Pilates und Lagree bis Indoor-Cycling, Bootcamp und Yoga."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "ClassPass in München"
 kicker: "Anbieter: Sportpass"
 ---
@@ -84,10 +84,11 @@ Pro Sportart eine Auswahl an Studios. Alle Studios findest du bei ClassPass.
 
 <h2 id="tipps">Tipps</h2>
 
-- Beliebte Reformer-Kurse in der Maxvorstadt und in Schwabing sind am frühen Morgen und nach Feierabend schnell voll. Buch ein paar Tage im Voraus.
+- München ist eine Reformer-Stadt: In Schwabing, in der Maxvorstadt und im Glockenbachviertel liegen viele Reformer- und Lagree-Studios nah beieinander. Die Termine früh morgens und nach Feierabend sind oft zuerst weg, plane sie daher einige Tage vorher ein.
 - Für Reformer- und Lagree-Kurse brauchst du fast immer Socken mit Grip. Komm beim ersten Mal etwa 15 Minuten früher.
-- Wie viele Credits ein Kurs kostet, hängt vom Studio und von der Uhrzeit ab. Kurse außerhalb der Stoßzeiten sind oft günstiger.
-- Dein Münchner Abo gilt auch in anderen Städten in Deutschland und im Ausland, überall dort, wo es ClassPass gibt.
+- body + soul hat viele Center in der Stadt und in Brunnthal. Für einen Gym-Besuch kannst du also meist das Center in deiner Nähe wählen.
+- REFORMERWOMAN und THE GOOD GYM sind nur für Frauen. Das steht auch in der Studiobeschreibung.
+- BEAT81 Ride hat Standorte in Schwabing und in der Au, Reformer Club in Schwabing, im Glockenbachviertel und in Haidhausen. Wenn ein Kurs voll ist, lohnt sich ein Blick auf den anderen Standort.
 
 [Teste ClassPass 1 Monat gratis mit 10 Workouts und buche Studios in München.](/go/classpass-de/?epi=fgg-de-classpass-muenchen)
 

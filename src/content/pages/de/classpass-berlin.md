@@ -5,7 +5,7 @@ path: "/de/classpass-berlin/"
 description: "ClassPass in Berlin: Studios nach Bezirk und Sportart, von Lagree und Reformer-Pilates bis Boxen, Yoga und Tanz."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "ClassPass in Berlin"
 kicker: "Anbieter: Sportpass"
 ---
@@ -82,9 +82,11 @@ Pro Sportart eine Auswahl an Studios. Alle Studios findest du bei ClassPass.
 
 <h2 id="tipps">Tipps</h2>
 
-- Beliebte Kurse in Mitte und Prenzlauer Berg sind am frühen Morgen und nach Feierabend schnell voll. Buch ein paar Tage im Voraus.
-- Wie viele Credits ein Kurs kostet, hängt vom Studio und von der Uhrzeit ab. Kurse außerhalb der Stoßzeiten sind oft günstiger.
-- Dein Berliner Abo gilt auch in anderen Städten in Deutschland und im Ausland, überall dort, wo es ClassPass gibt.
+- Berlin ist groß, also such Studios entlang deiner Alltagswege. Viele Anbieter haben mehrere Standorte in verschiedenen Bezirken, zum Beispiel ride.bln, HALE.NOW, STORM, OPEN, Brooklyn Fitboxing und Rostudios (Friedrichshain und Ku'damm).
+- In Mitte und Prenzlauer Berg sind Lagree-, Reformer- und Cycling-Kurse früh morgens und nach Feierabend oft als Erstes ausgebucht. Plane diese Termine einige Tage vorher.
+- Einige Angebote sind nur für Frauen, etwa YOU GLOW, Pink Frauen Fitness und die Hot-Pilates-Kurse von Inferno im Park. Das steht jeweils in der Kursbeschreibung.
+- Im Sommer finden viele Kurse draußen statt, vom Lietzenseepark und Volkspark Friedrichshain bis zum Körnerpark und Treptower Park. Schau kurz vorher in der App nach, ob der Kurs stattfindet.
+- Auch die Angebote in Potsdam, etwa Yoga Gold und die Potsdam Runners, buchst du mit demselben Abo.
 
 [Teste ClassPass 1 Monat gratis mit 10 Workouts und buche Studios in Berlin.](/go/classpass-de/?epi=fgg-de-classpass-berlin)
 

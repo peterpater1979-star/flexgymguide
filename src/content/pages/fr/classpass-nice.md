@@ -5,7 +5,7 @@ path: "/fr/classpass-nice/"
 description: "ClassPass à Nice : les studios par quartier et par sport, du Pilates Reformer et du Lagree au yoga et au cycling."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "ClassPass à Nice"
 kicker: "Pass sport"
 ---
@@ -30,7 +30,7 @@ Nice a une belle offre sur ClassPass, avec beaucoup de Pilates Reformer et de La
 
 <h2 id="quartiers">Par quartier</h2>
 
-Quelques exemples par quartier. Il y a plus de studios que ceux cités ici : clique sur un sport plus bas pour voir la liste complète sur ClassPass.
+Quelques exemples par quartier. Il y a plus de studios que ceux cités ici : tu les trouveras tous sur ClassPass.
 
 ### Centre et Jean-Médecin
 
@@ -54,7 +54,7 @@ Yoga chez Karène (Yoga Mala) boulevard Lech-Walesa et Pilates Reformer chez The
 
 <h2 id="sports">Par sport</h2>
 
-Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour voir tous les studios sur ClassPass.
+Pour chaque sport, une sélection de studios.
 
 - **Pilates :** entre autres A CASA FIT, Studio A, Panterra, Le Temple, Studio 52, All You Club, La Parenthèse, Define Studio, Jeydance Pilates et The New Me
 - **Lagree :** entre autres Shakeen Studio, Pulse Effect, INHER Studio et My Time Coaching
@@ -64,6 +64,17 @@ Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour vo
 - **HIIT et renforcement :** entre autres Oracless, Athlètes Fabrik, Raise Studio, A CASA FIT, LE LAB Cycling et Flexx Club
 - **Danse :** entre autres Sopolendance, Flexx Club et Jeydance Pilates
 - **Boxe :** entre autres Oracless et Le Temple
+
+<h2 id="reformer-lagree">Reformer ou Lagree : quelle différence ?</h2>
+
+À Nice, ces deux cours sur machine sont partout. Ils se ressemblent, mais ne se vivent pas pareil.
+
+| Cours | En pratique | Où à Nice, entre autres |
+| --- | --- | --- |
+| **Pilates Reformer** | Pilates sur un chariot avec ressorts, mouvements contrôlés, souvent en petit groupe | Panterra, Le Temple, Studio 52, A CASA FIT, All You Club, The New Me, et Studio A (aussi en Neoformer) |
+| **Lagree** | Sur une machine proche du Reformer, mais lent et très intense, les muscles travaillent sans pause | Shakeen Studio, Pulse Effect, INHER Studio, My Time Coaching |
+
+Si tu débutes, commence par un cours de Reformer en petit groupe. Le Lagree est plus dur pour une première fois.
 
 <div class="tips-banner">
 
@@ -93,6 +104,43 @@ Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour vo
 </figure>
 
 </div>
+
+<h2 id="avant">À savoir avant de t’abonner</h2>
+
+- **Un essai, beaucoup de studios.** Pendant l’essai, tu peux aller une fois dans chaque studio. À Nice, c’est l’occasion de comparer le Reformer, le Lagree et le cycling dans plusieurs quartiers.
+- **Les petits studios se remplissent vite.** Avec quatre à six machines par cours, réserve dès que tu connais ton planning.
+- **Annule à temps.** Si tu annules moins de 12 heures avant ou si tu ne viens pas, ClassPass te facture des frais.
+- **Après l’essai, l’abonnement mensuel démarre.** Tu peux l’arrêter avant la date de renouvellement, sans engagement.
+
+<h2 id="questions">Questions fréquentes</h2>
+
+<details>
+<summary>Quel est le prix de ClassPass à Nice ?</summary>
+
+L’abonnement standard est à 59 € par mois avec 37 crédits. Le nombre de crédits par cours dépend du studio et de l’heure. Voir [Les crédits ClassPass expliqués](/fr/credits-classpass/).
+
+</details>
+
+<details>
+<summary>Où sont les studios de Pilates Reformer à Nice ?</summary>
+
+Surtout autour du port (Panterra, Le Temple, Studio A rue Bavastro), dans le centre (A CASA FIT rue Gubernatis, Studio A avenue Jean-Médecin) et à Cimiez (Studio 52, All You Club). The New Me est à Saint-Laurent-du-Var.
+
+</details>
+
+<details>
+<summary>Mon abonnement marche-t-il à Cannes ou à Antibes ?</summary>
+
+Oui. Tes crédits marchent partout où il y a ClassPass, sur la Côte d’Azur comme ailleurs en France et à l’étranger. All You Club a par exemple aussi des studios à Antibes et à La Colle-sur-Loup. Lis [ClassPass en voyage](/fr/classpass-en-voyage/).
+
+</details>
+
+<details>
+<summary>Que deviennent mes crédits non utilisés ?</summary>
+
+Ils passent au mois suivant, dans la limite du nombre de crédits de ton abonnement. Au-delà, ils expirent.
+
+</details>
 
 <details class="verder">
 <summary>À lire aussi</summary>
