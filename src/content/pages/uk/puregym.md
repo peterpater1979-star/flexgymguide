@@ -1,10 +1,10 @@
 ---
 title: "PureGym: no-contract gym memberships, prices and plans"
 path: "/uk/puregym/"
-description: "Everything about PureGym in the UK: over 450 gyms, no-contract plans you can cancel anytime, Off-Peak, Core and Plus, joining fee and classes."
+description: "PureGym UK in December 2026: Off-Peak £18.99, Core £24.99, Plus £31.99 a month plus joining fee from £10. Yearly cost, student discount, classes and how to choose."
 lang: en
 land: uk
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "PureGym"
 kicker: "Provider: gym chain"
 ---
@@ -19,13 +19,13 @@ PureGym is a budget gym chain with over 450 gyms across the UK, most of them ope
 | --- | --- |
 | **Type** | Budget gym chain |
 | **Gyms** | Over 450 in the UK |
-| **Price** | From £18.99 a month (Off-Peak); varies by gym |
+| **Price** | £18.99 (Off-Peak), £24.99 (Core), £31.99 (Plus) a month; varies by gym |
 | **Contract** | <span class="ja" aria-hidden="true">✓</span> No contract, cancel anytime |
 | **Joining fee** | From £10 |
 | **Classes** | <span class="ja" aria-hidden="true">✓</span> Included at most gyms |
 | **Opening hours** | 24/7 at most gyms |
 
-<p class="klein">Source: <a href="https://www.puregym.com/">puregym.com</a> (October 2026). Prices differ per gym. Always check the current price with PureGym.</p>
+<p class="klein">Source: <a href="https://www.puregym.com/">puregym.com</a> (December 2026). Prices differ per gym. Always check the current price with PureGym.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.puregym.com/">Visit the PureGym website</a>
@@ -33,15 +33,33 @@ PureGym is a budget gym chain with over 450 gyms across the UK, most of them ope
 
 <h2 id="plans">The plans</h2>
 
-| Plan | What you get |
+| Plan | Typical price | What you get |
+| --- | --- | --- |
+| **Off-Peak** | £18.99 a month | Your home gym at limited hours; classes bookable 8 days ahead |
+| **Core** | £24.99 a month | Your home gym any time it's open; classes bookable 8 days ahead |
+| **Plus** | £31.99 a month | Multi-gym access, classes bookable 14 days ahead, a guest up to 4 times a month, freeze anytime, flavoured water |
+
+All plans are plus a joining fee from £10, and what each costs depends on the gym. You'll see the exact price when you pick a gym on the PureGym site. PureGym also offers students up to 30% off.
+
+<h2 id="jaar">What you pay in a year</h2>
+
+At the typical prices (not counting the joining fee), twelve months of PureGym costs:
+
+| Plan | Per month | Per year |
+| --- | --- | --- |
+| Off-Peak | £18.99 | £227.88 |
+| Core | £24.99 | £299.88 |
+| Plus | £31.99 | £383.88 |
+
+Because there is no contract, you stop paying the month you cancel. Cancelling, step by step: [how to cancel PureGym](/uk/cancel-puregym/).
+
+<h2 id="kiezen">Which plan suits you?</h2>
+
+| You... | Choose |
 | --- | --- |
-| **Off-Peak** | Your home gym outside peak hours; the cheapest plan, from £18.99 a month |
-| **Core** | Your home gym, any time it's open |
-| **Plus** | More gyms and extras; book classes 14 days ahead instead of 8 |
-
-What each plan costs depends on the gym. You'll see the exact price when you pick a gym on the PureGym site.
-
-Cancelling, step by step: [how to cancel PureGym](/uk/cancel-puregym/).
+| Train on weekday mornings or late evenings and want the lowest price | Off-Peak |
+| Train at your one gym at any time, such as straight after work | Core |
+| Travel, switch between gyms or bring a friend | Plus |
 
 <h2 id="classpass">PureGym or ClassPass?</h2>
 
@@ -51,3 +69,35 @@ Do you go to the same gym three times a week or more and want to pay as little a
 <a class="knop knop-rand" href="https://www.puregym.com/">Visit the PureGym website</a>
 <a class="knop knop-rand" href="/uk/classpass/">All about ClassPass</a>
 </div>
+
+<h2 id="faq">Frequently asked questions</h2>
+
+<details>
+<summary>Is there a contract at PureGym?</summary>
+
+No. All plans are rolling, so you can cancel anytime. You only pay the joining fee once, from £10.
+</details>
+
+<details>
+<summary>What's the difference between Off-Peak and Core?</summary>
+
+Off-Peak is the cheapest plan but limits your access hours. Core lets you train at your home gym any time it's open. Check the Off-Peak hours for your gym before you choose.
+</details>
+
+<details>
+<summary>Can I use more than one gym?</summary>
+
+Only with Plus. Off-Peak and Core are for your home gym.
+</details>
+
+<details>
+<summary>Are classes included?</summary>
+
+Yes, at most gyms. Off-Peak and Core members can book 8 days ahead, Plus members 14 days ahead.
+</details>
+
+<details>
+<summary>Is there a student discount?</summary>
+
+PureGym advertises up to 30% off for students. The exact discount depends on the plan and the gym, so check it when you join.
+</details>

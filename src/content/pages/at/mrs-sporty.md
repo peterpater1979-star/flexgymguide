@@ -5,7 +5,7 @@ path: "/at/mrs-sporty/"
 description: "Mrs.Sporty in Österreich: Fitnessstudio nur für Frauen mit rund 50 Clubs, davon viele in Wien. 30 Minuten Training, kostenloses Probetraining und Preise je Club."
 lang: de
 land: at
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Mrs.Sporty"
 kicker: "Anbieter: Fitnessclub für Frauen"
 ---
@@ -26,9 +26,10 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit rund 50 Clubs in Österrei
 | **Clubs** | Rund 50 in Österreich, über 250 in Europa |
 | **Training** | 30 Minuten, zwei- bis dreimal pro Woche |
 | **Preis** | Je nach Club und Laufzeit, steht auf der Seite deines Clubs |
+| **Öffnungszeiten** | In fast allen Clubs täglich 6 bis 22 Uhr; Beratung und Anmeldung zu anderen Zeiten |
 | **Ausprobieren** | <span class="ja" aria-hidden="true">✓</span> Kostenloses Probetraining |
 
-<p class="klein">Quelle: <a href="https://www.mrssporty.at/">mrssporty.at</a> (November 2026).</p>
+<p class="klein">Quelle: <a href="https://www.mrssporty.at/">mrssporty.at</a> (Dezember 2026).</p>
 
 <h2 id="training">So trainierst du bei Mrs.Sporty</h2>
 
@@ -36,13 +37,27 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit rund 50 Clubs in Österrei
 - **Pixformance Smart Trainer:** individuelles Training an einem Smart Trainer, 30 Minuten
 - **Online-Training:** auch von zu Hause
 
-Zum Probetraining brauchst du nur Sportkleidung und Sportschuhe. Schließt du eine Mitgliedschaft ab, ist der Gesundheitscheck zu Beginn kostenlos.
+- **Beckenbodentraining (mypelvi):** im Sitzen, mit Magnetfeld, etwa 22 Minuten, in teilnehmenden Clubs
+
+Zum Probetraining brauchst du nur Sportkleidung und Sportschuhe. Schließt du eine Mitgliedschaft ab, ist der Gesundheitscheck zu Beginn kostenlos (Wert 69 €, einmalig).
 
 <div class="fotobanner smal foto-mrs-sporty-pagina" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: Mrs.Sporty</span></div>
 
 <h2 id="preise">Was kostet Mrs.Sporty?</h2>
 
 Einen Einheitspreis gibt es nicht. Laufzeit und Preis wählst du im Club, deshalb sind die Preise laut Mrs.Sporty "sehr individuell". Frag beim Probetraining nach dem Monatsbeitrag, der Laufzeit und der Kündigungsfrist.
+
+Die Clubs bieten laut Mrs.Sporty Mitgliedschaften wie Basic, Comfort und Premium an. Was in welcher Stufe steckt, legt der Club fest. Gib auf [mrssporty.at](https://www.mrssporty.at/preise-angebote/) deine Postleitzahl ein, dann siehst du direkt die Preisseite deines Clubs.
+
+<h2 id="fragen-club">Was du deinen Club fragen solltest</h2>
+
+| Frage | Warum |
+| --- | --- |
+| Was kostet der Monatsbeitrag in meiner Stufe? | Die Preise sind pro Club verschieden |
+| Wie lange läuft der Vertrag? | Die Laufzeit wählst du im Club |
+| Wie lange ist die Kündigungsfrist? | Kündigen musst du schriftlich beim Club |
+| Gibt es eine Aufnahmegebühr? | Das legt der Club fest |
+| Ist Beckenbodentraining oder Smart Trainer dabei? | Nicht jeder Club hat beides |
 
 <h2 id="kuendigen">So kündigst du</h2>
 
@@ -80,6 +95,27 @@ Ja, das Probetraining ist kostenlos.
 <summary>Ist Mrs.Sporty auf ClassPass?</summary>
 
 In Innsbruck ist ein Club auf ClassPass. Welche Clubs gerade mitmachen, siehst du in der ClassPass-App.
+
+</details>
+
+<details>
+<summary>Wie oft muss ich trainieren?</summary>
+
+Laut Mrs.Sporty reichen zwei bis drei Einheiten pro Woche zu je 30 Minuten.
+
+</details>
+
+<details>
+<summary>Was brauche ich fürs Probetraining?</summary>
+
+Nur Sportkleidung und Sportschuhe. Das Probetraining ist kostenlos.
+
+</details>
+
+<details>
+<summary>Wann kann ich trainieren?</summary>
+
+Fast alle Clubs sind täglich von 6 bis 22 Uhr offen. Die genauen Zeiten stehen auf der Seite deines Clubs.
 
 </details>
 

@@ -5,7 +5,7 @@ path: "/at/clever-fit/"
 description: "clever fit in Österreich: Red, Black und Gold Label, monatlich kündbar oder 6 bis 24 Monate, Pause bis 6 Monate und Studios in Wien, zum Beispiel in der Brigittenau."
 lang: de
 land: at
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "clever fit"
 kicker: "Anbieter: Fitnesskette"
 ---
@@ -29,13 +29,32 @@ clever fit ist eine günstige Fitnesskette mit über 500 Studios in Deutschland 
 | **Vertrag** | In den meisten Studios monatlich kündbar oder 6 bis 24 Monate |
 | **Pause** | Bis zu 6 Monate, in der CF App |
 
-<p class="klein">Quelle: <a href="https://www.clever-fit.com/de-AT/">clever-fit.com/de-AT</a> (November 2026). Die Preise sind die regulären Preise, die clever fit bei seinen Angeboten nennt. Prüfe den Preis immer bei deinem Studio.</p>
+<p class="klein">Quelle: <a href="https://www.clever-fit.com/de-AT/">clever-fit.com/de-AT</a> (Dezember 2026). Die Preise sind die regulären Preise, die clever fit bei seinen Angeboten nennt. Prüfe den Preis immer bei deinem Studio.</p>
 
 <h2 id="tarife">Tarife</h2>
 
 clever fit bietet in Österreich mehrere Tarife an. Je höher der Tarif, desto mehr ist dabei, zum Beispiel Getränke, Massageliegen oder Solarium. Was genau in welchem Tarif steckt, legt jedes Studio selbst fest. In den meisten Studios gibt es monatlich kündbare Verträge und Laufzeiten von 6 bis 24 Monaten.
 
 Deine Mitgliedschaft verwaltest du in der CF App: Dort kannst du bis zu 6 Monate pausieren und auch kündigen.
+
+<h2 id="studio">Was dich im Studio erwartet</h2>
+
+Laut clever fit gibt es in teilnehmenden Studios unter anderem:
+
+| Bereich | Beispiele |
+| --- | --- |
+| **Training** | Cardio, Krafttraining, Functional Training, KI-Training, Boxen, Spinning |
+| **Kurse** | Gruppenkurse und virtuelle Kurse, zu denen du kommst, wann du willst |
+| **Erholung** | Sauna, Massageliegen, Solarium (je nach Studio) |
+| **Extras** | Körperanalyse, Ernährungsberatung, Personal Training, Parkplätze |
+
+Nicht jedes Studio hat alles. Schau vor dem Vertrag, was dein Studio anbietet.
+
+<h2 id="probetraining">Probetraining und Cross Checkin</h2>
+
+Du kannst kostenlos und unverbindlich ein Probetraining machen. Mach das, bevor du einen Vertrag unterschreibst, vor allem wenn du dich länger bindest.
+
+Mit dem Cross Checkin trainierst du bis zu viermal im Monat in anderen teilnehmenden clever-fit-Studios. Das hilft dir auf Reisen. Ob dein Studio mitmacht, siehst du bei deinem Studio.
 
 <h2 id="kuendigen">So kündigst du</h2>
 
@@ -64,6 +83,27 @@ In den meisten Studios ja. Es gibt monatlich kündbare Verträge und Laufzeiten 
 <summary>Kann ich meine Mitgliedschaft pausieren?</summary>
 
 Ja, bis zu 6 Monate, über die CF App.
+
+</details>
+
+<details>
+<summary>Kann ich vor dem Vertrag probetrainieren?</summary>
+
+Ja. clever fit bietet ein kostenloses, unverbindliches Probetraining an. Du vereinbarst es bei deinem Studio.
+
+</details>
+
+<details>
+<summary>Kann ich in anderen clever-fit-Studios trainieren?</summary>
+
+Mit dem Cross Checkin bis zu viermal im Monat, in teilnehmenden Studios. Nicht jedes Studio macht mit.
+
+</details>
+
+<details>
+<summary>Sind alle Studios gleich ausgestattet?</summary>
+
+Nein. Die Studios werden von Franchisepartnern geführt. Sauna, Pool, Solarium oder Kurse gibt es nur in manchen Studios.
 
 </details>
 
