@@ -5,7 +5,7 @@ zoekwoorden: "class pass classpass prijs prijzen kosten kost duur goedkoop abonn
 description: "Wat is ClassPass, hoe werken de credits en hoe zeg je op? Alles over de sportpas in België."
 lang: nl
 land: be
-byline: "Bijgewerkt in oktober 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "ClassPass"
 kicker: "Sportpas"
 ---
@@ -23,6 +23,9 @@ ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credi
 | | ClassPass |
 | --- | --- |
 | **Soort** | Sportpas met credits |
+| **Prijs per maand** | Standaard € 49 voor 35 credits in Brussel; van € 15 (9 credits) tot € 89 (64 credits) |
+| **Inschrijfkosten** | Geen |
+| **Proefperiode** | 14 dagen gratis, 10 workouts |
 | **Wat kun je doen** | Yoga, pilates, boksen, spinning, krachttraining, gymbezoeken en meer |
 | **Opzeggen** | Op elk moment, vóór je verlengingsdatum |
 | **In het buitenland** | <span class="ja" aria-hidden="true">✓</span> Ja, in meer dan 2.500 steden in 31 landen |
@@ -69,6 +72,20 @@ ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credi
 <figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_01.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Foto's: ClassPass</span></span><figcaption>Gym</figcaption></figure>
 </div>
 
+<h2 id="prijzen">Wat ClassPass kost in Brussel</h2>
+
+Dit zijn de abonnementen in Brussel (december 2026). Na de gratis proefperiode loopt je abonnement automatisch door met het standaardabonnement van 35 credits. Je kunt het daarna wijzigen wanneer je wilt.
+
+| Abonnement | Per maand | Per jaar |
+| --- | --- | --- |
+| 9 credits | € 15 | € 180 |
+| 20 credits | € 29 | € 348 |
+| 35 credits (standaard) | € 49 | € 588 |
+| 49 credits | € 69 | € 828 |
+| 64 credits | € 89 | € 1.068 |
+
+Kost een les 5 tot 7 credits, dan doe je met het standaardabonnement zo'n 5 tot 7 lessen per maand. Train je één keer per week, dan is 20 credits vaak genoeg.
+
 <h2 id="steden">Waar je ClassPass in België kunt gebruiken</h2>
 
 In deze steden heb je met ClassPass de meeste keuze:
@@ -113,7 +130,7 @@ Kijk welke studio's en gyms bij jou in de buurt meedoen en wat de abonnementen i
 <details open>
 <summary>Wat kost ClassPass in België?</summary>
 
-Dat hangt af van het aantal credits per maand. Bekijk de actuele prijzen bij ClassPass.
+In Brussel betaal je van € 15 (9 credits) tot € 89 (64 credits) per maand. Het standaardabonnement is 35 credits voor € 49. Prijzen kunnen per stad verschillen; de actuele prijs zie je bij het aanmelden.
 
 </details>
 

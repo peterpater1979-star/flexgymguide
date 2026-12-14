@@ -4,7 +4,7 @@ path: "/at/classpass-wien/"
 description: "ClassPass in Wien: Studios nach Bezirk und Sportart, von Reformer-Pilates und Lagree bis Yoga, Bootcamp, Tanz und Gym, dazu Massage und Beauty."
 lang: de
 land: at
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "ClassPass in Wien"
 kicker: "Anbieter: Sportpass"
 ---
@@ -18,14 +18,30 @@ Wien hat auf ClassPass ein vielseitiges Angebot, mit vielen Studios in der Inner
 
 | | ClassPass in Wien |
 | --- | --- |
-| **Preis pro Monat** | Je nach Zahl der Credits |
-| **Ausprobieren** | Kostenloser Testzeitraum |
+| **Preis pro Monat** | Standard-Abo 49 € im Monat (35 Credits), fünf Abos von 15 bis 89 € |
+| **Ausprobieren** | 14 Tage gratis, 10 Workouts |
 | **Wo** | In der ganzen Stadt, vor allem in der Inneren Stadt, in Mariahilf, Neubau, der Josefstadt und am Alsergrund |
 | **Was du machen kannst** | Reformer-Pilates, Lagree, Barre, Yoga, Bootcamp, Les-Mills-Kurse, Tanz, Capoeira, Outdoor-Kurse und Gym-Besuche, dazu Wellness- und Beauty-Termine wie Massage, Sauna und Kosmetik |
 
 </div>
 
 <p class="klein">Preise und Bedingungen ändern sich regelmäßig. Prüfe die aktuellen Angaben immer bei ClassPass.</p>
+
+<h2 id="preise">ClassPass in Wien: Abos und Kosten</h2>
+
+In Wien wählst du aus fünf Abos. Nach den 14 Gratistagen läufst du automatisch ins Standard-Abo mit 35 Credits um 49 € im Monat. Danach kannst du jederzeit auf ein anderes Abo umsteigen oder kündigen.
+
+| Abo | Monat | Jahr | Pro Credit |
+| --- | --- | --- | --- |
+| **9 Credits** | 15 € | 180 € | 1,67 € |
+| **20 Credits** | 29 € | 348 € | 1,45 € |
+| **35 Credits** (Standard) | 49 € | 588 € | 1,40 € |
+| **49 Credits** | 69 € | 828 € | 1,41 € |
+| **64 Credits** | 89 € | 1.068 € | 1,39 € |
+
+<p class="klein">ClassPass-Preise für Wien, Dezember 2026. Jahreskosten und Preis pro Credit hat FlexGymGuide berechnet. Keine Anmeldegebühr.</p>
+
+Was heißt das pro Einheit? Kostet ein Kurs 4 Credits, kommst du mit dem Standard-Abo auf 8 Kurse im Monat und zahlst rund 5,60 € pro Kurs. Bei 6 Credits sind es 5 Kurse zu je etwa 8,40 €, bei 8 Credits 4 Kurse zu je etwa 11,20 €. Wie viele Credits ein Kurs kostet, steht in der App, bevor du buchst.
 
 <h2 id="bezirke">Nach Bezirk</h2>
 

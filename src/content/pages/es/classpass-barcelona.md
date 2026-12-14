@@ -5,7 +5,7 @@ path: "/es/classpass-barcelona/"
 description: "ClassPass en Barcelona: estudios por barrio y por deporte, del Pilates, el barre y el yoga al HIIT, el boxeo, el baile y clases en la playa."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "ClassPass en Barcelona"
 kicker: "Pase deportivo"
 ---
@@ -19,7 +19,7 @@ Barcelona tiene una oferta enorme en ClassPass, repartida por toda la ciudad, co
 
 | | ClassPass en Barcelona |
 | --- | --- |
-| **Precio al mes** | Plan estándar 59 € al mes (37 créditos) |
+| **Precio al mes** | Plan estándar 59 € al mes (37 créditos), seis planes entre 19 y 199 € |
 | **Para probar** | 14 días gratis, 10 sesiones |
 | **Dónde** | Sobre todo en l'Eixample, Sant Gervasi, Gràcia, el Born y Poblenou, y también junto a la playa |
 | **Qué puedes hacer** | Pilates, barre, yoga, HIIT, bootcamp, cycling, boxeo, artes marciales, baile, running, remo y paddle surf, clases al aire libre y acceso al gimnasio |
@@ -27,6 +27,23 @@ Barcelona tiene una oferta enorme en ClassPass, repartida por toda la ciudad, co
 </div>
 
 <p class="klein">Los precios y las condiciones cambian con frecuencia. Consulta siempre la información actual en ClassPass.</p>
+
+<h2 id="planes">¿Qué plan te encaja en Barcelona?</h2>
+
+Al acabar la prueba gratis entras automáticamente en el plan estándar: 37 créditos por 59 € al mes. Si luego ves que te sobran o te faltan créditos, cambias de plan en la app cuando quieras, sin permanencia.
+
+| Si entrenas… | Plan | Al mes | Al año |
+| --- | --- | --- | --- |
+| Una o dos veces al mes | 11 créditos | 19 € | 228 € |
+| Una vez por semana | 23 créditos | 39 € | 468 € |
+| Una o dos veces por semana | 37 créditos (estándar) | 59 € | 708 € |
+| Dos o tres veces por semana | 61 créditos | 89 € | 1.068 € |
+| Tres o cuatro veces por semana | 86 créditos | 119 € | 1.428 € |
+| Casi cada día | 144 créditos | 199 € | 2.388 € |
+
+<p class="klein">Precios de ClassPass para Barcelona en diciembre de 2026. La relación con la frecuencia es una estimación de FlexGymGuide con unos 6 créditos por clase; la app te dice cuántos créditos cuesta cada clase antes de reservar. Sin matrícula. Más sobre los créditos: <a href="/es/creditos-classpass/">Créditos de ClassPass</a>.</p>
+
+Con el plan estándar, el crédito sale a unos 1,59 €; con los planes de 86 y 144 créditos baja a 1,38 €.
 
 <h2 id="barrios">Por barrio</h2>
 

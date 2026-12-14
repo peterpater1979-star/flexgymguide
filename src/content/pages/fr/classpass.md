@@ -23,6 +23,7 @@ ClassPass est un pass sport : tu paies un abonnement mensuel et tu reçois des c
 | | ClassPass |
 | --- | --- |
 | **Type** | Pass sport avec crédits |
+| **Prix par mois** | Abonnement standard 75 € (47 crédits) à Paris, 59 € (37 crédits) à Lyon, Toulouse et Nice ; formules de 19 à 199 € |
 | **Activités** | Yoga, pilates, boxe, spinning, musculation, salle de sport et plus |
 | **Essai** | 14 jours gratuits avec 10 séances, pour les nouveaux membres |
 | **Résiliation** | À tout moment, avant la date de renouvellement |

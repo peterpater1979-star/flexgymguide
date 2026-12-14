@@ -5,7 +5,7 @@ path: "/es/creditos-classpass/"
 description: "Por qué una clase cuesta más créditos que otra, qué pasa con los créditos que no usas y siete consejos para hacer más clases con tu plan de ClassPass."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "Créditos de ClassPass"
 kicker: "Guía"
 ---
@@ -83,6 +83,23 @@ Algunas cosas que facilitan reservar y cancelar:
 - **¿Te marcaron como ausente y sí fuiste?** Avisa a ClassPass en un plazo de 14 días y lo arreglan con el estudio.
 
 <p class="klein">¿Quieres leerlo todo con detalle? Consulta <a href="/go/classpass-es-cancelacion/?epi=fgg-es-creditos-classpass-cancelacion" rel="sponsored nofollow">la política de cancelación de ClassPass</a>. Las reglas pueden cambiar; en la app ves lo que se aplica ahora.</p>
+
+<h2 id="planes">¿Cuánto cuestan los planes?</h2>
+
+En Madrid y Barcelona hay seis planes:
+
+| Plan | Al mes | Precio por crédito |
+| --- | --- | --- |
+| **11 créditos** | 19 € | 1,73 € |
+| **23 créditos** | 39 € | 1,70 € |
+| **37 créditos** (estándar) | 59 € | 1,59 € |
+| **61 créditos** | 89 € | 1,46 € |
+| **86 créditos** | 119 € | 1,38 € |
+| **144 créditos** | 199 € | 1,38 € |
+
+En otras ciudades el plan estándar es distinto: en [Valencia](/es/classpass-valencia/) y Murcia son 30 créditos por 49 € al mes. Después de la prueba gratis pasas automáticamente al plan estándar de tu ciudad, y luego cambias de plan cuando quieras.
+
+<p class="klein">Precios de ClassPass de diciembre de 2026, precio por crédito calculado por FlexGymGuide.</p>
 
 <h2 id="cuantos">¿Cuántos créditos necesitas?</h2>
 

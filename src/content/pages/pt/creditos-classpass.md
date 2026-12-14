@@ -5,7 +5,7 @@ path: "/pt/creditos-classpass/"
 description: "Porque é que uma aula custa mais créditos do que outra, o que acontece aos créditos que não usas e sete dicas para fazeres mais aulas com o ClassPass."
 lang: pt
 land: pt
-byline: "Atualizado em novembro de 2026"
+byline: "Atualizado em dezembro de 2026"
 crumb: "Créditos do ClassPass"
 kicker: "Guia"
 ---
@@ -83,6 +83,18 @@ Algumas coisas que facilitam reservar e cancelar:
 <h2 id="quantos">De quantos créditos precisas?</h2>
 
 Depende de quantas vezes treinas e dos estúdios de que gostas. Começa pelo período experimental gratuito e aponta quantos créditos custam as tuas aulas favoritas. Multiplica pelo número de vezes que queres treinar por mês e vês que plano te serve.
+
+Os planos em Lisboa (dezembro de 2026):
+
+| Créditos por mês | Preço | Preço por crédito |
+| --- | --- | --- |
+| 11 | 19 € | 1,73 € |
+| 23 | 39 € | 1,70 € |
+| 37 (padrão) | 59 € | 1,59 € |
+| 64 | 89 € | 1,39 € |
+| 86 | 119 € | 1,38 € |
+
+Quanto maior o plano, mais barato fica cada crédito. Mas só compensa se usares os créditos todos.
 
 Treinas três vezes por semana ou mais no mesmo ginásio? Talvez uma mensalidade normal te sirva melhor. Lê [Passe ou ginásio?](/pt/passe-ou-ginasio/)
 

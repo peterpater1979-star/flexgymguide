@@ -5,7 +5,7 @@ path: "/fr/classpass-lyon/"
 description: "ClassPass à Lyon : les studios par quartier et par sport, du Pilates et du yoga à la boxe, au bootcamp et au cycling."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "ClassPass à Lyon"
 kicker: "Pass sport"
 ---
@@ -27,6 +27,16 @@ Lyon a une très belle offre sur ClassPass, surtout en Pilates et en yoga. Tu tr
 </div>
 
 <p class="klein">Les prix et les conditions changent régulièrement. Vérifie toujours les informations actuelles sur ClassPass.</p>
+
+<h2 id="prix">Ce que représentent 59 € par mois à Lyon</h2>
+
+Quand l’essai gratuit se termine, tu passes automatiquement à l’abonnement standard lyonnais : 37 crédits pour 59 € par mois. Tu peux ensuite prendre plus ou moins de crédits, ou arrêter, quand tu veux.
+
+Concrètement, tout dépend du prix du cours en crédits. À 4 crédits le cours, tu fais neuf cours dans le mois, autour de 6,40 € chacun. À 6 crédits, c’est six cours, un peu plus d’un par semaine, pour environ 9,55 € le cours. À 8 crédits, il en reste quatre, à environ 12,75 €.
+
+Sur l’année, l’abonnement standard fait 708 €, sans frais d’inscription.
+
+<p class="klein">Calcul FlexGymGuide, prix de décembre 2026. Avant de réserver, l’appli affiche le nombre de crédits de chaque cours. Plus d’infos : <a href="/fr/credits-classpass/">Les crédits ClassPass expliqués</a>.</p>
 
 <h2 id="quartiers">Par quartier</h2>
 

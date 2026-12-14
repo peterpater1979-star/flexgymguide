@@ -23,6 +23,8 @@ ClassPass is a fitness pass: you pay a monthly fee and get credits in return. Yo
 | | ClassPass |
 | --- | --- |
 | **Type** | Fitness pass with credits |
+| **Price per month** | Standard plan €49 for 33 credits; plans from €13 (7 credits) to €169 (125 credits) |
+| **Try it first** | 1 month free, 10 workouts |
 | **What you can do** | Yoga, Pilates, boxing, spinning, strength training, gym visits and more |
 | **Cancelling** | Any time, before your renewal date |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> Yes, in over 2,500 cities in 31 countries |

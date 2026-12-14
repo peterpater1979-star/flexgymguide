@@ -5,7 +5,7 @@ path: "/fr/classpass-paris/"
 description: "ClassPass à Paris : les studios par quartier et par sport, du Lagree et du Pilates Reformer à la boxe, au yoga et à la danse."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "ClassPass à Paris"
 kicker: "Pass sport"
 ---
@@ -19,7 +19,7 @@ Paris a une très grande offre sur ClassPass, répartie dans toute la ville. Tu 
 
 | | ClassPass à Paris |
 | --- | --- |
-| **Prix par mois** | Abonnement standard 75 € par mois (47 crédits) |
+| **Prix par mois** | Abonnement standard 75 € par mois (47 crédits), formules de 19 à 199 € |
 | **Pour essayer** | 14 jours gratuits, 10 séances |
 | **Où** | Dans toute la ville, surtout autour de l’Opéra et de la Bourse, au Marais, au canal Saint-Martin, à Bastille, à Saint-Germain et dans le 16e |
 | **Ce que tu peux faire** | Lagree, Pilates Reformer, barre, yoga, HIIT, bootcamp, cycling, rameur, boxe, arts martiaux, danse, running, cours en plein air et accès à la salle |
@@ -27,6 +27,31 @@ Paris a une très grande offre sur ClassPass, répartie dans toute la ville. Tu 
 </div>
 
 <p class="klein">Les prix et les conditions changent régulièrement. Vérifie toujours les informations actuelles sur ClassPass.</p>
+
+<h2 id="formules">Les formules ClassPass à Paris</h2>
+
+À Paris, l’abonnement standard est plus cher qu’ailleurs en France : 75 € pour 47 crédits. C’est lui qui démarre après l’essai gratuit. Ensuite, tu peux passer à une formule plus petite ou plus grande, ou arrêter, quand tu veux.
+
+| Formule | Par mois | Par an | Prix du crédit |
+| --- | --- | --- | --- |
+| **11 crédits** | 19 € | 228 € | 1,73 € |
+| **29 crédits** | 49 € | 588 € | 1,69 € |
+| **47 crédits** (standard) | 75 € | 900 € | 1,60 € |
+| **82 crédits** | 119 € | 1 428 € | 1,45 € |
+| **103 crédits** | 149 € | 1 788 € | 1,45 € |
+| **140 crédits** | 199 € | 2 388 € | 1,42 € |
+
+<p class="klein">Prix ClassPass pour Paris en décembre 2026. Prix par an et prix du crédit calculés par FlexGymGuide. Pas de frais d’inscription.</p>
+
+### Combien de cours avec la formule standard ?
+
+| Si un cours coûte… | Cours par mois | Prix par cours |
+| --- | --- | --- |
+| **4 crédits** | 11 | environ 6,40 € |
+| **6 crédits** | 7 | environ 9,55 € |
+| **8 crédits** | 5 | environ 12,75 € |
+
+Une ou deux séances par semaine ? La formule standard suffit en général. Pour un cours de temps en temps, celle de 29 crédits (49 €) coûte moins cher. Plus d’infos : [Les crédits ClassPass expliqués](/fr/credits-classpass/).
 
 <h2 id="quartiers">Par quartier</h2>
 

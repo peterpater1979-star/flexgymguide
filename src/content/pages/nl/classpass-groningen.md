@@ -5,7 +5,7 @@ path: "/nl/classpass-groningen/"
 description: "ClassPass in Groningen: studio's per buurt en per sport, van spinning bij Rocycle en Cyber cycle tot yoga, HIIT op de loopband, boksen, dans en open gym bij Trainmore."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "ClassPass in Groningen"
 kicker: "Aanbieder: sportpas"
 ---
@@ -27,6 +27,20 @@ Groningen heeft op ClassPass een compact aanbod, bijna helemaal in en rond de bi
 </div>
 
 <p class="klein">Prijzen en voorwaarden veranderen regelmatig. Controleer de actuele gegevens altijd bij ClassPass.</p>
+
+<h2 id="kosten">Wat kost een les in Groningen?</h2>
+
+Na de gratis proefperiode loopt je abonnement automatisch door als standaardabonnement: in Groningen 40 credits voor € 59 per maand. Dat is ongeveer € 1,48 per credit. Wil je meer of minder credits, dan kun je je abonnement altijd wijzigen of opzeggen.
+
+| Als een les zoveel kost… | Lessen per maand | Prijs per les |
+| --- | --- | --- |
+| **4 credits** | 10 | ongeveer € 5,90 |
+| **6 credits** | 6 | ongeveer € 8,85 |
+| **8 credits** | 5 | ongeveer € 11,80 |
+
+Met het standaardabonnement betaal je € 708 per jaar (12 × € 59). ClassPass heeft geen inschrijfgeld.
+
+<p class="klein">Rekenvoorbeeld van FlexGymGuide met de prijs van december 2026. Hoeveel credits een les kost, zie je in de app voordat je boekt.</p>
 
 <h2 id="buurten">Per buurt</h2>
 
@@ -63,6 +77,27 @@ Per sport een selectie van studio's. Klik op de sport om alle studio's op ClassP
 - **[Dansen](https://classpass.com/search/groningen/dance-classes/4hGpQSX4vBH):** onder andere Lucia Marthas Institute for Performing Arts
 - **[Open gym](https://classpass.com/search/groningen/gym-time-classes/43K1qiYJ84X):** onder andere [Trainmore](/nl/trainmore/) aan de Munnekeholm en de Oude Ebbingestraat, Gym Now en JPT Lifestyle
 
+<h2 id="spinning">Rocycle of Cyber cycle?</h2>
+
+Groningen heeft twee spinningstudio's op ClassPass, en die zijn heel verschillend.
+
+| | Rocycle (Rostudios) | Cyber cycle |
+| --- | --- | --- |
+| **Waar** | Binnenstad, aan het Boterdiep | Buiten de binnenstad, aan de Neutronstraat |
+| **Sfeer** | Spinning in een boutique-studio, in hetzelfde pand als reformer-pilates bij Roform | Spinning met techno en lichtshow |
+| **Handig als** | Je in of rond het centrum woont of werkt en ook pilates wilt doen | Je van een clubsfeer houdt; er is ook pilates |
+
+<h2 id="voor-wie">Voor wie past ClassPass in Groningen?</h2>
+
+| Jouw situatie | Wat je in Groningen kunt doen |
+| --- | --- |
+| Je woont of studeert in de binnenstad | Bijna alles ligt op fietsafstand: Rostudios, Open Yoga, NEXT Tribe, Trainmore, Gym Now en Built2Last |
+| Je wilt afwisselen tussen kracht en lessen | Open gym bij Trainmore of Gym Now, en daarnaast spinning, HIIT of yoga |
+| Je zoekt iets intensiefs | HIIT op de loopband bij NEXT Tribe, boksen bij Sportlab Groningen |
+| Je wilt dansen | Danslessen bij Lucia Marthas Institute for Performing Arts op het Zernikeplein |
+| Je woont in Roden of omgeving | Yoga en pilates bij Yogacentrum NovaStrada |
+| Je wilt vooral een paar keer per week naar dezelfde gym | Dan heb je weinig aan de afwisseling van ClassPass. Het past beter als je verschillende studio's wilt proberen |
+
 <h2 id="tips">Tips</h2>
 
 - Het aanbod is compact. Populaire spinning- en HIIT-lessen na college- en werktijd zitten snel vol, dus boek een paar dagen van tevoren.
@@ -77,6 +112,43 @@ Per sport een selectie van studio's. Klik op de sport om alle studio's op ClassP
 <a class="knop knop-rand" href="/nl/classpass/">Alles over ClassPass</a>
 <a class="knop knop-rand" href="/nl/groningen/">Flexibel sporten in Groningen</a>
 </div>
+
+<h2 id="vragen">Veelgestelde vragen</h2>
+
+<details>
+<summary>Wat kost ClassPass in Groningen?</summary>
+
+Het standaardabonnement kost € 59 per maand voor 40 credits. Hoeveel lessen je daarmee doet, hangt af van de studio en het tijdstip. Lees [ClassPass-credits uitgelegd](/nl/classpass-credits/).
+
+</details>
+
+<details>
+<summary>Is het aanbod in Groningen groot genoeg?</summary>
+
+Het aanbod is kleiner dan in Amsterdam of Utrecht, maar wel gevarieerd: spinning, (reformer-)pilates, yoga, HIIT, boksen, dans en open gym. Omdat bijna alles in en rond de binnenstad ligt, zijn de studio's makkelijk te combineren.
+
+</details>
+
+<details>
+<summary>Kan ik met ClassPass ook naar de sportschool?</summary>
+
+Ja. Bij Trainmore aan de Munnekeholm en de Oude Ebbingestraat, bij Gym Now en bij JPT Lifestyle kun je open gym boeken. Je betaalt dan per bezoek met credits.
+
+</details>
+
+<details>
+<summary>Wat gebeurt er met credits die ik niet gebruik?</summary>
+
+Die kun je één maand doorschuiven. Gebruik je ze in die maand nog niet, dan vervallen ze.
+
+</details>
+
+<details>
+<summary>Werkt mijn abonnement ook buiten Groningen?</summary>
+
+Ja, in andere Nederlandse steden en in het buitenland, overal waar ClassPass actief is. Lees [ClassPass op reis](/nl/classpass-op-reis/).
+
+</details>
 
 <details class="verder">
 <summary>Verder lezen</summary>

@@ -6,7 +6,7 @@ zoekwoorden: "class pass classpass preço preços custo custa mensalidade barato
 description: "O que é o ClassPass, como funcionam os créditos e como cancelar? Tudo sobre o passe desportivo em Portugal."
 lang: pt
 land: pt
-byline: "Atualizado em outubro de 2026"
+byline: "Atualizado em dezembro de 2026"
 crumb: "ClassPass"
 kicker: "Passe desportivo"
 ---
@@ -24,6 +24,9 @@ O ClassPass é um passe desportivo: pagas uma mensalidade e recebes créditos. U
 | | ClassPass |
 | --- | --- |
 | **Tipo** | Passe desportivo com créditos |
+| **Preço por mês** | Padrão 59 € por 37 créditos em Lisboa; de 19 € (11 créditos) a 119 € (86 créditos) |
+| **Taxa de inscrição** | Nenhuma |
+| **Período experimental** | 14 dias grátis, 10 treinos |
 | **Atividades** | Ioga, pilates, boxe, spinning, musculação, ginásio e mais |
 | **Cancelamento** | A qualquer momento, antes da data de renovação |
 | **No estrangeiro** | <span class="ja" aria-hidden="true">✓</span> Sim, em mais de 2.500 cidades de 31 países |
@@ -70,6 +73,20 @@ O ClassPass é um passe desportivo: pagas uma mensalidade e recebes créditos. U
 <figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_07.jpg" alt="Ginásio" width="640" height="427" loading="lazy"><span class="fotocredit">Fotos: ClassPass</span></span><figcaption>Ginásio</figcaption></figure>
 </div>
 
+<h2 id="precos">Quanto custa o ClassPass em Lisboa</h2>
+
+Estes são os planos em Lisboa (dezembro de 2026). Depois do período experimental grátis, a subscrição continua automaticamente com o plano padrão de 37 créditos. Podes mudar de plano quando quiseres.
+
+| Plano | Por mês | Por ano |
+| --- | --- | --- |
+| 11 créditos | 19 € | 228 € |
+| 23 créditos | 39 € | 468 € |
+| 37 créditos (padrão) | 59 € | 708 € |
+| 64 créditos | 89 € | 1.068 € |
+| 86 créditos | 119 € | 1.428 € |
+
+Se uma aula custar entre 5 e 7 créditos, o plano padrão dá para cerca de 5 a 7 aulas por mês. Se treinas uma vez por semana, 23 créditos costumam chegar.
+
 <h2 id="cidades">Onde usar o ClassPass em Portugal</h2>
 
 É nestas cidades que tens mais escolha com o ClassPass:
@@ -113,7 +130,7 @@ Vê que estúdios e ginásios participam perto de ti e quanto custam os planos e
 <details open>
 <summary>Quanto custa o ClassPass em Portugal?</summary>
 
-Depende do número de créditos por mês. Consulta os preços atuais no site do ClassPass.
+Em Lisboa pagas de 19 € (11 créditos) a 119 € (86 créditos) por mês. O plano padrão tem 37 créditos por 59 €. Os preços podem variar de cidade para cidade; o preço atual aparece quando te inscreves.
 
 </details>
 

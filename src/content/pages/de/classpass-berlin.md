@@ -5,7 +5,7 @@ path: "/de/classpass-berlin/"
 description: "ClassPass in Berlin: Studios nach Bezirk und Sportart, von Lagree und Reformer-Pilates bis Boxen, Yoga und Tanz."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "ClassPass in Berlin"
 kicker: "Anbieter: Sportpass"
 ---
@@ -19,7 +19,7 @@ Berlin hat auf ClassPass ein sehr großes Angebot, verteilt über die ganze Stad
 
 | | ClassPass in Berlin |
 | --- | --- |
-| **Preis pro Monat** | Standard-Abo 59 € im Monat (42 Credits) |
+| **Preis pro Monat** | Standard-Abo 59 € im Monat (42 Credits), kleinere und größere Abos von 19 bis 199 € |
 | **Ausprobieren** | 1 Monat gratis, 10 Workouts |
 | **Wo** | In der ganzen Stadt, vor allem in Mitte, Prenzlauer Berg, Kreuzberg, Friedrichshain und Charlottenburg |
 | **Was du machen kannst** | Lagree, Reformer-Pilates, Barre, Yoga, HIIT, Indoor-Cycling, Rudern, Boxen, Tanz, Laufen, Outdoor-Kurse und Gym-Besuche |
@@ -27,6 +27,35 @@ Berlin hat auf ClassPass ein sehr großes Angebot, verteilt über die ganze Stad
 </div>
 
 <p class="klein">Preise und Bedingungen ändern sich regelmäßig. Prüfe die aktuellen Angaben immer bei ClassPass.</p>
+
+<h2 id="preise">Abos und Preise in Berlin</h2>
+
+Du wählst, wie viele Credits du pro Monat bekommst. Ab dem Standard-Abo kostet ein Credit fast überall gleich viel, nur die kleinen Abos sind pro Credit teurer.
+
+| Abo | Preis pro Monat | Preis pro Credit |
+| --- | --- | --- |
+| **11 Credits** | 19 € | 1,73 € |
+| **25 Credits** | 39 € | 1,56 € |
+| **42 Credits** (Standard) | 59 € | 1,40 € |
+| **63 Credits** | 89 € | 1,41 € |
+| **85 Credits** | 119 € | 1,40 € |
+| **142 Credits** | 199 € | 1,40 € |
+
+<p class="klein">ClassPass-Preise für Berlin, Dezember 2026. Nach dem Gratismonat läuft dein Abo automatisch als Standard-Abo weiter. Du kannst es jederzeit ändern oder kündigen. Preis pro Credit: Berechnung von FlexGymGuide.</p>
+
+### Wie viele Kurse sind drin?
+
+Wie viele Credits ein Kurs kostet, hängt vom Studio, von der Kursart und von der Uhrzeit ab. Ein Beispiel mit dem Standard-Abo (42 Credits):
+
+| Kostet ein Kurs… | Kurse im Monat | Preis pro Kurs |
+| --- | --- | --- |
+| **4 Credits** | 10 | etwa 5,60 € |
+| **6 Credits** | 7 | etwa 8,45 € |
+| **8 Credits** | 5 | etwa 11,25 € |
+
+Im Jahr zahlst du mit dem Standard-Abo 708 € (12 × 59 €), mit dem kleinsten Abo 228 € (12 × 19 €). Eine Anmeldegebühr gibt es nicht.
+
+<p class="klein">Beispielrechnung von FlexGymGuide. Die App zeigt dir vor jeder Buchung, wie viele Credits ein Kurs kostet. Mehr dazu: <a href="/de/classpass-credits/">ClassPass-Credits erklärt</a>.</p>
 
 <h2 id="bezirke">Nach Bezirk</h2>
 
@@ -82,9 +111,11 @@ Pro Sportart eine Auswahl an Studios. Alle Studios findest du bei ClassPass.
 
 <h2 id="tipps">Tipps</h2>
 
-- Beliebte Kurse in Mitte und Prenzlauer Berg sind am frühen Morgen und nach Feierabend schnell voll. Buch ein paar Tage im Voraus.
-- Wie viele Credits ein Kurs kostet, hängt vom Studio und von der Uhrzeit ab. Kurse außerhalb der Stoßzeiten sind oft günstiger.
-- Dein Berliner Abo gilt auch in anderen Städten in Deutschland und im Ausland, überall dort, wo es ClassPass gibt.
+- Berlin ist groß, also such Studios entlang deiner Alltagswege. Viele Anbieter haben mehrere Standorte in verschiedenen Bezirken, zum Beispiel ride.bln, HALE.NOW, STORM, OPEN, Brooklyn Fitboxing und Rostudios (Friedrichshain und Ku'damm).
+- In Mitte und Prenzlauer Berg sind Lagree-, Reformer- und Cycling-Kurse früh morgens und nach Feierabend oft als Erstes ausgebucht. Plane diese Termine einige Tage vorher.
+- Einige Angebote sind nur für Frauen, etwa YOU GLOW, Pink Frauen Fitness und die Hot-Pilates-Kurse von Inferno im Park. Das steht jeweils in der Kursbeschreibung.
+- Im Sommer finden viele Kurse draußen statt, vom Lietzenseepark und Volkspark Friedrichshain bis zum Körnerpark und Treptower Park. Schau kurz vorher in der App nach, ob der Kurs stattfindet.
+- Auch die Angebote in Potsdam, etwa Yoga Gold und die Potsdam Runners, buchst du mit demselben Abo.
 
 [Teste ClassPass 1 Monat gratis mit 10 Workouts und buche Studios in Berlin.](/go/classpass-de/?epi=fgg-de-classpass-berlin)
 

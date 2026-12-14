@@ -5,7 +5,7 @@ path: "/nl/classpass-utrecht/"
 description: "ClassPass in Utrecht: studio's per buurt en per sport, van hot yoga, pilates en spinning tot boksen, HYROX, paaldans en open gym bij Trainmore."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "ClassPass in Utrecht"
 kicker: "Aanbieder: sportpas"
 ---
@@ -27,6 +27,14 @@ Utrecht heeft op ClassPass een groot aanbod, met de Oudegracht en de buurt rond 
 </div>
 
 <p class="klein">Prijzen en voorwaarden veranderen regelmatig. Controleer de actuele gegevens altijd bij ClassPass.</p>
+
+<h2 id="kosten">Wat krijg je voor € 59 per maand in Utrecht?</h2>
+
+Na de proefperiode zit je in Utrecht automatisch op het standaardabonnement: € 59 per maand voor 40 credits, dus ongeveer € 1,48 per credit. Daarna kun je altijd overstappen naar meer of minder credits, of opzeggen.
+
+Kost een les 5 credits, dan doe je er acht per maand, ongeveer twee per week, voor zo'n € 7,40 per les. Bij 7 credits worden het er vijf (ongeveer € 10,35 per les), bij 10 credits vier (ongeveer € 14,75). Over een heel jaar betaal je € 708, zonder inschrijfgeld.
+
+<p class="klein">Rekenvoorbeeld van FlexGymGuide, prijs december 2026. De app laat per les zien hoeveel credits hij kost.</p>
 
 <h2 id="buurten">Per buurt</h2>
 

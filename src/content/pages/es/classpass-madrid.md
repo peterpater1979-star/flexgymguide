@@ -42,7 +42,7 @@ Eliges cuántos créditos quieres al mes. Cuantos más créditos, más barato sa
 | **86 créditos** | 119 € | 1,38 € |
 | **144 créditos** | 199 € | 1,38 € |
 
-<p class="klein">Precios de ClassPass para Madrid en diciembre de 2026. Después de la prueba gratis, la suscripción pasa al plan estándar si no eliges otro. Cálculo del precio por crédito: FlexGymGuide.</p>
+<p class="klein">Precios de ClassPass para Madrid en diciembre de 2026. Después de la prueba gratis, la suscripción continúa automáticamente con el plan estándar. Luego puedes cambiar de plan o cancelar cuando quieras. Cálculo del precio por crédito: FlexGymGuide.</p>
 
 ### ¿Cuántas clases te salen?
 
@@ -72,7 +72,7 @@ Si vas solo una o dos veces por semana, un plan pequeño de ClassPass suele ser 
 
 | Tu situación | Mejor opción |
 | --- | --- |
-| Vas al gimnasio 3 o más veces por semana, sobre todo pesas y máquinas | Un gimnasio sin permanencia. Lee [Gimnasio sin permanencia en Madrid](/es/gimnasio-sin-permanencia-madrid/) |
+| Entrenas 3 o más veces por semana | ClassPass 61 créditos o más |
 | Quieres Pilates, barre, yoga o cycling, y cambiar de estudio | ClassPass estándar (37 créditos) o más |
 | Entrenas una vez por semana o te cuesta ser constante | ClassPass 11 o 23 créditos |
 | Vives entre Madrid y otra ciudad o viajas mucho | ClassPass: el plan funciona en otras ciudades de España y en el extranjero |
@@ -177,9 +177,9 @@ No. No hay matrícula y no te comprometes a nada: te das de baja antes de la pr�
 </details>
 
 <details>
-<summary>¿Es más caro que un gimnasio?</summary>
+<summary>¿Qué plan me conviene en Madrid?</summary>
 
-Depende de cuánto entrenes. El plan estándar sale a 708 € al año; una cuota de gimnasio en Madrid, como Synergym o Fitness Park, a unos 490–530 € al año. Pero con ClassPass reservas clases de estudio en toda la ciudad, como Pilates reformer, barre o cycling. Y con un plan pequeño de 19 o 39 € al mes pagas menos que en el gimnasio.
+Depende de cuánto entrenes. Con una clase por semana suele bastar el plan de 23 créditos (39 € al mes, 468 € al año). Con dos o tres clases por semana, el estándar de 37 créditos (59 € al mes, 708 € al año) o el de 61 créditos. Empiezas con el estándar después de la prueba y luego cambias de plan cuando quieras.
 
 </details>
 
