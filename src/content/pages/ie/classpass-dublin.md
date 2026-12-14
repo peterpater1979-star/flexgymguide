@@ -4,7 +4,7 @@ path: "/ie/classpass-dublin/"
 description: "ClassPass in Dublin: studios by area and type of workout, from yoga, Pilates and barre to HIIT, boxing, cycling and dance, plus wellness and beauty."
 lang: en
 land: ie
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "ClassPass in Dublin"
 kicker: "Fitness pass"
 ---
@@ -18,7 +18,7 @@ Dublin has a big choice on ClassPass, spread across the city and out to the coas
 
 | | ClassPass in Dublin |
 | --- | --- |
-| **Price per month** | Standard plan 33 credits for €49 |
+| **Price per month** | Standard plan 33 credits for €49, six plans from €13 to €169 |
 | **Try it** | 14 days free, 10 workouts |
 | **Where** | Mostly in the city centre, Portobello, Rathmines, Ranelagh and Ballsbridge, and also in Stoneybatter, Clontarf, Sandyford and Dún Laoghaire |
 | **What you can do** | Yoga, Pilates, barre, HIIT, bootcamp, cycling, boxing, martial arts, dance, running, outdoor classes and gym visits, plus wellness and beauty appointments |
@@ -26,6 +26,23 @@ Dublin has a big choice on ClassPass, spread across the city and out to the coas
 </div>
 
 <p class="klein">Prices and conditions change regularly. Always check the current details on ClassPass.</p>
+
+<h2 id="which-plan">Which plan suits you in Dublin?</h2>
+
+After the free trial, ClassPass moves you onto the Dublin standard plan: 33 credits for €49 a month. You can change to a smaller or bigger plan, or cancel, at any time.
+
+| If you train… | Plan | Per month | Per year |
+| --- | --- | --- | --- |
+| Once or twice a month | 7 credits | €13 | €156 |
+| About once a week | 17 credits | €29 | €348 |
+| Once or twice a week | 33 credits (standard) | €49 | €588 |
+| Two or three times a week | 51 credits | €69 | €828 |
+| Three or four times a week | 73 credits | €99 | €1,188 |
+| Almost every day | 125 credits | €169 | €2,028 |
+
+<p class="klein">ClassPass prices for Dublin, December 2026. The match with how often you train is a rough FlexGymGuide estimate at about 6 credits per class; the app shows the real number before you book. No joining fee. More: <a href="/guides/classpass-credits/">ClassPass credits explained</a>.</p>
+
+A credit costs about €1.48 on the standard plan and about €1.35 from 51 credits up. The smallest plan is the most expensive per credit, at €1.86.
 
 <h2 id="areas">By area</h2>
 

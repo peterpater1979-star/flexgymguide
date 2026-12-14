@@ -4,7 +4,7 @@ path: "/uk/classpass-london/"
 description: "ClassPass in London: studios by area and by type of workout, from HIIT and reformer Pilates to boxing and yoga."
 lang: en
 land: uk
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "ClassPass in London"
 kicker: "Provider: fitness pass"
 ---
@@ -18,7 +18,7 @@ London has a huge choice of studios and gyms on ClassPass, spread across the who
 
 | | ClassPass in London |
 | --- | --- |
-| **Price per month** | Standard plan £69 a month (52 credits) |
+| **Price per month** | Standard plan £69 a month (52 credits), seven plans from £15 to £249 |
 | **Try it first** | 14 days free, 10 workouts |
 | **Where** | All over London, from the West End and the City to Clapham, Hackney and the suburbs |
 | **What you can do** | HIIT, reformer Pilates, Lagree, indoor cycling, boxing, yoga, dance, outdoor classes and gym visits |
@@ -26,6 +26,20 @@ London has a huge choice of studios and gyms on ClassPass, spread across the who
 </div>
 
 <p class="klein">Prices and terms change regularly. Always check the latest details with ClassPass.</p>
+
+<h2 id="plans">ClassPass plans in London</h2>
+
+London has the widest range of plans in the UK, and the standard plan costs more than elsewhere. Once the free trial ends you move onto the standard plan automatically. After that you can switch plans or cancel whenever you like.
+
+- **9 credits, £15 a month** (£180 a year): a class now and then.
+- **31 credits, £45 a month** (£540 a year): roughly one class a week.
+- **52 credits, £69 a month** (£828 a year): the standard plan, about £1.33 per credit.
+- **80 credits, £99 a month** (£1,188 a year): two or three classes a week.
+- **105 credits for £130, 128 credits for £159 and 201 credits for £249 a month**: for training most days. From 80 credits up, a credit costs about £1.24.
+
+On the standard plan, a class that costs 4 credits works out at about £5.30, a 6-credit class at about £8 and an 8-credit class at about £10.60. That's 13, 8 or 6 classes a month. There is no joining fee.
+
+<p class="klein">ClassPass prices for London, December 2026. Yearly cost, price per credit and the class examples are FlexGymGuide's own sums. The app shows the credits for each class before you book. More: <a href="/guides/classpass-credits/">ClassPass credits explained</a>.</p>
 
 <h2 id="areas">By area</h2>
 
