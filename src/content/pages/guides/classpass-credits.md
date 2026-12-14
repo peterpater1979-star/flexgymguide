@@ -5,7 +5,7 @@ path: "/guides/classpass-credits/"
 description: "Why one class costs more credits than another, what happens to unused credits and seven tips to get more classes out of your ClassPass plan."
 lang: en
 land: guides
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "ClassPass credits explained"
 kicker: "Guide"
 ---
@@ -79,6 +79,25 @@ A few things that make booking and cancelling easier:
 - **Marked as missed when you were there?** Let ClassPass know within 14 days and they'll sort it out with the studio.
 
 <p class="klein">Want the full details? Read <a href="https://help.classpass.com/hc/en-us/articles/207942743">the ClassPass cancellation policy</a>. Rules can change; the app shows what applies right now.</p>
+
+<h2 id="prices">What does a plan cost?</h2>
+
+Prices and plans differ by city. After the free trial you move onto the standard plan of your city, and after that you can switch plans or cancel at any time. The standard plans in December 2026:
+
+| City | Standard plan | Price per credit |
+| --- | --- | --- |
+| **London** | 52 credits, £69 a month | £1.33 |
+| **Brighton** | 36 credits, £49 a month | £1.36 |
+| **Dublin** | 33 credits, €49 a month | €1.48 |
+| **Paris** | 47 credits, €75 a month | €1.60 |
+| **Lyon, Toulouse, Nice** | 37 credits, €59 a month | €1.59 |
+| **Madrid, Barcelona** | 37 credits, €59 a month | €1.59 |
+| **Berlin, Hamburg, Munich, Cologne** | 42 credits, €59 a month | €1.40 |
+| **Vienna** | 35 credits, €49 a month | €1.40 |
+| **Amsterdam** | 47 credits, €69 a month | €1.47 |
+| **Utrecht, Groningen** | 40 credits, €59 a month | €1.48 |
+
+<p class="klein">ClassPass prices, December 2026. Price per credit worked out by FlexGymGuide. Every city also has smaller and bigger plans; see the city pages for the full list.</p>
 
 <h2 id="plan">How many credits do you need?</h2>
 

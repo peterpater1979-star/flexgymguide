@@ -5,7 +5,7 @@ path: "/fr/credits-classpass/"
 description: "Pourquoi un cours coûte plus de crédits qu’un autre, ce qui arrive aux crédits non utilisés et sept conseils pour faire plus de cours avec ClassPass."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Crédits ClassPass"
 kicker: "Guide"
 ---
@@ -79,6 +79,23 @@ Quelques astuces pour réserver et annuler sans souci :
 - **Marqué absent alors que tu étais là ?** Préviens ClassPass dans les 14 jours, ils régleront ça avec le studio.
 
 <p class="klein">Pour tout lire en détail, consulte <a href="/go/classpass-fr-annulation/?epi=fgg-fr-credits-classpass-annulation" rel="sponsored nofollow">la politique d’annulation de ClassPass</a>. Les règles peuvent changer ; l’appli t’indique ce qui s’applique.</p>
+
+<h2 id="formules">Combien coûtent les formules ?</h2>
+
+Le prix dépend de la ville. À Paris, il y a six formules et l’abonnement standard est à 75 € pour 47 crédits :
+
+| Formule à Paris | Par mois | Prix du crédit |
+| --- | --- | --- |
+| **11 crédits** | 19 € | 1,73 € |
+| **29 crédits** | 49 € | 1,69 € |
+| **47 crédits** (standard) | 75 € | 1,60 € |
+| **82 crédits** | 119 € | 1,45 € |
+| **103 crédits** | 149 € | 1,45 € |
+| **140 crédits** | 199 € | 1,42 € |
+
+À [Lyon](/fr/classpass-lyon/), [Toulouse](/fr/classpass-toulouse/) et [Nice](/fr/classpass-nice/), l’abonnement standard coûte 59 € pour 37 crédits. Après l’essai gratuit, tu passes automatiquement à l’abonnement standard de ta ville, puis tu peux changer de formule quand tu veux.
+
+<p class="klein">Prix ClassPass de décembre 2026, prix du crédit calculé par FlexGymGuide.</p>
 
 <h2 id="combien">De combien de crédits as-tu besoin ?</h2>
 
