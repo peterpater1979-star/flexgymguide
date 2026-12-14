@@ -19,7 +19,7 @@ En Valencia tienes con ClassPass estudios por toda la ciudad, sobre todo de Pila
 
 | | ClassPass en Valencia |
 | --- | --- |
-| **Precio al mes** | Plan estándar 59 € al mes (37 créditos); otros planes de 19 € (11 créditos) a 199 € (144 créditos) |
+| **Precio al mes** | Plan estándar 49 € al mes (30 créditos) |
 | **Para probar** | 14 días gratis, 10 sesiones |
 | **Dónde** | Sobre todo en Ruzafa y L’Eixample, y también en Ciutat Vella, El Carmen, Benimaclet, El Pla del Real, Campanar y Camins al Grau, con clases al aire libre en el jardín del Turia |
 | **Qué puedes hacer** | Pilates, yoga, barre, cycling, HIIT, bootcamp, fuerza y CrossFit, boxeo, baile, clases al aire libre, acceso al gimnasio, artes marciales y running |
@@ -30,43 +30,19 @@ En Valencia tienes con ClassPass estudios por toda la ciudad, sobre todo de Pila
 
 <h2 id="precio-clases">Cuántas clases te salen en Valencia</h2>
 
-Eliges cuántos créditos quieres al mes. Cuantos más créditos, más barato sale cada crédito. Después de la prueba gratis pasas al plan estándar de 37 créditos si no eliges otro.
-
-| Plan | Precio al mes | Precio por crédito |
-| --- | --- | --- |
-| **11 créditos** | 19 € | 1,73 € |
-| **23 créditos** | 39 € | 1,70 € |
-| **37 créditos** (estándar) | 59 € | 1,59 € |
-| **61 créditos** | 89 € | 1,46 € |
-| **86 créditos** | 119 € | 1,38 € |
-| **144 créditos** | 199 € | 1,38 € |
-
-<p class="klein">Precios de ClassPass para Valencia en diciembre de 2026. Cálculo del precio por crédito: FlexGymGuide.</p>
-
-Cada clase cuesta un número de créditos distinto según el estudio, el tipo de clase y la hora. Un ejemplo con el plan estándar de 37 créditos:
+El plan estándar de Valencia cuesta 49 € al mes por 30 créditos, es decir, unos 1,63 € por crédito. Cada clase cuesta un número de créditos distinto según el estudio, el tipo de clase y la hora. Un ejemplo con el plan estándar:
 
 | Si una clase cuesta… | Clases al mes | Precio por clase |
 | --- | --- | --- |
-| **4 créditos** | 9 | unos 6,40 € |
-| **6 créditos** | 6 | unos 9,50 € |
-| **8 créditos** | 4 | unos 12,80 € |
+| **4 créditos** | 7 | unos 6,50 € |
+| **6 créditos** | 5 | unos 9,80 € |
+| **8 créditos** | 3 | unos 13,10 € |
 
-<p class="klein">Ejemplo de cálculo de FlexGymGuide con el plan estándar de 37 créditos de diciembre de 2026. Antes de reservar, la app te muestra cuántos créditos cuesta cada clase. Más sobre los créditos: <a href="/es/creditos-classpass/">Créditos de ClassPass</a>.</p>
+<p class="klein">Ejemplo de cálculo de FlexGymGuide con el plan estándar de diciembre de 2026. Antes de reservar, la app te muestra cuántos créditos cuesta cada clase. Más sobre los créditos: <a href="/es/creditos-classpass/">Créditos de ClassPass</a>.</p>
 
 <h2 id="al-ano">Lo que pagas en un año</h2>
 
-| Plan en Valencia | Al año | Cálculo |
-| --- | --- | --- |
-| **11 créditos** | 228 € | 12 × 19 € |
-| **23 créditos** | 468 € | 12 × 39 € |
-| **37 créditos** (estándar) | 708 € | 12 × 59 € |
-| **61 créditos** | 1.068 € | 12 × 89 € |
-| **86 créditos** | 1.428 € | 12 × 119 € |
-| **144 créditos** | 2.388 € | 12 × 199 € |
-
-<p class="klein">Cálculo FlexGymGuide con los precios de diciembre de 2026, sin ofertas. ClassPass no tiene matrícula.</p>
-
-Si vas solo una o dos veces por semana, un plan pequeño suele ser suficiente. Si vas más, elige un plan con más créditos.
+Con el plan estándar de 49 € al mes pagas 588 € al año (12 × 49 €), sin matrícula y sin ofertas. Si entrenas una o dos veces por semana, eso son unas 4 a 8 clases al mes, y los créditos del plan estándar suelen bastar. Si vas más, mira en la app si hay un plan con más créditos.
 
 <h2 id="que-elegir">¿Para quién encaja en Valencia?</h2>
 
@@ -114,8 +90,8 @@ Para cada deporte, una selección de estudios. Haz clic en el nombre del deporte
 <h2 id="antes">Antes de suscribirte</h2>
 
 - [ ] Has buscado en la app tu barrio y has visto cuántos créditos cuestan los estudios que te interesan
-- [ ] Has decidido cuántas clases quieres al mes y qué plan de créditos te encaja
-- [ ] Sabes que, si no cancelas al acabar la prueba, pasas al plan estándar de 37 créditos (59 € al mes)
+- [ ] Has decidido cuántas clases quieres al mes y si te llegan los 30 créditos
+- [ ] Sabes que, si no cancelas al acabar la prueba, pasas al plan estándar
 - [ ] Has leído las normas de cancelación de cada estudio
 
 <h2 id="preguntas">Preguntas frecuentes</h2>
@@ -123,7 +99,7 @@ Para cada deporte, una selección de estudios. Haz clic en el nombre del deporte
 <details open>
 <summary>¿Cuánto cuesta ClassPass en Valencia?</summary>
 
-El plan estándar cuesta 59 € al mes con 37 créditos. También hay planes de 19 € (11 créditos), 39 € (23 créditos), 89 € (61 créditos), 119 € (86 créditos) y 199 € (144 créditos) al mes (diciembre de 2026). No hay matrícula.
+El plan estándar cuesta 49 € al mes con 30 créditos (diciembre de 2026). Al año son 588 €, sin matrícula.
 
 </details>
 
@@ -131,27 +107,6 @@ El plan estándar cuesta 59 € al mes con 37 créditos. También hay planes de 
 <summary>¿Qué estudios hay en Valencia?</summary>
 
 Sobre todo de Pilates, yoga y barre, además de cycling, HIIT, CrossFit, boxeo, baile, clases al aire libre y gimnasios. Arriba tienes una selección por deporte y por barrio.
-
-</details>
-
-<details>
-<summary>¿ClassPass tiene permanencia o matrícula?</summary>
-
-No. No hay matrícula y no te comprometes a nada: te das de baja antes de la próxima fecha de renovación y no pagas el mes siguiente. Lee [Cancelar ClassPass](/es/cancelar-classpass/).
-
-</details>
-
-<details>
-<summary>¿Puedo usar mi plan de Valencia en otras ciudades?</summary>
-
-Sí. Tus créditos sirven en toda España y en el extranjero, allí donde haya ClassPass. El número de créditos por clase puede cambiar según la ciudad. Lee [ClassPass de viaje](/es/classpass-de-viaje/).
-
-</details>
-
-<details>
-<summary>¿Qué pasa con los créditos que no uso?</summary>
-
-Puedes pasarlos al mes siguiente. Si tampoco los usas ese mes, caducan.
 
 </details>
 

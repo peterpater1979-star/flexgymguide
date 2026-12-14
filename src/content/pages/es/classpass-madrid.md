@@ -69,7 +69,7 @@ Cada clase cuesta un número de créditos distinto según el estudio, el tipo de
 
 <p class="klein">Cálculo FlexGymGuide con los precios de diciembre de 2026, sin ofertas. ClassPass no tiene matrícula.</p>
 
-Si vas solo una o dos veces por semana, un plan pequeño de ClassPass suele ser suficiente. Si vas más, elige un plan con más créditos: los planes grandes bajan el precio por crédito de 1,73 € a 1,38 €.
+Si vas solo una o dos veces por semana, un plan pequeño de ClassPass suele ser suficiente. Si vas más, elige un plan con más créditos.
 
 <h2 id="que-elegir">¿Qué te conviene?</h2>
 
@@ -78,7 +78,6 @@ Si vas solo una o dos veces por semana, un plan pequeño de ClassPass suele ser 
 | Entrenas 3 o más veces por semana | ClassPass 61 créditos o más |
 | Quieres Pilates, barre, yoga o cycling, y cambiar de estudio | ClassPass estándar (37 créditos) o más |
 | Entrenas una vez por semana o te cuesta ser constante | ClassPass 11 o 23 créditos |
-| Entrenas casi a diario o reservas clases de varios créditos | ClassPass 61, 86 o 144 créditos: cada crédito sale más barato |
 | Vives entre Madrid y otra ciudad o viajas mucho | ClassPass: el plan funciona en otras ciudades de España y en el extranjero |
 | Quieres probar antes de decidir | La prueba gratis de ClassPass, y después decides |
 
@@ -162,7 +161,7 @@ Para cada deporte, una selección de estudios. Haz clic en el nombre del deporte
 - **Plazas en la prueba:** durante la prueba puede haber menos plazas en algunas clases.
 - **Cancelar tarde cuesta:** si no vas a una clase o la cancelas demasiado tarde, pagas una penalización. Mira el plazo de cancelación de cada estudio al reservar.
 - **Créditos que sobran:** puedes pasar créditos no usados al mes siguiente. Si tampoco los usas ese mes, caducan.
-- **Elige el plan después de unas semanas:** mira cuántos créditos gastas de verdad. Puedes cancelar cuando quieras; un plan con más créditos puedes activarlo enseguida, pero un plan más pequeño se aplica a partir del siguiente ciclo de facturación.
+- **Elige el plan después de unas semanas:** mira cuántos créditos gastas de verdad y mira si te sobran o te faltan. Puedes cancelar cuando quieras. Un plan con más créditos puedes activarlo enseguida, pero un plan más pequeño se aplica a partir del siguiente ciclo de facturación.
 
 <h2 id="preguntas">Preguntas frecuentes</h2>
 
@@ -191,13 +190,6 @@ Depende de cuánto entrenes. Con una clase por semana suele bastar el plan de 23
 <summary>¿Puedo usar mi plan de Madrid en otras ciudades?</summary>
 
 Sí. Tus créditos sirven en toda España y en el extranjero, allí donde haya ClassPass. El número de créditos por clase puede cambiar según la ciudad. Lee [ClassPass de viaje](/es/classpass-de-viaje/).
-
-</details>
-
-<details>
-<summary>¿Qué plan de ClassPass me conviene en Madrid?</summary>
-
-Con 11 o 23 créditos al mes tienes para una o dos clases por semana. El plan estándar de 37 créditos da para unas 6 a 9 clases al mes con clases de 4 a 6 créditos. Con 61, 86 o 144 créditos reservas mucho más y pagas menos por crédito. Si dudas, empieza por el estándar.
 
 </details>
 
