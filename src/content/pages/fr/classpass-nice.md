@@ -28,6 +28,22 @@ Nice a une belle offre sur ClassPass, avec beaucoup de Pilates Reformer et de La
 
 <p class="klein">Les prix et les conditions changent régulièrement. Vérifie toujours les informations actuelles sur ClassPass.</p>
 
+<h2 id="budget">Ton budget ClassPass à Nice</h2>
+
+À la fin de l’essai, ClassPass passe automatiquement à l’abonnement standard de Nice : 59 € par mois pour 37 crédits. Un crédit te revient donc à environ 1,59 €. Tu peux changer de formule ou arrêter à tout moment.
+
+Ce que donnent ces 37 crédits selon le prix du cours :
+
+| Prix du cours en crédits | Nombre de cours | Soit par cours |
+| --- | --- | --- |
+| **5 crédits** | 7 | environ 8 € |
+| **7 crédits** | 5 | environ 11 € |
+| **9 crédits** | 4 | environ 14,35 € |
+
+Pas de frais d’inscription : sur douze mois, l’abonnement standard fait 708 €.
+
+<p class="klein">Exemple calculé par FlexGymGuide (prix de décembre 2026). Le nombre de crédits de chaque cours s’affiche dans l’appli avant de réserver.</p>
+
 <h2 id="quartiers">Par quartier</h2>
 
 Quelques exemples par quartier. Il y a plus de studios que ceux cités ici : tu les trouveras tous sur ClassPass.
