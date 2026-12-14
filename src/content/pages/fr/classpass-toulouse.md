@@ -28,6 +28,20 @@ kicker: "Pass sport"
 
 <p class="klein">Les prix et les conditions changent régulièrement. Vérifie toujours les informations actuelles sur ClassPass.</p>
 
+<h2 id="cout">Combien coûte un cours à Toulouse ?</h2>
+
+Après l’essai gratuit, ton abonnement continue automatiquement avec l’abonnement standard : à Toulouse, 37 crédits pour 59 € par mois, soit environ 1,59 € le crédit. Tu peux ensuite changer d’abonnement ou l’arrêter quand tu veux.
+
+| Si un cours coûte… | Cours par mois | Prix par cours |
+| --- | --- | --- |
+| **4 crédits** | 9 | environ 6,40 € |
+| **6 crédits** | 6 | environ 9,55 € |
+| **8 crédits** | 4 | environ 12,75 € |
+
+Sur un an, l’abonnement standard revient à 708 € (12 × 59 €), sans frais d’inscription.
+
+<p class="klein">Calcul FlexGymGuide avec le prix de décembre 2026. L’appli t’indique le nombre de crédits avant chaque réservation.</p>
+
 <h2 id="quartiers">Par quartier</h2>
 
 Quelques exemples par quartier. Il y a plus de studios que ceux cités ici : la liste complète est sur ClassPass.
