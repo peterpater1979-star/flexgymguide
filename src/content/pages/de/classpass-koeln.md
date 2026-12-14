@@ -19,7 +19,7 @@ Köln hat auf ClassPass ein breites Angebot: viel Barre, Yoga und Outdoor-Fitnes
 
 | | ClassPass in Köln |
 | --- | --- |
-| **Preis pro Monat** | Standard-Abo 59 € im Monat (42 Credits) |
+| **Preis pro Monat** | Standard-Abo 59 € im Monat (42 Credits), daneben fünf weitere Abos |
 | **Ausprobieren** | 1 Monat gratis, 10 Workouts |
 | **Wo** | In der ganzen Stadt, vor allem in der Innenstadt und im Belgischen Viertel, in der Südstadt, in Sülz und Lindenthal, in Ehrenfeld und in Nippes |
 | **Was du machen kannst** | Barre, Reformer- und Matten-Pilates, Yoga, Indoor-Cycling, HIIT, Bootcamp, Boxen, MMA, Outdoor-Fitness, Tanz und Gym-Besuche |
@@ -27,6 +27,20 @@ Köln hat auf ClassPass ein breites Angebot: viel Barre, Yoga und Outdoor-Fitnes
 </div>
 
 <p class="klein">Preise und Bedingungen ändern sich regelmäßig. Prüfe die aktuellen Angaben immer bei ClassPass.</p>
+
+<h2 id="abos">Die ClassPass-Abos in Köln</h2>
+
+Nach dem Probemonat geht es automatisch mit dem Standard-Abo weiter. Wer weniger oder mehr trainiert, wechselt später in der App auf eines der anderen Abos. Kündigen geht jederzeit ohne Frist, am besten mindestens 48 Stunden vor dem Verlängerungsdatum. Lies [ClassPass kündigen](/de/classpass-kuendigen/).
+
+- **11 Credits für 19 € im Monat** (228 € im Jahr): zum Reinschnuppern, wenn du nur ab und zu einen Kurs machst.
+- **25 Credits für 39 € im Monat** (468 € im Jahr): für ungefähr einen Kurs pro Woche.
+- **42 Credits für 59 € im Monat** (708 € im Jahr): das Standard-Abo, mit dem du nach dem Probemonat startest.
+- **63 Credits für 89 € im Monat** (1.068 € im Jahr): wenn du zwei- bis dreimal pro Woche Kurse buchst.
+- **85 Credits für 119 € im Monat** (1.428 € im Jahr) und **142 Credits für 199 € im Monat** (2.388 € im Jahr): für alle, die fast täglich trainieren.
+
+Ab dem Standard-Abo kostet ein Credit rund 1,40 €, beim kleinsten Abo 1,73 €. Wie viele Credits ein Barre-, Yoga- oder Tanzkurs kostet, siehst du vor dem Buchen in der App.
+
+<p class="klein">ClassPass-Preise für Köln im Dezember 2026, Jahreskosten und Preis pro Credit berechnet von FlexGymGuide. Mehr dazu: <a href="/de/classpass-credits/">ClassPass-Credits erklärt</a>.</p>
 
 <h2 id="veedel">Nach Veedel</h2>
 
