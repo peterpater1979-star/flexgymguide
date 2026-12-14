@@ -19,7 +19,7 @@ Berlin hat auf ClassPass ein sehr großes Angebot, verteilt über die ganze Stad
 
 | | ClassPass in Berlin |
 | --- | --- |
-| **Preis pro Monat** | Standard-Abo 59 € im Monat (42 Credits) |
+| **Preis pro Monat** | Standard-Abo 59 € im Monat (42 Credits), kleinere und größere Abos von 19 bis 199 € |
 | **Ausprobieren** | 1 Monat gratis, 10 Workouts |
 | **Wo** | In der ganzen Stadt, vor allem in Mitte, Prenzlauer Berg, Kreuzberg, Friedrichshain und Charlottenburg |
 | **Was du machen kannst** | Lagree, Reformer-Pilates, Barre, Yoga, HIIT, Indoor-Cycling, Rudern, Boxen, Tanz, Laufen, Outdoor-Kurse und Gym-Besuche |
@@ -27,6 +27,35 @@ Berlin hat auf ClassPass ein sehr großes Angebot, verteilt über die ganze Stad
 </div>
 
 <p class="klein">Preise und Bedingungen ändern sich regelmäßig. Prüfe die aktuellen Angaben immer bei ClassPass.</p>
+
+<h2 id="preise">Abos und Preise in Berlin</h2>
+
+Du wählst, wie viele Credits du pro Monat bekommst. Ab dem Standard-Abo kostet ein Credit fast überall gleich viel, nur die kleinen Abos sind pro Credit teurer.
+
+| Abo | Preis pro Monat | Preis pro Credit |
+| --- | --- | --- |
+| **11 Credits** | 19 € | 1,73 € |
+| **25 Credits** | 39 € | 1,56 € |
+| **42 Credits** (Standard) | 59 € | 1,40 € |
+| **63 Credits** | 89 € | 1,41 € |
+| **85 Credits** | 119 € | 1,40 € |
+| **142 Credits** | 199 € | 1,40 € |
+
+<p class="klein">ClassPass-Preise für Berlin, Dezember 2026. Nach dem Gratismonat läuft dein Abo automatisch als Standard-Abo weiter. Du kannst es jederzeit ändern oder kündigen. Preis pro Credit: Berechnung von FlexGymGuide.</p>
+
+### Wie viele Kurse sind drin?
+
+Wie viele Credits ein Kurs kostet, hängt vom Studio, von der Kursart und von der Uhrzeit ab. Ein Beispiel mit dem Standard-Abo (42 Credits):
+
+| Kostet ein Kurs… | Kurse im Monat | Preis pro Kurs |
+| --- | --- | --- |
+| **4 Credits** | 10 | etwa 5,60 € |
+| **6 Credits** | 7 | etwa 8,45 € |
+| **8 Credits** | 5 | etwa 11,25 € |
+
+Im Jahr zahlst du mit dem Standard-Abo 708 € (12 × 59 €), mit dem kleinsten Abo 228 € (12 × 19 €). Eine Anmeldegebühr gibt es nicht.
+
+<p class="klein">Beispielrechnung von FlexGymGuide. Die App zeigt dir vor jeder Buchung, wie viele Credits ein Kurs kostet. Mehr dazu: <a href="/de/classpass-credits/">ClassPass-Credits erklärt</a>.</p>
 
 <h2 id="bezirke">Nach Bezirk</h2>
 
