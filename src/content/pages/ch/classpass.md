@@ -6,7 +6,7 @@ zoekwoorden: "class pass classpass Preis Preise Kosten kostet teuer günstig Abo
 description: "Was ist ClassPass, wie funktionieren die Credits und wie kündigst du? Alles über den Sportpass in der Schweiz."
 lang: de
 land: ch
-byline: "Aktualisiert im Oktober 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "ClassPass"
 kicker: "Sportpass"
 ---
@@ -24,6 +24,9 @@ ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür C
 | | ClassPass |
 | --- | --- |
 | **Art** | Sportpass mit Credits |
+| **Preis pro Monat** | Standard CHF 79 für 45 Credits in Zürich; von CHF 15 (7 Credits) bis CHF 199 (134 Credits) |
+| **Anmeldegebühr** | Keine |
+| **Probezeit** | 14 Tage gratis, 10 Workouts |
 | **Was du machen kannst** | Yoga, Pilates, Boxen, Spinning, Krafttraining, Gym-Besuche und mehr |
 | **Kündigung** | Jederzeit, vor deinem Verlängerungsdatum |
 | **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Ja, in über 2.500 Städten in 31 Ländern |
@@ -70,6 +73,22 @@ ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür C
 <figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/mat-pilates_04.jpg" alt="Mat Pilates" width="640" height="427" loading="lazy"><span class="fotocredit">Fotos: ClassPass</span></span><figcaption>Mat Pilates</figcaption></figure>
 </div>
 
+<h2 id="preise">Was ClassPass in Zürich kostet</h2>
+
+Diese Abos gibt es in Zürich (Stand Dezember 2026). Nach der Probezeit läuft dein Abo automatisch mit dem Standard-Abo von 45 Credits weiter. Du kannst es danach jederzeit ändern.
+
+| Abo | Pro Monat | Pro Jahr |
+| --- | --- | --- |
+| 7 Credits | CHF 15 | CHF 180 |
+| 29 Credits | CHF 55 | CHF 660 |
+| 45 Credits (Standard) | CHF 79 | CHF 948 |
+| 60 Credits | CHF 99 | CHF 1'188 |
+| 80 Credits | CHF 119 | CHF 1'428 |
+| 100 Credits | CHF 149 | CHF 1'788 |
+| 134 Credits | CHF 199 | CHF 2'388 |
+
+Rechne grob mit 5 bis 8 Credits pro Kurs. Mit dem Standard-Abo kommst du so auf etwa 6 bis 9 Kurse im Monat. Trainierst du einmal pro Woche, reichen oft 29 Credits.
+
 <h2 id="staedte">Wo du ClassPass in der Schweiz nutzen kannst</h2>
 
 Die grösste Auswahl hast du mit ClassPass in diesen Städten:
@@ -115,7 +134,7 @@ Schau, welche Studios und Gyms in deiner Nähe mitmachen und was die Abos in der
 <details open>
 <summary>Was kostet ClassPass in der Schweiz?</summary>
 
-Das hängt von der Anzahl Credits pro Monat ab. Die aktuellen Preise findest du bei ClassPass.
+In Zürich zahlst du von CHF 15 (7 Credits) bis CHF 199 (134 Credits) pro Monat. Das Standard-Abo hat 45 Credits für CHF 79. Die Preise können je nach Stadt abweichen; den aktuellen Preis siehst du bei der Anmeldung.
 
 </details>
 
