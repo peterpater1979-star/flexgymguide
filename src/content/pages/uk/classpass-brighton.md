@@ -4,7 +4,7 @@ path: "/uk/classpass-brighton/"
 description: "ClassPass in Brighton and Hove: studios by area and by type of workout, from reformer Pilates and hot yoga to indoor cycling and boxing."
 lang: en
 land: uk
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "ClassPass in Brighton"
 kicker: "Provider: fitness pass"
 ---
@@ -18,13 +18,43 @@ Brighton and Hove have one of the widest choices on ClassPass outside London, fr
 
 | | ClassPass in Brighton |
 | --- | --- |
-| **Price per month** | Depends on your plan, see ClassPass |
+| **Price per month** | Standard plan £49 a month (36 credits), smaller and bigger plans from £15 |
+| **Trial** | 14 days free, 10 workouts |
 | **Where** | Brighton city centre, Kemp Town, Hove and the seafront, plus Shoreham, Lancing and Lewes |
 | **What you can do** | Reformer Pilates, yoga and hot yoga, indoor cycling, boxing, strength and HIIT, outdoor classes and gym visits |
 
 </div>
 
 <p class="klein">Prices and terms change regularly. Always check the latest details with ClassPass.</p>
+
+<h2 id="prices">Plans and prices in Brighton</h2>
+
+You choose how many credits you get each month. The more credits, the less you pay per credit.
+
+| Plan | Price per month | Price per credit |
+| --- | --- | --- |
+| **9 credits** | £15 | £1.67 |
+| **19 credits** | £29 | £1.53 |
+| **36 credits** (standard) | £49 | £1.36 |
+| **53 credits** | £69 | £1.30 |
+| **80 credits** | £99 | £1.24 |
+| **115 credits** | £149 | £1.30 |
+
+<p class="klein">ClassPass prices for Brighton and Hove, December 2026. After the free trial your membership continues on the standard plan. You can change or cancel your plan whenever you like. Price per credit worked out by FlexGymGuide.</p>
+
+### How many classes do you get?
+
+Each class costs a different number of credits, depending on the studio, the type of class and the time. An example with the standard plan of 36 credits:
+
+| If a class costs… | Classes a month | Price per class |
+| --- | --- | --- |
+| **4 credits** | 9 | about £5.45 |
+| **6 credits** | 6 | about £8.15 |
+| **8 credits** | 4 | about £10.90 |
+
+On the standard plan you pay £588 a year (12 × £49). The 9-credit plan comes to £180 a year, enough for a class or two a month. ClassPass has no joining fee.
+
+<p class="klein">Example worked out by FlexGymGuide. The app shows how many credits a class costs before you book. More about credits: <a href="/guides/classpass-credits/">ClassPass credits explained</a>.</p>
 
 <h2 id="areas">By area</h2>
 
@@ -68,6 +98,17 @@ A selection of studios for each type of workout. You'll find all studios on Clas
 - **Outdoor:** among others, SEAGYM on the beach and Be Outdoor Fit in Preston Park, Hove Park and at Hove Lagoon
 - **Gyms:** among others, Kings Gym, Fitness Bar, Snap Fitness and the Freedom Leisure centres
 
+<h2 id="who">Who ClassPass suits in Brighton</h2>
+
+| Your situation | What it looks like in Brighton |
+| --- | --- |
+| You live or work in the centre or North Laine | Most studios are a short walk away: Reformer Collective, Pilates@BN1, Humankind Hot X TheBox, F45 and Yoga in the Lanes |
+| You live in Hove | Hove has its own cluster of reformer Pilates, yoga and cycling studios around Western Road and Palmeira Square |
+| You want to train by the sea | SEAGYM on the beach, Luna Wave Yoga and Powerwatts at Sea Lanes, and Be Outdoor Fit at Hove Lagoon |
+| You mainly like reformer Pilates | Brighton has a lot of it, from Old Steine and Kemp Town to Hove and Rottingdean |
+| You want a leisure centre | Freedom Leisure centres in Withdean, Moulsecoomb and Portslade, and the Prince Regent Swimming Complex |
+| You want the same gym several times a week | ClassPass suits you less. It works best if you want to mix studios and workouts |
+
 <h2 id="tips">Tips</h2>
 
 - Popular studios in Hove and the city centre book up fast, especially early mornings and after work. Book a few days ahead.
@@ -78,6 +119,43 @@ A selection of studios for each type of workout. You'll find all studios on Clas
 <a class="knop knop-rand" href="/uk/classpass/">All about ClassPass</a>
 <a class="knop knop-rand" href="/uk/brighton/">Flexible fitness in Brighton</a>
 </div>
+
+<h2 id="faq">Frequently asked questions</h2>
+
+<details>
+<summary>Does ClassPass cover Hove as well as Brighton?</summary>
+
+Yes. Hove has many of the studios on this page, from Reformer Collective at Palmeira Square to Rox Life on Western Road. Shoreham, Lancing, Rottingdean and Lewes have studios too.
+
+</details>
+
+<details>
+<summary>Are there outdoor classes in Brighton?</summary>
+
+Yes. SEAGYM trains on the beach at Sea Lanes, and Be Outdoor Fit runs classes in Preston Park, Hove Park and at Hove Lagoon.
+
+</details>
+
+<details>
+<summary>Can I use leisure centres with ClassPass in Brighton?</summary>
+
+Yes. The Freedom Leisure centres in Withdean, Moulsecoomb and Portslade and the Prince Regent Swimming Complex in the centre are on ClassPass. Check in the app what you can book there.
+
+</details>
+
+<details>
+<summary>What happens to credits I don't use?</summary>
+
+Unused credits roll over for one month. If you don't use them that month, they expire.
+
+</details>
+
+<details>
+<summary>Can I use my plan in London?</summary>
+
+Yes. Your plan works in London, the rest of the UK and abroad, wherever ClassPass is available. See [ClassPass in London](/uk/classpass-london/).
+
+</details>
 
 <details class="verder">
 <summary>Further reading</summary>

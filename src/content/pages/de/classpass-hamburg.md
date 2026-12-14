@@ -5,7 +5,7 @@ path: "/de/classpass-hamburg/"
 description: "ClassPass in Hamburg: Studios nach Stadtteil und Sportart, von Lagree und Hot Pilates bis Yoga, Barre und Indoor-Cycling."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "ClassPass in Hamburg"
 kicker: "Anbieter: Sportpass"
 ---
@@ -19,7 +19,7 @@ Hamburg hat auf ClassPass ein großes Angebot, verteilt über die ganze Stadt. H
 
 | | ClassPass in Hamburg |
 | --- | --- |
-| **Preis pro Monat** | Standard-Abo 59 € im Monat (42 Credits) |
+| **Preis pro Monat** | Standard-Abo 59 € im Monat (42 Credits), andere Abos von 19 bis 199 € |
 | **Ausprobieren** | 1 Monat gratis, 10 Workouts |
 | **Wo** | In der ganzen Stadt, vor allem in Eppendorf, Eimsbüttel, Winterhude, Altona und in der Innenstadt |
 | **Was du machen kannst** | Lagree, Reformer- und Hot Pilates, Barre, Yoga, Indoor-Cycling, Bootcamp, HYROX und Gym-Besuche |
@@ -27,6 +27,23 @@ Hamburg hat auf ClassPass ein großes Angebot, verteilt über die ganze Stadt. H
 </div>
 
 <p class="klein">Preise und Bedingungen ändern sich regelmäßig. Prüfe die aktuellen Angaben immer bei ClassPass.</p>
+
+<h2 id="preise">Was kostet ClassPass in Hamburg?</h2>
+
+In Hamburg gibt es sechs Abos. Nach dem Probemonat bist du automatisch im Standard-Abo mit 42 Credits für 59 € im Monat. Danach kannst du jederzeit wechseln, nach oben oder nach unten, oder kündigen.
+
+| Abo | Im Monat | Im Jahr | Reicht für etwa… |
+| --- | --- | --- | --- |
+| **11 Credits** | 19 € | 228 € | 2 Kurse |
+| **25 Credits** | 39 € | 468 € | 5 Kurse |
+| **42 Credits** (Standard) | 59 € | 708 € | 8 Kurse |
+| **63 Credits** | 89 € | 1.068 € | 12 Kurse |
+| **85 Credits** | 119 € | 1.428 € | 17 Kurse |
+| **142 Credits** | 199 € | 2.388 € | 28 Kurse |
+
+<p class="klein">ClassPass-Preise für Hamburg im Dezember 2026. Die Kursanzahl ist eine Rechnung von FlexGymGuide mit 5 Credits pro Kurs. Je nach Studio und Uhrzeit kostet ein Kurs mehr oder weniger. Die App zeigt es dir vor dem Buchen. Mehr dazu: <a href="/de/classpass-credits/">ClassPass-Credits erklärt</a>.</p>
+
+Gehst du ein- bis zweimal pro Woche, passt meist das Standard-Abo. Für einen Kurs pro Woche reicht oft das Abo mit 25 Credits.
 
 <h2 id="stadtteile">Nach Stadtteil</h2>
 
@@ -79,10 +96,11 @@ Pro Sportart eine Auswahl an Studios. Alle Studios findest du bei ClassPass.
 
 <h2 id="tipps">Tipps</h2>
 
-- Beliebte Kurse in Eppendorf, Eimsbüttel und Winterhude sind am frühen Morgen und nach Feierabend schnell voll. Buch ein paar Tage im Voraus.
-- Wie viele Credits ein Kurs kostet, hängt vom Studio und von der Uhrzeit ab. Kurse außerhalb der Stoßzeiten sind oft günstiger.
+- Rund um die Alster und in Eppendorf liegen viele Reformer-, Barre- und Hot-Pilates-Studios nah beieinander. Wenn du dort wohnst oder arbeitest, kannst du leicht zwischen Studios wechseln.
+- Die Kurse in Eppendorf, Eimsbüttel und Winterhude sind am frühen Morgen und nach Feierabend oft schnell voll. Reservier sie am besten schon einige Tage vorher.
+- Hot Pilates bei House of Heat, BurnBabe und Studio Ora findet in einem beheizten Raum statt. Nimm genug Wasser und ein Handtuch mit.
 - Manche Studios wollen, dass du den Termin vorher telefonisch oder über ihr eigenes Buchungssystem bestätigst. Lies die Hinweise beim Studio, bevor du buchst.
-- Dein Hamburger Abo gilt auch in anderen Städten in Deutschland und im Ausland, überall dort, wo es ClassPass gibt.
+- Club Pilates, BEAT81 und STORM haben mehrere Standorte in der Stadt, von der Innenstadt bis Wandsbek und Bahrenfeld. Such dir den Standort, der auf deinem Weg liegt.
 
 [Teste ClassPass 1 Monat gratis mit 10 Workouts und buche Studios in Hamburg.](/go/classpass-de/?epi=fgg-de-classpass-hamburg)
 

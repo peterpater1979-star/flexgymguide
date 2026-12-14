@@ -25,10 +25,10 @@ ClassPass is a fitness pass: you pay one monthly fee and get credits in return. 
 | | ClassPass |
 | --- | --- |
 | **Type** | Fitness pass with credits |
-| **Price per month** | Depends on the number of credits |
+| **Price per month** | Standard plan £69 (52 credits) in London, £49 (36 credits) in Brighton; plans from £15 |
 | **What you can do** | Yoga, Pilates, boxing, spin, strength training, gym visits and more |
 | **Cancelling** | Change, pause or cancel any time |
-| **Try it first** | <span class="ja" aria-hidden="true">✓</span> Free trial |
+| **Try it first** | <span class="ja" aria-hidden="true">✓</span> 14 days free, 10 workouts |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> Yes, in more than 2,500 cities in 31 countries |
 
 <p class="klein">Prices and terms change regularly. Always check the latest details with ClassPass.</p>
@@ -99,6 +99,17 @@ ClassPass is a fitness pass: you pay one monthly fee and get credits in return. 
 </div>
 
 Mostly training in the gym, several times a week? Then also take a look at [Fitness First](/uk/fitness-first/), a gym chain with its own clubs.
+
+<h2 id="prices">What ClassPass costs in the UK</h2>
+
+Prices depend on the city. After the free trial you move onto your city's standard plan, and you can switch plans or cancel whenever you like.
+
+| City | Standard plan | Other plans |
+| --- | --- | --- |
+| **[London](/uk/classpass-london/)** | 52 credits, £69 a month | From 9 credits (£15) to 201 credits (£249) |
+| **[Brighton](/uk/classpass-brighton/)** | 36 credits, £49 a month | From 9 credits (£15) to 115 credits (£149) |
+
+<p class="klein">ClassPass prices, December 2026. More: <a href="/guides/classpass-credits/">ClassPass credits explained</a>.</p>
 
 <h2 id="cities">ClassPass in your city</h2>
 

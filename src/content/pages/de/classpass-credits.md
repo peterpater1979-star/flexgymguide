@@ -5,7 +5,7 @@ path: "/de/classpass-credits/"
 description: "Warum ein Kurs mehr Credits kostet als ein anderer, was mit ungenutzten Credits passiert und sieben Tipps für mehr Kurse aus deinem ClassPass-Abo."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "ClassPass-Credits"
 kicker: "Ratgeber"
 ---
@@ -83,6 +83,21 @@ Ein paar Dinge, die das Buchen und Absagen leichter machen:
 - **Als verpasst markiert, obwohl du da warst?** Sag ClassPass innerhalb von 14 Tagen Bescheid, dann klären sie es mit dem Studio.
 
 <p class="klein">Alles genau nachlesen? Sieh dir <a href="https://help.classpass.com/hc/en-us/articles/207942743">die Stornierungsregeln von ClassPass</a> an. Regeln können sich ändern; in der App siehst du, was gerade gilt.</p>
+
+<h2 id="abos">Was kosten die Abos?</h2>
+
+In Berlin, Hamburg, München und Köln gibt es dieselben sechs Abos. Nach dem Probemonat startest du automatisch mit dem Standard-Abo und kannst danach jederzeit wechseln.
+
+| Abo | Preis pro Monat | Preis pro Credit |
+| --- | --- | --- |
+| **11 Credits** | 19 € | 1,73 € |
+| **25 Credits** | 39 € | 1,56 € |
+| **42 Credits** (Standard) | 59 € | 1,40 € |
+| **63 Credits** | 89 € | 1,41 € |
+| **85 Credits** | 119 € | 1,40 € |
+| **142 Credits** | 199 € | 1,40 € |
+
+<p class="klein">ClassPass-Preise für Berlin, Hamburg, München und Köln im Dezember 2026, Preis pro Credit berechnet von FlexGymGuide. In anderen Städten und Ländern können Abos und Preise anders sein, in Wien zum Beispiel 35 Credits für 49 € (<a href="/at/classpass-wien/">ClassPass in Wien</a>).</p>
 
 <h2 id="wie-viele">Wie viele Credits brauchst du?</h2>
 

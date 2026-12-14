@@ -5,7 +5,7 @@ path: "/de/classpass-muenchen/"
 description: "ClassPass in München: Studios nach Viertel und Sportart, von Reformer-Pilates und Lagree bis Indoor-Cycling, Bootcamp und Yoga."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "ClassPass in München"
 kicker: "Anbieter: Sportpass"
 ---
@@ -19,7 +19,7 @@ München hat auf ClassPass ein sehr großes Angebot, verteilt über die ganze St
 
 | | ClassPass in München |
 | --- | --- |
-| **Preis pro Monat** | Standard-Abo 59 € im Monat (42 Credits) |
+| **Preis pro Monat** | Standard-Abo 59 € im Monat (42 Credits), insgesamt sechs Abos von 19 bis 199 € |
 | **Ausprobieren** | 1 Monat gratis, 10 Workouts |
 | **Wo** | In der ganzen Stadt, vor allem in der Maxvorstadt, in Schwabing, im Glockenbachviertel und in Haidhausen |
 | **Was du machen kannst** | Reformer-Pilates, Lagree, Barre, Yoga, Indoor-Cycling, HIIT, Bootcamp, HYROX, Boxen und Gym-Besuche |
@@ -27,6 +27,23 @@ München hat auf ClassPass ein sehr großes Angebot, verteilt über die ganze St
 </div>
 
 <p class="klein">Preise und Bedingungen ändern sich regelmäßig. Prüfe die aktuellen Angaben immer bei ClassPass.</p>
+
+<h2 id="abo-waehlen">Welches Abo passt zu dir in München?</h2>
+
+Nach dem kostenlosen Probemonat startet automatisch das Standard-Abo (42 Credits, 59 € im Monat). Trainierst du mehr oder weniger, stellst du dein Abo in der App um, jederzeit und ohne Mindestlaufzeit.
+
+| Wie oft du trainierst | Passendes Abo | Pro Monat |
+| --- | --- | --- |
+| Ein- bis zweimal im Monat | 11 Credits | 19 € |
+| Etwa einmal pro Woche | 25 Credits | 39 € |
+| Ein- bis zweimal pro Woche | 42 Credits (Standard) | 59 € |
+| Zwei- bis dreimal pro Woche | 63 Credits | 89 € |
+| Drei- bis viermal pro Woche | 85 Credits | 119 € |
+| Fast jeden Tag | 142 Credits | 199 € |
+
+<p class="klein">ClassPass-Preise für München, Dezember 2026. Die Zuordnung ist eine grobe Rechnung von FlexGymGuide mit etwa 6 Credits pro Kurs; wie viele Credits ein Kurs wirklich kostet, siehst du in der App. Mehr dazu: <a href="/de/classpass-credits/">ClassPass-Credits erklärt</a>.</p>
+
+Aufs Jahr gerechnet kostet das Standard-Abo 708 €. Ab 42 Credits zahlst du pro Credit ungefähr gleich viel (etwa 1,40 €), beim kleinsten Abo sind es 1,73 €. Eine Anmeldegebühr gibt es nicht.
 
 <h2 id="viertel">Nach Viertel</h2>
 
@@ -84,10 +101,11 @@ Pro Sportart eine Auswahl an Studios. Alle Studios findest du bei ClassPass.
 
 <h2 id="tipps">Tipps</h2>
 
-- Beliebte Reformer-Kurse in der Maxvorstadt und in Schwabing sind am frühen Morgen und nach Feierabend schnell voll. Buch ein paar Tage im Voraus.
+- München ist eine Reformer-Stadt: In Schwabing, in der Maxvorstadt und im Glockenbachviertel liegen viele Reformer- und Lagree-Studios nah beieinander. Die Termine früh morgens und nach Feierabend sind oft zuerst weg, plane sie daher einige Tage vorher ein.
 - Für Reformer- und Lagree-Kurse brauchst du fast immer Socken mit Grip. Komm beim ersten Mal etwa 15 Minuten früher.
-- Wie viele Credits ein Kurs kostet, hängt vom Studio und von der Uhrzeit ab. Kurse außerhalb der Stoßzeiten sind oft günstiger.
-- Dein Münchner Abo gilt auch in anderen Städten in Deutschland und im Ausland, überall dort, wo es ClassPass gibt.
+- body + soul hat viele Center in der Stadt und in Brunnthal. Für einen Gym-Besuch kannst du also meist das Center in deiner Nähe wählen.
+- REFORMERWOMAN und THE GOOD GYM sind nur für Frauen. Das steht auch in der Studiobeschreibung.
+- BEAT81 Ride hat Standorte in Schwabing und in der Au, Reformer Club in Schwabing, im Glockenbachviertel und in Haidhausen. Wenn ein Kurs voll ist, lohnt sich ein Blick auf den anderen Standort.
 
 [Teste ClassPass 1 Monat gratis mit 10 Workouts und buche Studios in München.](/go/classpass-de/?epi=fgg-de-classpass-muenchen)
 

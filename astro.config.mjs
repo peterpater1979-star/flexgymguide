@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readFileSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { slug } from 'github-slugger';
 
 // Sitemap: <lastmod> per pagina = datum van de laatste commit van het Markdown-bestand.
 function wijzigingsdata() {
@@ -50,6 +51,29 @@ function fitnessFirstActie() {
 
 // Links naar /go/ (affiliate) en naar andere websites openen in een nieuw tabblad.
 // /go/-links krijgen rel="sponsored nofollow", zoals ThirstyAffiliates dat deed.
+// Een kop als "### ClassPass" krijgt automatisch id="classpass", net als het blok
+// <div id="classpass">. Dan springt een link naar #classpass naar de kop in plaats van
+// naar het blok. Bij zo'n botsing krijgt de kop id "[naam]-kop".
+function dubbeleIds() {
+  const tekst = (n) => n.type === 'text' ? n.value : (n.children ?? []).map(tekst).join('');
+  return (tree) => {
+    const ids = new Set();
+    const verzamel = (n) => {
+      if (n.type === 'raw') for (const m of n.value.matchAll(/\bid="([^"]+)"/g)) ids.add(m[1]);
+      n.children?.forEach(verzamel);
+    };
+    verzamel(tree);
+    const kop = (n) => {
+      if (n.type === 'element' && /^h[1-6]$/.test(n.tagName) && !n.properties?.id) {
+        const s = slug(tekst(n));
+        if (ids.has(s)) n.properties.id = `${s}-kop`;
+      }
+      n.children?.forEach(kop);
+    };
+    kop(tree);
+  };
+}
+
 function externeLinks() {
   const walk = (node) => {
     if (node.type === 'element' && node.tagName === 'a') {
@@ -84,5 +108,5 @@ export default defineConfig({
     filter: (url) => !url.includes('/contact/thanks/') && !zonderIndex.has(url),
     serialize: (item) => (lastmod.has(item.url) ? { ...item, lastmod: lastmod.get(item.url) } : item),
   })],
-  markdown: { rehypePlugins: [fitnessFirstActie, externeLinks] },
+  markdown: { rehypePlugins: [fitnessFirstActie, externeLinks, dubbeleIds] },
 });
