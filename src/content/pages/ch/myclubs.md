@@ -5,7 +5,7 @@ path: "/ch/myclubs/"
 description: "Alles über myClubs in der Schweiz: ein Sportpass für Studios und Kurse in Zürich und anderen Städten, mit FLEX 4, FLEX 8 und TEN, Preisen in CHF und Kündigung."
 lang: de
 land: ch
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "myClubs"
 kicker: "Anbieter: Sportpass"
 ---
@@ -27,7 +27,7 @@ myClubs ist ein Sportpass, mit dem du Kurse und Trainings bei Partnerstudios buc
 | **Krankenkasse** | Vergünstigungen über einige Partner-Versicherungen, etwa Helsana, SWICA und Visana |
 | **Im Ausland** | <span class="nee" aria-hidden="true">✗</span> Nur in dem Land, in dem du das Abo gekauft hast (Schweiz oder Österreich) |
 
-<p class="klein">Quelle: myclubs.com (November 2026), inklusive Mehrwertsteuer. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
+<p class="klein">Quelle: myclubs.com (Dezember 2026), inklusive Mehrwertsteuer. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.myclubs.com/ch/de/prices/">Aktuelle Preise auf myclubs.com</a>
@@ -42,6 +42,20 @@ myClubs ist ein Sportpass, mit dem du Kurse und Trainings bei Partnerstudios buc
 | **Prepaid TEN** | CHF 299 einmalig | 10 | Alle Studios, 24 Monate gültig |
 
 Die meisten Kurse musst du reservieren; kostenlos stornieren geht innerhalb der Stornofrist. Was jedes Abo genau enthält, steht auf ihrer Website.
+
+<h2 id="rechnen">Was kostet ein Training?</h2>
+
+| Abo | Preis | Pro Training | Pro Jahr (nur Monatsabos) |
+| --- | --- | --- | --- |
+| **FLEX 4** | CHF 95 pro Monat | CHF 23.75 | CHF 1'140 |
+| **FLEX 8** | CHF 185 pro Monat | CHF 23.13 | CHF 2'220 |
+| **Prepaid TEN** | CHF 299 einmalig | CHF 29.90 | Kein Abo |
+
+Ein Special Workout (zum Beispiel Tennisplatz, EMS, Wakeboarden oder Reformer Pilates) zieht zwei Trainings ab. Mit FLEX 4 und Prepaid kannst du alle Trainings bei einem einzigen Anbieter einlösen. Mit FLEX 8 verteilst du sie auf verschiedene Anbieter, jeden bis zu viermal pro Monat.
+
+<h2 id="zuerich">Partner in Zürich</h2>
+
+Auf der Preisseite nennt myClubs für Zürich unter anderem Atomix Fitness, Higher Ground, A Lab, Barry's Zürich, The Mix Movement, Keen Wellbeing, SparkCycle, Sanapurna, Lucky Punch Bahnhofstrasse und Tone. Welche Partner gerade mitmachen, siehst du in der App.
 
 <h2 id="so-funktioniert-es">So funktioniert es</h2>
 
@@ -84,7 +98,7 @@ Die meisten Kurse musst du reservieren; kostenlos stornieren geht innerhalb der 
 <details open>
 <summary>Was kostet myClubs in der Schweiz?</summary>
 
-FLEX 4 kostet CHF 95 im Monat für 4 Trainings, FLEX 8 CHF 185 im Monat für 8 Trainings. Ohne Abo gibt es TEN: 10 Trainings für CHF 299, 24 Monate gültig (November 2026).
+FLEX 4 kostet CHF 95 im Monat für 4 Trainings, FLEX 8 CHF 185 im Monat für 8 Trainings. Ohne Abo gibt es TEN: 10 Trainings für CHF 299, 24 Monate gültig (Dezember 2026).
 
 </details>
 
