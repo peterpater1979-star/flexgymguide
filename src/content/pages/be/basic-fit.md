@@ -4,7 +4,7 @@ path: "/be/basic-fit/"
 description: "Alles over Basic-Fit in België: meer dan 230 clubs, Comfort, Premium of Ultimate, jaarabonnement of Flex, inschrijfkosten en opzeggen."
 lang: nl
 land: be
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Basic-Fit"
 kicker: "Aanbieder: sportschoolketen"
 ---
@@ -24,7 +24,7 @@ Basic-Fit heeft meer dan 230 clubs in België, waarvan meer dan 170 dag en nacht
 | **Zonder contract** | <span class="ja" aria-hidden="true">✓</span> Flex: € 9,99 per 4 weken meer, opzegtermijn 4 weken |
 | **In het buitenland** | <span class="ja" aria-hidden="true">✓</span> Met Premium of Ultimate, in alle clubs in Nederland, België, Luxemburg, Frankrijk, Spanje en Duitsland |
 
-<p class="klein">Bron: <a href="https://www.basic-fit.com/nl-be/prijzen">basic-fit.com/nl-be/prijzen</a> (oktober 2026). Controleer de actuele prijs altijd bij Basic-Fit.</p>
+<p class="klein">Bron: <a href="https://www.basic-fit.com/nl-be/prijzen">basic-fit.com/nl-be/prijzen</a> (december 2026). Controleer de actuele prijs altijd bij Basic-Fit.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.basic-fit.com/nl-be/prijzen">Naar de website van Basic-Fit</a>
@@ -41,6 +41,30 @@ Basic-Fit heeft meer dan 230 clubs in België, waarvan meer dan 170 dag en nacht
 Prijzen per 4 weken. Inschrijfkosten bij een jaarabonnement: € 19,99 (Comfort), € 9,99 (Premium) of € 4,99 (Ultimate); bij Flex altijd € 19,99. Een jaarabonnement loopt minimaal 52 weken; daarna zeg je op met 4 weken opzegtermijn. Tot 5 november 2026 krijg je bij een jaarabonnement 4 weken gratis.
 
 <div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Basic-Fit</span></div>
+
+<h2 id="jaar">Wat je in een jaar betaalt</h2>
+
+Een jaar is 13 periodes van 4 weken. Zonder inschrijfkosten betaal je per jaar:
+
+| | Jaarabonnement | Flex (zonder contract) |
+| --- | --- | --- |
+| **Comfort** | € 324,87 (13 × € 24,99) | € 454,74 (13 × € 34,98) |
+| **Premium** | € 389,87 (13 × € 29,99) | € 519,74 (13 × € 39,98) |
+| **Ultimate** | € 454,87 (13 × € 34,99) | € 584,74 (13 × € 44,98) |
+
+Daar komen de eenmalige inschrijfkosten bij (zie hierboven). Zonder contract betaal je dus ongeveer € 130 per jaar meer. Dat is de prijs voor de vrijheid om met 4 weken opzegtermijn weg te kunnen.
+
+<h2 id="extras">Extra's en dagpas</h2>
+
+| Extra | Prijs |
+| --- | --- |
+| Bevriezen (tot 2× per jaar) | € 2,99 per 4 weken, bij Ultimate inbegrepen |
+| Massagestoelen | € 1,99 per 4 weken, bij Premium en Ultimate inbegrepen |
+| YANGA-sportwater | € 4,99 per 4 weken, bij Ultimate inbegrepen |
+| Personal Training intro (60 minuten) | € 25,00 eenmalig |
+| Dagpas | € 11,99 voor één bezoek, 7 dagen geldig na aankoop |
+
+Een dagpas is handig om een club te proberen voordat je een contract tekent.
 
 <h2 id="pauzeren">Pauzeren en opzeggen</h2>
 
@@ -89,7 +113,21 @@ Ja, Flex. Je betaalt € 9,99 per 4 weken meer dan een jaarabonnement en zegt op
 <details>
 <summary>Wat kost Basic-Fit in België?</summary>
 
-Met een jaarabonnement vanaf € 24,99 per 4 weken (Comfort), met Flex vanaf € 34,98 (oktober 2026).
+Met een jaarabonnement vanaf € 24,99 per 4 weken (Comfort), met Flex vanaf € 34,98 (december 2026).
+
+</details>
+
+<details>
+<summary>Kan ik Basic-Fit proberen zonder abonnement?</summary>
+
+Ja, met een dagpas voor € 11,99. Je hebt zeven dagen na aankoop om hem te gebruiken.
+
+</details>
+
+<details>
+<summary>Kost een jaarabonnement meer dan het lijkt?</summary>
+
+Reken op 13 periodes van 4 weken per jaar plus de inschrijfkosten. Bij Comfort is dat € 324,87 plus € 19,99 inschrijfkosten, samen € 344,86 in het eerste jaar.
 
 </details>
 

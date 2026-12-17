@@ -5,7 +5,7 @@ path: "/at/myclubs/"
 description: "Alles über myClubs in Österreich: ein Sportpass für Studios und Kurse in Wien und anderen Städten, mit FLEX 4, UNLIMITED und TEN, Preisen und Kündigung."
 lang: de
 land: at
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "myClubs"
 kicker: "Anbieter: Sportpass"
 ---
@@ -28,7 +28,7 @@ myClubs ist ein Sportpass aus Österreich. Mit einer Mitgliedschaft buchst du Ku
 | **Wo** | Vor allem Wien, auch andere Städte in Österreich |
 | **Im Ausland** | <span class="nee" aria-hidden="true">✗</span> Nur in dem Land, in dem du die Mitgliedschaft gekauft hast (Österreich oder Schweiz) |
 
-<p class="klein">Quelle: myclubs.com (November 2026), inklusive Mehrwertsteuer. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
+<p class="klein">Quelle: myclubs.com (Dezember 2026), inklusive Mehrwertsteuer. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.myclubs.com/at/de/prices/">Aktuelle Preise auf myclubs.com</a>
@@ -43,6 +43,16 @@ myClubs ist ein Sportpass aus Österreich. Mit einer Mitgliedschaft buchst du Ku
 | **Prepaid TEN** | 169 € einmalig | 10 | Alle Studios, auch alle beim selben Studio. Ohne Ablaufdatum |
 
 Die Mitgliedschaft startet direkt nach dem Kauf. Special Workouts sind zum Beispiel Tennisplatz, EMS, Wakeboarden oder Reformer Pilates: Bei UNLIMITED ist eines pro Monat inklusive, bei FLEX 4 und TEN kostet ein Special Workout 2 Trainings. Die meisten Kurse musst du reservieren; kostenlos stornieren geht innerhalb der Stornofrist. Bei UNLIMITED fällt eine Gebühr an, wenn du ein gebuchtes Training nicht wahrnimmst. Was jede Mitgliedschaft genau enthält, steht auf ihrer Website.
+
+<h2 id="rechnen">Was kostet ein Training?</h2>
+
+| Mitgliedschaft | Preis | Pro Training | Pro Jahr (nur Monatsabos) |
+| --- | --- | --- | --- |
+| **FLEX 4** | 55 € pro Monat | 13,75 € | 660 € |
+| **UNLIMITED** | 109 € pro Monat | 3,63 € bei täglichem Training (30 Tage) | 1.308 € |
+| **Prepaid TEN** | 169 € einmalig | 16,90 € | Kein Abo |
+
+UNLIMITED lohnt sich erst, wenn du mehr als etwa acht Mal im Monat trainierst. FLEX 4 passt, wenn du ein- bis zweimal pro Woche gehst.
 
 <h2 id="so-funktioniert-es">So funktioniert es</h2>
 
@@ -90,7 +100,7 @@ Die Mitgliedschaft startet direkt nach dem Kauf. Special Workouts sind zum Beisp
 <details open>
 <summary>Was kostet myClubs?</summary>
 
-FLEX 4 kostet 55 € im Monat für 4 Trainings, UNLIMITED 109 € im Monat für ein Training pro Tag. Ohne Abo gibt es TEN: 10 Trainings für 169 €, ohne Ablaufdatum (November 2026).
+FLEX 4 kostet 55 € im Monat für 4 Trainings, UNLIMITED 109 € im Monat für ein Training pro Tag. Ohne Abo gibt es TEN: 10 Trainings für 169 €, ohne Ablaufdatum (Dezember 2026).
 
 </details>
 

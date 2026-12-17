@@ -10,7 +10,7 @@ crumb: "FitX"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-<div class="fotobanner smal foto-fitx" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: FitX</span></div>
+<div class="fotobanner smal foto-fitx" role="img" aria-label="Gewichtebereich in einem FitX-Studio"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
 
 FitX ist eine günstige Fitnesskette mit 115 Studios in Deutschland. Es gibt nur eine Mitgliedschaft, und die gilt in allen Studios. Die Studios sind rund um die Uhr geöffnet, und Kurse mit Coaches sind im Preis enthalten.
 
@@ -86,7 +86,7 @@ Zum Vergleich, auch monatlich kündbar (erstes Jahr, Dezember 2026): [JOHN REED]
 - Rechne im ersten Monat mit 58 €.
 - Unter 18? Dann schließt du den Vertrag im Studio ab, mit Zustimmung deiner Eltern.
 
-<div class="fotobanner smal foto-fitx-pagina" role="img" aria-label="Fitnessstudio"><span class="fotocredit">Foto: FitX</span></div>
+<div class="fotobanner smal foto-fitx-pagina" role="img" aria-label="Spinning-Studio bei FitX"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
 
 <h2 id="ausprobieren">Ausprobieren, Alter und Pause</h2>
 
