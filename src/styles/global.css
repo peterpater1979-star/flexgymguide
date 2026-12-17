@@ -341,7 +341,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-basic-fit-pagina-2 { --foto: url(/img/foto/basic-fit-pagina-2.webp); }
 .fotobanner.foto-basic-fit-nl-eigen { --foto: url(/img/foto/basic-fit-nl-eigen.webp); background-position: center 35%; }
 @media (max-width: 640px) { .fotobanner.smal.foto-basic-fit-nl-eigen { height: 260px; background-position: center 40%; } } /* mobiel: hoger dan de standaard 120 px (Peter 1-12) */
-/* FitX: tegel, bovenkant aanbiederpagina en opzegpagina = gewichtenruimte, tweede foto op /de/fitx/ = spinningstudio; persfoto's van FitX (honorarfrei, credit "FitX") */
+/* FitX: tegel, bovenkant aanbiederpagina en opzegpagina = gewichtenruimte, tweede foto op /de/fitx/ = spinningstudio; persfoto's van FitX (honorarfrei, credit "Foto: FitX Deutschland GmbH") */
 .foto-fitx-pagina { --foto: url(/img/foto/fitx-pagina.webp); }
 /* McFIT: tegel en opzegpagina = sledebaan, aanbiederpagina: sledebaan eerst, dan krachtruimte (persfoto's RSG Group, credit "RSG Group") */
 .foto-mcfit-pagina { --foto: url(/img/foto/mcfit-pagina.webp); }
