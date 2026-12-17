@@ -63,6 +63,9 @@ Cada clase cuesta un número de créditos distinto según el estudio, el tipo de
 | **ClassPass** 11 créditos | 228 € | 12 × 19 € |
 | **ClassPass** 23 créditos | 468 € | 12 × 39 € |
 | **ClassPass** estándar, 37 créditos | 708 € | 12 × 59 € |
+| **ClassPass** 61 créditos | 1.068 € | 12 × 89 € |
+| **ClassPass** 86 créditos | 1.428 € | 12 × 119 € |
+| **ClassPass** 144 créditos | 2.388 € | 12 × 199 € |
 
 <p class="klein">Cálculo FlexGymGuide con los precios de diciembre de 2026, sin ofertas. ClassPass no tiene matrícula.</p>
 
@@ -158,7 +161,7 @@ Para cada deporte, una selección de estudios. Haz clic en el nombre del deporte
 - **Plazas en la prueba:** durante la prueba puede haber menos plazas en algunas clases.
 - **Cancelar tarde cuesta:** si no vas a una clase o la cancelas demasiado tarde, pagas una penalización. Mira el plazo de cancelación de cada estudio al reservar.
 - **Créditos que sobran:** puedes pasar créditos no usados al mes siguiente. Si tampoco los usas ese mes, caducan.
-- **Elige el plan después de unas semanas:** mira cuántos créditos gastas de verdad y cambia de plan si te sobran o te faltan. Puedes cambiar o cancelar cuando quieras.
+- **Elige el plan después de unas semanas:** mira cuántos créditos gastas de verdad y mira si te sobran o te faltan. Puedes cancelar cuando quieras. Un plan con más créditos puedes activarlo enseguida, pero un plan más pequeño se aplica a partir del siguiente ciclo de facturación.
 
 <h2 id="preguntas">Preguntas frecuentes</h2>
 
