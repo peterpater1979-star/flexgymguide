@@ -1,7 +1,7 @@
 ---
 title: "Basic-Fit in België: abonnementen, Flex en prijzen"
 path: "/be/basic-fit/"
-description: "Alles over Basic-Fit in België: meer dan 230 clubs, Comfort, Premium of Ultimate, jaarabonnement of Flex, inschrijfkosten en opzeggen."
+description: "Alles over Basic-Fit in België: meer dan 230 clubs, Comfort, Premium of Ultimate, jaarabonnement of Flex, wat het kost als student, inschrijfkosten en opzeggen."
 lang: nl
 land: be
 byline: "Bijgewerkt in december 2026"
@@ -36,15 +36,50 @@ Basic-Fit heeft meer dan 230 clubs in België, waarvan meer dan 170 dag en nacht
 | --- | --- | --- | --- |
 | **Comfort** | € 24,99 | € 34,98 | Alle clubs in België |
 | **Premium** | € 29,99 | € 39,98 | Alle clubs in 6 landen, één gast per week, massagestoelen |
-| **Ultimate** | € 34,99 | € 44,98 | Alle clubs in 6 landen, onbeperkt gasten, sportwater, gratis pauzeren |
+| **Ultimate** | € 34,99 | € 44,98 | Alle clubs in 6 landen, onbeperkt gasten, sportwater, gratis pauzeren, Relax & Recover in geselecteerde clubs |
 
-Prijzen per 4 weken. Inschrijfkosten bij een jaarabonnement: € 19,99 (Comfort), € 9,99 (Premium) of € 4,99 (Ultimate); bij Flex altijd € 19,99. Een jaarabonnement loopt minimaal 52 weken; daarna zeg je op met 4 weken opzegtermijn. Tot 5 november 2026 krijg je bij een jaarabonnement 4 weken gratis.
+Prijzen per 4 weken. Inschrijfkosten bij een jaarabonnement: € 19,99 (Comfort), € 9,99 (Premium) of € 4,99 (Ultimate); bij Flex altijd € 19,99. Een jaarabonnement loopt minimaal 52 weken; daarna zeg je op met 4 weken opzegtermijn.
+
+<h2 id="student">Basic-Fit voor studenten</h2>
+
+Basic-Fit België heeft geen apart studententarief: op de prijzenpagina staan voor iedereen dezelfde abonnementen (december 2026). Als student bespaar je vooral door slim te kiezen tussen een jaarabonnement en Flex.
+
+| Hoe lang train je? | Comfort jaarabonnement | Comfort Flex | Goedkoopst |
+| --- | --- | --- | --- |
+| **Eén semester** (5 × 4 weken) | € 344,86 (je zit 52 weken vast) | € 194,89 | Flex |
+| **Acht maanden** (9 × 4 weken) | € 344,86 | € 334,81 | Flex, net |
+| **Een academiejaar** (10 maanden, 11 × 4 weken) | € 344,86 | € 404,77 | Jaarabonnement |
+| **Een heel jaar** (13 × 4 weken) | € 344,86 | € 474,73 | Jaarabonnement |
+
+<p class="klein">Inclusief € 19,99 inschrijfkosten, zonder extra's en zonder tijdelijke acties. Een jaarabonnement betaal je altijd 52 weken, ook als je in de zomer niet traint. Prijzen van <a href="https://www.basic-fit.com/nl-be/prijzen">basic-fit.com/nl-be/prijzen</a>, december 2026.</p>
+
+- **Tot ongeveer 8 maanden:** Flex is goedkoper, en je kunt opzeggen als je examens hebt of naar huis gaat.
+- **Op kot en in het weekend thuis?** Met Comfort train je in alle Belgische clubs, dus ook in je thuisstad. Premium heb je pas nodig als je in het buitenland wilt trainen, bijvoorbeeld op Erasmus in Nederland, Frankrijk of Spanje.
+- **Leeftijd:** vanaf 16 jaar word je zelfstandig lid. Tussen 22.30 en 07.00 uur train je in een 24/7-club alleen als je 18 bent of ouder.
+- **Train je maar af en toe?** Met een prepaidpas betaal je € 29,99 voor 3 of € 59,99 voor 6 bezoeken, 12 maanden geldig. Ga je minder dan 2 à 3 keer per maand, dan is dat goedkoper dan een abonnement.
+- **Eerst proberen?** Een dagpas kost € 11,99 en is 7 dagen geldig.
+
+<h3 id="ziekenfonds">Een deel terug via je ziekenfonds</h3>
+
+De meeste Belgische ziekenfondsen betalen elk jaar een deel van je sportabonnement terug, ook bij Basic-Fit. Je neemt het formulier van je ziekenfonds mee naar je club, Basic-Fit vult het in, en jij stuurt het naar je ziekenfonds. Dat kan één keer per jaar per lidmaatschap.
+
+| Ziekenfonds | Terugbetaling per jaar (volgens Basic-Fit) |
+| --- | --- |
+| **Helan** | € 50 |
+| **Liberale Mutualiteit** | Tot € 40 |
+| **Vlaams & Neutraal Ziekenfonds** | € 40 |
+| **Solidaris** | Tot € 10 (Vlaanderen), tot € 40 (Wallonië), tot € 45 (Brussel en Brabant) |
+| **Christelijke Mutualiteit** | Tot € 15 |
+
+<p class="klein">Bron: <a href="https://www.basic-fit.com/nl-be/prijzen/voordeel-ziekenfonds">basic-fit.com, voordeel ziekenfonds</a> (december 2026). De bedragen en voorwaarden bepaalt je ziekenfonds, en ze kunnen elk jaar veranderen. Controleer ze altijd bij je eigen ziekenfonds.</p>
+
+Met € 50 terug van Helan kost een jaar Comfort je in het eerste jaar dus € 294,86 in plaats van € 344,86. Als student ben je vaak nog bij je ouders aangesloten: dan vraag je de terugbetaling via hun ziekenfonds aan.
 
 <div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="jaar">Wat je in een jaar betaalt</h2>
 
-Een jaar is 13 periodes van 4 weken. Zonder inschrijfkosten betaal je per jaar:
+Basic-Fit schrijft elke 4 weken vooraf af, niet per kalendermaand. Daardoor betaal je 13 keer per jaar, en valt de afschrijving elke maand op een andere datum (die kun je niet aanpassen). Zonder inschrijfkosten betaal je per jaar:
 
 | | Jaarabonnement | Flex (zonder contract) |
 | --- | --- | --- |
@@ -63,13 +98,17 @@ Daar komen de eenmalige inschrijfkosten bij (zie hierboven). Zonder contract bet
 | YANGA-sportwater | € 4,99 per 4 weken, bij Ultimate inbegrepen |
 | Personal Training intro (60 minuten) | € 25,00 eenmalig |
 | Dagpas | € 11,99 voor één bezoek, 7 dagen geldig na aankoop |
+| Prepaid 3 bezoeken | € 29,99 (€ 10 per bezoek), 12 maanden geldig |
+| Prepaid 6 bezoeken | € 59,99, 12 maanden geldig |
 
-Een dagpas is handig om een club te proberen voordat je een contract tekent.
+Een dagpas is handig om een club te proberen voordat je een contract tekent. Je koopt de dagpas en de prepaidpassen aan de oranje kiosk bij de ingang van de club; je QR-code krijg je per e-mail. Ze gelden alleen in clubs in het land waar je ze kocht. Wil je een maand proberen? In de webshop van Basic-Fit verkopen ze een Starter Kit van één maand die vanzelf stopt.
+
+<p class="klein">Bron: <a href="https://www.basic-fit.com/nl-be/basic-fit-day-pass">basic-fit.com/nl-be/basic-fit-day-pass</a> (december 2026).</p>
 
 <h2 id="pauzeren">Pauzeren en opzeggen</h2>
 
-- **Bevriezen:** € 2,99 per 4 weken bij Comfort en Premium, maximaal 4 weken per keer en twee keer per jaar. Bij Ultimate is het gratis.
-- **Opzeggen:** met 4 weken opzegtermijn, via My Basic-Fit.
+- **Bevriezen:** € 2,99 per 4 weken bij Comfort en Premium, maximaal 4 weken per keer en twee keer per jaar. Bij Ultimate is het gratis. Tijdens de pauze betaal je geen gewone abonnementskosten, maar kun je ook niet naar de club.
+- **Opzeggen:** met 4 weken opzegtermijn, via My Basic-Fit, de Basic-Fit-app of de selfservicekiosk in je club. Een jaarabonnement kun je al eerder opzeggen; het loopt dan door tot de einddatum.
 
 Stap voor stap: [Basic-Fit opzeggen](/be/basic-fit-opzeggen/).
 
@@ -106,7 +145,7 @@ Goed als je van afwisseling houdt en één tot drie keer per week sport. Altijd 
 <details open>
 <summary>Heeft Basic-Fit een abonnement zonder contract?</summary>
 
-Ja, Flex. Je betaalt € 9,99 per 4 weken meer dan een jaarabonnement en zegt op met 4 weken opzegtermijn.
+Ja, Flex. Je betaalt € 9,99 per 4 weken meer dan een jaarabonnement en zegt op met 4 weken opzegtermijn. Welkomstacties voor een jaarabonnement gelden niet voor Flex.
 
 </details>
 
@@ -120,7 +159,7 @@ Met een jaarabonnement vanaf € 24,99 per 4 weken (Comfort), met Flex vanaf €
 <details>
 <summary>Kan ik Basic-Fit proberen zonder abonnement?</summary>
 
-Ja, met een dagpas voor € 11,99. Je hebt zeven dagen na aankoop om hem te gebruiken.
+Ja, met een dagpas voor € 11,99. Je hebt zeven dagen na aankoop om hem te gebruiken. Er zijn ook prepaidpassen voor 3 bezoeken (€ 29,99) of 6 bezoeken (€ 59,99), 12 maanden geldig.
 
 </details>
 
@@ -128,6 +167,27 @@ Ja, met een dagpas voor € 11,99. Je hebt zeven dagen na aankoop om hem te gebr
 <summary>Kost een jaarabonnement meer dan het lijkt?</summary>
 
 Reken op 13 periodes van 4 weken per jaar plus de inschrijfkosten. Bij Comfort is dat € 324,87 plus € 19,99 inschrijfkosten, samen € 344,86 in het eerste jaar.
+
+</details>
+
+<details>
+<summary>Heeft Basic-Fit studentenkorting in België?</summary>
+
+Nee, in december 2026 heeft Basic-Fit België geen apart studententarief. Studeer je één semester, dan is Flex het goedkoopst (€ 194,89 voor 5 periodes, inclusief inschrijfkosten). Train je een heel academiejaar, dan is een jaarabonnement Comfort goedkoper (€ 344,86 in het eerste jaar). Via je ziekenfonds krijg je vaak nog € 10 tot € 50 per jaar terug.
+
+</details>
+
+<details>
+<summary>Vanaf welke leeftijd kan ik bij Basic-Fit?</summary>
+
+Vanaf 16 jaar word je zelfstandig lid. Met 14 of 15 jaar train je onder begeleiding van iemand van 16 of ouder, die ook een abonnement of pas heeft. 's Nachts (22.30 tot 07.00 uur) moet je minstens 18 zijn.
+
+</details>
+
+<details>
+<summary>Kan ik mijn jaarabonnement eerder opzeggen?</summary>
+
+Je kunt al opzeggen voor het einde van de 52 weken, maar je abonnement loopt dan door tot de afgesproken einddatum. Daarna stopt het. Opzeggen doe je via My Basic-Fit, de app of de kiosk in je club.
 
 </details>
 
