@@ -63,7 +63,7 @@ const fmt = (date: Date) => new Intl.DateTimeFormat(d.lang === 'en' ? 'en-GB' : 
     <Content />
     <div data-pagefind-ignore="all">
       {tip && <TipFormulier lang={d.lang} pagina={d.path} stad={stad} />}
-      {!d.noindex && d.land !== 'global' && <Delen title={d.title} lang={d.lang} />}
+      {d.land !== 'global' && <Delen title={d.title} lang={d.lang} />}
     </div>
   </article>
 </Base>

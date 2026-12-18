@@ -10,7 +10,7 @@ crumb: "ClassPass"
 kicker: "Fitness pass"
 ---
 
-<div class="fotobanner smal foto-classpass-hiit_04" role="img" aria-label="Group class"><span class="fotocredit">Photo: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-hiit_04 met-img"><img src="/img/foto/classpass-hiit_04.webp" alt="HIIT class" width="1000" height="667"><span class="fotocredit">Photo: ClassPass</span></div>
 
 ClassPass is a fitness pass: you pay a monthly fee and get credits in return. You use them for classes and gym visits at partner studios and gyms. That way you're not tied to one place or one sport.
 

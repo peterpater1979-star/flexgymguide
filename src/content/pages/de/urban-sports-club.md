@@ -24,7 +24,7 @@ Urban Sports Club ist ein Sportpass mit einem festen Preis pro Monat. Mit deiner
 | **Online** | <span class="ja" aria-hidden="true">✓</span> Live-Onlinekurse und Videos on demand ohne Limit |
 | **Kündigung** | 3 Tage vor der Verlängerung |
 | **Städte** | Berlin und viele weitere Städte in Deutschland |
-| **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Partnerstudios in mehreren europäischen Ländern |
+| **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Partnerstudios in 7 europäischen Ländern |
 
 <p class="klein">Quelle: urbansportsclub.com, Preise der monatlich kündbaren Mitgliedschaft in Berlin (Dezember 2026). Preise können je nach Stadt abweichen. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
 
@@ -172,7 +172,7 @@ Alle Städte und Studios findest du auf urbansportsclub.com.
 
 <h2 id="laender">In welchen Ländern?</h2>
 
-Urban Sports Club hat Partnerstudios in Deutschland, Belgien, Spanien, Frankreich, den Niederlanden und Portugal. Auf Reisen nutzt du deine Mitgliedschaft vor Ort, je nach Mitgliedschaft. Preise und Angebot unterscheiden sich je nach Land und Stadt.
+Urban Sports Club hat Partnerstudios in 7 Ländern: Deutschland, Österreich, Belgien, Spanien, Frankreich, den Niederlanden und Portugal. Auf Reisen nutzt du deine Mitgliedschaft vor Ort, je nach Mitgliedschaft. Preise und Angebot unterscheiden sich je nach Land und Stadt.
 
 <p class="klein">Quelle: urbansportsclub.com (Dezember 2026). Das Angebot kann sich ändern.</p>
 
@@ -215,9 +215,23 @@ Das hängt vom Studio ab. In Deutschland hast du mit Classic, Premium und Max ei
 </details>
 
 <details>
+<summary>Gibt es Urban Sports Club über den Arbeitgeber?</summary>
+
+Ja. Viele Unternehmen bieten Urban Sports Club als Firmenmitgliedschaft an. Was du dann zahlst, hängt vom Vertrag deines Arbeitgebers ab: Einen festen Preis für Firmenmitgliedschaften veröffentlicht Urban Sports Club nicht. Frag in deiner Personalabteilung nach, ob es ein Angebot gibt und welche Mitgliedschaften dazugehören. Gibt es keins, gelten die normalen Preise oben.
+
+</details>
+
+<details>
+<summary>Gibt es eine Anmeldegebühr?</summary>
+
+Nein. Laut Urban Sports Club gibt es keine Anmeldegebühr und keine weiteren Kosten neben dem Monatsbeitrag. Achte aber auf die Stornofristen der Studios: Sagst du einen gebuchten Kurs zu spät ab, kann das Folgen haben.
+
+</details>
+
+<details>
 <summary>Kann ich Urban Sports Club in einer anderen Stadt nutzen?</summary>
 
-Ja. Deine Mitgliedschaft gilt bei Partnerstudios in anderen deutschen Städten und in den anderen Ländern, in denen der Pass vertreten ist, je nach Mitgliedschaft.
+Ja. Deine Mitgliedschaft gilt bei Partnerstudios in anderen deutschen Städten und in den anderen sechs Ländern, in denen der Pass vertreten ist (Österreich, Belgien, Spanien, Frankreich, Niederlande, Portugal), je nach Mitgliedschaft.
 
 </details>
 

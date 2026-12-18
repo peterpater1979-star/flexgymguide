@@ -2,7 +2,7 @@
 title: "Urban Sports Club: planes, precios y ciudades en España"
 seoTitle: "Urban Sports Club en España: planes, precios y ciudades"
 path: "/es/urban-sports-club/"
-description: "Todo sobre Urban Sports Club en España: una suscripción mensual con check-ins en gimnasios y estudios asociados, planes Essential a Max, precios en Madrid y Barcelona y ciudades."
+description: "Todo sobre Urban Sports Club en España: una suscripción mensual con check-ins en gimnasios y estudios asociados, planes Essential a Max, precios en Madrid, Barcelona y Valencia, y qué centros hay en Valencia."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"
@@ -20,11 +20,11 @@ Urban Sports Club es un pase deportivo con un precio fijo al mes. Con tu suscrip
 | --- | --- |
 | **Tipo** | Pase deportivo con un precio fijo al mes |
 | **Planes** | Essential, Classic, Premium y Max |
-| **Precio en Madrid y Barcelona** | Desde 35 € al mes (Essential, suscripción mensual) |
+| **Precio en Madrid, Barcelona y Valencia** | Desde 35 € al mes (Essential, suscripción mensual) |
 | **Online** | <span class="ja" aria-hidden="true">✓</span> Clases en directo online y vídeos a la carta ilimitados |
 | **Preaviso** | 3 días antes de la renovación |
 | **Ciudades** | Madrid, Barcelona y muchas otras ciudades de España |
-| **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Centros asociados en 6 países europeos |
+| **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Centros asociados en 7 países europeos |
 
 <p class="klein">Fuente: urbansportsclub.com, precios de la suscripción mensual en Madrid y Barcelona (noviembre de 2026). Los precios pueden variar según la ciudad. Consulta siempre los precios actuales en su web.</p>
 
@@ -118,11 +118,29 @@ El pase tiene centros asociados, entre otras, en estas ciudades:
 
 Todas las ciudades y todos los centros están en urbansportsclub.com.
 
+<h2 id="valencia">Urban Sports Club en Valencia</h2>
+
+En Valencia pagas lo mismo que en Madrid y Barcelona: 35 € (Essential), 75 € (Classic), 115 € (Premium) o 165 € (Max) al mes con la suscripción mensual (diciembre de 2026). Lo que cambia es qué centros tienes con cada plan.
+
+| Plan | Qué encuentras en Valencia (ejemplos) |
+| --- | --- |
+| **Essential** | Sobre todo gimnasios: Basic-Fit (Guillem de Castro y Tres Forques), Anytime Fitness Abastos, Campus Gym Valencia, UNIQ Training, Adapta Box y Nude Studio |
+| **Classic** | Además los estudios: TRIB3 Gran Vía, Camaleon Boulder (escalada), pilates reformer en STONE Reino y STONE Campanar, CrossFit VLC, Rebel Box, Brooklyn Fitboxing (Mestalla y Ruzafa), yoga y barre en Aero Studio Seijaku, Musa House, Soma Club y Bikram Hot Yoga La Finca Roja |
+| **Premium y Max** | Todo lo anterior y algunos centros solo para estos planes, como The Yoga Box (Ciutat Vella), además de check-ins Plus para masaje, EMS o pádel |
+
+**Por barrios:** la mayoría de los estudios están en el Ensanche (Eixample y Ruzafa), El Llano del Real, Campanar, Extramurs y Algirós. En Benimaclet, Quatre Carreres, Patraix y los Poblados Marítimos (Cabanyal) también hay centros, sobre todo gimnasios.
+
+**¿Qué plan te conviene en Valencia?** Si solo quieres ir al gimnasio, Essential (4 visitas) se queda corto si entrenas más de una vez por semana: entonces un gimnasio sin permanencia suele salir más barato. Classic (10 visitas) es el plan para quien quiere combinar gimnasio con pilates reformer, escalada o fitboxing. Mira siempre en la app el límite de visitas de cada centro: puede ser diario, 4 u 8 veces al mes.
+
+<p class="klein">Fuente: precios y buscador de centros de urbansportsclub.com para Valencia (diciembre de 2026). Los centros asociados cambian con frecuencia; consulta la lista actual en la app.</p>
+
+Más opciones en la ciudad: [Valencia](/es/valencia/) y [ClassPass en Valencia](/es/classpass-valencia/).
+
 <h2 id="paises">¿En qué países?</h2>
 
-Urban Sports Club tiene centros asociados en 6 países europeos: Alemania, Bélgica, España, Francia, Países Bajos y Portugal. Si viajas a uno de estos países, usas tu suscripción allí, según tu plan. Los precios y la oferta varían según el país y la ciudad.
+Urban Sports Club tiene centros asociados en 7 países europeos: Alemania, Austria, Bélgica, España, Francia, Países Bajos y Portugal. Si viajas a uno de estos países, usas tu suscripción allí, según tu plan. Los precios y la oferta varían según el país y la ciudad.
 
-<p class="klein">Fuente: urbansportsclub.com (noviembre de 2026). La oferta puede cambiar.</p>
+<p class="klein">Fuente: urbansportsclub.com (diciembre de 2026). La oferta puede cambiar.</p>
 
 <h2 id="cancelar">Cancelar</h2>
 
@@ -163,9 +181,16 @@ Depende del centro: todos los días, o 4 u 8 veces al mes. Solo puedes hacer un 
 </details>
 
 <details>
+<summary>¿Cuánto cuesta Urban Sports Club en Valencia?</summary>
+
+Lo mismo que en Madrid y Barcelona: 35 € (Essential), 75 € (Classic), 115 € (Premium) o 165 € (Max) al mes, con la suscripción mensual (diciembre de 2026). Con Essential tienes sobre todo gimnasios como Basic-Fit y Anytime Fitness; con Classic también estudios de pilates reformer, escalada, crossfit y fitboxing.
+
+</details>
+
+<details>
 <summary>¿Puedo usar Urban Sports Club en otra ciudad?</summary>
 
-Sí. Tu suscripción funciona en los centros asociados de otras ciudades españolas y de los otros cinco países donde está el pase (Alemania, Bélgica, Francia, Países Bajos y Portugal), según tu plan.
+Sí. Tu suscripción funciona en los centros asociados de otras ciudades españolas y de los otros seis países donde está el pase (Alemania, Austria, Bélgica, Francia, Países Bajos y Portugal), según tu plan.
 
 </details>
 

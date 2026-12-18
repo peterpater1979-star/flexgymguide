@@ -9,7 +9,7 @@ crumb: "Essai ClassPass"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-bungee_02" role="img" aria-label="Cours collectif"><span class="fotocredit">Photo : ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-bungee_02 met-img"><img src="/img/foto/classpass-bungee_02.webp" alt="Cours de bungee fitness" width="1000" height="667"><span class="fotocredit">Photo : ClassPass</span></div>
 
 Les nouveaux membres peuvent d'abord essayer ClassPass. Tu visites alors plusieurs studios et salles de sport, chacun une fois. En France, tu as actuellement 14 jours gratuits avec 10 séances. Dans d'autres pays, l'offre peut être différente ; tu la vois toujours au moment de t'inscrire.
 

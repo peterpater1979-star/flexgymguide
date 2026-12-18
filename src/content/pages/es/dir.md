@@ -107,11 +107,35 @@ Son precios "desde", al mes. Cada club tiene su propio precio: en DiR Gràcia pa
 
 <h2 id="clubes">Los clubes</h2>
 
-<ul class="stedenlijst">
-<li><a href="/es/barcelona/"><strong>Barcelona</strong></a> <span class="klein">DiR Av. Madrid, Campus, Castillejos, Claret, Claris, Diagonal, Esportiu Rocafort, Gràcia, Hispà, Maragall, Tarragona, Tres Torres, Tuset y Up&amp;Down, y los BDiR Alcúdia, Calvet, Granados, Lesseps, Llúria, Mallorca y Putxet</span></li>
-</ul>
+DiR tiene dos tipos de club. Los **DiR** son clubes grandes, casi todos con piscina, zona de aguas o pádel. Los **BDiR** son clubes de barrio más pequeños (unos 650 a 1.700 m²), con sala de fitness y clases, pero en general sin piscina. Cada club tiene su propio precio: los clubes grandes suelen costar más que un BDiR.
 
-Fuera de Barcelona, DiR tiene clubes en Sant Cugat del Vallès, Sabadell, Sant Quirze del Vallès, Cornellà, Mataró, Premià de Dalt (Maresme), Parets del Vallès, Polinyà, Palau-solità i Plegamans, Manresa, Vic, Piera, Figueres, Platja d’Aro, Tarragona (Golf Costa Daurada) y Alp (Fontanals). Todos los clubes están en [dir.cat](https://www.dir.cat/es/).
+| Club (Barcelona) | Barrio | Tamaño | Piscina | Además |
+| --- | --- | --- | --- | --- |
+| **DiR Castillejos** | Sagrada Família | 13.286 m² | Interior y exterior | 6 pistas de pádel, salas de yoga y pilates |
+| **DiR Hispà** | Horta-Guinardó | 8.265 m² | Interior (25 m) | 5 pistas de pádel, zona de aguas |
+| **DiR Diagonal** | Sant Gervasi (c/ Ganduxer) | 7.000 m² | Interior y exterior | 6 pistas de pádel, salas de yoga y pilates |
+| **DiR Maragall** | Guinardó | 6.220 m² | Interior | 4 salas de clases, BoxDiR, zona de aguas |
+| **DiR Tuset Boutiques** | Sant Gervasi (c/ Aribau) | 5.050 m² | No | HYROX, pilates reformer, circuito termal |
+| **DiR Campus** | Les Corts | 5.036 m² | Exterior | 4 salas de fitness |
+| **DiR Gràcia** | Gràcia | 3.621 m² | Interior | Zona de aguas |
+| **DiR Av. Madrid** | Sants | 3.593 m² | Interior | SpinDiR, barre |
+| **DiR Claris** | Eixample (c/ Casp) | 3.439 m² | No | Zona de aguas, 3 salas de fitness |
+| **DiR Tarragona** | Sants (c/ Tarragona) | 3.200 m² | Interior | Zona de aguas |
+| **DiR Claret** | Sagrada Família | 3.196 m² | Interior | SpinDiR, barre |
+| **DiR Tres Torres** | Sarrià-Sant Gervasi | 2.061 m² | Interior | Baños de vapor |
+| **DiR Up&Down** | Pedralbes | 1.885 m² | No | Solo fitness, zona de aguas |
+| **BDiR Calvet, Alcúdia, Lesseps, Mallorca, Llúria, Granados** | Varios barrios | 650 a 1.700 m² | No | Fitness, clases y barre o entrenamiento funcional |
+| **BDiR Putxet** | El Putxet | 1.000 m² | Interior | SpinDiR |
+
+<p class="klein">Fuente: páginas de cada club en <a href="https://www.dir.cat/es/">dir.cat</a> (diciembre de 2026). DiR Esportiu Rocafort no está en la tabla. Las instalaciones pueden cambiar; mira la página de tu club.</p>
+
+**¿Qué cuesta tu club?** Solo hemos comprobado los precios de DiR Campus, Av. Madrid y Gràcia (ver [las cuotas](#cuotas)). Para otro club, como Diagonal, Maragall o Sant Cugat, haz así: entra en la página de alta de DiR, elige el club y la cuota, y pon tu fecha de nacimiento. Te sale el precio mensual "desde" de ese club. Compáralo con los precios de arriba y mira si los extras (piscina, toalla) van incluidos.
+
+Fuera de Barcelona, DiR tiene clubes en Sant Cugat del Vallès (DiR Sant Cugat, 10.500 m²), Sabadell, Sant Quirze del Vallès, Cornellà, Mataró (DiR Paradise, con 2 piscinas interiores y pádel), Premià de Dalt (Maresme), Parets del Vallès, Polinyà, Palau-solità i Plegamans, Manresa, Vic, Piera, Figueres, Platja d’Aro, Tarragona (Golf Costa Daurada) y Alp (Fontanals). Todos los clubes están en [dir.cat](https://www.dir.cat/es/).
+
+<ul class="stedenlijst">
+<li><a href="/es/barcelona/"><strong>Barcelona</strong></a> <span class="klein">Más gimnasios y estudios en la ciudad</span></li>
+</ul>
 
 <h2 id="baja">Darse de baja</h2>
 
@@ -220,6 +244,27 @@ Con la cuota de todo el día, 487,20 € al año en DiR Campus y 529,20 € en D
 <summary>¿Cuántas clases puedo reservar en DiR?</summary>
 
 Según las preguntas frecuentes de DiR, puedes tener 3 reservas a la vez en un periodo de 5 días y 2 como máximo por día. Reservas hasta 10 minutos antes del inicio y cancelas hasta 20 minutos antes. Si faltas o cancelas tarde 5 veces en 30 días, pierdes el permiso de reservar durante 7 días.
+
+</details>
+
+<details>
+<summary>¿DiR tiene ofertas o promociones?</summary>
+
+DiR hace promociones de vez en cuando, por ejemplo en la inscripción o en los primeros meses. Cambian a menudo, así que no las ponemos aquí: míralas en dir.cat o pregunta en tu club. Antes de aceptar una, pregunta si lleva permanencia, cuánto pagas cuando termina y si puedes pedir una baja temporal: según DiR, no todas las promociones la permiten.
+
+</details>
+
+<details>
+<summary>¿Qué clubes DiR tienen piscina?</summary>
+
+En Barcelona, entre otros, Castillejos y Diagonal (interior y exterior), Hispà, Maragall, Gràcia, Av. Madrid, Tarragona, Claret, Tres Torres y BDiR Putxet (interior) y Campus (exterior). Claris, Tuset, Up&Down y la mayoría de los BDiR no tienen piscina. Con la cuota Todo el día la piscina se paga aparte; con Premium All Clubs va incluida.
+
+</details>
+
+<details>
+<summary>¿Qué es BDiR?</summary>
+
+BDiR son los clubes de barrio de DiR: más pequeños, con sala de fitness y clases, y en general sin piscina ni spa. Son prácticos si quieres entrenar cerca de casa o del trabajo y no necesitas piscina.
 
 </details>
 

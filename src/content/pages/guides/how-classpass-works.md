@@ -6,12 +6,12 @@ zoekwoorden: "class pass classpass price prices cost costs expensive cheap plan 
 description: "ClassPass gives you one membership for fitness classes and gym visits at thousands of studios. How credits work, what to watch out for and what it costs."
 lang: en
 land: guides
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "How ClassPass works"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-cycling_04" role="img" aria-label="Group class"><span class="fotocredit">Photo: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-cycling_04 met-img"><img src="/img/foto/classpass-cycling_04.webp" alt="Indoor cycling class" width="1000" height="667"><span class="fotocredit">Photo: ClassPass</span></div>
 
 ClassPass gives you one membership for fitness classes and gym visits at thousands of studios. Here's how credits work, what to watch out for, and how to use it when you travel.
 
@@ -79,6 +79,35 @@ Unused credits roll over, up to the number of credits in your next month's plan.
 </div>
 
 More tips in [ClassPass credits explained](/guides/classpass-credits/).
+
+</div>
+
+<div id="cost">
+
+## How much does ClassPass cost per month?
+
+There is no single ClassPass price. Every city has its own standard plan, and around it a ladder of smaller and bigger plans. After the free trial you move onto your city's standard plan, unless you pick another one.
+
+| City | Standard plan | Range of plans |
+| --- | --- | --- |
+| **[London](/uk/classpass-london/)** | £69 for 52 credits | £15 (9 credits) to £249 (201 credits) |
+| **[Brighton](/uk/classpass-brighton/)** | £49 for 36 credits | £15 (9 credits) to £149 (115 credits) |
+| **[Ireland](/ie/classpass/)** | €49 for 33 credits | €13 (7 credits) to €169 (125 credits) |
+| **[Amsterdam](/nl/classpass-amsterdam/)** | €69 for 47 credits | €19 (11 credits) to €199 (140 credits) |
+| **[Berlin](/de/classpass-berlin/)** | €59 for 42 credits | €19 to €199 |
+| **[Vienna](/at/classpass-wien/)** | €49 for 35 credits | €15 to €89 |
+| **[Paris](/fr/classpass-paris/)** | €75 for 47 credits | €19 to €199 |
+| **[Lyon](/fr/classpass-lyon/), [Toulouse](/fr/classpass-toulouse/), [Nice](/fr/classpass-nice/)** | €59 for 37 credits | €19 to €199 |
+| **[Madrid](/es/classpass-madrid/)** | €59 for 37 credits | €19 (11 credits) to €199 (144 credits) |
+| **[Valencia](/es/classpass-valencia/)** | €49 for 30 credits | |
+
+<p class="klein">Prices per month as shown in the ClassPass app and on classpass.com, checked in autumn 2026. Plans can differ per link and per account, and ClassPass changes them from time to time. Always check the price in the app before you choose.</p>
+
+**What is a credit worth?** Divide the price by the credits: in London about £1.33, in Amsterdam about €1.47, in Madrid about €1.59. A bigger plan usually gives you a slightly lower price per credit, a smaller plan a higher one.
+
+**How many classes is that?** A class costs a different number of credits per studio, time slot and city. Busy evening classes at popular boutique studios cost more than a quiet morning class or a gym visit. As a rough rule, the standard plan covers about four to eight workouts a month. Train more often? Look at a bigger plan, or check whether a regular gym suits you better.
+
+**Corporate plans:** some employers offer ClassPass as a benefit. The price and number of credits then depend on your employer's deal.
 
 </div>
 
@@ -165,6 +194,27 @@ Yes. You can change or cancel your plan whenever you like.
 <summary>What happens to unused credits?</summary>
 
 They roll over to the next month, up to the number of credits in your next month's plan.
+
+</details>
+
+<details>
+<summary>How much is ClassPass per month?</summary>
+
+It depends on your city. The standard plan is for example £69 in London, €69 in Amsterdam, €59 in Berlin and Madrid and €75 in Paris (December 2026). Every city also has smaller and bigger plans, from about €15–19 up to €199 a month. See the table above.
+
+</details>
+
+<details>
+<summary>Can I use ClassPass in different cities?</summary>
+
+Yes. Your credits work in every city and country where ClassPass is available. The same class can cost a different number of credits in another city, so check the credit price in the app before you book.
+
+</details>
+
+<details>
+<summary>Which gyms and studios are included?</summary>
+
+That differs per city and changes regularly. Open the app or classpass.com, choose your city and filter by activity: yoga, Pilates, cycling, HIIT, boxing, gym visits and more. Our city pages list examples of studios in that city.
 
 </details>
 

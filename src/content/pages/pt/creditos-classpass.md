@@ -10,7 +10,7 @@ crumb: "Créditos do ClassPass"
 kicker: "Guia"
 ---
 
-<div class="fotobanner smal foto-classpass-barre_02" role="img" aria-label="Aula de grupo"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-barre_02 met-img"><img src="/img/foto/classpass-barre_02.webp" alt="Aula de barre" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 No ClassPass não pagas por aula, mas com créditos. É flexível, mas no início pode confundir: a mesma aula de ioga pode custar um número diferente de créditos na segunda de manhã e na quinta à noite. Funciona assim.
 

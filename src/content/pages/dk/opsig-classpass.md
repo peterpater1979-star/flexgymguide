@@ -11,7 +11,7 @@ crumb: "Opsig ClassPass"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-reformer_04" role="img" aria-label="Holdtræning"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-reformer_04 met-img"><img src="/img/foto/classpass-reformer_04.webp" alt="Reformer-pilateshold" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Du kan altid opsige ClassPass, uden gebyr og uden opsigelsesperiode. Gør det mindst 48 timer før din fornyelsesdato, og brug dine credits først: de forsvinder, når dit abonnement stopper.
 

@@ -10,7 +10,7 @@ crumb: "Résilier ClassPass"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-gym_06" role="img" aria-label="Cours collectif"><span class="fotocredit">Photo : ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-gym_06 met-img"><img src="/img/foto/classpass-gym_06.webp" alt="Entraînement en salle de sport" width="1000" height="667"><span class="fotocredit">Photo : ClassPass</span></div>
 
 Tu peux résilier ClassPass à tout moment, sans frais et sans préavis. Fais-le au moins 48 heures avant ta date de renouvellement et utilise d'abord tes crédits : ils sont perdus dès que ton abonnement prend fin.
 

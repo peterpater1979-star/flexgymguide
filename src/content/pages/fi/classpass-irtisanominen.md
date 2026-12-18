@@ -11,7 +11,7 @@ crumb: "ClassPassin irtisanominen"
 kicker: "Opas"
 ---
 
-<div class="fotobanner smal foto-classpass-boxing_07" role="img" aria-label="Ryhmäliikuntatunti"><span class="fotocredit">Kuva: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-boxing_07 met-img"><img src="/img/foto/classpass-boxing_07.webp" alt="Nyrkkeilytunti" width="1000" height="667"><span class="fotocredit">Kuva: ClassPass</span></div>
 
 Voit irtisanoa ClassPassin milloin tahansa, ilman maksua ja ilman irtisanomisaikaa. Tee se vähintään 48 tuntia ennen uusiutumispäivääsi ja käytä krediittisi ensin: ne katoavat, kun jäsenyytesi päättyy.
 

@@ -199,28 +199,6 @@ Más de 40 estudios de pilates reformer, sobre todo en Madrid y Barcelona. Terra
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-dir"><span>Gimnasio de barrio con piscina</span></div>
-
-### DiR
-
-Más de 20 clubes en Barcelona, muchos con piscina y spa. Todo el día desde 40,60 € al mes según el club, sin permanencia.
-
-<div class="infoblok">
-<ul>
-<li>Cuotas de mañana, mediodía o fin de semana</li>
-<li>Premium All Clubs para todos los clubes</li>
-<li>10 % menos con 12 meses</li>
-</ul>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/es/dir/">Todo sobre DiR</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
 <div class="fotokop foto-anytime-fitness"><span>Gimnasio 24 horas</span></div>
 
 ### Anytime Fitness
@@ -305,28 +283,6 @@ Gimnasios grandes en Madrid, Barcelona, Málaga y Valencia. Sin permanencia, des
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/on-air/">Todo sobre ON AIR</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
-<div class="fotokop foto-fit20"><span>Entrenamiento personal</span></div>
-
-### fit20
-
-Entrenamiento personal en estudios pequeños: 20 minutos de fuerza por semana con un entrenador. Estudios en Barcelona y El Masnou. De 75 a 125 € al mes, más 59 € de inscripción.
-
-<div class="infoblok">
-<p class="proef"><span aria-hidden="true">✓</span> Primer entrenamiento gratis</p>
-<ul>
-<li>Una sesión por semana, con cita</li>
-<li>Sin ducha ni cambio de ropa</li>
-</ul>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/es/fit20/">Todo sobre fit20</a>
 </div>
 
 </div>

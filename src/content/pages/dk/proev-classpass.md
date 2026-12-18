@@ -10,7 +10,7 @@ crumb: "Prøv ClassPass"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-cycling_01" role="img" aria-label="Holdtræning"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-cycling_01 met-img"><img src="/img/foto/classpass-cycling_01.webp" alt="Spinning-hold" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Nye medlemmer kan prøve ClassPass først. Du besøger så en række studier og fitnesscentre, hvert sted én gang. I Danmark får du lige nu 14 dage gratis med 10 træninger. I andre lande kan tilbuddet være anderledes; du ser det altid, når du tilmelder dig.
 

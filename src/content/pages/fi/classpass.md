@@ -12,7 +12,7 @@ crumb: "ClassPass"
 kicker: "Treenipassi"
 ---
 
-<div class="fotobanner smal foto-classpass-aerial-yoga_03" role="img" aria-label="Ryhmäliikuntatunti"><span class="fotocredit">Kuva: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-aerial-yoga_03 met-img"><img src="/img/foto/classpass-aerial-yoga_03.webp" alt="Joogatunti studiossa" width="1000" height="667"><span class="fotocredit">Kuva: ClassPass</span></div>
 
 ClassPass on treenipassi: maksat kuukausimaksun ja saat sen vastineeksi krediittejä. Niillä varaat tunteja ja kuntosalikäyntejä yhteistyöstudioissa ja -kuntosaleilla. Näin et ole sidottu yhteen paikkaan tai lajiin.
 
