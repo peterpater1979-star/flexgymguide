@@ -15,6 +15,7 @@ kicker: "Anbieter: Fitnesskette"
 FitX ist eine günstige Fitnesskette mit 115 Studios in Deutschland. Es gibt nur eine Mitgliedschaft, und die gilt in allen Studios. Die Studios sind rund um die Uhr geöffnet, und Kurse mit Coaches sind im Preis enthalten.
 
 <div class="knoppen">
+<a class="knop knop-rand" href="https://www.fitx.de/">Zur Website von FitX</a>
 <a class="knop knop-rand" href="#staedte">FitX in deiner Stadt</a>
 </div>
 
