@@ -30,6 +30,10 @@ Du kündigst FitX in Textform oder in der FitX-App. Neue Verträge haben keine M
 2. **Achte auf die Frist:** ein Monat, jederzeit.
 3. **Bewahr die Bestätigung auf** und prüf, zu welchem Datum deine Mitgliedschaft endet.
 
+<div class="knoppen">
+<a class="knop knop-rand" href="https://www.fitx.de/">Zur Website von FitX</a>
+</div>
+
 <h2 id="fristen">Wann kannst du aufhören?</h2>
 
 - **Jederzeit.** Neue Verträge laufen jeweils einen Monat und sind jederzeit mit einem Monat Frist kündbar. Eine Mindestlaufzeit von 12 Monaten gibt es nicht.
