@@ -11,7 +11,7 @@ crumb: "How ClassPass works"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-cycling_04" role="img" aria-label="Group class"><span class="fotocredit">Photo: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-cycling_04 met-img"><img src="/img/foto/classpass-cycling_04.webp" alt="Indoor cycling class" width="1000" height="667"><span class="fotocredit">Photo: ClassPass</span></div>
 
 ClassPass gives you one membership for fitness classes and gym visits at thousands of studios. Here's how credits work, what to watch out for, and how to use it when you travel.
 

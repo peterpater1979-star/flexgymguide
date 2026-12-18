@@ -10,7 +10,7 @@ crumb: "ClassPassin kokeilujakso"
 kicker: "Opas"
 ---
 
-<div class="fotobanner smal foto-classpass-barre_01" role="img" aria-label="Ryhmäliikuntatunti"><span class="fotocredit">Kuva: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-barre_01 met-img"><img src="/img/foto/classpass-barre_01.webp" alt="Barre-tunti" width="1000" height="667"><span class="fotocredit">Kuva: ClassPass</span></div>
 
 Uudet jäsenet voivat ensin kokeilla ClassPassia. Käyt silloin useissa studioissa ja kuntosaleilla, jokaisessa kerran. Suomessa saat tällä hetkellä 14 päivää ilmaiseksi ja 10 treeniä. Muissa maissa tarjous voi olla erilainen; näet sen aina rekisteröityessäsi.
 

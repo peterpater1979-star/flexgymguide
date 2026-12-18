@@ -10,7 +10,7 @@ crumb: "ClassPass op reis"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-classpass-reformer_06" role="img" aria-label="Groepsles"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-reformer_06 met-img"><img src="/img/foto/classpass-reformer_06.webp" alt="Reformer pilates-les" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Je ClassPass-abonnement werkt niet alleen in je eigen stad. Op vakantie, voor je werk of bij familie sport je met dezelfde credits in elk land waar ClassPass actief is. Je hoeft niets om te zetten: je zoekt gewoon op de plek waar je bent.
 

@@ -10,7 +10,7 @@ crumb: "Basic-Fit"
 kicker: "Fournisseur : salle à petit prix"
 ---
 
-<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Salle de sport"><span class="fotocredit">Photo: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Machines de musculation dans une salle chez Basic-Fit" width="1000" height="667"><span class="fotocredit">Photo: Basic-Fit</span></div>
 
 Basic-Fit est une chaîne de salles à petit prix, avec plus de 300 clubs en France, souvent ouverts 24h/24. Basic-Fit a aussi des clubs en Belgique, au Luxembourg, aux Pays-Bas, en Espagne et en Allemagne. Tu choisis une formule (Comfort, Premium ou Ultimate), avec un engagement d’un an ou en Flex, sans engagement.
 
@@ -62,7 +62,7 @@ Avec l’engagement d’un an, tu paies les 52 semaines même si tu arrêtes plu
 
 Pour les trois formules, le calcul donne le même résultat : **si tu restes 9 périodes de 4 semaines ou moins (environ 8 mois), Flex coûte moins cher.** À partir de 10 périodes, l’engagement d’un an revient moins cher. Exemple avec Comfort : 9 périodes en Flex font 334,81 € avec les frais, contre 344,86 € pour l’année avec engagement.
 
-<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Salle de sport"><span class="fotocredit">Photo: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks et plateforme de levage dans l'espace poids libres" width="1000" height="562" loading="lazy"><span class="fotocredit">Photo: Basic-Fit</span></div>
 
 <h2 id="options">Options et extras</h2>
 
@@ -76,7 +76,7 @@ Pour les trois formules, le calcul donne le même résultat : **si tu restes 9 p
 
 <p class="klein">Source : basic-fit.com/fr-fr/prix (décembre 2026). Un pass prépayé de trois visites existe aussi ; tu l’achètes au kiosk du club.</p>
 
-<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Salle de sport"><span class="fotocredit">Photo: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks et plateforme de levage dans l'espace poids libres" width="1000" height="562" loading="lazy"><span class="fotocredit">Photo: Basic-Fit</span></div>
 
 <h2 id="pause">Mettre en pause et résilier</h2>
 
@@ -87,7 +87,7 @@ Pour les trois formules, le calcul donne le même résultat : **si tu restes 9 p
 
 Lis nos guides ville : [Paris](/fr/paris/), [Lyon](/fr/lyon/), [Marseille](/fr/marseille/), [Bordeaux](/fr/bordeaux/), [Nice](/fr/nice/), [Toulouse](/fr/toulouse/), [Nantes](/fr/nantes/), [Lille](/fr/lille/), [Strasbourg](/fr/strasbourg/), [Montpellier](/fr/montpellier/), [Rennes](/fr/rennes/), [Aix-en-Provence](/fr/aix-en-provence/) et [Cannes](/fr/cannes/).
 
-<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Salle de sport"><span class="fotocredit">Photo: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bancs et rack d'haltères dans l'espace poids libres" width="1000" height="562" loading="lazy"><span class="fotocredit">Photo: Basic-Fit</span></div>
 
 <h2 id="profil">Quelle formule pour toi ?</h2>
 

@@ -10,7 +10,7 @@ crumb: "ClassPass"
 kicker: "Sportpas"
 ---
 
-<div class="fotobanner smal foto-classpass-cycling_02" role="img" aria-label="Groepsles"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-cycling_02 met-img"><img src="/img/foto/classpass-cycling_02.webp" alt="Spinningles" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credits. Die wissel je in voor lessen en gymbezoeken bij aangesloten studio's en sportscholen. Je zit dus niet vast aan één locatie of één sport.
 

@@ -9,7 +9,7 @@ crumb: "Basic-Fit"
 kicker: "Aanbieder: sportschoolketen"
 ---
 
-<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Krachtapparaten in een sportzaal bij Basic-Fit" width="1000" height="667"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Basic-Fit heeft meer dan 230 clubs in België, waarvan meer dan 170 dag en nacht open. Basic-Fit zit ook in Nederland, Luxemburg, Frankrijk, Spanje en Duitsland. Je kiest een abonnement (Comfort, Premium of Ultimate) en of je een jaar vastzit of met Flex nergens aan vastzit.
 
@@ -75,7 +75,7 @@ De meeste Belgische ziekenfondsen betalen elk jaar een deel van je sportabonneme
 
 Met € 50 terug van Helan kost een jaar Comfort je in het eerste jaar dus € 294,86 in plaats van € 344,86. Als student ben je vaak nog bij je ouders aangesloten: dan vraag je de terugbetaling via hun ziekenfonds aan.
 
-<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Rekken en een liftingplatform in de vrijegewichtenruimte" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="jaar">Wat je in een jaar betaalt</h2>
 
@@ -116,7 +116,7 @@ Stap voor stap: [Basic-Fit opzeggen](/be/basic-fit-opzeggen/).
 
 Lees onze stadsgidsen voor [Brussel](/be/brussel/), [Antwerpen](/be/antwerpen/) en [Gent](/be/gent/).
 
-<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bankjes en dumbbellrek in de vrijegewichtenruimte" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="keuze">Basic-Fit of ClassPass?</h2>
 

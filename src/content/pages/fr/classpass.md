@@ -10,7 +10,7 @@ crumb: "ClassPass"
 kicker: "Pass sport"
 ---
 
-<div class="fotobanner smal foto-classpass-hiit_03" role="img" aria-label="Cours collectif"><span class="fotocredit">Photo : ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-hiit_03 met-img"><img src="/img/foto/classpass-hiit_03.webp" alt="Cours de HIIT" width="1000" height="667"><span class="fotocredit">Photo : ClassPass</span></div>
 
 ClassPass est un pass sport : tu paies un abonnement mensuel et tu reçois des crédits. Tu les utilises pour des cours et des séances dans les studios et salles de sport partenaires. Tu n’es donc pas lié à un seul lieu ni à un seul sport.
 

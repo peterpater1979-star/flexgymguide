@@ -10,7 +10,7 @@ crumb: "Baja en Basic-Fit"
 kicker: "Guía"
 ---
 
-<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Gimnasio"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bancos y rack de mancuernas en la zona de peso libre en Basic-Fit" width="1000" height="562"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Te das de baja en Basic-Fit en My Basic-Fit (web o app), en el quiosco del club o por correo electrónico al servicio de atención al cliente. Con un plan normal el preaviso es de un ciclo de 4 semanas; con el plan Flex, de una semana. Si tienes permanencia de un año, primero tiene que terminar ese año.
 

@@ -11,7 +11,7 @@ crumb: "ClassPass"
 kicker: "Passe desportivo"
 ---
 
-<div class="fotobanner smal foto-classpass-reformer_01" role="img" aria-label="Aula de grupo"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-reformer_01 met-img"><img src="/img/foto/classpass-reformer_01.webp" alt="Aula de Pilates reformer" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 O ClassPass é um passe desportivo: pagas uma mensalidade e recebes créditos. Usas esses créditos em aulas e sessões nos estúdios e ginásios parceiros. Assim não ficas preso a um só sítio nem a um só desporto.
 

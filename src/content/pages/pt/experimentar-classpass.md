@@ -10,7 +10,7 @@ crumb: "Experimentar o ClassPass"
 kicker: "Guia"
 ---
 
-<div class="fotobanner smal foto-classpass-boxing_05" role="img" aria-label="Aula de grupo"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-boxing_05 met-img"><img src="/img/foto/classpass-boxing_05.webp" alt="Aula de boxe" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Os novos membros podem experimentar o ClassPass primeiro. Visitas vários estúdios e ginásios, cada um uma vez. Em Portugal tens atualmente 14 dias grátis com 10 treinos. Noutros países a oferta pode ser diferente; vês sempre quando te inscreves.
 

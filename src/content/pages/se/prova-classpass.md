@@ -10,7 +10,7 @@ crumb: "Prova ClassPass"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-bungee_01" role="img" aria-label="Gruppträning"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-bungee_01 met-img"><img src="/img/foto/classpass-bungee_01.webp" alt="Bungee fitness-klass" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Nya medlemmar kan prova ClassPass först. Du besöker då ett antal studior och gym, vart och ett en gång. I Sverige får du just nu 14 dagar gratis med 10 träningspass. I andra länder kan erbjudandet vara annorlunda; du ser det alltid när du registrerar dig.
 

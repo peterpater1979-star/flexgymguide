@@ -10,7 +10,7 @@ crumb: "Prøv ClassPass"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-gym_08" role="img" aria-label="Gruppetime"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-gym_08 met-img"><img src="/img/foto/classpass-gym_08.webp" alt="Trening på et treningssenter" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Nye medlemmer kan prøve ClassPass først. Du besøker da en rekke studioer og treningssentre, hvert sted én gang. I Norge får du nå 14 dager gratis med 10 treningsøkter. I andre land kan tilbudet være annerledes; du ser det alltid når du registrerer deg.
 
