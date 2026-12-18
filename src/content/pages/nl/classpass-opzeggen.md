@@ -10,7 +10,7 @@ crumb: "ClassPass opzeggen"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-classpass-hiit_06" role="img" aria-label="Groepsles"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-hiit_06 met-img"><img src="/img/foto/classpass-hiit_06.webp" alt="HIIT-les" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Je kunt ClassPass altijd opzeggen, zonder kosten en zonder opzegtermijn. Doe het minstens 48 uur voor je verlengdatum, en gebruik eerst je credits: die vervallen zodra je abonnement stopt.
 

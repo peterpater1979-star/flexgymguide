@@ -12,7 +12,7 @@ crumb: "ClassPass"
 kicker: "Treningspass"
 ---
 
-<div class="fotobanner smal foto-classpass-gym_07" role="img" aria-label="Gruppetime"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-gym_07 met-img"><img src="/img/foto/classpass-gym_07.webp" alt="Trening på et treningssenter" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass er et treningspass: Du betaler en månedspris og får kreditter i bytte. Dem bruker du på timer og treningssenterbesøk hos partnerstudioer og treningssentre. Slik er du ikke bundet til ett sted eller én idrett.
 

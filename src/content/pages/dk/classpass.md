@@ -12,7 +12,7 @@ crumb: "ClassPass"
 kicker: "Træningspas"
 ---
 
-<div class="fotobanner smal foto-classpass-aerial-yoga_01" role="img" aria-label="Holdtræning"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-aerial-yoga_01 met-img"><img src="/img/foto/classpass-aerial-yoga_01.webp" alt="Aerial yoga-hold" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass er et træningspas: Du betaler et månedligt beløb og får credits til gengæld. Dem bruger du på hold og fitnessbesøg i partnerstudier og fitnesscentre. Så er du ikke bundet til ét sted eller én sportsgren.
 

@@ -10,7 +10,7 @@ crumb: "Crédits ClassPass"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-mat-pilates_04" role="img" aria-label="Cours collectif"><span class="fotocredit">Photo : ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-mat-pilates_04 met-img"><img src="/img/foto/classpass-mat-pilates_04.webp" alt="Cours de Pilates au sol" width="1000" height="667"><span class="fotocredit">Photo : ClassPass</span></div>
 
 Avec ClassPass, tu ne paies pas par cours mais avec des crédits. C’est flexible, mais un peu déroutant au début : le même cours de yoga peut coûter un nombre de crédits différent le lundi matin et le jeudi soir. Voici comment ça marche.
 

@@ -10,7 +10,7 @@ crumb: "Basic-Fit opzeggen"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bankjes en dumbbellrek in de vrijegewichtenruimte bij Basic-Fit" width="1000" height="562"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Je zegt Basic-Fit gratis op via My Basic-Fit, de app of de oranje kiosk in de club. Er geldt een opzegtermijn van 4 weken. Zit je nog in het eerste jaar van een jaarabonnement, dan loopt dat jaar eerst af.
 

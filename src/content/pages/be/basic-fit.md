@@ -9,7 +9,7 @@ crumb: "Basic-Fit"
 kicker: "Aanbieder: sportschoolketen"
 ---
 
-<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Krachtapparaten in een sportzaal bij Basic-Fit" width="1000" height="667"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Basic-Fit heeft meer dan 230 clubs in België, waarvan meer dan 170 dag en nacht open. Basic-Fit zit ook in Nederland, Luxemburg, Frankrijk, Spanje en Duitsland. Je kiest een abonnement (Comfort, Premium of Ultimate) en of je een jaar vastzit of met Flex nergens aan vastzit.
 
@@ -40,7 +40,7 @@ Basic-Fit heeft meer dan 230 clubs in België, waarvan meer dan 170 dag en nacht
 
 Prijzen per 4 weken. Inschrijfkosten bij een jaarabonnement: € 19,99 (Comfort), € 9,99 (Premium) of € 4,99 (Ultimate); bij Flex altijd € 19,99. Een jaarabonnement loopt minimaal 52 weken; daarna zeg je op met 4 weken opzegtermijn. Tot 5 november 2026 krijg je bij een jaarabonnement 4 weken gratis.
 
-<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Rekken en een liftingplatform in de vrijegewichtenruimte" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="jaar">Wat je in een jaar betaalt</h2>
 
@@ -77,7 +77,7 @@ Stap voor stap: [Basic-Fit opzeggen](/be/basic-fit-opzeggen/).
 
 Lees onze stadsgidsen voor [Brussel](/be/brussel/), [Antwerpen](/be/antwerpen/) en [Gent](/be/gent/).
 
-<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bankjes en dumbbellrek in de vrijegewichtenruimte" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="keuze">Basic-Fit of ClassPass?</h2>
 

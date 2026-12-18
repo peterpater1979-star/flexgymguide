@@ -11,7 +11,7 @@ crumb: "ClassPass"
 kicker: "Sportpass"
 ---
 
-<div class="fotobanner smal foto-classpass-reformer_01" role="img" aria-label="Gruppenkurs"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-reformer_01 met-img"><img src="/img/foto/classpass-reformer_01.webp" alt="Reformer-Pilates-Kurs" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür Credits. Die löst du für Kurse und Gym-Besuche in Partnerstudios und Fitnessstudios ein. So bist du nicht an einen Ort oder eine Sportart gebunden.
 

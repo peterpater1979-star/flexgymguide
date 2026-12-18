@@ -11,7 +11,7 @@ crumb: "ClassPass-credits"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-bungee_01" role="img" aria-label="Holdtræning"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-bungee_01 met-img"><img src="/img/foto/classpass-bungee_01.webp" alt="Bungee fitness-hold" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Med ClassPass betaler du ikke pr. hold, men med credits. Det er fleksibelt, men kan være forvirrende i starten: Det samme yogahold kan koste et andet antal credits mandag morgen end torsdag aften. Sådan fungerer det.
 

@@ -9,7 +9,7 @@ crumb: "Prueba de ClassPass"
 kicker: "Guía"
 ---
 
-<div class="fotobanner smal foto-classpass-mat-pilates_02" role="img" aria-label="Clase dirigida"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-mat-pilates_02 met-img"><img src="/img/foto/classpass-mat-pilates_02.webp" alt="Clase de Pilates en esterilla" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Los nuevos miembros pueden probar ClassPass primero. Visitas varios estudios y gimnasios, cada uno una vez. En España tienes ahora 14 días gratis con 10 entrenamientos. En otros países la oferta puede ser distinta; siempre la ves al registrarte.
 

@@ -11,7 +11,7 @@ crumb: "Si opp ClassPass"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-cycling_02" role="img" aria-label="Gruppetime"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-cycling_02 met-img"><img src="/img/foto/classpass-cycling_02.webp" alt="Spinningtime" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Du kan alltid si opp ClassPass, uten gebyr og uten oppsigelsestid. Gjør det minst 48 timer før fornyelsesdatoen din, og bruk kredittene først: de forsvinner når abonnementet ditt stopper.
 

@@ -11,7 +11,7 @@ kicker: "Proveedor: gimnasio económico"
 zoekwoorden: "basic fit sin permanencia, basic fit flex, mcfit españa"
 ---
 
-<div class="fotobanner smal foto-basic-fit" role="img" aria-label="Gimnasio"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Máquinas de fuerza en una sala de entrenamiento en Basic-Fit" width="1000" height="667"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Basic-Fit es una cadena de gimnasios económica con clubes en toda España. Basic-Fit también tiene clubes en Francia, Bélgica, Países Bajos, Luxemburgo y Alemania. Eliges una cuota (Comfort, Premium o Ultimate), con contrato anual o con Flex, sin permanencia.
 
@@ -82,7 +82,7 @@ Precios cada 4 semanas. El contrato anual dura al menos 52 semanas; después te 
 - Ten en cuenta la inscripción: es distinta por cuota.
 - Si vas a pausar en verano, mira si te compensa Ultimate (congelar incluido).
 
-<div class="fotobanner smal foto-basic-fit-pagina" role="img" aria-label="Gimnasio"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks y plataforma de levantamiento en la zona de peso libre" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="pausar">Pausar y darse de baja</h2>
 
@@ -93,7 +93,7 @@ Precios cada 4 semanas. El contrato anual dura al menos 52 semanas; después te 
 
 Lee nuestras guías de ciudad: [Madrid](/es/madrid/), [Barcelona](/es/barcelona/), [Valencia](/es/valencia/), [Sevilla](/es/sevilla/), [Málaga](/es/malaga/), [Alicante](/es/alicante/), [Bilbao](/es/bilbao/), [Palma de Mallorca](/es/palma-de-mallorca/), [Murcia](/es/murcia/) y [Zaragoza](/es/zaragoza/).
 
-<div class="fotobanner smal foto-basic-fit-pagina-2" role="img" aria-label="Gimnasio"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bancos y rack de mancuernas en la zona de peso libre" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="eleccion">¿Basic-Fit, Fitness Park o ClassPass?</h2>
 

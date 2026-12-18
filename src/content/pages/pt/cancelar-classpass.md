@@ -10,7 +10,7 @@ crumb: "Cancelar o ClassPass"
 kicker: "Guia"
 ---
 
-<div class="fotobanner smal foto-classpass-mat-pilates_01" role="img" aria-label="Aula de grupo"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-mat-pilates_01 met-img"><img src="/img/foto/classpass-mat-pilates_01.webp" alt="Aula de Pilates no solo" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Podes cancelar o ClassPass a qualquer momento, sem custos e sem pré-aviso. Fá-lo pelo menos 48 horas antes da tua data de renovação e usa primeiro os teus créditos: perdem-se assim que a tua subscrição termina.
 

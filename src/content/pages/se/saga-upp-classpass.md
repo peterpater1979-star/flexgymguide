@@ -11,7 +11,7 @@ crumb: "Säga upp ClassPass"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-classpass-barre_03" role="img" aria-label="Gruppträning"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-classpass-barre_03 met-img"><img src="/img/foto/classpass-barre_03.webp" alt="Barreklass" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 Du kan alltid säga upp ClassPass, utan avgift och utan uppsägningstid. Gör det minst 48 timmar före ditt förnyelsedatum, och använd dina krediter först: de försvinner när ditt abonnemang tar slut.
 
