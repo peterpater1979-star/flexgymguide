@@ -10,7 +10,7 @@ crumb: "FitX"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-<div class="fotobanner smal foto-fitx" role="img" aria-label="Gewichtebereich in einem FitX-Studio"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 60%"><img src="/img/foto/fitx.webp" alt="Freihantelbereich im FitX Gelsenkirchen-Hessler" width="900" height="600"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
 
 FitX ist eine günstige Fitnesskette mit 115 Studios in Deutschland. Es gibt nur eine Mitgliedschaft, und die gilt in allen Studios. Die Studios sind rund um die Uhr geöffnet, und Kurse mit Coaches sind im Preis enthalten.
 
@@ -86,7 +86,7 @@ Zum Vergleich, auch monatlich kündbar (erstes Jahr, Dezember 2026): [JOHN REED]
 - Rechne im ersten Monat mit 58 €.
 - Unter 18? Dann schließt du den Vertrag im Studio ab, mit Zustimmung deiner Eltern.
 
-<div class="fotobanner smal foto-fitx-pagina" role="img" aria-label="Spinning-Studio bei FitX"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 50%"><img src="/img/foto/fitx-pagina.webp" alt="Kursraum für Gruppenkurse im FitX Berlin-Spandau" width="1000" height="666" loading="lazy"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
 
 <h2 id="ausprobieren">Ausprobieren, Alter und Pause</h2>
 
@@ -99,6 +99,8 @@ Zum Vergleich, auch monatlich kündbar (erstes Jahr, Dezember 2026): [JOHN REED]
 | **Zugang** | Mit einem persönlichen Zutrittsmedium, das auch für den Spind gilt |
 
 <p class="klein">Quelle: <a href="https://www.fitx.de/probetraining">fitx.de/probetraining</a> und <a href="https://www.fitx.de/unternehmen/agb">AGB von FitX</a> (November 2026).</p>
+
+<div class="fotobanner smal met-img" style="--pos: center 55%"><img src="/img/foto/fitx-duisburg-freihantelbereich.webp" alt="Racks und Hebebühnen im Freihantelbereich eines FitX Studios in Duisburg-Hafen" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
 
 <h2 id="kuendigen">Vertrag und Kündigung</h2>
 
@@ -181,6 +183,16 @@ Du kannst ClassPass 1 Monat gratis mit 10 Workouts testen.
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/classpass/">ClassPass ansehen</a>
 </div>
+
+<h2 id="fotos">Fotos aus den Studios</h2>
+
+<div class="galerie">
+<img src="/img/foto/fitx-galerie-laufband-cardio.webp" alt="Lächelnde Frau auf dem Laufband im Cardiobereich eines FitX Studios" width="800" height="533" loading="lazy">
+<img src="/img/foto/fitx-galerie-rudergeraet.webp" alt="Ältere Frau am Rudergerät im Cardiobereich" width="800" height="533" loading="lazy">
+<img src="/img/foto/fitx-galerie-kurswelt-classx.webp" alt="Gruppenkurs mit Gleichgewichtsübungen in der Kurswelt classx" width="800" height="533" loading="lazy">
+<img src="/img/foto/fitx-galerie-lady-gym-plank.webp" alt="Drei Frauen beim Unterarmstütz auf Matten im Lady-Gym-Bereich" width="800" height="533" loading="lazy">
+</div>
+<p class="klein">Fotos: FitX Deutschland GmbH</p>
 
 ## Häufige Fragen
 

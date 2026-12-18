@@ -10,7 +10,7 @@ crumb: "FitX kündigen"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-fitx" role="img" aria-label="Gewichtebereich in einem FitX-Studio"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
+<div class="fotobanner smal met-img" style="--pos: center 60%"><img src="/img/foto/fitx.webp" alt="Freihantelbereich in einem FitX Studio" width="900" height="600"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
 
 Du kündigst FitX in Textform oder in der FitX-App. Neue Verträge haben keine Mindestlaufzeit von 12 Monaten: Du kannst jederzeit mit einem Monat Frist kündigen.
 
@@ -34,6 +34,8 @@ Du kündigst FitX in Textform oder in der FitX-App. Neue Verträge haben keine M
 
 - **Jederzeit.** Neue Verträge laufen jeweils einen Monat und sind jederzeit mit einem Monat Frist kündbar. Eine Mindestlaufzeit von 12 Monaten gibt es nicht.
 - **Umzug.** Ziehst du um und gibt es kein FitX-Studio im Umkreis von 20 km, kannst du mit einem Monat Frist kündigen. Mehr in [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
+
+<div class="fotobanner smal met-img" style="--pos: center 40%"><img src="/img/foto/fitx-galerie-kurswelt-classx.webp" alt="Gruppenkurs mit Gleichgewichtsübungen in der Kurswelt classx" width="800" height="533" loading="lazy"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
 
 <h2 id="ruhezeit">Ruhezeit statt Kündigung?</h2>
 
