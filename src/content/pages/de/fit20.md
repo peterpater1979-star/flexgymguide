@@ -148,5 +148,4 @@ Auf fit20.com ist ein Studio in Dortmund gelistet; Ottobrunn bei München ist an
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/dortmund/">Training in Dortmund</a>
-<a class="knop knop-rand" href="https://www.fit20.com/de/studios">Zur Website von fit20</a>
 </div>
