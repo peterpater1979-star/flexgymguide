@@ -45,7 +45,7 @@ Los créditos que no usas pasan al mes siguiente, hasta el número de créditos 
 </div>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-creditos-classpass">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-creditos-classpass">Prueba 1 mes gratis con 10 sesiones</a>
 </div>
 
 <h2 id="precio">Por qué una clase cuesta más que otra</h2>
@@ -136,7 +136,7 @@ Recuperas tus créditos, pero pagas una penalización. Pasa si cancelas con meno
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-creditos-classpass">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-creditos-classpass">Prueba 1 mes gratis con 10 sesiones</a>
 <a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
 <a class="knop knop-rand" href="/es/cancelar-classpass/">Cancelar o pausar ClassPass</a>
 <a class="knop knop-rand" href="/es/classpass-de-viaje/">ClassPass de viaje</a>

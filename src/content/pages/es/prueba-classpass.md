@@ -11,7 +11,7 @@ kicker: "Guía"
 
 <div class="fotobanner smal foto-classpass-mat-pilates_02 met-img"><img src="/img/foto/classpass-mat-pilates_02.webp" alt="Clase de Pilates en esterilla" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
-Los nuevos miembros pueden probar ClassPass primero. Visitas varios estudios y gimnasios, cada uno una vez. En España tienes ahora 14 días gratis con 10 entrenamientos. En otros países la oferta puede ser distinta; siempre la ves al registrarte.
+Los nuevos miembros pueden probar ClassPass primero. Visitas varios estudios y gimnasios, cada uno una vez. En España tienes ahora 1 mes gratis con 10 entrenamientos. En otros países la oferta puede ser distinta; siempre la ves al registrarte.
 
 <h2 id="resumen">En resumen</h2>
 
@@ -19,12 +19,12 @@ Los nuevos miembros pueden probar ClassPass primero. Visitas varios estudios y g
 | --- | --- |
 | **Para quién** | Solo nuevos miembros, una vez por persona |
 | **Qué recibes** | En España, 10 entrenamientos, una vez por estudio. Lo que no uses caduca al final |
-| **Cuánto dura** | En España, 14 días |
+| **Cuánto dura** | En España, 1 mes (por ahora) |
 | **¿Gratis?** | En España, sí. En algunas otras zonas es un descuento en tu primer periodo |
 | **Después** | Pasas automáticamente a un plan mensual que varía según la ciudad: en Madrid ahora 37 créditos por 59 € al mes, en Valencia 30 créditos por 49 € |
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-prueba-classpass">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-prueba-classpass">Prueba 1 mes gratis con 10 sesiones</a>
 </div>
 
 <h2 id="reglas">Las reglas</h2>
@@ -69,7 +69,7 @@ Si cancelas durante la prueba, la cancelación es inmediata. Pierdes los entrena
 <details open>
 <summary>¿La prueba es gratis de verdad?</summary>
 
-En España, sí: 14 días con 10 entrenamientos, sin coste si cancelas a tiempo. En algunas otras zonas es un descuento en tu primer periodo en vez de una prueba gratuita. Ves lo que recibes al registrarte.
+En España, sí: ahora 1 mes con 10 entrenamientos, sin coste si cancelas a tiempo. En algunas otras zonas es un descuento en tu primer periodo en vez de una prueba gratuita. Ves lo que recibes al registrarte.
 
 </details>
 
@@ -99,7 +99,7 @@ No. ClassPass no tiene descuento para estudiantes. Algunas empresas sí ofrecen 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/creditos-classpass/">Los créditos de ClassPass</a>
 <a class="knop knop-rand" href="/es/cancelar-classpass/">Cancelar o pausar ClassPass</a>
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-prueba-classpass">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-prueba-classpass">Prueba 1 mes gratis con 10 sesiones</a>
 <a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
 <a class="knop knop-rand" href="/es/classpass-de-viaje/">ClassPass de viaje</a>
 </div>

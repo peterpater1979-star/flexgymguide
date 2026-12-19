@@ -98,7 +98,7 @@ Vooral kleinere studio's en personal training. In Arnhem zelf onder andere krach
 
 [Bekijk de studio's in Arnhem op ClassPass.](https://classpass.com/search/arnhem/fitness-classes/3skPJ5A6cqV)
 
-In Arnhem kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
+In Arnhem kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst een maand gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 - Studio's in Arnhem en de regio: krachttraining, boksen, aerial, dans, bootcamp, yoga en aikido
 
@@ -126,7 +126,7 @@ Basic-Fit is een voordelige sportschoolketen met meer dan 250 clubs in Nederland
 
 <h2 id="proberen">ClassPass proberen in Arnhem</h2>
 
-Nieuw bij ClassPass? Je begint met 14 dagen gratis en 10 work-outs.
+Nieuw bij ClassPass? Je begint met een maand gratis en 10 work-outs.
 
 1. **Meld je aan.** Bij het aanmelden zie je het proefaanbod.
 2. **Boek je work-outs.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld boksen bij YOU The Gym, aerial bij Aerial Studio en yoga bij Room4 Yoga in Velp.

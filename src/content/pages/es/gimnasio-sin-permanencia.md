@@ -41,11 +41,11 @@ Con un pase deportivo no te atas a un solo gimnasio. Reservas clases o sesiones 
 Recibes cada mes créditos para clases y sesiones de gimnasio. Cancelas cuando quieras, y tu plan también funciona cuando viajas.
 
 - **Plan estándar:** 30 créditos por 49 € al mes en la mayoría de ciudades, 37 créditos por 59 € en Madrid y Barcelona. Hay planes más pequeños y más grandes en la app. Lee [Los créditos de ClassPass](/es/creditos-classpass/).
-- **Pruébalo primero:** 14 días gratis con 10 sesiones, para nuevos miembros. Lee [Probar ClassPass gratis](/es/prueba-classpass/).
+- **Pruébalo primero:** 1 mes gratis con 10 sesiones, para nuevos miembros. Lee [Probar ClassPass gratis](/es/prueba-classpass/).
 - **Darse de baja:** en cualquier momento, antes de la renovación. Lee [Cancelar o pausar ClassPass](/es/cancelar-classpass/).
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-gimnasio-sin-permanencia">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-gimnasio-sin-permanencia">Prueba 1 mes gratis con 10 sesiones</a>
 <a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
 </div>
 

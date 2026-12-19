@@ -91,12 +91,12 @@ There is no single ClassPass price. Every city has its own standard plan, and ar
 | City | Standard plan | Range of plans |
 | --- | --- | --- |
 | **[London](/uk/classpass-london/)** | £69 for 52 credits | £15 (9 credits) to £249 (201 credits) |
-| **[Brighton](/uk/classpass-brighton/)** | £49 for 36 credits | £15 (9 credits) to £149 (115 credits) |
+| **[Brighton](/uk/classpass-brighton/)** | £55 for 41 credits | £15 (9 credits) to £149 (115 credits) |
 | **[Ireland](/ie/classpass/)** | €49 for 33 credits | €13 (7 credits) to €169 (125 credits) |
 | **[Amsterdam](/nl/classpass-amsterdam/)** | €69 for 47 credits | €19 (11 credits) to €199 (140 credits) |
 | **[Berlin](/de/classpass-berlin/)** | €59 for 42 credits | €19 to €199 |
 | **[Vienna](/at/classpass-wien/)** | €49 for 35 credits | €15 to €89 |
-| **[Paris](/fr/classpass-paris/)** | €75 for 47 credits | €19 to €199 |
+| **[Paris](/fr/classpass-paris/)** | €79 for 52 credits | €19 to €199 |
 | **[Lyon](/fr/classpass-lyon/), [Toulouse](/fr/classpass-toulouse/), [Nice](/fr/classpass-nice/)** | €59 for 37 credits | €19 to €199 |
 | **[Madrid](/es/classpass-madrid/)** | €59 for 37 credits | €19 (11 credits) to €199 (144 credits) |
 | **[Valencia](/es/classpass-valencia/)** | €49 for 30 credits | |
@@ -200,7 +200,7 @@ They roll over to the next month, up to the number of credits in your next month
 <details>
 <summary>How much is ClassPass per month?</summary>
 
-It depends on your city. The standard plan is for example £69 in London, €69 in Amsterdam, €59 in Berlin and Madrid and €75 in Paris (December 2026). Every city also has smaller and bigger plans, from about €15–19 up to €199 a month. See the table above.
+It depends on your city. The standard plan is for example £69 in London, €69 in Amsterdam, €59 in Berlin and Madrid and €79 in Paris (December 2026). Every city also has smaller and bigger plans, from about €15–19 up to €199 a month. See the table above.
 
 </details>
 

@@ -30,7 +30,7 @@ Werk of studeer je tijdelijk in Eindhoven? Dan hoef je geen jaarcontract te teke
 Met ClassPass krijg je elke maand credits voor lessen en gymbezoeken bij studio's door heel Eindhoven. Je zit nergens aan vast: je zegt op wanneer je wilt, en je traint door tot het einde van je maand. Welke studio's er zijn, van reformer-pilates tot kickboksen, zie je op [ClassPass in Eindhoven](/nl/eindhoven/#classpass).
 
 - **Abonnement in Eindhoven:** het standaardabonnement is 40 credits voor € 59 per maand. Er zijn kleinere en grotere abonnementen; die zie je in de app. Zie [ClassPass-credits uitgelegd](/nl/classpass-credits/).
-- **Eerst proberen:** 14 dagen gratis met 10 work-outs. Lees [ClassPass gratis proberen](/nl/classpass-proefperiode/).
+- **Eerst proberen:** 1 maand gratis met 10 work-outs. Lees [ClassPass gratis proberen](/nl/classpass-proefperiode/).
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>

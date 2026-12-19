@@ -109,7 +109,7 @@ Os preços e as condições mudam com frequência. Confirma sempre a situação 
 | **Tipo** | Passe desportivo com créditos | Cadeia de ginásios low-cost | Clube de fitness premium | Ginásio com aulas de grupo |
 | **Preço** | Plano padrão 59 € por mês (37 créditos) | Classic 5,99 € por semana | Só é dado quando visitas o clube | Depende do ginásio |
 | **Fidelização** | Nenhuma, cancelas quando quiseres | Sem fidelização | Pergunta no clube | Sem fidelização |
-| **Experimentar** | <span class="ja" aria-hidden="true">✓</span> 14 dias grátis, 10 treinos | Pergunta no ginásio | <span class="ja" aria-hidden="true">✓</span> Treino experimental de um dia | Entrada avulso 11,90 € |
+| **Experimentar** | <span class="ja" aria-hidden="true">✓</span> 1 mês grátis, 10 treinos | Pergunta no ginásio | <span class="ja" aria-hidden="true">✓</span> Treino experimental de um dia | Entrada avulso 11,90 € |
 | **No estrangeiro** | <span class="ja" aria-hidden="true">✓</span> Sim, em 31 países | <span class="nee" aria-hidden="true">✗</span> Só em Portugal | Também na Alemanha, Áustria, Suíça e Grécia | Com PRIME também em Espanha |
 | **Saber mais** | [Tudo sobre o ClassPass](/pt/classpass/) | [Tudo sobre a Element Gyms](/pt/element-gyms/) | [Tudo sobre o Holmes Place](/pt/holmes-place/) | [Tudo sobre o VivaGym](/pt/vivagym/) |
 
@@ -140,7 +140,7 @@ Por enquanto uma oferta pequena, sobretudo ginásios e treino de força. Vê na 
 
 - Créditos todos os meses para aulas e treinos
 - Plano padrão: 37 créditos por 59 € por mês
-- 14 dias grátis com 10 treinos para experimentar
+- 1 mês grátis com 10 treinos para experimentar
 - Funciona também em mais de 2.500 cidades em 31 países
 
 ### Atenção

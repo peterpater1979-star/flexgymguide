@@ -33,12 +33,12 @@ kicker: "Guía Madrid"
 Con ClassPass recibes cada mes créditos para clases y sesiones de gimnasio en estudios de todo Madrid. No te atas a nada: cancelas cuando quieras y sigues entrenando hasta el final de tu mes.
 
 - **Plan en Madrid:** el plan estándar es de 37 créditos por 59 € al mes. Hay planes más pequeños y más grandes en la app. Mira [Los créditos de ClassPass](/es/creditos-classpass/).
-- **Pruébalo primero:** 14 días gratis con 10 entrenamientos. Lee [Probar ClassPass gratis](/es/prueba-classpass/).
+- **Pruébalo primero:** 1 mes gratis con 10 entrenamientos. Lee [Probar ClassPass gratis](/es/prueba-classpass/).
 - **Pausar:** al cancelar, ClassPass suele ofrecer una pausa gratis. Lee [Cancelar o pausar ClassPass](/es/cancelar-classpass/).
 - **¿Viajas mucho?** Tu plan también funciona en otras ciudades. Lee [ClassPass de viaje](/es/classpass-de-viaje/).
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-gimnasio-sin-permanencia-madrid">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-gimnasio-sin-permanencia-madrid">Prueba 1 mes gratis con 10 sesiones</a>
 <a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
 </div>
 
@@ -107,7 +107,7 @@ Además de Basic-Fit, tres cadenas con clubes en Madrid funcionan sin contrato d
 - Suma la inscripción o matrícula a las cuotas: en algunos gimnasios es casi una cuota extra.
 - Mira si pagas al mes o cada 4 semanas (13 veces al año).
 - Comprueba el preaviso: de 3 días (Urban Sports Club) a 4 semanas (Basic-Fit, Fitness Park).
-- Prueba antes: ClassPass tiene 14 días gratis, muchos gimnasios un pase de un día.
+- Prueba antes: ClassPass tiene ahora 1 mes gratis, muchos gimnasios un pase de un día.
 - Pregunta si puedes pausar: Dreamfit no tiene pausa, Basic-Fit sí (2,99 € cada 4 semanas).
 
 <h2 id="sueltas">Clases sueltas y bonos</h2>

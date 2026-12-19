@@ -187,7 +187,7 @@ Prices and terms change regularly. Always check the latest details with the prov
 | **How it works** | Monthly credits for classes and gym visits | Membership with access to clubs at your tier or below | Membership at your home gym, classes included. Ultimate adds access to other gyms | Membership at your home gym, classes included at most gyms |
 | **Locations in London** | Studios and gyms across the city | 17 clubs (25 in total) | 87 gyms (over 260 in the UK) | 90 gyms (over 450 in the UK) |
 | **Cancelling** | Change or cancel any time | One calendar month's notice to end at your minimum term; after that, cancel any time with one month's notice. Cancel within 7 days of joining at no cost | No contract on monthly plans. Saver plans run 9 or 12 months | No contract, cancel any time |
-| **Try it first** | <span class="ja" aria-hidden="true">✓</span> 14 days free, 10 workouts | Guest pass | Day pass | – |
+| **Try it first** | <span class="ja" aria-hidden="true">✓</span> 1 month free, 10 workouts | Guest pass | Day pass | – |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> Yes, in 31 countries | <span class="nee" aria-hidden="true">✗</span> No, UK clubs only | <span class="nee" aria-hidden="true">✗</span> No, UK gyms only | – |
 | **Find out more** | [All about ClassPass](/uk/classpass/) | [All about Fitness First](/uk/fitness-first/) | [All about The Gym Group](/uk/the-gym-group/) | [All about PureGym](/uk/puregym/) |
 
@@ -218,7 +218,7 @@ A huge choice, spread across the whole city, from HIIT at Barry's and 1Rebel to 
 
 - Monthly credits for classes and gym visits
 - Standard plan in London: 52 credits for £69 a month
-- 14 days free with 10 workouts to try it out
+- 1 month free with 10 workouts to try it out
 - Studios all over London, from yoga to boxing
 - Use it in more than 2,500 other cities in 31 countries
 

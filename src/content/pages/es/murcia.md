@@ -22,10 +22,10 @@ kicker: "Guía de ciudad Murcia"
 
 ### ClassPass
 
-Entrenamiento en grupo y EMS con una sola suscripción de créditos. La oferta es pequeña, pero tu plan vale también en otras ciudades. Cancelas cuando quieras, y pruebas 14 días gratis con 10 sesiones.
+Entrenamiento en grupo y EMS con una sola suscripción de créditos. La oferta es pequeña, pero tu plan vale también en otras ciudades. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-murcia">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-murcia">Prueba 1 mes gratis con 10 sesiones</a>
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>
 </div>
 
@@ -86,7 +86,7 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 | **Tipo** | Gimnasio económico | Gimnasio con clases colectivas | Pase deportivo con créditos |
 | **Precio** | Desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 € | Sin permanencia Classic 37 €, Ultimate 57 € cada 4 semanas; con permanencia desde 27 € | Plan estándar 49 € al mes (30 créditos) |
 | **Permanencia** | Un año, o Flex con 4 semanas de preaviso | Con o sin permanencia | Ninguna, cancelas cuando quieras |
-| **Probar** | Según el club | Según el club | <span class="ja" aria-hidden="true">✓</span> 14 días gratis, 10 sesiones |
+| **Probar** | Según el club | Según el club | <span class="ja" aria-hidden="true">✓</span> 1 mes gratis, 10 sesiones |
 | **Más información** | [Todo sobre Basic-Fit](/es/basic-fit/) | [Todo sobre Fitness Park](/es/fitness-park/) | [Todo sobre ClassPass](/es/classpass/) |
 
 <p class="klein">Precios de octubre y noviembre de 2026. Basic-Fit: precios nacionales en España. Fitness Park: precios del club Madrid Príncipe Pío, que pueden variar según el club.</p>
@@ -178,7 +178,7 @@ Con ClassPass recibes créditos cada mes para reservar clases y sesiones de gimn
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-murcia">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-murcia">Prueba 1 mes gratis con 10 sesiones</a>
 <a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
 </div>
 

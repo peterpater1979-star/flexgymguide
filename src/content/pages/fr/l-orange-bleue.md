@@ -198,7 +198,7 @@ Aussi des coachs dans la salle, avec des cours en petits groupes, et une formule
 
 ### ClassPass
 
-Sans engagement, idéal si tu aimes varier les studios. Tu peux tester 10 séances gratuites en 14 jours.
+Sans engagement, idéal si tu aimes varier les studios. Tu peux tester 10 séances gratuites pendant un mois.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>

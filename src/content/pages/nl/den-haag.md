@@ -172,7 +172,7 @@ Flex kost je in Den Haag ongeveer € 130 per jaar extra bij Basic-Fit en zo'n �
 
 ## ClassPass in Den Haag
 
-In Den Haag kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
+In Den Haag kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst een maand gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 <details class="lees-meer">
 <summary>Lees meer</summary>

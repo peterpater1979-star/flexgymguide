@@ -20,7 +20,7 @@ Utrecht heeft op ClassPass een groot aanbod, met de Oudegracht en de buurt rond 
 | | ClassPass in Utrecht |
 | --- | --- |
 | **Prijs per maand** | Standaardabonnement € 59 per maand (40 credits) |
-| **Uitproberen** | 14 dagen gratis, 10 workouts |
+| **Uitproberen** | 1 maand gratis, 10 workouts |
 | **Waar** | In de hele stad, van de binnenstad en het station tot Lombok, Oost, Zuilen, Overvecht, Rivierenwijk en Leidsche Rijn, plus Bilthoven, Maarssen, De Meern en Zeist |
 | **Wat je kunt doen** | Yoga en hot yoga, (reformer-)pilates, barre, spinning, HIIT, HYROX, boksen, vechtsport, paaldans, hardlopen, buiten bootcampen en open gym |
 

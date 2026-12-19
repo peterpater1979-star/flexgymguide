@@ -24,10 +24,10 @@ kicker: "Guide ville Bayonne"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. 14 jours gratuits avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bayonne">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bayonne">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -123,7 +123,7 @@ En ville, AOC Yoga (rue de Gramont, yoga en français et en anglais). L’essent
 - Ceux qui veulent alterner yoga, Pilates et boxe sans s’engager dans un seul lieu
 - Ceux qui se déplacent entre Bayonne, Biarritz et Anglet
 
-À Bayonne, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+À Bayonne, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer un mois gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 
 ### À savoir
 
@@ -133,7 +133,7 @@ En ville, AOC Yoga (rue de Gramont, yoga en français et en anglais). L’essent
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bayonne">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bayonne">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 
@@ -145,7 +145,7 @@ En ville, AOC Yoga (rue de Gramont, yoga en français et en anglais). L’essent
 
 <h2 id="essai">Essayer ClassPass à Bayonne</h2>
 
-Nouveau sur ClassPass ? Tu commences par un essai gratuit de 14 jours avec 10 séances.
+Nouveau sur ClassPass ? Tu commences par un essai gratuit d’un mois avec 10 séances.
 
 1. **Inscris-toi** via le bouton ClassPass plus haut. Tu vois l’offre d’essai au moment de t’inscrire.
 2. **Réserve tes séances.** Tu peux aller une fois dans chaque studio ou salle, par exemple un cours chez AOC Yoga à Bayonne, un chez YOGANG et un chez QG Boxing Gym à Biarritz.

@@ -19,7 +19,7 @@ Amsterdam heeft op ClassPass een heel groot aanbod, verspreid over de hele stad.
 | | ClassPass in Amsterdam |
 | --- | --- |
 | **Prijs per maand** | Standaardabonnement € 69 per maand (47 credits), zes abonnementen van € 19 tot € 199 |
-| **Uitproberen** | 14 dagen gratis, 10 workouts |
+| **Uitproberen** | 1 maand gratis, 10 workouts |
 | **Waar** | In de hele stad, van het Centrum en de Jordaan tot De Pijp, Oost, Zuid en Noord |
 | **Wat je kunt doen** | Pilates, yoga, spinning, roeien, HIIT, bootcamp, boksen, vechtsport, dansen, hardlopen, buitensporten en open gym |
 

@@ -49,7 +49,7 @@ Bei Fitness First zahlst du für die monatliche Kündbarkeit 3 € pro Woche meh
 Mit ClassPass bekommst du jeden Monat Credits für Kurse und Gym-Besuche in Studios in ganz Wien, von Mariahilf bis zur Inneren Stadt. Du bist an nichts gebunden: Du kündigst, wann du willst, und trainierst bis zum Ende deines Monats weiter.
 
 - **Abo in Wien:** Das Standardabo hat 35 Credits für 49 € im Monat. Es gibt kleinere und größere Abos, die du in der App siehst. Mehr dazu in [ClassPass-Credits erklärt](/de/classpass-credits/).
-- **Erst ausprobieren:** 14 Tage kostenlos mit 10 Workouts, jeweils einmal pro Studio. Die Workouts verfallen am Ende des Testzeitraums; vorher bekommst du eine Erinnerung per E-Mail. Lies [ClassPass kostenlos testen](/de/classpass-probezeit/).
+- **Erst ausprobieren:** 1 Monat kostenlos mit 10 Workouts, jeweils einmal pro Studio. Die Workouts verfallen am Ende des Testzeitraums; vorher bekommst du eine Erinnerung per E-Mail. Lies [ClassPass kostenlos testen](/de/classpass-probezeit/).
 - **Pausieren:** Beim Kündigen bietet ClassPass oft eine kostenlose Pause an. Lies [ClassPass kündigen oder pausieren](/de/classpass-kuendigen/).
 
 <div class="knoppen">
@@ -152,7 +152,7 @@ In Wien 3 € pro Woche mehr als mit 12 Monaten Laufzeit, also 156 € im Jahr (
 <details>
 <summary>Kann ich ClassPass in Wien kostenlos testen?</summary>
 
-Ja, 14 Tage mit 10 Workouts. Danach läuft das Abo mit 35 Credits für 49 € im Monat weiter, wenn du nicht vorher kündigst.
+Ja, derzeit 1 Monat mit 10 Workouts. Danach läuft das Abo mit 35 Credits für 49 € im Monat weiter, wenn du nicht vorher kündigst.
 
 </details>
 

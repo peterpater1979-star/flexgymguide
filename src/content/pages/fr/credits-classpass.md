@@ -82,14 +82,14 @@ Quelques astuces pour réserver et annuler sans souci :
 
 <h2 id="formules">Combien coûtent les formules ?</h2>
 
-Le prix dépend de la ville. À Paris, il y a six formules et l’abonnement standard est à 75 € pour 47 crédits :
+Le prix dépend de la ville. À Paris, il y a six formules et l’abonnement standard est à 79 € pour 52 crédits :
 
 | Formule à Paris | Par mois | Prix du crédit |
 | --- | --- | --- |
 | **11 crédits** | 19 € | 1,73 € |
 | **29 crédits** | 49 € | 1,69 € |
-| **47 crédits** (standard) | 75 € | 1,60 € |
-| **82 crédits** | 119 € | 1,45 € |
+| **52 crédits** (standard) | 79 € | 1,52 € |
+| **87 crédits** | 125 € | 1,44 € |
 | **103 crédits** | 149 € | 1,45 € |
 | **140 crédits** | 199 € | 1,42 € |
 
@@ -132,7 +132,7 @@ Tu récupères tes crédits, mais tu paies des frais. C’est le cas si tu annul
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-credits-classpass">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-credits-classpass">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 <a class="knop knop-rand" href="/fr/resilier-classpass/">Résilier ou suspendre ClassPass</a>
 <a class="knop knop-rand" href="/fr/classpass-en-voyage/">ClassPass en voyage</a>

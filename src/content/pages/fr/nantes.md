@@ -22,10 +22,10 @@ kicker: "Guide ville Nantes"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans de nombreux studios de la ville : yoga, pilates, boxe, salle et plus. Aussi valable à l’étranger. 14 jours gratuits avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans de nombreux studios de la ville : yoga, pilates, boxe, salle et plus. Aussi valable à l’étranger. un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-nantes">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-nantes">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -202,12 +202,12 @@ Quelques studios par sport, entre autres :
 - **Ouest : Jamet, Dervallières et Saint-Herblain:** Yoga ashtanga et HIIT chez Jamet sporting club, course à pied avec GPC Coaching aux Dervallières, yoga avec Elsa Duneigre et accès à la salle chez Ethik Sport Club à Saint-Herblain.
 - **Autour de Nantes:** Swedish Fit à Saint-Sébastien-sur-Loire et à La Chapelle-sur-Erdre, cycling chez Ô35 à La Chapelle-sur-Erdre, cycling et renforcement chez Wake Up Form et krav-maga chez AK44SD aux Sorinières, et cycling et accès à la salle chez L’Orange bleue à Bouguenais.
 
-À Nantes, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+À Nantes, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer un mois gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-nantes">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-nantes">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

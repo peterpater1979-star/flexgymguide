@@ -23,10 +23,10 @@ En Barcelona tienes dos pases deportivos, ClassPass y Urban Sports Club, con est
 
 ### ClassPass
 
-Yoga, Pilates, fuerza y barre del Eixample a Poblenou y Gràcia, con una suscripción de créditos. Cancelas cuando quieras, y pruebas 14 días gratis con 10 sesiones.
+Yoga, Pilates, fuerza y barre del Eixample a Poblenou y Gràcia, con una suscripción de créditos. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-barcelona">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-barcelona">Prueba 1 mes gratis con 10 sesiones</a>
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>
 </div>
 
@@ -209,7 +209,7 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 | **Tipo** | Pase deportivo con créditos | Gimnasio económico | Gimnasio con clases colectivas | Gimnasio con clases colectivas |
 | **Precio** | Plan estándar 59 € al mes (37 créditos) | Desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 € | Sin permanencia Classic 37 €, Ultimate 57 € cada 4 semanas; con permanencia desde 27 € | ONE 28,90 €, FLEX 34,90 €, PRIME 37,90 € al mes |
 | **Permanencia** | Ninguna, cancelas cuando quieras | Un año, o Flex con 4 semanas de preaviso | Con o sin permanencia | Sin permanencia |
-| **Probar** | <span class="ja" aria-hidden="true">✓</span> 14 días gratis, 10 sesiones | Según el club | Según el club | Pase de un día 11,90 € |
+| **Probar** | <span class="ja" aria-hidden="true">✓</span> 1 mes gratis, 10 sesiones | Según el club | Según el club | Pase de un día 11,90 € |
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Sí, en 31 países | Con Premium o Ultimate, en todos los clubes de 6 países | Más de 300 clubes en Francia | Con PRIME también en Portugal |
 | **Más información** | [Todo sobre ClassPass](/es/classpass/) | [Todo sobre Basic-Fit](/es/basic-fit/) | [Todo sobre Fitness Park](/es/fitness-park/) | [Todo sobre VivaGym](/es/vivagym/) |
 
@@ -227,7 +227,7 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 
 ## ClassPass en Barcelona
 
-En Barcelona, el plan estándar cuesta 59 € al mes por 37 créditos, y puedes probar 14 días gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
+En Barcelona, el plan estándar cuesta 59 € al mes por 37 créditos, y ahora puedes probar 1 mes gratis con 10 sesiones. Cuántos créditos cuesta una clase depende del estudio y de la hora: lo explicamos en [Los créditos de ClassPass](/es/creditos-classpass/). Cancelas cuando quieras.
 
 <details class="lees-meer">
 <summary>Leer más</summary>
@@ -241,7 +241,7 @@ Eixample, Poblenou, Sarrià-Sant Gervasi, Gràcia, Ciutat Vella y Sants. Yoga, P
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-barcelona">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-barcelona">Prueba 1 mes gratis con 10 sesiones</a>
 <a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
 </div>
 

@@ -20,7 +20,7 @@ En Valencia tienes con ClassPass estudios por toda la ciudad, sobre todo de Pila
 | | ClassPass en Valencia |
 | --- | --- |
 | **Precio al mes** | Plan estándar 49 € al mes (30 créditos) |
-| **Para probar** | 14 días gratis, 10 sesiones |
+| **Para probar** | 1 mes gratis, 10 sesiones |
 | **Dónde** | Sobre todo en Ruzafa y L’Eixample, y también en Ciutat Vella, El Carmen, Benimaclet, El Pla del Real, Campanar y Camins al Grau, con clases al aire libre en el jardín del Turia |
 | **Qué puedes hacer** | Pilates, yoga, barre, cycling, HIIT, bootcamp, fuerza y CrossFit, boxeo, baile, clases al aire libre, acceso al gimnasio, artes marciales y running |
 
@@ -113,7 +113,7 @@ Sobre todo de Pilates, yoga y barre, además de cycling, HIIT, CrossFit, boxeo, 
 <details>
 <summary>¿Puedo probarlo gratis?</summary>
 
-Sí: 14 días con 10 sesiones gratis.
+Sí: ahora 1 mes con 10 sesiones gratis.
 
 </details>
 
@@ -132,7 +132,7 @@ Sí: 14 días con 10 sesiones gratis.
 [Prueba ClassPass gratis y reserva estudios en Valencia.](/go/classpass-es/?epi=fgg-es-classpass-valencia)
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-classpass-valencia">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-classpass-valencia">Prueba 1 mes gratis con 10 sesiones</a>
 <a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
 <a class="knop knop-rand" href="/es/valencia/">Entrenar en Valencia</a>
 </div>

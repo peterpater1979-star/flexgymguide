@@ -28,7 +28,7 @@ Il n’y a pas encore de studio ClassPass à Bussy-Saint-Georges même, mais tu 
 Des cours et des séances en salle avec un seul abonnement à crédits.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bussy-saint-georges">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bussy-saint-georges">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -61,7 +61,7 @@ Pas de studio à Bussy même, mais deux adresses tout près, à Lagny-sur-Marne 
 
 - Ceux qui travaillent à Paris et veulent aussi réserver près du bureau
 
-À Bussy-Saint-Georges, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+À Bussy-Saint-Georges, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer un mois gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 
 ### À savoir
 
@@ -70,7 +70,7 @@ Pas de studio à Bussy même, mais deux adresses tout près, à Lagny-sur-Marne 
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bussy-saint-georges">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bussy-saint-georges">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 
@@ -86,7 +86,7 @@ Basic-Fit a une salle à Collégien, tout près de Bussy-Saint-Georges. [Tout su
 
 <h2 id="essai">Essayer ClassPass à Bussy-Saint-Georges</h2>
 
-Nouveau sur ClassPass ? Tu commences par un essai gratuit de 14 jours avec 10 séances.
+Nouveau sur ClassPass ? Tu commences par un essai gratuit d’un mois avec 10 séances.
 
 1. **Inscris-toi** via le bouton ci-dessus. Tu vois l’offre d’essai au moment de t’inscrire.
 2. **Réserve tes séances.** Tu peux aller une fois dans chaque studio ou salle, par exemple une séance chez Magic Form, une chez My Big Bang et des cours à Paris.
