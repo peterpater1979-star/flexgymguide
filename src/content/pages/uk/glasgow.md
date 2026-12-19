@@ -141,7 +141,7 @@ A good choice, with lots of reformer Pilates, mostly in the city centre, the Wes
 
 [See the studios in Glasgow on ClassPass.](https://classpass.com/search/glasgow/fitness-classes/653X6hwJxgf)
 
-In Glasgow the standard plan costs £49 a month for 36 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+In Glasgow the standard plan costs £55 a month for 41 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Studios in the city centre, Finnieston, the Southside and the West End
 
