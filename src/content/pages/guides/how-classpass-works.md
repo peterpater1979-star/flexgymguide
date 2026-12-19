@@ -99,7 +99,7 @@ There is no single ClassPass price. Every city has its own standard plan, and ar
 | **[Paris](/fr/classpass-paris/)** | €79 for 52 credits | €19 to €199 |
 | **[Lyon](/fr/classpass-lyon/), [Toulouse](/fr/classpass-toulouse/), [Nice](/fr/classpass-nice/)** | €59 for 37 credits | €19 to €199 |
 | **[Madrid](/es/classpass-madrid/)** | €59 for 37 credits | €19 (11 credits) to €199 (144 credits) |
-| **[Valencia](/es/classpass-valencia/)** | €49 for 30 credits | |
+| **[Valencia](/es/classpass-valencia/)** | €59 for 37 credits | |
 
 <p class="klein">Prices per month as shown in the ClassPass app and on classpass.com, checked in autumn 2026. Plans can differ per link and per account, and ClassPass changes them from time to time. Always check the price in the app before you choose.</p>
 
