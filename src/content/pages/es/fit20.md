@@ -152,5 +152,4 @@ Hemos encontrado tres, en Barcelona (Capità Arenas y Plaça Molina) y cerca de 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/barcelona/">Entrenar en Barcelona</a>
-<a class="knop knop-rand" href="https://www.fit20.com/es/home">Ir a la web de fit20</a>
 </div>
