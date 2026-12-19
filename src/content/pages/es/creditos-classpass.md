@@ -97,7 +97,7 @@ En Madrid y Barcelona hay seis planes:
 | **86 créditos** | 119 € | 1,38 € |
 | **144 créditos** | 199 € | 1,38 € |
 
-En otras ciudades el plan estándar es distinto: en Murcia son 30 créditos por 49 € al mes. Después de la prueba gratis pasas automáticamente al plan estándar de tu ciudad, y luego cambias de plan cuando quieras.
+En otras ciudades el plan estándar es distinto: en [Valencia](/es/classpass-valencia/) y Murcia son 30 créditos por 49 € al mes. Después de la prueba gratis pasas automáticamente al plan estándar de tu ciudad, y luego cambias de plan cuando quieras.
 
 <p class="klein">Precios de ClassPass de diciembre de 2026, precio por crédito calculado por FlexGymGuide.</p>
 

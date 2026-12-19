@@ -21,7 +21,7 @@ Los nuevos miembros pueden probar ClassPass primero. Visitas varios estudios y g
 | **Qué recibes** | En España, 10 entrenamientos, una vez por estudio. Lo que no uses caduca al final |
 | **Cuánto dura** | En España, 1 mes (por ahora) |
 | **¿Gratis?** | En España, sí. En algunas otras zonas es un descuento en tu primer periodo |
-| **Después** | Pasas automáticamente a un plan mensual que varía según la ciudad: en Madrid ahora 37 créditos por 59 € al mes, en Valencia 37 créditos por 59 € |
+| **Después** | Pasas automáticamente a un plan mensual que varía según la ciudad: en Madrid ahora 37 créditos por 59 € al mes, en Valencia 30 créditos por 49 € |
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-prueba-classpass">Prueba 1 mes gratis con 10 sesiones</a>
