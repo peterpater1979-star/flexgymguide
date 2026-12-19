@@ -29,7 +29,7 @@ Keine Lust, dich ein ganzes Jahr an ein Studio zu binden? In Zürich kannst du a
 Mit ClassPass bekommst du jeden Monat Credits für Kurse und Gym-Besuche in Studios in ganz Zürich. Du bist an nichts gebunden: Du kündigst, wann du willst, und trainierst bis zum Ende deines Monats weiter.
 
 - **Abo in Zürich:** Das Standardabo hat 45 Credits für CHF 79 im Monat. Es gibt kleinere und grössere Abos, die du in der App siehst. Mehr dazu in [ClassPass-Credits erklärt](/de/classpass-credits/).
-- **Erst ausprobieren:** 14 Tage kostenlos mit 10 Workouts. Die Workouts verfallen am Ende des Testzeitraums. Lies [ClassPass kostenlos testen](/de/classpass-probezeit/).
+- **Erst ausprobieren:** 1 Monat kostenlos mit 10 Workouts. Die Workouts verfallen am Ende des Testzeitraums. Lies [ClassPass kostenlos testen](/de/classpass-probezeit/).
 - **Pausieren:** Beim Kündigen bietet ClassPass oft eine kostenlose Pause an. Lies [ClassPass kündigen oder pausieren](/de/classpass-kuendigen/).
 
 <div class="knoppen">

@@ -26,7 +26,7 @@ ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür C
 | **Art** | Sportpass mit Credits |
 | **Preis pro Monat** | Standard CHF 79 für 45 Credits in Zürich; von CHF 15 (7 Credits) bis CHF 199 (134 Credits) |
 | **Anmeldegebühr** | Keine |
-| **Probezeit** | 14 Tage gratis, 10 Workouts |
+| **Probezeit** | 1 Monat gratis, 10 Workouts |
 | **Was du machen kannst** | Yoga, Pilates, Boxen, Spinning, Krafttraining, Gym-Besuche und mehr |
 | **Kündigung** | Jederzeit, vor deinem Verlängerungsdatum |
 | **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Ja, in über 2.500 Städten in 31 Ländern |

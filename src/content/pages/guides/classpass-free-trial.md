@@ -11,7 +11,7 @@ kicker: "Guide"
 
 <div class="fotobanner smal foto-classpass-reformer_05 met-img"><img src="/img/foto/classpass-reformer_05.webp" alt="Reformer Pilates class" width="1000" height="667"><span class="fotocredit">Photo: ClassPass</span></div>
 
-New members can try ClassPass first. You visit a number of studios and gyms, each one once. In the UK you currently get 14 days free with 10 workouts, in Ireland a free month with 10 workouts. In other countries the offer can differ; you always see it when you sign up.
+New members can try ClassPass first. You visit a number of studios and gyms, each one once. In the UK and Ireland you currently get 1 month free with 10 workouts. In other countries the offer can differ; you always see it when you sign up.
 
 <h2 id="summary">In short</h2>
 
@@ -19,7 +19,7 @@ New members can try ClassPass first. You visit a number of studios and gyms, eac
 | --- | --- |
 | **Who for** | New members only, once per person |
 | **What you get** | In the UK and Ireland 10 workouts, at each studio once. Anything you don't use expires at the end |
-| **How long** | In the UK 14 days, in Ireland 1 month |
+| **How long** | In the UK and Ireland, 1 month (at the moment) |
 | **Free?** | In the UK and Ireland, yes. In some other areas it's a discount on your first period |
 | **Afterwards** | You move automatically to a monthly plan that differs by city: in London currently 52 credits for £69 a month, in Manchester (Salford) 36 credits for £49, in Ireland 33 credits for €49 |
 
@@ -60,7 +60,7 @@ Cancelling during the trial takes effect immediately. You lose any trial workout
 <details open>
 <summary>Is the trial really free?</summary>
 
-In the UK and Ireland, yes: 10 workouts, for 14 days in the UK and a month in Ireland, at no cost if you cancel in time. In some other areas it's a discount on your first period instead of a free trial. You see what you get when you sign up.
+In the UK and Ireland, yes: 10 workouts, currently for 1 month, at no cost if you cancel in time. In some other areas it's a discount on your first period instead of a free trial. You see what you get when you sign up.
 
 </details>
 

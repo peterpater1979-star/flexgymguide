@@ -35,7 +35,7 @@ Amsterdam gives you plenty of choice if you want to train without a yearly contr
 With ClassPass you get credits every month for classes and gym visits at studios across Amsterdam. Many studios also teach in English. You are not tied down: you cancel whenever you want and keep training until the end of your month.
 
 - **Plans in Amsterdam:** from 11 credits for €19 to 140 credits for €199 a month. The standard plan is 47 credits for €69. See [ClassPass credits explained](/guides/classpass-credits/).
-- **Try it first:** 14 days free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
+- **Try it first:** 1 month free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
 - **Travelling a lot?** Your plan also works in other cities. Read [ClassPass while travelling](/guides/classpass-while-travelling/).
 
 <div class="knoppen">

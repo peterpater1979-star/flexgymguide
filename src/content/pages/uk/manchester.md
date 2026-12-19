@@ -197,7 +197,7 @@ A good choice, mostly in the city centre around Deansgate, Spinningfields, the N
 
 [See the studios in Manchester on ClassPass.](https://classpass.com/search/manchester/fitness-classes/3vG4r9qNkJK)
 
-In Manchester the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+In Manchester the standard plan costs £49 a month for 36 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Studios in the city centre, the Northern Quarter, Chorlton and Salford
 

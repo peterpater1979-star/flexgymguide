@@ -28,7 +28,7 @@ ClassPass is a fitness pass: you pay one monthly fee and get credits in return. 
 | **Price per month** | Standard plan £69 (52 credits) in London, £49 (36 credits) in Brighton; plans from £15 |
 | **What you can do** | Yoga, Pilates, boxing, spin, strength training, gym visits and more |
 | **Cancelling** | Change, pause or cancel any time |
-| **Try it first** | <span class="ja" aria-hidden="true">✓</span> 14 days free, 10 workouts |
+| **Try it first** | <span class="ja" aria-hidden="true">✓</span> 1 month free, 10 workouts |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> Yes, in more than 2,500 cities in 31 countries |
 
 <p class="klein">Prices and terms change regularly. Always check the latest details with ClassPass.</p>

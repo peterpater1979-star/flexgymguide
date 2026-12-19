@@ -19,7 +19,7 @@ Brighton and Hove have one of the widest choices on ClassPass outside London, fr
 | | ClassPass in Brighton |
 | --- | --- |
 | **Price per month** | Standard plan £49 a month (36 credits), smaller and bigger plans from £15 |
-| **Trial** | 14 days free, 10 workouts |
+| **Trial** | 1 month free, 10 workouts |
 | **Where** | Brighton city centre, Kemp Town, Hove and the seafront, plus Shoreham, Lancing and Lewes |
 | **What you can do** | Reformer Pilates, yoga and hot yoga, indoor cycling, boxing, strength and HIIT, outdoor classes and gym visits |
 

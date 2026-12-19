@@ -19,7 +19,7 @@ Wien hat auf ClassPass ein vielseitiges Angebot, mit vielen Studios in der Inner
 | | ClassPass in Wien |
 | --- | --- |
 | **Preis pro Monat** | Standard-Abo 49 € im Monat (35 Credits), fünf Abos von 15 bis 89 € |
-| **Ausprobieren** | 14 Tage gratis, 10 Workouts |
+| **Ausprobieren** | 1 Monat gratis, 10 Workouts |
 | **Wo** | In der ganzen Stadt, vor allem in der Inneren Stadt, in Mariahilf, Neubau, der Josefstadt und am Alsergrund |
 | **Was du machen kannst** | Reformer-Pilates, Lagree, Barre, Yoga, Bootcamp, Les-Mills-Kurse, Tanz, Capoeira, Outdoor-Kurse und Gym-Besuche, dazu Wellness- und Beauty-Termine wie Massage, Sauna und Kosmetik |
 
@@ -29,7 +29,7 @@ Wien hat auf ClassPass ein vielseitiges Angebot, mit vielen Studios in der Inner
 
 <h2 id="preise">ClassPass in Wien: Abos und Kosten</h2>
 
-In Wien wählst du aus fünf Abos. Nach den 14 Gratistagen läufst du automatisch ins Standard-Abo mit 35 Credits um 49 € im Monat. Danach kannst du jederzeit auf ein anderes Abo umsteigen oder kündigen.
+In Wien wählst du aus fünf Abos. Nach dem Gratismonat läufst du automatisch ins Standard-Abo mit 35 Credits um 49 € im Monat. Danach kannst du jederzeit auf ein anderes Abo umsteigen oder kündigen.
 
 | Abo | Monat | Jahr | Pro Credit |
 | --- | --- | --- | --- |

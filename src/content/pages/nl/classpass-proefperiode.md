@@ -60,7 +60,7 @@ Opzeggen tijdens de proefperiode gaat meteen in. Je verliest dan je resterende p
 <details open>
 <summary>Is de proefperiode echt gratis?</summary>
 
-In Nederland wel: 14 dagen met 10 work-outs, zonder kosten zolang je op tijd opzegt. In sommige andere gebieden is het een korting op je eerste periode in plaats van een gratis proef. Wat jij krijgt, zie je bij het aanmelden.
+In Nederland wel: nu 1 maand met 10 work-outs, zonder kosten zolang je op tijd opzegt. In sommige andere gebieden is het een korting op je eerste periode in plaats van een gratis proef. Wat jij krijgt, zie je bij het aanmelden.
 
 </details>
 
