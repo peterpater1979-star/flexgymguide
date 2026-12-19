@@ -26,7 +26,7 @@ fit20 is personal training in een kleine studio: één keer per week train je 20
 | **Uitproberen** | <span class="ja" aria-hidden="true">✓</span> Eerst gratis ervaren |
 | **Openingstijden** | Op afspraak |
 
-<p class="klein">Bron: fit20.com, de pagina's over studio's en lidmaatschap (december 2026). Controleer de actuele voorwaarden altijd bij je studio.</p>
+<p class="klein">Controleer de actuele prijs altijd bij je studio.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.fit20.com/be/studios">Naar de website van fit20</a>

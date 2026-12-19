@@ -5,7 +5,7 @@ path: "/nl/fit20/"
 description: "Alles over fit20: één keer per week 20 minuten krachttraining met een eigen trainer, ruim 100 studio's in Nederland, onder meer in Amsterdam, Rotterdam, Utrecht en Den Haag. Solo, Duo en Flex, startgeld en opzeggen."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "fit20"
 kicker: "Aanbieder: personal training"
 ---
@@ -26,7 +26,7 @@ fit20 is personal training in een kleine studio: één keer per week train je 20
 | **Uitproberen** | <span class="ja" aria-hidden="true">✓</span> Gratis kennismakingstraining |
 | **Openingstijden** | Op afspraak |
 
-<p class="klein">Bron: fit20.com, de pagina's over abonnementen en de algemene voorwaarden (november 2026). Controleer de actuele prijs altijd bij je studio.</p>
+<p class="klein">Controleer de actuele prijs altijd bij je studio.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.fit20.com/nl/home#fit_country">Naar de website van fit20</a>

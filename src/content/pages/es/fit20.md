@@ -26,7 +26,7 @@ fit20 es entrenamiento personal en un estudio pequeño: una vez por semana entre
 | **Probar** | <span class="ja" aria-hidden="true">✓</span> Primer entrenamiento gratis |
 | **Horario** | Con cita |
 
-<p class="klein">Fuente: fit20.com y las páginas de los estudios (diciembre de 2026, precios sin cambios). Comprueba siempre el precio y las condiciones con tu estudio.</p>
+<p class="klein">Comprueba siempre el precio actual con tu estudio.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.fit20.com/">Ir a la web de fit20</a>

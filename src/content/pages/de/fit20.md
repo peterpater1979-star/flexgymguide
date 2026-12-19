@@ -26,7 +26,7 @@ fit20 ist Personal Training in einem kleinen Studio: Einmal pro Woche trainierst
 | **Ausprobieren** | <span class="ja" aria-hidden="true">✓</span> Kostenloses Probetraining |
 | **Öffnungszeiten** | Nach Termin |
 
-<p class="klein">Quelle: fit20.com, die Seiten zu Studios und Mitgliedschaften (Dezember 2026, Preise unverändert gegenüber November). Prüfe die aktuellen Preise immer bei deinem Studio.</p>
+<p class="klein">Prüfe die aktuellen Preise immer bei deinem Studio.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.fit20.com/de/studios">Zur Website von fit20</a>
