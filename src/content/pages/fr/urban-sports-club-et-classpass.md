@@ -45,7 +45,7 @@ Les deux pass sont sans engagement. Sur douze mois, avec les prix de Paris de d�
 | **Urban Sports Club Classic** | 75 € | 900 € | 10 visites par mois, la plus choisie |
 | **Urban Sports Club Premium** | 115 € | 1 380 € | 14 visites, plus de lieux |
 | **Urban Sports Club Max** | 165 € | 1 980 € | 18 visites, le plus de lieux |
-| **ClassPass, formule standard à Paris** | 75 € | 900 € | 47 crédits |
+| **ClassPass, formule standard à Paris** | 79 € | 948 € | 52 crédits |
 
 Urban Sports Club propose aussi des durées de 1 ou 2 ans à un prix mensuel plus bas ; tout est détaillé dans notre [guide d’Urban Sports Club](/fr/urban-sports-club/). Pour ClassPass, le prix dépend de ta ville et de la formule choisie ; les autres formules sont sur [la page ClassPass](/fr/classpass/).
 

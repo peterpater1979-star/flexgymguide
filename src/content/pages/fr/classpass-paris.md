@@ -19,7 +19,7 @@ Paris a une très grande offre sur ClassPass, répartie dans toute la ville. Tu 
 
 | | ClassPass à Paris |
 | --- | --- |
-| **Prix par mois** | Abonnement standard 75 € par mois (47 crédits), formules de 19 à 199 € |
+| **Prix par mois** | Abonnement standard 79 € par mois (52 crédits), formules de 19 à 199 € |
 | **Pour essayer** | 1 mois gratuit, 10 séances |
 | **Où** | Dans toute la ville, surtout autour de l’Opéra et de la Bourse, au Marais, au canal Saint-Martin, à Bastille, à Saint-Germain et dans le 16e |
 | **Ce que tu peux faire** | Lagree, Pilates Reformer, barre, yoga, HIIT, bootcamp, cycling, rameur, boxe, arts martiaux, danse, running, cours en plein air et accès à la salle |
@@ -30,14 +30,14 @@ Paris a une très grande offre sur ClassPass, répartie dans toute la ville. Tu 
 
 <h2 id="formules">Les formules ClassPass à Paris</h2>
 
-À Paris, l’abonnement standard est plus cher qu’ailleurs en France : 75 € pour 47 crédits. C’est lui qui démarre après l’essai gratuit. Ensuite, tu peux passer à une formule plus petite ou plus grande, ou arrêter, quand tu veux.
+À Paris, l’abonnement standard est plus cher qu’ailleurs en France : 79 € pour 52 crédits. C’est lui qui démarre après l’essai gratuit. Ensuite, tu peux passer à une formule plus petite ou plus grande, ou arrêter, quand tu veux.
 
 | Formule | Par mois | Par an | Prix du crédit |
 | --- | --- | --- | --- |
 | **11 crédits** | 19 € | 228 € | 1,73 € |
 | **29 crédits** | 49 € | 588 € | 1,69 € |
-| **47 crédits** (standard) | 75 € | 900 € | 1,60 € |
-| **82 crédits** | 119 € | 1 428 € | 1,45 € |
+| **52 crédits** (standard) | 79 € | 948 € | 1,52 € |
+| **87 crédits** | 125 € | 1 500 € | 1,44 € |
 | **103 crédits** | 149 € | 1 788 € | 1,45 € |
 | **140 crédits** | 199 € | 2 388 € | 1,42 € |
 
@@ -47,9 +47,9 @@ Paris a une très grande offre sur ClassPass, répartie dans toute la ville. Tu 
 
 | Si un cours coûte… | Cours par mois | Prix par cours |
 | --- | --- | --- |
-| **4 crédits** | 11 | environ 6,40 € |
-| **6 crédits** | 7 | environ 9,55 € |
-| **8 crédits** | 5 | environ 12,75 € |
+| **4 crédits** | 13 | environ 6,10 € |
+| **6 crédits** | 8 | environ 9,10 € |
+| **8 crédits** | 6 | environ 12,15 € |
 
 Une ou deux séances par semaine ? La formule standard suffit en général. Pour un cours de temps en temps, celle de 29 crédits (49 €) coûte moins cher. Plus d’infos : [Les crédits ClassPass expliqués](/fr/credits-classpass/).
 

@@ -89,7 +89,7 @@ Prices and plans differ by city. After the free trial you move onto the standard
 | **London** | 52 credits, £69 a month | £1.33 |
 | **Brighton** | 36 credits, £49 a month | £1.36 |
 | **Dublin** | 33 credits, €49 a month | €1.48 |
-| **Paris** | 47 credits, €75 a month | €1.60 |
+| **Paris** | 52 credits, €79 a month | €1.52 |
 | **Lyon, Toulouse, Nice** | 37 credits, €59 a month | €1.59 |
 | **Madrid, Barcelona** | 37 credits, €59 a month | €1.59 |
 | **Berlin, Hamburg, Munich, Cologne** | 42 credits, €59 a month | €1.40 |

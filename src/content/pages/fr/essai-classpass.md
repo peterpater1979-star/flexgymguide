@@ -21,7 +21,7 @@ Les nouveaux membres peuvent d'abord essayer ClassPass. Tu visites alors plusieu
 | **Ce que tu reçois** | En France, 10 séances, une fois par studio. Ce que tu n'utilises pas expire à la fin |
 | **Durée** | En France, 1 mois (pour l’instant) |
 | **Gratuit ?** | En France, oui. Dans certaines autres zones c'est une réduction sur ta première période |
-| **Après** | Tu passes automatiquement à une formule mensuelle, selon ta ville : à Paris actuellement 47 crédits pour 75 € par mois, dans une petite commune par exemple 37 crédits pour 59 € |
+| **Après** | Tu passes automatiquement à une formule mensuelle, selon ta ville : à Paris actuellement 52 crédits pour 79 € par mois, dans une petite commune par exemple 37 crédits pour 59 € |
 
 <h2 id="regles">Les règles</h2>
 
