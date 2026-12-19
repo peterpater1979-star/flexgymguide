@@ -132,7 +132,7 @@ En Barcelona, ON AIR tiene un gimnasio en Universitat (L’Eixample). Essential 
 
 <h3 id="anytime-fitness-barcelona">Anytime Fitness</h3>
 
-En Barcelona, Anytime Fitness tiene clubes en Les Corts, Pedralbes, Poblenou y Rocafort, y alrededor en L’Hospitalet, Esplugues y Badalona. Cada club fija su cuota: de media 49,90 € al mes según Anytime Fitness.
+En Barcelona, Anytime Fitness tiene clubes en Les Corts, Pedralbes, Poblenou y Rocafort, y alrededor en L’Hospitalet de Llobregat, Esplugues de Llobregat y Badalona. Cada club fija su cuota: de media 49,90 € al mes según Anytime Fitness.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/anytime-fitness/">Todo sobre Anytime Fitness</a>
@@ -146,7 +146,7 @@ En Barcelona, Anytime Fitness tiene clubes en Les Corts, Pedralbes, Poblenou y R
 
 <h3 id="synergym-barcelona">Synergym</h3>
 
-En Barcelona, Synergym tiene clubes en El Clot, Fabra i Puig, Las Arenas, Maragall y Plaza Cosmos, y también en Hospitalet, Cornellà, El Prat, Sabadell, Terrassa y Mataró. Multiclub Premium (todos los clubes) cuesta 36,99 € al mes; Club Unlimited (solo tu club), de 24,99 € a 30,99 € según el club. Sin permanencia, más 30 € de matrícula.
+En Barcelona, Synergym tiene clubes en El Clot, Fabra i Puig, Las Arenas, Maragall y Plaza Cosmos, y también en L’Hospitalet de Llobregat, Cornellà de Llobregat, El Prat de Llobregat, Sabadell, Terrassa y Mataró. Multiclub Premium (todos los clubes) cuesta 36,99 € al mes; Club Unlimited (solo tu club), de 24,99 € a 30,99 € según el club. Sin permanencia, más 30 € de matrícula.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/synergym/">Todo sobre Synergym</a>
@@ -160,7 +160,7 @@ En Barcelona, Synergym tiene clubes en El Clot, Fabra i Puig, Las Arenas, Maraga
 
 <h3 id="dir-barcelona">DiR</h3>
 
-DiR tiene más de 20 clubes en Barcelona, entre ellos Diagonal, Claris, Gràcia, Tuset y Campus, muchos con piscina y zona termal. La cuota de todo el día cuesta desde 40,60 € al mes según el club; mañana, mediodía o fin de semana son más baratas. Con Premium All Clubs (89,10 €) entras en todos los clubes. Sin permanencia, o 10 % menos con 12 meses.
+DiR tiene más de 20 clubes en Barcelona, entre ellos Diagonal, Claris, Gràcia, Tuset y Campus, muchos con piscina y zona termal, y más clubes en Sant Cugat del Vallès, Sabadell y Mataró. La cuota de todo el día cuesta desde 40,60 € al mes según el club; mañana, mediodía o fin de semana son más baratas. Con Premium All Clubs (89,10 €) entras en todos los clubes. Sin permanencia, o 10 % menos con 12 meses.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/dir/">Todo sobre DiR</a>
@@ -174,7 +174,7 @@ DiR tiene más de 20 clubes en Barcelona, entre ellos Diagonal, Claris, Gràcia,
 
 <h3 id="club-pilates-barcelona">Club Pilates</h3>
 
-En Barcelona, Club Pilates tiene estudios en Eixample, Entenza, Sagrada Família, Sant Gervasi, Bonanova y Poblenou, y alrededor en Badalona y Sant Cugat. Pilates reformer con clase de introducción gratis; el precio depende del estudio.
+En Barcelona, Club Pilates tiene estudios en Eixample, Entenza, Sagrada Família, Sant Gervasi, Bonanova y Poblenou, y alrededor en Badalona y Sant Cugat del Vallès. Pilates reformer con clase de introducción gratis; el precio depende del estudio.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/club-pilates/">Todo sobre Club Pilates</a>
@@ -351,6 +351,13 @@ Sin permanencia en Barcelona:
 - Synergym: todas las cuotas
 
 En Anytime Fitness, cada club fija su cuota y su permanencia: pregunta antes de apuntarte. L’Orange bleue solo tiene cuotas con permanencia. Un pase deportivo es aún más flexible: ClassPass lo cancelas cuando quieras. Precios y preavisos en [Gimnasio sin permanencia en Barcelona](/es/gimnasio-sin-permanencia-barcelona/).
+
+</details>
+
+<details>
+<summary>¿Hay gimnasios sin permanencia en Sant Cugat del Vallès o L’Hospitalet de Llobregat?</summary>
+
+Sí. Synergym tiene clubes en L’Hospitalet de Llobregat y todas sus cuotas son sin permanencia. En Sant Cugat del Vallès hay un club de DiR (sin permanencia, o 10 % menos con 12 meses), y Club Pilates tiene un estudio cerca. En Anytime Fitness cada club fija su permanencia. Si el club tiene la web en catalán, busca «sense permanència».
 
 </details>
 
