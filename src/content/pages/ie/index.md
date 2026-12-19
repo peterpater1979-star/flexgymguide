@@ -4,16 +4,16 @@ path: "/ie/"
 description: "Don't want to be tied to one gym? With ClassPass you use one membership at studios and gyms in Dublin and Cork. Here's how it works in Ireland."
 lang: en
 land: ie
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Ireland"
 kicker: "Country guide Ireland"
 ---
 
 Don't want a long contract at a single gym? With a fitness pass like ClassPass, one membership gets you into different studios and gyms. Here's how it works in Ireland, and in which cities.
 
-<h2 id="opties">Two ways to train flexibly</h2>
+<h2 id="opties">Flexible fitness: fitness passes and gym chains</h2>
 
-<div class="kolommen">
+<div class="kolommen drie">
 
 <div class="kolom kaart aanbiederkaart">
 
@@ -44,7 +44,7 @@ A membership with credits for yoga, Pilates, boxing, spinning and gym visits at 
 
 ### Flyefit
 
-An Irish gym chain without a contract: 20 gyms in Dublin, plus Cork and Galway. From €38 a month for one gym.
+An Irish gym chain without a contract: 22 gyms, most in Dublin, plus Cork and Galway. €38 a month for one gym, €41 for all gyms.
 
 
 <div class="infoblok">
@@ -109,17 +109,22 @@ Seven clubs in Dublin, Cork, Ashbourne, Drogheda and Naas, most with a pool. €
 
 </div>
 
-</div>
-
-<div class="kolommen vier">
-
 <div class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-snap-fitness"><span>24/7 gym</span></div>
 
 ### Snap Fitness
 
-24/7 gyms in Galway, Waterford, Naas and other towns, with classes at most gyms and access to Snap gyms abroad. For example €41.99 a month in Waterford; cancel with 30 days’ notice.
+24/7 gyms in Galway, Waterford, Naas and other towns, with classes at most gyms and access to Snap gyms abroad. For example €41.99 a month in Waterford.
+
+
+<div class="infoblok">
+<ul>
+<li>Good if you want to train at any hour</li>
+<li>Prices differ per gym</li>
+<li>Monthly: 30 days’ notice</li>
+</ul>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/ie/snap-fitness/">All about Snap Fitness</a>
@@ -133,7 +138,16 @@ Seven clubs in Dublin, Cork, Ashbourne, Drogheda and Naas, most with a pool. €
 
 ### West Wood Club
 
-Six health clubs in Dublin with pools and group classes included. One Global membership covers all clubs. Try it free for 4 days (from age 18); after the minimum term, 60 days’ notice.
+Six health clubs in Dublin with pools and group classes included. One Global membership covers all clubs.
+
+
+<div class="infoblok">
+<ul>
+<li>Good if you want a pool and classes in one place</li>
+<li>Prices not published online</li>
+<li>Minimum term, then 60 days’ notice</li>
+</ul>
+</div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/ie/west-wood-club/">All about West Wood Club</a>
@@ -141,20 +155,18 @@ Six health clubs in Dublin with pools and group classes included. One Global mem
 
 </div>
 
-<div class="kolom breed2" id="steden">
+</div>
 
-### Where does it work?
+<div id="steden">
 
-ClassPass has partner studios in several cities, including:
+## Cities
 
 <ul class="stedenlijst">
 <li><a href="/ie/dublin/"><strong>Dublin</strong></a> <span class="klein">ClassPass · Flyefit · BD Gyms · Gym Plus · West Wood Club</span></li>
 <li><a href="/ie/cork/"><strong>Cork</strong></a> <span class="klein">ClassPass · Flyefit · Gym Plus</span></li>
 </ul>
 
-The app shows which studios and gyms near you take part.
-
-</div>
+ClassPass also has partner studios in smaller cities and the suburbs. The app shows which studios and gyms near you take part.
 
 </div>
 

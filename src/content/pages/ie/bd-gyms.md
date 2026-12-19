@@ -153,7 +153,3 @@ If you're sure you'll train for a year, yes: €299 against €432 when you pay 
 No. Your membership is for the gym where you join.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://bdgyms.com/">Visit the BD Gyms website</a>
-</div>

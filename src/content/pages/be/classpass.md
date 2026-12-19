@@ -25,7 +25,7 @@ ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credi
 | **Soort** | Sportpas met credits |
 | **Prijs per maand** | Standaard € 49 voor 35 credits in Brussel; van € 15 (9 credits) tot € 89 (64 credits) |
 | **Inschrijfkosten** | Geen |
-| **Proefperiode** | 14 dagen gratis, 10 workouts |
+| **Proefperiode** | 1 maand gratis, 10 workouts |
 | **Wat kun je doen** | Yoga, pilates, boksen, spinning, krachttraining, gymbezoeken en meer |
 | **Opzeggen** | Op elk moment, vóór je verlengingsdatum |
 | **In het buitenland** | <span class="ja" aria-hidden="true">✓</span> Ja, in meer dan 2.500 steden in 31 landen |

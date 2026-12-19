@@ -19,7 +19,7 @@ Don’t want to be tied to one gym for a year? In Glasgow you can also train wit
 
 | | Cancelling | Price | Good for |
 | --- | --- | --- | --- |
-| **ClassPass** | Anytime, before your renewal date | Standard plan 36 credits for £49 a month; smaller plans in the app | Variety at studios across Glasgow |
+| **ClassPass** | Anytime, before your renewal date | Standard plan 41 credits for £55 a month; smaller plans in the app | Variety at studios across Glasgow |
 | **PureGym** | At least 4 working days before your next payment | From £18.99 a month (Off-Peak), plus a joining fee from £10 | Training often for little money, mostly 24/7 |
 | **The Gym Group** | At least four working days before your next payment | Budget prices that vary by gym: Off-peak, Standard or Ultimate | Training on a budget, classes included |
 | **Village Gym Flexible** | Flexible term of at least 3 months | Peak or Off Peak; the price depends on the club | A pool, sauna and lots of classes |

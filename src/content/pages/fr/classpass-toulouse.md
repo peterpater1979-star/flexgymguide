@@ -20,7 +20,7 @@ kicker: "Pass sport"
 | | ClassPass à Toulouse |
 | --- | --- |
 | **Prix par mois** | Abonnement standard 59 € par mois (37 crédits) |
-| **Pour essayer** | 14 jours gratuits, 10 séances |
+| **Pour essayer** | 1 mois gratuit, 10 séances |
 | **Où** | Surtout dans le centre (Carmes, Capitole, Matabiau, Grand-Rond), et aussi à Balma, L’Union, Tournefeuille et Plaisance-du-Touch |
 | **Ce que tu peux faire** | Pilates, yoga, barre, HIIT et HYROX, bootcamp, arts martiaux et boxe, pole dance et accès à la salle |
 
@@ -104,7 +104,7 @@ Pour chaque sport, une sélection de studios. Tous les studios sont sur ClassPas
 [Essaie ClassPass gratuitement et réserve des studios à Toulouse.](/go/classpass-fr/?epi=fgg-fr-classpass-toulouse)
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-toulouse">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-toulouse">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 <a class="knop knop-rand" href="/fr/toulouse/">Faire du sport à Toulouse</a>
 </div>

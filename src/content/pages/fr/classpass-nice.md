@@ -20,7 +20,7 @@ Nice a une belle offre sur ClassPass, avec beaucoup de Pilates Reformer et de La
 | | ClassPass à Nice |
 | --- | --- |
 | **Prix par mois** | Abonnement standard 59 € par mois (37 crédits) |
-| **Pour essayer** | 14 jours gratuits, 10 séances |
+| **Pour essayer** | 1 mois gratuit, 10 séances |
 | **Où** | Surtout dans le centre autour de l’avenue Jean-Médecin, au Carré d’Or, au Port et à Cimiez |
 | **Ce que tu peux faire** | Pilates Reformer, Lagree, barre, yoga, cycling, HIIT, renforcement musculaire et danse |
 
@@ -107,7 +107,7 @@ Si tu débutes, commence par un cours de Reformer en petit groupe. Le Lagree est
 [Essaie ClassPass gratuitement et réserve des studios à Nice.](/go/classpass-fr/?epi=fgg-fr-classpass-nice)
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-nice">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-nice">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 <a class="knop knop-rand" href="/fr/nice/">Faire du sport à Nice</a>
 </div>

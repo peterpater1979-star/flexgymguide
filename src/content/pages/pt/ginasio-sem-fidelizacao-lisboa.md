@@ -28,7 +28,7 @@ Não te apetece ficar preso um ano a um só ginásio? Em Lisboa também podes tr
 Com o ClassPass recebes todos os meses créditos para aulas e treinos em estúdios e ginásios de toda a Lisboa. Não ficas preso a nada: cancelas quando quiseres e continuas a treinar até ao fim do teu mês.
 
 - **Plano em Lisboa:** o plano padrão tem 37 créditos por 59 € por mês. Há planos mais pequenos e maiores na app. Vê [Os créditos ClassPass explicados](/pt/creditos-classpass/).
-- **Experimenta primeiro:** 14 dias grátis com 10 treinos. Lê [Experimentar o ClassPass grátis](/pt/experimentar-classpass/).
+- **Experimenta primeiro:** 1 mês grátis com 10 treinos. Lê [Experimentar o ClassPass grátis](/pt/experimentar-classpass/).
 - **Pausa:** quando cancelas, o ClassPass oferece muitas vezes uma pausa grátis. Lê [Cancelar ou pausar o ClassPass](/pt/cancelar-classpass/).
 - **Viajas muito?** O teu plano também funciona noutras cidades. Lê [ClassPass em viagem](/pt/classpass-em-viagem/).
 

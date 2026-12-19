@@ -126,7 +126,7 @@ Muchos más gimnasios en España, también sin permanencia. Lee [Todo sobre Viva
 
 ### ClassPass
 
-Ideal si te gusta variar de estudio y entrenas una a tres veces por semana. Pruebas 10 sesiones gratis en 14 días.
+Ideal si te gusta variar de estudio y entrenas una a tres veces por semana. Pruebas 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>

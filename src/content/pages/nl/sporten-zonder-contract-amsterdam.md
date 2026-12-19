@@ -34,7 +34,7 @@ In Amsterdam heb je veel keus als je zonder jaarcontract wilt sporten: ClassPass
 Met ClassPass krijg je elke maand credits voor lessen en gymbezoeken bij studio's door heel Amsterdam. Je zit nergens aan vast: je zegt op wanneer je wilt, en je traint door tot het einde van je maand.
 
 - **Abonnementen in Amsterdam:** van 11 credits voor € 19 tot 140 credits voor € 199 per maand. Het standaardabonnement is 47 credits voor € 69. Zie [ClassPass-credits uitgelegd](/nl/classpass-credits/#abonnementen).
-- **Eerst proberen:** 14 dagen gratis met 10 work-outs. Lees [ClassPass gratis proberen](/nl/classpass-proefperiode/).
+- **Eerst proberen:** 1 maand gratis met 10 work-outs. Lees [ClassPass gratis proberen](/nl/classpass-proefperiode/).
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>

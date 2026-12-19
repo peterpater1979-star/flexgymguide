@@ -19,7 +19,7 @@ London has a huge choice of studios and gyms on ClassPass, spread across the who
 | | ClassPass in London |
 | --- | --- |
 | **Price per month** | Standard plan £69 a month (52 credits), seven plans from £15 to £249 |
-| **Try it first** | 14 days free, 10 workouts |
+| **Try it first** | 1 month free, 10 workouts |
 | **Where** | All over London, from the West End and the City to Clapham, Hackney and the suburbs |
 | **What you can do** | HIIT, reformer Pilates, Lagree, indoor cycling, boxing, yoga, dance, outdoor classes and gym visits |
 

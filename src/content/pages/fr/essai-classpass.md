@@ -11,7 +11,7 @@ kicker: "Guide"
 
 <div class="fotobanner smal foto-classpass-bungee_02 met-img"><img src="/img/foto/classpass-bungee_02.webp" alt="Cours de bungee fitness" width="1000" height="667"><span class="fotocredit">Photo : ClassPass</span></div>
 
-Les nouveaux membres peuvent d'abord essayer ClassPass. Tu visites alors plusieurs studios et salles de sport, chacun une fois. En France, tu as actuellement 14 jours gratuits avec 10 séances. Dans d'autres pays, l'offre peut être différente ; tu la vois toujours au moment de t'inscrire.
+Les nouveaux membres peuvent d'abord essayer ClassPass. Tu visites alors plusieurs studios et salles de sport, chacun une fois. En France, tu as actuellement un mois gratuit avec 10 séances. Dans d'autres pays, l'offre peut être différente ; tu la vois toujours au moment de t'inscrire.
 
 <h2 id="resume">En bref</h2>
 
@@ -19,9 +19,9 @@ Les nouveaux membres peuvent d'abord essayer ClassPass. Tu visites alors plusieu
 | --- | --- |
 | **Pour qui** | Nouveaux membres uniquement, une fois par personne |
 | **Ce que tu reçois** | En France, 10 séances, une fois par studio. Ce que tu n'utilises pas expire à la fin |
-| **Durée** | En France, 14 jours |
+| **Durée** | En France, 1 mois (pour l’instant) |
 | **Gratuit ?** | En France, oui. Dans certaines autres zones c'est une réduction sur ta première période |
-| **Après** | Tu passes automatiquement à une formule mensuelle, selon ta ville : à Paris actuellement 47 crédits pour 75 € par mois, dans une petite commune par exemple 37 crédits pour 59 € |
+| **Après** | Tu passes automatiquement à une formule mensuelle, selon ta ville : à Paris actuellement 52 crédits pour 79 € par mois, dans une petite commune par exemple 37 crédits pour 59 € |
 
 <h2 id="regles">Les règles</h2>
 
@@ -65,7 +65,7 @@ Une résiliation pendant l'essai prend effet immédiatement. Tu perds les séanc
 <details open>
 <summary>L'essai est-il vraiment gratuit ?</summary>
 
-En France, oui : 14 jours avec 10 séances, sans frais si tu résilies à temps. Dans certaines autres zones, c'est une réduction sur ta première période au lieu d'un essai gratuit. Tu vois ce que tu reçois à l'inscription.
+En France, oui : actuellement 1 mois avec 10 séances, sans frais si tu résilies à temps. Dans certaines autres zones, c'est une réduction sur ta première période au lieu d'un essai gratuit. Tu vois ce que tu reçois à l'inscription.
 
 </details>
 
@@ -95,7 +95,7 @@ Non. ClassPass n'a pas de réduction pour les étudiants. Certains employeurs pr
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/credits-classpass/">Les crédits ClassPass expliqués</a>
 <a class="knop knop-rand" href="/fr/resilier-classpass/">Résilier ou suspendre ClassPass</a>
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-essai-classpass">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-essai-classpass">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 <a class="knop knop-rand" href="/fr/classpass-en-voyage/">ClassPass en voyage</a>
 </div>

@@ -19,7 +19,7 @@ Just moved to Paris, here for a semester, or not sure how long you will stay? Yo
 
 | | Cancelling | Price | Good for |
 | --- | --- | --- | --- |
-| **ClassPass** | Any time, no notice period | Standard plan €75 a month (47 credits); smaller plans in the app | Variety at studios and gyms all over Paris |
+| **ClassPass** | Any time, no notice period | Standard plan €79 a month (52 credits); smaller plans in the app | Variety at studios and gyms all over Paris |
 | **WellNess Sport Club** | No contract; end date per the terms and conditions | Liberté €79, Express €69 a month, plus a licence fee and a 2-month deposit | An all-inclusive gym with classes, aqua classes, sauna and hammam
 | **RITM Liberté** | One month's notice | €29.99 a week, plus a €90 joining fee; day pass €30, month pass €179 | A gym with classes in 6 clubs, or a pass without a membership
 | **ON AIR** | 8 weeks' notice | From €31.96 per 4 weeks, plus a €50 joining fee and €10 a year | A large high-end gym, six clubs in Paris |
@@ -34,8 +34,8 @@ Just moved to Paris, here for a semester, or not sure how long you will stay? Yo
 
 With ClassPass you get credits every month for classes and gym visits at studios across Paris. You are not tied down: you cancel whenever you want and keep training until the end of your month.
 
-- **Plans in Paris:** the standard plan is 47 credits for €75 a month. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
-- **Try it first:** 14 days free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
+- **Plans in Paris:** the standard plan is 52 credits for €79 a month. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
+- **Try it first:** 1 month free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
 - **Pausing:** when you cancel, ClassPass often offers a free pause. Read [Cancelling or pausing ClassPass](/guides/cancel-or-pause-classpass/).
 - **Travelling a lot?** Your plan also works in other cities. Read [ClassPass while travelling](/guides/classpass-while-travelling/).
 

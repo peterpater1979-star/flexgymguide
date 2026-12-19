@@ -108,7 +108,7 @@ Prijzen en voorwaarden veranderen regelmatig. Kijk altijd bij de aanbieder voor 
 | **Soort** | Sportpas met credits | Sportschoolketen | Sportschoolketen met groepslessen |
 | **Prijs** | 35 credits voor € 49 per maand (standaard) | Vanaf € 24,99 per 4 weken met jaarabonnement, Flex € 9,99 per 4 weken meer | Vanaf € 39,99 per 4 weken |
 | **Looptijd** | Geen, altijd opzegbaar | Een jaar, of Flex met 4 weken opzegtermijn | Flexibel abonnement met 4 weken opzegtermijn, of jaarabonnement |
-| **Eerst proberen** | <span class="ja" aria-hidden="true">✓</span> 14 dagen gratis, 10 work-outs | Per club | <span class="ja" aria-hidden="true">✓</span> Eén gratis probeerdag per jaar |
+| **Eerst proberen** | <span class="ja" aria-hidden="true">✓</span> 1 maand gratis, 10 workouts | Per club | <span class="ja" aria-hidden="true">✓</span> Eén gratis probeerdag per jaar |
 | **Buitenland** | <span class="ja" aria-hidden="true">✓</span> Ja, in 31 landen | Met Premium of Ultimate, in alle clubs in 6 landen | – |
 | **Meer weten** | [Alles over ClassPass](/be/classpass/) | [Alles over Basic-Fit](/be/basic-fit/) | [Alles over Jims](/be/jims/) |
 
@@ -145,7 +145,7 @@ Centrum, het Zuid, Eilandje, Berchem en Linkeroever. Vooral pilates en krachttra
 
 - Elke maand credits voor lessen en gymbezoek
 - Standaard 35 credits voor € 49 per maand
-- 14 dagen gratis met 10 work-outs om te proberen
+- 1 maand gratis met 10 work-outs om te proberen
 - Werkt ook in meer dan 2.500 steden in 31 landen
 
 ### Let op
@@ -226,7 +226,7 @@ Jims is een Belgische sportschoolketen met meer dan 80 clubs in België, waarvan
 
 <h2 id="proberen">ClassPass proberen in Antwerpen</h2>
 
-Nieuw bij ClassPass? Je begint met 14 dagen gratis en 10 work-outs.
+Nieuw bij ClassPass? Je begint met een maand gratis en 10 work-outs.
 
 1. **Meld je aan** via de ClassPass-knop hierboven. Bij het aanmelden zie je het proefaanbod.
 2. **Boek je work-outs.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld pilates op het Zuid, krachttraining in Berchem en een les op het Eilandje.

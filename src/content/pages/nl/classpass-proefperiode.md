@@ -11,7 +11,7 @@ kicker: "Gids"
 
 <div class="fotobanner smal foto-classpass-cycling_05 met-img"><img src="/img/foto/classpass-cycling_05.webp" alt="Spinningles" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
-Nieuwe leden kunnen ClassPass eerst proberen. Je bezoekt dan een aantal studio's en sportscholen, elk één keer. In Nederland en België krijg je nu 14 dagen gratis met 10 work-outs. In andere landen kan het aanbod anders zijn; je ziet het altijd bij het aanmelden.
+Nieuwe leden kunnen ClassPass eerst proberen. Je bezoekt dan een aantal studio's en sportscholen, elk één keer. In Nederland en België krijg je nu 1 maand gratis met 10 work-outs. In andere landen kan het aanbod anders zijn; je ziet het altijd bij het aanmelden.
 
 <h2 id="kort">In het kort</h2>
 
@@ -19,7 +19,7 @@ Nieuwe leden kunnen ClassPass eerst proberen. Je bezoekt dan een aantal studio's
 | --- | --- |
 | **Voor wie** | Alleen nieuwe leden, één keer per persoon |
 | **Wat je krijgt** | In Nederland 10 work-outs, bij elke studio één keer. Wat je niet gebruikt, vervalt aan het einde |
-| **Hoe lang** | In Nederland 14 dagen |
+| **Hoe lang** | In Nederland 1 maand (op dit moment) |
 | **Gratis?** | In Nederland wel. In sommige andere gebieden is het een korting op je eerste periode |
 | **Na afloop** | Je gaat automatisch over op een maandabonnement, verschilt per stad: in Amsterdam nu 47 credits voor € 69 p/m, in Utrecht 40 credits voor € 59; in België 35 credits voor € 49 |
 
@@ -60,7 +60,7 @@ Opzeggen tijdens de proefperiode gaat meteen in. Je verliest dan je resterende p
 <details open>
 <summary>Is de proefperiode echt gratis?</summary>
 
-In Nederland wel: 14 dagen met 10 work-outs, zonder kosten zolang je op tijd opzegt. In sommige andere gebieden is het een korting op je eerste periode in plaats van een gratis proef. Wat jij krijgt, zie je bij het aanmelden.
+In Nederland wel: nu 1 maand met 10 work-outs, zonder kosten zolang je op tijd opzegt. In sommige andere gebieden is het een korting op je eerste periode in plaats van een gratis proef. Wat jij krijgt, zie je bij het aanmelden.
 
 </details>
 
