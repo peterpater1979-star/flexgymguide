@@ -44,6 +44,40 @@ Dit zijn de adviesprijzen per persoon per maand. Je studio kan er iets van afwij
 
 Bij inschrijving betaal je eenmalig € 59 startgeld voor het instellen van je account en de apps. Je betaalt elke maand via automatische incasso; contant of met de pin kan niet. Word je binnen drie jaar opnieuw lid, dan betaal je geen startgeld.
 
+<h2 id="jaar">Wat betaal je in een jaar?</h2>
+
+Bovenop de maandprijs komt eenmalig € 59 startgeld. Andere kosten noemt fit20 op de website niet. Met de adviesprijzen kom je op dit:
+
+| | Solo | Flex | Duo (per persoon) |
+| --- | --- | --- | --- |
+| **Per maand** | € 140 | € 97 | € 84 |
+| **Eerste zes maanden** (minimale looptijd), incl. startgeld | € 899 | € 641 | € 563 |
+| **Eerste jaar**, incl. startgeld | € 1.739 | € 1.223 | € 1.067 |
+| **Vanaf het tweede jaar** (12 maanden) | € 1.680 | € 1.164 | € 1.008 |
+| **Per training** (ruim 4 afspraken per maand) | ongeveer € 33 | ongeveer € 23 | ongeveer € 20 |
+
+Het verschil tussen Solo en Duo is € 56 per maand, dus € 672 per jaar. Train je met een vriend, partner of collega, dan is Duo de goedkoopste manier om met een trainer te trainen.
+
+<h2 id="profiel">Welk abonnement past bij je?</h2>
+
+| Jij bent… | Dan eerder… | Waarom |
+| --- | --- | --- |
+| iemand met een vast weekritme die alleen met de trainer wil werken | **Solo** | De trainer heeft die 20 minuten alleen voor jou |
+| iemand wiens agenda vaak verschuift (diensten, reizen) | **Flex** | Je plant en verzet je afspraak flexibeler |
+| samen met iemand anders | **Duo** | Laagste prijs per persoon, jullie komen op dezelfde afspraak |
+| nog niet zeker of 20 minuten per week genoeg is | eerst de **kennismakingstraining** | Die is gratis en je ziet hoe een afspraak verloopt |
+
+Wil je meerdere keren per week trainen, dan is fit20 niet de juiste plek: het concept is één afspraak per week. Een gewone sportschool met vrij trainen past dan beter, bijvoorbeeld in [Amsterdam](/nl/amsterdam/) of [Utrecht](/nl/utrecht/).
+
+<h2 id="checklist">Checklist voor je tekent</h2>
+
+- [ ] Kennismakingstraining gedaan en met de trainer over je doel gesproken
+- [ ] Prijs bij je studio bevestigd (de € 140, € 97 en € 84 zijn adviesprijzen)
+- [ ] Gevraagd hoe en tot wanneer je een afspraak kunt verzetten
+- [ ] Automatische incasso ingesteld (contant en pinnen kan niet)
+- [ ] Opzegtermijn en opzegwijze schriftelijk gekregen
+- [ ] In je agenda gezet wanneer de eerste zes maanden voorbij zijn
+
 <h2 id="proeftraining">Gratis kennismakingstraining</h2>
 
 Wil je het eerst proberen? Op de site van fit20 vraag je een gratis kennismakingstraining aan bij een studio bij jou in de buurt. Je vindt het formulier via de knop onderaan deze pagina.
@@ -105,6 +139,34 @@ Na de zesde maand wel. De eerste zes maanden zit je vast.
 <summary>Kan ik fit20 eerst proberen?</summary>
 
 Ja, met een gratis kennismakingstraining bij een studio bij jou in de buurt.
+
+</details>
+
+<details>
+<summary>Wat kost fit20 in het eerste jaar?</summary>
+
+Met de adviesprijzen € 1.739 voor Solo, € 1.223 voor Flex en € 1.067 per persoon voor Duo, steeds inclusief € 59 startgeld en twaalf maandbedragen. De rekening staat hierboven.
+
+</details>
+
+<details>
+<summary>Zijn 20 minuten per week genoeg?</summary>
+
+fit20 rekent erop dat je elke week komt en de tijd met de trainer goed benut. Of het genoeg is hangt af van je doel. Voor kracht en gezondheid in het dagelijks leven is een vaste afspraak voor veel mensen een goed begin. Voor conditie, groepslessen of meerdere trainingen per week heb je er iets anders bij nodig.
+
+</details>
+
+<details>
+<summary>Kan ik contant of met pin betalen?</summary>
+
+Nee, bij fit20 betaal je via automatische incasso.
+
+</details>
+
+<details>
+<summary>Is de prijs in elke studio hetzelfde?</summary>
+
+Niet altijd. fit20 is een franchise en de studio bepaalt zelf de prijs. De genoemde bedragen zijn adviesprijzen, dus vraag je studio om een bevestiging.
 
 </details>
 
