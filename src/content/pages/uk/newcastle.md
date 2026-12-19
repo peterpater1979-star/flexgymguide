@@ -127,7 +127,7 @@ A small choice, mostly gyms across Tyneside. In Newcastle itself there are HiiCL
 
 [See the studios in Newcastle on ClassPass.](https://classpass.com/search/newcastle-upon-tyne/fitness-classes/44sFtvnCPC3)
 
-In Newcastle the standard plan costs £49 a month for 36 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+In Newcastle the standard plan costs £55 a month for 41 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Reformer Pilates on the Quayside, a health club in Gosforth and yoga studios in the city
 - Also gyms in Gateshead, North Shields, Whitley Bay and the rest of Tyneside

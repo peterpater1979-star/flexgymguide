@@ -127,7 +127,7 @@ A good choice, mostly in the city centre, Kelham Island, Ecclesall Road and arou
 
 [See the studios in Sheffield on ClassPass.](https://classpass.com/search/sheffield/fitness-classes/4xhPKQg3jx3)
 
-In Sheffield the standard plan costs £49 a month for 36 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+In Sheffield the standard plan costs £55 a month for 41 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Yoga and reformer Pilates in the city centre, Kelham Island, Broomhall and Handsworth
 - Also studios in Greenhill, Totley and nearby Rotherham

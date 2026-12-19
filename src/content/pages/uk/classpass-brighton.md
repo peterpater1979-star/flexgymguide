@@ -18,7 +18,7 @@ Brighton and Hove have one of the widest choices on ClassPass outside London, fr
 
 | | ClassPass in Brighton |
 | --- | --- |
-| **Price per month** | Standard plan £49 a month (36 credits), smaller and bigger plans from £15 |
+| **Price per month** | Standard plan £55 a month (41 credits), smaller and bigger plans from £15 |
 | **Trial** | 1 month free, 10 workouts |
 | **Where** | Brighton city centre, Kemp Town, Hove and the seafront, plus Shoreham, Lancing and Lewes |
 | **What you can do** | Reformer Pilates, yoga and hot yoga, indoor cycling, boxing, strength and HIIT, outdoor classes and gym visits |
@@ -35,8 +35,8 @@ You choose how many credits you get each month. The more credits, the less you p
 | --- | --- | --- |
 | **9 credits** | £15 | £1.67 |
 | **19 credits** | £29 | £1.53 |
-| **36 credits** (standard) | £49 | £1.36 |
-| **53 credits** | £69 | £1.30 |
+| **41 credits** (standard) | £55 | £1.34 |
+| **58 credits** | £75 | £1.29 |
 | **80 credits** | £99 | £1.24 |
 | **115 credits** | £149 | £1.30 |
 
@@ -44,15 +44,15 @@ You choose how many credits you get each month. The more credits, the less you p
 
 ### How many classes do you get?
 
-Each class costs a different number of credits, depending on the studio, the type of class and the time. An example with the standard plan of 36 credits:
+Each class costs a different number of credits, depending on the studio, the type of class and the time. An example with the standard plan of 41 credits:
 
 | If a class costs… | Classes a month | Price per class |
 | --- | --- | --- |
-| **4 credits** | 9 | about £5.45 |
-| **6 credits** | 6 | about £8.15 |
-| **8 credits** | 4 | about £10.90 |
+| **4 credits** | 10 | about £5.35 |
+| **6 credits** | 6 | about £8.05 |
+| **8 credits** | 5 | about £10.75 |
 
-On the standard plan you pay £588 a year (12 × £49). The 9-credit plan comes to £180 a year, enough for a class or two a month. ClassPass has no joining fee.
+On the standard plan you pay £660 a year (12 × £55). The 9-credit plan comes to £180 a year, enough for a class or two a month. ClassPass has no joining fee.
 
 <p class="klein">Example worked out by FlexGymGuide. The app shows how many credits a class costs before you book. More about credits: <a href="/guides/classpass-credits/">ClassPass credits explained</a>.</p>
 

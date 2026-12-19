@@ -146,7 +146,7 @@ Village Gym has a health club in Beeston, with a gym floor, a 25-metre indoor po
 
 ## ClassPass in Nottingham
 
-In Nottingham the standard plan costs £49 a month for 36 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+In Nottingham the standard plan costs £55 a month for 41 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 <details class="lees-meer">
 <summary>Read more</summary>
