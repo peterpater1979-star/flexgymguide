@@ -1,10 +1,10 @@
 ---
 title: "West Wood Club: clubs, memberships, classes and cancelling"
 path: "/ie/west-wood-club/"
-description: "All about West Wood Club in Dublin: six health clubs with pools, free group classes, Global membership for all clubs, student rates, free trial and cancelling."
+description: "All about West Wood Club in Dublin: six health clubs with pools, free group classes, Global membership for all clubs, student rates, who it suits and cancelling."
 lang: en
 land: ie
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "West Wood Club"
 kicker: "Provider: health club"
 ---
@@ -22,10 +22,10 @@ West Wood Club is a group of six health clubs in Dublin. Besides a gym, the club
 | **Price** | Depends on membership and club; ask the club for the current rate |
 | **Contract** | <span class="nee" aria-hidden="true">✗</span> Minimum contract period, then 60 days' notice |
 | **Classes** | <span class="ja" aria-hidden="true">✓</span> Group classes included |
-| **Free trial** | <span class="ja" aria-hidden="true">✓</span> 4 days, from age 18 |
+| **Trial** | Trial offers come and go; check the website |
 | **Abroad** | <span class="nee" aria-hidden="true">✗</span> Dublin only |
 
-<p class="klein">Source: <a href="https://www.westwood.ie/">westwood.ie</a>, the membership pages and FAQ (November 2026). West Wood Club doesn't publish its prices online. Always check the current price and terms with the club.</p>
+<p class="klein">Source: <a href="https://www.westwood.ie/">westwood.ie</a>, the membership pages and FAQ (December 2026). West Wood Club doesn't publish its prices online. Always check the current price and terms with the club.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.westwood.ie/">Visit the West Wood Club website</a>
@@ -61,9 +61,28 @@ Group classes such as Les Mills, yoga, Pilates, spinning, aquafit and BoxFit are
 
 All clubs are open Monday to Friday from 6.00 to 23.00. At weekends and on bank holidays they open from 8.00 to 21.00, Aston Quay from 8.00 to 20.00. Facilities close half an hour earlier.
 
-<h2 id="trial">Free trial</h2>
+<h2 id="choose">Is West Wood Club right for you?</h2>
 
-West Wood Club offers a free 4-day trial for adults aged 18 and over. You choose a club when you sign up. Conditions apply, so read them before you start.
+| You … | Best fit |
+| --- | --- |
+| want a gym, a pool and classes under one roof, and train there three times a week or more | A single-club membership at the club nearest your home or work |
+| live in one part of Dublin and work in another | Global, so you can use all six clubs |
+| swim regularly, or want a 50-metre pool | Clontarf |
+| are a full-time student under 25 | Ask for the student rate, with your student ID and passport |
+| are in Dublin for only a few months | A contract-free option: [Flyefit](/ie/flyefit/) or [BD Gyms](/ie/bd-gyms/) |
+| want to switch between studios | [ClassPass](/ie/classpass/) |
+
+<h3>Before you join</h3>
+
+- Visit your club first, at the time you would normally train. West Wood Club sometimes runs trial offers; check the website.
+- Ask for the monthly price, the joining fee and the length of the minimum contract period, and get them in writing.
+- Ask whether your price covers one club or all six (Global).
+- Check which facilities your club has: pool, spa, tennis, padel or squash differ per club.
+- Note the 60 days' notice and ask how to cancel at reception.
+
+<h2 id="year">What you pay in a year</h2>
+
+We can't show this yet: West Wood Club doesn't publish its prices online, and we don't guess. When you ask, work out the full cost for a year: 12 monthly payments, plus the joining fee, plus the notice period. Note that the 60 days' notice means you can pay for up to two more months after you decide to stop. Compare that total with [Flyefit](/ie/flyefit/) (€355 to €395 for a year, plus a €25 joining fee) and [Gym Plus](/ie/gym-plus/) (€690 for a year; €590 in Cork).
 
 <h2 id="cancel">Freezing and cancelling</h2>
 
@@ -102,6 +121,27 @@ Yes. Memberships have a minimum contract period. After that, you cancel with 60 
 <summary>How much is West Wood Club?</summary>
 
 It depends on your membership and club. West Wood Club doesn't publish prices online, so ask your club for the current rate.
+
+</details>
+
+<details>
+<summary>Is there a free trial at West Wood Club?</summary>
+
+West Wood Club sometimes offers a free trial for adults aged 18 and over. The offer changes, so check the West Wood Club website for what is available now.
+
+</details>
+
+<details>
+<summary>Can I use all six West Wood Club clubs?</summary>
+
+Only with a Global membership. Other memberships are for the club where you join.
+
+</details>
+
+<details>
+<summary>How long is the notice period at West Wood Club?</summary>
+
+60 days, after your minimum contract period. You cancel at your club's reception. Ask for written confirmation.
 
 </details>
 
