@@ -29,7 +29,7 @@ fit20 is personal training in een kleine studio: één keer per week train je 20
 <p class="klein">Controleer de actuele prijs altijd bij je studio.</p>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.fit20.com/be/studios">Naar de website van fit20</a>
+<a class="knop knop-rand" href="https://www.fit20.com/be/home">Naar de website van fit20</a>
 </div>
 
 <h2 id="abonnementen">Abonnementen</h2>
@@ -152,5 +152,4 @@ Er zijn er acht: Beringen, Eeklo, Gent (Sint-Denijs-Westrem), Hamont, Kermt, Kor
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/be/gent/">Sporten in Gent</a>
-<a class="knop knop-rand" href="https://www.fit20.com/be/studios">Naar de website van fit20</a>
 </div>
