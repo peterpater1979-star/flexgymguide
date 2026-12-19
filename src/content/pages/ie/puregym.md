@@ -64,25 +64,7 @@ Tip: whatever you choose, pick a monthly membership without a long contract. The
 
 <h2 id="ni">PureGym in Northern Ireland</h2>
 
-North of the border, PureGym is already open, with gyms in Belfast, Bangor, Lisburn, Newtownabbey, Newry and Derry/Londonderry, among others. These gyms are part of PureGym UK: prices are in pounds, and the price depends on the gym. The "from" price is the cheapest plan at that gym, without introductory offers.
-
-| Gym | From (per month) | Joining fee |
-| --- | --- | --- |
-| **Belfast Adelaide Street** | £22.99 | £9.99 |
-| **Belfast Boucher Road** | £23.99 | £10 |
-| **Bangor** | £28.99 | £9.99 |
-| **Lisburn Laganbank** | £19.99 | £9.99 |
-| **Newtownabbey** | £18.99 | none |
-| **Newry** | £31.99 | £10 |
-| **Derry/Londonderry** | £25.99 | £10 |
-| **Antrim** | £31.99 | £15 |
-| **Ballymena** | £18.99 | £15 |
-| **Coleraine** | £19.99 | £15 |
-| **Craigavon** | £36.99 | £15 |
-
-<p class="klein">Source: the PureGym gym finder (December 2026). Prices and offers change per gym, so check the gym page. See [PureGym in the UK](/uk/puregym/) for how the plans work.</p>
-
-Living near the border, or travelling north? Belfast is about two hours from Dublin by train. Most people in the Republic will still want a gym close to home, so use [Flyefit](/ie/flyefit/) or [BD Gyms](/ie/bd-gyms/) day to day.
+North of the border, PureGym is already open, with gyms in Belfast, Bangor, Lisburn, Newtownabbey, Newry and Derry/Londonderry, among others. Northern Ireland is part of the UK, so those gyms run on UK prices in pounds. See [PureGym in the UK](/uk/puregym/#ni) for the gyms and prices per gym.
 
 <h2 id="until-then">Where to train until then</h2>
 
@@ -119,6 +101,6 @@ That is the plan. PureGym says its Irish gyms will be open 24/7, subject to plan
 <details>
 <summary>Is there a PureGym in Northern Ireland?</summary>
 
-Yes. PureGym has gyms in Northern Ireland, including Belfast, Bangor, Lisburn, Newtownabbey, Newry and Derry/Londonderry. Those are part of PureGym UK, with prices in pounds. See the table on this page.
+Yes. PureGym has gyms in Northern Ireland, including Belfast, Bangor, Lisburn, Newtownabbey, Newry and Derry/Londonderry. Those are part of PureGym UK, with prices in pounds. See [PureGym in the UK](/uk/puregym/#ni) for the gyms and prices.
 
 </details>

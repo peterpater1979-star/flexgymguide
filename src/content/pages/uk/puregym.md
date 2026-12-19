@@ -61,6 +61,26 @@ Because there is no contract, you stop paying the month you cancel. Cancelling, 
 | Train at your one gym at any time, such as straight after work | Core |
 | Travel, switch between gyms or bring a friend | Plus |
 
+<h2 id="ni">PureGym in Northern Ireland</h2>
+
+PureGym has gyms in Northern Ireland too, which is part of the UK: prices are in pounds, and they differ per gym. The "from" price is the cheapest plan at that gym, without introductory offers.
+
+| Gym | From (per month) | Joining fee |
+| --- | --- | --- |
+| **Belfast Adelaide Street** | £22.99 | £9.99 |
+| **Belfast Boucher Road** | £23.99 | £10 |
+| **Bangor** | £28.99 | £9.99 |
+| **Lisburn Laganbank** | £19.99 | £9.99 |
+| **Newtownabbey** | £18.99 | none |
+| **Newry** | £31.99 | £10 |
+| **Derry/Londonderry** | £25.99 | £10 |
+| **Antrim** | £31.99 | £15 |
+| **Ballymena** | £18.99 | £15 |
+| **Coleraine** | £19.99 | £15 |
+| **Craigavon** | £36.99 | £15 |
+
+<p class="klein">Source: the PureGym gym finder (December 2026). Check the gym page for the current price. Looking for the Republic of Ireland? Read <a href="/ie/puregym/">PureGym Ireland</a>.</p>
+
 <h2 id="classpass">PureGym or ClassPass?</h2>
 
 Do you go to the same gym three times a week or more and want to pay as little as possible? Then PureGym is often the cheaper choice. Want to switch between yoga, pilates, boxing and spinning in different studios, or do you work out one to three times a week? Then ClassPass often suits you better. Read [Gym pass or membership?](/guides/gym-pass-or-membership/)
