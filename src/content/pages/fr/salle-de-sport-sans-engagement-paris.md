@@ -66,12 +66,12 @@ Mais l'intérêt du sans engagement, c'est justement de **ne pas payer un an** s
 Avec ClassPass, tu reçois chaque mois des crédits pour des cours et des séances en salle dans des studios partout à Paris. Tu n'es engagé à rien : tu résilies quand tu veux et tu continues jusqu'à la fin de ton mois.
 
 - **Abonnement à Paris :** l'abonnement standard, c'est 47 crédits pour 75 € par mois. Les autres formules vont de 11 crédits pour 19 € à 140 crédits pour 199 € par mois (décembre 2026). Voir [Les crédits ClassPass expliqués](/fr/credits-classpass/).
-- **Essayer d'abord :** 14 jours gratuits avec 10 séances. Lis [Essayer ClassPass gratuitement](/fr/essai-classpass/).
+- **Essayer d'abord :** un mois gratuit avec 10 séances. Lis [Essayer ClassPass gratuitement](/fr/essai-classpass/).
 - **Pause :** quand tu résilies, ClassPass propose souvent une pause gratuite. Lis [Résilier ou mettre en pause ClassPass](/fr/resilier-classpass/).
 - **Tu voyages beaucoup ?** Ton abonnement marche aussi dans d'autres villes. Lis [ClassPass en voyage](/fr/classpass-en-voyage/).
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-paris">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-paris">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

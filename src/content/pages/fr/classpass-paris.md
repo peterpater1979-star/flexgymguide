@@ -20,7 +20,7 @@ Paris a une très grande offre sur ClassPass, répartie dans toute la ville. Tu 
 | | ClassPass à Paris |
 | --- | --- |
 | **Prix par mois** | Abonnement standard 75 € par mois (47 crédits), formules de 19 à 199 € |
-| **Pour essayer** | 14 jours gratuits, 10 séances |
+| **Pour essayer** | 1 mois gratuit, 10 séances |
 | **Où** | Dans toute la ville, surtout autour de l’Opéra et de la Bourse, au Marais, au canal Saint-Martin, à Bastille, à Saint-Germain et dans le 16e |
 | **Ce que tu peux faire** | Lagree, Pilates Reformer, barre, yoga, HIIT, bootcamp, cycling, rameur, boxe, arts martiaux, danse, running, cours en plein air et accès à la salle |
 
@@ -125,7 +125,7 @@ Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour vo
 [Essaie ClassPass gratuitement et réserve des studios à Paris.](/go/classpass-fr/?epi=fgg-fr-classpass-paris)
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-paris">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-paris">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 <a class="knop knop-rand" href="/fr/paris/">Faire du sport à Paris</a>
 </div>

@@ -24,10 +24,10 @@ L’offre ClassPass à La Rochelle est encore petite : pour l’instant surtout 
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. 14 jours gratuits avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-la-rochelle">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-la-rochelle">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -95,7 +95,7 @@ Une petite offre : Iron Bodyfit La Rochelle (avenue de la Porte Royale), séance
 - Ceux qui veulent essayer des séances courtes avec un coach sans s’engager
 - Ceux qui vont souvent à Bordeaux, à Nantes ou à Paris et veulent y réserver des cours
 
-À La Rochelle, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+À La Rochelle, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer un mois gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 
 ### À savoir
 
@@ -104,7 +104,7 @@ Une petite offre : Iron Bodyfit La Rochelle (avenue de la Porte Royale), séance
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-la-rochelle">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-la-rochelle">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 
@@ -116,7 +116,7 @@ Une petite offre : Iron Bodyfit La Rochelle (avenue de la Porte Royale), séance
 
 <h2 id="essai">Essayer ClassPass à La Rochelle</h2>
 
-Nouveau sur ClassPass ? Tu commences par un essai gratuit de 14 jours avec 10 séances.
+Nouveau sur ClassPass ? Tu commences par un essai gratuit d’un mois avec 10 séances.
 
 1. **Inscris-toi** via le bouton ClassPass plus haut. Tu vois l’offre d’essai au moment de t’inscrire.
 2. **Réserve tes séances.** Tu peux aller une fois dans chaque studio ou salle, par exemple une séance chez Iron Bodyfit, puis des cours à Bordeaux ou à Nantes si tu y vas.

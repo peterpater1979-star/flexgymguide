@@ -132,7 +132,7 @@ Tu récupères tes crédits, mais tu paies des frais. C’est le cas si tu annul
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-credits-classpass">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-credits-classpass">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 <a class="knop knop-rand" href="/fr/resilier-classpass/">Résilier ou suspendre ClassPass</a>
 <a class="knop knop-rand" href="/fr/classpass-en-voyage/">ClassPass en voyage</a>

@@ -12,7 +12,7 @@ kicker: "Guia"
 
 <div class="fotobanner smal foto-classpass-boxing_05 met-img"><img src="/img/foto/classpass-boxing_05.webp" alt="Aula de boxe" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
-Os novos membros podem experimentar o ClassPass primeiro. Visitas vários estúdios e ginásios, cada um uma vez. Em Portugal tens atualmente 14 dias grátis com 10 treinos. Noutros países a oferta pode ser diferente; vês sempre quando te inscreves.
+Os novos membros podem experimentar o ClassPass primeiro. Visitas vários estúdios e ginásios, cada um uma vez. Em Portugal tens atualmente 1 mês grátis com 10 treinos. Noutros países a oferta pode ser diferente; vês sempre quando te inscreves.
 
 <h2 id="resumo">Em resumo</h2>
 
@@ -20,7 +20,7 @@ Os novos membros podem experimentar o ClassPass primeiro. Visitas vários estúd
 | --- | --- |
 | **Para quem** | Só novos membros, uma vez por pessoa |
 | **O que recebes** | Em Portugal, 10 treinos, uma vez por estúdio. O que não usares expira no fim |
-| **Quanto tempo** | Em Portugal, 14 dias |
+| **Quanto tempo** | Em Portugal, 1 mês (por agora) |
 | **Grátis?** | Em Portugal, sim. Em algumas outras zonas é um desconto no teu primeiro período |
 | **Depois** | Passas automaticamente para um plano mensal, em Portugal atualmente 37 créditos por 59 € por mês |
 
@@ -61,7 +61,7 @@ Se cancelares durante o período experimental, o cancelamento é imediato. Perde
 <details open>
 <summary>O período experimental é mesmo grátis?</summary>
 
-Em Portugal, sim: 14 dias com 10 treinos, sem custos se cancelares a tempo. Em algumas outras zonas é um desconto no teu primeiro período em vez de uma experiência grátis. Vês o que recebes quando te inscreves.
+Em Portugal, sim: atualmente 1 mês com 10 treinos, sem custos se cancelares a tempo. Em algumas outras zonas é um desconto no teu primeiro período em vez de uma experiência grátis. Vês o que recebes quando te inscreves.
 
 </details>
 

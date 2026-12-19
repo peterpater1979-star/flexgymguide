@@ -58,7 +58,7 @@ Urban Sports Club propose aussi des durées de 1 ou 2 ans à un prix mensuel plu
 | veux choisir toi-même ce que tu dépenses | **ClassPass** | Les crédits par cours varient selon le studio et l’heure |
 | voyages souvent | **ClassPass** | Plus de 2 500 villes dans 31 pays |
 | veux t’entraîner aussi chez toi | **Urban Sports Club** | Vidéos incluses dans toutes les formules |
-| veux d’abord essayer | **ClassPass** | Essai gratuit de 14 jours avec 10 séances |
+| veux d’abord essayer | **ClassPass** | Essai gratuit d’un mois avec 10 séances |
 
 <h2 id="liste">Liste avant de choisir</h2>
 

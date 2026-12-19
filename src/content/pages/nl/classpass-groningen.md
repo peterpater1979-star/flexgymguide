@@ -20,7 +20,7 @@ Groningen heeft op ClassPass een compact aanbod, bijna helemaal in en rond de bi
 | | ClassPass in Groningen |
 | --- | --- |
 | **Prijs per maand** | Standaardabonnement € 59 per maand (40 credits) |
-| **Uitproberen** | 14 dagen gratis, 10 workouts |
+| **Uitproberen** | 1 maand gratis, 10 workouts |
 | **Waar** | Vooral in de binnenstad, rond de Oosterstraat, het Boterdiep en het Damsterdiep, plus een paar adressen daarbuiten en in Roden |
 | **Wat je kunt doen** | Spinning, (reformer-)pilates, yoga, HIIT, krachttraining, boksen, dans en open gym |
 

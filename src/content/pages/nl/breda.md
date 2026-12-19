@@ -98,7 +98,7 @@ Een flink aanbod, vooral rond het station en in het centrum. Spinning, barre, yo
 
 [Bekijk de studio's in Breda op ClassPass.](https://classpass.com/search/breda/fitness-classes/4SkFexxzLnj)
 
-In Breda kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
+In Breda kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst een maand gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 - Studio's voor (reformer) pilates, barre, yoga, spinning, boksen, hiphop en krachttraining
 
@@ -126,7 +126,7 @@ Basic-Fit is een voordelige sportschoolketen met meer dan 250 clubs in Nederland
 
 <h2 id="proberen">ClassPass proberen in Breda</h2>
 
-Nieuw bij ClassPass? Je begint met 14 dagen gratis en 10 work-outs.
+Nieuw bij ClassPass? Je begint met een maand gratis en 10 work-outs.
 
 1. **Meld je aan.** Bij het aanmelden zie je het proefaanbod.
 2. **Boek je work-outs.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld spinning bij ML Studios, reformer pilates bij The Reform Room en boksen bij Levels.

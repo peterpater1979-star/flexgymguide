@@ -131,7 +131,7 @@ Rostudios heeft in Eindhoven City een studio voor Roform, lessen op de reformer 
 
 ## ClassPass in Eindhoven
 
-In Eindhoven kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
+In Eindhoven kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst een maand gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 <details class="lees-meer">
 <summary>Lees meer</summary>

@@ -26,7 +26,7 @@ O ClassPass é um passe desportivo: pagas uma mensalidade e recebes créditos. U
 | **Tipo** | Passe desportivo com créditos |
 | **Preço por mês** | Padrão 59 € por 37 créditos em Lisboa; de 19 € (11 créditos) a 119 € (86 créditos) |
 | **Taxa de inscrição** | Nenhuma |
-| **Período experimental** | 14 dias grátis, 10 treinos |
+| **Período experimental** | 1 mês grátis, 10 treinos |
 | **Atividades** | Ioga, pilates, boxe, spinning, musculação, ginásio e mais |
 | **Cancelamento** | A qualquer momento, antes da data de renovação |
 | **No estrangeiro** | <span class="ja" aria-hidden="true">✓</span> Sim, em mais de 2.500 cidades de 31 países |

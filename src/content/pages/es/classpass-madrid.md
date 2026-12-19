@@ -20,7 +20,7 @@ Madrid tiene una oferta enorme en ClassPass, repartida por toda la ciudad, con m
 | | ClassPass en Madrid |
 | --- | --- |
 | **Precio al mes** | Plan estándar 59 € al mes (37 créditos); otros planes de 19 € (11 créditos) a 199 € (144 créditos) |
-| **Para probar** | 14 días gratis, 10 sesiones |
+| **Para probar** | 1 mes gratis, 10 sesiones |
 | **Permanencia** | No. Te das de baja antes de la fecha de renovación |
 | **Dónde** | Sobre todo en Salamanca, Chamberí, Centro, Chamartín y Retiro, y también en Arganzuela y junto a Madrid Río |
 | **Qué puedes hacer** | Pilates, Lagree, barre, yoga, HIIT, bootcamp, cycling, boxeo, artes marciales, baile, running, clases al aire libre y acceso al gimnasio |
@@ -141,7 +141,7 @@ Para cada deporte, una selección de estudios. Haz clic en el nombre del deporte
 [Prueba ClassPass gratis y reserva estudios en Madrid.](/go/classpass-es/?epi=fgg-es-classpass-madrid)
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-classpass-madrid">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-classpass-madrid">Prueba 1 mes gratis con 10 sesiones</a>
 <a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
 <a class="knop knop-rand" href="/es/madrid/">Hacer deporte en Madrid</a>
 </div>

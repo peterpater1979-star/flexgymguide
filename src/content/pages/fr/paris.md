@@ -22,10 +22,10 @@ kicker: "Guide ville Paris"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans de nombreux studios de la ville : yoga, pilates, boxe, salle et plus. Aussi valable à l’étranger. 14 jours gratuits avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans de nombreux studios de la ville : yoga, pilates, boxe, salle et plus. Aussi valable à l’étranger. un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-paris">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-paris">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -294,12 +294,12 @@ Quelques studios par sport, entre autres :
 
 En Île-de-France, ClassPass est aussi présent plus loin, par exemple à [Cergy](/fr/cergy/), [Poissy](/fr/poissy/), [Maurepas](/fr/maurepas/), [Montévrain](/fr/montevrain/) et [Bussy-Saint-Georges](/fr/bussy-saint-georges/).
 
-À Paris, l’abonnement standard coûte 75 € par mois pour 47 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+À Paris, l’abonnement standard coûte 75 € par mois pour 47 crédits, et tu peux d’abord essayer un mois gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-paris">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-paris">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

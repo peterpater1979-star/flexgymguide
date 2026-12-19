@@ -45,11 +45,11 @@ Avec un pass sport, tu n’es pas lié à une seule salle. Tu réserves des cour
 Tu reçois chaque mois des crédits pour des cours et des séances en salle. Tu résilies quand tu veux, et ton abonnement marche aussi quand tu voyages.
 
 - **Abonnement standard :** 37 crédits pour 59 € par mois dans la plupart des villes, 47 crédits pour 75 € à Paris. Il existe des abonnements plus petits et plus grands dans l’appli. Lis [Les crédits ClassPass expliqués](/fr/credits-classpass/).
-- **Essayer d’abord :** 14 jours gratuits avec 10 séances, pour les nouveaux membres. Lis [Essayer ClassPass gratuitement](/fr/essai-classpass/).
+- **Essayer d’abord :** un mois gratuit avec 10 séances, pour les nouveaux membres. Lis [Essayer ClassPass gratuitement](/fr/essai-classpass/).
 - **Résilier :** à tout moment, avant la date de renouvellement. Lis [Résilier ou mettre en pause ClassPass](/fr/resilier-classpass/).
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-salle-de-sport-sans-engagement">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-salle-de-sport-sans-engagement">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

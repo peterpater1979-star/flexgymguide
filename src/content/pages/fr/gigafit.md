@@ -130,7 +130,7 @@ Aussi des cours collectifs et un coach dans la salle, avec environ 400 salles. L
 
 ### ClassPass
 
-Sans engagement, idéal si tu aimes varier les studios. À Paris, tu peux aussi aller chez Gigafit avec ClassPass. Tu peux tester 10 séances gratuites en 14 jours.
+Sans engagement, idéal si tu aimes varier les studios. À Paris, tu peux aussi aller chez Gigafit avec ClassPass. Tu peux tester 10 séances gratuites pendant un mois.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>

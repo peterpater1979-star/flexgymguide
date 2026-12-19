@@ -20,7 +20,7 @@ Lyon a une très belle offre sur ClassPass, surtout en Pilates et en yoga. Tu tr
 | | ClassPass à Lyon |
 | --- | --- |
 | **Prix par mois** | Abonnement standard 59 € par mois (37 crédits) |
-| **Pour essayer** | 14 jours gratuits, 10 séances |
+| **Pour essayer** | 1 mois gratuit, 10 séances |
 | **Où** | Surtout sur la Presqu’île, à la Croix-Rousse, dans le 6e (Brotteaux, Foch), à la Part-Dieu et à la Guillotière, et aussi à Villeurbanne |
 | **Ce que tu peux faire** | Pilates, Lagree, yoga, barre, HIIT, bootcamp, cycling, boxe, danse, natation et accès à la salle |
 
@@ -99,7 +99,7 @@ Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour vo
 [Essaie ClassPass gratuitement et réserve des studios à Lyon.](/go/classpass-fr/?epi=fgg-fr-classpass-lyon)
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-lyon">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-lyon">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 <a class="knop knop-rand" href="/fr/lyon/">Faire du sport à Lyon</a>
 </div>

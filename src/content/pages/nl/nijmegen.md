@@ -116,7 +116,7 @@ Een flink aanbod aan krachttraining en vechtsport, vooral in en rond het centrum
 
 [Bekijk de studio's in Nijmegen op ClassPass.](https://classpass.com/search/in-kaart-gebrachte-omgeving/fitness-classes/5wEYm8BjLrj)
 
-In Nijmegen kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
+In Nijmegen kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst een maand gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 - Studio's voor krachttraining, HIIT, kickboksen, pilates, dans, krav maga en aikido
 
@@ -144,7 +144,7 @@ Basic-Fit is een voordelige sportschoolketen met meer dan 250 clubs in Nederland
 
 <h2 id="proberen">ClassPass proberen in Nijmegen</h2>
 
-Nieuw bij ClassPass? Je begint met 14 dagen gratis en 10 work-outs.
+Nieuw bij ClassPass? Je begint met een maand gratis en 10 work-outs.
 
 1. **Meld je aan.** Bij het aanmelden zie je het proefaanbod.
 2. **Boek je work-outs.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld functional training bij Riverland, kickboksen bij The Kickboxing Society en dans bij Passion With Flow.

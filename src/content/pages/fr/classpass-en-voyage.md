@@ -94,7 +94,7 @@ Oui, entre autres aux États-Unis, au Japon, en Australie et à Singapour. La li
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/credits-classpass/">Les crédits ClassPass expliqués</a>
-<a class="knop knop-rand" href="/fr/essai-classpass/">Essai gratuit de 14 jours</a>
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-en-voyage">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-rand" href="/fr/essai-classpass/">Essai gratuit d’un mois</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-en-voyage">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
