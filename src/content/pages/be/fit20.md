@@ -38,6 +38,26 @@ fit20 biedt drie vormen aan: **Solo** (je traint alleen met je trainer), **Duo**
 
 Je gaat het lidmaatschap aan voor 6 of 12 maanden, daarna geldt een opzegtermijn van 1 maand. Bij inschrijving betaal je eenmalig € 99 startgeld voor het inrichten van de trainersapp en de administratie. Met je abonnement krijg je een door fit20 gecertificeerde trainer, je wekelijkse afspraak en je resultaten op je mobiel.
 
+<h2 id="profiel">Welke vorm past bij je?</h2>
+
+| Jij bent… | Dan eerder… | Waarom |
+| --- | --- | --- |
+| iemand met een vast weekritme die alleen met de trainer wil werken | **Solo** | De trainer heeft die 20 minuten alleen voor jou |
+| iemand met een vaste trainingspartner | **Duo** | Jullie trainen samen op dezelfde afspraak |
+| samen met iemand, maar met een wisselende agenda | **Flex** | Je kunt je afspraak verzetten zonder rekening te houden met je partner |
+| nog niet zeker of 20 minuten per week genoeg is | eerst de **proeftraining** | Je ervaart gratis hoe een afspraak verloopt |
+
+Wil je meerdere keren per week trainen, dan is fit20 niet de juiste plek: het concept is één afspraak per week.
+
+<h2 id="checklist">Checklist voor je tekent</h2>
+
+- [ ] Proeftraining gedaan en met de trainer over je doel gesproken
+- [ ] Maandprijs per vorm (Solo, Duo of Flex) schriftelijk gekregen, want die verschilt per studio
+- [ ] Gekozen tussen 6 en 12 maanden en de einddatum genoteerd
+- [ ] Gevraagd hoe en tot wanneer je een afspraak kunt verzetten
+- [ ] Opzegtermijn (1 maand) en opzegwijze bevestigd
+- [ ] Klachten (rug, knie, schouder) gemeld bij de intake
+
 <h2 id="verloop">Zo verloopt het</h2>
 
 | Stap | Wat gebeurt er |
@@ -113,6 +133,13 @@ Nee. fit20 is volgens het bedrijf bedoeld voor beginners en herstarters, drukke 
 <summary>Wat is het verschil tussen Solo, Duo en Flex?</summary>
 
 Bij Solo train je alleen. Bij Duo train je met een vaste partner. Bij Flex train je ook samen, maar kun je je afspraak verzetten zonder rekening te houden met je partner.
+
+</details>
+
+<details>
+<summary>Wat moet ik vooraf aan mijn studio vragen?</summary>
+
+De maandprijs per vorm, de looptijd (6 of 12 maanden), de opzegtermijn en opzegwijze, en hoe je een afspraak verzet. fit20 is een franchise, dus de studio bepaalt dit zelf.
 
 </details>
 
