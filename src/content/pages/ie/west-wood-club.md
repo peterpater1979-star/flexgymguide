@@ -151,7 +151,3 @@ Only with a Global membership. Other memberships are for the club where you join
 Yes. Group classes are free with every membership.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.westwood.ie/">Visit the West Wood Club website</a>
-</div>

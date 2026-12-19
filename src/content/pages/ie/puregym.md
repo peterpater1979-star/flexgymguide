@@ -122,7 +122,3 @@ That is the plan. PureGym says its Irish gyms will be open 24/7, subject to plan
 Yes. PureGym has gyms in Northern Ireland, including Belfast, Bangor, Lisburn, Newtownabbey, Newry and Derry/Londonderry. Those are part of PureGym UK, with prices in pounds. See the table on this page.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.puregym.com/ie/">Visit the PureGym website</a>
-</div>
