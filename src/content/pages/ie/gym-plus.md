@@ -156,7 +156,3 @@ Rathfarnham, Swords, Ashbourne, Drogheda and Naas. Ballsbridge and Cork have no 
 Yes. Classes by the Gym Plus team are included. Classes by private instructors and swimming lessons cost extra.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://gymplus.ie/">Visit the Gym Plus website</a>
-</div>

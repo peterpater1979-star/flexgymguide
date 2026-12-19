@@ -165,7 +165,3 @@ Not yet. The first Dublin gym opens in Liffey Valley, Dublin 22, in January 2027
 Yes, with a monthly membership. Pre-paid 6- and 12-month memberships are usually for your home gym only.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.snapfitness.com/ie/">Visit the Snap Fitness website</a>
-</div>

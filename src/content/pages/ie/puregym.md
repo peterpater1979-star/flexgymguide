@@ -17,7 +17,7 @@ PureGym is coming to Ireland. The chain has more than 700 gyms, among them in th
 
 | | PureGym Ireland |
 | --- | --- |
-| **Status** | Coming soon, no gym open yet |
+| **Status** | Coming soon, no gym open yet in the Republic. In Northern Ireland PureGym is already open, see below |
 | **First gyms** | Dublin city centre, early 2027 |
 | **Planned sites** | College Square, Tara Street, Dublin 2 (planning permission granted); Parnell Centre, Dublin 1 (decision pending) |
 | **Price** | Not confirmed yet |
@@ -62,6 +62,10 @@ Irish prices and plans may be different. Read [PureGym in the UK](/uk/puregym/) 
 
 Tip: whatever you choose, pick a monthly membership without a long contract. Then you can easily switch once PureGym opens near you.
 
+<h2 id="ni">PureGym in Northern Ireland</h2>
+
+North of the border, PureGym is already open, with gyms in Belfast, Bangor, Lisburn, Newtownabbey, Newry and Derry/Londonderry, among others. Northern Ireland is part of the UK, so those gyms run on UK prices in pounds. See [PureGym in the UK](/uk/puregym/#ni) for the gyms and prices per gym.
+
 <h2 id="until-then">Where to train until then</h2>
 
 - **One gym, no contract:** [Flyefit](/ie/flyefit/) is an Irish chain with gyms across Dublin, plus Cork and Galway. Read more in [Gyms without a contract in Dublin](/ie/gyms-without-contract-dublin/).
@@ -97,10 +101,6 @@ That is the plan. PureGym says its Irish gyms will be open 24/7, subject to plan
 <details>
 <summary>Is there a PureGym in Northern Ireland?</summary>
 
-Yes. PureGym has gyms in Northern Ireland, for example in Belfast. Those are part of PureGym UK, with prices in pounds.
+Yes. PureGym has gyms in Northern Ireland, including Belfast, Bangor, Lisburn, Newtownabbey, Newry and Derry/Londonderry. Those are part of PureGym UK, with prices in pounds. See [PureGym in the UK](/uk/puregym/#ni) for the gyms and prices.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.puregym.com/ie/">Visit the PureGym website</a>
-</div>

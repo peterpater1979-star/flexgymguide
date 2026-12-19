@@ -139,7 +139,3 @@ Flye Roaming costs €3 a month more and gives you all 22 gyms in Dublin, Cork a
 Yes. Classes in the gym and online classes in FLYEPLUS are included in every membership.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.flyefit.ie/">Visit the Flyefit website</a>
-</div>
