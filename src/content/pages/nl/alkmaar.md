@@ -128,7 +128,7 @@ Een overzichtelijk aanbod, vooral in en rond het centrum. Krachttraining, open g
 
 [Bekijk de studio's in Alkmaar op ClassPass.](https://classpass.com/search/alkmaar/fitness-classes/5b72jZbeZ83)
 
-In Alkmaar kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
+In Alkmaar kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst een maand gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 - Studio's in Alkmaar, Heerhugowaard en Heiloo: krachttraining, open gym, (reformer) pilates, yoga, boksen en dans
 - Werk of studeer je ook in Amsterdam of Haarlem? Daar heb je met hetzelfde abonnement veel meer keuze
@@ -181,7 +181,7 @@ Basic-Fit is een voordelige sportschoolketen met meer dan 250 clubs in Nederland
 
 <h2 id="proberen">ClassPass proberen in Alkmaar</h2>
 
-Nieuw bij ClassPass? Je begint met 14 dagen gratis en 10 work-outs.
+Nieuw bij ClassPass? Je begint met een maand gratis en 10 work-outs.
 
 1. **Meld je aan.** Bij het aanmelden zie je het proefaanbod.
 2. **Boek je work-outs.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld reformer pilates bij Studio Vitale, yoga bij Bluebirds en boksen bij Among Strong.

@@ -15,7 +15,7 @@ kicker: "Pase deportivo"
 ClassPass es un pase deportivo: pagas una cuota mensual y recibes créditos. Los usas para clases y sesiones en los estudios y gimnasios asociados. Así no dependes de un solo lugar ni de un solo deporte.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-classpass">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-classpass">Prueba 1 mes gratis con 10 sesiones</a>
 </div>
 
 <h2 id="resumen">En resumen</h2>
@@ -24,7 +24,7 @@ ClassPass es un pase deportivo: pagas una cuota mensual y recibes créditos. Los
 | --- | --- |
 | **Tipo** | Pase deportivo con créditos |
 | **Precio al mes** | Plan estándar 59 € (37 créditos) en Madrid y Barcelona, 49 € (30 créditos) en Valencia y Murcia; planes de 19 a 199 € |
-| **Prueba** | 14 días gratis con 10 sesiones |
+| **Prueba** | 1 mes gratis con 10 sesiones |
 | **Actividades** | Yoga, pilates, boxeo, spinning, fuerza, gimnasio y más |
 | **Baja** | En cualquier momento, antes de la fecha de renovación |
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Sí, en más de 2.500 ciudades de 31 países |
@@ -130,7 +130,7 @@ Tu suscripción también funciona fuera de España, en más de 2.500 ciudades de
 Mira qué estudios y gimnasios participan cerca de ti y cuánto cuestan los planes en España.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-classpass">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-classpass">Prueba 1 mes gratis con 10 sesiones</a>
 </div>
 
 </div>

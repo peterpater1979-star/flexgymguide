@@ -23,10 +23,10 @@ noindex: true
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. 14 jours gratuits avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-aix-en-provence">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-aix-en-provence">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -180,12 +180,12 @@ Quelques studios par sport, entre autres :
 - **Pôle d’Activités et Les Milles:** Pilates Reformer, Lagree et Hot Pilates chez Almea Studio rue André-Ampère, Pilates Reformer chez LE BOUDOIR rue Marcellin-Berthelot, boxe et HYROX chez Club Muniz Boxing Academy rue Frédéric-Joliot, fitness et Pilates en petit groupe chez Studio’N’Fit et un studio premium réservé aux femmes chez Maison d’Excellence à Aix-les-Milles.
 - **Autour d’Aix:** HYROX et cross-training chez 510 Training Club à Éguilles, Pilates chez Chacha Pilates Studio à Venelles, yoga et Pilates au studio DYP à Gréasque et escalade chez Climb Up à Bouc-Bel-Air.
 
-À Aix-en-Provence, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+À Aix-en-Provence, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer un mois gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-aix-en-provence">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-aix-en-provence">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

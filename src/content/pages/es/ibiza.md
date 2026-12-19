@@ -24,10 +24,10 @@ La oferta de ClassPass en Ibiza ciudad es más pequeña que en Palma, pero tiene
 
 ### ClassPass
 
-Yoga, pilates, fuerza y más con una sola suscripción de créditos, en estudios de toda la ciudad. Cancelas cuando quieras, y pruebas 14 días gratis con 10 sesiones.
+Yoga, pilates, fuerza y más con una sola suscripción de créditos, en estudios de toda la ciudad. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-ibiza">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-ibiza">Prueba 1 mes gratis con 10 sesiones</a>
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>
 </div>
 
@@ -62,7 +62,7 @@ Los precios y las condiciones cambian a menudo. Comprueba siempre la informació
 | **Tipo** | Pase deportivo con créditos |
 | **Precio** | Plan estándar 49 € al mes (30 créditos) |
 | **Permanencia** | Ninguna, cancelas cuando quieras |
-| **Probar** | <span class="ja" aria-hidden="true">✓</span> 14 días gratis, 10 sesiones |
+| **Probar** | <span class="ja" aria-hidden="true">✓</span> 1 mes gratis, 10 sesiones |
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Sí, en 31 países |
 | **Más información** | [Todo sobre ClassPass](/es/classpass/) |
 
@@ -108,7 +108,7 @@ Una oferta más pequeña, repartida por Eivissa ciudad y Marina Botafoch, y tamb
 
 - Créditos cada mes para clases y sesiones de gimnasio
 - Plan estándar 49 € al mes (30 créditos)
-- 14 días gratis con 10 sesiones para probar
+- 1 mes gratis con 10 sesiones para probar
 - Funciona también en más de 2.500 ciudades de 31 países
 
 ### A tener en cuenta
@@ -123,7 +123,7 @@ Una oferta más pequeña, repartida por Eivissa ciudad y Marina Botafoch, y tamb
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-ibiza">Prueba 10 sesiones gratis en 14 días</a>
+<a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-ibiza">Prueba 1 mes gratis con 10 sesiones</a>
 <a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>
 </div>
 
@@ -160,7 +160,7 @@ Elige ClassPass. Tu suscripción funciona también en los demás países donde e
 
 <h2 id="prueba">Probar ClassPass en Ibiza ciudad</h2>
 
-¿Eres nuevo en ClassPass? Empiezas con una prueba gratis de 14 días con 10 sesiones.
+¿Eres nuevo en ClassPass? Empiezas con una prueba gratis de 1 mes con 10 sesiones.
 
 1. **Regístrate** con el botón de arriba. Ves la oferta de prueba al registrarte.
 2. **Reserva tus sesiones.** Puedes ir una vez a cada estudio o gimnasio, por ejemplo una clase de Pilates, una de Lagree y una de fuerza en estudios distintos.

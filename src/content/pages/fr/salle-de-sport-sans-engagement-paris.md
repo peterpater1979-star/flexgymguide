@@ -18,7 +18,7 @@ Pas envie de t'engager un an dans une seule salle ? À Paris, tu peux aussi t'en
 
 | | Résiliation | Prix | Idéal pour |
 | --- | --- | --- | --- |
-| **ClassPass** | À tout moment, sans préavis | Abonnement standard 75 € par mois (47 crédits) ; dès 19 € par mois (11 crédits) | Varier les cours et les salles dans tout Paris |
+| **ClassPass** | À tout moment, sans préavis | Abonnement standard 79 € par mois (52 crédits) ; dès 19 € par mois (11 crédits) | Varier les cours et les salles dans tout Paris |
 | **Urban Sports Club** | Abonnement mensuel : préavis de 3 jours | Essential 35 €, Classic 75 €, Premium 115 €, Max 165 € par mois | Un prix fixe par mois, avec des check-ins dans des salles et studios partenaires |
 | **WellNess Sport Club** | Sans engagement ; la date de fin dépend des conditions générales | Liberté 79 €, Express 69 € par mois, plus licence et dépôt de garantie de 2 mois | Une salle tout inclus avec cours, cours aquatiques et espace bien-être
 | **RITM Liberté** | Préavis d'un mois | 29,99 € par semaine, plus 90 € de frais d'inscription ; pass jour 30 €, pass mois 179 € | Une salle avec cours dans 6 clubs, ou un pass sans abonnement
@@ -40,7 +40,7 @@ Les prix affichés ne se comparent pas directement : certains sont par mois, d'a
 | **Urban Sports Club** Essential | 420 € | 12 × 35 € (4 visites par mois) |
 | **Basic-Fit Flex** Comfort | 475 € | 13 × 34,98 € + 19,99 € |
 | **ON AIR** | 475 € | 13 × 31,96 € + 50 € + 10 € |
-| **ClassPass** standard | 900 € | 12 × 75 € (47 crédits par mois) |
+| **ClassPass** standard | 948 € | 12 × 79 € (52 crédits par mois) |
 | **Urban Sports Club** Classic | 900 € | 12 × 75 € (10 visites par mois) |
 | **Club Maillot / Grenelle** | 998 € | 12 × 79 € + 50 € (ou 799 € à l'année) |
 | **WellNess Sport Club** Liberté | 1 097 € | 12 × 79 € + 149 € de licence, plus un dépôt de garantie |
@@ -65,13 +65,13 @@ Mais l'intérêt du sans engagement, c'est justement de **ne pas payer un an** s
 
 Avec ClassPass, tu reçois chaque mois des crédits pour des cours et des séances en salle dans des studios partout à Paris. Tu n'es engagé à rien : tu résilies quand tu veux et tu continues jusqu'à la fin de ton mois.
 
-- **Abonnement à Paris :** l'abonnement standard, c'est 47 crédits pour 75 € par mois. Les autres formules vont de 11 crédits pour 19 € à 140 crédits pour 199 € par mois (décembre 2026). Voir [Les crédits ClassPass expliqués](/fr/credits-classpass/).
-- **Essayer d'abord :** 14 jours gratuits avec 10 séances. Lis [Essayer ClassPass gratuitement](/fr/essai-classpass/).
+- **Abonnement à Paris :** l'abonnement standard, c'est 52 crédits pour 79 € par mois. Les autres formules vont de 11 crédits pour 19 € à 140 crédits pour 199 € par mois (décembre 2026). Voir [Les crédits ClassPass expliqués](/fr/credits-classpass/).
+- **Essayer d'abord :** un mois gratuit avec 10 séances. Lis [Essayer ClassPass gratuitement](/fr/essai-classpass/).
 - **Pause :** quand tu résilies, ClassPass propose souvent une pause gratuite. Lis [Résilier ou mettre en pause ClassPass](/fr/resilier-classpass/).
 - **Tu voyages beaucoup ?** Ton abonnement marche aussi dans d'autres villes. Lis [ClassPass en voyage](/fr/classpass-en-voyage/).
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-paris">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-paris">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

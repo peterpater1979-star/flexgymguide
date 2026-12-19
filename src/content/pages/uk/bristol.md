@@ -141,7 +141,7 @@ A mix of gyms and smaller studios, spread across Bristol and the surrounding are
 
 [See the studios in Bristol on ClassPass.](https://classpass.com/search/bristol/fitness-classes/4uDXi4qMjHy)
 
-In Bristol the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+In Bristol the standard plan costs £49 a month for 36 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Reformer Pilates, barre, yoga, spin, boxing and CrossFit in Clifton, Cotham, Harbourside, Bedminster, Bishopston and St Philip's
 - Also studios in Bath, Keynsham and the rest of the area

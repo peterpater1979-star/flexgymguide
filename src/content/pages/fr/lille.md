@@ -22,10 +22,10 @@ kicker: "Guide ville Lille"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. 14 jours gratuits avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-lille">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-lille">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -131,12 +131,12 @@ Quelques studios par sport, entre autres :
 - **Villeneuve-d’Ascq:** Yoga et Pilates chez POSÉ boulevard Comte-de-Montalembert, coaching en petit groupe chez Moscion et small group avec électrostimulation chez Onme Studio.
 - **Sud et ouest de la métropole:** Pilates et yoga en petit groupe chez Studio Sola à Wattignies et chez Studio Kara à Hallennes-lez-Haubourdin, et accès à la salle chez L’Orange bleue au centre commercial Les Géants à Englos.
 
-À Lille, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+À Lille, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer un mois gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-lille">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-lille">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

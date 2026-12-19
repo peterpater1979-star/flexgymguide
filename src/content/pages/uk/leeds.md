@@ -155,7 +155,7 @@ A good mix of boutique studios and gyms, mostly in the city centre, Chapel Aller
 
 [See the studios in Leeds on ClassPass.](https://classpass.com/search/leeds/fitness-classes/6DyNrfEcKjm)
 
-In Leeds the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+In Leeds the standard plan costs £55 a month for 41 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Studios in the city centre, Chapel Allerton, Kirkstall and Pudsey
 

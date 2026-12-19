@@ -23,10 +23,10 @@ Pas envie d’être lié à une seule salle ? À Reims, tu peux réserver des co
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. 14 jours gratuits avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-reims">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-reims">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -119,7 +119,7 @@ Surtout dans le centre, autour de la cathédrale et du boulevard Lundy, et aussi
 - Ceux qui aiment alterner cours en studio, boxe et séances en salle
 - Les étudiants et ceux qui voyagent souvent, car les crédits marchent aussi ailleurs
 
-À Reims, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer 14 jours gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
+À Reims, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer un mois gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 
 ### À savoir
 
@@ -130,7 +130,7 @@ Surtout dans le centre, autour de la cathédrale et du boulevard Lundy, et aussi
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-reims">Profitez de 10 séances gratuites en 14 jours</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-reims">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 
@@ -142,7 +142,7 @@ Surtout dans le centre, autour de la cathédrale et du boulevard Lundy, et aussi
 
 <h2 id="essai">Essayer ClassPass à Reims</h2>
 
-Nouveau sur ClassPass ? Tu commences par un essai gratuit de 14 jours avec 10 séances.
+Nouveau sur ClassPass ? Tu commences par un essai gratuit d’un mois avec 10 séances.
 
 1. **Inscris-toi** via le bouton ci-dessus. Tu vois l’offre d’essai au moment de t’inscrire.
 2. **Réserve tes séances.** Tu peux aller une fois dans chaque studio ou salle, par exemple un cours de Pilates Reformer, une séance de boxe et un passage chez GYM K.

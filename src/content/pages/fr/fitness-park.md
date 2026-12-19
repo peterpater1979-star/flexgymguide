@@ -116,7 +116,7 @@ Moins cher, avec plus de 300 clubs en France. Lis [Salle de sport sans engagemen
 
 ### ClassPass
 
-Idéal si tu aimes varier et que tu fais du sport une à trois fois par semaine. Résiliable à tout moment. Tu peux tester 10 séances gratuites en 14 jours.
+Idéal si tu aimes varier et que tu fais du sport une à trois fois par semaine. Résiliable à tout moment. Tu peux tester 10 séances gratuites pendant un mois.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>

@@ -112,7 +112,7 @@ fit20 heeft studio's in het Ramplaankwartier en de Waarderpolder: één keer per
 
 ## ClassPass in Haarlem
 
-In Haarlem kost het standaardabonnement € 69 per maand voor 47 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
+In Haarlem kost het standaardabonnement € 69 per maand voor 47 credits, en je kunt eerst een maand gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 <details class="lees-meer">
 <summary>Lees meer</summary>

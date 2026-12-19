@@ -286,7 +286,7 @@ Een heel groot aanbod, verspreid over de hele stad: van pilates, yoga en spinnin
 
 [Bekijk de studio's in Amsterdam per buurt en per sport.](/nl/classpass-amsterdam/)
 
-In Amsterdam kost het standaardabonnement € 69 per maand voor 47 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
+In Amsterdam kost het standaardabonnement € 69 per maand voor 47 credits, en je kunt eerst een maand gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 - Studio's door heel Amsterdam: Oud-West, Centrum, de Jordaan, De Pijp, Oost, Oud-Zuid en Noord
 - Vooral veel pilates, maar ook yoga, spinning, krachttraining, boksen en open gym

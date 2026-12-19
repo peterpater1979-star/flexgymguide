@@ -80,7 +80,7 @@ Een kleiner aanbod, met een paar goede adressen. Krachttraining, HIIT en boksen 
 
 [Bekijk de studio's in Den Bosch op ClassPass.](https://classpass.com/search/s-hertogenbosch/fitness-classes/47Ld2sCp1x3)
 
-In Den Bosch kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
+In Den Bosch kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst een maand gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 - Een kleiner aanbod: krachttraining, HIIT, boksen, reformer pilates en aerial
 
@@ -108,7 +108,7 @@ Basic-Fit is een voordelige sportschoolketen met meer dan 250 clubs in Nederland
 
 <h2 id="proberen">ClassPass proberen in Den Bosch</h2>
 
-Nieuw bij ClassPass? Je begint met 14 dagen gratis en 10 work-outs.
+Nieuw bij ClassPass? Je begint met een maand gratis en 10 work-outs.
 
 1. **Meld je aan.** Bij het aanmelden zie je het proefaanbod.
 2. **Boek je work-outs.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld HIIT bij Ultimate Shape, aerial bij Aerial Studio en reformer pilates bij Reformance in Rosmalen.

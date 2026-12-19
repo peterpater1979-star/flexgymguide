@@ -127,7 +127,7 @@ Mostly gym access, spread across Birmingham and the wider West Midlands, includi
 
 [See the studios in Birmingham on ClassPass.](https://classpass.com/search/birmingham/fitness-classes/4qGM2VuRV2P)
 
-In Birmingham the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+In Birmingham the standard plan costs £55 a month for 41 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Reformer Pilates, yoga, boxing and gyms in the city centre, the Jewellery Quarter, Digbeth, Edgbaston and Harborne
 - Also studios in Solihull, Sutton Coldfield and the wider West Midlands

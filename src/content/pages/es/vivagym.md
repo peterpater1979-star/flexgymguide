@@ -147,7 +147,7 @@ Gimnasio económico con clubes en toda España. Lee [Todo sobre Basic-Fit](/es/b
 
 ### ClassPass
 
-Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cuando quieras. Pruebas 10 sesiones gratis en 14 días.
+Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cuando quieras. Pruebas 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>

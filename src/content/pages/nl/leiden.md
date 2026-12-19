@@ -98,7 +98,7 @@ fit20 heeft een studio in Leiden: één keer per week 20 minuten krachttraining 
 
 ## ClassPass in Leiden
 
-In Leiden kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst 14 dagen gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
+In Leiden kost het standaardabonnement € 59 per maand voor 40 credits, en je kunt eerst een maand gratis proberen met 10 workouts. Hoe credits werken, lees je in [ClassPass-credits uitgelegd](/nl/classpass-credits/).
 
 <details class="lees-meer">
 <summary>Lees meer</summary>

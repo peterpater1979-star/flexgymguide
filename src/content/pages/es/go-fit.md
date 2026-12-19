@@ -132,7 +132,7 @@ Más barato, pero sin piscina ni spa. Lee [Todo sobre Synergym](/es/synergym/).
 
 ### ClassPass
 
-Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cuando quieras. Pruebas 10 sesiones gratis en 14 días.
+Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cuando quieras. Pruebas 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>

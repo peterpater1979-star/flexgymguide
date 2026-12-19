@@ -127,7 +127,7 @@ A good mix of boutique studios and gyms, mostly in the city centre, the Baltic T
 
 [See the studios in Liverpool on ClassPass.](https://classpass.com/search/liverpool/fitness-classes/5jN8Kn7KeBy)
 
-In Liverpool the standard plan costs £49 a month for 36 credits, and you can try it first with 14 days free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
+In Liverpool the standard plan costs £55 a month for 41 credits, and you can try it first with 1 month free and 10 workouts. How credits work: [ClassPass credits explained](/guides/classpass-credits/).
 
 - Studios in the city and on the Wirral
 

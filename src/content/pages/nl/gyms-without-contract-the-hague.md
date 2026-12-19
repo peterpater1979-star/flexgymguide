@@ -32,7 +32,7 @@ Working in The Hague for a while, perhaps at one of the international organisati
 With ClassPass you get credits every month for classes and gym visits at studios across The Hague. You are not tied down: you cancel whenever you want and keep training until the end of your month. Which studios there are, from Pilates to surfing, is on [ClassPass in The Hague](/nl/den-haag/#classpass) (in Dutch).
 
 - **Plans in The Hague:** the standard plan is 40 credits for €59 a month. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
-- **Try it first:** 14 days free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
+- **Try it first:** 1 month free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
 - **Travelling a lot?** Your plan also works in other cities. Read [ClassPass while travelling](/guides/classpass-while-travelling/).
 
 <div class="knoppen">
