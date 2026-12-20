@@ -26,8 +26,6 @@ YOUPILA ist ein Boutique-Studio für Reformer Pilates und Barre mit Studios in D
 | **Probetraining** | Für Neukunden: One Trial 20 € |
 | **Kurs absagen** | Bis 12 Stunden vor Kursbeginn |
 
-<p class="klein">Quelle: youpila.de, die Seiten zu Tarifen und AGB (November 2026). Prüfe den aktuellen Preis immer bei YOUPILA.</p>
-
 <h2 id="kurse">Reformer und Barre</h2>
 
 <div class="kolommen">
@@ -113,8 +111,6 @@ Auf ein Jahr gerechnet kostet das ONE Abo mindestens 1.440 € (12 × 120 €). 
 <h2 id="kuendigen">Kündigen</h2>
 
 Das ONE Abo in Düsseldorf und in Hamburg läuft mindestens 12 Monate. Du kannst es mit einer Frist von 30 Tagen nach Ablauf der Mindestlaufzeit schriftlich kündigen. Ohne Kündigung verlängert es sich auf unbestimmte Zeit. Danach kündigst du jederzeit mit einer Frist von 30 Tagen zum nächsten Monatswechsel. Vorzeitig beenden geht nur aus wichtigem Grund und im beiderseitigen Einverständnis, zum Beispiel bei Schwangerschaft oder Umzug in eine andere Stadt. Einen Kurs sagst du bis 12 Stunden vorher ab. Willst du dich gar nicht binden, kauf eine Karte statt eines Abos. Die vollständigen Bedingungen stehen auf youpila.de.
-
-<p class="klein">Quelle: Bedingungen des ONE Abos und AGB von YOUPILA, Stand November 2026.</p>
 
 ## Häufige Fragen
 

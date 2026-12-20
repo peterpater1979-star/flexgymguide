@@ -55,8 +55,6 @@ Viele Schweizer Fitnessketten verkaufen vor allem Jahresabos. Activ Fitness hat 
 - **Treuebonus:** Verlängerst du ein im Voraus bezahltes Jahresabo nahtlos, bekommst du CHF 50 Guthaben auf dein Chip-Armband.
 - **Einzeleintritt:** Ohne Abo zahlst du in den Zürcher Studios CHF 29 (Kategorie 2) oder CHF 34 (Kategorie 3) pro Besuch, plus einmalig CHF 10 für das Chip-Armband. Ein 10er-Abo gibt es nur bei Swiss Fit, für CHF 355.
 
-<p class="klein">Quelle: Preisübersicht von Activ Fitness (Oktober 2026). Prüfe den aktuellen Preis und die Kündigungsfrist immer bei Activ Fitness.</p>
-
 Mehr über Kategorien, Pausieren und Kündigen liest du in [Alles über Activ Fitness](/ch/activ-fitness/).
 
 <h2 id="einzel">Einzelstunden und 10er-Abos</h2>

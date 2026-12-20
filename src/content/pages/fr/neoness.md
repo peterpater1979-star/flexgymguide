@@ -27,8 +27,6 @@ Neoness est une chaîne de salles de sport à petit prix, avec plus de 30 clubs,
 | **En ligne** | <span class="ja" aria-hidden="true">✓</span> Plus de 500 cours en vidéo à la demande |
 | **Âge minimum** | 16 ans, accompagné d’un adulte à l’inscription jusqu’à 18 ans |
 
-<p class="klein">Source : <a href="https://www.neoness.fr/">neoness.fr</a>, page des abonnements et FAQ (novembre 2026). Vérifie toujours les prix actuels avec Neoness.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.neoness.fr/">Voir le site de Neoness</a>
 </div>
@@ -80,8 +78,6 @@ Avec ton abonnement, tu vas aussi dans les salles Keepcool : voir [Keepcool](/fr
 2. **Envoie ta demande** par lettre recommandée à ton club, ou avec le formulaire de résiliation sur le site de Neoness.
 3. **Compte le préavis** de 4 semaines.
 4. **Garde une preuve** de ton envoi.
-
-<p class="klein">Source : FAQ de neoness.fr (novembre 2026). Vérifie les conditions générales de ton contrat.</p>
 
 <h2 id="choix">Neoness, Keepcool ou ClassPass ?</h2>
 

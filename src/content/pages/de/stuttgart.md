@@ -302,8 +302,6 @@ Alle vier Clubs sind RED Clubs. Mit einer RED-Mitgliedschaft trainierst du in al
 | **Rotebühl** · RED<br><span class="klein">Rotebühlplatz 21-25</span> | Zentrale Lage, große Trainingsfläche, EGYM-Bereich, Functional Training Area, Recovery Area, HYROX-Kurse, über 30 Kurse pro Woche (u. a. BodyCombat, Strong Nation, Indoor Cycling, Yoga, Pilates), kostenlose Parkplätze |
 | **Zuffenhausen** · RED<br><span class="klein">Stammheimer Straße 45</span> | Große Trainingsfläche, Performance Area, Solarium, über 10 Kurse pro Woche (u. a. Pilates, Boxen, Yoga, Bauch intensiv), kostenlose Parkplätze |
 
-<p class="klein">Quelle: fitnessfirst.de (November 2026). Prüfe die aktuellen Angaben immer beim Club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>

@@ -24,8 +24,6 @@ YTTP ist eine deutsche Boutique-Studio-Kette für Reformer Pilates und Strength,
 | **Einzelstunde** | 18 € pro Kurs |
 | **Kündigen** | Memberships sind monatlich kündbar |
 
-<p class="klein">Quelle: yttp.de, die Seiten zu Preisen und Studios (November 2026). Prüfe den aktuellen Preis immer bei YTTP.</p>
-
 <h2 id="kurse">Reformer und Strength</h2>
 
 <div class="kolommen">
@@ -94,7 +92,7 @@ Weitere Studios und neue Eröffnungen siehst du auf der Website von YTTP. Die St
 
 Willst du dich gar nicht binden, kauf Einzelstunden oder Power Passes.
 
-<p class="klein">Quelle: AGB von YTTP, Stand März 2026. Die vollständigen Bedingungen stehen auf yttp.de.</p>
+<p class="klein">Die vollständigen Bedingungen stehen auf yttp.de.</p>
 
 <h2 id="rechnen">Was kostet ein Kurs je nach Variante?</h2>
 

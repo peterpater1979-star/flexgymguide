@@ -115,8 +115,6 @@ Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 3 Clubs in Tr
 | **West** · RED | Diedenhofener Str. 1, 54294 Trier |
 | **Zentrum** · RED | Ostallee 3-5, 54290 Trier |
 
-<p class="klein">Quelle: fitnessfirst.de (November 2026). Prüfe die aktuellen Angaben immer beim Club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>

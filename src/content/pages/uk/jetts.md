@@ -28,8 +28,6 @@ Jetts is a chain of 24/7 gyms that started in Australia and is growing fast in t
 | **Other gyms** | <span class="ja" aria-hidden="true">✓</span> All Jetts gyms listed on the website |
 | **Minimum age** | 16, with a parent or guardian for 16 and 17-year-olds |
 
-<p class="klein">Source: jetts.co.uk, membership terms (November 2026) and the gym pages of Brixton, Hammersmith, Oxford Road, Kirkstall Road, Erdington and Portsmouth (December 2026). Always check the price with your gym.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://jetts.co.uk/">Visit the Jetts website</a>
 </div>

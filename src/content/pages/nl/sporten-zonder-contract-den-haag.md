@@ -79,7 +79,7 @@ Zo zag City One er in december 2026 uit bij SportCity Den Haag Hollands Spoor, p
 City Plus kost iets meer.
 Bij Flex betaal je € 9,99 inschrijfgeld. Andere clubs kunnen duurder zijn. Wil je eerst proberen? Bij de club kun je ook een dagpas aanvragen.
 
-<p class="klein">Bron: sportcity.nl/lidmaatschap en de inschrijfpagina voor Den Haag Hollands Spoor (december 2026). Controleer de actuele prijs altijd bij SportCity. Opzeggen: zie <a href="/nl/sportcity-opzeggen/">SportCity opzeggen</a>.</p>
+<p class="klein">Opzeggen: zie <a href="/nl/sportcity-opzeggen/">SportCity opzeggen</a>.</p>
 
 ## Veelgestelde vragen
 

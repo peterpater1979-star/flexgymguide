@@ -24,7 +24,7 @@ Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien un
 | **Mit Credits** | 4 Kurse 44 € oder 8 Kurse 79 € alle 28 Tage (Berlin und Köln) |
 | **Pro Kurs** | <span class="ja" aria-hidden="true">✓</span> 1 Kurs 14 €, 4 Kurse 52 €, 8 Kurse 96 € (Berlin und Köln) |
 
-<p class="klein">Quelle: ro-studios.com, die Preisseiten von Berlin und Köln (Dezember 2026), die gleiche Preise zeigen. In München sind die Mitgliedschaften gleich, die Pakete teurer. In anderen Städten können die Preise abweichen. Prüfe den aktuellen Preis immer bei Rostudios.</p>
+<p class="klein">In München sind die Mitgliedschaften gleich, die Pakete teurer. In anderen Städten können die Preise abweichen.</p>
 
 <h2 id="kurse">Rocycle und Roform</h2>
 

@@ -77,7 +77,7 @@ This is what City One cost in December 2026 at SportCity Den Haag Hollands Spoor
 City Plus costs a bit more.
 With Flex you pay a €9.99 joining fee. Other clubs can be more expensive. Want to try first? You can ask the club for a day pass.
 
-<p class="klein">Source: sportcity.nl/lidmaatschap and the sign-up page for Den Haag Hollands Spoor (December 2026). Always check the current price with SportCity. Cancelling: see <a href="/nl/cancel-sportcity/">Cancelling SportCity</a>.</p>
+<p class="klein">Cancelling: see <a href="/nl/cancel-sportcity/">Cancelling SportCity</a>.</p>
 
 ## Frequently asked questions
 

@@ -25,8 +25,6 @@ Basic-Fit is een voordelige sportschoolketen met clubs in heel Nederland en in B
 | **Groepslessen** | Live lessen in clubs die ze aanbieden, video-workouts in de club en in de app |
 | **In het buitenland** | <span class="ja" aria-hidden="true">✓</span> Met Premium of Ultimate, in alle clubs in Nederland, België, Luxemburg, Frankrijk, Spanje en Duitsland |
 
-<p class="klein">Bron: <a href="https://www.basic-fit.com/nl-nl/prijs">basic-fit.com/nl-nl/prijs</a> (november 2026). Controleer de actuele prijs altijd bij Basic-Fit.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.basic-fit.com/nl-nl/prijs">Naar de website van Basic-Fit</a>
 </div>
@@ -95,8 +93,6 @@ Je traint vaak met een vriend(in), wilt sportwater erbij of verwacht soms te pau
 | **Yanga Sports Water** | € 4,99 per 4 weken | Ultimate |
 | **Membership Freeze (pauzeren)** | € 2,99 per 4 weken | Ultimate |
 | **Dagpas** | € 11,99 per bezoek | Voor niet-leden, te koop bij de kiosk in de club |
-
-<p class="klein">Bron: <a href="https://www.basic-fit.com/nl-nl/prijs">basic-fit.com/nl-nl/prijs</a> (november 2026).</p>
 
 <h2 id="pauzeren">Pauzeren en opzeggen</h2>
 

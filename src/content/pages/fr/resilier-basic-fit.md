@@ -33,7 +33,7 @@ Méfie-toi des services de résiliation d'autres entreprises : ils ne travaillen
 
 Tu changes d'avis ? Jusqu'à la date de fin, tu peux annuler ta résiliation. Après cette date, ce n'est plus possible.
 
-<p class="klein">Source : <a href="https://www.basic-fit.com/fr-fr/resilier">basic-fit.com/fr-fr/resilier</a> (octobre 2026). Pour les cas particuliers (déménagement, raison médicale, pause), consulte les conditions générales de Basic-Fit ou le service client.</p>
+<p class="klein">Pour les cas particuliers (déménagement, raison médicale, pause), consulte les conditions générales de Basic-Fit ou le service client.</p>
 
 <h2 id="alternatives">Et maintenant ? Des alternatives sans engagement</h2>
 

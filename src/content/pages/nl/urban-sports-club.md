@@ -26,7 +26,7 @@ Urban Sports Club is een sportpas met een vaste prijs per maand. Met je abonneme
 | **Steden** | Amsterdam, Rotterdam en andere grote steden |
 | **In het buitenland** | <span class="ja" aria-hidden="true">✓</span> Partnerlocaties in meerdere Europese landen |
 
-<p class="klein">Bron: urbansportsclub.com, prijzen van het maandabonnement in Amsterdam en Rotterdam (november 2026). Prijzen kunnen per stad verschillen. Check altijd de actuele prijzen op hun site.</p>
+<p class="klein">Prijzen kunnen per stad verschillen.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://urbansportsclub.com/nl/prices/amsterdam?duration=monthly">Actuele prijzen op urbansportsclub.com</a>
@@ -65,8 +65,6 @@ Met Classic betaal je per maand opzegbaar € 900 per jaar, met een jaarabonneme
 - Daarna loopt het abonnement automatisch door als maandabonnement, tegen de maandprijs. Dan zeg je op tot 3 dagen voor de verlenging.
 
 Weet je nog niet of je het volhoudt? Begin met maandelijks. Je kunt later altijd nog overstappen op 1 of 2 jaar.
-
-<p class="klein">Bron: urbansportsclub.com, prijzen en voorwaarden in Amsterdam (december 2026). Berekening FlexGymGuide. Check altijd de actuele prijzen op hun site.</p>
 
 <h2 id="zo-werkt-het">Zo werkt het</h2>
 
@@ -116,7 +114,7 @@ Alle steden en locaties staan op urbansportsclub.com.
 
 Urban Sports Club heeft partnerlocaties in Duitsland, België, Spanje, Frankrijk, Nederland en Portugal. Op reis gebruik je je abonnement ter plekke, afhankelijk van je abonnement. Prijzen en aanbod verschillen per land en stad.
 
-<p class="klein">Bron: urbansportsclub.com (november 2026). Het aanbod kan veranderen.</p>
+<p class="klein">Het aanbod kan veranderen.</p>
 
 <h2 id="opzeggen">Opzeggen</h2>
 

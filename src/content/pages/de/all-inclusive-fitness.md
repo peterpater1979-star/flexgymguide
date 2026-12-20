@@ -52,8 +52,6 @@ Ausstattung und Öffnungszeiten unterscheiden sich von Studio zu Studio. Zwei Be
 
 Schau vor dem Vertrag auf die Seite deines Studios: Dort stehen Öffnungszeiten, Ausstattung und die Möglichkeit, ein Probetraining zu buchen. Mit deiner Mitgliedschaft trainierst du laut der Website in über 200 Studios deutschlandweit.
 
-<p class="klein">Quelle: <a href="https://www.ai-fitness.de/studios">ai-fitness.de/studios</a> (November 2026).</p>
-
 <h2 id="preise">Preis und Laufzeit</h2>
 
 | Tarif | Preis pro Monat | Mindestlaufzeit |
@@ -72,7 +70,7 @@ Alle Tarife enthalten alle Leistungen, nur die Laufzeit und der Preis unterschei
 - Training in über 200 Studios, persönliche Trainingsbetreuung, Bodycheck und Ernährungsberatung
 - Massageliege, Solarium und Sauna (Kurse, Solarium, Sauna und Wellness nicht an allen Standorten gleichermaßen, Solarium erst ab 18 Jahren)
 
-<p class="klein">Quelle: <a href="https://www.ai-fitness.de/preise">ai-fitness.de/preise</a> und <a href="https://www.ai-fitness.de/agb">AGB von all inclusive Fitness</a> (Dezember 2026). Preise und Bedingungen können je nach Studio abweichen. Prüfe sie vor dem Abschluss.</p>
+<p class="klein">Preise und Bedingungen können je nach Studio abweichen.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.ai-fitness.de/preise">Preise bei all inclusive Fitness</a>
@@ -140,8 +138,6 @@ Das Probetraining ist laut all inclusive Fitness kostenlos und unverbindlich. Du
 | **Alter** | Ab 14 Jahren. Zwischen 14 und 18 Jahren brauchst du die schriftliche Einverständniserklärung deiner Eltern |
 
 Schritt für Schritt: [all inclusive Fitness kündigen](/de/all-inclusive-fitness-kuendigen/). Mehr zum Kündigen bei einem Umzug: [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
-
-<p class="klein">Quelle: <a href="https://www.ai-fitness.de/agb">AGB von all inclusive Fitness</a> (Dezember 2026).</p>
 
 </details>
 

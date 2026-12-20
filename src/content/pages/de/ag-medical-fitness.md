@@ -56,8 +56,6 @@ AG Medical Fitness ist eine Studiokette mit 17 Standorten, vor allem im Raum Mai
 
 Das Label bestimmt, wo du trainieren darfst: Mit Health trainierst du in allen Studios, mit Balance nur in den Balance-Studios. In Mainz liegen Finthen, Gonsenheim und Hechtsheim, mehr dazu unter [Flexibel trainieren in Mainz](/de/mainz/). Im Raum Wiesbaden liegen Delkenheim und Mainz-Kostheim. Mehr zur Stadt: [Flexibel trainieren in Wiesbaden](/de/wiesbaden/). Du wählst dein Studio beim Abschluss online.
 
-<p class="klein">Quelle: Studioauswahl und AGB für Online-Verträge von AG Medical Fitness (November 2026). Prüfe die aktuellen Standorte immer bei AG Medical Fitness.</p>
-
 <h2 id="preise">Preis, Laufzeit und Kündigung</h2>
 
 | Tarif | Preis | Laufzeit |
@@ -82,7 +80,7 @@ Mit dem AG Pass trainierst du flexibel, ohne dich fest zu binden. Die 12-Monats-
 
 Mehr zum Kündigen bei einem Umzug: [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
 
-<p class="klein">Quelle: AGB für Online-Vertragsabschlüsse von AG Medical Fitness, Version für 12 und 24 Monate (November 2026). Für Verträge im Studio können andere Regeln gelten. Prüfe die Bedingungen vor dem Abschluss.</p>
+<p class="klein">Für Verträge im Studio können andere Regeln gelten.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.agmedicalfitness.de/">Zur Website von AG Medical Fitness</a>

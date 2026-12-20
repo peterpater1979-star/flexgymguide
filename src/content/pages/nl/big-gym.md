@@ -25,8 +25,6 @@ BigGym is een Nederlandse sportschoolketen met grote gyms, van zo'n 4.000 m², i
 | **Uitproberen** | <span class="ja" aria-hidden="true">✓</span> Dagpas € 10 |
 | **Openingstijden** | Van 7.00 tot 23.00 uur, niet 24/7 |
 
-<p class="klein">Bron: biggym.com, de inschrijfpagina en de algemene voorwaarden (november 2026). Controleer de actuele prijs altijd bij BigGym.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://biggym.com/">Naar de website van BigGym</a>
 </div>

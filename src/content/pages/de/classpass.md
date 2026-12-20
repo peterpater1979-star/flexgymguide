@@ -89,7 +89,7 @@ Es gibt sechs Abos. Sie unterscheiden sich nur in der Zahl der Credits: Mit jede
 
 In München und Frankfurt gibt es außerdem drei Abos mit unbegrenztem Gym-Zugang zu Nebenzeiten: 64 € (25 Credits), 84 € (42 Credits) und 114 € (63 Credits).
 
-<p class="klein">Quelle: ClassPass (2026). Alle Abos ohne Mindestlaufzeit. Preise können sich ändern, prüfe die aktuellen Preise immer bei ClassPass.</p>
+<p class="klein">Alle Abos ohne Mindestlaufzeit.</p>
 
 <h2 id="fuer-wen">Für wen ist ClassPass?</h2>
 

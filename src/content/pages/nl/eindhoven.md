@@ -191,8 +191,6 @@ SportCity heeft 3 clubs in Eindhoven: Gerarduskerk, Mecklenburgstraat en Bisscho
 
 Het inschrijfgeld is normaal € 9,99. De prijs verschilt flink per club: bij Eindhoven Gerarduskerk was City One Flex in oktober 2026 € 64,99 per 4 weken. Meer in [Alles over SportCity](/nl/sportcity/).
 
-<p class="klein">Bron: de inschrijfpagina's van SportCity Eindhoven Mecklenburgstraat (december 2026) en Gerarduskerk (oktober 2026). Controleer de actuele prijs altijd bij SportCity.</p>
-
 <div id="basic-fit" class="aanbieder">
 
 <p class="kicker">Sportschoolketen</p>

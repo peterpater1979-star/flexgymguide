@@ -87,7 +87,7 @@ Ja, blant annet i USA, Japan, Australia og Singapore. Hele listen står over.
 
 </details>
 
-<p class="klein">Kilde: <a href="https://help.classpass.com/hc/en-us/articles/205433735">ClassPass sitt hjelpesenter om reiser</a> og <a href="https://help.classpass.com/hc/en-us/articles/207942743">avbestillingsreglene</a> (september 2026). Reglene kan endre seg; i appen ser du hva som gjelder nå.</p>
+<p class="klein">Reglene kan endre seg; i appen ser du hva som gjelder nå.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/no/classpass-kreditter/">ClassPass-kreditter forklart</a>

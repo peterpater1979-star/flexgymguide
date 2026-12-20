@@ -57,8 +57,6 @@ Most Swiss gym chains mainly sell yearly memberships. Activ Fitness has 16 gyms 
 - **Loyalty bonus:** if you renew a prepaid yearly membership without a break, you get CHF 50 credit on your chip bracelet.
 - **Single entry:** without a membership you pay CHF 29 (category 2) or CHF 34 (category 3) per visit at the Zurich gyms, plus a one-off CHF 10 for the chip bracelet. A 10-entry card is only available with Swiss Fit, for CHF 355.
 
-<p class="klein">Source: Activ Fitness price overview (October 2026). Always check the current price and notice period with Activ Fitness.</p>
-
 <h2 id="drop-in">Drop-in classes and class cards</h2>
 
 Many yoga, pilates and boxing studios sell single classes or a card for a number of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.

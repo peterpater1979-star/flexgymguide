@@ -49,8 +49,6 @@ Bevriezen kan bij Trainmore alleen om medische redenen, in overleg en met bewijs
 
 Verhoogt Trainmore de prijs, dan hoor je dat 30 dagen van tevoren per e-mail of in de app. Je mag dan binnen 4 weken kosteloos opzeggen. Dat geldt niet voor de jaarlijkse indexatie op basis van de inflatie (CPI van het CBS).
 
-<p class="klein">Bron: algemene voorwaarden van Trainmore (laatste update 18 juni 2026). Controleer de actuele voorwaarden altijd bij Trainmore.</p>
-
 <h2 id="alternatief">Wat nu? Flexibele alternatieven</h2>
 
 Wil je stoppen omdat je niet meer vast wilt zitten, of omdat je meer afwisseling zoekt? Dit zijn opties zonder lang contract:

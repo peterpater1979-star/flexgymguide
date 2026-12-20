@@ -26,8 +26,6 @@ Fitness Park est une chaîne française de salles de sport, avec plus de 300 clu
 | **Frais d’adhésion** | 49 € sans engagement, 30 € avec |
 | **À l’étranger** | <span class="ja" aria-hidden="true">✓</span> Clubs aussi en Espagne |
 
-<p class="klein">Source : <a href="https://www.fitnesspark.fr/">fitnesspark.fr</a> (octobre 2026). Vérifie toujours les prix actuels avec Fitness Park.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.fitnesspark.fr/">Voir le site de Fitness Park</a>
 </div>
@@ -89,8 +87,6 @@ Tous les clubs sont sur [fitnesspark.fr/club](https://www.fitnesspark.fr/club/).
 4. **Garde la confirmation** jusqu'au dernier prélèvement.
 
 Avec engagement : si tu n'envoies rien au moins 4 semaines avant la fin des 52 semaines, ton abonnement continue. Tu résilies ensuite comme sans engagement.
-
-<p class="klein">Source : conditions générales de vente de Fitness Park (novembre 2026). Chaque club peut avoir ses propres conditions : vérifie celles de ton club avant de t’inscrire.</p>
 
 <h2 id="choix">Fitness Park, Basic-Fit ou ClassPass ?</h2>
 

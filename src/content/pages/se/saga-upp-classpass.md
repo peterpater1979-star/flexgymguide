@@ -104,8 +104,6 @@ Ja. Du kan återaktivera ditt abonnemang senare i ditt konto. Du börjar då om 
 
 </details>
 
-<p class="klein">Källa: <a href="https://help.classpass.com/hc/en-us/articles/204578119">ClassPass hjälpcenter</a> och ClassPass-appen (oktober 2026). Reglerna kan ändras, så kontrollera alltid den aktuella informationen i ditt konto.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/se/classpass-krediter/">ClassPass-krediter förklarade</a>
 <a class="knop knop-rand" href="/se/classpass/">Allt om ClassPass</a>

@@ -85,8 +85,6 @@ Con la cuota ONE, darte de baja ya sale algo más barato si paras un mes, y clar
 
 En algunos clubes, VivaGym ofrece a antiguos socios una cuota prepago: un solo pago con tarjeta que cubre la matrícula y las cuotas hasta una fecha fija. Durante ese periodo no puedes congelar la cuota. Si te das de baja, el contrato termina al final del periodo pagado y no te devuelven la parte no usada, salvo casos como el cierre de tu club.
 
-<p class="klein">Fuente: <a href="/es/vivagym/">nuestra página sobre VivaGym</a>, con datos del <a href="https://www.vivagym.com/es-es/contrato-y-desistimiento/">contrato de VivaGym</a> (actualizado el 30-09-2026), consultado en diciembre de 2026. Comprueba siempre las condiciones actuales con VivaGym.</p>
-
 <h2 id="alternativas">¿Y ahora? Alternativas sin permanencia</h2>
 
 ¿Te das de baja porque quieres más variedad o porque no quieres estar atado? Estas son opciones sin compromiso largo:

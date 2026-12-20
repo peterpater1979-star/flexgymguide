@@ -153,8 +153,6 @@ SportCity heeft 5 clubs in Leiden: Steenschuur, Lammenschans, Groenoord, Anthony
 
 Het inschrijfgeld is normaal € 9,99. De prijs verschilt flink per club: bij Leiden Steenschuur was City One Flex in oktober 2026 € 64,99 per 4 weken. Meer in [Alles over SportCity](/nl/sportcity/).
 
-<p class="klein">Bron: de inschrijfpagina's van SportCity Leiden Groenoord (december 2026) en Steenschuur (oktober 2026). Controleer de actuele prijs altijd bij SportCity.</p>
-
 <h2 id="spullen">Nog iets nodig voor de sportschool?</h2>
 
 Mis je nog iets? Via deze links zoek je direct bij Amazon.nl:

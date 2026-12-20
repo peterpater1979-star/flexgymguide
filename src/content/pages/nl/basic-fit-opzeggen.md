@@ -46,8 +46,6 @@ Bedenk je je? Tot de einddatum van je contract kun je de opzegging in My Basic-F
 - **Medisch.** Met een geldig medisch attest van minstens een maand kun je het lidmaatschap laten schorsen, tegen € 5 administratiekosten.
 - **Verhuizen.** Je kunt bij een andere club blijven sporten. Is er binnen 5 km van je nieuwe adres geen club, dan mag je tussentijds opzeggen met 4 weken opzegtermijn. Je hebt dan een uittreksel van je nieuwe adres nodig.
 
-<p class="klein">Bron: <a href="https://www.basic-fit.com/nl-nl/opzeggen">basic-fit.com/nl-nl/opzeggen</a> en de algemene voorwaarden van Basic-Fit (versie 9 september 2026). Controleer de actuele voorwaarden altijd bij Basic-Fit.</p>
-
 <h2 id="alternatief">Wat nu? Flexibele alternatieven</h2>
 
 Stop je bij Basic-Fit omdat je meer afwisseling wilt, of omdat je niet meer vast wilt zitten? Dit zijn opties zonder lang contract:

@@ -34,8 +34,6 @@ Cancelas Urban Sports Club por escrito: con el formulario de baja de su web o po
 - Puedes seguir usando tu suscripción hasta el final del mes que pagaste.
 - ¿Solo quieres gastar menos? También puedes pasar a un plan más barato en vez de cancelar.
 
-<p class="klein">Fuente: web y condiciones generales de Urban Sports Club (noviembre de 2026).</p>
-
 <h2 id="alternativas">¿Y ahora? Alternativas sin permanencia</h2>
 
 - **ClassPass:** cada mes créditos para clases y gimnasios en estudios de tu ciudad, cancelable en cualquier momento. Lee [Todo sobre ClassPass](/es/classpass/) o [Probar ClassPass gratis](/es/prueba-classpass/).

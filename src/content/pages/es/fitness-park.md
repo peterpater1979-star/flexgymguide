@@ -141,8 +141,6 @@ Todos los clubes están en el [buscador de clubes de Fitness Park](https://lescl
 > Un saludo,
 > [nombre y apellidos]
 
-<p class="klein">Fuente: <a href="https://www.fitnesspark.es/condiciones-generales-de-venta/">condiciones generales de venta</a> de Fitness Park España, aplicables desde el 23 de febrero de 2026 (consultadas en diciembre de 2026).</p>
-
 </details>
 
 <h2 id="eleccion">¿Fitness Park, Basic-Fit o ClassPass?</h2>

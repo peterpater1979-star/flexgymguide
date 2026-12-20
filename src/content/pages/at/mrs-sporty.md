@@ -29,8 +29,6 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit rund 50 Clubs in Österrei
 | **Öffnungszeiten** | In fast allen Clubs täglich 6 bis 22 Uhr; Beratung und Anmeldung zu anderen Zeiten |
 | **Ausprobieren** | <span class="ja" aria-hidden="true">✓</span> Kostenloses Probetraining |
 
-<p class="klein">Quelle: <a href="https://www.mrssporty.at/">mrssporty.at</a> (Dezember 2026).</p>
-
 <h2 id="training">So trainierst du bei Mrs.Sporty</h2>
 
 - **daily30:** Training in einer kleinen Gruppe, 30 Minuten

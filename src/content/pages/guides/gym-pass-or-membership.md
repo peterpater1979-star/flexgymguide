@@ -29,8 +29,6 @@ There are two ways to train without being tied to one small studio: a fitness pa
 
 **Other UK gyms:** [Virgin Active](/uk/virgin-active/) · [David Lloyd](/uk/david-lloyd/) · [Anytime Fitness](/uk/anytime-fitness/) · [Village Gym](/uk/village-gym/).
 
-<p class="klein">Source: the providers’ websites, November 2026.</p>
-
 <h2 id="pass">How a fitness pass works</h2>
 
 With a fitness pass you pay a monthly fee and get credits. You use those credits to book classes and gym visits at studios that take part. One week you go to yoga, the next to a boxing class across town.

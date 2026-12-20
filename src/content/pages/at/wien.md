@@ -308,8 +308,6 @@ Alle drei Clubs in Wien sind RED Clubs. Mit einer RED-Mitgliedschaft trainierst 
 | **Landstraße** · RED<br><span class="klein">Schnirchgasse 13, 1030 Wien</span> | Neu eröffnet: Eigener Frauenbereich, Wellness mit Sauna, Dampfbad und Solarium, Functional Training Area, Performance Area, moderner Cardio-Bereich, mehr als 10 Kurse pro Woche (u. a. Bodypump, Bodybalance, HYROX, Cycling) |
 | **Liesing** · RED<br><span class="klein">Sterngasse 11, 1230 Wien</span> | Neu eröffnet: Eigener Frauenbereich, Wellness mit Sauna und Solarium, Functional Training Area, Performance Area, moderner Cardio-Bereich, mehr als 30 Kurse pro Woche (u. a. LES MILLS BODYPUMP, BODYCOMBAT, CORE, Zumba) |
 
-<p class="klein">Quelle: fitnessfirst.de (November 2026). Prüfe die aktuellen Angaben immer beim Club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>

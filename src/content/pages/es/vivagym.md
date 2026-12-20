@@ -107,8 +107,6 @@ Te das de baja en el área de clientes de la web. Si lo pides antes del día 20,
 - **Edad:** desde 18 años; menores solo con su representante legal, que firma en el club.
 - **Toalla:** obligatoria en la sala y en las clases. A una clase puedes entrar hasta 5 minutos tarde.
 
-<p class="klein">Fuente: condiciones del contrato de socio de VivaGym, versión del 30 de septiembre de 2026.</p>
-
 <h2 id="ciudades">¿En qué ciudades?</h2>
 
 <ul class="stedenlijst">

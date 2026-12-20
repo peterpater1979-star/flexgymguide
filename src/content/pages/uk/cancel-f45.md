@@ -35,8 +35,6 @@ You cancel F45 through your own studio, or with the cancel form on the F45 websi
 - Billing and refunds go through your own studio, not through F45 head office.
 - Cancelling in writing, by email, always gives you proof of the date. Keep a copy and the confirmation.
 
-<p class="klein">Source: <a href="/uk/f45/">our page about F45 Training</a> (November 2026). Always check the terms of your own agreement.</p>
-
 <h2 id="alternatives">What next? Flexible alternatives</h2>
 
 - **ClassPass:** credits every month for classes and gym time at studios in your city, cancel anytime. Read [all about ClassPass](/uk/classpass/).

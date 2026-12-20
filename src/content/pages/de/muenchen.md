@@ -368,8 +368,6 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **Schwabing** · BLACK<br><span class="klein">Feilitzschstraße 6</span> | Wellness mit Sauna und Dampfbad, Terrasse, EGYM-Bereich, Functional Training Area, Recovery Area, über 60 Kurse pro Woche (u. a. Pilates, YogaFlow, Zumba, BODYPUMP, TRX) |
 | **Sendling** · BLACK<br><span class="klein">Lindwurmstraße 114</span> | Wellness mit Sauna, Dampfbad und separatem Frauenbereich, Terrasse, EGYM-Bereich, Functional Training Area, mehr als 100 Kurse pro Woche (u. a. LES MILLS, Pilates, Indoor Cycling, Zumba, mehr als 30 Yogakurse), kostenlose Parkplätze |
 
-<p class="klein">Quelle: fitnessfirst.de (November 2026). Prüfe die aktuellen Angaben immer beim Club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>

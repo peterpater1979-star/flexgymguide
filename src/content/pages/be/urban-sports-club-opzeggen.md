@@ -34,8 +34,6 @@ Een maandabonnement bij Urban Sports Club zeg je uiterlijk 3 dagen voor het eind
 - Je kunt sporten tot het einde van de maand die je hebt betaald.
 - Wil je alleen minder betalen? Je kunt ook naar een goedkoper abonnement overstappen in plaats van op te zeggen.
 
-<p class="klein">Bron: <a href="/be/urban-sports-club/">onze pagina over Urban Sports Club</a> en de voorwaarden van Urban Sports Club (november 2026).</p>
-
 <h2 id="alternatieven">En nu? Flexibele alternatieven</h2>
 
 - **ClassPass:** elke maand credits voor lessen in studio's in je stad, altijd opzegbaar. Lees [Alles over ClassPass](/be/classpass/).

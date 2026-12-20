@@ -26,8 +26,6 @@ Gigafit est un réseau français de salles de sport en franchise, surtout en Îl
 | **Plusieurs clubs** | <span class="ja" aria-hidden="true">✓</span> Avec la plupart des formules, selon les conditions du contrat |
 | **Âge minimum** | 16 ans avec autorisation parentale |
 
-<p class="klein">Source : <a href="https://www.gigafit.fr/">gigafit.fr</a> et les pages des clubs (novembre 2026). Les clubs sont gérés par des franchisés : vérifie toujours les prix de ton club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.gigafit.fr/">Voir le site de Gigafit</a>
 </div>

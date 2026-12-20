@@ -30,8 +30,6 @@ Du kannst auf zwei Arten flexibel trainieren: mit einem Sportpass, der in vielen
 
 **Weitere Fitnessketten:** [FitX](/de/fitx/) · [clever fit](/de/clever-fit/) · [JOHN REED](/de/john-reed/) · [Basic-Fit](/de/basic-fit/) · [Kieser](/de/kieser-training/).
 
-<p class="klein">Quelle: die Websites der Anbieter, November 2026.</p>
-
 <h2 id="sportpass">So funktioniert ein Sportpass</h2>
 
 Mit einem Sportpass zahlst du monatlich und bekommst Credits. Damit buchst du Kurse und Gym-Besuche in Studios, die mitmachen. In der einen Woche gehst du zum Yoga, in der nächsten zum Boxen am anderen Ende der Stadt.

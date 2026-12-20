@@ -63,7 +63,7 @@ Basic-Fit heeft Flex zonder minimale looptijd: € 9,99 per 4 weken meer dan het
 
 BigGym heeft een grote gym in Groningen, met kracht, cardio, een HYROX-zone en groepslessen, en je traint in alle 16 BigGyms in Nederland. Met Unlimited Flex betaal je € 45 per 4 weken en zeg je elke 4 weken op, in de BigGym-app. Met een contract van 1 tot 3 jaar betaal je € 30 tot € 35. Daarbij komt eenmalig € 10 activatie. Eerst proberen? Een dagpas kost € 10.
 
-<p class="klein">Bron: biggym.com (november 2026). Meer in <a href="/nl/big-gym/">Alles over BigGym</a>.</p>
+<p class="klein">Meer in <a href="/nl/big-gym/">Alles over BigGym</a>.</p>
 
 ## Veelgestelde vragen
 

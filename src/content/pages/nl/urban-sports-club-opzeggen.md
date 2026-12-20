@@ -41,8 +41,6 @@ Een maandabonnement bij Urban Sports Club zeg je uiterlijk 3 dagen voor het eind
 
 Met een maandabonnement kun je in totaal 1 tot 6 volle maanden pauzeren. De pauze begint bij je volgende betaalperiode. Vraag hem uiterlijk één werkdag voor het einde van je huidige periode aan. Een abonnement voor 1 of 2 jaar kun je niet pauzeren.
 
-<p class="klein">Bronnen: <a href="https://urbansportsclub.com/nl/terms-of-service">voorwaarden van Urban Sports Club</a> (26 augustus 2024) en hun prijspagina (november 2026). Check de actuele voorwaarden altijd bij Urban Sports Club.</p>
-
 <h2 id="alternatieven">En nu? Flexibele alternatieven</h2>
 
 Stop je omdat je anders wilt sporten? Dit zijn mogelijkheden zonder lang contract:

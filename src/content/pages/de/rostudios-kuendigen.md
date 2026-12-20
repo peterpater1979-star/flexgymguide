@@ -43,8 +43,6 @@ Wie du Rostudios kündigst, hängt von deiner Mitgliedschaft ab. Unlimited hat e
 
 Eine Unlimited-Mitgliedschaft kannst du aus Gründen pausieren, die Rostudios anerkennt, zum Beispiel bei einer Verletzung. Rostudios kann einen Nachweis verlangen. Eine Pause dauert mindestens 2 Wochen und höchstens 2 Monate, insgesamt höchstens 4 Monate in 12 Monaten. In der Pause zahlst du nichts, und die feste Laufzeit verlängert sich um die Dauer der Pause.
 
-<p class="klein">Quelle: <a href="https://www.ro-studios.com/terms-conditions">Allgemeine Geschäftsbedingungen von Rostudios</a> (Cycle Concepts Germany GmbH, Stand November 2026). Prüf die aktuellen Bedingungen immer bei Rostudios.</p>
-
 <h2 id="alternativen">Und jetzt? Flexible Alternativen</h2>
 
 Hörst du auf, weil du dich nicht mehr binden möchtest? Das sind Möglichkeiten ohne lange Laufzeit:

@@ -25,8 +25,6 @@ Urban Sports Club und ClassPass sind beide Sportpässe: Mit einer Mitgliedschaft
 | **Pause** | Monatlich: 1 bis 6 Monate | Oft eine kostenlose Pause von zwei Monaten |
 | **Im Ausland** | 6 europäische Länder | Über 2.500 Städte in 31 Ländern |
 
-<p class="klein">Quellen: unsere Seiten über <a href="/de/urban-sports-club/">Urban Sports Club</a> und <a href="/de/classpass/">ClassPass</a> (Dezember 2026). Preise und Bedingungen ändern sich, prüf sie immer beim Anbieter.</p>
-
 <h2 id="jahr">Was zahlst du in einem Jahr?</h2>
 
 Beide Pässe sind monatlich kündbar, ohne Mindestlaufzeit. Hochgerechnet auf zwölf Monate, mit den Berliner Preisen vom Dezember 2026:

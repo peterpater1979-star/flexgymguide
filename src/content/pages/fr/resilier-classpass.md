@@ -103,8 +103,6 @@ Oui. Tu peux réactiver ton abonnement plus tard dans ton compte. Tu repars alor
 
 </details>
 
-<p class="klein">Source : <a href="https://help.classpass.com/hc/en-us/articles/204578119">centre d'aide ClassPass</a> et application ClassPass (octobre 2026). Les règles peuvent changer, vérifie toujours les informations à jour dans ton compte.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/credits-classpass/">Les crédits ClassPass expliqués</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>

@@ -57,7 +57,7 @@ Dit zijn de maandabonnementen in Amsterdam in december 2026. In andere steden ka
 | 80 | € 115 | € 1,44 |
 | 140 | € 199 | € 1,42 |
 
-<p class="klein">Bron: <a href="https://classpass.nl/plans">classpass.nl/plans</a>, locatie Amsterdam (december 2026). Prijzen kunnen per stad en per moment verschillen; je ziet je eigen prijs op die pagina of in de app.</p>
+<p class="klein">Prijzen kunnen per stad en per moment verschillen; je ziet je eigen prijs op die pagina of in de app.</p>
 
 ### Hoeveel lessen krijg je?
 

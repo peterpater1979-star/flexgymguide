@@ -119,8 +119,6 @@ Club Maillot (17e, près de la porte Maillot) et Club Grenelle (15e) sont deux c
 - **Sans abonnement :** pass 30 jours 158 €, accès à la journée 30 €.
 - **Avec ClassPass :** Club Maillot est aussi sur ClassPass, voir [ClassPass à Paris](/fr/classpass-paris/).
 
-<p class="klein">Source : clubgrenelle.com (décembre 2026). Vérifie toujours les prix actuels avec le club.</p>
-
 <h2 id="liberty-gym">Liberty Gym : pas cher, dans le 20e</h2>
 
 Liberty Gym a une salle dans le 20e, ouverte 7j/7 de 6h à 23h, avec musculation, cardio et coachs dans la salle. Sans engagement, Happy coûte 24,95 € et Premium 34,95 € par mois. Tu ajoutes 49 € de frais d'adhésion et 10 € par an pour le matériel.
@@ -128,8 +126,6 @@ Liberty Gym a une salle dans le 20e, ouverte 7j/7 de 6h à 23h, avec musculation
 - **Sans abonnement :** 79 € pour un mois, 149 € pour 3 mois, 199 € pour 6 mois, 299 € pour un an, payés en une fois.
 - **Famille et étudiants :** 19,95 € par personne, mais avec engagement d'un an.
 - **Résilier :** préavis de 8 semaines, par lettre recommandée avec accusé de réception. Lis [Résilier Liberty Gym](/fr/resilier-liberty-gym/).
-
-<p class="klein">Source : libertygym.fr (décembre 2026). Vérifie toujours les prix actuels avec le club.</p>
 
 <h2 id="basic-fit">Basic-Fit Flex : sans durée minimale</h2>
 
@@ -145,7 +141,7 @@ Prix toutes les 4 semaines. Avec Flex, tu paies 19,99 € de frais d'inscription
 
 **Mettre en pause ?** Avec l'option gel (2,99 € toutes les 4 semaines, à ajouter à l'inscription, incluse dans Ultimate), tu peux geler ton abonnement deux fois par an, 4 semaines maximum à chaque fois. Pendant le gel, tu ne paies pas l'abonnement.
 
-<p class="klein">Source : basic-fit.com/fr-fr/prix et la FAQ de Basic-Fit (décembre 2026). Vérifie toujours le prix actuel auprès de Basic-Fit. Résilier : voir <a href="/fr/resilier-basic-fit/">Résilier Basic-Fit</a>.</p>
+<p class="klein">Résilier : voir <a href="/fr/resilier-basic-fit/">Résilier Basic-Fit</a>.</p>
 
 <h2 id="unite">Cours à l'unité et cartes</h2>
 

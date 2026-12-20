@@ -129,8 +129,6 @@ Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 2 Clubs in Pa
 | **Innenstadt** · RED | Königsplatz 15, 33098 Paderborn |
 | **Kernstadt** · RED | Frankfurter Weg 30 a+b, 33106 Paderborn |
 
-<p class="klein">Quelle: fitnessfirst.de (November 2026). Prüfe die aktuellen Angaben immer beim Club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>

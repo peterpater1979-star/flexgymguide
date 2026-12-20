@@ -27,7 +27,7 @@ O Urban Sports Club é um passe desportivo com um preço fixo por mês. Com a tu
 | **Cidades** | Lisboa e Porto |
 | **No estrangeiro** | <span class="ja" aria-hidden="true">✓</span> Locais parceiros em vários países europeus |
 
-<p class="klein">Fonte: urbansportsclub.com, preços da subscrição mensal em Lisboa e no Porto (novembro de 2026), IVA incluído. Os preços podem variar por cidade. Confirma sempre os preços atuais no site deles.</p>
+<p class="klein">Os preços podem variar por cidade.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://urbansportsclub.com/en/prices/lisbon?duration=monthly">Preços atuais em urbansportsclub.com</a>
@@ -66,8 +66,6 @@ Com o Classic pagas 900 € por ano com a subscrição mensal, 768 € com a de 
 - No fim, a subscrição continua automaticamente como mensal, ao preço mensal. Aí cancelas com 3 dias de antecedência.
 
 Não sabes se vais ser constante? Começa com a mensal. Podes sempre mudar para 1 ou 2 anos mais tarde.
-
-<p class="klein">Fonte: urbansportsclub.com, preços e condições em Lisboa (dezembro de 2026). Cálculo FlexGymGuide. Confirma sempre os preços atuais no site deles.</p>
 
 <h2 id="como-funciona">Como funciona</h2>
 
@@ -113,7 +111,7 @@ Todas as cidades e locais estão em urbansportsclub.com.
 
 O Urban Sports Club tem locais parceiros na Alemanha, Bélgica, Espanha, França, Países Baixos e Portugal. Em viagem, usas a tua subscrição no local, conforme o teu plano. Os preços e a oferta variam por país e cidade.
 
-<p class="klein">Fonte: urbansportsclub.com (novembro de 2026). A oferta pode mudar.</p>
+<p class="klein">A oferta pode mudar.</p>
 
 <h2 id="cancelar">Cancelar</h2>
 

@@ -26,8 +26,6 @@ Flyefit is an Irish gym chain with 22 gyms: most in Dublin, plus Cork and Galway
 | **Day pass** | <span class="ja" aria-hidden="true">✓</span> From €14 |
 | **Abroad** | <span class="nee" aria-hidden="true">✗</span> Ireland only |
 
-<p class="klein">Source: <a href="https://www.flyefit.ie/">flyefit.ie</a>, the Flyefit sign-up page, Help Centre and terms (December 2026). Always check the current price with Flyefit.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.flyefit.ie/">Visit the Flyefit website</a>
 </div>

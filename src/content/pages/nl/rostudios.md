@@ -24,7 +24,7 @@ Rostudios is een boutique studio met twee soorten lessen: Rocycle, indoor cyclin
 | **Met credits** | 4 lessen € 44 of 8 lessen € 79 per 28 dagen (Amsterdam) |
 | **Per les** | <span class="ja" aria-hidden="true">✓</span> 1 les € 14, 4 lessen € 54, 8 lessen € 104 (Amsterdam) |
 
-<p class="klein">Bron: ro-studios.com, de prijspagina van Amsterdam (december 2026). In andere steden kunnen de prijzen afwijken. Controleer de actuele prijs altijd bij Rostudios.</p>
+<p class="klein">In andere steden kunnen de prijzen afwijken.</p>
 
 <h2 id="lessen">Rocycle en Roform</h2>
 

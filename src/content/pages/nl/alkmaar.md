@@ -163,8 +163,6 @@ Het inschrijfgeld is normaal € 9,99 bij Flex en een dagpas kost € 17,99.
 
 Flex is maandelijks opzegbaar en kost meer dan een contract. Reken zelf door wat een jaar kost op [de SportCity-pagina](/nl/sportcity/#jaarkosten). Eerst proberen kan met een dagpas: een dag alle faciliteiten en een groepsles.
 
-<p class="klein">Bron: de clubpagina's van SportCity Alkmaar Bergerweg en Vondelstraat (december en november 2026). Controleer de actuele prijs altijd bij SportCity.</p>
-
 <div id="basic-fit" class="aanbieder">
 
 <p class="kicker">Sportschoolketen</p>

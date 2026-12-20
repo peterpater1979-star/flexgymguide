@@ -28,7 +28,7 @@ L’Orange bleue est née à Rennes en 1996. Depuis 2006, la marque se développ
 | **Horaires** | Coach et cours en journée ; libre accès en option de 6h à 23h, 7j/7 |
 | **Plusieurs salles** | <span class="ja" aria-hidden="true">✓</span> Accès au réseau pendant les horaires avec coach |
 
-<p class="klein">Sources : <a href="https://www.lorangebleue.fr/offre/">offre</a>, <a href="https://www.lorangebleue.fr/a-propos/cgv/">CGV</a> (version du 22 juillet 2026) et <a href="https://www.lorangebleue.fr/a-propos/faq/">FAQ</a> de lorangebleue.fr, vérifiées en décembre 2026. Chaque salle a son propre gérant : le prix peut varier selon la salle. Vérifie toujours les prix actuels avec ta salle.</p>
+<p class="klein">Chaque salle a son propre gérant : le prix peut varier selon la salle.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.lorangebleue.fr/">Voir le site de L’Orange bleue</a>

@@ -56,7 +56,7 @@ Students, pupils and trainees pay less: at the BLACK club Mediapark €22.90 per
 
 Without a minimum term you also pay a startup fee and a training package; how RED, BLACK, BASIC and ALL-IN work is explained in [Gyms without a contract in Germany](/de/gyms-without-contract/#fitness-first). Not sure? Book a free trial session first.
 
-<p class="klein">Source: the club pages for Köln Breite Straße and Köln Mediapark and fitnessfirst.de/mitgliedschaft/1m (October 2026). Always check the current price with the club. Cancelling: see <a href="/de/cancel-fitness-first-germany/">Cancelling Fitness First</a>.</p>
+<p class="klein">Cancelling: see <a href="/de/cancel-fitness-first-germany/">Cancelling Fitness First</a>.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">All about Fitness First (in German)</a>

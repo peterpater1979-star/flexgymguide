@@ -54,8 +54,6 @@ Flyefit is an Irish gym chain with 20 gyms in Dublin, one in Cork and one in Gal
 - **Students:** show a valid student ID the first time you enter the gym, or your membership is cancelled. The €29 offer is for one gym and can't be moved to another location.
 - **Pay as you go:** a day pass costs €14, two days €22, three days €29. Handy if you are only in Dublin for a short while.
 
-<p class="klein">Source: Flyefit sign-up page (October 2026). Always check the current price with Flyefit.</p>
-
 Read [All about Flyefit](/ie/flyefit/) for classes, pausing and cancelling.
 
 <h2 id="bd-gyms">BD Gyms: no contract, no joining fee</h2>
@@ -64,8 +62,6 @@ BD Gyms has four gyms in Dublin: Blanchardstown, Carlisle (Kimmage), Cherrywood 
 
 - **One gym:** your membership is only for the gym where you join.
 - **Cancelling:** by email, at least two weeks before your next payment.
-
-<p class="klein">Source: bdgyms.com (November 2026). Always check the current price with BD Gyms.</p>
 
 Read [All about BD Gyms](/ie/bd-gyms/) for classes, opening hours and cancelling.
 

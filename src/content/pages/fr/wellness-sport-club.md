@@ -27,8 +27,6 @@ WellNess Sport Club est une chaîne de salles de sport tout inclus, avec 12 club
 | **Essayer** | <span class="ja" aria-hidden="true">✓</span> Une séance d’essai sur rendez-vous |
 | **Plusieurs clubs** | <span class="ja" aria-hidden="true">✓</span> Multiclubs inclus d’après WellNess |
 
-<p class="klein">Source : <a href="https://www.wellness-sportclub.fr/tarifs/">wellness-sportclub.fr</a> (novembre 2026). Vérifie toujours les prix actuels avec WellNess Sport Club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.wellness-sportclub.fr/">Voir le site de WellNess Sport Club</a>
 </div>

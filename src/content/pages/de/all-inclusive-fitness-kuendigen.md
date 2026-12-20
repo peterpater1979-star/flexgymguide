@@ -38,7 +38,7 @@ Bei all inclusive Fitness, kurz AI Fitness, hängt die Kündigung von deinem Tar
 - **Ruhezeit.** Bei einem nachgewiesenen Grund und mit Einverständnis des Studios kann der Vertrag für volle Monate ruhen. Die Zahlungspflicht und die Laufzeit verkürzt das nicht, die Fristen verschieben sich um die Ruhezeit.
 - **Umzug?** Was dann gilt, liest du in [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
 
-<p class="klein">Quelle: <a href="https://www.ai-fitness.de/agb">AGB von all inclusive Fitness</a> und <a href="https://www.ai-fitness.de/preise">ai-fitness.de/preise</a> (November 2026). Bedingungen können sich ändern. Prüfe sie in deinem Vertrag.</p>
+<p class="klein">Bedingungen können sich ändern.</p>
 
 <h2 id="alternativen">Und jetzt? Flexible Alternativen</h2>
 

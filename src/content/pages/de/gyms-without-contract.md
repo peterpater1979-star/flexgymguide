@@ -44,7 +44,7 @@ Fitness First has 217 clubs in Germany, with equipment, a large class schedule a
 
 Without a minimum term you pay a one-off startup fee of €39. On top of that comes a training package of €39 or €49, charged every six months. With 24 months there is no startup fee, and you can pause for free for up to 12 weeks. You can switch to the 24-month membership at any time. Students, pupils and trainees pay less. Prices per club are on our city pages, and you can book a free trial session first.
 
-<p class="klein">Source: fitnessfirst.de/mitgliedschaft/1m and club pages (October 2026). Always check the current price with the club. Cancelling: see <a href="/de/cancel-fitness-first-germany/">Cancelling Fitness First</a>.</p>
+<p class="klein">Cancelling: see <a href="/de/cancel-fitness-first-germany/">Cancelling Fitness First</a>.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">All about Fitness First (in German)</a>
@@ -69,8 +69,6 @@ McFit has more than 230 gyms in Germany, Austria and Italy. With Flex you have n
 | 24 months Standard | €24.90 | 24 months |
 
 In the first month you pay €88.90 in total with Flex (total price according to McFit). So Flex costs almost twice as much as a 24-month contract, but you are not tied down. With every plan you can train at all McFit gyms.
-
-<p class="klein">Source: mcfit.com/mitgliedschaft (October 2026). Always check the current price with McFit.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mcfit/">All about McFit (in German)</a>

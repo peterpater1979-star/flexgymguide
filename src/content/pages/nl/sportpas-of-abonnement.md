@@ -30,8 +30,6 @@ Je kunt op twee manieren flexibel sporten: met een sportpas die bij veel studio'
 
 **Andere sportschoolketens:** [Trainmore](/nl/trainmore/) · [BigGym](/nl/big-gym/) · [Anytime Fitness](/nl/anytime-fitness/) · [Go! Health Clubs](/nl/go-health-clubs/). Meer over elke keten lees je [hieronder](#abonnement).
 
-<p class="klein">Bron: de sites van de aanbieders, november 2026.</p>
-
 <h2 id="sportpas">Zo werkt een sportpas</h2>
 
 Met een sportpas betaal je per maand. Bij Urban Sports Club krijg je een aantal check-ins, bij ClassPass credits. Daarmee boek je lessen en gymbezoeken bij studio's die meedoen. De ene week ga je naar yoga, de volgende naar een boksles aan de andere kant van de stad.

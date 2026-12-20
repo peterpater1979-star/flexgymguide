@@ -94,7 +94,7 @@ No. ClassPass no tiene descuento para estudiantes. Algunas empresas sí ofrecen 
 
 </details>
 
-<p class="klein">Fuente: <a href="https://help.classpass.com/hc/en-us/articles/209629223">centro de ayuda de ClassPass</a> (enero de 2026) y la página de registro de ClassPass para Madrid y Valencia (octubre de 2026). Las reglas pueden cambiar, así que consulta siempre la información actual al registrarte o en tu cuenta.</p>
+<p class="klein">Las reglas pueden cambiar, así que consulta siempre la información actual al registrarte o en tu cuenta.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/creditos-classpass/">Los créditos de ClassPass</a>

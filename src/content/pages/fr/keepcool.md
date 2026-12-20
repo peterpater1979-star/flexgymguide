@@ -27,7 +27,7 @@ Keepcool est une chaîne française de salles de sport, avec plus de 270 salles 
 | **Essayer** | <span class="ja" aria-hidden="true">✓</span> Une séance d’essai gratuite par an |
 | **Âge minimum** | 16 ans (autorisation parentale jusqu’à 18 ans) |
 
-<p class="klein">Source : <a href="https://www.keepcool.fr/abonnements">keepcool.fr</a> (novembre 2026). Selon la zone, le prix peut être un peu plus élevé, et il y a des frais annuels. Vérifie toujours les prix actuels avec Keepcool.</p>
+<p class="klein">Selon la zone, le prix peut être un peu plus élevé, et il y a des frais annuels.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.keepcool.fr/">Voir le site de Keepcool</a>
@@ -113,8 +113,6 @@ Toutes les salles sont sur [keepcool.fr](https://www.keepcool.fr/nos-salles-de-s
 4. **Garde une preuve** de ton envoi et de la confirmation.
 
 Avec engagement : après les 52 semaines, ton abonnement continue par périodes de 4 semaines, et tu résilies avec un préavis de 4 semaines.
-
-<p class="klein">Source : conditions générales de vente de Keepcool (version avril 2026).</p>
 
 <h2 id="choix">Keepcool, Basic-Fit ou ClassPass ?</h2>
 

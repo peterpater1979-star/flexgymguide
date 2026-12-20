@@ -50,8 +50,6 @@ If you can no longer use your home club, for example for medical reasons, becaus
 
 After your first month, you can freeze your membership for 1 to 3 months in the Member Area. It costs £8 a month and you need to ask at least 5 working days in advance. With evidence of a medical reason, a move or another acceptable reason, the freeze can be free. Frozen months don't count towards your minimum term, and cancelling while frozen still costs the usual cancellation fees.
 
-<p class="klein">Source: Fitness First UK membership terms and conditions (October 2026). Always check the current terms with Fitness First.</p>
-
 <h2 id="alternatives">What next? Flexible alternatives</h2>
 
 Leaving because you want more variety, or don't want to be tied in? These options have no long contract:

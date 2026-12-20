@@ -29,7 +29,7 @@ JOHN REED ist eine Kette von Fitnessclubs mit Design, Musik und Kursen. Sie geh�
 | **Vertrag** | Flex monatlich kündbar, mit einem Monat Frist |
 | **Mindestalter** | 15 Jahre |
 
-<p class="klein">Quelle: <a href="https://johnreed.fitness/at">johnreed.fitness/at</a> (November 2026). Preise und Bedingungen ändern sich regelmäßig. Prüfe sie immer bei JOHN REED.</p>
+<p class="klein">Preise und Bedingungen ändern sich regelmäßig.</p>
 
 <h2 id="clubs">Was dich im Club erwartet</h2>
 

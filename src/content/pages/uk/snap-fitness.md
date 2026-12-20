@@ -27,8 +27,6 @@ Snap Fitness is a chain of small 24/7 gyms with more than 100 clubs in the UK, m
 | **Other clubs** | <span class="ja" aria-hidden="true">✓</span> UK and worldwide, except with a Home Gym Only membership |
 | **Minimum age** | 18; some clubs accept 16 and 17-year-olds during staffed hours |
 
-<p class="klein">Source: snapfitness.com/uk, member FAQs and the Southampton Woolston club page (November 2026). Always check the price and terms with your club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.snapfitness.com/uk">Visit the Snap Fitness website</a>
 </div>

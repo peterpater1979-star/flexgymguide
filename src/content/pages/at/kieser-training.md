@@ -26,7 +26,7 @@ Kieser ist kein normales Fitnessstudio. Du trainierst nur Kraft, an eigenen Kies
 | **Ohne Vertrag** | <span class="nee" aria-hidden="true">✗</span> Kürzere Laufzeiten nur auf Anfrage im Studio |
 | **Probetraining** | <span class="ja" aria-hidden="true">✓</span> Kostenlos |
 
-<p class="klein">Quelle: <a href="https://www.kieser.com/at-de/studios/preise/">kieser.com</a> (November 2026). Die Preise sind eine unverbindliche Empfehlung von Kieser; jedes Studio legt seine Preise selbst fest. Prüfe den Preis immer in deinem Studio.</p>
+<p class="klein">Die Preise sind eine unverbindliche Empfehlung von Kieser; jedes Studio legt seine Preise selbst fest.</p>
 
 <h2 id="preise">Was kostet Kieser in Österreich?</h2>
 

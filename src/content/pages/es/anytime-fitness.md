@@ -25,7 +25,7 @@ Anytime Fitness es una cadena de gimnasios pequeños, abiertos las 24 horas, con
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Acceso a más de 6.000 clubes en todo el mundo |
 | **Estudiantes** | Descuento en algunos clubes |
 
-<p class="klein">Fuente: anytimefitness.com, las preguntas frecuentes y las páginas de los clubes (noviembre y diciembre de 2026). Cada club fija sus precios: pregunta siempre la cuota, la matrícula y la permanencia en tu club.</p>
+<p class="klein">Cada club fija sus precios: pregunta siempre la cuota, la matrícula y la permanencia en tu club.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.anytimefitness.com/es-es">Ir a la web de Anytime Fitness</a>
@@ -41,7 +41,7 @@ Anytime Fitness no publica una tarifa única: cada club fija la cuota mensual, l
 | **Madrid Bravo Murillo** | 42,90 € al mes («Cuota Contigo») | 12 meses de seguimiento: rutina e informe de condición física cada mes |
 | **Media en España** | 49,90 € al mes | Según Anytime Fitness |
 
-<p class="klein">Fuente: las páginas de los clubes en anytimefitness.com (diciembre de 2026). Sin ofertas temporales. El precio de la llave no aparece en la web: pregúntalo en el club.</p>
+<p class="klein">Sin ofertas temporales. El precio de la llave no aparece en la web: pregúntalo en el club.</p>
 
 <h2 id="ano">Lo que pagas en un año</h2>
 

@@ -127,7 +127,7 @@ DiR tiene dos tipos de club. Los **DiR** son clubes grandes, casi todos con pisc
 | **BDiR Calvet, Alcúdia, Lesseps, Mallorca, Llúria, Granados** | Varios barrios | 650 a 1.700 m² | No | Fitness, clases y barre o entrenamiento funcional |
 | **BDiR Putxet** | El Putxet | 1.000 m² | Interior | SpinDiR |
 
-<p class="klein">Fuente: páginas de cada club en <a href="https://www.dir.cat/es/">dir.cat</a> (diciembre de 2026). DiR Esportiu Rocafort no está en la tabla. Las instalaciones pueden cambiar; mira la página de tu club.</p>
+<p class="klein">DiR Esportiu Rocafort no está en la tabla. Las instalaciones pueden cambiar; mira la página de tu club.</p>
 
 **¿Qué cuesta tu club?** Solo hemos comprobado los precios de DiR Campus, Av. Madrid y Gràcia (ver [las cuotas](#cuotas)). Para otro club, como Diagonal, Maragall o Sant Cugat, haz así: entra en la página de alta de DiR, elige el club y la cuota, y pon tu fecha de nacimiento. Te sale el precio mensual "desde" de ese club. Compáralo con los precios de arriba y mira si los extras (piscina, toalla) van incluidos.
 
@@ -155,8 +155,6 @@ Fuera de Barcelona, DiR tiene clubes en Sant Cugat del Vallès (DiR Sant Cugat, 
 2. **Pide la baja** en la recepción de tu club, o por la misma vía con la que te diste de alta (por ejemplo, online).
 3. **Hazlo antes del día 15** del mes anterior al vencimiento. Ejemplo: tu cuota vence el 1 de marzo, pues avisa como muy tarde el 15 de febrero.
 4. **Guarda la confirmación.** La baja nunca se aplica con efecto retroactivo.
-
-<p class="klein">Fuente: preguntas frecuentes y condiciones generales de dir.cat (noviembre de 2026). Comprueba las condiciones de tu contrato.</p>
 
 </details>
 

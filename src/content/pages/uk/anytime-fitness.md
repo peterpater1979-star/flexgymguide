@@ -27,8 +27,6 @@ Anytime Fitness is a chain of small gyms that are open 24 hours a day, with more
 | **Opening hours** | <span class="ja" aria-hidden="true">✓</span> 24/7, every day |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> Access to more than 5,500 clubs worldwide |
 
-<p class="klein">Source: anytimefitness.com and the club pages (November 2026). Every club sets its own prices: always check the price, key fee and term with your club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.anytimefitness.com/en-gb">Visit the Anytime Fitness website</a>
 </div>

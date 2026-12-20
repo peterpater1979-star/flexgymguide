@@ -27,8 +27,6 @@ ELEMENTS ist eine Kette von Premium-Fitnessclubs mit sieben Studios in München,
 | **Studententarif** | 84 € pro Monat, 14 Monate (16 bis 26 Jahre, mit Nachweis) |
 | **Kurse** | <span class="ja" aria-hidden="true">✓</span> Alle Gruppenkurse inklusive |
 
-<p class="klein">Quelle: <a href="https://www.elements.com/mitgliedschaft/">elements.com</a> (November 2026). Prüfe den aktuellen Preis immer bei ELEMENTS.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.elements.com/">Zur Website von ELEMENTS</a>
 </div>
@@ -85,7 +83,7 @@ Kinderbetreuung und Pool gibt es nicht in jedem Studio. Prüfe das Angebot deine
 - **Extras:** Handtuch- und Spindservice kannst du für die ganze Laufzeit oder monatlich kündbar buchen. Die Option mit Laufzeit verlängert sich wie dein Vertrag.
 - **Umzug?** Die AGB nennen dafür kein Sonderkündigungsrecht. Was gesetzlich gilt, liest du in [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
 
-<p class="klein">Quelle: AGB von ELEMENTS, Stand Oktober 2026, und elements.com. Die AGB gelten für Verträge, die du im Studio abschließt; für Online-Verträge gelten andere AGB. Prüfe immer deinen eigenen Vertrag.</p>
+<p class="klein">Die AGB gelten für Verträge, die du im Studio abschließt; für Online-Verträge gelten andere AGB.</p>
 
 <h2 id="jahr">Was zahlst du in einem Jahr?</h2>
 

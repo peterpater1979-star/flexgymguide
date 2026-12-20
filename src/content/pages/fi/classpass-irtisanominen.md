@@ -104,8 +104,6 @@ Voit. Voit aktivoida jäsenyytesi myöhemmin uudelleen tililläsi. Aloitat sillo
 
 </details>
 
-<p class="klein">Lähde: <a href="https://help.classpass.com/hc/en-us/articles/204578119">ClassPassin ohjekeskus</a> ja ClassPass-sovellus (lokakuu 2026). Säännöt voivat muuttua, joten tarkista ajantasaiset tiedot aina tililtäsi.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/fi/classpass-krediitit/">ClassPass-krediitit selitettynä</a>
 <a class="knop knop-rand" href="/fi/classpass/">Kaikki ClassPassista</a>

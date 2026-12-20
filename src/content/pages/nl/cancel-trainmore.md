@@ -50,8 +50,6 @@ At Trainmore you can only freeze your membership for medical reasons, by arrange
 
 If Trainmore raises its prices, you hear about it 30 days in advance by email or in the app. You can then cancel free of charge within 4 weeks. This doesn't apply to the yearly indexation based on inflation (the CPI of Statistics Netherlands).
 
-<p class="klein">Source: Trainmore terms and conditions (last updated 18 June 2026). Always check the current terms with Trainmore.</p>
-
 <h2 id="alternatives">What next? Flexible alternatives</h2>
 
 Stopping because you don't want to be tied down anymore, or because you want more variety? These options have no long contract:

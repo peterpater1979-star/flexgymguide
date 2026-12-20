@@ -26,7 +26,7 @@ Snap Fitness is an international chain of 24/7 gyms. In Ireland most gyms are in
 | **Classes** | <span class="ja" aria-hidden="true">✓</span> Included at most gyms |
 | **Other gyms** | <span class="ja" aria-hidden="true">✓</span> With a monthly membership: Snap Fitness gyms in Ireland, the UK and worldwide |
 
-<p class="klein">Source: <a href="https://www.snapfitness.com/ie/">snapfitness.com/ie</a>, the gym pages, member FAQ and membership terms (November and December 2026). Snap Fitness doesn't publish its Irish prices centrally. Always check the current price and terms with your gym.</p>
+<p class="klein">Snap Fitness doesn't publish its Irish prices centrally.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.snapfitness.com/ie/">Visit the Snap Fitness website</a>
@@ -60,7 +60,7 @@ In Tullamore the Month-to-Month membership costs €39.99 a month. When you join
 
 In Liffey Valley the regular Month-to-Month price will be €44.99 a month.
 
-<p class="klein">Source: Snap Fitness sign-up pages for Waterford (checked again December 2026, unchanged) and Tullamore (November 2026), and the Liffey Valley gym page (December 2026). Pre-sale offers left out. Other gyms may charge more or less.</p>
+<p class="klein">Pre-sale offers left out. Other gyms may charge more or less.</p>
 
 - **Monthly or pre-paid:** most gyms have a rolling monthly membership. Some also offer 6 or 12 months paid upfront; that is cheaper per month, but only for your home gym.
 - **Access key:** you get a digital access key for the 24/7 entry, included in the upfront fee. Physical access cards are sold at the gym; they aren't refundable, and a replacement costs extra.

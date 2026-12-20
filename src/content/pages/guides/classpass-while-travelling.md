@@ -98,7 +98,7 @@ Yes, including the United States, Japan, Australia and Singapore. The full list 
 
 </details>
 
-<p class="klein">Source: <a href="https://help.classpass.com/hc/en-us/articles/205433735">ClassPass Help Center on travelling</a> and <a href="https://help.classpass.com/hc/en-us/articles/207942743">the cancellation policy</a> (September 2026). Rules can change; the app shows what applies now.</p>
+<p class="klein">Rules can change; the app shows what applies now.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/guides/classpass-credits/">ClassPass credits explained</a>

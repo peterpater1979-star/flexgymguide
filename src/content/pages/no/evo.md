@@ -25,7 +25,7 @@ EVO Fitness er en treningskjede med sentre over hele Norge. Medlemskapet har ing
 | **Binding** | <span class="ja" aria-hidden="true">✓</span> Ingen binding på månedsmedlemskap |
 | **Åpningstider** | Hver dag 05–24 |
 
-<p class="klein">Kilde: <a href="https://evofitness.no/">evofitness.no</a> (oktober 2026). EVO har ofte tilbud. Sjekk alltid den aktuelle prisen hos EVO.</p>
+<p class="klein">EVO har ofte tilbud.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://evofitness.no/">Gå til EVO sin nettside</a>
