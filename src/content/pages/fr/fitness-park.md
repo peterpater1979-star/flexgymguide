@@ -49,6 +49,10 @@ Ce que chaque formule comprend en plus est indiqué sur le site de Fitness Park.
 - **Selon le club** : un espace boxe ou un espace réservé aux femmes
 - **Certains clubs** sont ouverts 24h/24
 
+<h3 id="bastille">Fitness Park Paris Bastille</h3>
+
+Le club est au 4 place de la Bastille (12e), en face de l’Opéra Bastille, ouvert 7j/7 de 6h à 23h. Fitness Park annonce plus de 1 300 m² d’équipements Technogym et Hammer Strength, avec un espace musculation, du cardio-training, une zone Hyrox et un espace boxing en libre accès. Trois studios vidéo complètent l’offre : Studio Athletic (renforcement en circuit), Studio Bike (indoor cycling) et Studio Bench. Avec engagement, la formule Classic coûte 30 € toutes les 4 semaines, plus 30 € d’adhésion et 9 € par an pour le renouvellement du matériel. Le site ne parle pas de vélos connectés pour Zwift.
+
 <div class="fotobanner smal foto-fitness-park-2" role="img" aria-label="Femme qui s'entraîne avec un disque dans une salle de sport"><span class="fotocredit">Foto: Viridiana Or</span></div>
 
 <h2 id="villes">Dans quelles villes ?</h2>
