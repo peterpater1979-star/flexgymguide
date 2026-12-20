@@ -145,7 +145,7 @@ Ja. Die Memberships sind monatlich kündbar, mit 7 Tagen Frist zum Monatsende, u
 <details>
 <summary>In welchen Städten gibt es YTTP?</summary>
 
-Wir haben Studios in Berlin, Köln, Hamburg und Düsseldorf gefunden. Weitere Standorte und Eröffnungen siehst du auf yttp.de.
+Wir haben Studios in Berlin, Köln, Hamburg und Düsseldorf gefunden.
 
 </details>
 
