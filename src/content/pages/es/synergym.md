@@ -58,7 +58,7 @@ El precio depende mucho del club. Así estaban en diciembre de 2026:
 | **Sevilla Nervión** | 29,99 € | 36,99 € | 84,99 € | – |
 | **Hospitalet La Farga** (Barcelona) | 24,99 € | 36,99 € | 72,99 € | – |
 
-<p class="klein">Fuente: páginas de cada club en synergym.es (diciembre de 2026), precio mensual normal sin la oferta de bienvenida. Mira el precio de tu club antes de apuntarte.</p>
+<p class="klein">Mira el precio de tu club antes de apuntarte.</p>
 
 <div class="fotobanner smal foto-synergym-baja" role="img" aria-label="Mujer entrenando con una barra en el gimnasio"><span class="fotocredit">Foto: Vika Glitter</span></div>
 

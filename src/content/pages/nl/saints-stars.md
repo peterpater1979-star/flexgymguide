@@ -24,8 +24,6 @@ Saints & Stars is een boutique fitnessstudio met vier vestigingen in Amsterdam. 
 | **Per les** | <span class="ja" aria-hidden="true">✓</span> Credits vanaf € 15 per les, 1 les € 20 |
 | **Uitproberen** | Voor nieuwe klanten 3 lessen voor € 30, 14 dagen geldig |
 
-<p class="klein">Bron: saints-stars.com, de lidmaatschappen, prijzen, veelgestelde vragen en algemene voorwaarden (november 2026). Controleer de actuele prijs altijd bij Saints & Stars.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.saints-stars.com/nl">Naar de website van Saints & Stars</a>
 </div>

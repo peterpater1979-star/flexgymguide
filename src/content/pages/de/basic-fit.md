@@ -32,8 +32,6 @@ Basic-Fit ist eine günstige Fitnesskette aus den Niederlanden mit fast 100 Club
 | **Kurse** | Live-Kurse in Clubs, die sie anbieten, und Video-Workouts in der App |
 | **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Mit Premium oder Ultimate in allen Clubs in den sechs Ländern |
 
-<p class="klein">Quelle: <a href="https://www.basic-fit.com/de-de/preise">basic-fit.com/de-de/preise</a> (November 2026). Prüfe den aktuellen Preis immer bei Basic-Fit.</p>
-
 <h2 id="preise">Mitgliedschaften und Preise</h2>
 
 | | Jahresvertrag | Flex |
@@ -76,8 +74,6 @@ Bist du unsicher, ob du dranbleibst, ist Flex die sichere Wahl: Du zahlst etwas 
 | **Tagespass** | 11,99 € für einen Besuch in einem Club |
 | **Personal Training** | Einführung von 60 Minuten für 25 € |
 | **Kündigen** | Online-Formular, Basic-Fit-App, Terminal im Club oder per E-Mail |
-
-<p class="klein">Quelle: <a href="https://www.basic-fit.com/de-de/faq">basic-fit.com/de-de/faq</a> und AGB von Basic-Fit Deutschland (November 2026).</p>
 
 <div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Hantelbänke und Kurzhantelständer im Freihantelbereich" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 

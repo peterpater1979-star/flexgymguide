@@ -97,7 +97,7 @@ Basic-Fit es una cadena de gimnasios económica con clubes en toda España. Adem
 
 - **Darse de baja:** con 4 semanas de preaviso. Lee [Darse de baja en Basic-Fit](/es/baja-basic-fit/).
 
-<p class="klein">Fuente: basic-fit.com/es-es/precios (octubre de 2026). En la página aparecía Flex con +4,99 €, pero en una de las preguntas frecuentes ponía 9,99 €: comprueba siempre el precio actual con Basic-Fit.</p>
+<p class="klein">En la página aparecía Flex con +4,99 €, pero en una de las preguntas frecuentes ponía 9,99 €: comprueba siempre el precio actual con Basic-Fit.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/basic-fit/">Todo sobre Basic-Fit</a>

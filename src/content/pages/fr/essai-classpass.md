@@ -90,8 +90,6 @@ Non. ClassPass n'a pas de réduction pour les étudiants. Certains employeurs pr
 
 </details>
 
-<p class="klein">Source : <a href="https://help.classpass.com/hc/en-us/articles/209629223">centre d'aide ClassPass</a> (janvier 2026) et la page d'inscription ClassPass pour Paris et La Celle-sous-Gouzon (octobre 2026). Les règles peuvent changer, vérifie toujours les informations à jour à l'inscription ou dans ton compte.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/credits-classpass/">Les crédits ClassPass expliqués</a>
 <a class="knop knop-rand" href="/fr/resilier-classpass/">Résilier ou suspendre ClassPass</a>

@@ -75,25 +75,25 @@ This is what City One cost in December 2026 at SportCity Amsterdam Lijnbaansgrac
 
 City Plus costs a little more. The joining fee is normally €9.99. Prices differ a lot per club: at Amsterdam Weteringdwarsstraat, a few minutes away, City One started at €52.99 per 4 weeks. Want to try first? You can ask the club for a day pass.
 
-<p class="klein">Source: sportcity.nl/lidmaatschap, the Weteringdwarsstraat club page and the sign-up page for Lijnbaansgracht (December 2026). Always check the current price with SportCity. Cancelling: see <a href="/nl/cancel-sportcity/">Cancelling SportCity</a>.</p>
+<p class="klein">Cancelling: see <a href="/nl/cancel-sportcity/">Cancelling SportCity</a>.</p>
 
 <h2 id="saints-stars">Saints & Stars: Flex or pay per class</h2>
 
 Saints & Stars is a boutique studio with four locations in Amsterdam, offering HIIT, boxing, cycling, strength, yoga and reformer Pilates. With Flex you are not tied down: Gold costs €169 and Premium €229 per 4 weeks, with 4 weeks' notice. Don't want a membership at all? Buy credits: from €20 for one class to €15 per class for 20 classes, valid for 12 months.
 
-<p class="klein">Source: saints-stars.com (November 2026). More in <a href="/nl/saints-stars/">Alles over Saints & Stars</a> (in Dutch).</p>
+<p class="klein">More in <a href="/nl/saints-stars/">Alles over Saints & Stars</a> (in Dutch).</p>
 
 <h2 id="vondelgym">Vondelgym: per 4 weeks, or with a pass</h2>
 
 Vondelgym has three gyms in Amsterdam, in West, East and South (Zuidas), with a gym floor and group classes such as (kick)boxing, strength, yoga and running. You pay per 4 weeks, for at least two periods, and cancel with one 4-week period of notice. Regular costs €84.50, gym only €61.50 and students pay €46.50, plus a one-off €15 joining fee. Without a membership you can buy a day pass (€19.50), week pass (€62) or month pass (€138).
 
-<p class="klein">Source: vondelgym.nl (November 2026). More in <a href="/nl/vondelgym/">Alles over Vondelgym</a> (in Dutch).</p>
+<p class="klein">More in <a href="/nl/vondelgym/">Alles over Vondelgym</a> (in Dutch).</p>
 
 <h2 id="big-gym">BigGym Flex: cancel every 4 weeks</h2>
 
 BigGym has a large gym in Amsterdam, with weights, cardio, a HYROX zone and group classes, and you can train at all 16 BigGyms in the Netherlands. Unlimited Flex costs €45 per 4 weeks and you cancel every 4 weeks, in the BigGym app. With a 1 to 3 year contract you pay €30 to €35. You also pay a one-off €10 activation fee. Want to try first? A day pass costs €10.
 
-<p class="klein">Source: biggym.com (November 2026). More in <a href="/nl/big-gym/">Alles over BigGym</a> (in Dutch).</p>
+<p class="klein">More in <a href="/nl/big-gym/">Alles over BigGym</a> (in Dutch).</p>
 
 ## Frequently asked questions
 

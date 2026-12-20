@@ -45,8 +45,6 @@ Im ersten Monat zahlst du bei Flex insgesamt 88,90 € (Gesamtpreis laut McFit).
 
 Die Gesamtpreise laut McFit für die Mindestlaufzeit: 12 Monate Standard 427,80 € (Durchschnitt 35,65 € pro Monat), 12 Monate Premium 547,80 € (45,65 €), 24 Monate Standard 696,60 € (29,03 €). Darin stecken einmalige Kosten für Aktivierung und Karte.
 
-<p class="klein">Quelle: <a href="https://www.mcfit.com/mitgliedschaft">mcfit.com/mitgliedschaft</a> (Dezember 2026).</p>
-
 <h2 id="jahr">Was du in einem Jahr zahlst</h2>
 
 Auf Basis der Gesamtpreise laut McFit (inklusive einmaliger Kosten):

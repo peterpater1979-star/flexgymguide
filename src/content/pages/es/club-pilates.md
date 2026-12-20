@@ -25,8 +25,6 @@ Club Pilates es una cadena de estudios especializados en pilates con máquina. E
 | **Probar** | <span class="ja" aria-hidden="true">✓</span> Clase de introducción gratis de 30 minutos |
 | **Reservar** | Online, por estudio |
 
-<p class="klein">Fuente: <a href="https://www.clubpilates.es/">clubpilates.es</a> y sus preguntas frecuentes (noviembre de 2026). Comprueba siempre las condiciones de tu estudio.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.clubpilates.es/">Ir a la web de Club Pilates</a>
 </div>
@@ -52,8 +50,6 @@ Estos son los precios del estudio de **Terrassa Nord** (cerca de Barcelona). Otr
 - **Sin renovación automática:** también puedes pagar un solo mes, sin inscripción: 4 clases 125 €, 8 clases 189 €, ilimitada 239 €. Una clase suelta cuesta 30 €.
 - **Clases semiprivadas** (2 o 3 personas, precio por persona): 45 € la clase, 5 clases 215 €, 10 clases 405 €.
 - **Clases privadas:** 70 € la clase, 5 clases 335 €, 10 clases 630 €.
-
-<p class="klein">Fuente: la página de suscripciones del estudio de Terrassa Nord (noviembre de 2026). Comprueba siempre el precio de tu estudio.</p>
 
 <h2 id="clases">Tipos de clase y niveles</h2>
 

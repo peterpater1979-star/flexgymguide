@@ -41,8 +41,6 @@ Vorsicht bei Kündigungsdiensten anderer Firmen: Die Kündigung bei Basic-Fit se
 
 Bei Basic-Fit kannst du bis zu zweimal pro Jahr 4 Wochen pausieren. In der Pause zahlst du nichts. Die Pause musst du aber beim Abschluss wählen oder nach der festen Laufzeit dazubuchen.
 
-<p class="klein">Quelle: <a href="/de/basic-fit/">unsere Seite über Basic-Fit</a>, nach basic-fit.com/de-de/faq und den AGB von Basic-Fit Deutschland (November 2026). Prüf die aktuellen Bedingungen immer bei Basic-Fit.</p>
-
 <h2 id="alternativen">Und jetzt? Flexible Alternativen</h2>
 
 Hörst du auf, weil du mehr Abwechslung willst oder dich nicht mehr binden möchtest? Das sind Möglichkeiten ohne lange Laufzeit:

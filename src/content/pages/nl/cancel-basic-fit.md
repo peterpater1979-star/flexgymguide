@@ -47,8 +47,6 @@ Changed your mind about cancelling? Until the end date of your contract you can 
 - **Medical.** With a valid medical certificate for at least a month you can suspend your membership, for € 5 admin costs.
 - **Moving.** You can keep training at another club. If there is no club within 5 km of your new address, you may cancel early with 4 weeks' notice. You need proof of your new address.
 
-<p class="klein">Source: <a href="https://www.basic-fit.com/nl-nl/opzeggen">basic-fit.com/nl-nl/opzeggen</a> and the Basic-Fit terms and conditions for the Netherlands (version 9 September 2026). Always check the current terms with Basic-Fit.</p>
-
 <h2 id="alternatives">What now? Flexible alternatives</h2>
 
 Leaving Basic-Fit because you want more variety, or because you don't want to be tied down? These options have no long contract:

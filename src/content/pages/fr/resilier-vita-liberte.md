@@ -58,8 +58,6 @@ Envoie alors une lettre recommandée avec ta carte et un justificatif (certifica
 - **Un litige ?** Les conditions générales prévoient un médiateur de la consommation (MTV Médiation Tourisme Voyage).
 - Chaque club est une franchise indépendante : en cas de doute, demande à ton club.
 
-<p class="klein">Source : conditions générales de vente de Vita Liberté (novembre 2026). Vérifie toujours les conditions de ton contrat.</p>
-
 <h2 id="alternatives">Et maintenant ? Des alternatives sans engagement</h2>
 
 - **Urban Sports Club :** un pass sport avec un prix fixe par mois pour des salles, des cours et d’autres sports, résiliable chaque mois. Lis [Tout sur Urban Sports Club](/fr/urban-sports-club/).

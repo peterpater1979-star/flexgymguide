@@ -27,8 +27,6 @@ Dreamfit es una cadena española de gimnasios grandes, con 26 clubes, casi la mi
 | **Horario** | En general de lunes a viernes de 6:00 a 23:00, no 24 horas |
 | **Edad mínima** | 14 años, con autorización de padre, madre o tutor hasta los 18 |
 
-<p class="klein">Fuente: <a href="https://www.dreamfit.es/">dreamfit.es</a>, sus preguntas frecuentes y la página de alta de varios clubes (noviembre y diciembre de 2026). Comprueba siempre el precio de tu club con Dreamfit.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.dreamfit.es/">Ir a la web de Dreamfit</a>
 </div>
@@ -105,8 +103,6 @@ Dreamfit tiene también clubes en Sant Boi de Llobregat y L’Hospitalet (cerca 
 - **Pausa:** Dreamfit no tiene excedencia ni congelación de la cuota, tampoco por salud o traslado. Si vuelves después de una baja, pagas de nuevo la inscripción, y solo si hay plaza: cuando un club está lleno, hay lista de espera.
 
 Todo el detalle: [Darse de baja en Dreamfit](/es/baja-dreamfit/).
-
-<p class="klein">Fuente: preguntas frecuentes y condiciones de dreamfit.es (noviembre de 2026). Comprueba las condiciones de tu contrato.</p>
 
 <h2 id="eleccion">¿Dreamfit, VivaGym o ClassPass?</h2>
 

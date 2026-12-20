@@ -25,8 +25,6 @@ ON AIR Fitness es una cadena francesa de gimnasios grandes y de gama alta, con m
 | **Probar** | <span class="ja" aria-hidden="true">✓</span> Sesión de prueba con cita previa |
 | **Varios gimnasios** | <span class="ja" aria-hidden="true">✓</span> Acceso a todos los clubes ON AIR |
 
-<p class="klein">Fuente: <a href="https://www.onairfitness.es/suscripciones/">onairfitness.es</a> y sus condiciones generales (diciembre de 2026, precios sin cambios). Comprueba siempre la información actual con ON AIR.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.onairfitness.es/">Ir a la web de ON AIR</a>
 </div>

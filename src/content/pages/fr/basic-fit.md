@@ -28,8 +28,6 @@ Basic-Fit est une chaîne de salles à petit prix, avec plus de 300 clubs en Fra
 | **À l’étranger** | <span class="ja" aria-hidden="true">✓</span> Avec Premium ou Ultimate, dans tous les clubs Basic-Fit en Europe |
 | **Âge** | Dès 16 ans ; 18 ans pour venir entre 22h30 et 6h00 dans un club 24h/24 |
 
-<p class="klein">Source : <a href="https://www.basic-fit.com/fr-fr/prix">basic-fit.com/fr-fr/prix</a> et sa FAQ (décembre 2026), sans les offres de bienvenue. Vérifie toujours le prix actuel auprès de Basic-Fit.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.basic-fit.com/fr-fr/prix">Voir le site de Basic-Fit</a>
 </div>
@@ -74,7 +72,7 @@ Pour les trois formules, le calcul donne le même résultat : **si tu restes 9 p
 | **Séance d’introduction avec un coach** (60 min) | 25 €, une fois | – |
 | **Day Pass** (une séance, valable 7 jours) | 11,99 € | – |
 
-<p class="klein">Source : basic-fit.com/fr-fr/prix (décembre 2026). Un pass prépayé de trois visites existe aussi ; tu l’achètes au kiosk du club.</p>
+<p class="klein">Un pass prépayé de trois visites existe aussi ; tu l’achètes au kiosk du club.</p>
 
 <div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks et plateforme de levage dans l'espace poids libres" width="1000" height="562" loading="lazy"><span class="fotocredit">Photo: Basic-Fit</span></div>
 

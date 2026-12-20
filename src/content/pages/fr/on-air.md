@@ -27,8 +27,6 @@ ON AIR Fitness est une chaîne de grandes salles de sport haut de gamme, avec pl
 | **Plusieurs clubs** | <span class="ja" aria-hidden="true">✓</span> Accès à tous les clubs ON AIR |
 | **Âge minimum** | 16 ans avec autorisation parentale (14 ans accompagné d’un parent) |
 
-<p class="klein">Source : <a href="https://onair-fitness.fr/abonnements/">onair-fitness.fr</a> et les conditions générales de vente (novembre 2026). Vérifie toujours les prix actuels avec ON AIR.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://onair-fitness.fr/">Voir le site de ON AIR</a>
 </div>

@@ -34,8 +34,6 @@ Freedom Leisure runs leisure centres for local councils, and the membership term
 - Cancelling in writing, by email or letter, always gives you proof of the date. Keep a copy.
 - Cancelling your direct debit with your bank is not the same as cancelling your membership.
 
-<p class="klein">Source: <a href="/uk/freedom-leisure/">our page about Freedom Leisure</a> (November 2026). Always check the terms of your own agreement.</p>
-
 <h2 id="alternatives">What next? Flexible alternatives</h2>
 
 - **ClassPass:** credits every month for classes and gym time at studios in your city, cancel anytime. Read [all about ClassPass](/uk/classpass/).

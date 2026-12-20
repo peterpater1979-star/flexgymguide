@@ -29,7 +29,7 @@ clever fit ist eine günstige Fitnesskette mit über 500 Studios in Deutschland 
 | **Vertrag** | In den meisten Studios monatlich kündbar oder 6 bis 24 Monate |
 | **Pause** | Bis zu 6 Monate, in der CF App |
 
-<p class="klein">Quelle: <a href="https://www.clever-fit.com/de-AT/">clever-fit.com/de-AT</a> (Dezember 2026). Die Preise sind die regulären Preise, die clever fit bei seinen Angeboten nennt. Prüfe den Preis immer bei deinem Studio.</p>
+<p class="klein">Die Preise sind die regulären Preise, die clever fit bei seinen Angeboten nennt.</p>
 
 <h2 id="tarife">Tarife</h2>
 

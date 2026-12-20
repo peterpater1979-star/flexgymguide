@@ -26,8 +26,6 @@ O VivaGym é uma cadeia de ginásios espanhola com mais de 40 ginásios em Portu
 | **Menos de 26 anos** | 2 € de desconto por mês (ONE Student) |
 | **No estrangeiro** | <span class="ja" aria-hidden="true">✓</span> Com PRIME também em Espanha |
 
-<p class="klein">Fonte: <a href="https://www.vivagym.com/pt-pt/">vivagym.com</a> e as <a href="https://www.vivagym.com/pt-pt/perguntas-mais-frequentes/">perguntas frequentes</a> (dezembro de 2026). Confirma sempre a situação atual com o VivaGym.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.vivagym.com/pt-pt/">Ir para o site da VivaGym</a>
 </div>

@@ -29,7 +29,7 @@ Liberty Gym est un réseau de salles de sport à petit prix, en franchise. Les s
 | **Accès** | Tous les clubs Liberty Gym |
 | **Préavis** | 8 semaines |
 
-<p class="klein">Source : <a href="https://libertygym.fr/">libertygym.fr</a> et conditions générales (novembre 2026), prix des clubs de Paris 20e, Bastia et Champagnole, sans les offres temporaires. Liberty Gym est un réseau de franchises : les prix changent d’un club à l’autre. Vérifie toujours le prix de ton club.</p>
+<p class="klein">Liberty Gym est un réseau de franchises : les prix changent d’un club à l’autre.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://libertygym.fr/clubs/">Voir le site de Liberty Gym</a>

@@ -90,7 +90,7 @@ Oui, entre autres aux États-Unis, au Japon, en Australie et à Singapour. La li
 
 </details>
 
-<p class="klein">Source : <a href="https://help.classpass.com/hc/en-us/articles/205433735">centre d'aide ClassPass sur les voyages</a> et <a href="https://help.classpass.com/hc/en-us/articles/207942743">la politique d'annulation</a> (septembre 2026). Les règles peuvent changer ; l'appli montre ce qui s'applique maintenant.</p>
+<p class="klein">Les règles peuvent changer ; l'appli montre ce qui s'applique maintenant.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/credits-classpass/">Les crédits ClassPass expliqués</a>

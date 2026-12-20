@@ -86,8 +86,6 @@ Nei. ClassPass har ingen studentrabatt. Noen arbeidsgivere tilbyr likevel ClassP
 
 </details>
 
-<p class="klein">Kilde: <a href="https://help.classpass.com/hc/en-us/articles/209629223">ClassPass sitt hjelpesenter</a> (januar 2026) og ClassPass sin registreringsside for Norge (oktober 2026). Reglene kan endre seg, så sjekk alltid den aktuelle informasjonen når du registrerer deg eller i kontoen din.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/no/classpass-kreditter/">ClassPass-kreditter forklart</a>
 <a class="knop knop-rand" href="/no/si-opp-classpass/">Si opp eller ta pause</a>

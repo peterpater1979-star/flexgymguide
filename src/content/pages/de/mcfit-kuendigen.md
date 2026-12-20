@@ -43,8 +43,6 @@ Hast du online abgeschlossen, muss das Studio auf seiner Website einen Kündigun
 
 Bei McFit kannst du eine Ruhezeit beantragen, etwa bei Krankheit. Beachte: Eine Ruhezeit verschiebt laut McFit deinen Kündigungstermin. Du kannst den Vertrag also nicht bis zum Ende stilllegen und dann aussteigen.
 
-<p class="klein">Quellen: <a href="https://www.mcfit.com/de/mitgliedschaft">mcfit.com/mitgliedschaft</a> und das Hilfecenter von McFit (Oktober 2026). Prüf die aktuellen Bedingungen immer bei McFit und in deinem Vertrag.</p>
-
 <h2 id="alternativen">Und jetzt? Flexible Alternativen</h2>
 
 Hörst du bei McFit auf, weil du mehr Abwechslung willst oder dich nicht mehr binden möchtest? Das sind Möglichkeiten ohne lange Laufzeit:

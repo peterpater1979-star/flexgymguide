@@ -43,8 +43,6 @@ Watch out for cancellation services from other companies: they don't work with S
 
 Moving, a medical reason or freezing your membership? SportCity's cancellation page doesn't cover these. Ask your club or check the terms and conditions.
 
-<p class="klein">Source: <a href="https://www.sportcity.nl/veel-gestelde-vragen/opzeggen-herroepen">sportcity.nl, FAQ on cancelling and withdrawing</a> (October 2026, in Dutch). Always check the current terms with SportCity.</p>
-
 <h2 id="alternatives">What now? Flexible alternatives</h2>
 
 Leaving SportCity because you want more variety, or because you don't want to be tied down? These options have no long contract:

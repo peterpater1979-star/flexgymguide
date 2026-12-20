@@ -34,8 +34,6 @@ Tu résilies Urban Sports Club par écrit : avec le formulaire de résiliation s
 - Tu peux utiliser ton abonnement jusqu'à la fin du mois que tu as payé.
 - Tu veux juste moins dépenser ? Tu peux aussi passer à une formule moins chère au lieu de résilier.
 
-<p class="klein">Source : site et conditions générales d'Urban Sports Club (novembre 2026).</p>
-
 <h2 id="alternatives">Et maintenant ? Des alternatives sans engagement</h2>
 
 - **ClassPass :** chaque mois des crédits pour des cours et des salles dans les studios de ta ville, résiliable à tout moment. Lis [Tout sur ClassPass](/fr/classpass/) ou [Essayer ClassPass gratuitement](/fr/essai-classpass/).

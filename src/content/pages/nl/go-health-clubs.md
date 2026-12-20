@@ -27,7 +27,7 @@ Go! Health Clubs is een Nederlandse sportschoolketen rond één idee: een circui
 | **Uitproberen** | <span class="ja" aria-hidden="true">✓</span> Gratis proeftraining |
 | **Openingstijden** | Per club, niet 24/7 |
 
-<p class="klein">Bron: gohealthclubs.nl, de pagina's over de clubs, inschrijven en proeftraining, en de algemene leveringsvoorwaarden (november 2026). Controleer de actuele prijs altijd bij Go! Health Clubs.</p>
+<p class="klein">Health Clubs.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://gohealthclubs.nl/">Naar de website van Go! Health Clubs</a>

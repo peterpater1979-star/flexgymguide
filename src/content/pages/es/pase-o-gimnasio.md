@@ -30,8 +30,6 @@ Hay dos formas de entrenar sin atarte a un solo estudio pequeño: un pase deport
 
 **Otras cadenas de gimnasios:** [VivaGym](/es/vivagym/) · [Fitness Park](/es/fitness-park/) · [Dreamfit](/es/dreamfit/) · [GO fit](/es/go-fit/) · [L’Orange bleue](/es/l-orange-bleue/).
 
-<p class="klein">Fuente: las webs de los proveedores, noviembre de 2026.</p>
-
 <h2 id="pase">Cómo funciona un pase deportivo</h2>
 
 Con un pase deportivo pagas una cuota mensual y recibes créditos. Con ellos reservas clases y sesiones en los estudios asociados. Una semana vas a yoga y la siguiente a una clase de boxeo en la otra punta de la ciudad.

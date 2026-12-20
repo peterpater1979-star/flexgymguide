@@ -45,8 +45,6 @@ Du kündigst FitX in Textform oder in der FitX-App. Neue Verträge haben keine M
 
 Bei FitX kannst du bis zu 3 Monate innerhalb von 12 Monaten ab Vertragsbeginn pausieren. Der Vertrag bleibt dabei mit einem Monat Frist kündbar.
 
-<p class="klein">Quelle: <a href="https://www.fitx.de/mitgliedschaft">fitx.de/mitgliedschaft</a> (November 2026). Prüf die aktuellen Bedingungen immer bei FitX.</p>
-
 <h2 id="alternativen">Und jetzt? Flexible Alternativen</h2>
 
 Hörst du auf, weil du mehr Abwechslung willst oder dich nicht mehr binden möchtest? Das sind Möglichkeiten ohne lange Laufzeit:

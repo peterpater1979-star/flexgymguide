@@ -35,8 +35,6 @@ Te das de baja en Basic-Fit en My Basic-Fit (web o app), en el quiosco del club 
 
 Si te inscribiste en línea, tienes 14 días naturales para desistir sin dar motivos. No vale si te inscribiste en el club, y no se puede hacer desde la app.
 
-<p class="klein">Fuente: condiciones generales de Basic-Fit España (aplicables desde el 9 de septiembre de 2026). Comprueba siempre las condiciones actuales con Basic-Fit.</p>
-
 <h2 id="alternativas">¿Y ahora? Alternativas sin permanencia</h2>
 
 ¿Dejas Basic-Fit porque quieres más variedad o porque no quieres estar atado? Estas son opciones sin compromiso largo:

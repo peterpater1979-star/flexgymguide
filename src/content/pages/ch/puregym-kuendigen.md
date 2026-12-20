@@ -44,8 +44,6 @@ Kannst du dich nicht einloggen? Laut den FAQ von PureGym kannst du dann per E-Ma
 
 Mit einem Monatsabo kannst du bis zu 2 Monate pro Kalenderjahr pausieren, in der App oder im Mitgliederbereich. Die Pause gilt für ganze Monate und beginnt beim nächsten Verlängerungsdatum. Bei Core kostet eine Pause eine Gebühr, bei Premium ist sie gratis. Ein Jahresabo kannst du nicht pausieren.
 
-<p class="klein">Quelle: <a href="https://www.puregym.swiss/en/terms/">Mitgliedschaftsbedingungen von PureGym Schweiz</a> (Version 2.0, 2024) und die <a href="https://www.puregym.swiss/en/faqs/">FAQ</a> (November 2026). Prüf die aktuellen Bedingungen immer bei PureGym.</p>
-
 <h2 id="alternativen">Und jetzt? Flexible Alternativen</h2>
 
 Hörst du auf, weil du mehr Abwechslung willst oder dich nicht mehr binden möchtest? Das sind Möglichkeiten ohne lange Laufzeit:

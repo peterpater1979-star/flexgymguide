@@ -49,8 +49,6 @@ Te das de baja en Dreamfit en la recepción de tu club o en el área personal de
 - **Solo quieres dejar el extra:** firma el formulario de baja en la recepción del club, antes del día 20 del mes anterior al mes en que quieres terminar.
 - **Recibo devuelto:** si un recibo no se paga, Dreamfit cobra 3,90 € de gastos.
 
-<p class="klein">Fuente: preguntas frecuentes, normativa de los centros (octubre de 2025) y condiciones de <a href="https://www.dreamfit.es/faq">dreamfit.es</a> (diciembre de 2026). Comprueba siempre las condiciones actuales con Dreamfit.</p>
-
 <h2 id="pausa">¿Y si solo quieres parar un tiempo?</h2>
 
 Dreamfit no tiene excedencia ni congelación de la cuota, tampoco por salud o traslado. Si paras un tiempo, te das de baja. Al volver pagas otra vez la inscripción (45 €), y solo si hay plaza: cuando un club está lleno, hay lista de espera y no entran socios nuevos hasta que otros se dan de baja.

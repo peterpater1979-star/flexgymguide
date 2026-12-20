@@ -28,7 +28,7 @@ L’Appart Fitness est une chaîne française de salles de sport, avec 118 salle
 | **Horaires** | 7j/7, de 6h à 23h |
 | **Plusieurs salles** | <span class="ja" aria-hidden="true">✓</span> Les salles de la même catégorie ou d’une catégorie moins chère |
 
-<p class="klein">Source : <a href="https://www.lappartfitness.com/tarif-abonnement-salle-de-sport">lappartfitness.com</a> et les conditions générales de vente (novembre 2026). Selon les conditions générales, les salles ont trois catégories de prix, selon l’emplacement. À Archamps, Cessy et Epagny, tu paies 10 € de plus toutes les 4 semaines. Vérifie toujours le prix de ta salle.</p>
+<p class="klein">Selon les conditions générales, les salles ont trois catégories de prix, selon l’emplacement. À Archamps, Cessy et Epagny, tu paies 10 € de plus toutes les 4 semaines.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.lappartfitness.com/">Voir le site de L’Appart Fitness</a>

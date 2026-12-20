@@ -104,8 +104,6 @@ Ja. Du kan aktivere abonnementet ditt igjen senere i kontoen din. Du begynner da
 
 </details>
 
-<p class="klein">Kilde: <a href="https://help.classpass.com/hc/en-us/articles/204578119">ClassPass sitt hjelpesenter</a> og ClassPass-appen (oktober 2026). Reglene kan endre seg, så sjekk alltid den aktuelle informasjonen i kontoen din.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/no/classpass-kreditter/">ClassPass-kreditter forklart</a>
 <a class="knop knop-rand" href="/no/classpass/">Alt om ClassPass</a>

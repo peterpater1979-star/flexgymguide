@@ -103,8 +103,6 @@ Ja. Du kannst deine Mitgliedschaft später in deinem Konto wieder aktivieren. Du
 
 </details>
 
-<p class="klein">Quelle: <a href="https://help.classpass.com/hc/en-us/articles/204578119">ClassPass Hilfe-Center</a> und ClassPass-App (Oktober 2026). Regeln können sich ändern, prüfe die aktuellen Angaben immer in deinem Konto.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/classpass-credits/">ClassPass-Credits erklärt</a>
 <a class="knop knop-rand" href="/de/classpass/">Alles über ClassPass</a>

@@ -86,8 +86,6 @@ Não. O ClassPass não tem desconto para estudantes. Algumas empresas oferecem o
 
 </details>
 
-<p class="klein">Fonte: <a href="https://help.classpass.com/hc/en-us/articles/209629223">centro de ajuda do ClassPass</a> (janeiro de 2026) e a página de inscrição do ClassPass para Lisboa e São Miguel do Rio Torto (outubro de 2026). As regras podem mudar, por isso confirma sempre a informação atual na inscrição ou na tua conta.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/pt/creditos-classpass/">Os créditos do ClassPass</a>
 <a class="knop knop-rand" href="/pt/cancelar-classpass/">Cancelar ou pausar o ClassPass</a>

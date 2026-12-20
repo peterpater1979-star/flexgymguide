@@ -50,8 +50,6 @@ Im ersten Monat zahlst du also 58 € (29 € plus Anmeldegebühr), danach 29 �
 - In jedem Studio ein Lady Gym, ein eigener Trainingsbereich für Frauen
 - Meist kostenlose Parkplätze (nicht in Berlin-Mitte und München-Lenbachplatz)
 
-<p class="klein">Quelle: <a href="https://www.fitx.de/mitgliedschaft">fitx.de/mitgliedschaft</a> (Dezember 2026).</p>
-
 <h2 id="jahr">Was du in einem Jahr zahlst</h2>
 
 Bei FitX gibt es keinen günstigeren Tarif mit langer Laufzeit. Du zahlst also keinen Aufpreis dafür, dass du monatlich kündigen kannst.
@@ -99,8 +97,6 @@ Zum Vergleich, auch monatlich kündbar (erstes Jahr, Dezember 2026): [JOHN REED]
 | **Pause (Ruhezeit)** | Bis zu 3 Monate innerhalb von 12 Monaten ab Vertragsbeginn. Der Vertrag bleibt mit einem Monat Frist kündbar |
 | **Zugang** | Mit einem persönlichen Zutrittsmedium, das auch für den Spind gilt |
 
-<p class="klein">Quelle: <a href="https://www.fitx.de/probetraining">fitx.de/probetraining</a> und <a href="https://www.fitx.de/unternehmen/agb">AGB von FitX</a> (November 2026).</p>
-
 <div class="fotobanner smal met-img" style="--pos: center 55%"><img src="/img/foto/fitx-duisburg-freihantelbereich.webp" alt="Racks und Hebebühnen im Freihantelbereich eines FitX Studios in Duisburg-Hafen" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
 
 <h2 id="kuendigen">Vertrag und Kündigung</h2>
@@ -127,8 +123,6 @@ Du kündigst in Textform oder in der FitX-App. Ziehst du um und gibt es kein Fit
 </div>
 
 </div>
-
-<p class="klein">Quelle: <a href="https://www.fitx.de/mitgliedschaft">fitx.de/mitgliedschaft</a> und <a href="https://www.fitx.de/unternehmen/agb">AGB von FitX</a> (November 2026).</p>
 
 Schritt für Schritt: [FitX kündigen](/de/fitx-kuendigen/).
 

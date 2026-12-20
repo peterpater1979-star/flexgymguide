@@ -89,7 +89,7 @@ Je kiest hoeveel credits je per maand wilt. Hoe groter het abonnement, hoe minde
 | **80** | € 115 | € 1,44 |
 | **140** | € 199 | € 1,42 |
 
-<p class="klein">Bron: ClassPass, locatie Amsterdam (december 2026). In andere steden kan het standaardabonnement anders zijn; je ziet je eigen prijs bij het aanmelden. Na de proefperiode ga je automatisch over op het standaardabonnement, tenzij je een ander kiest. Meer uitleg: <a href="/nl/classpass-credits/">ClassPass-credits uitgelegd</a>.</p>
+<p class="klein">In andere steden kan het standaardabonnement anders zijn; je ziet je eigen prijs bij het aanmelden. Na de proefperiode ga je automatisch over op het standaardabonnement, tenzij je een ander kiest. Meer uitleg: <a href="/nl/classpass-credits/">ClassPass-credits uitgelegd</a>.</p>
 
 <h2 id="per-jaar">Wat je in een jaar betaalt</h2>
 

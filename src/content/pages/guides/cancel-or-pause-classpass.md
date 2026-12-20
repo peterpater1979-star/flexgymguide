@@ -103,8 +103,6 @@ Yes. You can reactivate your membership in your account later. You then start ag
 
 </details>
 
-<p class="klein">Source: <a href="https://help.classpass.com/hc/en-us/articles/204578119">ClassPass Help Center</a> and the ClassPass app (October 2026). Rules can change, so always check the latest details in your account.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/guides/classpass-credits/">ClassPass credits explained</a>
 <a class="knop knop-rand" href="/guides/how-classpass-works/">How ClassPass works</a>

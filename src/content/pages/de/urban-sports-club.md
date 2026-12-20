@@ -26,7 +26,7 @@ Urban Sports Club ist ein Sportpass mit einem festen Preis pro Monat. Mit deiner
 | **Städte** | Berlin und viele weitere Städte in Deutschland |
 | **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Partnerstudios in 7 europäischen Ländern |
 
-<p class="klein">Quelle: urbansportsclub.com, Preise der monatlich kündbaren Mitgliedschaft in Berlin (Dezember 2026). Preise können je nach Stadt abweichen. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
+<p class="klein">Preise können je nach Stadt abweichen.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://urbansportsclub.com/de/prices/berlin?duration=monthly">Aktuelle Preise auf urbansportsclub.com</a>
@@ -65,8 +65,6 @@ Mit Classic zahlst du monatlich kündbar 900 € im Jahr, mit 1 Jahr Laufzeit 76
 - Danach läuft die Mitgliedschaft automatisch monatlich weiter, zum normalen Monatspreis. Dann kündigst du mit 3 Tagen Frist.
 
 Unsicher, ob du dranbleibst? Fang monatlich an. In einen Vertrag mit Laufzeit wechseln kannst du später immer noch.
-
-<p class="klein">Quelle: urbansportsclub.com, Preise und Bedingungen in Berlin (Dezember 2026). Berechnung FlexGymGuide. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
 
 <h2 id="welche-passt">Welche Mitgliedschaft passt zu dir?</h2>
 
@@ -174,7 +172,7 @@ Alle Städte und Studios findest du auf urbansportsclub.com.
 
 Urban Sports Club hat Partnerstudios in 7 Ländern: Deutschland, Österreich, Belgien, Spanien, Frankreich, den Niederlanden und Portugal. Auf Reisen nutzt du deine Mitgliedschaft vor Ort, je nach Mitgliedschaft. Preise und Angebot unterscheiden sich je nach Land und Stadt.
 
-<p class="klein">Quelle: urbansportsclub.com (Dezember 2026). Das Angebot kann sich ändern.</p>
+<p class="klein">Das Angebot kann sich ändern.</p>
 
 <h2 id="kuendigen">Kündigen</h2>
 

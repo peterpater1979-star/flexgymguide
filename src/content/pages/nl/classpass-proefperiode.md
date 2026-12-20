@@ -85,7 +85,7 @@ Nee. ClassPass heeft geen korting voor studenten. Wel bieden sommige werkgevers 
 
 </details>
 
-<p class="klein">Bron: <a href="https://help.classpass.com/hc/en-us/articles/209629223">helpcentrum van ClassPass</a> (januari 2026) en de aanmeldpagina van ClassPass in Nederland en België (oktober 2026). Regels kunnen veranderen, dus kijk voor de actuele informatie altijd bij het aanmelden of in je account.</p>
+<p class="klein">Regels kunnen veranderen, dus kijk voor de actuele informatie altijd bij het aanmelden of in je account.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/classpass-credits/">ClassPass-credits uitgelegd</a>

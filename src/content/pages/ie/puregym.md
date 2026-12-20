@@ -25,7 +25,7 @@ PureGym is coming to Ireland. The chain has more than 700 gyms, among them in th
 | **Opening hours** | 24/7 planned, subject to planning |
 | **Classes** | Unlimited classes promised, with personal trainers in the gym |
 
-<p class="klein">Source: PureGym Ireland website (December 2026), The Irish Times (July and 24 November 2026) and The Irish Post (July 2026). We update this page as soon as PureGym announces the address and prices.</p>
+<p class="klein">We update this page as soon as PureGym announces the address and prices.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.puregym.com/ie/">Visit the PureGym website</a>

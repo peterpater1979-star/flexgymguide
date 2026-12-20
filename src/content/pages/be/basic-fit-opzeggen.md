@@ -36,8 +36,6 @@ Let op met opzegdiensten van andere bedrijven: opzeggen bij Basic-Fit zelf is gr
 
 Bij Comfort en Premium kost bevriezen € 2,99 per 4 weken, maximaal 4 weken per keer en twee keer per jaar. Bij Ultimate is het gratis.
 
-<p class="klein">Bron: <a href="/be/basic-fit/">onze pagina over Basic-Fit in België</a>, op basis van basic-fit.com (november 2026). Controleer de actuele voorwaarden altijd bij Basic-Fit.</p>
-
 <h2 id="alternatieven">En nu? Flexibele alternatieven</h2>
 
 - **Urban Sports Club:** een sportpas met een vaste maandprijs voor sportscholen, lessen en andere sporten. Lees [Alles over Urban Sports Club](/be/urban-sports-club/).

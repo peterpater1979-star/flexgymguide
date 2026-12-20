@@ -265,8 +265,6 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **Messehof** · BLACK<br><span class="klein">Petersstraße 15</span> | Swimming-Pool, Recovery Area, Performance Area, Power Plate, Kinesis und Gravity, über 80 Kurse pro Woche (u. a. HYROX, Zumba, BodyCombat, Yoga, Jumping Fitness, Indoor Cycling, Fitness Boxen), kostenlose Parkplätze, als BLACK-Mitglied auch in allen ELBGYM Studios |
 | **Thomaskirche** · RED<br><span class="klein">Petersstraße 20</span> | Neu eröffnet: Eigener Frauenbereich, Wellness mit Sauna, Dampfbad und Solarium, Functional Training Area, Performance Area, moderner Cardio-Bereich, mehr als 10 Kurse pro Woche (u. a. HYROX, Bodypump, Cycling, Zumba) |
 
-<p class="klein">Quelle: fitnessfirst.de (November 2026). Prüfe die aktuellen Angaben immer beim Club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>

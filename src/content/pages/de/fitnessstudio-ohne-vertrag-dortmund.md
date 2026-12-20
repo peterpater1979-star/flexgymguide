@@ -69,7 +69,7 @@ Fitness First hat in Dortmund 1 Club, in der Brauhausstraße 7 in der Innenstadt
 
 Bei jeder Laufzeit kommen eine Startgebühr (39 €) und ein Trainingspaket (39 € pro Halbjahr) dazu; wie BASIC und ALL-IN funktionieren, liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/#fitness-first). Weil der Unterschied in Dortmund nur 2 € pro Woche beträgt, lohnt sich die lange Laufzeit erst, wenn du sicher länger als ein Jahr bleibst. Unsicher? Buch zuerst ein kostenloses Probetraining.
 
-<p class="klein">Quelle: die Clubseite Fitness First Dortmund und fitnessfirst.de/mitgliedschaft/1m (Dezember 2026), ohne Aktionen. Prüfe den aktuellen Preis immer beim Club. Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
+<p class="klein">Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>

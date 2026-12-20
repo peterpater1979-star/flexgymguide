@@ -66,7 +66,7 @@ myClubs kommt aus Wien und funktioniert ähnlich wie ClassPass, aber mit festen 
 | **UNLIMITED** | 109 € pro Monat | 1 pro Tag | Höchstens 4 Besuche pro Anbieter im Monat, 1 Special Workout inklusive |
 | **TEN** | 169 € einmalig | 10 | Kein Abo, unbegrenzt gültig |
 
-<p class="klein">Quelle: myclubs.com, Dezember 2026. Bei UNLIMITED können Gebühren anfallen, wenn du ein gebuchtes Training nicht wahrnimmst.</p>
+<p class="klein">Bei UNLIMITED können Gebühren anfallen, wenn du ein gebuchtes Training nicht wahrnimmst.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/at/myclubs/">Alles über myClubs</a>
@@ -83,7 +83,7 @@ Fitness First hat 3 Clubs in Wien (Landstraße, Floridsdorf, Liesing) und 1 in V
 
 Der Studententarif enthält die Leistungen von ALL-IN. Unsicher? Buch zuerst ein kostenloses Probetraining.
 
-<p class="klein">Quelle: die Clubseite Wien Landstraße auf fitnessfirst.at (Dezember 2026). Frag beim Abschluss, ob eine Start- oder Servicegebühr dazukommt. Prüfe den aktuellen Preis immer beim Club.</p>
+<p class="klein">Frag beim Abschluss, ob eine Start- oder Servicegebühr dazukommt.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>

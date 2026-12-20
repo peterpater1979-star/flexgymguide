@@ -53,7 +53,7 @@ Die klassischen Studios haben Geräte, einen Cardio-, Freihantel- und Functional
 | **Montag bis Freitag** | 7 bis 23 Uhr | 6 bis 24 Uhr |
 | **Wochenende und Feiertage** | 8 bis 21 Uhr | 7 bis 21 Uhr |
 
-<p class="klein">Quelle: Studioseiten auf <a href="https://easyfitness.club/">easyfitness.club</a> (Dezember 2026). Ausstattung und Öffnungszeiten unterscheiden sich pro Studio.</p>
+<p class="klein">Ausstattung und Öffnungszeiten unterscheiden sich pro Studio.</p>
 
 <h2 id="preise">Was kostet EASYFITNESS?</h2>
 
@@ -82,7 +82,7 @@ Jedes Studio zeigt seine Tarife auf der eigenen Studioseite. In der Online-Anmel
 
 **Wo du trainieren kannst:** Mit einer normalen Mitgliedschaft trainierst du in allen klassischen EASYFITNESS-Studios in Deutschland. Die Formate The Smart Gym, EMS und Premium gehören nicht dazu.
 
-<p class="klein">Quelle: Online-Anmeldung und Studioseiten auf <a href="https://easyfitness.club/">easyfitness.club</a> für Bielefeld, Hamburg-Altona und Rostock (Dezember 2026). Zeitlich begrenzte Angebote, zum Beispiel eine reduzierte Aufnahmegebühr, lassen wir weg.</p>
+<p class="klein">Zeitlich begrenzte Angebote, zum Beispiel eine reduzierte Aufnahmegebühr, lassen wir weg.</p>
 
 <h2 id="jahr">Was du in einem Jahr zahlst</h2>
 

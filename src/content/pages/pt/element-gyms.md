@@ -26,8 +26,6 @@ A Element Gyms é uma cadeia portuguesa de ginásios low-cost, com mais de 50 gi
 | **Entrada avulso** | <span class="nee" aria-hidden="true">✗</span> Não |
 | **No estrangeiro** | <span class="nee" aria-hidden="true">✗</span> Só em Portugal |
 
-<p class="klein">Fonte: <a href="https://elementgyms.pt/planos/">elementgyms.pt/planos</a> e as <a href="https://elementgyms.pt/faqs/">perguntas frequentes</a> (dezembro de 2026). Confirma sempre o preço atual com a Element Gyms.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://elementgyms.pt/">Ir para o site da Element Gyms</a>
 </div>

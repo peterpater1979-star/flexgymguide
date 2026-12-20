@@ -36,8 +36,6 @@ You cancel Jetts by email to your home gym, not by phone or social media. Your e
 - Messages by phone or on social media don't count as a cancellation.
 - You can't cancel while your membership is on hold.
 
-<p class="klein">Source: <a href="/uk/jetts/">our page about Jetts</a> (November 2026). Always check the terms of your own agreement.</p>
-
 <h2 id="alternatives">What next? Flexible alternatives</h2>
 
 - **ClassPass:** credits every month for classes and gym time at studios in your city, cancel anytime. Read [all about ClassPass](/uk/classpass/).

@@ -27,8 +27,6 @@ Open Studios Berlin, kurz OPEN, ist ein Boutique-Anbieter für Yoga, Pilates und
 | **Buchen** | Online über Eversports, oder mit ClassPass, Urban Sports Club oder Wellpass |
 | **Kündigen** | Karten und Flatrates laufen von selbst ab, die Mitgliedschaft verlängert sich nach 6 Monaten um 6 Monate |
 
-<p class="klein">Quelle: openstudiosberlin.com, die Seiten zu Studios und AGB sowie die Bestätigungsmail von Open Studios (Dezember 2026). Prüfe den aktuellen Preis immer bei Open Studios.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://openstudiosberlin.com/">Zur Website von Open Studios Berlin</a>
 </div>
@@ -122,8 +120,6 @@ Laut AGB gelten Karten an allen Standorten. Bei den Preisen unten ist oft ein be
 - **Persönlich:** Karten gelten nur für eine Person und sind nicht übertragbar.
 - **Nicht erscheinen:** Bei Abbruch oder Nichtteilnahme gibt es laut AGB keine Rückerstattung.
 - **Kurs fällt aus:** Melden sich weniger als fünf Teilnehmer an, kann Open Studios den Kurs absagen. Du bekommst dann eine Ersatzbuchung oder dein Geld zurück.
-
-<p class="klein">Quelle: AGB von Open Studios auf openstudiosberlin.com. Die vollständigen Bedingungen stehen dort.</p>
 
 ## Häufige Fragen
 

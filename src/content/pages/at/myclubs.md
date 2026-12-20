@@ -28,8 +28,6 @@ myClubs ist ein Sportpass aus Österreich. Mit einer Mitgliedschaft buchst du Ku
 | **Wo** | Vor allem Wien, auch andere Städte in Österreich |
 | **Im Ausland** | <span class="nee" aria-hidden="true">✗</span> Nur in dem Land, in dem du die Mitgliedschaft gekauft hast (Österreich oder Schweiz) |
 
-<p class="klein">Quelle: myclubs.com (Dezember 2026), inklusive Mehrwertsteuer. Prüfe die aktuellen Preise immer auf ihrer Website.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.myclubs.com/at/de/prices/">Aktuelle Preise auf myclubs.com</a>
 </div>

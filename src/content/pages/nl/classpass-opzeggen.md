@@ -103,7 +103,7 @@ Ja. Je kunt je abonnement later weer activeren in je account. Je begint dan opni
 
 </details>
 
-<p class="klein">Bron: <a href="https://help.classpass.com/hc/nl/articles/204578119-Hoe-kan-ik-mijn-ClassPass-lidmaatschap-opzeggen">helpcentrum van ClassPass</a> en de app van ClassPass (oktober 2026). Regels kunnen veranderen, dus kijk voor de actuele informatie altijd in je account.</p>
+<p class="klein">Regels kunnen veranderen, dus kijk voor de actuele informatie altijd in je account.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/classpass-credits/">ClassPass-credits uitgelegd</a>

@@ -77,13 +77,13 @@ This is what City One cost in December 2026 at SportCity Rotterdam Conradstraat,
 
 The joining fee is normally €9.99. City Plus costs a bit more, and other clubs can be more expensive too. Want to try first? You can ask the club for a day pass.
 
-<p class="klein">Source: sportcity.nl/lidmaatschap and the sign-up page for Rotterdam Conradstraat (December 2026). Always check the current price with SportCity. Cancelling: see <a href="/nl/cancel-sportcity/">Cancelling SportCity</a>.</p>
+<p class="klein">Cancelling: see <a href="/nl/cancel-sportcity/">Cancelling SportCity</a>.</p>
 
 <h2 id="big-gym">BigGym Flex: cancel every 4 weeks</h2>
 
 BigGym has a large gym in Rotterdam, with weights, cardio, a HYROX zone and group classes, and you can train at all 16 BigGyms in the Netherlands. Unlimited Flex costs €45 per 4 weeks and you cancel every 4 weeks, in the BigGym app. With a 1 to 3 year contract you pay €30 to €35. You also pay a one-off €10 activation fee. Want to try first? A day pass costs €10.
 
-<p class="klein">Source: biggym.com (November 2026). More in <a href="/nl/big-gym/">Alles over BigGym</a> (in Dutch).</p>
+<p class="klein">More in <a href="/nl/big-gym/">Alles over BigGym</a> (in Dutch).</p>
 
 ## Frequently asked questions
 

@@ -27,8 +27,6 @@ Virgin Active is a chain of health clubs with 31 clubs in the UK, according to t
 | **Other clubs** | Clubs in your tier and the tiers below |
 | **Abroad** | With multi-club access also clubs in Italy, South Africa, Australia, Singapore and Thailand: ask your club about the conditions |
 
-<p class="klein">Source: virginactive.co.uk (November 2026). Always check the price, joining fee and term with your club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.virginactive.co.uk/">Visit the Virgin Active website</a>
 </div>
