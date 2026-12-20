@@ -5,7 +5,7 @@ path: "/de/clever-fit/"
 description: "Alles über clever fit: über 500 Studios, Black Label Tarif, Flex oder 12 und 24 Monate, Aktivierungs- und Servicepauschale, Cross Check-in und Studios in deiner Stadt."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "clever fit"
 kicker: "Anbieter: Fitnesskette"
 ---
@@ -24,7 +24,7 @@ clever fit ist nach Zahl der Studios die größte Fitnesskette Deutschlands, mit
 | --- | --- |
 | **Art** | Günstige Fitnesskette mit Franchise-Studios |
 | **Studios** | Über 500 in Deutschland und Europa |
-| **Preis** | Je nach Studio, zum Beispiel 29,90 € bis 34,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate) |
+| **Preis** | Je nach Studio, zum Beispiel 29,90 € bis 34,90 € pro Monat (Berlin-Marzahn, 12 oder 24 Monate) oder 34,90 € bis 39,90 € pro 4 Wochen (Berlin-Charlottenburg, 24 Monate) |
 | **Vertrag** | In den meisten Studios monatlich kündbar oder 6 bis 24 Monate |
 | **Extra-Kosten** | Oft eine Aktivierungspauschale und eine Servicepauschale |
 | **Andere Studios** | Mit Cross Check-in in vielen Studios bis zu viermal im Monat in anderen clever fit Studios |
@@ -43,7 +43,17 @@ Einen Einheitspreis gibt es nicht. Jedes Studio zeigt seine Tarife auf der eigen
 | **Einmalige Kosten** | 49,80 € (Chipband 19,90 € plus Verwaltungsgebühr 29,90 €) | 49,80 € |
 | **Im ersten Jahr** | rund 469 € | rund 409 € |
 
-Das Beispiel zeigt zwei Dinge. Der Preis steigt nach der Erstlaufzeit um 5 € pro Monat, und die einmaligen Kosten gibt es auch hier. Kündigen kannst du zum ersten Mal zum Ende der Erstlaufzeit, mit einer Frist von einem Monat. Danach läuft der Vertrag unbefristet weiter, mit derselben Frist.
+Den monatlich kündbaren Tarif (1 Monat) gibt es in Marzahn regulär für 44,90 € pro Monat, ebenfalls mit 49,80 € einmaligen Kosten. Ein zweites Beispiel aus Berlin-Charlottenburg (Dezember 2026, laut Studioseite), dort mit Abrechnung alle 4 Wochen:
+
+| | Black Label (mit Massage- und Solariumflat) | Red Label (nur Training) |
+| --- | --- | --- |
+| **Beitrag pro 4 Wochen, 24 Monate** | 39,90 € | 34,90 € |
+| **Beitrag pro 4 Wochen, 12 Monate** | 44,90 € | 39,90 € |
+| **Monatlich kündbar (1 Monat)** | 49,90 € | siehe Website |
+| **Aktivierungspauschale** | 59,90 € einmalig | 59,90 € einmalig |
+| **Servicepauschale** | 29,90 € alle 6 Monate | 29,90 € alle 6 Monate |
+
+Das Beispiel aus Marzahn zeigt zwei Dinge. Der Preis steigt nach der Erstlaufzeit um 5 € pro Monat, und die einmaligen Kosten gibt es auch hier. Kündigen kannst du zum ersten Mal zum Ende der Erstlaufzeit, mit einer Frist von einem Monat. Danach läuft der Vertrag unbefristet weiter, mit derselben Frist.
 
 <h3>Das solltest du vor dem Abschluss prüfen</h3>
 
