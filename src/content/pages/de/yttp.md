@@ -12,7 +12,11 @@ kicker: "Anbieter: Boutique-Studio"
 
 <div class="fotobanner smal foto-yttp" role="img" aria-label="Reformer Pilates"></div>
 
-YTTP ist eine deutsche Boutique-Studio-Kette für Reformer Pilates und Strength, ein Functional-Fitness-Training mit Gewichten. Dazu gibt es Pilates- und Barre-Kurse und eine Academy für Ausbildungen. Du buchst Kurse mit einer Membership, mit Punktekarten oder einzeln.
+YTTP steht für „Your Transformation to Power“ und ist eine Boutique-Studiokette aus Köln. Du trainierst Reformer Pilates und Strength in kleinen, gut betreuten Kursen, in Berlin, Köln, Hamburg und Düsseldorf. Dazu gibt es Pilates- und Barre-Kurse und eine Academy für Ausbildungen. Gebucht wird flexibel: mit einer monatlich kündbaren Membership, mit Power Passes oder einzeln.
+
+<div class="knoppen">
+<a class="knop" href="https://www.yttp.de/" target="_blank" rel="noopener">Zur Website von YTTP</a>
+</div>
 
 <h2 id="kurz">Kurz und knapp</h2>
 
@@ -52,6 +56,9 @@ Functional Fitness in der Gruppe: ein abwechslungsreiches Training für den ganz
 
 <h2 id="studios">Die Studios in Deutschland</h2>
 
+<details>
+<summary>Alle 11 Studios anzeigen</summary>
+
 | Stadt | Studio | Schwerpunkt |
 | --- | --- | --- |
 | **Berlin** | Kreuzberg (Reichenberger Straße 124, Hinterhof rechts) | Reformer |
@@ -67,6 +74,8 @@ Functional Fitness in der Gruppe: ein abwechslungsreiches Training für den ganz
 | **Düsseldorf** | Reformer Unterbilk | Reformer |
 
 Weitere Studios und neue Eröffnungen siehst du auf der Website von YTTP. Die Studios in Berlin, Hamburg und Düsseldorf haben wir auch bei ClassPass gefunden.
+
+</details>
 
 <div class="fotobanner smal foto-yttp-4" role="img" aria-label="Reformer Pilates Kurs"><span class="fotocredit">Foto: Gustavo Fring</span></div>
 
@@ -155,11 +164,3 @@ Wir haben Studios in Berlin, Köln, Hamburg und Düsseldorf gefunden. Weitere St
 Auf ClassPass haben wir YTTP in Berlin, Hamburg und Düsseldorf gefunden. Mehr dazu in unserem [Überblick zu ClassPass](/de/classpass/).
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/berlin/">Training in Berlin</a>
-<a class="knop knop-rand" href="/de/koeln/">Training in Köln</a>
-<a class="knop knop-rand" href="/de/hamburg/">Training in Hamburg</a>
-<a class="knop knop-rand" href="/de/duesseldorf/">Training in Düsseldorf</a>
-<a class="knop knop-rand" href="https://www.yttp.de/">YTTP</a>
-</div>
