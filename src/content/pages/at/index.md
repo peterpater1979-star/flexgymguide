@@ -69,7 +69,7 @@ Ein Abo mit Credits für Yoga, Pilates, Boxen, Spinning und Gym-Besuche in Studi
 
 ### Fitness First
 
-12 Clubs in Österreich, davon 3 Clubs in Wien und 1 in Vösendorf, die anderen in der Steiermark und im Burgenland. Mit Geräten, Kursen und Wellness. Dazu kommen 217 Clubs in Deutschland.
+12 Clubs in Österreich, davon 3 Clubs in Wien und 1 in Vösendorf, die anderen in der Steiermark und im Burgenland. Mit Geräten, Kursen und Wellness. Dazu kommen 218 Clubs in Deutschland.
 
 
 <div class="infoblok">

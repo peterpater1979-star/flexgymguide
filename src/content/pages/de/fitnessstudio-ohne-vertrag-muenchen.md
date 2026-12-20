@@ -12,7 +12,7 @@ kicker: "Stadtguide München"
 
 <div class="fotobanner foto-fitness-first-de" role="img" aria-label="Fitnessstudio"></div>
 
-Neu in München, nur für ein Semester hier oder einfach keine Lust auf einen langen Vertrag? München hat ein großes ClassPass-Angebot in der Maxvorstadt, in Schwabing und im Glockenbachviertel, Fitness First hat 8 Clubs mit monatlich kündbarer Mitgliedschaft, und McFit, Basic-Fit und FitX sind günstigere Optionen fürs Training an Geräten. Neu in Deutschland? Die wichtigsten Regeln zu Fristen und Gebühren liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/).
+Neu in München, nur für ein Semester hier oder einfach keine Lust auf einen langen Vertrag? München hat ein großes ClassPass-Angebot in der Maxvorstadt, in Schwabing und im Glockenbachviertel, Fitness First hat 9 Clubs mit monatlich kündbarer Mitgliedschaft, und McFit, Basic-Fit und FitX sind günstigere Optionen fürs Training an Geräten. Neu in Deutschland? Die wichtigsten Regeln zu Fristen und Gebühren liest du unter [Fitnessstudio ohne Vertrag in Deutschland](/de/fitnessstudio-ohne-vertrag/).
 
 <h2 id="kurz">Kurz gesagt</h2>
 
@@ -41,7 +41,7 @@ Die meisten Studios liegen in der Maxvorstadt, in Schwabing, im Glockenbachviert
 
 <h2 id="fitness-first">Fitness First: Mitgliedschaft ohne Mindestlaufzeit</h2>
 
-Fitness First hat 8 Clubs in München, und du kannst ohne Mindestlaufzeit einsteigen und monatlich kündigen. Die Preise gelten pro Woche und hängen vom Club ab. In München ist ein Club RED (Moosach), die anderen sind BLACK. So sahen sie im Oktober 2026 aus:
+Fitness First hat 9 Clubs in München, und du kannst ohne Mindestlaufzeit einsteigen und monatlich kündigen. Die Preise gelten pro Woche und hängen vom Club ab. In München ist ein Club RED (Moosach), die anderen sind BLACK. So sahen sie im Oktober 2026 aus:
 
 | Laufzeit | RED BASIC (Moosach) | RED ALL-IN (Moosach) | BLACK (Marienplatz) |
 | --- | --- | --- | --- |

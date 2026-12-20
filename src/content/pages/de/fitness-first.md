@@ -13,7 +13,7 @@ zoekwoorden: "FIT ONE, Smile X"
 
 <div class="fotobanner smal foto-fitness-first-de" role="img" aria-label="Fitnessstudio"></div>
 
-Fitness First ist eine Fitnessstudiokette mit 217 Clubs in Deutschland und 12 Clubs in Österreich. Auch die früheren Marken FIT ONE und Smile X gehören heute zu Fitness First. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Bevor du dich festlegst, kannst du kostenlos probetrainieren.
+Fitness First ist eine Fitnessstudiokette mit 218 Clubs in Deutschland und 12 Clubs in Österreich. Auch die früheren Marken FIT ONE und Smile X gehören heute zu Fitness First. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Bevor du dich festlegst, kannst du kostenlos probetrainieren.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="#staedte">Fitness First in deiner Stadt</a>
@@ -24,7 +24,7 @@ Fitness First ist eine Fitnessstudiokette mit 217 Clubs in Deutschland und 12 Cl
 | | Fitness First |
 | --- | --- |
 | **Art** | Fitnessstudiokette mit eigenen Clubs |
-| **Clubs** | 217 in Deutschland, 12 in Österreich |
+| **Clubs** | 218 in Deutschland, 12 in Österreich |
 | **Preis** | Pro Woche, je nach Club, Mitgliedschaft und Laufzeit |
 | **Mitgliedschaft** | RED oder BLACK |
 | **Laufzeit** | 24, 12 oder 1 Monat |
@@ -72,7 +72,7 @@ Ein zweites Beispiel aus Frankfurt, mit allen drei Varianten (Dezember 2026, ohn
 | **12 Monate** | 10,90 € | 12,90 € | 19,90 € |
 | **24 Monate** | 8,90 € | 10,90 € | 17,90 € |
 
-<p class="klein">Preise pro Woche. Quelle: Online-Anmeldung auf fitnessfirst.de für die Clubs Frankfurt Bockenheim und Frankfurt Westend (Dezember 2026). Den aktuellen Preis für deinen Club siehst du auf der Website von Fitness First.</p>
+<p class="klein">Preise pro Woche, Clubs Frankfurt Bockenheim und Frankfurt Westend, Stand Dezember 2026. Den aktuellen Preis für deinen Club siehst du auf der Website von Fitness First.</p>
 
 <h3>Laufzeit und Extras</h3>
 
@@ -213,7 +213,7 @@ Alles dazu in [Fitness First kündigen](/de/fitness-first-kuendigen/).
 <li><a href="/de/hamburg/"><strong>Hamburg</strong></a> <span class="klein">17 Clubs</span></li>
 <li><a href="/de/frankfurt/"><strong>Frankfurt am Main</strong></a> <span class="klein">11 Clubs</span></li>
 <li><a href="/de/koeln/"><strong>Köln</strong></a> <span class="klein">14 Clubs</span></li>
-<li><a href="/de/muenchen/"><strong>München</strong></a> <span class="klein">8 Clubs</span></li>
+<li><a href="/de/muenchen/"><strong>München</strong></a> <span class="klein">9 Clubs</span></li>
 <li><a href="/de/darmstadt/"><strong>Darmstadt</strong></a> <span class="klein">10 Clubs</span></li>
 <li><a href="/de/stuttgart/"><strong>Stuttgart</strong></a> <span class="klein">4 Clubs</span></li>
 <li><a href="/de/duesseldorf/"><strong>Düsseldorf</strong></a> <span class="klein">5 Clubs</span></li>
@@ -331,7 +331,9 @@ Alles dazu in [Fitness First kündigen](/de/fitness-first-kuendigen/).
 
 </details>
 
-<p class="klein">Österreich: 3 Clubs in Wien und 1 in Vösendorf, dazu Clubs in der Steiermark (Graz, Gleisdorf, Lieboch, Peggau, Feldbach, Fürstenfeld, Hartberg) und in Oberwart im Burgenland. Insgesamt 229 Clubs. Stand: November 2026, laut fitnessfirst.de.</p>
+<p class="klein">Österreich: 3 Clubs in Wien und 1 in Vösendorf, dazu Clubs in der Steiermark (Graz, Gleisdorf, Lieboch, Peggau, Feldbach, Fürstenfeld, Hartberg) und in Oberwart im Burgenland. Insgesamt 230 Clubs. Stand: Dezember 2026.</p>
+
+<div class="met-banner">
 
 <div class="aanbieder">
 
@@ -351,6 +353,8 @@ Noch unsicher? Buch online ein kostenloses Probetraining, einlösbar in allen Fi
 <figcaption>Anzeige</figcaption>
 <a href="/go/fitness-first-de-banner/?clickref=fgg-de-fitness-first-banner" rel="sponsored nofollow noopener" target="_blank"><img src="https://www.awin1.com/cshow.php?s=2675763&v=15968&q=376982&r=371173" width="336" height="280" loading="lazy" onerror="this.closest('figure').hidden=true" alt="Fitness First Studentenrabatt"></a>
 </figure>
+
+</div>
 
 ## Häufige Fragen
 

@@ -22,7 +22,7 @@ In Trier trainierst du bei Fitness First in 3 Clubs. Außerdem findest du hier U
 
 <h3>Fitness First</h3>
 
-217 Clubs in Deutschland, davon 3 Clubs in Trier. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+218 Clubs in Deutschland, davon 3 Clubs in Trier. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
 </div>
@@ -107,7 +107,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein 
 
 <h2 id="fitness-first-clubs">Fitness First in Trier</h2>
 
-Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 3 Clubs in Trier. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Jeder Club ist ein RED oder BLACK Club; was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 3 Clubs in Trier. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Jeder Club ist ein RED oder BLACK Club; was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 | Club und Kategorie | Adresse |
 | --- | --- |
