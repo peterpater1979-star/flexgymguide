@@ -189,6 +189,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-yttp { --foto: url(/img/foto/yttp.webp); background-position: center 35%; }
 .foto-yttp-2 { --foto: url(/img/foto/yttp-2.webp); --foto-pos: center 25%; }
 .foto-yttp-4 { --foto: url(/img/foto/yttp-4.webp); background-position: center 30%; }
+.kaart > .fotokop.foto-vol, .kolom > .fotokop.foto-vol:first-child { height: auto; aspect-ratio: 3 / 2; background-image: linear-gradient(rgba(1, 122, 120, .04), rgba(1, 122, 120, .04)), var(--foto, none); background-size: cover; background-position: center; } /* hele foto zichtbaar, geen label */
 .foto-yttp-strength { --foto: url(/img/foto/yttp-strength.webp); --foto-pos: center 8%; }
 .foto-body-and-soul { --foto: url(/img/foto/body-and-soul.webp); --foto-pos: 50% 64%; background-position: 50% 64%; }
 .foto-body-and-soul-2 { --foto: url(/img/foto/body-and-soul-planks-trainerin.webp); background-position: center 40%; }

@@ -30,17 +30,17 @@ YTTP ist eine deutsche Boutique-Studio-Kette für Reformer Pilates und Strength,
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-yttp-2"><span>Reformer</span></div>
+<div class="fotokop foto-yttp-2 foto-vol"></div>
 
 ### Reformer Pilates
 
-Ein Kurs auf dem Reformer, einem Gerät mit Gleitwagen und Federn. Du trainierst kontrolliert und mit Fokus auf Kraft und Körpermitte. Grip-Socken sind in vielen Studios Pflicht. Du kaufst sie vor Ort, oder du bringst eigene <a href="/go/amazon-de-yogasocken/">Grip-Socken</a> mit.
+Ein Kurs auf dem Reformer, einem Gerät mit Gleitwagen und Federn. Du trainierst kontrolliert und mit Fokus auf Kraft und Körpermitte. Grip-Socken sind in vielen Studios Pflicht. Du kaufst sie vor Ort, oder du bringst eigene <a href="/go/amazon-de-yogasocken/" translate="no">Grip-Socken</a> mit.
 
 </div>
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-yttp-strength"><span>Strength</span></div>
+<div class="fotokop foto-yttp-strength foto-vol"></div>
 
 ### Strength
 
