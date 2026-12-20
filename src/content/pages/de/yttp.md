@@ -61,17 +61,17 @@ Functional Fitness in der Gruppe: ein abwechslungsreiches Training für den ganz
 
 | Stadt | Studio | Schwerpunkt |
 | --- | --- | --- |
-| **Berlin** | Kreuzberg (Reichenberger Straße 124, Hinterhof rechts) | Reformer |
 | **Berlin** | Bergmannkiez (Zossener Straße 55) | Reformer |
 | **Berlin** | Charlottenburg (Pestalozzistraße 77, 4. Etage) | Reformer |
 | **Berlin** | Friedrichshain (Grünberger Straße 44a, Hinterhof) | Reformer |
-| **Köln** | Belgisches Viertel (Spichern Straße 10, im Innenhof) | Pilates, Barre und Strength |
-| **Köln** | Belgisches Viertel (Brüsseler Straße 89-93) | Reformer |
-| **Köln** | Südstadt (Kartäuserwall 7-17, am Chlodwigplatz) | Reformer |
-| **Köln** | Belgisches Viertel (Flandrische Straße 4, am Rudolfplatz) | Strength |
+| **Berlin** | Kreuzberg (Reichenberger Straße 124, Hinterhof rechts) | Reformer |
+| **Düsseldorf** | Reformer Unterbilk | Reformer |
 | **Hamburg** | Neustadt (Kaiser-Wilhelm-Straße 14) | Reformer |
 | **Hamburg** | Ottensen (Borselstraße 14-18, Hinterhof rechts) | Reformer |
-| **Düsseldorf** | Reformer Unterbilk | Reformer |
+| **Köln** | Belgisches Viertel (Brüsseler Straße 89-93) | Reformer |
+| **Köln** | Belgisches Viertel (Flandrische Straße 4, am Rudolfplatz) | Strength |
+| **Köln** | Belgisches Viertel (Spichern Straße 10, im Innenhof) | Pilates, Barre und Strength |
+| **Köln** | Südstadt (Kartäuserwall 7-17, am Chlodwigplatz) | Reformer |
 
 Weitere Studios und neue Eröffnungen siehst du auf der Website von YTTP. Die Studios in Berlin, Hamburg und Düsseldorf haben wir auch bei ClassPass gefunden.
 
