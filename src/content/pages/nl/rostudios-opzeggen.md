@@ -43,8 +43,6 @@ Hoe je Rostudios opzegt, hangt af van je lidmaatschap. Unlimited zit een jaar va
 
 Een Unlimited-lidmaatschap kun je bevriezen om een reden die Rostudios goedkeurt, bijvoorbeeld een blessure. Rostudios kan om bewijs vragen. Een bevriezing duurt minimaal 2 weken en maximaal 2 maanden, en samen maximaal 4 maanden per 12 maanden. Tijdens de bevriezing betaal je niets, en je vaste jaar schuift op met de duur van de bevriezing.
 
-<p class="klein">Bron: <a href="https://www.ro-studios.com/terms-conditions">algemene voorwaarden van Rostudios</a> (Cycle Concepts Holding B.V., geldig vanaf 15 september 2026). Controleer de actuele voorwaarden altijd bij Rostudios.</p>
-
 <h2 id="alternatief">Wat nu? Flexibele alternatieven</h2>
 
 Wil je stoppen omdat je niet meer vast wilt zitten? Dit zijn opties zonder lang contract:

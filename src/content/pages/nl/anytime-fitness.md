@@ -25,7 +25,7 @@ Anytime Fitness is een keten van kleine sportscholen die 24 uur per dag open zij
 | **Openingstijden** | <span class="ja" aria-hidden="true">✓</span> 24 uur per dag, elke dag |
 | **In het buitenland** | <span class="ja" aria-hidden="true">✓</span> Toegang tot meer dan 6.000 clubs wereldwijd |
 
-<p class="klein">Bron: anytimefitness.nl, de pagina's van de clubs en de algemene voorwaarden (november 2026). Elke club bepaalt zelf de prijs: vraag altijd de prijs, eventuele inschrijfkosten en de looptijd bij je club.</p>
+<p class="klein">Elke club bepaalt zelf de prijs: vraag altijd de prijs, eventuele inschrijfkosten en de looptijd bij je club.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.anytimefitness.nl/">Naar de website van Anytime Fitness</a>

@@ -48,8 +48,6 @@ Fitness First offers a pause of 4, 8 or 12 weeks. During the pause you pay no fe
 
 With a 24-month term, the plan description includes a free pause of up to 12 weeks per calendar year, which you can take at any time.
 
-<p class="klein">Sources: fitnessfirst.de/kuendigung, the cancellation form, the withdrawal policy and the terms and conditions of Fitness First Germany (October 2026). Always check the current terms with Fitness First and in your contract.</p>
-
 <h2 id="alternatives">What next? Flexible alternatives</h2>
 
 Stopping because you want more variety, or because you are leaving Germany soon? These options have no long contract:

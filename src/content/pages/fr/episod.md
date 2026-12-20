@@ -27,8 +27,6 @@ EPISOD est un réseau de studios de sport boutique à Paris et à Levallois-Perr
 | **Engagement** | 3 ou 12 mois, ensuite résiliable chaque mois |
 | **Étudiants** | Tarifs réduits en hub, sur présentation de ta carte étudiante |
 
-<p class="klein">Source : <a href="https://www.episod.com/">episod.com</a> (novembre 2026), sans les offres temporaires comme le Black Friday. Vérifie toujours les prix actuels chez EPISOD.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.episod.com/">Voir le site de EPISOD</a>
 </div>

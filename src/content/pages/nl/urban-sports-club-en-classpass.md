@@ -25,8 +25,6 @@ Urban Sports Club en ClassPass zijn allebei sportpassen: met één abonnement sp
 | **Pauzeren** | Maandabonnement: 1 tot 6 maanden | Vaak een gratis pauze van twee maanden |
 | **In het buitenland** | 6 Europese landen | Meer dan 2.500 steden in 31 landen |
 
-<p class="klein">Bronnen: onze pagina's over <a href="/nl/urban-sports-club/">Urban Sports Club</a> en <a href="/nl/classpass/">ClassPass</a> (november 2026). Prijzen en voorwaarden veranderen, check ze altijd bij de aanbieder.</p>
-
 <div class="fotobanner smal foto-gids-usc-2" role="img" aria-label="Groepsles in een studio"></div>
 
 <h2 id="verschil">Het belangrijkste verschil</h2>

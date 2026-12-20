@@ -25,8 +25,6 @@ Freedom Leisure is a not-for-profit charitable trust that runs more than 130 lei
 | **Classes** | <span class="ja" aria-hidden="true">✓</span> Included in most gym memberships |
 | **Other centres** | <span class="ja" aria-hidden="true">✓</span> The centres in your area, for example all 7 sites in Brighton and Hove |
 
-<p class="klein">Source: freedom-leisure.co.uk, the About us page and the membership pages of Portslade and Crowborough (November 2026). Always check the price and terms with your centre.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.freedom-leisure.co.uk/">Visit the Freedom Leisure website</a>
 </div>

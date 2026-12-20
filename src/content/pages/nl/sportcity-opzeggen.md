@@ -42,8 +42,6 @@ Let op voor opzegdiensten van andere bedrijven: die werken niet samen met SportC
 
 Verhuizen, een medische reden of je lidmaatschap bevriezen? Daarover staat niets op de opzegpagina van SportCity. Vraag het je club of kijk in de algemene voorwaarden.
 
-<p class="klein">Bron: <a href="https://www.sportcity.nl/veel-gestelde-vragen/opzeggen-herroepen">sportcity.nl, veelgestelde vragen over opzeggen en herroepen</a> (oktober 2026). Controleer de actuele voorwaarden altijd bij SportCity.</p>
-
 <h2 id="alternatief">Wat nu? Flexibele alternatieven</h2>
 
 Stop je bij SportCity omdat je meer afwisseling wilt, of omdat je niet meer vast wilt zitten? Dit zijn opties zonder lang contract:

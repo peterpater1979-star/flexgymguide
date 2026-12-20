@@ -26,8 +26,6 @@ Fitness Park est une chaîne française de salles de sport, avec plus de 300 clu
 | **Frais d’adhésion** | 49 € sans engagement, 30 € avec |
 | **À l’étranger** | <span class="ja" aria-hidden="true">✓</span> Clubs aussi en Espagne |
 
-<p class="klein">Source : <a href="https://www.fitnesspark.fr/">fitnesspark.fr</a> (octobre 2026). Vérifie toujours les prix actuels avec Fitness Park.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.fitnesspark.fr/">Voir le site de Fitness Park</a>
 </div>
@@ -48,6 +46,10 @@ Ce que chaque formule comprend en plus est indiqué sur le site de Fitness Park.
 - **Salle de sport** ouverte 7j/7, avec des cours collectifs
 - **Selon le club** : un espace boxe ou un espace réservé aux femmes
 - **Certains clubs** sont ouverts 24h/24
+
+<h3 id="bastille">Fitness Park Paris Bastille</h3>
+
+Le club est au 4 place de la Bastille (12e), en face de l’Opéra Bastille, ouvert 7j/7 de 6h à 23h. Fitness Park annonce plus de 1 300 m² d’équipements Technogym et Hammer Strength, avec un espace musculation, du cardio-training, une zone Hyrox et un espace boxing en libre accès. Trois studios vidéo complètent l’offre : Studio Athletic (renforcement en circuit), Studio Bike (indoor cycling) et Studio Bench. Avec engagement, la formule Classic coûte 30 € toutes les 4 semaines, plus 30 € d’adhésion et 9 € par an pour le renouvellement du matériel. Le site ne parle pas de vélos connectés pour Zwift.
 
 <div class="fotobanner smal foto-fitness-park-2" role="img" aria-label="Femme qui s'entraîne avec un disque dans une salle de sport"><span class="fotocredit">Foto: Viridiana Or</span></div>
 
@@ -89,8 +91,6 @@ Tous les clubs sont sur [fitnesspark.fr/club](https://www.fitnesspark.fr/club/).
 4. **Garde la confirmation** jusqu'au dernier prélèvement.
 
 Avec engagement : si tu n'envoies rien au moins 4 semaines avant la fin des 52 semaines, ton abonnement continue. Tu résilies ensuite comme sans engagement.
-
-<p class="klein">Source : conditions générales de vente de Fitness Park (novembre 2026). Chaque club peut avoir ses propres conditions : vérifie celles de ton club avant de t’inscrire.</p>
 
 <h2 id="choix">Fitness Park, Basic-Fit ou ClassPass ?</h2>
 

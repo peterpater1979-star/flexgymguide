@@ -179,8 +179,6 @@ Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 2 Clubs in Bi
 | **Am Boulevard** · BLACK | Boulevard 1, 33613 Bielefeld |
 | **Herforder Straße** · RED | Stadtheider Str. 10, 33609 Bielefeld |
 
-<p class="klein">Quelle: fitnessfirst.de (November 2026). Prüfe die aktuellen Angaben immer beim Club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>

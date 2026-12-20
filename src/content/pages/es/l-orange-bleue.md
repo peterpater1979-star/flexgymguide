@@ -24,7 +24,7 @@ L’Orange bleue es una cadena francesa de gimnasios, con unos 400 gimnasios en 
 | **Pack de inicio** | 60 €, gratis para estudiantes |
 | **Probar** | <span class="ja" aria-hidden="true">✓</span> Primera sesión gratis |
 
-<p class="klein">Fuente: <a href="https://www.lorangebleue.es/tarifas/">lorangebleue.es</a> (diciembre de 2026, precios sin cambios). El precio puede variar según el gimnasio. Comprueba siempre la información actual con tu gimnasio.</p>
+<p class="klein">El precio puede variar según el gimnasio.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.lorangebleue.es/">Ir a la web de L’Orange bleue</a>

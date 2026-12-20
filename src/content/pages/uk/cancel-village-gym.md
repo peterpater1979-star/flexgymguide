@@ -36,8 +36,6 @@ You cancel Village Gym by email to Member Services. With a 12-month Results agre
 - The joining fee is not refunded, even if you cancel in the first days.
 - A freeze extends your 12-month term.
 
-<p class="klein">Source: Village Gym membership terms (November 2026). Always check the terms of your own membership.</p>
-
 <h2 id="alternatives">What next? Flexible alternatives</h2>
 
 - **ClassPass:** credits every month for classes and gym time at studios in your city, cancel anytime. Read [all about ClassPass](/uk/classpass/).

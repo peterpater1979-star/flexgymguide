@@ -35,8 +35,6 @@ Te das de baja en Anytime Fitness con el formulario «Cancelar mi suscripción»
 - Por ley, la empresa tiene que dejarte dar de baja por la misma vía con la que te diste de alta: si te apuntaste en línea, también puedes darte de baja en línea.
 - Una carta certificada con acuse de recibo o un burofax siempre vale, y te da prueba de la fecha.
 
-<p class="klein">Fuente: anytimefitness.com, las preguntas frecuentes y las páginas de los clubes (noviembre de 2026). Comprueba las condiciones de tu contrato con tu club.</p>
-
 <h2 id="alternativas">¿Y ahora? Alternativas sin permanencia</h2>
 
 - **Urban Sports Club:** un pase deportivo con precio fijo al mes para gimnasios, clases y otros deportes, cancelable cada mes. Lee [Todo sobre Urban Sports Club](/es/urban-sports-club/).

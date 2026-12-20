@@ -61,8 +61,6 @@ Además, con la excedencia conservas tu precio. Si vuelves con una alta nueva, p
 
 Si ya no eres socio y no tienes recibos pendientes, te vuelves a dar de alta en la web de Synergym. ¿Tienes un recibo pendiente? Págalo antes en el área de socios.
 
-<p class="klein">Fuente: <a href="/es/synergym/">nuestra página sobre Synergym</a>, con datos de las preguntas frecuentes de synergym.es (diciembre de 2026). Comprueba siempre las condiciones actuales con Synergym.</p>
-
 <h2 id="alternativas">¿Y ahora? Alternativas sin permanencia</h2>
 
 ¿Te das de baja porque quieres más variedad o porque no quieres estar atado? Estas son opciones sin compromiso largo:

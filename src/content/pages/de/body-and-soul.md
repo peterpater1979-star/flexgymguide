@@ -25,7 +25,7 @@ body + soul wurde 1995 in Ottobrunn gegründet und ist ein Fitnessanbieter mit C
 | **Kletterwände** | 5, mit 7 bis 15 Metern Höhe |
 | **Kids Clubs** | 7 |
 
-<p class="klein">Quelle: bodyandsoul.de, Seite „Wer wir sind“ (November 2026). Nicht jedes Center hat alles. Prüfe das Angebot deines Centers bei body + soul.</p>
+<p class="klein">Nicht jedes Center hat alles.</p>
 
 <h2 id="kurz">Kurz und knapp</h2>
 
@@ -39,8 +39,6 @@ body + soul wurde 1995 in Ottobrunn gegründet und ist ein Fitnessanbieter mit C
 | **Probetraining** | Kostenlose Führung mit Beratung oder Probetraining für 25 € (45 Minuten mit Coach), beides online buchbar ([Termin bei body + soul](https://www.bodyandsoul.de/probetraining-beratung/)) |
 | **Alter** | Ab 18 Jahren, ab 16 Jahren mit Zustimmung der Eltern |
 | **Kündigen** | Schriftlich, mit einem Monat Frist zum Monatsende nach der Grundlaufzeit |
-
-<p class="klein">Quelle: bodyandsoul.de, die Seiten zu Standorten, Mitgliedschaft und AGB (AGB Stand April 2023), Online-Shop und Mitgliedschafts-FAQ (Dezember 2026). Prüfe den aktuellen Preis immer bei body + soul.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.bodyandsoul.de/">Zur Website von body + soul</a>
@@ -117,7 +115,7 @@ Das Kursprogramm pro Center siehst du auf der Website von body + soul.
 
 Willst du dich nicht lange binden, wähle die Laufzeit von einem Monat.
 
-<p class="klein">Quelle: AGB von body + soul, April 2023. Die vollständigen Bedingungen stehen auf bodyandsoul.de.</p>
+<p class="klein">Die vollständigen Bedingungen stehen auf bodyandsoul.de.</p>
 
 ## Häufige Fragen
 

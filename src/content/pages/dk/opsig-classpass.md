@@ -104,7 +104,7 @@ Ja. Du kan genaktivere dit abonnement senere i din konto. Du starter så forfra 
 
 </details>
 
-<p class="klein">Kilde: <a href="https://help.classpass.com/hc/en-us/articles/204578119">ClassPass' hjælpecenter</a> og ClassPass-appen (oktober 2026). Reglerne kan ændre sig, så tjek altid de aktuelle oplysninger i din konto.</p>
+<p class="klein">Reglerne kan ændre sig, så tjek altid de aktuelle oplysninger i din konto.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/dk/classpass-credits/">ClassPass-credits forklaret</a>

@@ -49,8 +49,6 @@ Avec un engagement de 12 mois ou plus, tu ne peux arrêter avant la fin que dans
 - **Prélèvements :** il faut avoir tout payé pour que la résiliation soit prise en compte.
 - Chaque club est une franchise : en cas de doute, demande à ton club.
 
-<p class="klein">Source : conditions générales de vente et règlement intérieur de Wefit.club (novembre 2026). Vérifie toujours les conditions de ton contrat.</p>
-
 <h2 id="alternatives">Et maintenant ? Des alternatives sans engagement</h2>
 
 - **Urban Sports Club :** un pass sport avec un prix fixe par mois pour des salles, des cours et d’autres sports, résiliable chaque mois. Lis [Tout sur Urban Sports Club](/fr/urban-sports-club/).

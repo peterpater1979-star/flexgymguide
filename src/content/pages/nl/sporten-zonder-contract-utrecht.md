@@ -76,19 +76,19 @@ Zo zag City One er in december 2026 uit bij SportCity Utrecht Westerdijk, per 4 
 
 Het inschrijfgeld is normaal € 9,99. De prijs verschilt flink per club: bij Utrecht Wonderwoods kostte City Plus Flex in oktober € 69,99 per 4 weken en bij Amsterdam Lijnbaansgracht kost City One Flex € 42,99. Bekijk de prijs van je club op de site van SportCity. Wil je eerst proberen? Bij de club kun je ook een dagpas aanvragen.
 
-<p class="klein">Bron: sportcity.nl/lidmaatschap en de inschrijfpagina's voor Utrecht Westerdijk en Amsterdam Lijnbaansgracht (december 2026) en Utrecht Wonderwoods (oktober 2026). Controleer de actuele prijs altijd bij SportCity. Opzeggen: zie <a href="/nl/sportcity-opzeggen/">SportCity opzeggen</a>.</p>
+<p class="klein">Opzeggen: zie <a href="/nl/sportcity-opzeggen/">SportCity opzeggen</a>.</p>
 
 <h2 id="big-gym">BigGym Flex: elke 4 weken opzegbaar</h2>
 
 BigGym heeft een grote gym in Utrecht, met kracht, cardio, een HYROX-zone en groepslessen, en je traint in alle 16 BigGyms in Nederland. Met Unlimited Flex betaal je € 45 per 4 weken en zeg je elke 4 weken op, in de BigGym-app. Met een contract van 1 tot 3 jaar betaal je € 30 tot € 35. Daarbij komt eenmalig € 10 activatie. Eerst proberen? Een dagpas kost € 10.
 
-<p class="klein">Bron: biggym.com (november 2026). Meer in <a href="/nl/big-gym/">Alles over BigGym</a>.</p>
+<p class="klein">Meer in <a href="/nl/big-gym/">Alles over BigGym</a>.</p>
 
 <h2 id="dutch-gym">Dutch Gym Flex: zonder contract</h2>
 
 Dutch Gym heeft drie clubs in Utrecht, die 24 uur per dag open zijn: West, Oost en Dutch Gym XL aan het Vredenburg. Met Flex betaal je € 74,95 per maand, of € 64,95 als student, zonder contract. Je krijgt dan toegang tot alle clubs, groepslessen en de wellness met sauna. Daarbij komt eenmalig € 30 voor de 24/7-toegang. Liever af en toe? Een dagpas kost € 15, 10 bezoeken € 129,95.
 
-<p class="klein">Bron: dutchgym.nl (november 2026). Meer in <a href="/nl/dutch-gym/">Alles over Dutch Gym</a>.</p>
+<p class="klein">Meer in <a href="/nl/dutch-gym/">Alles over Dutch Gym</a>.</p>
 
 ## Veelgestelde vragen
 

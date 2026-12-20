@@ -30,8 +30,6 @@ Há duas formas de treinar sem ficares preso a um só estúdio pequeno: um passe
 
 **Outros ginásios:** [Element Gyms](/pt/element-gyms/).
 
-<p class="klein">Fonte: os sites dos fornecedores, novembro de 2026.</p>
-
 <h2 id="passe">Como funciona um passe desportivo</h2>
 
 Com um passe desportivo pagas uma mensalidade e recebes créditos. Usas esses créditos para reservar aulas e sessões nos estúdios parceiros. Numa semana vais ao ioga, na seguinte a uma aula de boxe do outro lado da cidade.

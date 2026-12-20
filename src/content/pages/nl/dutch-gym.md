@@ -26,8 +26,6 @@ Dutch Gym is een Utrechtse sportschool met drie clubs die 24 uur per dag open zi
 | **Uitproberen** | <span class="ja" aria-hidden="true">✓</span> Dagpas € 15 |
 | **Openingstijden** | 24/7, met personeel op vaste tijden |
 
-<p class="klein">Bron: dutchgym.nl, de pagina's over de clubs, memberships en tarieven, en de algemene voorwaarden (november 2026). Controleer de actuele prijs altijd bij Dutch Gym.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://dutchgym.nl/">Naar de website van Dutch Gym</a>
 </div>

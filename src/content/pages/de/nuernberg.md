@@ -146,8 +146,6 @@ Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 1 Club in Nü
 | --- | --- |
 | **Nürnberg** | Färberstraße 11 |
 
-<p class="klein">Quelle: fitnessfirst.de (November 2026). Prüfe die aktuellen Angaben immer beim Club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>

@@ -30,8 +30,6 @@ Il y a deux façons de faire du sport sans être lié à un seul petit studio : 
 
 **Autres chaînes de salles :** [Keepcool](/fr/keepcool/) · [L’Orange bleue](/fr/l-orange-bleue/) · [ON AIR](/fr/on-air/) · [L’Appart Fitness](/fr/l-appart-fitness/) · [Magic Form](/fr/magic-form/).
 
-<p class="klein">Source : les sites des prestataires, novembre 2026.</p>
-
 <h2 id="pass">Comment fonctionne un pass sport</h2>
 
 Avec un pass sport, tu paies chaque mois et tu reçois des crédits. Tu les utilises pour réserver des cours et des séances dans les studios partenaires. Une semaine tu fais du yoga, la suivante un cours de boxe à l’autre bout de la ville.

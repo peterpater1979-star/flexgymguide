@@ -86,7 +86,7 @@ Nej. ClassPass har ingen studierabat. Nogle arbejdsgivere tilbyder dog ClassPass
 
 </details>
 
-<p class="klein">Kilde: <a href="https://help.classpass.com/hc/en-us/articles/209629223">ClassPass' hjælpecenter</a> (januar 2026) og ClassPass' tilmeldingsside for Danmark (oktober 2026). Reglerne kan ændre sig, så tjek altid de aktuelle oplysninger ved tilmelding eller i din konto.</p>
+<p class="klein">Reglerne kan ændre sig, så tjek altid de aktuelle oplysninger ved tilmelding eller i din konto.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/dk/classpass-credits/">ClassPass-credits forklaret</a>

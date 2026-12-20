@@ -43,8 +43,6 @@ Opzeggen via iemand anders kan niet.
 
 Met een abonnement van onbepaalde duur kun je zonder reden 56 dagen per 52 weken pauzeren, niet per se aaneen. Je betaalt dan niets, en de einddatum schuift op. Je vraagt het aan per e-mail, in de app of in de club. Bij een medische reden kan het ook, met een doktersattest dat je minstens een maand niet mag sporten.
 
-<p class="klein">Bron: <a href="https://www.jims.be/nl/algemene-voorwaarden">algemene voorwaarden van Jims</a> (november 2026). Controleer de actuele voorwaarden altijd bij Jims.</p>
-
 <h2 id="alternatieven">En nu? Flexibele alternatieven</h2>
 
 - **Urban Sports Club:** een sportpas met een vaste maandprijs voor sportscholen, lessen en andere sporten. Lees [Alles over Urban Sports Club](/be/urban-sports-club/).

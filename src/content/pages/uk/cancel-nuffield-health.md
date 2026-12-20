@@ -37,8 +37,6 @@ You cancel a Nuffield Health gym membership in writing to your home gym, by emai
 - Within a 12-month commitment you need a reason and sometimes proof, such as a doctor's letter or proof of your new address.
 - Freezing is not possible during your notice period.
 
-<p class="klein">Source: <a href="/uk/nuffield-health/">our page about Nuffield Health</a> (November 2026). Always check the terms of your own agreement.</p>
-
 <h2 id="alternatives">What next? Flexible alternatives</h2>
 
 - **ClassPass:** credits every month for classes and gym time at studios in your city, cancel anytime. Read [all about ClassPass](/uk/classpass/).

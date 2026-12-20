@@ -103,7 +103,7 @@ Sí. Puedes reactivar tu suscripción más adelante desde tu cuenta. Empiezas de
 
 </details>
 
-<p class="klein">Fuente: <a href="https://help.classpass.com/hc/en-us/articles/204578119">centro de ayuda de ClassPass</a> y app de ClassPass (octubre de 2026). Las reglas pueden cambiar, así que consulta siempre la información actual en tu cuenta.</p>
+<p class="klein">Las reglas pueden cambiar, así que consulta siempre la información actual en tu cuenta.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/creditos-classpass/">Los créditos de ClassPass</a>

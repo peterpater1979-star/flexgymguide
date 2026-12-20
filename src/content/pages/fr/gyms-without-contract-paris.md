@@ -77,8 +77,6 @@ Club Maillot (17th, near Porte Maillot) and Club Grenelle (15th) are two high-en
 - **Without a plan:** 30-day pass €158, day access €30.
 - **With ClassPass:** Club Maillot is also on ClassPass, see [ClassPass in Paris](/fr/classpass-paris/).
 
-<p class="klein">Source: clubgrenelle.com (November 2026). Always check current prices with the club.</p>
-
 <h2 id="liberty-gym">Liberty Gym: cheap, in the 20th</h2>
 
 Liberty Gym has a gym in the 20th, open 7 days a week from 6am to 11pm, with weights, cardio and coaches on the floor. Without a contract, Happy costs €24.95 and Premium €34.95 per month. You also pay a €49 joining fee and €10 a year for equipment.
@@ -86,8 +84,6 @@ Liberty Gym has a gym in the 20th, open 7 days a week from 6am to 11pm, with wei
 - **Without a plan:** €79 for one month, €149 for 3 months, €199 for 6 months, €299 for a year, paid up front.
 - **Family and students:** €19.95 per person, but with a one-year contract.
 - **Cancel:** 8 weeks' notice, by registered letter.
-
-<p class="klein">Source: libertygym.fr (November 2026). Always check current prices with the club.</p>
 
 <h2 id="basic-fit">Basic-Fit Flex: no minimum term</h2>
 
@@ -103,7 +99,7 @@ Prices per 4 weeks. With Flex you pay a €19.99 joining fee on every plan. Grou
 
 **Taking a break?** With the freeze option (€2.99 per 4 weeks, added when you sign up, included in Ultimate) you can freeze your membership twice a year, for up to 4 weeks each time. While frozen, you don't pay the membership fee.
 
-<p class="klein">Source: basic-fit.com/fr-fr/prix and the Basic-Fit FAQ (October 2026). The site gives Flex as the yearly price plus €9.99; the Flex amounts above are calculated that way. Always check the current price with Basic-Fit. Cancelling: see <a href="/fr/resilier-basic-fit/">Résilier Basic-Fit</a> (in French).</p>
+<p class="klein">The site gives Flex as the yearly price plus €9.99; the Flex amounts above are calculated that way. Cancelling: see <a href="/fr/resilier-basic-fit/">Résilier Basic-Fit</a> (in French).</p>
 
 <h2 id="drop-in">Drop-in classes and class cards</h2>
 

@@ -34,8 +34,6 @@ Cancelas o Urban Sports Club por escrito: com o formulário de cancelamento no s
 - Podes usar a tua subscrição até ao fim do mês que pagaste.
 - Queres só gastar menos? Também podes mudar para um plano mais barato em vez de cancelar.
 
-<p class="klein">Fonte: <a href="/pt/urban-sports-club/">a nossa página sobre o Urban Sports Club</a> e as condições gerais do Urban Sports Club (novembro de 2026).</p>
-
 <h2 id="alternativas">E agora? Alternativas sem fidelização</h2>
 
 - **ClassPass:** créditos todos os meses para aulas e ginásios em estúdios da tua cidade, cancelas quando quiseres. Lê [Tudo sobre o ClassPass](/pt/classpass/).

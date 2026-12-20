@@ -24,8 +24,6 @@ Basic-Fit heeft meer dan 230 clubs in België, waarvan meer dan 170 dag en nacht
 | **Zonder contract** | <span class="ja" aria-hidden="true">✓</span> Flex: € 9,99 per 4 weken meer, opzegtermijn 4 weken |
 | **In het buitenland** | <span class="ja" aria-hidden="true">✓</span> Met Premium of Ultimate, in alle clubs in Nederland, België, Luxemburg, Frankrijk, Spanje en Duitsland |
 
-<p class="klein">Bron: <a href="https://www.basic-fit.com/nl-be/prijzen">basic-fit.com/nl-be/prijzen</a> (december 2026). Controleer de actuele prijs altijd bij Basic-Fit.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.basic-fit.com/nl-be/prijzen">Naar de website van Basic-Fit</a>
 </div>
@@ -71,7 +69,7 @@ De meeste Belgische ziekenfondsen betalen elk jaar een deel van je sportabonneme
 | **Solidaris** | Tot € 10 (Vlaanderen), tot € 40 (Wallonië), tot € 45 (Brussel en Brabant) |
 | **Christelijke Mutualiteit** | Tot € 15 |
 
-<p class="klein">Bron: <a href="https://www.basic-fit.com/nl-be/prijzen/voordeel-ziekenfonds">basic-fit.com, voordeel ziekenfonds</a> (december 2026). De bedragen en voorwaarden bepaalt je ziekenfonds, en ze kunnen elk jaar veranderen. Controleer ze altijd bij je eigen ziekenfonds.</p>
+<p class="klein">De bedragen en voorwaarden bepaalt je ziekenfonds, en ze kunnen elk jaar veranderen.</p>
 
 Met € 50 terug van Helan kost een jaar Comfort je in het eerste jaar dus € 294,86 in plaats van € 344,86. Als student ben je vaak nog bij je ouders aangesloten: dan vraag je de terugbetaling via hun ziekenfonds aan.
 
@@ -102,8 +100,6 @@ Daar komen de eenmalige inschrijfkosten bij (zie hierboven). Zonder contract bet
 | Prepaid 6 bezoeken | € 59,99, 12 maanden geldig |
 
 Een dagpas is handig om een club te proberen voordat je een contract tekent. Je koopt de dagpas en de prepaidpassen aan de oranje kiosk bij de ingang van de club; je QR-code krijg je per e-mail. Ze gelden alleen in clubs in het land waar je ze kocht. Wil je een maand proberen? In de webshop van Basic-Fit verkopen ze een Starter Kit van één maand die vanzelf stopt.
-
-<p class="klein">Bron: <a href="https://www.basic-fit.com/nl-be/basic-fit-day-pass">basic-fit.com/nl-be/basic-fit-day-pass</a> (december 2026).</p>
 
 <h2 id="pauzeren">Pauzeren en opzeggen</h2>
 

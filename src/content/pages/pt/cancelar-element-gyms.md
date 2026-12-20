@@ -34,8 +34,6 @@ Cancelas a Element Gyms quando quiseres, na tua área reservada. Agenda o cancel
 - **Férias.** Não é possível suspender os pagamentos.
 - **Voltar mais tarde?** Se cancelares e voltares, podes ter de pagar outra vez a taxa de inscrição (5 € a 15 €, conforme o plano).
 
-<p class="klein">Fonte: <a href="/pt/element-gyms/">a nossa página sobre a Element Gyms</a>, com base em elementgyms.pt (novembro de 2026). Confirma sempre as condições atuais com a Element Gyms.</p>
-
 <h2 id="alternativas">E agora? Alternativas sem fidelização</h2>
 
 - **Urban Sports Club:** um passe desportivo com preço fixo por mês para ginásios, aulas e outros desportos. Lê [Tudo sobre o Urban Sports Club](/pt/urban-sports-club/).

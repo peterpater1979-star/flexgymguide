@@ -29,8 +29,6 @@ Cancelas o VivaGym na app ou na área de cliente. Se pedires até ao dia 20, o c
 2. **Pede o cancelamento**, de preferência até ao dia 20 do mês.
 3. **Guarda a confirmação** e verifica a data de fim.
 
-<p class="klein">Fonte: <a href="/pt/vivagym/">a nossa página sobre o VivaGym</a>, com base em vivagym.com (novembro de 2026). Confirma sempre as condições atuais com o VivaGym.</p>
-
 <h2 id="alternativas">E agora? Alternativas sem fidelização</h2>
 
 - **Urban Sports Club:** um passe desportivo com preço fixo por mês para ginásios, aulas e outros desportos. Lê [Tudo sobre o Urban Sports Club](/pt/urban-sports-club/).

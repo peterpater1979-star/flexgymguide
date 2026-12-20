@@ -25,7 +25,7 @@ PureGym ist eine günstige Fitnesskette, die in der Schweiz früher basefit.swis
 | **Kurse** | In ausgewählten Studios |
 | **Abos** | Core und Premium, je als Monats- oder Jahresabo |
 
-<p class="klein">Quelle: <a href="https://www.puregym.swiss/">puregym.swiss</a> (Dezember 2026). Die Preise sind je nach Standort verschieden. Prüfe den aktuellen Preis immer bei PureGym.</p>
+<p class="klein">Die Preise sind je nach Standort verschieden.</p>
 
 Willst du aufhören? Lies [PureGym kündigen](/ch/puregym-kuendigen/): Frist, Verlängerung und Pause.
 

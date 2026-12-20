@@ -59,8 +59,6 @@ Ce qui ne compte pas : une maladie ou un accident déjà diagnostiqué avant ton
 - **Litige :** après une réclamation au service client, tu peux saisir gratuitement le médiateur ANM (Association Nationale des Médiateurs).
 - **Sessions non utilisées :** elles ne sont pas remboursées.
 
-<p class="klein">Source : conditions générales de vente d'EPISOD (en vigueur au 1er septembre 2025, consultées en novembre 2026). Vérifie toujours les conditions de ton contrat.</p>
-
 <h2 id="alternatives">Et maintenant ? Des alternatives sans engagement</h2>
 
 - **ClassPass :** chaque mois des crédits pour des cours dans les studios de ta ville, résiliable à tout moment. Lis [Tout sur ClassPass](/fr/classpass/) ou [ClassPass à Paris](/fr/classpass-paris/).

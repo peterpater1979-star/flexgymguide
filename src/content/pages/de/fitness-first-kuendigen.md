@@ -47,8 +47,6 @@ Fitness First bietet eine Pause von 4, 8 oder 12 Wochen an. Während der Pause z
 
 Mit einer Laufzeit von 24 Monaten gehört laut Tarifbeschreibung eine kostenlose Pause von bis zu 12 Wochen pro Kalenderjahr dazu, die du jederzeit nehmen kannst.
 
-<p class="klein">Quellen: fitnessfirst.de/kuendigung, das Kündigungsformular, die Widerrufsbelehrung und die AGB von Fitness First (Oktober 2026). Prüf die aktuellen Bedingungen immer bei Fitness First und in deinem Vertrag.</p>
-
 <h2 id="alternativen">Und jetzt? Flexible Alternativen</h2>
 
 Hörst du bei Fitness First auf, weil du mehr Abwechslung willst oder dich nicht mehr binden möchtest? Das sind Möglichkeiten ohne lange Laufzeit:

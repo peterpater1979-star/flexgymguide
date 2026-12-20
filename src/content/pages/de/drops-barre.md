@@ -24,8 +24,6 @@ Drops Barre ist ein Boutique-Studio für Barre-Kurse in München, Frankfurt, Kö
 | **Einzelstunde und Karten** | Einzelstunde 20 €, Karten mit 4, 8 oder 12 Stunden |
 | **Kündigen** | Schriftlich, es gelten die gesetzlichen Regeln |
 
-<p class="klein">Quelle: drops-barre.de, die Seiten zu Studios, Preisen und AGB (Stand der AGB: März 2026). Prüfe den aktuellen Preis immer bei Drops Barre.</p>
-
 <h2 id="kurse">Die Kurse</h2>
 
 Drops Barre nennt sich bunt, laut und offen für alle. Auf der Website stehen zum Beispiel:
@@ -73,7 +71,7 @@ Alle vier Studios haben wir auch bei ClassPass gefunden.
 
 Willst du dich gar nicht binden, kauf eine Einzelstunde, eine Karte oder Unlimited für einen Monat.
 
-<p class="klein">Quelle: AGB von Drops Barre, Stand März 2026. Die vollständigen Bedingungen stehen auf drops-barre.de.</p>
+<p class="klein">Die vollständigen Bedingungen stehen auf drops-barre.de.</p>
 
 <h2 id="rechnen">Was kostet ein Kurs je nach Variante?</h2>
 

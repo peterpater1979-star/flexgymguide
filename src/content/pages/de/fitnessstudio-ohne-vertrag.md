@@ -97,7 +97,7 @@ Bei jeder Laufzeit zahlst du eine einmalige Startgebühr von 39 €. Dazu kommt 
 
 Bei 24 Monaten kannst du kostenlos bis zu 12 Wochen pausieren. Nur in Aktionen entfällt manchmal die Startgebühr. Studierende bis 25 Jahre zahlen weniger. Die Preise pro Club findest du auf unseren Stadtseiten, und du kannst zuerst kostenlos probetrainieren.
 
-<p class="klein">Quelle: fitnessfirst.de/mitgliedschaft/1m und Clubseiten (Dezember 2026), reguläre Preise ohne Aktion. Prüfe den aktuellen Preis immer beim Club. Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
+<p class="klein">Kündigen: siehe <a href="/de/fitness-first-kuendigen/">Fitness First kündigen</a>.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
@@ -122,8 +122,6 @@ McFit hat über 230 Studios in Deutschland, Österreich und Italien. Mit Flex ha
 | 24 Monate Standard | 24,90 € | 24 Monate |
 
 Im ersten Monat zahlst du bei Flex insgesamt 88,90 €, weil die Anmeldegebühr von 39 € dazukommt (Gesamtpreis laut McFit). Flex kostet also fast das Doppelte eines 24-Monats-Vertrags, dafür bist du nicht gebunden. Mit allen Tarifen trainierst du in allen McFit-Studios. Lies [McFit kündigen](/de/mcfit-kuendigen/).
-
-<p class="klein">Quelle: mcfit.com/mitgliedschaft (Dezember 2026). Prüfe den aktuellen Preis immer bei McFit.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mcfit/">Alles über McFit</a>

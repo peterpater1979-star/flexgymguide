@@ -86,8 +86,6 @@ Nej. ClassPass har ingen studentrabatt. Vissa arbetsgivare erbjuder dock ClassPa
 
 </details>
 
-<p class="klein">Källa: <a href="https://help.classpass.com/hc/en-us/articles/209629223">ClassPass hjälpcenter</a> (januari 2026) och ClassPass registreringssida för Sverige (oktober 2026). Reglerna kan ändras, så kontrollera alltid den aktuella informationen när du registrerar dig eller i ditt konto.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/se/classpass-krediter/">ClassPass-krediter förklarade</a>
 <a class="knop knop-rand" href="/se/saga-upp-classpass/">Säga upp eller pausa</a>

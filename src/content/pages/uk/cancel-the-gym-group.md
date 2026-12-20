@@ -42,8 +42,6 @@ You reach the member service team at [support.thegymgroup.com](https://support.t
 - **Saver plans.** You pay for 9 or 12 months up front, or in 3 instalments. After the first 14 days you can't cancel early or get a refund for unused months, and you can't freeze a Saver plan.
 - **Freeze instead?** With an Ultimate membership you can freeze for free for one month a year. With Off-peak and Standard you can freeze for a fee, in the app or the Member Area. You see the cost before you confirm. Freeze at least four working days before your next payment date.
 
-<p class="klein">Sources: the <a href="https://www.thegymgroup.com/legal/membership-agreement/">The Gym Group membership agreement</a> and its help centre (articles of July 2026, checked November 2026). Always check the current terms with The Gym Group.</p>
-
 <h2 id="alternatives">What next? Flexible alternatives</h2>
 
 - **ClassPass:** credits every month for classes and gym time at studios in your city, cancel anytime. Read [all about ClassPass](/uk/classpass/).

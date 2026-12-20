@@ -27,8 +27,6 @@ Nuffield Health is a healthcare charity with more than 100 Fitness & Wellbeing g
 | **Other gyms** | <span class="ja" aria-hidden="true">✓</span> Gyms around the country, depending on your membership |
 | **Minimum age** | 16 |
 
-<p class="klein">Source: nuffieldhealth.com, the gym terms and conditions and the cancel and freeze page (November 2026). Always check the price and terms with your gym.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.nuffieldhealth.com/gyms">Visit the Nuffield Health website</a>
 </div>

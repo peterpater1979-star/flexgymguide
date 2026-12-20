@@ -26,8 +26,6 @@ RITM est une chaîne de salles de sport avec 6 clubs à Paris et Boulogne-Billan
 | **Essayer** | <span class="ja" aria-hidden="true">✓</span> Une séance d’essai offerte, dans chaque club à Paris et à Nantes |
 | **Plusieurs clubs** | <span class="ja" aria-hidden="true">✓</span> Tous les clubs de ta ville |
 
-<p class="klein">Source : <a href="https://ritm-sport.fr/pages/tarifs-ritm-paris">ritm-sport.fr</a> (novembre 2026). Vérifie toujours les prix actuels avec RITM.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://ritm-sport.fr/">Voir le site de RITM</a>
 </div>

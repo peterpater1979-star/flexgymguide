@@ -35,8 +35,6 @@ You cancel Snap Fitness by email to your home club. On a rolling membership you 
 - Each club is a franchise, so details can differ. Check your own agreement.
 - You can't cancel while your membership is frozen. Unfreeze first.
 
-<p class="klein">Source: <a href="/uk/snap-fitness/">our page about Snap Fitness</a> (November 2026). Always check the terms of your own agreement.</p>
-
 <h2 id="alternatives">What next? Flexible alternatives</h2>
 
 - **ClassPass:** credits every month for classes and gym time at studios in your city, cancel anytime. Read [all about ClassPass](/uk/classpass/).

@@ -54,8 +54,6 @@ Flyefit is an Irish gym chain with 20 gyms in Dublin, one in Cork and one in Gal
 - **Students:** show a valid student ID the first time you enter the gym, or your membership is cancelled. The €29 offer is for one gym and can't be moved to another location.
 - **Pay as you go:** a day pass costs €14, two days €22, three days €29. Handy if you are only in Dublin for a short while.
 
-<p class="klein">Source: Flyefit sign-up page (October 2026). Always check the current price with Flyefit.</p>
-
 Read [All about Flyefit](/ie/flyefit/) for classes, pausing and cancelling.
 
 <h2 id="bd-gyms">BD Gyms: no contract, no joining fee</h2>
@@ -65,9 +63,21 @@ BD Gyms has four gyms in Dublin: Blanchardstown, Carlisle (Kimmage), Cherrywood 
 - **One gym:** your membership is only for the gym where you join.
 - **Cancelling:** by email, at least two weeks before your next payment.
 
-<p class="klein">Source: bdgyms.com (November 2026). Always check the current price with BD Gyms.</p>
-
 Read [All about BD Gyms](/ie/bd-gyms/) for classes, opening hours and cancelling.
+
+<h2 id="short-stay">Only in Dublin for a week or two?</h2>
+
+If you train four or five days a week for a short stay, a day pass at every visit adds up quickly. Compare these options:
+
+| Option | What it costs | Good to know |
+| --- | --- | --- |
+| **[Flyefit](/ie/flyefit/) day pass** | €14 for one day, €22 for two, €29 for three (use within 30 days) | Cheaper per day if you buy several at once |
+| **[BD Gyms](/ie/bd-gyms/) monthly membership** | €36 a month, no joining fee, no contract | Cheaper than five guest passes (€10 each); one gym only |
+| **[BD Gyms](/ie/bd-gyms/) guest pass** | €10 a day at reception | Bring ID; 16 or older |
+| **[Gym Plus](/ie/gym-plus/) guest pass** | One free day | Ask the club; a paid day pass is also possible |
+| **[West Wood Club](/ie/west-wood-club/)** | No prices online | Ask the club about a day pass or trial |
+
+For a stay of a week or more, the BD Gyms monthly membership is usually the cheapest, because you can stop again without paying a joining fee. Check the current price with the gym before you go.
 
 <h2 id="drop-in">Drop-in classes and class packs</h2>
 

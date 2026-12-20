@@ -27,8 +27,6 @@ Magic Form est une chaîne de 30 salles de sport, surtout en Île-de-France, ave
 | **Jeunes** | Abo Jeune à 20 € toutes les 4 semaines pour les moins de 20 ans |
 | **Essayer** | Séance d’essai à 10 € en ligne, puis 15 € la séance |
 
-<p class="klein">Source : page des abonnements de <a href="https://magic-form.fr/">magic-form.fr</a> (novembre 2026), sans les offres temporaires. Vérifie toujours les prix actuels avec ton club Magic Form.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://magic-form.fr/">Voir le site de Magic Form</a>
 </div>

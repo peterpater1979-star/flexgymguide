@@ -28,8 +28,6 @@ O Holmes Place é uma cadeia de clubes de fitness premium com clubes em vários 
 | **Experimentar** | <span class="ja" aria-hidden="true">✓</span> Treino experimental de um dia; passes de um dia conforme o clube |
 | **No estrangeiro** | <span class="ja" aria-hidden="true">✓</span> Também na Alemanha, Áustria, Suíça e Grécia |
 
-<p class="klein">Fonte: <a href="https://www.holmesplace.com/pt/en/about-us">holmesplace.com</a> e as perguntas frequentes (dezembro de 2026). Confirma sempre a situação atual com o Holmes Place.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.holmesplace.com/pt/pt">Ir para o site da Holmes Place</a>
 </div>

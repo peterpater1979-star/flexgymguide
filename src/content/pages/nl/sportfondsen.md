@@ -26,8 +26,6 @@ Sportfondsen is een groep van zwembaden en sportcentra, met ongeveer 90 locaties
 | **Uitproberen** | <span class="ja" aria-hidden="true">✓</span> Gratis dagpas bij Mercator |
 | **Openingstijden** | Per locatie, niet 24/7 |
 
-<p class="klein">Bron: sportfondsen.nl, de sites van Sportfondsen Mercator en Amsterdam-Oost, mercatorfitness.nl en de algemene voorwaarden van Mercator (november 2026). Controleer de actuele prijs altijd bij je locatie.</p>
-
 <h2 id="mercator">Mercator in Amsterdam: fitness, lessen en zwemmen</h2>
 
 Sportfondsen Mercator aan de Jan van Galenstraat in Amsterdam-West heeft een zwembad, een fitnesszaal, een sauna en meer dan 30 groepslessen. Denk aan spinning, pilates, yoga, HIT-lessen en Latin, en in het water aquacycling, aquajogging en aquarobics. Met **All-in Fitness & Zwembad** gebruik je alles onbeperkt:

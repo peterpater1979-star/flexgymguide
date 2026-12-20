@@ -66,8 +66,6 @@ Bei Flex fällt keine Trainings- und Servicepauschale an. Mit 12 oder 24 Monaten
 
 **Welcher Club in welchem Cluster?** Ein paar Beispiele: Cluster 1 sind unter anderem Berlin Kreuzberg, Prenzlauer Berg und Gesundbrunnen, Hamburg Harburg und Wandsbek, Düsseldorf Bilk, Dortmund, Bonn, Dresden und Mannheim. Cluster 2 sind unter anderem Düsseldorf Friedrichstadt, Essen, Duisburg, Leipzig, Augsburg, Regensburg und Potsdam. Cluster 3 sind Berlin Charlottenburg, Düsseldorf Arcaden, Hannover und Stuttgart. Höher eingestuft sind Berlin Friedrichshain und der Women's Club in Berlin (Cluster 4) sowie Berlin Bötzow (Cluster 8); deren Preise siehst du bei der Anmeldung auf der Website.
 
-<p class="klein">Quelle: Online-Anmeldung auf <a href="https://johnreed.fitness/">johnreed.fitness</a> für Düsseldorf Bilk, Friedrichstadt und Arcaden, und die Übersicht der Club-Kategorien (Dezember 2026).</p>
-
 <h2 id="jahr">Was du in einem Jahr zahlst</h2>
 
 | Vertrag | Cluster 1 | Cluster 2 | Cluster 3 |

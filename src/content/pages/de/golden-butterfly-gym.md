@@ -25,8 +25,6 @@ Golden Butterfly Gym ist ein Studio mit Kursen und Gerätetraining in Augsburg u
 | **Vertrag** | Frag nach: Laufzeit und Kündigungsfrist stehen nicht auf der Website |
 | **Ausprobieren** | Frag nach einem Probetraining |
 
-<p class="klein">Quelle: die Website von Golden Butterfly Gym (Dezember 2026). Prüfe die aktuellen Angaben immer beim Studio.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://zentaoyogamiddleway.com/">Zur Website von Golden Butterfly Gym</a>
 </div>
@@ -115,8 +113,6 @@ Golden Butterfly Gym veröffentlicht auf der Website keine Preise und keine Mitg
 <h2 id="kuendigen">Laufzeit und Kündigen</h2>
 
 Auf der Website stehen keine AGB und keine Angaben zu Laufzeit oder Kündigungsfrist. Frag vor dem Abschluss nach der Mindestlaufzeit und der Kündigungsfrist, und lies den Vertrag, bevor du unterschreibst. Hast du online oder außerhalb des Studios abgeschlossen, gilt in der Regel ein Widerrufsrecht von 14 Tagen.
-
-<p class="klein">Quelle: die Website von Golden Butterfly Gym (Dezember 2026).</p>
 
 ## Häufige Fragen
 

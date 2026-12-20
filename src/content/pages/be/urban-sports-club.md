@@ -26,7 +26,7 @@ Urban Sports Club is een sportpas met een vaste prijs per maand. Met je abonneme
 | **Steden** | Brussel en andere Belgische steden |
 | **In het buitenland** | <span class="ja" aria-hidden="true">✓</span> Partnerlocaties in meerdere Europese landen |
 
-<p class="klein">Bron: urbansportsclub.com, prijzen van het maandabonnement in Brussel (november 2026). Prijzen kunnen per stad verschillen. Check altijd de actuele prijzen op hun site.</p>
+<p class="klein">Prijzen kunnen per stad verschillen.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://urbansportsclub.com/fr/prices/bruxelles?duration=monthly">Actuele prijzen op urbansportsclub.com</a>
@@ -92,7 +92,7 @@ Alle steden en locaties staan op urbansportsclub.com.
 
 Urban Sports Club heeft partnerlocaties in Duitsland, België, Spanje, Frankrijk, Nederland en Portugal. Op reis gebruik je je abonnement ter plekke, afhankelijk van je abonnement. Prijzen en aanbod verschillen per land en stad.
 
-<p class="klein">Bron: urbansportsclub.com (november 2026). Het aanbod kan veranderen.</p>
+<p class="klein">Het aanbod kan veranderen.</p>
 
 <h2 id="opzeggen">Opzeggen</h2>
 

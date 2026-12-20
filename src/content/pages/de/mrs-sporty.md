@@ -29,8 +29,6 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit über 250 Clubs in Europa.
 | **Öffnungszeiten** | Fast alle Clubs täglich von 6 bis 22 Uhr |
 | **Startkosten** | Manche Clubs berechnen einmalig einen Initialservice |
 
-<p class="klein">Quelle: <a href="https://www.mrssporty.de/preise-angebote/">mrssporty.de/preise-angebote</a> (Dezember 2026).</p>
-
 <h2 id="training">So trainierst du bei Mrs.Sporty</h2>
 
 - **daily30:** Training in einer kleinen Gruppe, 30 Minuten

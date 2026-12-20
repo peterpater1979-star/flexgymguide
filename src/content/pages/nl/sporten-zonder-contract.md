@@ -55,8 +55,6 @@ Naast het jaarabonnement heeft Basic-Fit Flex, zonder minimale looptijd: € 9,9
 
 Bij alle Flex-abonnementen betaal je eenmalig € 19,99 inschrijfkosten, en de welkomstacties voor jaarabonnementen gelden er niet voor. Groepslessen zijn inbegrepen in clubs die ze aanbieden. Opzeggen doe je via Mijn Basic-Fit, de app of de zuil in de club.
 
-<p class="klein">Bron: basic-fit.com/nl-nl/prijs (oktober 2026). Controleer de actuele prijs altijd bij Basic-Fit.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/basic-fit/">Alles over Basic-Fit</a>
 </div>

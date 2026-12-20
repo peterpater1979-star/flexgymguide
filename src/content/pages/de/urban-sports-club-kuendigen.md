@@ -41,7 +41,7 @@ Eine monatliche Mitgliedschaft bei Urban Sports Club kündigst du spätestens 3 
 
 Mit einer monatlichen Mitgliedschaft kannst du insgesamt 1 bis 6 volle Monate pausieren. Die Pause beginnt mit dem nächsten Abrechnungszeitraum. Beantrage sie spätestens einen Werktag vor dem Ende des laufenden Zeitraums. Eine Mitgliedschaft für 1 oder 2 Jahre kannst du nicht pausieren.
 
-<p class="klein">Quellen: <a href="https://urbansportsclub.com/de/terms-of-service">Mitgliedschaftsbedingungen von Urban Sports Club</a> (Stand 26. August 2024) und ihre Preisseite für Berlin (November 2026). Prüf die aktuellen Bedingungen immer bei Urban Sports Club.</p>
+<p class="klein">August 2024) und ihre Preisseite für Berlin (November 2026).</p>
 
 <h2 id="alternativen">Und jetzt? Flexible Alternativen</h2>
 

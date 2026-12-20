@@ -99,7 +99,7 @@ Sim, entre outros nos Estados Unidos, Japão, Austrália e Singapura. A lista co
 
 </details>
 
-<p class="klein">Fonte: <a href="https://help.classpass.com/hc/en-us/articles/205433735">centro de ajuda do ClassPass sobre viagens</a> e <a href="https://help.classpass.com/hc/en-us/articles/207942743">a política de cancelamento</a> (setembro de 2026). As regras podem mudar; a app mostra o que se aplica agora.</p>
+<p class="klein">As regras podem mudar; a app mostra o que se aplica agora.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/pt/creditos-classpass/">Os créditos ClassPass</a>

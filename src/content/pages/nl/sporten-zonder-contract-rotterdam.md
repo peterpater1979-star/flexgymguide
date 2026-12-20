@@ -79,13 +79,13 @@ Zo zag City One er in december 2026 uit bij SportCity Rotterdam Conradstraat, pe
 
 Het inschrijfgeld is normaal € 9,99. City Plus is iets duurder; andere clubs kunnen ook duurder zijn. Wil je eerst proberen? Bij de club kun je ook een dagpas aanvragen.
 
-<p class="klein">Bron: sportcity.nl/lidmaatschap en de inschrijfpagina voor Rotterdam Conradstraat (december 2026). Controleer de actuele prijs altijd bij SportCity. Opzeggen: zie <a href="/nl/sportcity-opzeggen/">SportCity opzeggen</a>.</p>
+<p class="klein">Opzeggen: zie <a href="/nl/sportcity-opzeggen/">SportCity opzeggen</a>.</p>
 
 <h2 id="big-gym">BigGym Flex: elke 4 weken opzegbaar</h2>
 
 BigGym heeft een grote gym in Rotterdam, met kracht, cardio, een HYROX-zone en groepslessen, en je traint in alle 16 BigGyms in Nederland. Met Unlimited Flex betaal je € 45 per 4 weken en zeg je elke 4 weken op, in de BigGym-app. Met een contract van 1 tot 3 jaar betaal je € 30 tot € 35. Daarbij komt eenmalig € 10 activatie. Eerst proberen? Een dagpas kost € 10.
 
-<p class="klein">Bron: biggym.com (november 2026). Meer in <a href="/nl/big-gym/">Alles over BigGym</a>.</p>
+<p class="klein">Meer in <a href="/nl/big-gym/">Alles over BigGym</a>.</p>
 
 ## Veelgestelde vragen
 

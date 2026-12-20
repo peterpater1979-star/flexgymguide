@@ -85,7 +85,7 @@ Toimii, muun muassa Yhdysvalloissa, Japanissa, Australiassa ja Singaporessa. Kok
 
 </details>
 
-<p class="klein">Lähde: <a href="https://help.classpass.com/hc/en-us/articles/205433735">ClassPassin ohjekeskus matkustamisesta</a> ja <a href="https://help.classpass.com/hc/en-us/articles/207942743">peruutusehdot</a> (syyskuu 2026). Säännöt voivat muuttua; sovelluksesta näet, mikä on voimassa nyt.</p>
+<p class="klein">Säännöt voivat muuttua; sovelluksesta näet, mikä on voimassa nyt.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fi/classpass-krediitit/">ClassPass-krediitit selitettynä</a>

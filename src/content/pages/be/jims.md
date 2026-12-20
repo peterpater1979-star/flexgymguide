@@ -26,8 +26,6 @@ Jims is een Belgische sportschoolketen met meer dan 75 clubs in België. Je kies
 | **Inschrijfkosten** | € 50 bij doorlopend en flexibel; geen bij prepaid |
 | **Proberen** | <span class="ja" aria-hidden="true">✓</span> Eén gratis probeerdag per jaar |
 
-<p class="klein">Bron: <a href="https://www.jims.be/nl/tarieven">jims.be/nl/tarieven</a> (december 2026). Controleer de actuele prijs altijd bij Jims.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.jims.be/">Naar de website van Jims</a>
 </div>

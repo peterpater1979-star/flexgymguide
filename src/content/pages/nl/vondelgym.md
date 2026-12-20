@@ -25,7 +25,7 @@ Vondelgym is een sportschool met drie gyms in Amsterdam: bij het Vondelpark, bij
 | **Student** | <span class="ja" aria-hidden="true">✓</span> € 46,50 per 4 weken, overdag |
 | **Zonder lidmaatschap** | <span class="ja" aria-hidden="true">✓</span> Dagpas € 19,50, weekpas € 62, maandpas € 138 |
 
-<p class="klein">Bron: vondelgym.nl, de veelgestelde vragen, de pagina's van de gyms en de algemene voorwaarden (november 2026). Waar de Nederlandse en Engelse site verschillen, staat hier de hoogste prijs. Controleer de actuele prijs altijd bij Vondelgym.</p>
+<p class="klein">Waar de Nederlandse en Engelse site verschillen, staat hier de hoogste prijs.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.vondelgym.nl/">Naar de website van Vondelgym</a>

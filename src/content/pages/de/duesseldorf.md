@@ -334,8 +334,6 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **In der Kö Galerie** · RED<br><span class="klein">Königsallee 60</span> | Wellness mit Sauna, Dampfbad und Massage, EGYM-Bereich, Performance Area, über 40 Kurse pro Woche (u. a. Zumba, Pilates, Yoga, BoxCamp, LES MILLS) |
 | **Holthausen** · RED<br><span class="klein">Bonner Straße 29</span> | Wellness mit Sauna, Dampfbad und Solarium, große Trainingsfläche, EGYM-Bereich, Functional Training Area, mehr als 20 Kurse pro Woche (u. a. Bodypump, RückenFit, Yoga, Zumba), kostenlose Parkplätze |
 
-<p class="klein">Quelle: fitnessfirst.de (November 2026). Prüfe die aktuellen Angaben immer beim Club.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>

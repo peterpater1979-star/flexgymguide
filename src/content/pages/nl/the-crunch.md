@@ -26,8 +26,6 @@ The Crunch is een fitness- en healthclub met één club, aan de Vlierweg in Amst
 | **Zonder abonnement** | <span class="ja" aria-hidden="true">✓</span> Dagkaart € 20, 10x-kaart € 160 |
 | **Openingstijden** | Ma-vr 7.00-22.00 uur, za-zo 8.00-19.00 uur |
 
-<p class="klein">Bron: thecrunch.nl, de pagina's over lidmaatschappen en de gratis proefles, en de algemene voorwaarden (november 2026). Controleer de actuele prijs altijd bij The Crunch.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.thecrunch.nl/gratis-proefles/">Gratis proefles</a>
 </div>

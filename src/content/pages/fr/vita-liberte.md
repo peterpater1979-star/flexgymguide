@@ -27,7 +27,7 @@ Vita Liberté est un réseau de salles de sport en franchise, avec l’envie de 
 | **Accès** | Toutes les salles Vita Liberté |
 | **Pause** | Gel des prélèvements 28 jours de suite par an, sans justificatif (dans le Welcome Pack) |
 
-<p class="klein">Source : <a href="https://www.vitaliberte.fr/salles-de-sport/">vitaliberte.fr</a> (novembre 2026), sans les offres temporaires. Vita Liberté est un réseau de franchises indépendantes : les prix et les prestations peuvent changer d’un club à l’autre, et les tarifs sont différents en Corse et en Guyane. Vérifie toujours le prix de ton club.</p>
+<p class="klein">Vita Liberté est un réseau de franchises indépendantes : les prix et les prestations peuvent changer d’un club à l’autre, et les tarifs sont différents en Corse et en Guyane.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.vitaliberte.fr/salles-de-sport/">Voir le site de Vita Liberté</a>

@@ -24,8 +24,6 @@ Nordic Wellness är en svensk gymkedja med över 400 klubbar, från norr till s�
 | **Bindningstid** | Beror på medlemskapet; se Nordic Wellness |
 | **Gruppträning** | <span class="ja" aria-hidden="true">✓</span> Ja |
 
-<p class="klein">Källa: <a href="https://www.nordicwellness.se/">nordicwellness.se</a> (oktober 2026). Kontrollera alltid aktuellt pris och villkor hos Nordic Wellness.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.nordicwellness.se/">Gå till webbplatsen för Nordic Wellness</a>
 </div>

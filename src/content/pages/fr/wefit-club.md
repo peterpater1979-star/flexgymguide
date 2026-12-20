@@ -29,7 +29,7 @@ Wefit.club est un réseau de 57 salles de sport en franchise, surtout dans l’O
 | **Clubs** | 57, surtout en Pays de la Loire et en Bretagne |
 | **Préavis** | 8 semaines |
 
-<p class="klein">Source : <a href="https://wefit.club/">wefit.club</a> et conditions générales (novembre 2026), sans les offres temporaires. Wefit.club est un réseau de franchises : les prix peuvent changer d’un club à l’autre. Vérifie toujours le prix de ton club.</p>
+<p class="klein">Wefit.club est un réseau de franchises : les prix peuvent changer d’un club à l’autre.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://wefit.club/nos-clubs-wefit/">Voir le site de Wefit.club</a>

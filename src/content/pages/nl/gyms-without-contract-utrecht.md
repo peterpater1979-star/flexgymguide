@@ -73,13 +73,13 @@ This is what City One cost in December 2026 at SportCity Utrecht Westerdijk, per
 
 The joining fee is normally €9.99. Prices differ a lot per club: at Utrecht Wonderwoods, City Plus Flex cost €69.99 in October, and at Amsterdam Lijnbaansgracht City One Flex costs €42.99 per 4 weeks. Check your club's price on the SportCity website. Want to try first? You can ask the club for a day pass.
 
-<p class="klein">Source: sportcity.nl/lidmaatschap and the sign-up pages for Utrecht Westerdijk and Amsterdam Lijnbaansgracht (December 2026) and Utrecht Wonderwoods (October 2026). Always check the current price with SportCity. Cancelling: see <a href="/nl/cancel-sportcity/">Cancelling SportCity</a>.</p>
+<p class="klein">Cancelling: see <a href="/nl/cancel-sportcity/">Cancelling SportCity</a>.</p>
 
 <h2 id="big-gym">BigGym Flex: cancel every 4 weeks</h2>
 
 BigGym has a large gym in Utrecht, with weights, cardio, a HYROX zone and group classes, and you can train at all 16 BigGyms in the Netherlands. Unlimited Flex costs €45 per 4 weeks and you cancel every 4 weeks, in the BigGym app. With a 1 to 3 year contract you pay €30 to €35. You also pay a one-off €10 activation fee. Want to try first? A day pass costs €10.
 
-<p class="klein">Source: biggym.com (November 2026). More in <a href="/nl/big-gym/">Alles over BigGym</a> (in Dutch).</p>
+<p class="klein">More in <a href="/nl/big-gym/">Alles over BigGym</a> (in Dutch).</p>
 
 ## Frequently asked questions
 

@@ -27,7 +27,7 @@ Planète Fitness est un réseau de salles de sport à petit prix, avec 22 clubs 
 | **Horaires** | 7 jours sur 7, de 5h à 23h |
 | **Préavis** | 8 semaines, par lettre recommandée ou en ligne |
 
-<p class="klein">Source : <a href="https://www.planetefitness.com/">planetefitness.com</a> (novembre 2026), prix du club de Caen – Carpiquet, sans les offres temporaires. Les prix peuvent changer d’un club à l’autre. Vérifie toujours le prix de ton club.</p>
+<p class="klein">Les prix peuvent changer d’un club à l’autre.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.planetefitness.com/">Voir le site de Planète Fitness</a>

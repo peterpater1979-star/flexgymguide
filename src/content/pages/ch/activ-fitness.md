@@ -26,8 +26,6 @@ Activ Fitness ist eine Schweizer Fitnesskette der movemi AG mit über 120 Studio
 | **Probetraining** | <span class="ja" aria-hidden="true">✓</span> Kostenlos, bis 60 Minuten |
 | **Im Ausland** | <span class="nee" aria-hidden="true">✗</span> Nur in der Schweiz |
 
-<p class="klein">Quelle: <a href="https://www.activfitness.ch/abofinder/">activfitness.ch/abofinder</a>, Abo-Übersicht, FAQ und AGB von Activ Fitness (November 2026). Prüfe den aktuellen Preis immer bei Activ Fitness.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.activfitness.ch/">Zur Website von Activ Fitness</a>
 </div>

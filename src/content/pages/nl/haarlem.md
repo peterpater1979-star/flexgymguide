@@ -171,8 +171,6 @@ SportCity heeft 4 clubs in Haarlem: Raaks, Spaarneboog, Westergracht en Schalkwi
 
 Het inschrijfgeld is normaal € 9,99. De prijs verschilt flink per club: bij Haarlem Raaks was City One Flex in oktober 2026 € 64,99 per 4 weken. Meer in [Alles over SportCity](/nl/sportcity/).
 
-<p class="klein">Bron: de inschrijfpagina's van SportCity Haarlem Westergracht (december 2026) en Raaks (oktober 2026). Controleer de actuele prijs altijd bij SportCity.</p>
-
 <div id="basic-fit" class="aanbieder">
 
 <p class="kicker">Sportschoolketen</p>

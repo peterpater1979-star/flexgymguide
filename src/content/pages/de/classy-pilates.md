@@ -25,8 +25,6 @@ Classy Pilates ist ein Boutique-Studio für Reformer Pilates in Frankfurt am Mai
 | **Mitgliedschaft** | Mindestlaufzeit 1, 6 oder 12 Monate, Preis: frag nach |
 | **Kurs absagen** | Bis 12 Stunden vor Kursbeginn |
 
-<p class="klein">Quelle: classypilates.de, die Startseite und die AGB (November 2026). Prüfe den aktuellen Preis immer bei Classy Pilates.</p>
-
 <h2 id="kurse">Reformer, Powerformer und mehr</h2>
 
 <div class="kolommen">
@@ -81,8 +79,6 @@ Aktuelle Zeiten siehst du bei der Buchung auf der Website von Classy Pilates. Me
 <h2 id="kuendigen">Kündigen und Stornieren</h2>
 
 Eine Mitgliedschaft hat eine Mindestlaufzeit von 1, 6 oder 12 Monaten und verlängert sich danach automatisch um dieselbe Zeit. Laut AGB kündigst du spätestens am dritten Werktag eines Monats zum Monatsende, und zwar schriftlich im Original per Post. Mündlich, telefonisch, per E-Mail oder per Fax geht es nach den AGB nicht. Eine außerordentliche Kündigung ist zum Beispiel bei Umzug von mehr als 50 km oder bei Schließung des Studios möglich, bei Krankheit oder Schwangerschaft mit Attest. Einen Kurs sagst du bis 12 Stunden vorher ab, sonst wird er von deiner Karte abgezogen. Willst du dich gar nicht binden, kauf eine Karte. Bei Online-Käufen gilt ein Widerrufsrecht von 14 Tagen. Die vollständigen Bedingungen stehen in den AGB auf classypilates.de.
-
-<p class="klein">Quelle: AGB von Classy Pilates (Terms and Conditions), November 2026.</p>
 
 <h2 id="rechnen">Was kostet ein Kurs je nach Karte?</h2>
 

@@ -37,8 +37,6 @@ clever fit-Studios werden von Franchisepartnern geführt. Deshalb kündigst du b
 - **Nach der Erstlaufzeit.** Bei Verträgen seit März 2022 verlängert sich ein Vertrag nicht mehr um ein ganzes Jahr. Du kannst dann jederzeit mit einem Monat Frist kündigen.
 - **Umzug.** Was bei einem Umzug gilt, liest du in [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
 
-<p class="klein">Quelle: <a href="/de/clever-fit/">unsere Seite über clever fit</a> (November 2026). Weil jedes Studio eigene Bedingungen hat, prüf sie immer in deinem Vertrag und bei deinem Studio.</p>
-
 <h2 id="alternativen">Und jetzt? Flexible Alternativen</h2>
 
 Hörst du auf, weil du mehr Abwechslung willst oder dich nicht mehr binden möchtest? Das sind Möglichkeiten ohne lange Laufzeit:

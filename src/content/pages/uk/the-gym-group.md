@@ -47,14 +47,14 @@ The Gym Group has over 260 low-cost gyms across the UK. Monthly memberships have
 | **Price per month, Kingston** | £18.99 | £25.99 | £33.99 |
 | **Joining fee** | £10 (Alperton), £15 (Kingston) | £10 / £15 | £10 / £15 |
 | **Classes included** | <span class="ja" aria-hidden="true">✓</span> Yes | <span class="ja" aria-hidden="true">✓</span> Yes | <span class="ja" aria-hidden="true">✓</span> Yes |
-| **Opening hours** | Quieter hours only | 24/7 at most gyms | 24/7 at most gyms |
+| **Opening hours** | Quieter hours only, set per gym | 24/7 at most gyms | 24/7 at most gyms |
 | **Other gyms** | <span class="nee" aria-hidden="true">✗</span> Home gym only | <span class="nee" aria-hidden="true">✗</span> Home gym only | <span class="ja" aria-hidden="true">✓</span> Multi-gym access |
 | **Guest passes** | <span class="nee" aria-hidden="true">✗</span> No | <span class="nee" aria-hidden="true">✗</span> No | <span class="ja" aria-hidden="true">✓</span> Yes |
 | **Free freeze** | <span class="nee" aria-hidden="true">✗</span> No | <span class="nee" aria-hidden="true">✗</span> No | <span class="ja" aria-hidden="true">✓</span> One month a year |
 | **Fiit workouts and plans** | <span class="nee" aria-hidden="true">✗</span> No | <span class="nee" aria-hidden="true">✗</span> No | <span class="ja" aria-hidden="true">✓</span> Yes |
 | **Body composition tracking** | <span class="nee" aria-hidden="true">✗</span> No | <span class="nee" aria-hidden="true">✗</span> No | <span class="ja" aria-hidden="true">✓</span> Where available |
 
-Off-peak means Monday to Friday before 4 p.m. and after 8 p.m., and all day at the weekend.
+The Gym Group doesn't publish one set of Off-peak hours: they depend on your gym. You find them on the page of your gym, under opening hours. Off-peak is only offered at some gyms, and your PIN and app QR code only work during those hours. If you want to train at any time the gym is open, choose Standard or Ultimate.
 
 You pay monthly or choose a Saver plan: 9 or 12 months paid up front, or in 3 instalments. Monthly memberships have a joining fee; Saver plans don't. An Ultimate Saver at Alperton costs £259 for 9 months or £339 for 12 months; at Kingston £289 or £369 (about £30.75 a month).
 
@@ -221,6 +221,13 @@ It depends on the gym. At Alperton (London) Off-peak costs £17.99, Standard £2
 </details>
 
 <details>
+<summary>What are the Off-peak hours at The Gym Group?</summary>
+
+It depends on your gym. The hours are set per gym and you find them on the gym's page under opening hours. Off-peak is only offered at some gyms, so check what is available at yours before you join.
+
+</details>
+
+<details>
 <summary>Can I use every gym?</summary>
 
 Only with Ultimate. Off-peak and Standard give access to your home gym.
@@ -244,7 +251,7 @@ Yes, student Saver plans for 6, 9 or 12 months, paid up front without a joining 
 <details>
 <summary>Is The Gym Group open 24/7?</summary>
 
-Most gyms are, with Standard or Ultimate. Off-peak only gives access at quieter hours. Check the opening hours of your gym on the website.
+Most gyms are, with Standard or Ultimate. Off-peak only gives access during the quieter hours set for your gym. Check the opening hours on your gym's page on the website.
 
 </details>
 

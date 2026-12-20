@@ -85,8 +85,6 @@ No. ClassPass has no student discount. Some employers do offer ClassPass through
 
 </details>
 
-<p class="klein">Source: <a href="https://help.classpass.com/hc/en-us/articles/209629223">ClassPass Help Center</a> (January 2026) and the ClassPass sign-up pages for London, Salford and Ireland (October 2026). Rules can change, so always check the latest details when you sign up or in your account.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/guides/classpass-credits/">ClassPass credits explained</a>
 <a class="knop knop-rand" href="/guides/cancel-or-pause-classpass/">Cancel or pause ClassPass</a>

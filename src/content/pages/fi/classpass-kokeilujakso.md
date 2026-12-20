@@ -86,8 +86,6 @@ Ei ole. ClassPassilla ei ole opiskelija-alennusta. Jotkin työnantajat tarjoavat
 
 </details>
 
-<p class="klein">Lähde: <a href="https://help.classpass.com/hc/en-us/articles/209629223">ClassPassin ohjekeskus</a> (tammikuu 2026) ja ClassPassin rekisteröitymissivu Helsingille ja Tampereelle (lokakuu 2026). Säännöt voivat muuttua, joten tarkista ajantasaiset tiedot aina rekisteröityessäsi tai tililtäsi.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="/fi/classpass-krediitit/">ClassPass-krediitit selitettynä</a>
 <a class="knop knop-rand" href="/fi/classpass-irtisanominen/">Irtisanominen tai tauko</a>

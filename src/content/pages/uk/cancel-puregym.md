@@ -44,8 +44,6 @@ You can also cancel the direct debit with your bank, but allow 4 working days fo
 
 Depending on your membership, you may be able to freeze it, for free or at a cost. What applies to you is in the joining email PureGym sent you.
 
-<p class="klein">Source: <a href="https://www.puregym.com/terms-and-conditions/">PureGym gym user terms and conditions</a> (17 March 2026). Always check the current terms with PureGym.</p>
-
 <h2 id="alternatives">What next? Flexible alternatives</h2>
 
 Leaving because you want more variety, or a different gym? These options have no long contract:

@@ -26,7 +26,7 @@ Urban Sports Club est un pass sport avec un prix fixe par mois. Avec ton abonnem
 | **Villes** | Paris et de nombreuses autres villes en France |
 | **À l’étranger** | <span class="ja" aria-hidden="true">✓</span> Lieux partenaires dans 6 pays européens |
 
-<p class="klein">Source : urbansportsclub.com, prix à Paris (décembre 2026). Les prix peuvent varier selon la ville. Vérifie toujours les prix actuels sur leur site.</p>
+<p class="klein">Les prix peuvent varier selon la ville.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://urbansportsclub.com/fr/prices/paris?duration=monthly">Tarifs actuels sur urbansportsclub.com</a>
@@ -65,8 +65,6 @@ Avec Classic, tu paies 900 € par an au mois, 768 € avec l’abonnement d’u
 - À la fin, l’abonnement continue automatiquement au mois, au prix mensuel. Tu peux alors résilier avec 3 jours de préavis.
 
 Tu ne sais pas encore si tu vas tenir ? Commence au mois. Tu peux toujours passer à un abonnement d’un an ou de deux ans plus tard.
-
-<p class="klein">Source : urbansportsclub.com, prix et conditions à Paris (décembre 2026). Calcul FlexGymGuide. Vérifie toujours les prix actuels sur leur site.</p>
 
 <h2 id="comment-ca-marche">Comment ça marche</h2>
 
@@ -151,7 +149,7 @@ Toutes les villes et tous les lieux sont sur urbansportsclub.com.
 
 Urban Sports Club a des lieux partenaires dans 6 pays européens : l’Allemagne, la Belgique, l’Espagne, la France, les Pays-Bas et le Portugal. En voyage dans l’un de ces pays, tu utilises ton abonnement sur place, selon ta formule. Les prix et l’offre varient selon le pays et la ville.
 
-<p class="klein">Source : urbansportsclub.com (décembre 2026). L’offre peut évoluer.</p>
+<p class="klein">L’offre peut évoluer.</p>
 
 <h2 id="resilier">Résilier</h2>
 

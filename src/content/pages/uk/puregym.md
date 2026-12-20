@@ -25,7 +25,7 @@ PureGym is a budget gym chain with over 450 gyms across the UK, most of them ope
 | **Classes** | <span class="ja" aria-hidden="true">✓</span> Included at most gyms |
 | **Opening hours** | 24/7 at most gyms |
 
-<p class="klein">Source: <a href="https://www.puregym.com/">puregym.com</a> (December 2026). Prices differ per gym. Always check the current price with PureGym.</p>
+<p class="klein">Prices differ per gym.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.puregym.com/">Visit the PureGym website</a>
@@ -79,7 +79,7 @@ PureGym has gyms in Northern Ireland too, which is part of the UK: prices are in
 | **Coleraine** | £19.99 | £15 |
 | **Craigavon** | £36.99 | £15 |
 
-<p class="klein">Source: the PureGym gym finder (December 2026). Check the gym page for the current price. Looking for the Republic of Ireland? Read <a href="/ie/puregym/">PureGym Ireland</a>.</p>
+<p class="klein">Looking for the Republic of Ireland? Read <a href="/ie/puregym/">PureGym Ireland</a>.</p>
 
 <h2 id="classpass">PureGym or ClassPass?</h2>
 
