@@ -29,8 +29,6 @@ Holmes Place ist eine Kette von Premium-Fitnessclubs mit Standorten in mehreren 
 | **Mindestalter** | 18 Jahre bei der Online-Anmeldung |
 | **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Auch in Österreich, der Schweiz, Portugal und Griechenland |
 
-<p class="klein">Quelle: <a href="https://www.holmesplace.de/mitgliedschaften-und-preise">holmesplace.de, Mitgliedschaften und Preise</a> und Online-Anmeldung (Dezember 2026). Prüfe die aktuellen Preise immer bei Holmes Place.</p>
-
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.holmesplace.de/mitgliedschaften-und-preise">Preise bei Holmes Place</a>
 </div>
@@ -64,8 +62,6 @@ Holmes Place ist eine Kette von Premium-Fitnessclubs mit Standorten in mehreren 
 | Hamburger Meile | Bostelreihe 2, 22083 Hamburg |
 | Köln Am Gürzenich | Gürzenichstraße 6-16, 50667 Köln |
 | Lübeck Linden Arcaden | Fackenburger Allee 3-4, 23554 Lübeck |
-
-<p class="klein">Quelle: <a href="https://www.holmesplace.de/mitgliedschaften-und-preise">holmesplace.de</a> (Dezember 2026).</p>
 
 </details>
 
@@ -105,8 +101,6 @@ Die Preise unterscheiden sich pro Club. Holmes Place nennt sie als Durchschnitts
 **Was steckt in diesen Preisen?** Der Monatsbeitrag selbst liegt etwas niedriger, zum Beispiel 139,90 € bei Flexi in Berlin Gendarmenmarkt. Dazu kommen eine Servicepauschale von 34,90 € (nach dem ersten Monat und danach alle 6 Monate) und, wo es ihn gibt, der Handtuchservice für 59,90 € im Jahr (am Potsdamer Platz 89,90 €; in der Bismarckstraße gibt es keinen). Die Servicepauschale umfasst unter anderem einen Einstiegstermin mit Trainingsplan, Körperanalysen, eine Personal-Training-Stunde von 30 Minuten und Kontrolltermine. Nicht im Durchschnittspreis enthalten ist die einmalige **Anmeldegebühr von 199 €**. Laut AGB gehören außerdem Zusatzleistungen wie Umkleideschränke, Parken, Personal Training, Gastro und besonders ausgewiesene Kurs- und Trainingsformate nicht zum Mitgliedsbeitrag. Frag im Club, was bei dir extra kostet.
 
 In jeder Mitgliedschaft enthalten sind Pool, Sauna und Recovery Zone (wo es sie im Club gibt), die Kurse von Holmes Place und die Gym Classes auf der Trainingsfläche.
-
-<p class="klein">Quelle: <a href="https://www.holmesplace.de/mitgliedschaften-und-preise">holmesplace.de</a> und Online-Anmeldung für Berlin Gendarmenmarkt und Neue Welt (Dezember 2026). Holmes Place zeigt oft zeitlich begrenzte Angebote, zum Beispiel eine niedrigere Anmeldegebühr; die lassen wir hier weg.</p>
 
 <div class="fotobanner smal foto-holmes-place-2" role="img" aria-label="Yoga im Kursraum"><span class="fotocredit">Foto: Yan Krukov</span></div>
 
@@ -201,8 +195,6 @@ Beim Probetraining zeigt dir jemand vom Team den Club und berät dich zu den Mit
 1. **Such deinen Vertrag heraus.** Dort stehen Mindestlaufzeit und Startdatum. Hast du keine Kopie mehr, frag am Empfang deines Clubs.
 2. **Kündige über die Website** von Holmes Place, mindestens einen Monat vor dem Monatsende, zu dem du aufhören willst.
 3. **Lass dir die Kündigung bestätigen**, mit dem Enddatum. Prüf danach, dass keine Beiträge mehr abgebucht werden.
-
-<p class="klein">Quelle: <a href="https://www.holmesplace.de/agb">AGB von Holmes Place</a> (Dezember 2026).</p>
 
 </details>
 
