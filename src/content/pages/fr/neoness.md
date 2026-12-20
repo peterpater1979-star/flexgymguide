@@ -21,7 +21,7 @@ Neoness est une chaîne de salles de sport à petit prix, avec plus de 30 clubs,
 | **Type** | Salle de sport à petit prix, avec cours collectifs selon la formule |
 | **Clubs** | Environ 270 dans le réseau Neoness et Keepcool |
 | **Prix** | Dès 29,99 € toutes les 4 semaines (Access) |
-| **Engagement** | 52 semaines (Access et Prime), 6 mois (Platinum) |
+| **Engagement** | 52 semaines (Access), 56 semaines (Prime), 6 mois (Platinum) |
 | **Sans engagement** | <span class="ja" aria-hidden="true">✓</span> Prime dès 44,99 € toutes les 4 semaines, au club |
 | **Frais d’adhésion** | 49 €, plus 9,90 € par an pour l’entretien |
 | **En ligne** | <span class="ja" aria-hidden="true">✓</span> Plus de 500 cours en vidéo à la demande |
@@ -36,7 +36,7 @@ Neoness est une chaîne de salles de sport à petit prix, avec plus de 30 clubs,
 | Formule | Prix | Engagement | Ce que tu as en plus |
 | --- | --- | --- | --- |
 | **Access** | 29,99 € toutes les 4 semaines | 52 semaines | Accès aux clubs et vidéos à la demande |
-| **Prime** | 34,99 € toutes les 4 semaines | 52 semaines | Cours collectifs illimités, carte duo, pause vacances |
+| **Prime** | 34,99 € toutes les 4 semaines | 56 semaines | Cours collectifs illimités, carte duo, pause vacances |
 | **Prime sans engagement** | Dès 44,99 € toutes les 4 semaines | Aucun, préavis de 4 semaines | Comme Prime ; inscription au club |
 | **Platinum** | 199 € par mois | 6 mois | Tout Prime, plus une séance de coaching individuel par semaine |
 
@@ -59,6 +59,10 @@ Neoness a plus de 30 clubs, surtout à Paris et autour :
 </ul>
 
 Avec ton abonnement, tu vas aussi dans les salles Keepcool : voir [Keepcool](/fr/keepcool/).
+
+<h3 id="bastille">Neoness Paris 11 Bastille</h3>
+
+Le club est au 4/6 passage Louis Philippe (11e), à côté de la place de la Bastille, ouvert 7j/7 de 6h à 23h. Neoness annonce plus de 1 900 m² sur trois niveaux : un plateau de musculation de 420 m² avec 66 machines, en charges libres et guidées, un espace immersif de musculation, deux espaces cardio avec 70 machines, un espace cross training (kettlebells, TRX, jump box, battle rope) et un espace boxing. Il y a aussi un studio Bik’in, des séances de vélo en musique avec coach. Les vestiaires ont des douches et des casiers individuels. Si tu cherches surtout des squats et des fentes avec charges libres, demande à voir la zone de charges libres lors de la séance d’essai : le site ne détaille pas le matériel.
 
 <div class="fotobanner smal met-img h340" style="--pos: 35% 70%"><img src="/img/foto/neoness-vrouw-beenpers.webp" alt="Femme à la presse à cuisses dans une salle de sport sombre" width="1000" height="664" loading="lazy"><span class="fotocredit">Foto: Scott Webb</span></div>
 

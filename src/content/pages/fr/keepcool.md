@@ -38,7 +38,7 @@ Keepcool est une chaîne française de salles de sport, avec plus de 270 salles 
 | Formule | Prix | Engagement |
 | --- | --- | --- |
 | **Access** | 29,99 € toutes les 4 semaines, accès à toutes les salles et vidéos | 52 semaines |
-| **Prime** | 34,99 € toutes les 4 semaines, avec Small Groups illimités, carte duo et pause vacances | 52 semaines |
+| **Prime** | 34,99 € toutes les 4 semaines, avec Small Groups illimités, carte duo et pause vacances | 56 semaines |
 | **Sans engagement** | 44,99 € toutes les 4 semaines | Aucun |
 | **Platinium** | 159,20 € par mois, tout Prime plus une séance de coaching individuel par semaine | 6 mois |
 
@@ -95,10 +95,14 @@ Keepcool a des salles entre autres dans ces villes :
 
 Toutes les salles sont sur [keepcool.fr](https://www.keepcool.fr/nos-salles-de-sport).
 
+<h3 id="bastille">Keepcool Paris 4 Bastille</h3>
+
+La salle est au 12 rue du Petit Musc (4e), dans le Marais, entre les stations Sully-Morland et Bastille. Elle est ouverte 7j/7 de 6h à 23h, et l’accueil est tenu du lundi au samedi de 9h à 19h. Tu y trouves un espace cardio, un espace de renforcement, un studio de cours et des studios Bike (cycling), Trek et elliptique, avec les Small Groups. Access y coûte 34,99 € toutes les 4 semaines (5 € de plus que le tarif de base). Les vélos sont des vélos de cycling en cours collectif ; le site ne parle pas de vélos connectés pour Zwift. Pour la musculation avec charges libres, vérifie la zone de renforcement pendant ta séance d’essai.
+
 <h2 id="resilier">Suspendre et résilier</h2>
 
 - **Sans engagement** : tu résilies quand tu veux, avec un préavis de 4 semaines à partir du jour où Keepcool reçoit ta demande. Une période de 4 semaines commencée est due en entier.
-- **Avec engagement** : tu es engagé pour 52 semaines. Ensuite, ton abonnement continue par périodes de 4 semaines, et tu résilies avec un préavis de 4 semaines.
+- **Avec engagement** : tu es engagé pour 52 semaines (Access) ou 56 semaines (Prime). Ensuite, ton abonnement continue par périodes de 4 semaines, et tu résilies avec un préavis de 4 semaines.
 - **Partir plus tôt** : en cas d’incapacité médicale définitive, de déménagement ou de mutation à plus de 30 km d’une salle Keepcool, tu peux arrêter avant la fin de l’engagement. Envoie le justificatif (certificat médical, attestation de l’employeur ou justificatif de domicile) dans la semaine qui suit.
 - **Suspendre** : avec Pause Vacances, tu suspends ton abonnement jusqu’à 30 jours par an, sans justificatif. En cas de maladie ou d’absence de plus de 4 semaines, tu peux aussi suspendre, avec un justificatif.
 - **Changer de formule** : demande-le à un coach de ton club. Pour arrêter les avantages Prime pendant un engagement, tu attends la date de renouvellement de ton contrat.
