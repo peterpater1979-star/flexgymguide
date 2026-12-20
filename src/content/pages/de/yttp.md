@@ -12,7 +12,7 @@ kicker: "Anbieter: Boutique-Studio"
 
 <div class="fotobanner smal foto-yttp" role="img" aria-label="Reformer Pilates"></div>
 
-YTTP steht für „Your Transformation to Power“ und ist eine Boutique-Studiokette aus Köln. Du trainierst Reformer Pilates und Strength in kleinen, gut betreuten Kursen, in Berlin, Köln, Hamburg und Düsseldorf. Dazu gibt es Pilates- und Barre-Kurse und eine Academy für Ausbildungen. Gebucht wird flexibel: mit einer monatlich kündbaren Membership, mit Power Passes oder einzeln.
+YTTP steht für „Your Transformation to Power“ und ist eine Boutique-Studiokette. Du trainierst Reformer Pilates und Strength in kleinen, gut betreuten Kursen, in Berlin, Köln, Hamburg und Düsseldorf. Dazu gibt es Pilates- und Barre-Kurse und eine Academy für Ausbildungen. Gebucht wird flexibel: mit einer monatlich kündbaren Membership, mit Power Passes oder einzeln.
 
 <div class="knoppen">
 <a class="knop" href="https://www.yttp.de/" target="_blank" rel="noopener">Zur Website von YTTP</a>
