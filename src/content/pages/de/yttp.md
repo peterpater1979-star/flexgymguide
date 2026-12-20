@@ -140,7 +140,7 @@ Willst du dich gar nicht binden, kauf Einzelstunden oder Power Passes.
 <details open>
 <summary>Was kostet YTTP?</summary>
 
-Die Memberships kosten 65 € (S), 119 € (M) und 139 € (L) pro Monat. Eine Einzelstunde kostet 18 €. Alle Preise von November 2026, laut yttp.de.
+Die Memberships kosten 65 € (S), 119 € (M) und 139 € (L) pro Monat. Eine Einzelstunde kostet 18 €.
 
 </details>
 
