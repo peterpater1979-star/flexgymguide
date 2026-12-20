@@ -101,8 +101,6 @@ Weitere Studios und neue Eröffnungen siehst du auf der Website von YTTP. Die St
 
 Willst du dich gar nicht binden, kauf Einzelstunden oder Power Passes.
 
-<p class="klein">Die vollständigen Bedingungen stehen auf yttp.de.</p>
-
 <h2 id="rechnen">Was kostet ein Kurs je nach Variante?</h2>
 
 | Variante | Preis | Pro Kurs |
@@ -138,13 +136,6 @@ Willst du dich gar nicht binden, kauf Einzelstunden oder Power Passes.
 ## Häufige Fragen
 
 <details open>
-<summary>Was kostet YTTP?</summary>
-
-Die Memberships kosten 65 € (S), 119 € (M) und 139 € (L) pro Monat. Eine Einzelstunde kostet 18 €.
-
-</details>
-
-<details>
 <summary>Kann ich bei YTTP ohne Vertrag trainieren?</summary>
 
 Ja. Die Memberships sind monatlich kündbar, mit 7 Tagen Frist zum Monatsende, und du kannst auch einzelne Kurse oder Power Passes kaufen.
