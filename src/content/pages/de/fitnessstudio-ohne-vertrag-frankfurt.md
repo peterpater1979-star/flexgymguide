@@ -122,7 +122,7 @@ Frankfurt hat viele Reformer-Studios. Bei einigen kaufst du einzelne Kurse oder 
 | Studio | Ohne Vertrag | Mit Laufzeit |
 | --- | --- | --- |
 | **[Classy Pilates](/de/classy-pilates/)** (6 Reformer-Studios) | Einzelkurs 28 €, mit der 20er-Karte ab 19,95 € pro Kurs | Mitgliedschaft 1, 6 oder 12 Monate: frag nach |
-| **[Rostudios](/de/rostudios/)** (Reformer in Bornheim) | Pro Kurs | Unlimited 79 € im Monat, 12 Monate |
+| **[Rostudios](/de/rostudios/)** (Reformer in Bornheim) | Pro Kurs | Unlimited 79 € alle 28 Tage, 12 Monate |
 | **[Drops Barre](/de/drops-barre/)** (Barre) | Einzelstunde 20 € | Unlimited ab 89 € im Monat, 6 oder 12 Monate |
 
 Gehst du einmal pro Woche, ist eine Karte oft günstiger als ein Abo. Willst du verschiedene Studios ausprobieren, ist ClassPass eine Alternative.

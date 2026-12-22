@@ -122,7 +122,7 @@ FitX hat in Münster 2 Studios: Kinderhaus und Berg Fidel, alle 24 Stunden geöf
 
 <h3>Rostudios</h3>
 
-Rostudios hat in Münster ein Studio für Roform (City, Aegidiistraße), Reformer-Kurse ähnlich wie Pilates. Unlimited kostet 79 € pro Monat bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+Rostudios hat in Münster ein Studio für Roform (City, Aegidiistraße), Reformer-Kurse ähnlich wie Pilates. Unlimited kostet 79 € alle 28 Tage bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
@@ -190,7 +190,7 @@ Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 2 Clubs in M�
 | **[all inclusive Fitness](/de/all-inclusive-fitness/)** | Flex 49,95 €, mit 12 Monaten 39,95 €, mit 23 Monaten 34,95 € (zzgl. Pauschale), plus einmalig 45 € Starterpaket | Flex, 12 oder 23 Monate | 1 Studio |
 | **[McFit](/de/mcfit/)** | Flex 49,90 €, mit 24 Monaten 24,90 € | Flex, 12 oder 24 Monate | 1 Studio |
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 2 Studios: Kinderhaus und Berg Fidel |
-| **[Rostudios](/de/rostudios/)** | Unlimited 79 €, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 1 Reformer-Studio (City, Aegidiistraße) |
+| **[Rostudios](/de/rostudios/)** | Unlimited 79 € alle 28 Tage, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 1 Reformer-Studio (City, Aegidiistraße) |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 1 Studio |
 | **[clever fit](/de/clever-fit/)** | Je nach Studio | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio: Münster Süd |
 

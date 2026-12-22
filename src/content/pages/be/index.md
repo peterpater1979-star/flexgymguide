@@ -119,7 +119,7 @@ Belgische sportschoolketen met meer dan 80 clubs, met fitness en groepslessen me
 
 ### Rostudios
 
-Indoor cycling (Rocycle) en reformer (Roform) in Brussel, en reformer in Antwerpen. Unlimited € 79 per maand in Brussel, € 49 in Antwerpen, of per les.
+Indoor cycling (Rocycle) en reformer (Roform) in Brussel, en reformer in Antwerpen. Unlimited € 79 per 28 dagen in Brussel, € 49 per maand in Antwerpen, of per les.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/be/rostudios/">Alles over Rostudios</a>

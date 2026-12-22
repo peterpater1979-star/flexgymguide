@@ -120,7 +120,7 @@ Voordelige sportschoolketen met ongeveer 250 clubs in Nederland, veel daarvan da
 
 ### Trainmore
 
-Een lidmaatschap met gym en groepslessen in 53 clubs in heel Nederland. Met een contract krijg je €1 korting per workout, dus hoe vaker je gaat, hoe minder je betaalt.
+Een lidmaatschap met gym en groepslessen in 56 clubs in heel Nederland. Je krijgt € 1 korting per workout, ook met Flex, dus hoe vaker je gaat, hoe minder je betaalt.
 
 
 <div class="infoblok">
@@ -193,7 +193,7 @@ Kleine sportscholen die dag en nacht open zijn, onder meer in Amsterdam, Rotterd
 
 ### Rostudios
 
-Indoor cycling (Rocycle) en reformer (Roform) in Amsterdam, Rotterdam, Den Haag, Utrecht en Groningen. Unlimited € 79 per maand, of per les.
+Indoor cycling (Rocycle) en reformer (Roform) in Amsterdam, Rotterdam, Den Haag, Utrecht en Groningen. Unlimited € 79 per 28 dagen, of per les.
 
 
 <div class="infoblok">

@@ -137,7 +137,7 @@ Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Frankfurt: 1
 
 <h3>Rostudios</h3>
 
-Rostudios hat in Bornheim ein Studio für Roform, Reformer-Kurse ähnlich wie Pilates. Unlimited kostet 79 € pro Monat bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+Rostudios hat in Bornheim ein Studio für Roform, Reformer-Kurse ähnlich wie Pilates. Unlimited kostet 79 € alle 28 Tage bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
@@ -339,7 +339,7 @@ Jeder Club ist ein RED-Club oder ein BLACK-Club. Mit einer BLACK-Mitgliedschaft 
 | **[ELEMENTS](/de/elements/)** | 24 Monate: 104 €, 1 Monat: 139 €, plus einmalig 69 € Startpaket | 1, 7, 14 oder 24 Monate | 2 Studios (Eschenheimer Turm, Henninger Turm), dazu 1 in Eschborn |
 | **[Basic-Fit](/de/basic-fit/)** | Ab 24,99 € pro 4 Wochen, Flex 9,99 € mehr | 52 Wochen oder Flex | 2 Clubs |
 | **[Drops Barre](/de/drops-barre/)** | Unlimited ab 89 €, Einzelstunde 20 € | 6 oder 12 Monate, oder pro Kurs ohne Vertrag | 1 Studio (Barre) |
-| **[Rostudios](/de/rostudios/)** | Unlimited 79 €, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 1 Reformer-Studio (Bornheim) |
+| **[Rostudios](/de/rostudios/)** | Unlimited 79 € alle 28 Tage, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 1 Reformer-Studio (Bornheim) |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 3 Studios |
 | **[clever fit](/de/clever-fit/)** | Je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn) | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio (Höchst) |
 | **[Classy Pilates](/de/classy-pilates/)** | Karten ab 19,95 € pro Kurs (20er-Karte), Einzelkurs 28 €, Mitgliedschaft: frag nach | Karten ohne Vertrag, Mitgliedschaft 1, 6 oder 12 Monate | 6 Reformer-Studios |

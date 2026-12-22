@@ -383,7 +383,7 @@ Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 4 Studios |
 | **[Basic-Fit](/de/basic-fit/)** | Ab 24,99 € pro 4 Wochen, Flex 9,99 € mehr | 52 Wochen oder Flex | 2 Clubs |
 | **[Drops Barre](/de/drops-barre/)** | Unlimited ab 89 €, Einzelstunde 20 € | 6 oder 12 Monate, oder pro Kurs ohne Vertrag | 1 Studio (Barre) |
-| **[Rostudios](/de/rostudios/)** | Unlimited 79 €, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 2 Studios (Rocycle und Roform) |
+| **[Rostudios](/de/rostudios/)** | Unlimited 79 € alle 28 Tage, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 2 Studios (Rocycle und Roform) |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 7 Studios |
 | **[clever fit](/de/clever-fit/)** | Je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn) | Meist monatlich kündbar oder 6 bis 24 Monate | Mehrere Studios |
 | **[body + soul](/de/body-and-soul/)** | Auf Anfrage, 1 Monat inkl. Startgebühr 143 € | 1, 12 oder 18 Monate | 9 Centers |

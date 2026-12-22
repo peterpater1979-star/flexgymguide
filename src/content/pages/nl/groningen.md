@@ -78,7 +78,7 @@ Voordelige sportschoolketen met 6 clubs in Groningen, veel dag en nacht open. Va
 
 ### Trainmore
 
-Eigen clubs met gym en groepslessen: 2 in Groningen, 53 in heel Nederland. Bij Munnekeholm vanaf € 48 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar. Met een contract krijg je € 1 korting per workout.
+Eigen clubs met gym en groepslessen: 2 in Groningen, 56 in heel Nederland. Bij Munnekeholm vanaf € 48 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar. Je krijgt € 1 korting per workout, ook met Flex.
 
 [Bekijk Trainmore](/nl/trainmore/)
 

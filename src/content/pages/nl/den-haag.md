@@ -64,7 +64,7 @@ Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Neder
 
 ### Trainmore
 
-Eigen clubs met gym en groepslessen: 3 in Den Haag, 53 in heel Nederland. Bij Dagelijkse Groenmarkt vanaf € 52 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar. Met een contract krijg je € 1 korting per workout.
+Eigen clubs met gym en groepslessen: 3 in Den Haag, 56 in heel Nederland. Bij Dagelijkse Groenmarkt vanaf € 52 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar. Je krijgt € 1 korting per workout, ook met Flex.
 
 [Bekijk Trainmore](/nl/trainmore/)
 
