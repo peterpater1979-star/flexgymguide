@@ -76,6 +76,8 @@ Met een paar goedkope spullen train je ook op je kamer, bijvoorbeeld op dagen da
 
 <p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt! Als Amazon-partner verdienen wij aan in aanmerking komende aankopen.</p>
 
+<p class="klein commissie">Voor sportkleding of andere spullen kun je ook terecht bij [Decathlon](/go/decathlon-nl/). Ook hier krijgen wij een kleine commissie als je iets koopt, zonder extra kosten voor jou.</p>
+
 <h2 id="tips">Tips</h2>
 
 1. **Vraag naar studentenkorting.** Sommige sportscholen hebben die, vaak op vertoon van je studentenkaart.

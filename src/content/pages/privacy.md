@@ -20,7 +20,7 @@ Peter Pater, Leuvenstraat 134, 1066 HD Amsterdam, the Netherlands, [info@flexgym
 - **Statistics.** We count visits with Cloudflare Web Analytics. It sets no cookies and does not identify you: it only counts page views, the page you came from, your country and the type of device ([Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/)). We use no tracking cookies on this site.
 - **Contact form.** Your name, email address and message, only to answer you. Stored by Netlify Forms and deleted within 12 months.
 - **Tip form.** Your tip, and your name and email address if you fill them in, only to improve the site and, if you ask, to reply. Stored by Netlify Forms and deleted within 12 months.
-- **Affiliate links.** Links that start with /go/ take you to a provider via an affiliate network (currently Tradedoubler, Daisycon, Awin and Amazon). Those networks and the provider may set cookies on their own websites to record that you came from us. Their own privacy policies apply.
+- **Affiliate links.** Links that start with /go/ take you to a provider via an affiliate network (currently Tradedoubler, Daisycon, Awin, Odyssey Partnerships and Amazon). Those networks and the provider may set cookies on their own websites to record that you came from us. Their own privacy policies apply.
 
 ## Cookies
 
@@ -48,7 +48,7 @@ FlexGymGuide plaatst alleen cookies als je daar toestemming voor geeft. Klik je 
 
 **Google Analytics:** Nur wenn du im Cookie-Banner auf „Akzeptieren“ klickst, nutzen wir Google Analytics 4 (Google Ireland Limited), um zu sehen, welche Seiten besucht werden. Google setzt dann Analyse-Cookies (_ga, _ga_LHXMGHHKH2) und erhält deine IP-Adresse und Nutzungsdaten, die auch außerhalb der EU verarbeitet werden können. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 TDDDG). Ohne Einwilligung oder bei Ablehnung wird Google Analytics nicht geladen und es werden keine Cookies gesetzt. Du kannst deine Wahl jederzeit über „Cookie-Einstellungen“ im Footer ändern oder widerrufen ([Datenschutzerklärung von Google](https://policies.google.com/privacy)).
 
-**Cookies:** FlexGymGuide setzt selbst nur mit deiner Einwilligung Cookies (siehe Google Analytics). Bei Klick auf einen Affiliate-Link (/go/) können das Affiliate-Netzwerk (derzeit Tradedoubler, Daisycon, Awin und Amazon) und der Anbieter auf ihren eigenen Websites Cookies setzen.
+**Cookies:** FlexGymGuide setzt selbst nur mit deiner Einwilligung Cookies (siehe Google Analytics). Bei Klick auf einen Affiliate-Link (/go/) können das Affiliate-Netzwerk (derzeit Tradedoubler, Daisycon, Awin, Odyssey Partnerships und Amazon) und der Anbieter auf ihren eigenen Websites Cookies setzen.
 
 **Deine Rechte:** Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren.
 

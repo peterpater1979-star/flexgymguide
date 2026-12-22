@@ -90,6 +90,8 @@ Mis je nog iets? Via deze links zoek je direct bij Amazon.nl:
 
 <p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt! Als Amazon-partner verdienen wij aan in aanmerking komende aankopen.</p>
 
+<p class="klein commissie">Sportspullen kun je ook bij [Decathlon](/go/decathlon-nl/) bekijken. Ook hier krijgen wij een kleine commissie als je iets koopt, zonder extra kosten voor jou.</p>
+
 <h2 id="proberen">Verschillende studio's proberen</h2>
 
 Weet je nog niet welke training bij je past? Met een sportpas zoals ClassPass probeer je yoga, boksen en spinning bij verschillende studio's voordat je kiest. Liever één vaste plek? Bij Trainmore plan je een gratis proefles.
