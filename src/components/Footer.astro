@@ -4,7 +4,6 @@ import menu from '../data/menu.json';
 const { lang = 'en' } = Astro.props as { lang?: Lang };
 const t = teksten[lang];
 const landenKop = { nl: 'Landen', de: 'Länder', en: 'Countries', fr: 'Pays', es: 'Países', pt: 'Países', da: 'Lande', sv: 'Länder', nb: 'Land', fi: 'Maat' }[lang];
-const cookieLabel = { nl: 'Cookie-instellingen', de: 'Cookie-Einstellungen', en: 'Cookie settings', fr: 'Paramètres des cookies', es: 'Configuración de cookies', pt: 'Definições de cookies', da: 'Cookieindstillinger', sv: 'Cookieinställningar', nb: 'Informasjonskapsler', fi: 'Evästeasetukset' }[lang];
 const year = new Date().getFullYear();
 ---
 <footer>
@@ -20,7 +19,7 @@ const year = new Date().getFullYear();
   </nav>
   <nav class="balk" aria-label="Footer">
     <div class="wrap balk-in">
-      <ul>{t.footer.map((m) => <li><a href={m.href}>{m.label}</a></li>)}<li><button type="button" data-cookie-instellingen>{cookieLabel}</button></li></ul>
+      <ul>{t.footer.map((m) => <li><a href={m.href}>{m.label}</a></li>)}</ul>
       <span>© {year} flexgymguide.com</span>
     </div>
   </nav>
@@ -40,7 +39,5 @@ const year = new Date().getFullYear();
   .balk ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
   .balk a { color: #fff; font-weight: 500; text-decoration: none; }
   .balk a:hover { text-decoration: underline; }
-  .balk button { background: none; border: 0; padding: 0; font: inherit; color: #fff; font-weight: 500; cursor: pointer; }
-  .balk button:hover { text-decoration: underline; }
   .balk span { font-size: .82rem; }
 </style>
