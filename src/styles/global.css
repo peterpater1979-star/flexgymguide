@@ -471,6 +471,7 @@ footer :focus-visible { outline-color: #fff; }
 
 /* Algemene gidsen (10-12-2026): twee foto's per gids, dezelfde in alle taalversies */
 .fotobanner.smal.foto-gids-eten-1 { --foto: url(/img/foto/gids-eten-1.webp); background-position: 50% 68%; }
+.fotobanner.smal.foto-gids-eten-3 { --foto: url(/img/foto/gids-eten-3.webp); background-position: 50% 82%; }
 .fotobanner.smal.foto-gids-eten-2 { --foto: url(/img/foto/gids-eten-2.webp); background-position: 50% 12%; }
 .fotobanner.smal.foto-gids-eerste-les-1 { --foto: url(/img/foto/gids-eerste-les-1.webp); background-position: 50% 100%; }
 .fotobanner.smal.foto-gids-eerste-les-2 { --foto: url(/img/foto/gids-eerste-les-2.webp); background-position: 50% 45%; }
