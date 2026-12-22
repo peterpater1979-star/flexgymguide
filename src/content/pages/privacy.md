@@ -4,10 +4,8 @@ path: "/privacy/"
 description: "Which data FlexGymGuide processes, which cookies are used and what your rights are."
 lang: en
 crumb: "Privacy"
-updated: "2026-10-24"
+updated: "2026-12-22"
 ---
-
-*This text is a starting point, not legal advice. Have it checked before the site goes live.*
 
 ## Who is responsible
 

@@ -90,7 +90,7 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <h3>EASYFITNESS</h3>
 
-EASYFITNESS hat in Regensburg ein Studio in der Rudolf-Vogt-Straße. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
+EASYFITNESS hat in Regensburg ein Studio in der Rudolf-Vogt-Straße. Ab 29,99 € im Monat (Studierende 27,99 €), je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
@@ -192,7 +192,7 @@ Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 2 Clubs in Re
 | **[McFit](/de/mcfit/)** | Flex 49,90 €, mit 24 Monaten 24,90 € | Flex, 12 oder 24 Monate | 1 Studio: Regensburg Reinhausen |
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 1 Studio: Reinhausen |
 | **[clever fit](/de/clever-fit/)** | Je nach Studio | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio |
-| **[EASYFITNESS](/de/easyfitness/)** | Ab 27,99 € | Flex, 12 oder 24 Monate | 1 Studio: Rudolf-Vogt-Straße |
+| **[EASYFITNESS](/de/easyfitness/)** | Ab 29,99 € | Flex, 12 oder 24 Monate | 1 Studio: Rudolf-Vogt-Straße |
 
 <p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 

@@ -179,7 +179,7 @@ Quelques studios par sport, entre autres :
 
 | Formule | Première année | Engagement |
 | --- | --- | --- |
-| **Basic-Fit Comfort** | 324,87 € | Un an |
+| **Basic-Fit Comfort** | 344,86 € | Un an |
 | **Fitness Park Classic avec engagement** | 420 € | Un an |
 | **Urban Sports Club Essential** | 420 € | Mensuel, préavis de 3 jours |
 | **Keepcool Access** | 438,77 € | 52 semaines |
@@ -191,7 +191,7 @@ Quelques studios par sport, entre autres :
 | **ClassPass abonnement standard** (37 crédits) | 708 € | Résiliable à tout moment |
 | **Urban Sports Club Classic** | 900 € | Mensuel, préavis de 3 jours |
 
-<p class="klein">13 fois 4 semaines (ClassPass et Urban Sports Club : 12 mois), plus les frais connus : Basic-Fit Flex 19,99 €, Fitness Park 30 € avec engagement et 49 € sans, Keepcool 39 € plus 9,90 € par an, ON AIR 50 € plus 10 € par an, L’Orange bleue 60 € (offerts aux étudiants). Prix nationaux d’octobre à décembre 2026, hors offres, qui peuvent varier selon le club.</p>
+<p class="klein">13 fois 4 semaines (ClassPass et Urban Sports Club : 12 mois), plus les frais connus : Basic-Fit 19,99 €, Fitness Park 30 € avec engagement et 49 € sans, Keepcool 39 € plus 9,90 € par an, ON AIR 50 € plus 10 € par an, L’Orange bleue 60 € (offerts aux étudiants). Prix nationaux d’octobre à décembre 2026, hors offres, qui peuvent varier selon le club.</p>
 
 Sans engagement, tu paies plus : environ 150 € de plus par an chez Basic-Fit et Fitness Park, et environ 195 € chez Keepcool, par rapport à la formule d’un an. Si tu restes moins d’un an à Toulouse (un semestre, un stage), la formule sans engagement revient souvent moins cher au total. Les préavis sont comparés dans [Salle de sport sans engagement à Toulouse](/fr/salle-de-sport-sans-engagement-toulouse/).
 
@@ -225,7 +225,7 @@ Oui. ClassPass se résilie à tout moment. À Toulouse, ces salles ont une formu
 <details>
 <summary>Combien coûte une salle de sport à Toulouse ?</summary>
 
-La moins chère est Basic-Fit avec engagement d’un an, environ 325 € la première année. Fitness Park et Keepcool avec engagement coûtent environ 420 à 440 €. Sans engagement, compte environ 475 à 635 € par an. Le détail est dans [Ce que tu paies en un an à Toulouse](#annee).
+La moins chère est Basic-Fit avec engagement d’un an, environ 345 € la première année. Fitness Park et Keepcool avec engagement coûtent environ 420 à 440 €. Sans engagement, compte environ 475 à 635 € par an. Le détail est dans [Ce que tu paies en un an à Toulouse](#annee).
 
 </details>
 

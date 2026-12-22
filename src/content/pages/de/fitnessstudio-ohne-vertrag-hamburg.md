@@ -114,7 +114,7 @@ McFit hat mehrere Studios in Hamburg. Mit Flex zahlst du 49,90 € im Monat und 
 <h2 id="weitere">Weitere Studios in Hamburg mit flexiblem Tarif</h2>
 
 - **FitX:** 4 Studios (Altona, Bahrenfeld, Steilshoop und Flughafen), 24 Stunden geöffnet, 29 € im Monat, monatlich kündbar, plus 29 € Anmeldegebühr.
-- **EASYFITNESS:** 4 Studios, ab 27,99 € im Monat, mit Flex-Tarif.
+- **EASYFITNESS:** 4 Studios, ab 29,99 € im Monat (Studierende 27,99 €), mit Flex-Tarif.
 - **JOHN REED:** 2 Clubs (Harburg und Wandsbek), Flex 60 bis 80 € im Monat.
 - **Basic-Fit:** 1 Club in Barmbek, Flex 9,99 € mehr pro 4 Wochen als der Jahresvertrag.
 - **Holmes Place:** 2 Premium-Clubs; kürzeste Laufzeit 6 Monate (Flexi Premium, im Schnitt 155,70 € im Monat), danach monatlich kündbar.

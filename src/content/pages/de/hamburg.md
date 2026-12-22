@@ -135,7 +135,7 @@ FitX hat in Hamburg Studios in Altona, Bahrenfeld, Steilshoop und am Flughafen, 
 
 <h3>EASYFITNESS</h3>
 
-EASYFITNESS hat in Hamburg Studios in Altona, Rahlstedt, Wandsbek und Jenfeld. Ab 27,99 € im Monat je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
+EASYFITNESS hat in Hamburg Studios in Altona, Rahlstedt, Wandsbek und Jenfeld. Ab 29,99 € im Monat (Studierende 27,99 €), je nach Studio und Laufzeit, mit Flex-Tarif monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/easyfitness/">Alles über EASYFITNESS</a>
@@ -442,7 +442,7 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **[YTTP](/de/yttp/)** | Memberships ab 65 €, oder pro Kurs | Monatlich kündbar, oder pro Kurs ohne Vertrag | 2 Reformer-Studios (Neustadt, Ottensen) |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 6 Studios |
 | **[clever fit](/de/clever-fit/)** | Je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn) | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio (Finkenwerder) |
-| **[EASYFITNESS](/de/easyfitness/)** | Ab 27,99 € | Flex, 12 oder 24 Monate | 4 Studios |
+| **[EASYFITNESS](/de/easyfitness/)** | Ab 29,99 € | Flex, 12 oder 24 Monate | 4 Studios |
 | **[YOUPILA](/de/youpila/)** | ONE Abo 120 €, oder Karten ab 25 € pro Kurs | Abo mindestens 12 Monate. Karten ohne Vertrag | 1 Reformer-Studio (Hoheluft) |
 | **[BEAT81](/de/beat81/)** | Ab 49 € pro Monat (4 Workouts) | Monatlich abgerechnet, Kündigung 1 Monat vorher | Studios in Uhlenhorst, Schanze und Neustadt |
 
@@ -452,12 +452,12 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 
 | Angebot | Im Jahr | Bindung |
 | --- | --- | --- |
-| **Basic-Fit Comfort, Jahresvertrag** | 324,87 € | 52 Wochen |
-| **EASYFITNESS** (ab) | ab 335,88 € | Je nach Studio und Laufzeit |
+| **Basic-Fit Comfort, Jahresvertrag** | 344,86 € | 52 Wochen |
 | **McFit, 24 Monate** | 348,30 € | 24 Monate |
+| **EASYFITNESS** (ab) | ab 359,88 € | Je nach Studio und Laufzeit |
 | **FitX** | 377 € | Monatlich kündbar |
 | **McFit, 12 Monate** | 427,80 € | 12 Monate |
-| **Basic-Fit Comfort Flex** | 454,74 € | 4 Wochen Kündigungsfrist |
+| **Basic-Fit Comfort Flex** | 474,73 € | 4 Wochen Kündigungsfrist |
 | **clever fit, 12 Monate** (Beispiel) | 583,70 € | 12 Monate |
 | **BEAT81** (4 Workouts im Monat) | 588 € | Kündigung 1 Monat vorher |
 | **McFit Flex** | 637,80 € | Monatlich kündbar |
@@ -468,7 +468,7 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **Kieser, 24 Monate** | 1.027 € | 24 Monate |
 | **YOUPILA ONE Abo** | 1.440 € | 12 Monate |
 
-<p class="klein">McFit, EASYFITNESS, FitX, BEAT81, ClassPass, JOHN REED, YTTP, Rostudios, Kieser und YOUPILA: 12 Monate; Basic-Fit und clever fit: 13 Mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (McFit Flex 39 €, FitX 29 €, Kieser Einführung ab 199 €); bei EASYFITNESS, clever fit und JOHN REED ohne Anmeldegebühr, die je nach Studio verschieden ist. Fitness First und Holmes Place fehlen, weil der Preis je nach Club verschieden ist oder nicht online steht: siehe [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+<p class="klein">McFit, EASYFITNESS, FitX, BEAT81, ClassPass, JOHN REED, YTTP, Rostudios, Kieser und YOUPILA: 12 Monate; Basic-Fit und clever fit: 13 Mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, FitX 29 €, Kieser Einführung ab 199 €); bei EASYFITNESS, clever fit und JOHN REED ohne Anmeldegebühr, die je nach Studio verschieden ist. Fitness First und Holmes Place fehlen, weil der Preis je nach Club verschieden ist oder nicht online steht: siehe <a href="/de/fitness-first/#mitgliedschaft">Fitness First Preise</a>. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
 
 Ohne Laufzeit zahlst du auch in Hamburg mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten, bei Basic-Fit rund 130 €. FitX ist schon im normalen Tarif monatlich kündbar. Für Reformer-Pilates liegen die Kosten deutlich höher: YTTP ab rund 780 €, YOUPILA rund 1.440 € im Jahr. Trainierst du nur ab und zu im Studio, ist ClassPass oft günstiger, weil du Pilates, Cycling und Gym mit einem Abo mischst.
 
@@ -545,7 +545,7 @@ Vor allem in Eppendorf, Eimsbüttel, Winterhude, Altona und der Innenstadt. Eine
 <details>
 <summary>Was kostet ein Fitnessstudio in Hamburg?</summary>
 
-Am günstigsten trainierst du bei McFit mit 24 Monaten Laufzeit (rund 300 € im Jahr), bei Basic-Fit mit Jahresvertrag (rund 325 €) oder bei EASYFITNESS (ab rund 336 €). FitX kostet rund 377 € im ersten Jahr und ist trotzdem monatlich kündbar. Reformer-Pilates bei YTTP oder YOUPILA kostet rund 780 bis 1.440 € im Jahr. Die ganze Übersicht findest du unter [Was kostet ein Jahr Training in Hamburg?](#jahr).
+Am günstigsten trainierst du bei Basic-Fit mit Jahresvertrag (rund 345 € im ersten Jahr), bei McFit mit 24 Monaten Laufzeit (rund 348 €) oder bei EASYFITNESS (ab rund 360 €). FitX kostet rund 377 € im ersten Jahr und ist trotzdem monatlich kündbar. Reformer-Pilates bei YTTP oder YOUPILA kostet rund 780 bis 1.440 € im Jahr. Die ganze Übersicht findest du unter [Was kostet ein Jahr Training in Hamburg?](#jahr).
 
 </details>
 

@@ -1,6 +1,6 @@
 ---
 title: "Flexibel trainieren in Saarbrücken"
-seoTitle: "Fitnessstudio Saarbrücken: flexibel trainieren ohne langen Vertrag"
+seoTitle: "Fitnessstudio Saarbrücken: flexibel ohne langen Vertrag"
 path: "/de/saarbruecken/"
 description: "Flexibel trainieren in Saarbrücken: ClassPass, Fitness First mit 1 Club. So findest du, was zu dir passt."
 lang: de
