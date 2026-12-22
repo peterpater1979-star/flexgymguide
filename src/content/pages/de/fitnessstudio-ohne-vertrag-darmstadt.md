@@ -12,7 +12,7 @@ kicker: "Guide Darmstadt"
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Fitnessstudio"></div>
 
-Nur für ein paar Semester an der TU oder der Hochschule, oder pendelst du nach Frankfurt und weißt noch nicht, wo du trainieren willst? In Darmstadt musst du dich nicht ein oder zwei Jahre binden: Es gibt zwei Sportpässe, Fitness First mit monatlich kündbarer Mitgliedschaft und günstige Ketten mit Flex-Tarif. Das sind deine Möglichkeiten.
+Bist du nur für ein paar Semester an der TU oder der Hochschule, oder pendelst du nach Frankfurt und weißt noch nicht, wo du trainieren willst? In Darmstadt musst du dich nicht ein oder zwei Jahre binden: Es gibt zwei Sportpässe, Fitness First mit monatlich kündbarer Mitgliedschaft und günstige Ketten mit Flex-Tarif. Das sind deine Möglichkeiten.
 
 <h2 id="kort">Kurz gesagt</h2>
 
@@ -37,7 +37,7 @@ Mit ClassPass bekommst du jeden Monat Credits für Kurse und Gym-Besuche. Das An
 
 <h2 id="fitness-first">Fitness First: Mitgliedschaft ohne Mindestlaufzeit</h2>
 
-Fitness First hat in Darmstadt 10 Clubs, unter anderem am Hauptbahnhof, am Ostbahnhof und in Eberstadt. Du wählst zwischen 1, 12 oder 24 Monaten Laufzeit; mit 1 Monat kündigst du monatlich. Der Preis hängt vom Club und vom Tarif ab, und ein Probetraining ist kostenlos. Lies [Fitness First kündigen](/de/fitness-first-kuendigen/).
+Fitness First hat in Darmstadt 10 Clubs, unter anderem am Hauptbahnhof, am Ostbahnhof und in Eberstadt. Du wählst zwischen 1, 12 und 24 Monaten Laufzeit; mit 1 Monat kündigst du monatlich. Der Preis hängt vom Club und vom Tarif ab, und ein Probetraining ist kostenlos. Lies [Fitness First kündigen](/de/fitness-first-kuendigen/).
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
@@ -86,7 +86,7 @@ Ja. ClassPass, Urban Sports Club, Fitness First mit 1 Monat Laufzeit und McFit F
 <details>
 <summary>Was ist in Darmstadt am günstigsten ohne lange Laufzeit?</summary>
 
-Unter den Ketten mit festem Flex-Preis ist das McFit Flex mit 49,90 € im Monat. Trainierst du nur ein paar Mal im Monat, kann ein Sportpass oder eine 10er-Karte günstiger sein.
+Unter den Ketten mit festem Flex-Preis ist das McFit Flex mit 49,90 € im Monat. Trainierst du nur ein paarmal im Monat, kann ein Sportpass oder eine 10er-Karte günstiger sein.
 
 </details>
 

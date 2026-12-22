@@ -90,7 +90,7 @@ Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Mona
 
 <h3>JOHN REED</h3>
 
-JOHN REED hat in Hannover einen Club (Nordstadt (Weidendamm)), mit Design, Musik und Kursen. Flex 60 bis 80 € im Monat je nach Club, McFit-Studios inklusive.
+JOHN REED hat in Hannover einen Club (Nordstadt, Weidendamm), mit Design, Musik und Kursen. Flex 60 bis 80 € im Monat je nach Club, McFit-Studios inklusive.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Day Pass ab 15 €</p>
@@ -158,7 +158,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Hannover:
 
 <h2 id="fitness-first-clubs">Fitness First in Hannover</h2>
 
-Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 2 Clubs in Hannover. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Ob ein Club ein RED oder BLACK-Club ist und was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 2 Clubs in Hannover. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Ob ein Club ein RED- oder BLACK-Club ist und was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 | Club | Adresse |
 | --- | --- |

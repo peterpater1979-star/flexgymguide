@@ -73,7 +73,7 @@ Eine Schweizer Fitnesskette mit über 120 Studios, davon 16 in Zürich. Neben de
 <div class="infoblok">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining, bis 60 Minuten</p>
 <ul>
-<li>Gut bei dreimal Training pro Woche oder öfter</li>
+<li>Gut bei drei Trainings pro Woche oder mehr</li>
 <li>Gut, wenn du einen festen Ort willst</li>
 <li>Nur in der Schweiz</li>
 </ul>
@@ -97,7 +97,7 @@ Eine Premium-Kette mit 5 Clubs in der Schweiz, mit Gym und Kursen. Den Preis erf
 <div class="infoblok">
 <ul>
 <li>Gut, wenn du mehr Luxus und Service willst</li>
-<li>Gut bei dreimal Training pro Woche oder öfter</li>
+<li>Gut bei drei Trainings pro Woche oder mehr</li>
 <li>Auch in Österreich, Deutschland und Portugal</li>
 </ul>
 </div>

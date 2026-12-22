@@ -42,7 +42,7 @@ Das sind die unverbindlichen Preisempfehlungen pro Person und Monat. Dein Studio
 | **Flex:** du planst und verschiebst deinen Termin flexibler | 99 € |
 | **Duo:** du trainierst zu zweit | 89 € |
 
-Zu Beginn zahlst du einmalig 59 € Startgebühr für die Einrichtung deines Kontos und der fit20 Apps. Die Zahlung erfolgt per Lastschrift; Barzahlung und EC-Karte sind nicht möglich. Das Probetraining ist kostenlos. Zur Mitgliedschaft gehören ein von fit20 zertifizierter Trainer, dein wöchentlicher Termin und deine Ergebnisse auf dem Handy.
+Zu Beginn zahlst du einmalig 59 € Startgebühr für die Einrichtung deines Kontos und der fit20-Apps. Die Zahlung erfolgt per Lastschrift; Barzahlung und EC-Karte sind nicht möglich. Das Probetraining ist kostenlos. Zur Mitgliedschaft gehören ein von fit20 zertifizierter Trainer, dein wöchentlicher Termin und deine Ergebnisse auf dem Handy.
 
 <h2 id="jahr">Was zahlst du in einem Jahr?</h2>
 

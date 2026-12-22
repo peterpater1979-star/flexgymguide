@@ -165,7 +165,7 @@ Neu bei ClassPass? In Deutschland startest du derzeit mit einem Monat gratis und
 
 1. **Melde dich an** über den Button unten. Das Probeangebot siehst du bei der Anmeldung.
 2. **Buche deine Workouts.** Jedes Studio und Fitnessstudio kannst du einmal besuchen. Für Testmitglieder können die Plätze pro Kurs begrenzt sein. Workouts, die du nicht nutzt, verfallen am Ende der Probezeit.
-3. **Sag rechtzeitig ab.** Sagst du zu spät ab oder erscheinst nicht, zahlst du die übliche Gebühr, auch in der Probezeit.
+3. **Sag rechtzeitig ab.** Sagst du zu spät ab oder erscheinst du nicht, zahlst du die übliche Gebühr, auch in der Probezeit.
 4. **Am Ende** bekommst du eine Erinnerung per E-Mail. Kündigst du nicht, wechselst du automatisch zum Monatsabo, derzeit 42 Credits für 59 € pro Monat.
 
 Das Angebot gilt nur für neue Mitglieder, einmal pro Person. Alle Details liest du in [ClassPass kostenlos testen](/de/classpass-probezeit/).

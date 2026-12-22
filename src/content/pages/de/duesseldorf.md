@@ -324,7 +324,7 @@ Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland
 
 <h2 id="fitness-first-clubs">Alle Fitness First Clubs in Düsseldorf</h2>
 
-Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED und BLACK-Clubs, mit RED in den RED-Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
+Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED- und BLACK-Clubs, mit RED in den RED-Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
 
 | Club und Kategorie | Ausstattung und Angebot |
 | --- | --- |

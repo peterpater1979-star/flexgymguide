@@ -59,7 +59,7 @@ Mit ClassPass bekommst du jeden Monat Credits für Kurse und Gym-Besuche in Stud
 
 <h2 id="fitness-first">Fitness First: Mitgliedschaft ohne Mindestlaufzeit</h2>
 
-Fitness First hat in Dortmund 1 Club, in der Brauhausstraße 7 in der Innenstadt. Du wählst zwischen 1 oder 24 Monaten Laufzeit; mit 1 Monat kündigst du monatlich. Die Preise gelten pro Woche. So sahen sie im Dezember 2026 aus:
+Fitness First hat in Dortmund 1 Club, in der Brauhausstraße 7 in der Innenstadt. Du wählst zwischen 1 und 24 Monaten Laufzeit; mit 1 Monat kündigst du monatlich. Die Preise gelten pro Woche. So sahen sie im Dezember 2026 aus:
 
 | Tarif (pro Woche) | 1 Monat | 24 Monate | Aufpreis ohne Vertrag im Jahr |
 | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ Urban Sports Club gibt es auch in Dortmund. Mit einem festen Preis pro Monat che
 
 <h2 id="fitx">FitX: monatlich kündbar, rund um die Uhr</h2>
 
-FitX hat in Dortmund 3 Studios: in der Nordstadt, am Phoenix See und in Kley. Alle sind 24 Stunden geöffnet. Du zahlst 29 € im Monat, kündigst monatlich und zahlst einmalig 29 € Anmeldegebühr.
+FitX hat in Dortmund 3 Studios: in der Nordstadt, am Phoenix-See und in Kley. Alle sind 24 Stunden geöffnet. Du zahlst 29 € im Monat, kündigst monatlich und zahlst einmalig 29 € Anmeldegebühr.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitx/">Alles über FitX</a>
@@ -150,7 +150,7 @@ Ohne Laufzeit zahlst du pro Monat mehr, mit Laufzeit zahlst du die ganze Laufzei
 | Du … | Dann passt am besten |
 | --- | --- |
 | studierst an der TU oder FH oder bist nur ein paar Monate in Dortmund | FitX, oder Fitness First mit 1 Monat Laufzeit |
-| willst so günstig wie möglich an Geräte, auch nachts | FitX (24 Stunden geöffnet) |
+| willst so günstig wie möglich an Geräten trainieren, auch nachts | FitX (24 Stunden geöffnet) |
 | willst Gym, Kurse und Wellness in einem Club in der Innenstadt | Fitness First in der Brauhausstraße |
 | pendelst im Ruhrgebiet und magst Yoga, Pilates oder Lagree | ClassPass, gültig auch in Bochum und Herne |
 | willst Gym, Kurse und andere Sportarten mit einem Pass | Urban Sports Club Classic |

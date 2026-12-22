@@ -45,7 +45,7 @@ Mit einem Sportpass zahlst du monatlich und bekommst Credits. Damit buchst du Ku
 
 Mit einer Mitgliedschaft bei einer Fitnessstudiokette zahlst du einen festen Monatsbeitrag und trainierst so oft du willst. Je nach Mitgliedschaft in einem Club oder in allen Clubs der Kette. Viele Ketten bieten auch Kurse und Wellness an.
 
-- Gut bei dreimal Training pro Woche oder öfter
+- Gut bei drei Trainings pro Woche oder mehr
 - Gut, wenn du eine feste Routine an einem Ort magst
 - Pro Besuch oft günstiger, wenn du oft gehst
 - Prüfe Vertragslaufzeit und Kündigungsfrist vor dem Abschluss

@@ -30,7 +30,7 @@ Du kündigst Fitness First online über das Kündigungsformular auf fitnessfirst
 1. **Öffne das Kündigungsformular** auf fitnessfirst.de/kuendigung/antrag. Vorher zeigt dir Fitness First noch das Angebot, deine Mitgliedschaft zu pausieren.
 2. **Füll das Formular aus:** deinen Club, deine Mitgliedsnummer, Vor- und Nachname und deine E-Mail-Adresse. Wähl dann die Art der Kündigung: ordentlich oder außerordentlich. Einen Grund anzugeben ist freiwillig.
 3. **Kündigst du außerordentlich,** zum Beispiel aus gesundheitlichen Gründen, kannst du einen Nachweis als Foto hochladen (jpg oder png, höchstens 2 MB).
-4. **Klick auf "Jetzt kündigen"** und bewahr die Bestätigung per E-Mail auf. Prüf, zu welchem Datum deine Mitgliedschaft endet.
+4. **Klick auf „Jetzt kündigen“** und bewahr die Bestätigung per E-Mail auf. Prüf, zu welchem Datum deine Mitgliedschaft endet.
 
 Du kannst deine Kündigung laut Fitness First bis zum Ende deiner Mitgliedschaft wieder zurücknehmen. Vorsicht bei Kündigungsdiensten anderer Firmen: Die Kündigung bei Fitness First selbst kostet nichts.
 
@@ -39,7 +39,7 @@ Du kannst deine Kündigung laut Fitness First bis zum Ende deiner Mitgliedschaft
 - **Ordentliche Kündigung.** Du kündigst mit der Frist aus deinem Vertrag. Fitness First bietet Laufzeiten von 1, 12 und 24 Monaten an; je kürzer die Laufzeit, desto höher der Beitrag pro Woche.
 - **Nach der Mindestlaufzeit.** Bei Verträgen seit März 2022 verlängert sich ein Vertrag nicht mehr um ein ganzes Jahr. Du kannst dann jederzeit mit einem Monat Frist kündigen.
 - **Außerordentliche Kündigung.** Das Recht, aus einem wichtigen Grund zu kündigen, bleibt laut den AGB bestehen. Welche Gründe zählen, steht dort nicht. Ein Umzug allein reicht meistens nicht, mehr dazu in [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
-- **Widerruf.** Einen online abgeschlossenen Vertrag kannst du innerhalb von 14 Tagen ohne Grund widerrufen: über "Vertrag hier widerrufen" auf der Website, per E-Mail an service@fitnessfirst.de oder per Brief. Fitness First zahlt dir dann alles innerhalb von 14 Tagen zurück. Hast du schon trainiert, zahlst du einen anteiligen Betrag.
+- **Widerruf.** Einen online abgeschlossenen Vertrag kannst du innerhalb von 14 Tagen ohne Grund widerrufen: über „Vertrag hier widerrufen“ auf der Website, per E-Mail an service@fitnessfirst.de oder per Brief. Fitness First zahlt dir dann alles innerhalb von 14 Tagen zurück. Hast du schon trainiert, zahlst du einen anteiligen Betrag.
 
 <h2 id="pause">Pause statt Kündigung?</h2>
 

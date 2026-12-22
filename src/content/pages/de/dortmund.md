@@ -10,7 +10,7 @@ crumb: "Dortmund"
 kicker: "Stadtguide Dortmund"
 ---
 
-In Dortmund ist das Angebot für flexibles Training kleiner als in Köln oder Düsseldorf, aber es wächst: Auf ClassPass gibt es Lagree am Phoenixsee, Yoga und Pilates in der Stadt und Bootcamp im Westpark, dazu Studios in Bochum und Herne. Für ein festes Gym gibt es FitX mit 3 Studios, McFit, Basic-Fit, JOHN REED und einen Fitness First Club. Hier siehst du, was zu dir passt. Willst du dich gar nicht binden? Lies [Fitnessstudio ohne Vertrag in Dortmund](/de/fitnessstudio-ohne-vertrag-dortmund/).
+In Dortmund ist das Angebot für flexibles Training kleiner als in Köln oder Düsseldorf, aber es wächst: Auf ClassPass gibt es Lagree am Phoenix-See, Yoga und Pilates in der Stadt und Bootcamp im Westpark, dazu Studios in Bochum und Herne. Für ein festes Gym gibt es FitX mit 3 Studios, McFit, Basic-Fit, JOHN REED und einen Fitness First Club. Hier siehst du, was zu dir passt. Willst du dich gar nicht binden? Lies [Fitnessstudio ohne Vertrag in Dortmund](/de/fitnessstudio-ohne-vertrag-dortmund/).
 
 <h2 id="blick">Auf einen Blick</h2>
 
@@ -121,7 +121,7 @@ Günstige Kette, auch in Dortmund. Flex 49,90 € im Monat, mit Laufzeit ab 24,9
 
 <h3>FitX</h3>
 
-FitX hat in Dortmund Studios in der Nordstadt, am Phoenix See und in Kley, alle 24 Stunden geöffnet. Die Mitgliedschaft kostet 29 € im Monat und ist monatlich kündbar, plus einmalig 29 € Anmeldegebühr.
+FitX hat in Dortmund Studios in der Nordstadt, am Phoenix-See und in Kley, alle 24 Stunden geöffnet. Die Mitgliedschaft kostet 29 € im Monat und ist monatlich kündbar, plus einmalig 29 € Anmeldegebühr.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Einmal kostenloses Probetraining</p>
@@ -208,7 +208,7 @@ In Dortmund ist ClassPass vor allem interessant, wenn du gern Yoga, Pilates oder
 
 ### Wo
 
-Ein überschaubares Angebot. In Dortmund selbst gibt es Pilates und Yoga bei LiVeri Studio, Yoga bei Strahlkraft und Yoga-by-Linda, Lagree im Lagree Loft am Phoenixsee, Tanz bei Vi-Dance und Bootcamp draußen im Westpark bei Original Bootcamp. In der Umgebung kommen Reformer-Pilates bei Luma Room und Gym-Besuche bei Fitklusiv in Herne dazu, Yoga bei Strahlkraft und Yogability und Pilates bei The Pulseclub in Bochum und Gym-Besuche bei wellyou in Holzwickede.
+Ein überschaubares Angebot. In Dortmund selbst gibt es Pilates und Yoga bei LiVeri Studio, Yoga bei Strahlkraft und Yoga-by-Linda, Lagree im Lagree Loft am Phoenix-See, Tanz bei Vi-Dance und Bootcamp draußen im Westpark bei Original Bootcamp. In der Umgebung kommen Reformer-Pilates bei Luma Room und Gym-Besuche bei Fitklusiv in Herne dazu, Yoga bei Strahlkraft und Yogability und Pilates bei The Pulseclub in Bochum und Gym-Besuche bei wellyou in Holzwickede.
 
 [Teste ClassPass 1 Monat gratis mit 10 Workouts und buche Studios in Dortmund.](/go/classpass-de/?epi=fgg-de-dortmund)
 
@@ -298,7 +298,7 @@ Nimm ClassPass. Mit einem Abo trainierst du in Dortmund, Bochum und Herne.
 
 ### Du willst rund um die Uhr trainieren
 
-FitX hat Studios in der Nordstadt, am Phoenix See und in Kley, alle 24 Stunden geöffnet.
+FitX hat Studios in der Nordstadt, am Phoenix-See und in Kley, alle 24 Stunden geöffnet.
 
 [Zu FitX](/de/fitx/)
 
@@ -338,7 +338,7 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 <details open>
 <summary>Welche Sportarten gibt es bei ClassPass in Dortmund?</summary>
 
-Unter anderem Yoga, Pilates, Lagree am Phoenixsee, Tanz und Outdoor-Bootcamp im Westpark. In Bochum und Herne kommen Reformer-Pilates und Gym-Besuche dazu.
+Unter anderem Yoga, Pilates, Lagree am Phoenix-See, Tanz und Outdoor-Bootcamp im Westpark. In Bochum und Herne kommen Reformer-Pilates und Gym-Besuche dazu.
 
 </details>
 

@@ -142,7 +142,7 @@ Ohne Laufzeit zahlst du pro Monat mehr, mit Laufzeit zahlst du die ganze Laufzei
 | Du … | Dann passt am besten |
 | --- | --- |
 | bist nur für ein Semester oder ein paar Monate in Hamburg | ClassPass oder Fitness First mit 1 Monat Laufzeit |
-| willst vor allem günstig an Geräte, auch nachts | FitX (24 Stunden geöffnet) oder McFit Flex |
+| willst vor allem günstig an Geräten trainieren, auch nachts | FitX (24 Stunden geöffnet) oder McFit Flex |
 | willst Gym, Kurse und andere Sportarten in der ganzen Stadt | Urban Sports Club Classic |
 | willst Reformer-Pilates, Lagree oder Barre in Eppendorf, Eimsbüttel oder Altona | ClassPass, oder YTTP monatlich kündbar |
 | willst ein Premium-Studio mit Kursen und Wellness in der Innenstadt | Fitness First BLACK am Alsterufer |

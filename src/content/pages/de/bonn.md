@@ -176,7 +176,7 @@ clever fit hat in Bonn 1 Studio. Preise je nach Studio, oft auch monatlich künd
 
 <h2 id="fitness-first-clubs">Fitness First in Bonn</h2>
 
-Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 1 Club in Bonn. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Ob ein Club ein RED oder BLACK-Club ist und was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 1 Club in Bonn. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Ob ein Club ein RED- oder BLACK-Club ist und was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 | Club | Adresse |
 | --- | --- |

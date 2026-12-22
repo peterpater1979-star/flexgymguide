@@ -66,11 +66,11 @@ Die genauen Adressen und neue Eröffnungen siehst du auf der Website von YOUPILA
 
 Um bei YOUPILA zu trainieren, brauchst du Credits, als Karte oder als Abo. Die Tarife gelten je Standort. Die Preise gelten für Düsseldorf und Hamburg.
 
-- **ONE Abo Düsseldorf:** 120 € pro Monat, unbegrenzt Kurse pro Woche in allen offenen Trainings der Studios in Düsseldorf (Reformer, Barre Workout, Pilates und mehr). Die Laufzeit ist mindestens 12 Monate. Du kannst den Tarif nicht in einem anderen Standort nutzen.
-- **Karten Düsseldorf:** 1er Karte 25 €, 5er Karte 110 €, 10er Karte 185 €, 20er Karte 320 €. Jede Karte gilt 6 Monate ab Kauf und für alle offenen Trainings in Düsseldorf.
-- **ONE Abo Hamburg:** 120 € pro Monat, unbegrenzt Kurse in allen offenen Trainings der Studios in Hamburg. Die Laufzeit ist mindestens 12 Monate. Du kannst den Tarif nicht in einem anderen Standort nutzen.
-- **Karten Hamburg:** 1er Karte 25 €, 5er Karte 110 €, 10er Karte 185 €, 20er Karte 320 €. Jede Karte gilt 6 Monate ab Kauf und für alle Reformer-Trainings in den Studios in Hamburg.
-- **Privattraining Reformer (Hamburg):** 1er Karte 99 €, DUO Karte 129 €, 5er Karte 470 €, 10er Karte 890 €. Die Termine vereinbarst du direkt mit YOUPILA.
+- **ONE Abo Düsseldorf:** 120 € pro Monat, unbegrenzt viele Kurse pro Woche in allen offenen Trainings der Studios in Düsseldorf (Reformer, Barre Workout, Pilates und mehr). Die Laufzeit ist mindestens 12 Monate. Du kannst den Tarif nicht an einem anderen Standort nutzen.
+- **Karten Düsseldorf:** 1er-Karte 25 €, 5er-Karte 110 €, 10er-Karte 185 €, 20er-Karte 320 €. Jede Karte gilt 6 Monate ab Kauf und für alle offenen Trainings in Düsseldorf.
+- **ONE Abo Hamburg:** 120 € pro Monat, unbegrenzt viele Kurse in allen offenen Trainings der Studios in Hamburg. Die Laufzeit ist mindestens 12 Monate. Du kannst den Tarif nicht an einem anderen Standort nutzen.
+- **Karten Hamburg:** 1er-Karte 25 €, 5er-Karte 110 €, 10er-Karte 185 €, 20er-Karte 320 €. Jede Karte gilt 6 Monate ab Kauf und für alle Reformer-Trainings in den Studios in Hamburg.
+- **Privattraining Reformer (Hamburg):** 1er-Karte 99 €, DUO-Karte 129 €, 5er-Karte 470 €, 10er-Karte 890 €. Die Termine vereinbarst du direkt mit YOUPILA.
 - **One Trial (nur für Neukunden):** 1 Probetraining für 20 €, gültig 4 Wochen ab Kauf.
 - **Credits:** Bei einem Abo werden die Credits jeden Monat freigeschaltet. Sie sind nicht übertragbar und verfallen, wenn du sie nicht nutzt.
 - **Bezahlen:** per Kreditkarte, SEPA-Lastschrift oder PayPal.
@@ -80,25 +80,25 @@ Um bei YOUPILA zu trainieren, brauchst du Credits, als Karte oder als Abo. Die T
 | Option | Preis | Pro Kurs | Gültig |
 | --- | --- | --- | --- |
 | **One Trial** (nur Neukunden) | 20 € | 20 € | 4 Wochen ab Kauf |
-| **1er Karte** | 25 € | 25 € | 6 Monate |
-| **5er Karte** | 110 € | 22 € | 6 Monate |
-| **10er Karte** | 185 € | 18,50 € | 6 Monate |
-| **20er Karte** | 320 € | 16 € | 6 Monate |
+| **1er-Karte** | 25 € | 25 € | 6 Monate |
+| **5er-Karte** | 110 € | 22 € | 6 Monate |
+| **10er-Karte** | 185 € | 18,50 € | 6 Monate |
+| **20er-Karte** | 320 € | 16 € | 6 Monate |
 | **ONE Abo** | 120 € pro Monat | 120 € geteilt durch deine Kurse | mindestens 12 Monate |
 
-Die Rechnung für das ONE Abo: Mit 4 Kursen im Monat zahlst du 30 € pro Kurs, mit 8 Kursen 15 €, mit 12 Kursen 10 €. Gegenüber der 20er Karte (16 € pro Kurs) lohnt sich das Abo ab 8 Kursen im Monat. Gegenüber der 10er Karte (18,50 €) lohnt es sich ab 7 Kursen im Monat.
+Die Rechnung für das ONE Abo: Mit 4 Kursen im Monat zahlst du 30 € pro Kurs, mit 8 Kursen 15 €, mit 12 Kursen 10 €. Gegenüber der 20er-Karte (16 € pro Kurs) lohnt sich das Abo ab 8 Kursen im Monat. Gegenüber der 10er-Karte (18,50 €) lohnt es sich ab 7 Kursen im Monat.
 
-Auf ein Jahr gerechnet kostet das ONE Abo mindestens 1.440 € (12 × 120 €). Mit Karten bleibst du flexibel: Zwei 20er Karten (640 €) reichen für 40 Kurse, also rund 3 pro Monat.
+Auf ein Jahr gerechnet kostet das ONE Abo mindestens 1.440 € (12 × 120 €). Mit Karten bleibst du flexibel: Zwei 20er-Karten (640 €) reichen für 40 Kurse, also rund 3 pro Monat.
 
 <h2 id="profil">Welcher Tarif passt zu dir?</h2>
 
 | Du … | Dann eher | Warum |
 | --- | --- | --- |
 | willst YOUPILA erst einmal testen | **One Trial (20 €)** | Ein Kurs, ohne Vertrag, nur für Neukunden |
-| gehst ein- bis zweimal im Monat | **1er oder 5er Karte** | Keine Bindung, 6 Monate Zeit |
-| gehst ein- bis zweimal pro Woche | **10er oder 20er Karte** | Der Preis pro Kurs sinkt auf 16 bis 18,50 € |
-| gehst mindestens zweimal pro Woche und bleibst ein Jahr | **ONE Abo** | Unbegrenzt Kurse, ab etwa 8 pro Monat günstiger als Karten |
-| trainierst lieber allein oder mit einer Freundin | **Privattraining (Hamburg)** | 1er Karte 99 €, DUO Karte 129 € |
+| gehst ein- bis zweimal im Monat | **1er- oder 5er-Karte** | Keine Bindung, 6 Monate Zeit |
+| gehst ein- bis zweimal pro Woche | **10er- oder 20er-Karte** | Der Preis pro Kurs sinkt auf 16 bis 18,50 € |
+| gehst mindestens zweimal pro Woche und bleibst ein Jahr | **ONE Abo** | Unbegrenzt viele Kurse, ab etwa 8 pro Monat günstiger als Karten |
+| trainierst lieber allein oder mit einer Freundin | **Privattraining (Hamburg)** | 1er-Karte 99 €, DUO-Karte 129 € |
 
 <h2 id="checkliste">Checkliste vor dem ersten Kurs</h2>
 
@@ -131,7 +131,7 @@ Ja, mit einer Karte. Sie gilt 6 Monate ab Kauf und bindet dich nicht. Das ONE Ab
 <details>
 <summary>Ab wie vielen Kursen lohnt sich das ONE Abo?</summary>
 
-Ab etwa 8 Kursen im Monat: Dann zahlst du 15 € pro Kurs, weniger als bei der 20er Karte (16 €). Gegenüber der 10er Karte lohnt es sich ab 7 Kursen im Monat. Bedenke die Mindestlaufzeit von 12 Monaten.
+Ab etwa 8 Kursen im Monat: Dann zahlst du 15 € pro Kurs, weniger als bei der 20er-Karte (16 €). Gegenüber der 10er-Karte lohnt es sich ab 7 Kursen im Monat. Bedenke die Mindestlaufzeit von 12 Monaten.
 
 </details>
 

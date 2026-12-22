@@ -133,7 +133,7 @@ Flexi hat 6 Monate Mindestlaufzeit, danach kündigst du monatlich. Classic zahls
 
 <h2 id="nach-laufzeit">Was zahlst du nach der Mindestlaufzeit?</h2>
 
-Nach der Mindestlaufzeit endet der Vertrag nicht, sondern läuft unbefristet weiter. Du kannst dann jeden Monat kündigen, mit einem Monat Frist zum Monatsende (Details bei [Vertrag und Kündigung](#kuendigen)). Auf ihrer Preisseite nennt Holmes Place für diese Zeit keinen anderen Monatsbeitrag. Die beiden regelmäßigen Zusatzbeiträge laufen laut Preisseite ohne Enddatum weiter: die Servicepauschale wird "danach alle 6 Monate" fällig, der Handtuchservice "danach alle 12 Monate". Frag im Club, ob das nach der Mindestlaufzeit so bleibt.
+Nach der Mindestlaufzeit endet der Vertrag nicht, sondern läuft unbefristet weiter. Du kannst dann jeden Monat kündigen, mit einem Monat Frist zum Monatsende (Details bei [Vertrag und Kündigung](#kuendigen)). Auf ihrer Preisseite nennt Holmes Place für diese Zeit keinen anderen Monatsbeitrag. Die beiden regelmäßigen Zusatzbeiträge laufen laut Preisseite ohne Enddatum weiter: die Servicepauschale wird „danach alle 6 Monate“ fällig, der Handtuchservice „danach alle 12 Monate“. Frag im Club, ob das nach der Mindestlaufzeit so bleibt.
 
 | | Servicepauschale | Handtuchservice | Zusammen pro Jahr | Pro Monat |
 | --- | --- | --- | --- | --- |
@@ -184,7 +184,7 @@ Beim Probetraining zeigt dir jemand vom Team den Club und berät dich zu den Mit
 | **Laufzeit** | 6, 12 oder 24 Monate, je nach Mitgliedschaft |
 | **Danach** | Der Vertrag läuft unbefristet weiter und ist monatlich zum Monatsende kündbar |
 | **Frist** | Ein Monat zum Monatsende, frühestens zum Ende der Mindestlaufzeit. Bei Verträgen vor dem 1. März 2022 gilt noch eine Frist von 3 Monaten |
-| **Wie** | In Textform (auch per E-Mail), über den Kündigungsbutton auf der Website von Holmes Place ("Mitgliedschaft kündigen") oder per Post an Holmes Place Health Clubs GmbH, Charlottenstraße 65, 10117 Berlin |
+| **Wie** | In Textform (auch per E-Mail), über den Kündigungsbutton auf der Website von Holmes Place („Mitgliedschaft kündigen“) oder per Post an Holmes Place Health Clubs GmbH, Charlottenstraße 65, 10117 Berlin |
 | **Widerruf** | Hast du den Vertrag online abgeschlossen, kannst du ihn nach den AGB innerhalb von 14 Tagen ohne Angabe von Gründen widerrufen |
 | **Preisanpassung** | Holmes Place darf Beiträge ändern; Änderungen gelten frühestens 30 Tage nach Bekanntgabe |
 | **Ruhezeit** | Monatsweise möglich bei körperlichen Einschränkungen oder beruflicher Abwesenheit, mit Attest oder Nachweis vom Arbeitgeber. Die Laufzeit verlängert sich um die Ruhezeit |

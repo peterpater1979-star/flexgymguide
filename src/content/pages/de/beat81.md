@@ -96,7 +96,7 @@ Das 20er-Paket ist nur 30 Tage gültig: Es lohnt sich, wenn du in dieser Zeit wi
 
 </details>
 
-Mehr zu deiner Stadt findest du unter [Flexibel trainieren in Berlin](/de/berlin/) und [Flexibel trainieren in Hamburg](/de/hamburg/), [Flexibel trainieren in Köln](/de/koeln/), und [Flexibel trainieren in München](/de/muenchen/).
+Mehr zu deiner Stadt findest du unter [Flexibel trainieren in Berlin](/de/berlin/), [Flexibel trainieren in Hamburg](/de/hamburg/), [Flexibel trainieren in Köln](/de/koeln/) und [Flexibel trainieren in München](/de/muenchen/).
 
 <div class="fotobanner smal met-img" style="--pos: center 45%"><img src="/img/foto/beat81-hybrid-hantelbank-coaches.webp" alt="Coaches und Mitglieder wechseln die Hanteln an der Hantelbank im BEAT81 Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: BEAT81</span></div>
 

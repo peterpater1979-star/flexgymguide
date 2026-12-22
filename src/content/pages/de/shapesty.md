@@ -92,7 +92,7 @@ Ein Einzelkurs kostet 35 €. Pakete kosten 165 € (5 Kurse), 310 € (10 Kurse
 <details>
 <summary>Kann ich bei Shapesty ohne Vertrag trainieren?</summary>
 
-Ja, mit einem Einzelkurs oder einem Kurspaket. Eine Mitgliedschaft hat eine Mindestlaufzeit von 6 Monaten. Die Option "1 Monat unbegrenzt" läuft einen Monat.
+Ja, mit einem Einzelkurs oder einem Kurspaket. Eine Mitgliedschaft hat eine Mindestlaufzeit von 6 Monaten. Die Option „1 Monat unbegrenzt“ läuft einen Monat.
 
 </details>
 

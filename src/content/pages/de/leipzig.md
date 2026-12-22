@@ -258,7 +258,7 @@ Flex kostet 49,90 € im Monat, mit 12 Monaten Laufzeit 29,90 € und mit 24 Mon
 
 <h2 id="fitness-first-clubs">Alle Fitness First Clubs in Leipzig</h2>
 
-Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED und BLACK-Clubs, mit RED in den RED-Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
+Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED- und BLACK-Clubs, mit RED in den RED-Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
 
 | Club und Kategorie | Ausstattung und Angebot |
 | --- | --- |
@@ -296,7 +296,7 @@ Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **JOHN REED Flex** | ab 720 € | Monatlich kündbar |
 | **Kieser, 24 Monate** | 1.027 € | 24 Monate |
 
-<p class="klein">12 Monate; clever fit: 13-mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (McFit Flex 39 €, FitX 29 €, all inclusive Fitness 45 € Starterpaket ohne die halbjährliche Pauschale, Kieser Einführung ab 199 €); bei clever fit und JOHN REED ohne Anmeldegebühr, die je nach Studio verschieden ist. Fitness First fehlt, weil der Preis je nach Club verschieden ist: siehe <a href="/de/fitness-first/#mitgliedschaft">Fitness First Preise</a>. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+<p class="klein">McFit, FitX, all inclusive Fitness, ClassPass, JOHN REED und Kieser: 12 Monate; clever fit: 13-mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (McFit Flex 39 €, FitX 29 €, all inclusive Fitness 45 € Starterpaket ohne die halbjährliche Pauschale, Kieser Einführung ab 199 €); bei clever fit und JOHN REED ohne Anmeldegebühr, die je nach Studio verschieden ist. Fitness First fehlt, weil der Preis je nach Club verschieden ist: siehe <a href="/de/fitness-first/#mitgliedschaft">Fitness First Preise</a>. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
 
 Ohne Laufzeit zahlst du auch in Leipzig mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten, bei all inclusive Fitness rund 180 € gegenüber 23 Monaten. FitX ist schon im normalen Tarif monatlich kündbar und darum für Studierende, die nur ein oder zwei Semester bleiben, oft die günstigste Wahl. Willst du Kurse in verschiedenen Studios, rechnet sich ClassPass eher als ein zweites Abo neben dem Gym.
 

@@ -79,7 +79,7 @@ Mrs.Sporty empfiehlt zwei bis drei Einheiten pro Woche à 30 Minuten. Rechne als
 
 | | Mrs.Sporty | Großes Gym | Sportpass wie ClassPass |
 | --- | --- | --- | --- |
-| **Trainingszeit** | 30 Minuten, feste Einheiten | frei, so lange du willst | je nach Kurs |
+| **Trainingszeit** | 30 Minuten, feste Einheiten | frei, solange du willst | je nach Kurs |
 | **Wie oft** | zwei- bis dreimal pro Woche | beliebig | je nach Abo |
 | **Preis** | je nach Club | meist ein klarer Monatspreis | Credits pro Monat |
 | **Wo** | in deinem Club | in deinem Studio | in vielen Studios |

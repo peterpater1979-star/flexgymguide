@@ -37,7 +37,7 @@ Du kannst ClassPass jederzeit kündigen, ohne Gebühr und ohne Kündigungsfrist.
 2. Tippe unter **Zahlung** auf Kündigen.
 3. Folge den Schritten, bis du die Bestätigung siehst.
 
-Unterwegs zeigt dir ClassPass zuerst Angebote, etwa eine kostenlose Pause von zwei Monaten oder Rabatt auf die nächsten Monate (zum Beispiel 20 % für drei Monate). Willst du wirklich aufhören, wähle jedes Mal, dass du mit der Kündigung weitermachst. Nimmst du einen Rabatt an, gilt danach automatisch wieder der volle Preis. Nach der Kündigung kannst du deine Credits und Buchungen noch bis zum Ende deines aktuellen Zyklus nutzen.
+Dabei zeigt dir ClassPass zuerst Angebote, etwa eine kostenlose Pause von zwei Monaten oder Rabatt auf die nächsten Monate (zum Beispiel 20 % für drei Monate). Willst du wirklich aufhören, wähle jedes Mal, dass du mit der Kündigung weitermachst. Nimmst du einen Rabatt an, gilt danach automatisch wieder der volle Preis. Nach der Kündigung kannst du deine Credits und Buchungen noch bis zum Ende deines aktuellen Zyklus nutzen.
 
 Danach bekommst du eine Bestätigungsmail von ClassPass. Keine Mail bekommen? Dann ist deine Kündigung nicht angekommen. Melde dich in dem Fall über den Chat.
 

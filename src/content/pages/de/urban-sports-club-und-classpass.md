@@ -65,7 +65,7 @@ Bei Urban Sports Club gibt es außerdem Laufzeiten von einem oder zwei Jahren mi
 
 <h2 id="unterschied">Der wichtigste Unterschied</h2>
 
-**Urban Sports Club** rechnet in Besuchen. Du weisst im Voraus, wie oft du trainieren kannst, und welche Studios du nutzen kannst, hängt von deiner Mitgliedschaft ab. Wie oft du in dasselbe Studio darfst, legt jedes Studio selbst fest.
+**Urban Sports Club** rechnet in Besuchen. Du weißt im Voraus, wie oft du trainieren kannst, und welche Studios du nutzen kannst, hängt von deiner Mitgliedschaft ab. Wie oft du in dasselbe Studio darfst, legt jedes Studio selbst fest.
 
 **ClassPass** rechnet in Credits. Ein ruhiger Kurs am Vormittag kostet oft weniger Credits als ein beliebter Abendkurs. Du kannst also selbst entscheiden: mehr günstige Kurse oder weniger teure. Lies [ClassPass-Credits erklärt](/de/classpass-credits/).
 

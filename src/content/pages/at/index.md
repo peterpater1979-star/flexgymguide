@@ -74,7 +74,7 @@ Ein Abo mit Credits für Yoga, Pilates, Boxen, Spinning und Gym-Besuche in Studi
 
 <div class="infoblok">
 <ul>
-<li>Gut bei dreimal Training pro Woche oder öfter</li>
+<li>Gut bei drei Trainings pro Woche oder mehr</li>
 <li>Gym, Kurse und Wellness an einem Ort</li>
 <li>Kostenloses Probetraining</li>
 </ul>
@@ -98,7 +98,7 @@ Eine Premium-Kette mit 3 Clubs in Wien, mit Gym und Kursen. Den Preis erfährst 
 <div class="infoblok">
 <ul>
 <li>Gut, wenn du mehr Luxus und Service willst</li>
-<li>Gut bei dreimal Training pro Woche oder öfter</li>
+<li>Gut bei drei Trainings pro Woche oder mehr</li>
 <li>Auch in der Schweiz, Deutschland und Portugal</li>
 </ul>
 </div>

@@ -41,7 +41,7 @@ So sahen die Preise im Dezember 2026 aus, pro Monat:
 | 12 Monate Premium | 39,90 € | 12 Monate |
 | 24 Monate Standard | 24,90 € | 24 Monate |
 
-Im ersten Monat zahlst du bei Flex insgesamt 88,90 € (Gesamtpreis laut McFit). Flex kostet also fast das Doppelte eines 24-Monats-Vertrags, dafür bist du nicht gebunden. Mit allen Tarifen trainierst du in über 230 McFit-Studios in Europa. Premium enthält zusätzlich alle JOHN REED Clubs der Cluster 1 und alle Gold's Gyms der Kategorie 1, dazu einen Freund pro Monat am Wochenende.
+Im ersten Monat zahlst du bei Flex insgesamt 88,90 € (Gesamtpreis laut McFit). Flex kostet also fast das Doppelte eines 24-Monats-Vertrags, dafür bist du nicht gebunden. Mit allen Tarifen trainierst du in über 230 McFit-Studios in Europa. Premium enthält zusätzlich alle JOHN REED Clubs im Cluster 1 und alle Gold's Gyms der Kategorie 1, dazu einen Freund pro Monat am Wochenende.
 
 Die Gesamtpreise laut McFit für die Mindestlaufzeit: 12 Monate Standard 427,80 € (Durchschnitt 35,65 € pro Monat), 12 Monate Premium 547,80 € (45,65 €), 24 Monate Standard 696,60 € (29,03 €). Darin stecken einmalige Kosten für Aktivierung und Karte.
 
