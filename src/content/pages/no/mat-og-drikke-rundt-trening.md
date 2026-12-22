@@ -5,6 +5,7 @@ description: "Hva bør du drikke og spise før og etter trening? Vann, et lite m
 lang: nb
 land: no
 byline: "Oppdatert november 2026"
+verbergByline: true
 crumb: "Mat og drikke"
 kicker: "Guide"
 noindex: true

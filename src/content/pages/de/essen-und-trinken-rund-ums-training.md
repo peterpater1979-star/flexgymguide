@@ -6,6 +6,7 @@ description: "Was trinkst und isst du vor und nach dem Training? Wasser, ein kle
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"
+verbergByline: true
 crumb: "Essen und Trinken"
 kicker: "Ratgeber"
 noindex: true

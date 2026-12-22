@@ -6,6 +6,7 @@ description: "Cómo cancelar Urban Sports Club en España: por escrito, 3 días 
 lang: es
 land: es
 byline: "Actualizado en noviembre de 2026"
+verbergByline: true
 crumb: "Baja en Urban Sports Club"
 kicker: "Guía"
 ---

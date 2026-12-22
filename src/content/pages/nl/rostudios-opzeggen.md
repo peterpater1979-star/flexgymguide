@@ -6,6 +6,7 @@ description: "Zo zeg je Rostudios op: Unlimited zit een jaar vast, daarna 1 maan
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"
+verbergByline: true
 crumb: "Rostudios opzeggen"
 kicker: "Gids"
 ---

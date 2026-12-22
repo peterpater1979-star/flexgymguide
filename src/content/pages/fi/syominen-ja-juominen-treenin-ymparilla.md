@@ -6,6 +6,7 @@ description: "Mitä juoda ja syödä ennen treeniä ja sen jälkeen? Vettä, pie
 lang: fi
 land: fi
 byline: "Päivitetty marraskuussa 2026"
+verbergByline: true
 crumb: "Syöminen ja juominen"
 kicker: "Opas"
 noindex: true

@@ -5,6 +5,7 @@ description: "Everything about David Lloyd in the UK: health clubs with indoor p
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "David Lloyd"
 kicker: "Provider: health club"
 ---

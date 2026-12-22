@@ -6,6 +6,7 @@ description: "Første gang i et nyt studie eller fitnesscenter? Hvad du skal hav
 lang: da
 land: dk
 byline: "Opdateret november 2026"
+verbergByline: true
 crumb: "Din første time"
 kicker: "Guide"
 noindex: true

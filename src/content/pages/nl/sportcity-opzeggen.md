@@ -6,6 +6,7 @@ description: "Zo zeg je SportCity op via de app, per e-mail of in de club. Met d
 lang: nl
 land: nl
 byline: "Bijgewerkt in december 2026"
+verbergByline: true
 crumb: "SportCity opzeggen"
 kicker: "Gids"
 ---

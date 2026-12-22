@@ -6,6 +6,7 @@ description: "Voor het eerst naar een studio of sportschool? Wat je meeneemt voo
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"
+verbergByline: true
 crumb: "Je eerste les"
 kicker: "Gids"
 ---

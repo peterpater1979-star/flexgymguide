@@ -6,6 +6,7 @@ description: "Zo zeg je Jims op: per e-mail, aangetekende brief of in de app. De
 lang: nl
 land: be
 byline: "Bijgewerkt in november 2026"
+verbergByline: true
 crumb: "Jims opzeggen"
 kicker: "Gids"
 ---

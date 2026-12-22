@@ -6,6 +6,7 @@ description: "¿Qué bebes y comes antes y después de entrenar? Agua, un peque�
 lang: es
 land: es
 byline: "Actualizado en noviembre de 2026"
+verbergByline: true
 crumb: "Comer y beber"
 kicker: "Guía"
 noindex: true

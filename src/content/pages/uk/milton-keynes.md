@@ -6,6 +6,7 @@ description: "Flexible fitness in Milton Keynes: ClassPass, Fitness First, The G
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Milton Keynes"
 kicker: "City guide Milton Keynes"
 ---

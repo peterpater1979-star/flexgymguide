@@ -6,6 +6,7 @@ description: "So kündigst du dein Kieser-Abo in der Schweiz: schriftlich bei de
 lang: de
 land: ch
 byline: "Aktualisiert im November 2026"
+verbergByline: true
 crumb: "Kieser kündigen"
 kicker: "Guide"
 zoekwoorden: "Kieser Abo kündigen, Kieser Kündigungsfrist Schweiz"

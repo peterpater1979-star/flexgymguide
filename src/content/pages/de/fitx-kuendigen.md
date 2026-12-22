@@ -6,6 +6,7 @@ description: "So kündigst du FitX: in Textform oder in der FitX-App, mit einem 
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"
+verbergByline: true
 crumb: "FitX kündigen"
 kicker: "Guide"
 ---

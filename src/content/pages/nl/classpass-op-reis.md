@@ -6,6 +6,7 @@ description: "Hoe je ClassPass gebruikt op vakantie of voor je werk, in welke la
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"
+verbergByline: true
 crumb: "ClassPass op reis"
 kicker: "Gids"
 ---

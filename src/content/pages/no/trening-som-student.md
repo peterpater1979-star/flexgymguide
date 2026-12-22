@@ -6,6 +6,7 @@ lang: nb
 land: no
 noindex: true
 byline: "Oppdatert november 2026"
+verbergByline: true
 crumb: "Trening som student"
 kicker: "Guide"
 ---

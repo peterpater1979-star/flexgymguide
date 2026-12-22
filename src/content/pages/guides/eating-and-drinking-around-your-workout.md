@@ -6,6 +6,7 @@ description: "What should you drink and eat before and after a class or gym visi
 lang: en
 land: guides
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Eating and drinking"
 kicker: "Guide"
 noindex: true

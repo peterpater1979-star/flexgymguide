@@ -6,6 +6,7 @@ description: "Utiliser ClassPass en vacances ou en déplacement : dans quels pay
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"
+verbergByline: true
 crumb: "ClassPass en voyage"
 kicker: "Guide"
 ---

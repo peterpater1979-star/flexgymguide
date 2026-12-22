@@ -6,6 +6,7 @@ description: "So kündigst du PureGym in der Schweiz: im Mitgliederbereich oder 
 lang: de
 land: ch
 byline: "Aktualisiert im November 2026"
+verbergByline: true
 crumb: "PureGym kündigen"
 kicker: "Guide"
 ---

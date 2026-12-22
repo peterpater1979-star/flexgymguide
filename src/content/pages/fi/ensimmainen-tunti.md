@@ -6,6 +6,7 @@ description: "Ensimmäistä kertaa uudessa studiossa tai kuntosalilla? Mitä ota
 lang: fi
 land: fi
 byline: "Päivitetty marraskuussa 2026"
+verbergByline: true
 crumb: "Ensimmäinen tuntisi"
 kicker: "Opas"
 noindex: true

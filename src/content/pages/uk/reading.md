@@ -6,6 +6,7 @@ description: "Flexible fitness in Reading: ClassPass, The Gym Group, Village Gym
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Reading"
 kicker: "City guide Reading"
 ---

@@ -6,6 +6,7 @@ description: "Flexible fitness in Leicester: ClassPass, The Gym Group, PureGym a
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Leicester"
 kicker: "City guide Leicester"
 ---

@@ -6,6 +6,7 @@ description: "Zum ersten Mal in ein neues Studio oder Fitnessstudio? Was du für
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"
+verbergByline: true
 crumb: "Dein erstes Training"
 kicker: "Ratgeber"
 ---

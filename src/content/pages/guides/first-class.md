@@ -6,6 +6,7 @@ description: "Trying a new studio or gym for the first time? What to bring for y
 lang: en
 land: guides
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Your first class"
 kicker: "Guide"
 ---

@@ -6,6 +6,7 @@ description: "Cancelling The Gym Group: no contract on monthly plans, cancel at 
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Cancel The Gym Group"
 kicker: "Guide"
 noindex: true

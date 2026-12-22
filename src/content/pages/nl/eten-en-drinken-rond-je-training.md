@@ -3,6 +3,8 @@ title: "Eten en drinken rond je training: simpel en zonder gedoe"
 path: "/nl/eten-en-drinken-rond-je-training/"
 description: "Wat neem je mee aan drinken en eten voor een les of sportschoolbezoek? Water, een kleine snack en eventueel eiwitpoeder: praktische tips zonder dure beloftes."
 lang: nl
+byline: "Bijgewerkt in november 2026"
+verbergByline: true
 land: nl
 crumb: "Eten en drinken rond je training"
 kicker: "Gids"

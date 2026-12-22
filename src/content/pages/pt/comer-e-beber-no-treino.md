@@ -6,6 +6,7 @@ description: "O que bebes e comes antes e depois do treino? Água, um pequeno la
 lang: pt
 land: pt
 byline: "Atualizado em novembro de 2026"
+verbergByline: true
 crumb: "Comer e beber"
 kicker: "Guia"
 noindex: true

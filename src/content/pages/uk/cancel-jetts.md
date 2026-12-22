@@ -6,6 +6,7 @@ description: "How to cancel Jetts in the UK: by email to your home gym before th
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Cancel Jetts"
 kicker: "Guide"
 ---

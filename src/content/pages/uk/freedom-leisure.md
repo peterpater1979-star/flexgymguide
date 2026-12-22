@@ -6,6 +6,7 @@ description: "Everything about Freedom Leisure: a not-for-profit trust running o
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Freedom Leisure"
 kicker: "Provider: leisure centre"
 ---

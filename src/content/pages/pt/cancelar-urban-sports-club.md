@@ -6,6 +6,7 @@ description: "Como cancelar o Urban Sports Club em Portugal: por escrito, 3 dias
 lang: pt
 land: pt
 byline: "Atualizado em novembro de 2026"
+verbergByline: true
 crumb: "Cancelar o Urban Sports Club"
 kicker: "Guia"
 ---

@@ -7,6 +7,7 @@ description: "How to cancel Fitness First in Germany with the online form: notic
 lang: en
 land: de
 byline: "Updated October 2026"
+verbergByline: true
 crumb: "Cancelling Fitness First"
 kicker: "Guide"
 ---

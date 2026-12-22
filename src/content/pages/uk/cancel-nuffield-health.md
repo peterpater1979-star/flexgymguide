@@ -6,6 +6,7 @@ description: "How to cancel a Nuffield Health gym membership: in writing to your
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Cancel Nuffield Health"
 kicker: "Guide"
 ---

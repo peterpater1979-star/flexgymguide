@@ -5,6 +5,7 @@ description: "Cómo usar ClassPass en vacaciones o en un viaje de trabajo, en qu
 lang: es
 land: es
 byline: "Actualizado en noviembre de 2026"
+verbergByline: true
 crumb: "ClassPass de viaje"
 kicker: "Guía"
 ---

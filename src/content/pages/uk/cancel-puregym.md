@@ -6,6 +6,7 @@ description: "How to cancel PureGym online in the Members' Area: the 4-working-d
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Cancel PureGym"
 kicker: "Guide"
 ---

@@ -6,6 +6,7 @@ description: "Que boire et manger avant et après une séance ? De l’eau, une 
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"
+verbergByline: true
 crumb: "Manger et boire"
 kicker: "Guide"
 noindex: true

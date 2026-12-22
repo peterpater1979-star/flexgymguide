@@ -6,6 +6,7 @@ description: "How to cancel Snap Fitness in the UK: by email to your home club, 
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Cancel Snap Fitness"
 kicker: "Guide"
 ---

@@ -5,6 +5,7 @@ description: "Du ziehst um und willst raus aus deinem Fitnessstudio-Vertrag? Was
 lang: de
 land: de
 byline: "Aktualisiert im Oktober 2026"
+verbergByline: true
 crumb: "Kündigen wegen Umzug"
 kicker: "Guide"
 ---

@@ -5,6 +5,7 @@ description: "A fitness pass like ClassPass or a membership at PureGym, The Gym 
 lang: en
 land: guides
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Gym pass or gym membership?"
 kicker: "Guide"
 ---

@@ -7,6 +7,7 @@ lang: da
 land: dk
 noindex: true
 byline: "Opdateret november 2026"
+verbergByline: true
 crumb: "ClassPass på rejsen"
 kicker: "Guide"
 ---

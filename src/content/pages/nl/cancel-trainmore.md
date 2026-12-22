@@ -7,6 +7,7 @@ description: "How to cancel Trainmore in the app or with the online contact form
 lang: en
 land: nl
 byline: "Updated December 2026"
+verbergByline: true
 crumb: "Cancelling Trainmore"
 kicker: "Guide"
 ---
