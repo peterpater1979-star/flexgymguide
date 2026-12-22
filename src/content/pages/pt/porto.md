@@ -2,7 +2,7 @@
 title: "Treinar no Porto com flexibilidade"
 seoTitle: "ClassPass Porto: treinar sem fidelização"
 path: "/pt/porto/"
-description: "Não queres ficar preso a um só ginásio? No porto podes usar um passe desportivo em estúdios, um ginásio sem fidelização ou um clube premium."
+description: "Não queres ficar preso a um só ginásio? No Porto podes usar um passe desportivo em estúdios, um ginásio sem fidelização ou um clube premium."
 lang: pt
 land: pt
 byline: "Atualizado em novembro de 2026"
@@ -10,7 +10,7 @@ crumb: "Porto"
 kicker: "Guia da cidade Porto"
 ---
 
-Não te apetece ficar preso a um só ginásio? Em Porto podes reservar aulas em estúdios de toda a cidade com um passe desportivo, treinar num ginásio sem fidelização ou escolher um clube premium com piscina. Vê o que te convém. Não queres fidelização? Lê [Ginásio sem fidelização no Porto](/pt/ginasio-sem-fidelizacao-porto/).
+Não te apetece ficar preso a um só ginásio? No Porto podes reservar aulas em estúdios de toda a cidade com um passe desportivo, treinar num ginásio sem fidelização ou escolher um clube premium com piscina. Vê o que te convém. Não queres fidelização? Lê [Ginásio sem fidelização no Porto](/pt/ginasio-sem-fidelizacao-porto/).
 
 <h2 id="resumo">Em resumo</h2>
 
@@ -22,7 +22,7 @@ Não te apetece ficar preso a um só ginásio? Em Porto podes reservar aulas em 
 
 <h3>Urban Sports Club</h3>
 
-O Urban Sports Club também está em Porto. É um passe desportivo com um preço fixo por mês: fazes check-in em locais parceiros, conforme o teu plano, para ginásio, aulas ou outros desportos. Cancelas todos os meses.
+O Urban Sports Club também está no Porto. É um passe desportivo com um preço fixo por mês: fazes check-in em locais parceiros, conforme o teu plano, para ginásio, aulas ou outros desportos. Cancelas todos os meses.
 
 <p class="usc-plan kort"><strong>Classic</strong> · 75 € por mês · 10 check-ins por mês · cancelas todos os meses</p>
 
@@ -38,7 +38,7 @@ O Urban Sports Club também está em Porto. É um passe desportivo com um preço
 
 ### ClassPass
 
-Yoga, Pilates, treino de força e mais com uma só subscrição de créditos, em estúdios por toda a cidade. Cancelas quando quiseres, e o plano funciona também noutras cidades.
+Ioga, pilates, treino de força e mais com uma só subscrição de créditos, em estúdios por toda a cidade. Cancelas quando quiseres, e o plano funciona também noutras cidades.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/pt/classpass/">Ver ClassPass</a>
@@ -66,7 +66,7 @@ Cadeia de ginásios low-cost sem fidelização, com mais de 50 ginásios em Port
 
 ### Holmes Place
 
-Clubes premium com ginásio, piscina, sauna e mais de 120 aulas por semana. São 13 clubes em Portugal; o preço sabes no clube, onde também podes fazer um treino experimental.
+Clubes premium com ginásio, piscina, sauna e mais de 120 aulas por semana. São 13 clubes em Portugal; o preço ficas a saber no clube, onde também podes fazer um treino experimental.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Treino experimental de um dia</p>
@@ -125,7 +125,7 @@ Os preços e as condições mudam com frequência. Confirma sempre a situação 
 
 <p class="kicker">Passe desportivo</p>
 
-## ClassPass em Porto
+## ClassPass no Porto
 
 Com o ClassPass recebes todos os meses créditos para aulas e treinos em estúdios e ginásios da cidade. Ideal se gostas de variar e não queres ficar preso a um só sítio.
 
@@ -164,7 +164,7 @@ Por enquanto uma oferta pequena, sobretudo ginásios e treino de força. Vê na 
 
 <p class="kicker">Ginásio low-cost</p>
 
-## Element Gyms em Porto
+## Element Gyms no Porto
 
 A Element Gyms tem mais de 50 ginásios em Portugal, também no Grande Porto (por exemplo em Cedofeita), e trabalha sem fidelização. Com o plano Classic treinas nos ginásios da tua região por 5,99 € por semana, mais 5 € de inscrição (novembro de 2026).
 
@@ -192,7 +192,7 @@ A Element Gyms tem mais de 50 ginásios em Portugal, também no Grande Porto (po
 
 <p class="kicker">Clube premium</p>
 
-## Holmes Place em Porto
+## Holmes Place no Porto
 
 No Porto, o Holmes Place tem o clube da Boavista, e há também um clube em Vila Nova de Gaia. Todos os clubes têm ginásio, piscina, sauna e mais de 120 aulas por semana.
 
@@ -218,7 +218,7 @@ No Porto, o Holmes Place tem o clube da Boavista, e há também um clube em Vila
 
 <p class="kicker">Ginásio sem fidelização</p>
 
-## VivaGym em Porto
+## VivaGym no Porto
 
 O VivaGym é o antigo Fitness Hut, com mais de 40 ginásios em Portugal. Escolhes entre ONE (o teu ginásio), FLEX (os ginásios da tua zona) e PRIME (também em Espanha), todos sem fidelização. O preço depende do ginásio.
 
@@ -252,7 +252,7 @@ O VivaGym é o antigo Fitness Hut, com mais de 40 ginásios em Portugal. Escolhe
 
 ### Queres variar todas as semanas
 
-Escolhe o ClassPass. Muda à vontade entre yoga, Pilates, boxe e spinning.
+Escolhe o ClassPass. Muda à vontade entre ioga, pilates, boxe e spinning.
 
 [Ver ClassPass](/pt/classpass/)
 
@@ -300,14 +300,14 @@ Falta-te alguma coisa? Com estes links vais diretamente à Traininn, a loja de f
 ## Perguntas frequentes
 
 <details open>
-<summary>O ClassPass é mais barato do que um ginásio em Porto?</summary>
+<summary>O ClassPass é mais barato do que um ginásio no Porto?</summary>
 
 Depende de quantas vezes treinas e do que queres fazer. Se vais sobretudo ao ginásio, um ginásio low-cost costuma sair mais barato. Se queres variar entre estúdios e aulas, um passe desportivo é melhor.
 
 </details>
 
 <details>
-<summary>Posso usar o ClassPass fora de Porto?</summary>
+<summary>Posso usar o ClassPass fora do Porto?</summary>
 
 Sim. Os teus créditos funcionam noutras cidades portuguesas e no estrangeiro, onde houver ClassPass.
 

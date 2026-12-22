@@ -29,7 +29,7 @@ O Holmes Place é uma cadeia de clubes de fitness premium com clubes em vários 
 | **No estrangeiro** | <span class="ja" aria-hidden="true">✓</span> Também na Alemanha, Áustria, Suíça e Grécia |
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.holmesplace.com/pt/pt">Ir para o site da Holmes Place</a>
+<a class="knop knop-rand" href="https://www.holmesplace.com/pt/pt">Ir para o site do Holmes Place</a>
 </div>
 
 <h2 id="clubes">O que tem cada clube</h2>
@@ -140,7 +140,7 @@ Sim, com uma adesão regional ou multi-clube. Pede uma proposta num dos clubes. 
 <details>
 <summary>O que é o Holmes Place PLUS?</summary>
 
-Uma adesão com 1 clube Holmes Place e aulas ilimitadas de Pilates Reformer em todas as boutiques PILAT3S em Portugal. Não está disponível nos clubes de Cascais e Gaia. O preço sabes na receção do clube.
+Uma adesão com 1 clube Holmes Place e aulas ilimitadas de Pilates Reformer em todas as boutiques PILAT3S em Portugal. Não está disponível nos clubes de Cascais e Gaia. O preço ficas a saber na receção do clube.
 
 </details>
 
@@ -159,5 +159,5 @@ Alguns estúdios do Holmes Place estão no ClassPass: Pilat3s em Lisboa (Paláci
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.holmesplace.com/pt/pt">Ir para o site da Holmes Place</a>
+<a class="knop knop-rand" href="https://www.holmesplace.com/pt/pt">Ir para o site do Holmes Place</a>
 </div>

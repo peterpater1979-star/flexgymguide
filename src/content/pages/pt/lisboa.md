@@ -2,7 +2,7 @@
 title: "Treinar em Lisboa com flexibilidade"
 seoTitle: "ClassPass Lisboa: treinar sem fidelização"
 path: "/pt/lisboa/"
-description: "Não queres ficar preso a um só ginásio? Em lisboa podes usar um passe desportivo em estúdios, um ginásio sem fidelização ou um clube premium."
+description: "Não queres ficar preso a um só ginásio? Em Lisboa podes usar um passe desportivo em estúdios, um ginásio sem fidelização ou um clube premium."
 lang: pt
 land: pt
 byline: "Atualizado em novembro de 2026"
@@ -38,7 +38,7 @@ O Urban Sports Club também está em Lisboa. É um passe desportivo com um preç
 
 ### ClassPass
 
-Yoga, Pilates, treino de força e mais com uma só subscrição de créditos, em estúdios por toda a cidade. Cancelas quando quiseres, e o plano funciona também noutras cidades.
+Ioga, pilates, treino de força e mais com uma só subscrição de créditos, em estúdios por toda a cidade. Cancelas quando quiseres, e o plano funciona também noutras cidades.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/pt/classpass/">Ver ClassPass</a>
@@ -66,7 +66,7 @@ Cadeia de ginásios low-cost sem fidelização, com mais de 50 ginásios em Port
 
 ### Holmes Place
 
-Clubes premium com ginásio, piscina, sauna e mais de 120 aulas por semana. São 13 clubes em Portugal; o preço sabes no clube, onde também podes fazer um treino experimental.
+Clubes premium com ginásio, piscina, sauna e mais de 120 aulas por semana. São 13 clubes em Portugal; o preço ficas a saber no clube, onde também podes fazer um treino experimental.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Treino experimental de um dia</p>
@@ -134,7 +134,7 @@ Com o ClassPass recebes todos os meses créditos para aulas e treinos em estúdi
 
 ### Onde
 
-Santos, Príncipe Real, Chiado, Campo de Ourique, Saldanha, Belém e Restelo. Sobretudo yoga e Pilates, e também em Algés e Amadora.
+Santos, Príncipe Real, Chiado, Campo de Ourique, Saldanha, Belém e Restelo. Sobretudo ioga e pilates, e também em Algés e Amadora.
 
 ### O que tens
 
@@ -195,7 +195,7 @@ A Element Gyms tem mais de 50 ginásios em Portugal, vários em Lisboa (por exem
 
 ## Holmes Place em Lisboa
 
-Em Lisboa, o Holmes Place tem clubes em Alvalade, Amoreiras, Avenida Defensores de Chaves e no Palácio SottoMayor, e mais clubes à volta da cidade, por exemplo em Algés, Oeiras, Cascais e Amadora. Todos os clubes têm ginásio, piscina, sauna e mais de 120 aulas por semana.
+Em Lisboa, o Holmes Place tem clubes em Alvalade, Amoreiras, Avenida Defensores de Chaves e no Palácio Sottomayor, e mais clubes à volta da cidade, por exemplo em Algés, Oeiras, Cascais e Amadora. Todos os clubes têm ginásio, piscina, sauna e mais de 120 aulas por semana.
 
 ### Ideal para
 
@@ -253,7 +253,7 @@ O VivaGym é o antigo Fitness Hut, com mais de 40 ginásios em Portugal. Escolhe
 
 ### Queres variar todas as semanas
 
-Escolhe o ClassPass. Muda à vontade entre yoga, Pilates, boxe e spinning.
+Escolhe o ClassPass. Muda à vontade entre ioga, pilates, boxe e spinning.
 
 [Ver ClassPass](/pt/classpass/)
 
@@ -324,7 +324,7 @@ O Holmes Place não mostra preços online. O preço só é dado quando visitas o
 <details class="verder">
 <summary>Continua a ler</summary>
 
-- [Treinar em Porto](/pt/porto/)
+- [Treinar no Porto](/pt/porto/)
 - [Tudo sobre o ClassPass](/pt/classpass/)
 - [Tudo sobre o Holmes Place](/pt/holmes-place/)
 - [Passe ou ginásio?](/pt/passe-ou-ginasio/)

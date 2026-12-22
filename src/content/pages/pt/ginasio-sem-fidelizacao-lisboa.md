@@ -50,7 +50,7 @@ Vê todos os planos, o horário e como cancelar em [Tudo sobre a Element Gyms](/
 
 <h2 id="avulsas">Aulas avulsas e packs</h2>
 
-Muitos estúdios de yoga, pilates e boxe vendem aulas avulsas ou packs de várias aulas. Só pagas quando vais. É prático se tens um estúdio preferido onde vais de vez em quando. Vê no site do estúdio; os preços e a validade variam.
+Muitos estúdios de ioga, pilates e boxe vendem aulas avulsas ou packs de várias aulas. Só pagas quando vais. É prático se tens um estúdio preferido onde vais de vez em quando. Vê no site do estúdio; os preços e a validade variam.
 
 <h2 id="atencao">O que ter em atenção</h2>
 

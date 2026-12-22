@@ -46,7 +46,7 @@ Sportschuhe mit flacher Sohle, oder barfuß, wenn das Studio das möchte. Bandag
 
 <div class="kolom kaart">
 
-### Indoor Cycling
+### Indoor-Cycling
 
 Ein atmungsaktives Shirt und Shorts oder Leggings, die nicht am Sattel hängen bleiben. Normale Sportschuhe reichen; Radschuhe sind praktisch, wenn die Räder Klickpedale haben.
 
