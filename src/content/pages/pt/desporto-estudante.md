@@ -5,6 +5,7 @@ description: "Que opções de desporto tens como estudante, o que combina com ca
 lang: pt
 land: pt
 byline: "Atualizado em novembro de 2026"
+verbergByline: true
 crumb: "Desporto para estudantes"
 kicker: "Guia"
 ---

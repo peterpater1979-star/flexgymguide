@@ -6,6 +6,7 @@ description: "Flexible fitness in Coventry: ClassPass, The Gym Group, Village Gy
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Coventry"
 kicker: "City guide Coventry"
 ---

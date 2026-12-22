@@ -3,13 +3,14 @@ title: "Eten en drinken rond je training: simpel en zonder gedoe"
 path: "/nl/eten-en-drinken-rond-je-training/"
 description: "Wat neem je mee aan drinken en eten voor een les of sportschoolbezoek? Water, een kleine snack en eventueel eiwitpoeder: praktische tips zonder dure beloftes."
 lang: nl
-land: nl
 byline: "Bijgewerkt in november 2026"
+verbergByline: true
+land: nl
 crumb: "Eten en drinken rond je training"
 kicker: "Gids"
 ---
 
-<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Halters en drinkfles"></div>
+<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Halters en drinkfles"></div>
 
 Je hoeft geen voedingsschema te volgen om lekker te trainen. Met een fles water, iets kleins te eten op het juiste moment en een snack voor daarna kom je al een heel eind. In deze gids lees je wat veel sporters meenemen, en wat je gerust kunt overslaan.
 
@@ -23,11 +24,6 @@ Voor een les van een uur of een gewone training in de sportschool heb je meestal
 - **Neem tijdens de les kleine slokjes**, vooral bij spinning, hiit of hot yoga.
 - **Sportdrank** is iets voor lange of heel zware trainingen. Voor een gewone les is water prima.
 
-<ul class="spullen">
-<li class="i-fles"><a href="/go/amazon-nl-waterfles/">Sport waterfles</a></li>
-<li class="i-fles"><a href="/go/amazon-nl-opvouwbare-fles/">Opvouwbare waterfles</a></li>
-</ul>
-
 <h2 id="voor">Voor de training: klein en licht</h2>
 
 Train je liever niet op een lege maag, eet dan een uur tot anderhalf uur van tevoren iets kleins. Een volle maag tijdens burpees of een spinningles is geen pretje.
@@ -39,7 +35,7 @@ Train je liever niet op een lege maag, eet dan een uur tot anderhalf uur van tev
 
 Train je 's ochtends vroeg? Dan vinden veel mensen een halve banaan of een paar slokken sap al genoeg.
 
-<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Halters en drinkfles"></div>
+<div class="fotobanner smal foto-gids-eten-3" role="img" aria-label="Halters en drinkfles"></div>
 
 <h2 id="na">Na de training: gewoon een goede maaltijd</h2>
 
@@ -62,10 +58,10 @@ Let bij het kiezen op:
 <ul class="spullen">
 <li class="i-fles"><a href="/go/body-supplies-nl-eiwitten/?clickref=fgg-nl-eten-en-drinken-rond-je-training-eiwitten">Eiwitpoeder en eiwitten</a></li>
 <li class="i-fles"><a href="/go/body-supplies-nl-repen/?clickref=fgg-nl-eten-en-drinken-rond-je-training-repen">Eiwitrepen</a></li>
-<li class="i-fles"><a href="/go/amazon-nl-shaker/">Shaker</a></li>
+<li class="i-fles"><a href="/go/body-supplies-nl-shaker/?clickref=fgg-nl-eten-en-drinken-rond-je-training-shaker">Shaker</a></li>
 </ul>
 
-<p class="klein commissie">Eiwitpoeder en repen leiden naar Body Supplies, de shaker en de flessen naar Amazon.nl. Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt! Als Amazon-partner verdienen wij aan in aanmerking komende aankopen.</p>
+<p class="klein commissie">Deze links leiden naar Body Supplies. Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt!</p>
 
 <h2 id="tas">Kort lijstje voor in je tas</h2>
 

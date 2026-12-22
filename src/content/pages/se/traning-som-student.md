@@ -6,6 +6,7 @@ lang: sv
 land: se
 noindex: true
 byline: "Uppdaterad november 2026"
+verbergByline: true
 crumb: "Träna som student"
 kicker: "Guide"
 ---

@@ -6,6 +6,7 @@ description: "Flexible fitness in Southampton: ClassPass, The Gym Group, Village
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Southampton"
 kicker: "City guide Southampton"
 ---

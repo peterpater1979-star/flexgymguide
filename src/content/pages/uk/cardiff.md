@@ -6,6 +6,7 @@ description: "Flexible fitness in Cardiff: ClassPass, The Gym Group, Village Gym
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Cardiff"
 kicker: "City guide Cardiff"
 ---

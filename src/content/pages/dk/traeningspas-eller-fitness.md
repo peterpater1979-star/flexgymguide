@@ -7,6 +7,7 @@ lang: da
 land: dk
 noindex: true
 byline: "Opdateret oktober 2026"
+verbergByline: true
 crumb: "Træningspas eller fitness?"
 kicker: "Guide"
 ---

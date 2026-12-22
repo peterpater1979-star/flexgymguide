@@ -6,12 +6,13 @@ description: "Was trinkst und isst du vor und nach dem Training? Wasser, ein kle
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"
+verbergByline: true
 crumb: "Essen und Trinken"
 kicker: "Ratgeber"
 noindex: true
 ---
 
-<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Hanteln und Trinkflasche"></div>
+<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Hanteln und Trinkflasche"></div>
 
 Für ein gutes Training brauchst du keinen Ernährungsplan. Mit einer Flasche Wasser, einer Kleinigkeit zur richtigen Zeit und einem Snack für danach kommst du schon weit. In diesem Ratgeber liest du, was viele Sportler mitnehmen und was du dir sparen kannst.
 
@@ -41,7 +42,7 @@ Trainierst du ungern mit leerem Magen, dann iss eine bis anderthalb Stunden vorh
 
 Trainierst du früh am Morgen? Vielen reicht dann eine halbe Banane oder ein paar Schlucke Saft.
 
-<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Hanteln und Trinkflasche"></div>
+<div class="fotobanner smal foto-gids-eten-3" role="img" aria-label="Hanteln und Trinkflasche"></div>
 
 <h2 id="nachher">Nach dem Training: einfach eine gute Mahlzeit</h2>
 

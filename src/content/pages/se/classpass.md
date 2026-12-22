@@ -8,6 +8,7 @@ lang: sv
 land: se
 noindex: true
 byline: "Uppdaterad oktober 2026"
+verbergByline: true
 crumb: "ClassPass"
 kicker: "Träningspass"
 ---

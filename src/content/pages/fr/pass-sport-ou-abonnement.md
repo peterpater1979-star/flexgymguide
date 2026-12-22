@@ -6,6 +6,7 @@ description: "Un pass sport comme ClassPass ou Urban Sports Club, ou un abonneme
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"
+verbergByline: true
 crumb: "Pass sport ou abonnement ?"
 kicker: "Guide"
 ---

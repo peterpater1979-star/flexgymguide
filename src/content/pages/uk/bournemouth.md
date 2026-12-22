@@ -6,6 +6,7 @@ description: "Flexible fitness in Bournemouth: ClassPass, The Gym Group, Village
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Bournemouth"
 kicker: "City guide Bournemouth"
 ---

@@ -6,6 +6,7 @@ description: "Première visite dans un studio ou une salle ? Quoi emporter pour 
 lang: fr
 land: fr
 byline: "Mis à jour en décembre 2026"
+verbergByline: true
 crumb: "Ton premier cours"
 kicker: "Guide"
 ---

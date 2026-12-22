@@ -8,6 +8,7 @@ lang: fi
 land: fi
 noindex: true
 byline: "Päivitetty lokakuussa 2026"
+verbergByline: true
 crumb: "ClassPass"
 kicker: "Treenipassi"
 ---

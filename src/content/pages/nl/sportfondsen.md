@@ -66,20 +66,20 @@ Verder zit Sportfondsen in Appelscha, Badhoevedorp, Bemmel, Bergschenhoek, Bever
 
 <h2 id="spullen">Wat neem je mee naar het zwembad?</h2>
 
-Ga je zwemmen bij Sportfondsen? Via deze links zoek je direct bij Amazon.nl:
+Ga je zwemmen bij Sportfondsen? Via deze links zoek je direct bij Decathlon:
 
 <ul class="spullen">
-<li class="i-bril"><a href="/go/amazon-nl-zwembril/">Zwembril</a></li>
-<li class="i-kleding"><a href="/go/amazon-nl-bikini/">Bikini's en tankini's</a></li>
-<li class="i-kleding"><a href="/go/amazon-nl-badpak/">Badpakken</a></li>
-<li class="i-kleding"><a href="/go/amazon-nl-zwembroek/">Zwembroeken</a></li>
-<li class="i-badmuts"><a href="/go/amazon-nl-badmuts/">Badmuts</a></li>
-<li class="i-handdoek"><a href="/go/amazon-nl-zwemhanddoek/">Handdoek</a></li>
-<li class="i-tas"><a href="/go/amazon-nl-zwemtas/">Zwemtas</a></li>
-<li class="i-slot"><a href="/go/amazon-nl-hangslot/">Hangslot voor het kluisje</a></li>
+<li class="i-bril"><a href="/go/decathlon-nl-zwembrillen/">Zwembril</a></li>
+<li class="i-kleding"><a href="/go/decathlon-nl-zwemkleding-dames/">Bikini's en tankini's</a></li>
+<li class="i-kleding"><a href="/go/decathlon-nl-badpakken/">Badpakken</a></li>
+<li class="i-kleding"><a href="/go/decathlon-nl-zwemkleding-heren/">Zwembroeken</a></li>
+<li class="i-badmuts"><a href="/go/decathlon-nl-badmutsen/">Badmuts</a></li>
+<li class="i-handdoek"><a href="/go/decathlon-nl-sporthanddoeken/">Handdoek</a></li>
+<li class="i-tas"><a href="/go/decathlon-nl-tassen/">Zwemtas</a></li>
+<li class="i-slot"><a href="/go/decathlon-nl-hangslot/">Hangslot voor het kluisje</a></li>
 </ul>
 
-<p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt! Als Amazon-partner verdienen wij aan in aanmerking komende aankopen.</p>
+<p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt!</p>
 
 <h2 id="classpass">Sportfondsen of ClassPass?</h2>
 

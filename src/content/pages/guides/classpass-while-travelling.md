@@ -6,6 +6,7 @@ description: "Yes, ClassPass works in 31 countries. How to use it on holiday or 
 lang: en
 land: guides
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "ClassPass while travelling"
 kicker: "Guide"
 ---

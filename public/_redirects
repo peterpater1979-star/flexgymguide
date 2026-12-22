@@ -1099,6 +1099,29 @@
 /go/decathlon-ie-yoga-mat/  clickref=:clickref  https://www.awin1.com/cread.php?awinmid=37550&awinaffid=371173&clickref=:clickref&ued=https%3A%2F%2Fwww.decathlon.ie%2Fsports%2Fyoga%2Fyoga-mats-and-bags  302
 /go/decathlon-ie-yoga-mat/            https://www.awin1.com/cread.php?awinmid=37550&awinaffid=371173&clickref=fgg-ie-index&ued=https%3A%2F%2Fwww.decathlon.ie%2Fsports%2Fyoga%2Fyoga-mats-and-bags  302
 
+# Decathlon Nederland via Odyssey Partnerships (campagne 2713), goedgekeurd 22 dec 2026. Tracking via utm-parameters op decathlon.nl; geen aparte label-parameter bekend, dus geen fgg-label.
+/go/decathlon-nl/  https://www.decathlon.nl/?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+
+# Decathlon NL categorielinks (Odyssey, utm-patroon van Peter); paden gecontroleerd op decathlon.nl 22-12-2026.
+/go/decathlon-nl-badmutsen/  https://www.decathlon.nl/sporten/zwemmen/badmutsen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-badpakken/  https://www.decathlon.nl/sporten/zwemmen/sportbadpakken?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-boksen/  https://www.decathlon.nl/sporten/boksen-en-kickboksen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-hangslot/  https://www.decathlon.nl/p/cijferhangslot-voor-backpacken-travel-tsa-zwart/123706/c1m8577798?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-flessen/  https://www.decathlon.nl/sport-accessoires/bidons?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-sporthanddoeken/  https://www.decathlon.nl/sport-accessoires/sporthanddoeken?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-sportkleding-dames/  https://www.decathlon.nl/dames/sportkleding-dames?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-sportkleding-heren/  https://www.decathlon.nl/heren/heren-sportkleding?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-sportschoenen-dames/  https://www.decathlon.nl/dames/dames-schoenen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-sportschoenen-heren/  https://www.decathlon.nl/heren/schoenen-heren?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-springtouwen/  https://www.decathlon.nl/sporten/fitness/springtouwen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-tassen/  https://www.decathlon.nl/sport-accessoires/tassen-bagage?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-weerstandsbanden/  https://www.decathlon.nl/sporten/fitness/weerstandsbanden-en-fitness-elastieken?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-yogamatten/  https://www.decathlon.nl/sporten/yoga/yogamatten?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-yogasokken/  https://www.decathlon.nl/sporten/yoga/yoga-sokken?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-zwembrillen/  https://www.decathlon.nl/sporten/zwemmen/zwembrillen-volwassenen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-zwemkleding-dames/  https://www.decathlon.nl/sporten/zwemmen/sport-zwemkleding-dames?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-zwemkleding-heren/  https://www.decathlon.nl/sporten/zwemmen/sport-zwemkleding-mannen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+
 # Netlify-adres en www naar het hoofddomein
 https://www.flexgymguide.com/*  https://flexgymguide.com/:splat  301!
 
@@ -1142,6 +1165,8 @@ https://www.flexgymguide.com/*  https://flexgymguide.com/:splat  301!
 /go/body-supplies-nl-eiwitten/            https://www.awin1.com/cread.php?awinmid=131810&awinaffid=371173&clickref=fgg-nl-index&ued=https%3A%2F%2Fwww.body-supplies.nl%2Feiwitten%2F  302
 /go/body-supplies-nl-repen/  clickref=:clickref  https://www.awin1.com/cread.php?awinmid=131810&awinaffid=371173&clickref=:clickref&ued=https%3A%2F%2Fwww.body-supplies.nl%2Feiwitten%2Feiwitrepen%2F  302
 /go/body-supplies-nl-repen/            https://www.awin1.com/cread.php?awinmid=131810&awinaffid=371173&clickref=fgg-nl-index&ued=https%3A%2F%2Fwww.body-supplies.nl%2Feiwitten%2Feiwitrepen%2F  302
+/go/body-supplies-nl-shaker/  clickref=:clickref  https://www.awin1.com/cread.php?awinmid=131810&awinaffid=371173&clickref=:clickref&ued=https%3A%2F%2Fwww.body-supplies.nl%2Fzoeken%2F%3Fq%3Dshaker  302
+/go/body-supplies-nl-shaker/            https://www.awin1.com/cread.php?awinmid=131810&awinaffid=371173&clickref=fgg-nl-index&ued=https%3A%2F%2Fwww.body-supplies.nl%2Fzoeken%2F%3Fq%3Dshaker  302
 
 # OS Nutrition DE via Awin (awinmid 122516), aangesloten 27 nov 2026. Alleen eiwit/supplementen op /de/essen-und-trinken-rund-ums-training/; overige productlinks blijven Amazon.de. Label in clickref (fgg-de-[pagina]-[product]); zonder parameter fgg-de-index. Categorielink op os-nutrition.com, geen claims, geen acties.
 /go/os-nutrition-de-proteine/  clickref=:clickref  https://www.awin1.com/cread.php?awinmid=122516&awinaffid=371173&clickref=:clickref&ued=https%3A%2F%2Fos-nutrition.com%2Fcollections%2Fproteine  302

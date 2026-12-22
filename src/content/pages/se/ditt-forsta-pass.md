@@ -6,6 +6,7 @@ description: "Första gången på en ny studio eller ett nytt gym? Vad du tar me
 lang: sv
 land: se
 byline: "Uppdaterad november 2026"
+verbergByline: true
 crumb: "Ditt första pass"
 kicker: "Guide"
 noindex: true

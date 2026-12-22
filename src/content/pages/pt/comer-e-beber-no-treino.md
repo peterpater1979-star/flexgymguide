@@ -6,12 +6,13 @@ description: "O que bebes e comes antes e depois do treino? Água, um pequeno la
 lang: pt
 land: pt
 byline: "Atualizado em novembro de 2026"
+verbergByline: true
 crumb: "Comer e beber"
 kicker: "Guia"
 noindex: true
 ---
 
-<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Halteres e garrafa de água"></div>
+<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Halteres e garrafa de água"></div>
 
 Não precisas de um plano alimentar para treinar bem. Com uma garrafa de água, algo pequeno à hora certa e um lanche para depois, já tens meio caminho andado. Neste guia vês o que muita gente leva e o que podes dispensar.
 
@@ -36,7 +37,7 @@ Se preferes não treinar de estômago vazio, come algo pequeno uma hora a hora e
 
 Treinas de manhã cedo? A muita gente basta meia banana ou uns goles de sumo.
 
-<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Halteres e garrafa de água"></div>
+<div class="fotobanner smal foto-gids-eten-3" role="img" aria-label="Halteres e garrafa de água"></div>
 
 <h2 id="depois">Depois do treino: uma boa refeição, e pronto</h2>
 
