@@ -69,7 +69,7 @@ Een vaste prijs per maand voor check-ins bij meer dan 17.200 partnerlocaties.
 
 ### SportCity
 
-Gym met live groepslessen in heel Nederland. Kies City One (één club) of City Plus (121 clubs), met Flex maandelijks opzegbaar vanaf € 39,99 per 4 weken, of een contract van 3 maanden, 1 of 2 jaar.
+Gym met live groepslessen in heel Nederland. Kies City One (één club) of City Plus (tot 121 clubs), met Flex maandelijks opzegbaar vanaf € 39,99 per 4 weken, of een contract van 3 maanden, 1 of 2 jaar.
 
 
 <div class="infoblok">
