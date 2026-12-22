@@ -23,7 +23,7 @@ Urban Sports Club en ClassPass zijn allebei sportpassen: met één abonnement sp
 | **Hoe vaak** | 4, 10, 14 of 18 bezoeken per maand | Zo vaak als je credits reiken |
 | **Opzeggen** | 3 dagen voor de verlenging | Altijd, het best 48 uur voor je verlengdatum |
 | **Pauzeren** | Maandabonnement: 1 tot 6 maanden | Vaak een gratis pauze van twee maanden |
-| **In het buitenland** | 6 Europese landen | Meer dan 2.500 steden in 31 landen |
+| **In het buitenland** | 7 Europese landen | Meer dan 2.500 steden in 31 landen |
 
 <div class="fotobanner smal foto-gids-usc-2" role="img" aria-label="Groepsles in een studio"></div>
 

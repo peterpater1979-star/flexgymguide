@@ -23,7 +23,7 @@ Urban Sports Club und ClassPass sind beide Sportpässe: Mit einer Mitgliedschaft
 | **Wie oft** | Essential 8 Besuche im Monat, ab Classic 1 pro Tag | So oft, wie deine Credits reichen |
 | **Kündigung** | 3 Tage vor der Verlängerung | Jederzeit, am besten 48 Stunden vor der Verlängerung |
 | **Pause** | Monatlich: 1 bis 6 Monate | Oft eine kostenlose Pause von zwei Monaten |
-| **Im Ausland** | 6 europäische Länder | Über 2.500 Städte in 31 Ländern |
+| **Im Ausland** | 7 europäische Länder | Über 2.500 Städte in 31 Ländern |
 
 <h2 id="jahr">Was zahlst du in einem Jahr?</h2>
 

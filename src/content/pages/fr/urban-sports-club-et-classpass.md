@@ -23,7 +23,7 @@ Urban Sports Club et ClassPass sont deux pass sport : avec un seul abonnement, t
 | **Combien de fois** | 4, 10, 14 ou 18 visites par mois | Autant que tes crédits le permettent |
 | **Résiliation** | Préavis de 3 jours | À tout moment, au moins 48 heures avant le renouvellement |
 | **Pause** | Abonnement mensuel : 1 à 6 mois | Souvent une pause gratuite de deux mois |
-| **À l’étranger** | 6 pays européens | Plus de 2 500 villes dans 31 pays |
+| **À l’étranger** | 7 pays européens | Plus de 2 500 villes dans 31 pays |
 
 <div class="fotobanner smal foto-gids-usc-2" role="img" aria-label="Cours collectif en studio"></div>
 

@@ -112,7 +112,7 @@ Alle steden en locaties staan op urbansportsclub.com.
 
 <h2 id="landen">In welke landen?</h2>
 
-Urban Sports Club heeft partnerlocaties in Duitsland, België, Spanje, Frankrijk, Nederland en Portugal. Op reis gebruik je je abonnement ter plekke, afhankelijk van je abonnement. Prijzen en aanbod verschillen per land en stad.
+Urban Sports Club heeft partnerlocaties in Duitsland, Oostenrijk, België, Spanje, Frankrijk, Nederland en Portugal. Op reis gebruik je je abonnement ter plekke, afhankelijk van je abonnement. Prijzen en aanbod verschillen per land en stad.
 
 <p class="klein">Het aanbod kan veranderen.</p>
 
