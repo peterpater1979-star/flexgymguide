@@ -12,7 +12,7 @@ kicker: "Stadsgids Rotterdam"
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Sportschool"></div>
 
-In Rotterdam sport je zonder jaarcontract bij een van de 7 Trainmore-clubs, zoals aan de Coolsingel, bij SportCity, BigGym of Basic-Fit, of je wisselt af met ClassPass. Dit zijn de opties, met prijzen per club.
+In Rotterdam sport je zonder jaarcontract bij een van de 8 Trainmore-clubs, zoals aan de Coolsingel, bij SportCity, BigGym of Basic-Fit, of je wisselt af met ClassPass. Dit zijn de opties, met prijzen per club.
 
 <h2 id="kort">In het kort</h2>
 
@@ -40,7 +40,7 @@ Met ClassPass krijg je elke maand credits voor lessen en gymbezoeken bij studio'
 
 <h2 id="trainmore">Trainmore Flex: maandelijks opzegbaar</h2>
 
-Trainmore is een premium sportschoolketen met groepslessen en clubs in het centrum van de stad. Er zijn 7 clubs in Rotterdam, en op 17 december 2026 opent Vasteland. Naast een contract van 1 of 2 jaar is er Flex, dat je maandelijks opzegt. Flex is duurder per 4 weken, maar je zit niet vast. Sinds november 2026 kies je een home club en daarna je toegang: Home (alleen je eigen club) of City (alle clubs in Rotterdam). De prijs van Home verschilt per club. Zo zagen de prijzen er in december 2026 uit, per 4 weken:
+Trainmore is een premium sportschoolketen met groepslessen en clubs in het centrum van de stad. Er zijn 8 clubs in Rotterdam; de nieuwste is Vasteland, sinds december 2026. Naast een contract van 1 of 2 jaar is er Flex, dat je maandelijks opzegt. Flex is duurder per 4 weken, maar je zit niet vast. Sinds november 2026 kies je een home club en daarna je toegang: Home (alleen je eigen club) of City (alle clubs in Rotterdam). De prijs van Home verschilt per club. Zo zagen de prijzen er in december 2026 uit, per 4 weken:
 
 | Looptijd | Home: Coolsingel | Home: Blaak of Wijnhaven | City: alle clubs in Rotterdam |
 | --- | --- | --- | --- |

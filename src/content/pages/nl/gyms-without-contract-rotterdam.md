@@ -13,7 +13,7 @@ kicker: "City guide Rotterdam"
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Gym"></div>
 
-In Rotterdam you can train without a yearly contract at one of the 7 Trainmore clubs, such as on the Coolsingel, at SportCity, BigGym or Basic-Fit, or switch between studios with ClassPass. New in the Netherlands? Read [Gyms without a contract in the Netherlands](/nl/gyms-without-contract/) for how fees and notice periods work.
+In Rotterdam you can train without a yearly contract at one of the 8 Trainmore clubs, such as on the Coolsingel, at SportCity, BigGym or Basic-Fit, or switch between studios with ClassPass. New in the Netherlands? Read [Gyms without a contract in the Netherlands](/nl/gyms-without-contract/) for how fees and notice periods work.
 
 <h2 id="short">In short</h2>
 
@@ -42,7 +42,7 @@ With ClassPass you get credits every month for classes and gym visits at studios
 
 <h2 id="trainmore">Trainmore Flex: cancel monthly</h2>
 
-Trainmore is a premium gym chain with group classes and clubs in the city centre. It has 7 clubs in Rotterdam, and Vasteland opens on 17 December 2026. Besides a contract of 1 or 2 years there is Flex, which you cancel monthly. Flex costs more per 4 weeks, but you are not tied down. Since November 2026 you pick a home club and then your access: Home (your own club only) or City (all clubs in Rotterdam). The Home price differs per club. This is what prices looked like in December 2026, per 4 weeks:
+Trainmore is a premium gym chain with group classes and clubs in the city centre. It has 8 clubs in Rotterdam; the newest is Vasteland, open since December 2026. Besides a contract of 1 or 2 years there is Flex, which you cancel monthly. Flex costs more per 4 weeks, but you are not tied down. Since November 2026 you pick a home club and then your access: Home (your own club only) or City (all clubs in Rotterdam). The Home price differs per club. This is what prices looked like in December 2026, per 4 weeks:
 
 | Term | Home: Coolsingel | Home: Blaak or Wijnhaven | City: all clubs in Rotterdam |
 | --- | --- | --- | --- |

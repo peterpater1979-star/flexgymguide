@@ -64,7 +64,7 @@ Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Neder
 
 ### Trainmore
 
-Eigen clubs met gym en groepslessen: 7 in Rotterdam, 56 in heel Nederland. Bij Coolsingel vanaf € 62 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar. Je krijgt € 1 korting per workout, ook met Flex.
+Eigen clubs met gym en groepslessen: 8 in Rotterdam, 56 in heel Nederland. Bij Coolsingel vanaf € 62 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar. Je krijgt € 1 korting per workout, ook met Flex.
 
 [Bekijk Trainmore](/nl/trainmore/)
 
@@ -232,7 +232,7 @@ In Rotterdam kost het standaardabonnement € 59 per maand voor 40 credits, en j
 
 ## Trainmore in Rotterdam
 
-Trainmore heeft 56 clubs in Nederland, waarvan 7 in Rotterdam. De nieuwste is Trainmore Rijnhaven, sinds oktober 2026. Met een lidmaatschap train je in de gym en doe je mee aan groepslessen. Twijfel je nog, plan dan eerst een gratis proefles. [Lees alles over Trainmore](/nl/trainmore/).
+Trainmore heeft 56 clubs in Nederland, waarvan 8 in Rotterdam. De nieuwste zijn Trainmore Rijnhaven, sinds oktober 2026, en Trainmore Vasteland, sinds december 2026. Met een lidmaatschap train je in de gym en doe je mee aan groepslessen. Twijfel je nog, plan dan eerst een gratis proefles. [Lees alles over Trainmore](/nl/trainmore/).
 
 Bij Coolsingel betaal je € 92 per 4 weken met Flex, € 72 met een contract van 1 jaar en € 65 met 2 jaar (Home, december 2026). Daarbovenop krijg je € 1 korting per workout, maximaal één per dag, ook met Flex. De prijs verschilt per club en per toegangsniveau. Met City train je voor € 109 per 4 weken (Flex) in alle clubs in Rotterdam. Na een contract loopt je lidmaatschap door tegen je eigen prijs en is het maandelijks opzegbaar.
 

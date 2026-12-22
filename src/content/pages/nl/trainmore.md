@@ -224,7 +224,7 @@ Je zegt op per einde contract, met 1 maand opzegtermijn. Doe je niets, dan loopt
 <div class="kolom">
 
 - [Amsterdam](/nl/amsterdam/): 31 clubs
-- [Rotterdam](/nl/rotterdam/): 7 clubs
+- [Rotterdam](/nl/rotterdam/): 8 clubs
 - [Den Haag](/nl/den-haag/): 3 clubs
 - [Utrecht](/nl/utrecht/): 3 clubs
 
@@ -242,7 +242,7 @@ Je zegt op per einde contract, met 1 maand opzegtermijn. Doe je niets, dan loopt
 
 </div>
 
-Er komen clubs bij. Trainmore Zeilstraat in Amsterdam en Trainmore Rijnhaven in Rotterdam zijn net open. Trainmore Vasteland in Rotterdam opent op 17 december 2026, en aan het Osdorpplein in Amsterdam komt binnenkort een club.
+Er komen clubs bij. Trainmore Zeilstraat in Amsterdam en Trainmore Rijnhaven en Trainmore Vasteland in Rotterdam zijn net open. Aan het Osdorpplein in Amsterdam komt binnenkort een club.
 
 <h3 id="zeilstraat">Trainmore Zeilstraat in Amsterdam</h3>
 
