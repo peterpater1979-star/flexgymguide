@@ -2,7 +2,7 @@
 title: "EASYFITNESS: Flex-Tarif, Laufzeiten, Preise und Studios"
 seoTitle: "EASYFITNESS: Preise, Flex-Tarif und Kündigung"
 path: "/de/easyfitness/"
-description: "Alles über EASYFITNESS: über 200 Studios, Training Only ab 29,99 € oder All-Inklusive Premium, Flex-Tarif, Studententarif, Jahreskosten, Kündigung und Studios in deiner Stadt."
+description: "Alles über EASYFITNESS: über 200 Studios, Training Only ab 29,99 € oder All-Inklusive Premium, Flex, Studententarif, Jahreskosten und Kündigung."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

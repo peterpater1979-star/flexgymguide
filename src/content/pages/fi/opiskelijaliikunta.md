@@ -6,6 +6,7 @@ lang: fi
 land: fi
 noindex: true
 byline: "Päivitetty marraskuussa 2026"
+verbergByline: true
 crumb: "Liikunta opiskelijana"
 kicker: "Opas"
 ---

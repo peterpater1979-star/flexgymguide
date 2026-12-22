@@ -2,10 +2,11 @@
 title: "Flexible fitness in Edinburgh"
 seoTitle: "Gyms in Edinburgh: flexible fitness without a contract"
 path: "/uk/edinburgh/"
-description: "Flexible fitness in Edinburgh: ClassPass, The Gym Group, Village Gym, PureGym and David Lloyd compared. Fitness pass, low-cost gyms without a contract and health clubs."
+description: "Flexible fitness in Edinburgh: ClassPass, The Gym Group, Village Gym, PureGym and David Lloyd compared. Passes, low-cost gyms and health clubs."
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Edinburgh"
 kicker: "City guide Edinburgh"
 ---

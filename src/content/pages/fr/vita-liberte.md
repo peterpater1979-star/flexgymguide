@@ -2,7 +2,7 @@
 title: "Vita Liberté : formules, prix et pour qui c’est fait"
 seoTitle: "Vita Liberté : tarifs 2026 et formules sans engagement"
 path: "/fr/vita-liberte/"
-description: "Tarifs Vita Liberté : FULL 36,75 € toutes les 4 semaines avec engagement, FREEDOM FULL 46,75 € sans engagement, tarifs étudiants dès 26,85 €. Welcome Pack, horaires et options."
+description: "Tarifs Vita Liberté : FULL 36,75 € toutes les 4 semaines avec engagement, FREEDOM FULL 46,75 € sans, étudiants dès 26,85 €. Welcome Pack et options."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

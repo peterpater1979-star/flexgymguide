@@ -2,7 +2,7 @@
 title: "Fitnessstudio ohne Vertrag in Darmstadt: monatlich kündbare Optionen"
 seoTitle: "Fitnessstudio ohne Vertrag in Darmstadt: monatlich kündbar"
 path: "/de/fitnessstudio-ohne-vertrag-darmstadt/"
-description: "Trainieren in Darmstadt ohne lange Laufzeit: ClassPass, Urban Sports Club, Fitness First, McFit Flex und clever fit. Preise, Kündigungsfristen und worauf du achten solltest."
+description: "Trainieren in Darmstadt ohne lange Laufzeit: ClassPass, Urban Sports Club, Fitness First, McFit Flex und clever fit. Preise und Kündigungsfristen."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

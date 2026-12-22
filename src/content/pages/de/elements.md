@@ -2,7 +2,7 @@
 title: "ELEMENTS: Premium-Clubs in München, Frankfurt und Stuttgart"
 seoTitle: "ELEMENTS Preise, Studios in München, Frankfurt und Stuttgart"
 path: "/de/elements/"
-description: "Alles über ELEMENTS: 7 Premium-Fitnessclubs in München, Frankfurt, Eschborn und Stuttgart. Preise je Laufzeit, Studententarif, Startpaket, Probetraining und Kündigung."
+description: "ELEMENTS: 7 Premium-Fitnessclubs in München, Frankfurt, Eschborn und Stuttgart. Preise je Laufzeit, Studententarif, Startpaket und Kündigung."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

@@ -2,7 +2,7 @@
 title: "Rostudios: indoor cycling en reformer in Nederland"
 seoTitle: "Rostudios: Rocycle en Roform, prijzen en studio's"
 path: "/nl/rostudios/"
-description: "Alles over Rostudios in Nederland: Rocycle (indoor cycling) en Roform (reformer) in Amsterdam, Rotterdam, Den Haag, Utrecht, Groningen en Eindhoven. Unlimited, losse lessen en opzeggen."
+description: "Rostudios in Nederland: Rocycle (indoor cycling) en Roform (reformer) in Amsterdam, Rotterdam, Den Haag en meer. Unlimited, losse lessen en opzeggen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"
@@ -42,7 +42,7 @@ Een les indoor cycling van 45 minuten op muziek, voor je hele lichaam. Er zijn o
 
 ### Roform
 
-Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel kracht voor je core. Gripsokken zijn verplicht. Je koopt ze in de studio, of je neemt je eigen <a href="/go/amazon-nl-yogasokken/">gripsokken</a> mee.
+Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel kracht voor je core. Gripsokken zijn verplicht. Je koopt ze in de studio, of je neemt je eigen <a href="/go/decathlon-nl-yogasokken/">gripsokken</a> mee.
 
 </div>
 

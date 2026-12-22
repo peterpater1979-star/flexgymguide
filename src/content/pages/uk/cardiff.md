@@ -2,10 +2,11 @@
 title: "Flexible fitness in Cardiff"
 seoTitle: "Gyms in Cardiff: flexible fitness without a contract"
 path: "/uk/cardiff/"
-description: "Flexible fitness in Cardiff: ClassPass, The Gym Group, Village Gym, PureGym and David Lloyd compared. Fitness pass, low-cost gyms without a contract and health clubs."
+description: "Flexible fitness in Cardiff: ClassPass, The Gym Group, Village Gym, PureGym and David Lloyd compared. Passes, low-cost gyms and health clubs."
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Cardiff"
 kicker: "City guide Cardiff"
 ---

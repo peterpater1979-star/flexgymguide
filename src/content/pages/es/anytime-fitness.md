@@ -1,7 +1,7 @@
 ---
 title: "Anytime Fitness: gimnasios 24 horas, cuotas y clubes en España"
 path: "/es/anytime-fitness/"
-description: "Todo sobre Anytime Fitness en España: gimnasios abiertos 24 horas en Madrid, Barcelona, Valencia, Málaga y Palma, acceso a clubes de todo el mundo, cuotas por club, permanencia y cómo darse de baja."
+description: "Anytime Fitness en España: gimnasios 24 horas en Madrid, Barcelona, Valencia, Málaga y Palma, cuotas por club, permanencia y cómo darse de baja."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

@@ -6,6 +6,7 @@ description: "¿Vas por primera vez a un estudio o gimnasio nuevo? Qué llevar p
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"
+verbergByline: true
 crumb: "Tu primera clase"
 kicker: "Guía"
 ---

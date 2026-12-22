@@ -6,6 +6,7 @@ description: "Vais pela primeira vez a um estúdio ou ginásio novo? O que levar
 lang: pt
 land: pt
 byline: "Atualizado em novembro de 2026"
+verbergByline: true
 crumb: "A tua primeira aula"
 kicker: "Guia"
 ---

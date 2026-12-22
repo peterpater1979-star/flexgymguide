@@ -5,6 +5,7 @@ description: "Qué opciones de deporte tienes como estudiante, qué encaja con c
 lang: es
 land: es
 byline: "Actualizado en noviembre de 2026"
+verbergByline: true
 crumb: "Deporte para estudiantes"
 kicker: "Guía"
 ---

@@ -1,10 +1,11 @@
 ---
 title: "David Lloyd: health clubs with pools, tennis and padel in the UK"
 path: "/uk/david-lloyd/"
-description: "Everything about David Lloyd in the UK: health clubs with indoor pools, classes, tennis and padel, Platinum, Club Plus and Club memberships, 12 or 3-month terms, family memberships, freezing and cancelling."
+description: "David Lloyd in the UK: health clubs with pools, classes, tennis and padel, Platinum, Club Plus and Club memberships, terms, freezing and cancelling."
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "David Lloyd"
 kicker: "Provider: health club"
 ---

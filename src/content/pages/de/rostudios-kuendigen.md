@@ -2,7 +2,7 @@
 title: "Rostudios kündigen: Frist, Unlimited und Pause"
 seoTitle: "Rostudios kündigen: Frist und so geht's"
 path: "/de/rostudios-kuendigen/"
-description: "So kündigst du Rostudios: Unlimited läuft 12 Monate, danach mit einem Monat Frist kündbar, im Konto oder per E-Mail. Standard-Mitgliedschaft, Pause, Widerruf und Alternativen."
+description: "So kündigst du Rostudios: Unlimited läuft 12 Monate, danach ein Monat Frist, im Konto oder per E-Mail. Standard-Mitgliedschaft, Pause und Widerruf."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

@@ -2,7 +2,7 @@
 title: "Salle de sport sans engagement à Paris : les options mois par mois"
 seoTitle: "Salle de sport sans engagement à Paris : mois par mois"
 path: "/fr/salle-de-sport-sans-engagement-paris/"
-description: "Faire du sport à Paris sans engagement : ClassPass, Urban Sports Club, WellNess, RITM, ON AIR, Liberty Gym, Basic-Fit Flex. Ce que tu paies vraiment sur un an, et quelle option pour quel profil."
+description: "Sport à Paris sans engagement : ClassPass, Urban Sports Club, WellNess, RITM, ON AIR, Liberty Gym, Basic-Fit Flex. Ce que tu paies sur un an."
 lang: fr
 land: fr
 byline: "Mis à jour en décembre 2026"
@@ -71,7 +71,7 @@ Avec ClassPass, tu reçois chaque mois des crédits pour des cours et des séanc
 - **Tu voyages beaucoup ?** Ton abonnement marche aussi dans d'autres villes. Lis [ClassPass en voyage](/fr/classpass-en-voyage/).
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-paris">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-salle-de-sport-sans-engagement-paris">Profitez d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

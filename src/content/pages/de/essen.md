@@ -2,7 +2,7 @@
 title: "Flexibel trainieren in Essen"
 seoTitle: "Fitnessstudio Essen: flexibel trainieren ohne langen Vertrag"
 path: "/de/essen/"
-description: "Flexibel trainieren in Essen: mit Urban Sports Club, in einem Fitness First Club oder bei McFit, FitX, Basic-Fit, JOHN REED und Kieser. So findest du, was zu dir passt."
+description: "Flexibel trainieren in Essen: mit Urban Sports Club, bei Fitness First oder bei McFit, FitX, Basic-Fit, JOHN REED und Kieser."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

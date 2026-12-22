@@ -2,10 +2,11 @@
 title: "Flexible fitness in Milton Keynes"
 seoTitle: "Gyms in Milton Keynes: flexible fitness without a contract"
 path: "/uk/milton-keynes/"
-description: "Flexible fitness in Milton Keynes: ClassPass, Fitness First, The Gym Group, PureGym and David Lloyd compared. Fitness pass, low-cost gyms without a contract and health clubs."
+description: "Flexible fitness in Milton Keynes: ClassPass, Fitness First, The Gym Group, PureGym and David Lloyd compared. Passes, low-cost gyms, health clubs."
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Milton Keynes"
 kicker: "City guide Milton Keynes"
 ---

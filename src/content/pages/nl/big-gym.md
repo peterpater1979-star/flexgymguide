@@ -1,7 +1,7 @@
 ---
 title: "BigGym: lidmaatschap, prijzen en gyms in Nederland"
 path: "/nl/big-gym/"
-description: "Alles over BigGym: grote gyms in onder meer Amsterdam, Rotterdam, Utrecht, Groningen, Nijmegen en Alkmaar, Unlimited met contract of Flex, Together en Daytime, dagpas en opzeggen via de app."
+description: "BigGym: grote gyms in onder meer Amsterdam, Rotterdam, Utrecht en Groningen, Unlimited met contract of Flex, Together, Daytime, dagpas en opzeggen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"

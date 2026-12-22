@@ -7,6 +7,7 @@ lang: nb
 land: no
 noindex: true
 byline: "Oppdatert oktober 2026"
+verbergByline: true
 crumb: "Treningspass eller senter?"
 kicker: "Guide"
 ---

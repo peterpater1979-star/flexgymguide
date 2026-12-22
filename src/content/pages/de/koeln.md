@@ -384,11 +384,11 @@ Jeder Club ist ein RED Club oder ein BLACK Club. Mit einer BLACK-Mitgliedschaft 
 
 | Angebot | Im Jahr | Bindung |
 | --- | --- | --- |
-| **Basic-Fit Comfort, Jahresvertrag** | 324,87 € | 52 Wochen |
+| **Basic-Fit Comfort, Jahresvertrag** | 344,86 € | 52 Wochen |
 | **McFit, 24 Monate** | 348,30 € | 24 Monate |
 | **McFit, 12 Monate** | 427,80 € | 12 Monate |
-| **Basic-Fit Comfort Flex** | 454,74 € | 4 Wochen Kündigungsfrist |
 | **all inclusive Fitness, 23 Monate** | 464,40 € | 23 Monate |
+| **Basic-Fit Comfort Flex** | 474,73 € | 4 Wochen Kündigungsfrist |
 | **BEAT81** (4 Workouts im Monat) | 588 € | Kündigung 1 Monat vorher |
 | **McFit Flex** | 637,80 € | Monatlich kündbar |
 | **all inclusive Fitness Flex** | 644,40 € | Monatlich kündbar |
@@ -397,7 +397,7 @@ Jeder Club ist ein RED Club oder ein BLACK Club. Mit einer BLACK-Mitgliedschaft 
 | **Fitness First RED BASIC, ohne Laufzeit** (Breite Straße) | 891,80 € | Monatlich kündbar |
 | **Fitness First BLACK, 12 Monate** (Mediapark) | 1.151,80 € | 12 Monate, alle Clubs |
 
-<p class="klein">McFit, all inclusive Fitness, BEAT81 und ClassPass: 12 Monate; Basic-Fit: 13 Mal 4 Wochen; Fitness First: 52 Wochen. Mit Startgebühren, soweit wir sie kennen (McFit Flex 39 €, all inclusive Fitness 45 € Starterpaket, ohne die halbjährliche Pauschale; Fitness First bei jeder Laufzeit 39 € Startgebühr plus 2 × 39 € Trainingspaket); Basic-Fit ohne Startgebühr. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+<p class="klein">McFit, all inclusive Fitness, BEAT81 und ClassPass: 12 Monate; Basic-Fit: 13 Mal 4 Wochen; Fitness First: 52 Wochen. Mit Startgebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, all inclusive Fitness 45 € Starterpaket, ohne die halbjährliche Pauschale; Fitness First bei jeder Laufzeit 39 € Startgebühr plus 2 × 39 € Trainingspaket). Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
 
 Ohne Laufzeit zahlst du auch in Köln deutlich mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten, bei Fitness First RED BASIC rund 160 €, bei all inclusive Fitness rund 180 € gegenüber 23 Monaten, bei Basic-Fit rund 130 €. Bist du nur ein Semester oder ein paar Monate in Köln, sind Flex, BEAT81 oder ClassPass am Ende oft günstiger.
 
@@ -481,7 +481,7 @@ McFit und Basic-Fit haben einen Flex-Tarif ohne lange Bindung. ClassPass kannst 
 <details>
 <summary>Was kostet ein Fitnessstudio in Köln?</summary>
 
-Mit Laufzeit ab rund 25 € im Monat (McFit 24 Monate, Basic-Fit Jahresvertrag), ohne Laufzeit ab rund 35 € pro 4 Wochen (Basic-Fit Flex). Ein Premium-Club wie Fitness First BLACK kostet rund 86 € im Monat mit 12 Monaten. Im Jahr sind das zwischen rund 300 € und 1.152 € (Oktober bis Dezember 2026).
+Mit Laufzeit ab rund 25 € im Monat (McFit 24 Monate, Basic-Fit Jahresvertrag), ohne Laufzeit ab rund 35 € pro 4 Wochen (Basic-Fit Flex). Ein Premium-Club wie Fitness First BLACK kostet rund 86 € im Monat mit 12 Monaten. Im Jahr sind das zwischen rund 345 € und 1.152 € (Oktober bis Dezember 2026).
 
 </details>
 

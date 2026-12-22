@@ -2,7 +2,7 @@
 title: "Urban Sports Club: Mitgliedschaften, Preise und Städte in Deutschland"
 seoTitle: "Urban Sports Club in Deutschland: Mitgliedschaften und Preise"
 path: "/de/urban-sports-club/"
-description: "Alles über Urban Sports Club in Deutschland: ein Sportpass mit festem Monatspreis und Check-ins bei Partnerstudios, Mitgliedschaften Essential bis Max, Preise in Berlin monatlich, mit 1 oder 2 Jahren Laufzeit, und Kündigung."
+description: "Urban Sports Club in Deutschland: Sportpass mit festem Monatspreis und Check-ins, Essential bis Max, Preise monatlich oder mit Laufzeit, Kündigung."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

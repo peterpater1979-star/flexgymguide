@@ -2,7 +2,7 @@
 title: "fit20 in België: 20 minuten krachttraining per week met een trainer"
 seoTitle: "fit20 België: studio's, startgeld en opzeggen"
 path: "/be/fit20/"
-description: "fit20 in België: één keer per week 20 minuten krachttraining met een eigen trainer, in acht studio's onder meer in Gent, Kortrijk en Sint-Niklaas. Startgeld, looptijd en opzegtermijn."
+description: "fit20 in België: één keer per week 20 minuten krachttraining met een eigen trainer, in acht studio's zoals Gent en Kortrijk. Startgeld en opzeggen."
 lang: nl
 land: be
 byline: "Bijgewerkt in december 2026"

@@ -14,6 +14,7 @@ const pages = defineCollection({
     crumb: z.string().optional(), // korte naam in het kruimelpad
     kicker: z.string().optional(), // regel boven de titel
     byline: z.string().optional(), // "Door [AUTEUR] · Bijgewerkt op [DATUM]"
+    verbergByline: z.boolean().optional(), // alleen de zichtbare regel verbergen; de Article-schema blijft
     updated: z.coerce.date().optional(),
     draft: z.boolean().default(false), // concept: wordt niet gebouwd
     noindex: z.boolean().default(false),

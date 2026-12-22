@@ -142,8 +142,8 @@ fit20 heeft een studio in Den Haag West: één keer per week 20 minuten krachttr
 
 | Keuze | Per jaar | Vastzitten |
 | --- | --- | --- |
-| **Basic-Fit Comfort, jaarabonnement** | € 324,87 | 1 jaar |
-| **Basic-Fit Comfort Flex** | € 454,74 | 4 weken opzegtermijn |
+| **Basic-Fit Comfort, jaarabonnement** | € 344,86 | 1 jaar |
+| **Basic-Fit Comfort Flex** | € 474,73 | 4 weken opzegtermijn |
 | **SportCity City One Flex** (Hollands Spoor) | € 529,86 | Maandelijks opzegbaar |
 | **Anytime Fitness, jaarabonnement** (Wateringse Veld) | € 649,35 | 1 jaar, 24/7 open |
 | **ClassPass standaard** (40 credits) | € 708 | Op elk moment opzegbaar |
@@ -151,7 +151,7 @@ fit20 heeft een studio in Den Haag West: één keer per week 20 minuten krachttr
 | **Rostudios Unlimited** | € 948 | 12 maanden |
 | **Trainmore Flex** (Laan van NOI) | € 1.316 | Maandelijks opzegbaar |
 
-<p class="klein">Basic-Fit, SportCity, Anytime Fitness en Trainmore: 13 periodes van 4 weken; ClassPass en Rostudios: 12 maanden. Met eenmalige inschrijfkosten waar we ze kennen (SportCity € 9,99, Trainmore Flex € 29); Basic-Fit zonder inschrijving. Prijzen oktober tot december 2026 (Trainmore: Home, december 2026), zonder acties.</p>
+<p class="klein">Basic-Fit, SportCity, Anytime Fitness en Trainmore: 13 periodes van 4 weken; ClassPass en Rostudios: 12 maanden. Met eenmalige inschrijfkosten waar we ze kennen (Basic-Fit € 19,99, SportCity € 9,99, Trainmore Flex € 29). Prijzen oktober tot december 2026 (Trainmore: Home, december 2026), zonder acties.</p>
 
 Flex kost je in Den Haag ongeveer € 130 per jaar extra bij Basic-Fit en zo'n € 260 bij Trainmore, tegenover een jaarcontract. Weet je niet hoe lang je blijft, bijvoorbeeld tijdens je studie of een tijdelijke baan, dan is Flex of ClassPass veiliger.
 
@@ -233,20 +233,20 @@ Basic-Fit is een voordelige sportschoolketen met meer dan 250 clubs in Nederland
 
 <h2 id="spullen">Nog iets nodig voor de sportschool?</h2>
 
-Mis je nog iets? Via deze links zoek je direct bij Amazon.nl:
+Mis je nog iets? Via deze links zoek je direct bij Decathlon:
 
 <ul class="spullen">
-<li class="i-kleding"><a href="/go/amazon-nl-sportkleding-dames/">Sportkleding dames</a></li>
-<li class="i-kleding"><a href="/go/amazon-nl-sportkleding-heren/">Sportkleding heren</a></li>
-<li class="i-schoen"><a href="/go/amazon-nl-sportschoenen-dames/">Sportschoenen dames</a></li>
-<li class="i-schoen"><a href="/go/amazon-nl-sportschoenen-heren/">Sportschoenen heren</a></li>
-<li class="i-fles"><a href="/go/amazon-nl-waterfles/">Waterfles</a></li>
-<li class="i-handdoek"><a href="/go/amazon-nl-handdoek/">Sporthanddoek</a></li>
-<li class="i-slot"><a href="/go/amazon-nl-hangslot/">Hangslot voor het kluisje</a></li>
-<li class="i-sok"><a href="/go/amazon-nl-yogasokken/">Gripsokken voor yoga en pilates</a></li>
+<li class="i-kleding"><a href="/go/decathlon-nl-sportkleding-dames/">Sportkleding dames</a></li>
+<li class="i-kleding"><a href="/go/decathlon-nl-sportkleding-heren/">Sportkleding heren</a></li>
+<li class="i-schoen"><a href="/go/decathlon-nl-sportschoenen-dames/">Sportschoenen dames</a></li>
+<li class="i-schoen"><a href="/go/decathlon-nl-sportschoenen-heren/">Sportschoenen heren</a></li>
+<li class="i-fles"><a href="/go/decathlon-nl-flessen/">Waterfles</a></li>
+<li class="i-handdoek"><a href="/go/decathlon-nl-sporthanddoeken/">Sporthanddoek</a></li>
+<li class="i-slot"><a href="/go/decathlon-nl-hangslot/">Hangslot voor het kluisje</a></li>
+<li class="i-sok"><a href="/go/decathlon-nl-yogasokken/">Gripsokken voor yoga en pilates</a></li>
 </ul>
 
-<p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt! Als Amazon-partner verdienen wij aan in aanmerking komende aankopen.</p>
+<p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt!</p>
 
 ## Veelgestelde vragen
 
@@ -260,7 +260,7 @@ Ja. Je kunt je credits ook gebruiken in andere Nederlandse steden en in het buit
 <details>
 <summary>Wat kost een sportschool in Den Haag?</summary>
 
-Van € 24,99 per 4 weken bij Basic-Fit (jaarabonnement) tot € 99 per 4 weken bij Trainmore Flex aan de Laan van NOI. Per jaar is dat van zo'n € 325 tot € 1.316. ClassPass kost € 59 per maand voor 40 credits (oktober tot december 2026).
+Van € 24,99 per 4 weken bij Basic-Fit (jaarabonnement) tot € 99 per 4 weken bij Trainmore Flex aan de Laan van NOI. Per jaar is dat van zo'n € 345 tot € 1.316. ClassPass kost € 59 per maand voor 40 credits (oktober tot december 2026).
 
 </details>
 

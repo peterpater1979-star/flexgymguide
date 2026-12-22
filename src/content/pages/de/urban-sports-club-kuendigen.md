@@ -2,7 +2,7 @@
 title: "Urban Sports Club kündigen: so geht's, Frist und Pause"
 seoTitle: "Urban Sports Club kündigen: Frist und so geht's"
 path: "/de/urban-sports-club-kuendigen/"
-description: "So kündigst du Urban Sports Club: in Textform, eine einfache E-Mail reicht, spätestens 3 Tage vor der Verlängerung. Jahresmitgliedschaft, Pause, Widerruf und Alternativen."
+description: "So kündigst du Urban Sports Club: in Textform, eine E-Mail reicht, spätestens 3 Tage vor der Verlängerung. Jahresmitgliedschaft, Pause, Widerruf."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

@@ -2,7 +2,7 @@
 title: "Basic-Fit : formules, Flex sans engagement et prix"
 seoTitle: "Basic-Fit : formules et prix en France"
 path: "/fr/basic-fit/"
-description: "Prix Basic-Fit : Comfort dès 24,99 € toutes les 4 semaines avec engagement d’un an, ou Flex sans engagement dès 34,98 €. Ce que tu paies en un an, frais, options et résiliation."
+description: "Prix Basic-Fit : Comfort dès 24,99 € toutes les 4 semaines avec engagement, ou Flex dès 34,98 €. Coût sur un an, frais, options et résiliation."
 lang: fr
 land: fr
 byline: "Mis à jour en décembre 2026"

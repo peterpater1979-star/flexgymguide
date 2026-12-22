@@ -1,7 +1,7 @@
 ---
 title: "Gigafit : formules, prix et clubs"
 path: "/fr/gigafit/"
-description: "Tout sur Gigafit : salles de sport en franchise en France, formules avec engagement d’un an ou sans engagement selon le club, frais d’inscription, horaires de 6h à 23h et résiliation."
+description: "Gigafit : salles de sport en franchise, avec ou sans engagement selon le club, frais d’inscription, horaires de 6h à 23h et résiliation."
 lang: fr
 land: fr
 byline: "Mis à jour en décembre 2026"

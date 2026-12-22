@@ -2,7 +2,7 @@
 title: "AG Medical Fitness: Studios, Preise und Kündigung"
 seoTitle: "AG Medical Fitness: Studios im Raum Mainz, Preise und Kündigung"
 path: "/de/ag-medical-fitness/"
-description: "Alles über AG Medical Fitness im Raum Mainz und Rhein-Main: Studios, Wochenpreise für den monatlich kündbaren AG Pass und die 12-Monats-Mitgliedschaft, Kündigung und Probetraining."
+description: "AG Medical Fitness im Raum Mainz und Rhein-Main: Studios, Wochenpreise für den monatlich kündbaren AG Pass und 12 Monate, Kündigung, Probetraining."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

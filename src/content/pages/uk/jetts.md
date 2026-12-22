@@ -2,7 +2,7 @@
 title: "Jetts: 24/7 gyms without a lock-in contract in the UK"
 seoTitle: "Jetts UK: prices, contract and cancelling"
 path: "/uk/jetts/"
-description: "Everything about Jetts in the UK: 24/7 gyms with classes included, monthly rolling membership without a lock-in contract, access card fee, Off Peak, freezing and cancelling."
+description: "Jetts in the UK: 24/7 gyms with classes included, monthly rolling membership without lock-in, access card fee, Off Peak, freezing and cancelling."
 lang: en
 land: uk
 byline: "Updated December 2026"

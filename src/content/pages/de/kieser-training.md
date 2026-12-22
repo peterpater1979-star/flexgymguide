@@ -2,7 +2,7 @@
 title: "Kieser Training: Preise, Studios und für wen es passt"
 seoTitle: "Kieser Training Preise 2026: Abo, Einführung und Studios"
 path: "/de/kieser-training/"
-description: "Was kostet Kieser Training? 89 € im Monat mit 12 Monaten oder 69 € mit 24 Monaten, plus Einführung ab 199 €. Kosten im Jahr, Checkliste, Probetraining, 113 Studios und Kündigung."
+description: "Was kostet Kieser Training? 89 € im Monat mit 12 Monaten oder 69 € mit 24 Monaten, plus Einführung ab 199 €. Jahreskosten, 113 Studios, Kündigung."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

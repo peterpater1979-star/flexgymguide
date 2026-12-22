@@ -6,11 +6,12 @@ lang: sv
 land: se
 noindex: true
 byline: "Uppdaterad november 2026"
+verbergByline: true
 crumb: "Mat och dryck"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Hantlar och vattenflaska"></div>
+<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Hantlar och vattenflaska"></div>
 
 Du behöver ingen kostplan för att få till ett bra pass. En flaska vatten, något litet att äta vid rätt tidpunkt och ett mellanmål till efteråt räcker långt. I den här guiden läser du vad många tar med sig, och vad du gott kan hoppa över.
 
@@ -39,7 +40,7 @@ Tränar du helst inte på fastande mage, ät något litet en till en och en halv
 
 Tränar du tidigt på morgonen? Många tycker att en halv banan eller några klunkar juice räcker.
 
-<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Hantlar och vattenflaska"></div>
+<div class="fotobanner smal foto-gids-eten-3" role="img" aria-label="Hantlar och vattenflaska"></div>
 
 <h2 id="efter">Efter träningen: helt enkelt en bra måltid</h2>
 

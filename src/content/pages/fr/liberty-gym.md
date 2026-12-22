@@ -2,7 +2,7 @@
 title: "Liberty Gym : formules, prix et villes"
 seoTitle: "Liberty Gym : tarifs 2026 et formules sans engagement"
 path: "/fr/liberty-gym/"
-description: "Tarifs Liberty Gym : Happy dès 24,95 €, Premium dès 34,95 €, avec ou sans engagement, Family et Étudiant dès 19,95 €. Prix selon le club. Salles ouvertes 7j/7 de 6h à 23h, clubs et résiliation."
+description: "Tarifs Liberty Gym : Happy dès 24,95 €, Premium dès 34,95 €, avec ou sans engagement, Étudiant dès 19,95 €. Ouvert 7j/7 de 6h à 23h, résiliation."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

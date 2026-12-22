@@ -6,6 +6,7 @@ lang: da
 land: dk
 noindex: true
 byline: "Opdateret november 2026"
+verbergByline: true
 crumb: "Træning som studerende"
 kicker: "Guide"
 ---

@@ -2,7 +2,7 @@
 title: "Flexibel trainieren in Dresden"
 seoTitle: "Fitnessstudio Dresden: flexibel trainieren ohne langen Vertrag"
 path: "/de/dresden/"
-description: "Flexibel trainieren in Dresden: mit Urban Sports Club, in 3 Fitness First Clubs oder bei McFit, FitX, clever fit, JOHN REED und Kieser. So findest du, was zu dir passt."
+description: "Flexibel trainieren in Dresden: mit Urban Sports Club, in 3 Fitness First Clubs oder bei McFit, FitX, clever fit, JOHN REED und Kieser."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

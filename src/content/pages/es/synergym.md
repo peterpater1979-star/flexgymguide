@@ -2,7 +2,7 @@
 title: "Synergym: cuotas, precios y para quién es"
 seoTitle: "Synergym: precios y cuotas sin permanencia"
 path: "/es/synergym/"
-description: "Precios de Synergym por club: Club Unlimited de 24,99 a 37,99 €, Multiclub Premium 36,99 o 39,99 €, cuota estudiante y trimestral, lo que pagas al año, excedencia y la baja."
+description: "Precios de Synergym por club: Club Unlimited de 24,99 a 37,99 €, Multiclub Premium 36,99 o 39,99 €, cuota estudiante, coste al año y la baja."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

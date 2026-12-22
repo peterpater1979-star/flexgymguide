@@ -6,12 +6,13 @@ description: "¿Qué bebes y comes antes y después de entrenar? Agua, un peque�
 lang: es
 land: es
 byline: "Actualizado en noviembre de 2026"
+verbergByline: true
 crumb: "Comer y beber"
 kicker: "Guía"
 noindex: true
 ---
 
-<div class="fotobanner smal foto-gids-eten-1" role="img" aria-label="Mancuernas y botella de agua"></div>
+<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Mancuernas y botella de agua"></div>
 
 No necesitas un plan de alimentación para entrenar a gusto. Con una botella de agua, algo pequeño en el momento adecuado y un tentempié para después ya tienes mucho ganado. En esta guía verás lo que lleva mucha gente y lo que te puedes ahorrar.
 
@@ -36,7 +37,7 @@ Si prefieres no entrenar con el estómago vacío, come algo pequeño entre una h
 
 ¿Entrenas temprano por la mañana? A mucha gente le basta con medio plátano o unos sorbos de zumo.
 
-<div class="fotobanner smal foto-gids-eten-2" role="img" aria-label="Mancuernas y botella de agua"></div>
+<div class="fotobanner smal foto-gids-eten-3" role="img" aria-label="Mancuernas y botella de agua"></div>
 
 <h2 id="despues">Después de entrenar: una buena comida, sin más</h2>
 

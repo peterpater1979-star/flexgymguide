@@ -1,7 +1,7 @@
 ---
 title: "Jims: abonnementen, prijzen en groepslessen in België"
 path: "/be/jims/"
-description: "Alles over Jims in België: meer dan 75 clubs, Fitness, Group of All-in, doorlopend, flexibel of prepaid, wat je per jaar betaalt, jongerentarief en gratis probeerdag."
+description: "Alles over Jims in België: meer dan 75 clubs, Fitness, Group of All-in, doorlopend, flexibel of prepaid, jaarprijs, jongerentarief en probeerdag."
 lang: nl
 land: be
 byline: "Bijgewerkt in december 2026"

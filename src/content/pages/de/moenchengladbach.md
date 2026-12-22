@@ -1,6 +1,6 @@
 ---
 title: "Flexibel trainieren in Mönchengladbach"
-seoTitle: "Fitnessstudio Mönchengladbach: flexibel trainieren ohne langen Vertrag"
+seoTitle: "Fitnessstudio Mönchengladbach: flexibel ohne langen Vertrag"
 path: "/de/moenchengladbach/"
 description: "Flexibel trainieren in Mönchengladbach: mit Urban Sports Club, in 3 Fitness First Clubs oder bei McFit, FitX und clever fit. So findest du, was zu dir passt."
 lang: de

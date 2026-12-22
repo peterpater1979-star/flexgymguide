@@ -7,6 +7,7 @@ lang: fi
 land: fi
 noindex: true
 byline: "Päivitetty lokakuussa 2026"
+verbergByline: true
 crumb: "Treenipassi vai sali?"
 kicker: "Opas"
 ---

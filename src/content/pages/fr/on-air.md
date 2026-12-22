@@ -2,7 +2,7 @@
 title: "ON AIR : formules, prix et salles"
 seoTitle: "ON AIR : tarifs 2026, formules et salles"
 path: "/fr/on-air/"
-description: "Tarifs ON AIR Fitness : Essential 31,96 €, Original 39,96 € et Ultra 43,96 € toutes les 4 semaines sans engagement annuel. Plus de 120 salles, préavis, frais d’inscription et villes."
+description: "Tarifs ON AIR Fitness : Essential 31,96 €, Original 39,96 € et Ultra 43,96 € toutes les 4 semaines. Plus de 120 salles, préavis et frais."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

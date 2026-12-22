@@ -2,7 +2,7 @@
 title: "Fitnessstudio ohne Vertrag in Wien: monatlich kündbar trainieren"
 seoTitle: "Fitnessstudio ohne Vertrag in Wien: monatlich kündbar"
 path: "/at/fitnessstudio-ohne-vertrag-wien/"
-description: "Trainieren in Wien ohne Jahresvertrag: ClassPass, myClubs, Fitness First und monatlich kündbare Ketten. Was es im Jahr kostet, was der Aufpreis ohne Bindung ist und was zu dir passt."
+description: "Trainieren in Wien ohne Jahresvertrag: ClassPass, myClubs, Fitness First und monatlich kündbare Ketten. Was ein Jahr kostet und was zu dir passt."
 lang: de
 land: at
 byline: "Aktualisiert im Dezember 2026"

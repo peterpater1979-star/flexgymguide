@@ -2,7 +2,7 @@
 title: "Urban Sports Club en ClassPass: de verschillen"
 seoTitle: "Urban Sports Club en ClassPass: de verschillen"
 path: "/nl/urban-sports-club-en-classpass/"
-description: "Urban Sports Club en ClassPass naast elkaar: vaste maandprijs met check-ins of credits per les, prijzen, opzeggen, pauzeren en buitenland. Wat past bij hoe jij sport."
+description: "Urban Sports Club en ClassPass naast elkaar: vaste maandprijs met check-ins of credits per les, prijzen, opzeggen, pauzeren en buitenland."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"

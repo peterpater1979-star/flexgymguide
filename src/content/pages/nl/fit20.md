@@ -2,7 +2,7 @@
 title: "fit20: 20 minuten krachttraining per week met een trainer"
 seoTitle: "fit20: prijzen, studio's en opzeggen"
 path: "/nl/fit20/"
-description: "Alles over fit20: één keer per week 20 minuten krachttraining met een eigen trainer, ruim 100 studio's in Nederland, onder meer in Amsterdam, Rotterdam, Utrecht en Den Haag. Solo, Duo en Flex, startgeld en opzeggen."
+description: "fit20: één keer per week 20 minuten krachttraining met een eigen trainer, ruim 100 studio's in Nederland. Solo, Duo en Flex, startgeld en opzeggen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in december 2026"

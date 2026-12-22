@@ -2,7 +2,7 @@
 title: "Passe desportivo ou mensalidade de ginásio? O que combina com a tua forma de treinar"
 seoTitle: "Passe desportivo ou mensalidade de ginásio?"
 path: "/pt/passe-ou-ginasio/"
-description: "Um passe desportivo como o Urban Sports Club ou o ClassPass, ou uma mensalidade no VivaGym ou no Holmes Place? Comparação, para quem é e três perguntas para escolher."
+description: "Passe desportivo como Urban Sports Club ou ClassPass, ou mensalidade no VivaGym ou Holmes Place? Comparação e três perguntas para escolher."
 lang: pt
 land: pt
 byline: "Atualizado em novembro de 2026"

@@ -2,7 +2,7 @@
 title: "Kieser Training in Österreich: Preise, Studios und für wen es passt"
 seoTitle: "Kieser Training Österreich: Preise 2026 und Studios in Wien"
 path: "/at/kieser-training/"
-description: "Was kostet Kieser Training in Österreich? 1130 € für 12 Monate (rund 90 € im Monat) oder 1730 € für 24 Monate, plus Einführung 150 €. Kosten im Jahr, Checkliste, 8 Studios, davon 5 in Wien."
+description: "Was kostet Kieser Training in Österreich? 1130 € für 12 Monate oder 1730 € für 24 Monate, plus Einführung 150 €. 8 Studios, davon 5 in Wien."
 lang: de
 land: at
 byline: "Aktualisiert im Dezember 2026"

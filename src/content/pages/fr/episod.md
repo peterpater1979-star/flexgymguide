@@ -2,7 +2,7 @@
 title: "EPISOD : tarifs, abonnements et hubs à Paris"
 seoTitle: "EPISOD : tarifs 2026, abonnements et sessions"
 path: "/fr/episod/"
-description: "Tarifs EPISOD à Paris : session à 30 €, Reformer 39 €, 5 sessions dès 140 €, abonnements de 4 ou 8 sessions par mois ou illimité, avec engagement de 3 ou 12 mois. Hubs, sports et résiliation."
+description: "Tarifs EPISOD à Paris : session 30 €, Reformer 39 €, 5 sessions dès 140 €, abonnements 4, 8 ou illimité avec engagement 3 ou 12 mois, résiliation."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

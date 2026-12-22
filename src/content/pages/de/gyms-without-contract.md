@@ -3,7 +3,7 @@ title: "Gyms without a contract in Germany: a guide for expats and students"
 seoTitle: "Gyms without a contract in Germany: monthly options"
 path: "/de/gyms-without-contract/"
 vertaling: "/de/fitnessstudio-ohne-vertrag/"
-description: "Train in Germany without a long contract: Urban Sports Club, ClassPass, McFit Flex, Basic-Fit Flex, JOHN REED Flex and clever fit. Prices, notice periods and tips if you are new in Germany."
+description: "Train in Germany without a long contract: Urban Sports Club, ClassPass, McFit Flex, Basic-Fit Flex and more. Prices, notice periods and tips."
 lang: en
 land: de
 byline: "Updated November 2026"

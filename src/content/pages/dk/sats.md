@@ -6,6 +6,7 @@ lang: da
 land: dk
 noindex: true
 byline: "Opdateret oktober 2026"
+verbergByline: true
 crumb: "SATS"
 kicker: "Fitnesskæde"
 ---

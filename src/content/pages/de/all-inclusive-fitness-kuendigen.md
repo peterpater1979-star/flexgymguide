@@ -1,8 +1,8 @@
 ---
 title: "all inclusive Fitness kündigen: so geht's, Fristen und was du wissen solltest"
-seoTitle: "all inclusive Fitness kündigen: so geht's und welche Fristen gelten"
+seoTitle: "all inclusive Fitness kündigen: so geht's und Fristen"
 path: "/de/all-inclusive-fitness-kuendigen/"
-description: "So kündigst du all inclusive Fitness (AI Fitness): Mindestlaufzeit 1, 12 oder 23 Monate, Frist von einem Monat, Kündigung in Textform, Ruhezeit, Widerruf und Alternativen ohne lange Bindung."
+description: "So kündigst du all inclusive Fitness: Laufzeit 1, 12 oder 23 Monate, Frist ein Monat, Kündigung in Textform, Ruhezeit und Alternativen."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

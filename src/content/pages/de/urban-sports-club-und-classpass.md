@@ -2,7 +2,7 @@
 title: "Urban Sports Club und ClassPass: die Unterschiede"
 seoTitle: "Urban Sports Club und ClassPass: die Unterschiede"
 path: "/de/urban-sports-club-und-classpass/"
-description: "Urban Sports Club und ClassPass im Überblick: fester Monatspreis mit Check-ins oder Credits pro Kurs, Preise, Kündigung, Pause und Ausland. Was zu deinem Training passt."
+description: "Urban Sports Club und ClassPass im Überblick: Monatspreis mit Check-ins oder Credits pro Kurs, Preise, Kündigung, Pause und Ausland."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

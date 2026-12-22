@@ -3,7 +3,7 @@ title: "Gyms without a contract in the Netherlands: a guide for expats and stude
 seoTitle: "Gyms without a contract in the Netherlands: monthly options"
 path: "/nl/gyms-without-contract/"
 vertaling: "/nl/sporten-zonder-contract/"
-description: "Train in the Netherlands without a yearly contract: ClassPass, Trainmore Flex, Basic-Fit Flex, SportCity Flex and BigGym Flex. Prices, notice periods and tips if you are new in the Netherlands."
+description: "Train in the Netherlands without a yearly contract: ClassPass, Trainmore Flex, Basic-Fit Flex, SportCity Flex and BigGym Flex. Prices and tips."
 lang: en
 land: nl
 byline: "Updated December 2026"

@@ -2,7 +2,7 @@
 title: "YOUPILA: Reformer Pilates und Barre in Düsseldorf und Hamburg"
 seoTitle: "YOUPILA: Reformer Pilates und Barre, Preise und Studios"
 path: "/de/youpila/"
-description: "Alles über YOUPILA in Deutschland: Reformer Pilates und Barre in Düsseldorf (Unterbilk, Pempelfort) und Hamburg (Hoheluft). Studios, Kurse, Abo und Karten, Laufzeit und Kündigen."
+description: "YOUPILA: Reformer Pilates und Barre in Düsseldorf (Unterbilk, Pempelfort) und Hamburg (Hoheluft). Kurse, Abo und Karten, Laufzeit und Kündigen."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

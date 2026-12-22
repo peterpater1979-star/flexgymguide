@@ -2,7 +2,7 @@
 title: "fit20 en España: 20 minutos de entrenamiento de fuerza a la semana con entrenador"
 seoTitle: "fit20 en España: estudios en Barcelona y cómo funciona"
 path: "/es/fit20/"
-description: "fit20 en España: una sesión de 20 minutos de fuerza por semana con un entrenador personal, en estudios pequeños. Estudios en Barcelona, El Masnou y Plaça Molina, y cómo probar."
+description: "fit20 en España: 20 minutos de fuerza por semana con un entrenador personal. Estudios en Barcelona, El Masnou y Plaça Molina, y cómo probar."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

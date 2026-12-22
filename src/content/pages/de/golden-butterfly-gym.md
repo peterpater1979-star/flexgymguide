@@ -6,6 +6,7 @@ description: "Alles über Golden Butterfly Gym in Augsburg und Gersthofen: 3 Sta
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"
+verbergByline: true
 crumb: "Golden Butterfly Gym"
 kicker: "Anbieter: Studio mit Kursen"
 ---

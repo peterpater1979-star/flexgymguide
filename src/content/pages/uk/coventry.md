@@ -2,10 +2,11 @@
 title: "Flexible fitness in Coventry"
 seoTitle: "Gyms in Coventry: flexible fitness without a contract"
 path: "/uk/coventry/"
-description: "Flexible fitness in Coventry: ClassPass, The Gym Group, Village Gym, PureGym and David Lloyd compared. Fitness pass, low-cost gyms without a contract and health clubs."
+description: "Flexible fitness in Coventry: ClassPass, The Gym Group, Village Gym, PureGym and David Lloyd compared. Passes, low-cost gyms and health clubs."
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Coventry"
 kicker: "City guide Coventry"
 ---

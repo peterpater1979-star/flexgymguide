@@ -6,6 +6,7 @@ lang: nb
 land: no
 noindex: true
 byline: "Oppdatert oktober 2026"
+verbergByline: true
 crumb: "SATS"
 kicker: "Treningskjede"
 ---

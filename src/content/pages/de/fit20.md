@@ -2,7 +2,7 @@
 title: "fit20 in Deutschland: 20 Minuten Krafttraining pro Woche mit Trainer"
 seoTitle: "fit20 Deutschland: Studio Dortmund, Preise und Kündigung"
 path: "/de/fit20/"
-description: "fit20 in Deutschland: einmal pro Woche 20 Minuten Krafttraining mit einem eigenen Trainer. Studio in Dortmund, Preise Solo 129 €, Flex 99 € und Duo 89 €, Startgebühr und Kündigung."
+description: "fit20 in Deutschland: einmal pro Woche 20 Minuten Krafttraining mit eigenem Trainer in Dortmund. Solo 129 €, Flex 99 €, Duo 89 € und Kündigung."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

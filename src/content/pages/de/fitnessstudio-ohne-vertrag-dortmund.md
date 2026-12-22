@@ -2,7 +2,7 @@
 title: "Fitnessstudio ohne Vertrag in Dortmund: monatlich kündbare Optionen"
 seoTitle: "Fitnessstudio ohne Vertrag in Dortmund: monatlich kündbar"
 path: "/de/fitnessstudio-ohne-vertrag-dortmund/"
-description: "Trainieren in Dortmund ohne lange Laufzeit: FitX, Fitness First, Urban Sports Club, ClassPass, McFit Flex und Basic-Fit Flex. Was ein Jahr kostet und ab wann sich ein Vertrag lohnt."
+description: "Trainieren in Dortmund ohne lange Laufzeit: FitX, Fitness First, Urban Sports Club, ClassPass, McFit Flex und Basic-Fit Flex. Was ein Jahr kostet."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

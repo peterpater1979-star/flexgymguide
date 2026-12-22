@@ -1,7 +1,7 @@
 ---
 title: "RITM : formules, prix et clubs à Paris et Nantes"
 path: "/fr/ritm/"
-description: "Tout sur RITM : 6 salles à Paris et Boulogne et 2 à Nantes, abonnement à la semaine avec ou sans engagement, option ROD - HYROX, pass jour, semaine et mois, frais d’inscription et résiliation."
+description: "RITM : 6 salles à Paris et Boulogne et 2 à Nantes, abonnement à la semaine avec ou sans engagement, ROD - HYROX, pass jour et résiliation."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

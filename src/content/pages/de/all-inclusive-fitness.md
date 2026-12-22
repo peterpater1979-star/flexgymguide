@@ -2,7 +2,7 @@
 title: "all inclusive Fitness: Studios, Leistungen und Probetraining"
 seoTitle: "all inclusive Fitness: Studios, Leistungen und Probetraining"
 path: "/de/all-inclusive-fitness/"
-description: "Alles über all inclusive Fitness (AI Fitness): ALL IN ab 34,95 € im Monat, flexibel für 49,95 €, über 200 Studios, Leistungen wie Kurse, Sauna und Getränke, was du im Jahr zahlst und kostenloses Probetraining."
+description: "all inclusive Fitness (AI Fitness): ALL IN ab 34,95 € im Monat, flexibel 49,95 €, über 200 Studios, Kurse, Sauna, Getränke und Jahreskosten."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

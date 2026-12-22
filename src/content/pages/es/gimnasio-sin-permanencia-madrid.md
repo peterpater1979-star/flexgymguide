@@ -1,7 +1,7 @@
 ---
 title: "Gimnasio sin permanencia en Madrid: opciones mes a mes"
 path: "/es/gimnasio-sin-permanencia-madrid/"
-description: "Entrenar en Madrid sin permanencia: ClassPass, Urban Sports Club, Basic-Fit Flex, VivaGym, Dreamfit y Fitness Park. Lo que pagas en un año, cómo darse de baja y en qué fijarse."
+description: "Entrenar en Madrid sin permanencia: ClassPass, Urban Sports Club, Basic-Fit Flex, VivaGym, Dreamfit y Fitness Park. Lo que pagas en un año."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

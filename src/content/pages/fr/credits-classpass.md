@@ -78,7 +78,7 @@ Quelques astuces pour réserver et annuler sans souci :
 - **Le cours n’a pas lieu ?** Si le cours est annulé ou si le coach n’est pas là, tu récupères simplement tes crédits.
 - **Marqué absent alors que tu étais là ?** Préviens ClassPass dans les 14 jours, ils régleront ça avec le studio.
 
-<p class="klein">Pour tout lire en détail, consulte <a href="/go/classpass-fr-annulation/?epi=fgg-fr-credits-classpass-annulation" rel="sponsored nofollow">la politique d’annulation de ClassPass</a>. Les règles peuvent changer ; l’appli t’indique ce qui s’applique.</p>
+<p class="klein">Pour tout lire en détail, consulte <a href="/go/classpass-fr-annulation/?epi=fgg-fr-credits-classpass-annulation" rel="sponsored nofollow noopener">la politique d’annulation de ClassPass</a>. Les règles peuvent changer ; l’appli t’indique ce qui s’applique.</p>
 
 <h2 id="formules">Combien coûtent les formules ?</h2>
 

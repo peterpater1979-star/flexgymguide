@@ -2,7 +2,7 @@
 title: "Résilier Vita Liberté : comment faire, préavis et ce qu'il faut savoir"
 seoTitle: "Résilier Vita Liberté : préavis et démarche"
 path: "/fr/resilier-vita-liberte/"
-description: "Comment résilier Vita Liberté : lettre recommandée à ton club, préavis de 8 semaines après les 52 semaines, 4 semaines avec FREEDOM, cas de force majeure et suspension."
+description: "Résilier Vita Liberté : lettre recommandée au club, préavis de 8 semaines après 52 semaines, 4 semaines avec FREEDOM, force majeure et suspension."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

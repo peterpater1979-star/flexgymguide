@@ -2,7 +2,7 @@
 title: "Darse de baja en Dreamfit: plazo, cómo y lo que debes saber"
 seoTitle: "Darse de baja en Dreamfit: plazo y cómo hacerlo"
 path: "/es/baja-dreamfit/"
-description: "Cómo darte de baja en Dreamfit en recepción o en el área personal, el plazo antes del día 20, lo que cuesta parar unos meses y volver, y alternativas sin permanencia."
+description: "Cómo darte de baja en Dreamfit en recepción o en el área personal, el plazo antes del día 20, lo que cuesta volver y alternativas sin permanencia."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

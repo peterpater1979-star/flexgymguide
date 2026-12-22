@@ -1,7 +1,7 @@
 ---
 title: "Saints & Stars: lidmaatschap, credits en studio's in Amsterdam"
 path: "/nl/saints-stars/"
-description: "Alles over Saints & Stars in Amsterdam: vier boutique studio's met HIIT, boksen, spinning, kracht, yoga en reformer, Gold of Premium, Flex of jaarlidmaatschap, credits per les en opzeggen."
+description: "Saints & Stars in Amsterdam: vier boutique studio's met HIIT, boksen, spinning, yoga en reformer, Gold of Premium, Flex of jaarlid en opzeggen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"

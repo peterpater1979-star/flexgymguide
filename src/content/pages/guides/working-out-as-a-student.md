@@ -5,6 +5,7 @@ description: "Which fitness options you have as a student, what suits which time
 lang: en
 land: guides
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Working out as a student"
 kicker: "Guide"
 ---

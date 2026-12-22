@@ -2,7 +2,7 @@
 title: "Kieser kündigen in Österreich: so geht's und was du wissen solltest"
 seoTitle: "Kieser kündigen Österreich: so geht's und welche Frist gilt"
 path: "/at/kieser-training-kuendigen/"
-description: "So kündigst du deine Kieser-Mitgliedschaft in Österreich: schriftlich bei deinem Studio, Laufzeit 12 oder 24 Monate, Frist aus deinem Vertrag, und flexible Alternativen."
+description: "So kündigst du Kieser in Österreich: schriftlich beim Studio, Laufzeit 12 oder 24 Monate, Frist aus deinem Vertrag, und flexible Alternativen."
 lang: de
 land: at
 byline: "Aktualisiert im November 2026"

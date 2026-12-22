@@ -5,6 +5,7 @@ description: "A fitness pass like ClassPass or a membership at PureGym, The Gym 
 lang: en
 land: guides
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Gym pass or gym membership?"
 kicker: "Guide"
 ---
@@ -25,7 +26,7 @@ There are two ways to train without being tied to one small studio: a fitness pa
 | **What you get** | Yoga, Pilates, boxing, spin, strength, gym visits and more | Gym, classes at most gyms | Gym, classes in every membership | Gym, classes except Reformer Pilates |
 | **Locations** | Studios in more than 2,500 cities | Over 450 gyms in the UK | Over 260 gyms in the UK | 25 clubs, 17 in London |
 | **Countries** | 31 <details class="cel"><summary>Which countries?</summary><strong>Europe:</strong> Austria, Belgium, Denmark, Finland, France, Germany, Ireland, Netherlands, Norway, Portugal, Spain, Sweden, Switzerland, United Kingdom<br><strong>North America:</strong> Canada, United States<br><strong>South America:</strong> Brazil, Chile<br><strong>Middle East:</strong> Kuwait, Qatar, United Arab Emirates<br><strong>Asia:</strong> Hong Kong, India, Indonesia, Japan, Malaysia, Philippines, Singapore, Thailand<br><strong>Oceania:</strong> Australia, New Zealand</details> | UK | UK only | UK only |
-| **Try it** | <a href="/go/classpass-uk/?epi=fgg-uk-gym-pass-or-membership">Free trial →</a> | <a href="https://www.puregym.com/">No contract, cancel anytime →</a> | <a href="https://www.thegymgroup.com/">Day pass for 1, 3 or 5 days →</a> | <a href="https://www.fitnessfirst.co.uk/">Free club tour, day passes at selected clubs →</a> |
+| **Try it** | <a href="/go/classpass-uk/?epi=fgg-guides-gym-pass-or-membership">Free trial →</a> | <a href="https://www.puregym.com/">No contract, cancel anytime →</a> | <a href="https://www.thegymgroup.com/">Day pass for 1, 3 or 5 days →</a> | <a href="https://www.fitnessfirst.co.uk/">Free club tour, day passes at selected clubs →</a> |
 
 **Other UK gyms:** [Virgin Active](/uk/virgin-active/) · [David Lloyd](/uk/david-lloyd/) · [Anytime Fitness](/uk/anytime-fitness/) · [Village Gym](/uk/village-gym/).
 

@@ -2,7 +2,7 @@
 title: "OPEN: Yoga, Pilates und Red Light in 7 Studios in Berlin"
 seoTitle: "Open Studios Berlin: Yoga, Pilates, Preise und Studios"
 path: "/de/open-studios-berlin/"
-description: "Alles über Open Studios Berlin: Yoga, Pilates, Sculpt, Sound und Red Light in 7 Studios in Mitte, Wedding, Charlottenburg, Neukölln, Sonnenallee, Kreuzberg und Friedrichshain."
+description: "Open Studios Berlin: Yoga, Pilates, Sculpt, Sound und Red Light in 7 Studios, von Mitte und Kreuzberg bis Charlottenburg und Neukölln."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

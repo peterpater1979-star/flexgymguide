@@ -7,6 +7,7 @@ lang: nb
 land: no
 noindex: true
 byline: "Oppdatert november 2026"
+verbergByline: true
 crumb: "ClassPass-kreditter"
 kicker: "Guide"
 ---

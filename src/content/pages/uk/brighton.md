@@ -6,6 +6,7 @@ description: "Flexible fitness in Brighton: ClassPass, The Gym Group, PureGym an
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Brighton"
 kicker: "City guide Brighton"
 ---

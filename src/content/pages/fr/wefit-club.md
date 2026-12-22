@@ -2,7 +2,7 @@
 title: "Wefit.club : formules, prix et clubs"
 seoTitle: "Wefit.club : tarifs 2026, formules et clubs"
 path: "/fr/wefit-club/"
-description: "Wefit.club : 57 salles de sport conviviales, surtout dans l’Ouest (Anjou, Vendée, Bretagne, Sarthe). Formules avec ou sans engagement, prix toutes les 4 semaines et résiliation."
+description: "Wefit.club : 57 salles de sport conviviales, surtout dans l’Ouest. Formules avec ou sans engagement, prix toutes les 4 semaines et résiliation."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

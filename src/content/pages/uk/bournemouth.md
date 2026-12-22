@@ -2,10 +2,11 @@
 title: "Flexible fitness in Bournemouth"
 seoTitle: "Gyms in Bournemouth: flexible fitness without a contract"
 path: "/uk/bournemouth/"
-description: "Flexible fitness in Bournemouth: ClassPass, The Gym Group, Village Gym, PureGym and David Lloyd compared. Fitness pass, low-cost gyms without a contract and health clubs."
+description: "Flexible fitness in Bournemouth: ClassPass, The Gym Group, Village Gym, PureGym and David Lloyd compared. Passes, low-cost gyms and health clubs."
 lang: en
 land: uk
 byline: "Updated November 2026"
+verbergByline: true
 crumb: "Bournemouth"
 kicker: "City guide Bournemouth"
 ---

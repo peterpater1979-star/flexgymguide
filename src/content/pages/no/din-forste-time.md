@@ -6,6 +6,7 @@ description: "Første gang på et nytt studio eller treningssenter? Hva du tar m
 lang: nb
 land: no
 byline: "Oppdatert november 2026"
+verbergByline: true
 crumb: "Din første time"
 kicker: "Guide"
 noindex: true
