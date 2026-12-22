@@ -1,0 +1,82 @@
+---
+// Cookiebanner + Google Analytics 4 (alleen na toestemming).
+// Zonder keuze of na weigeren wordt gtag.js niet geladen en worden er geen cookies geplaatst.
+import type { Lang } from '../data/teksten';
+const { lang = 'en' } = Astro.props as { lang?: Lang };
+const gaId = 'G-LHXMGHHKH2';
+const t = {
+  nl: { titel: 'Cookies', tekst: 'We gebruiken Google Analytics om te zien welke pagina\'s bezocht worden. Dat plaatst analytische cookies, alleen als je toestemming geeft.', ja: 'Accepteren', nee: 'Weigeren', meer: 'Privacybeleid', href: '/privacy/#nl' },
+  de: { titel: 'Cookies', tekst: 'Wir nutzen Google Analytics, um zu sehen, welche Seiten besucht werden. Dabei werden Analyse-Cookies nur mit deiner Einwilligung gesetzt.', ja: 'Akzeptieren', nee: 'Ablehnen', meer: 'Datenschutz', href: '/privacy/#de' },
+  en: { titel: 'Cookies', tekst: 'We use Google Analytics to see which pages are visited. It sets analytics cookies only if you agree.', ja: 'Accept', nee: 'Decline', meer: 'Privacy policy', href: '/privacy/' },
+  fr: { titel: 'Cookies', tekst: 'Nous utilisons Google Analytics pour savoir quelles pages sont consultées. Des cookies de mesure d\'audience ne sont déposés qu\'avec votre accord.', ja: 'Accepter', nee: 'Refuser', meer: 'Confidentialité', href: '/privacy/#fr' },
+  es: { titel: 'Cookies', tekst: 'Usamos Google Analytics para saber qué páginas se visitan. Solo coloca cookies analíticas si das tu consentimiento.', ja: 'Aceptar', nee: 'Rechazar', meer: 'Privacidad', href: '/privacy/#es' },
+  pt: { titel: 'Cookies', tekst: 'Usamos o Google Analytics para ver que páginas são visitadas. Só coloca cookies de análise se concordares.', ja: 'Aceitar', nee: 'Recusar', meer: 'Privacidade', href: '/privacy/' },
+  da: { titel: 'Cookies', tekst: 'Vi bruger Google Analytics til at se, hvilke sider der besøges. Der sættes kun analysecookies, hvis du accepterer.', ja: 'Accepter', nee: 'Afvis', meer: 'Privatliv', href: '/privacy/' },
+  sv: { titel: 'Cookies', tekst: 'Vi använder Google Analytics för att se vilka sidor som besöks. Analyscookies sätts bara om du godkänner.', ja: 'Godkänn', nee: 'Avvisa', meer: 'Integritet', href: '/privacy/' },
+  nb: { titel: 'Cookies', tekst: 'Vi bruker Google Analytics for å se hvilke sider som besøkes. Analysecookies settes bare hvis du godtar.', ja: 'Godta', nee: 'Avslå', meer: 'Personvern', href: '/privacy/' },
+  fi: { titel: 'Evästeet', tekst: 'Käytämme Google Analyticsia nähdäksemme, mitä sivuja vierailtu. Analytiikkaevästeet asetetaan vain suostumuksellasi.', ja: 'Hyväksy', nee: 'Hylkää', meer: 'Tietosuoja', href: '/privacy/' },
+}[lang];
+---
+<div class="cookiebanner" role="dialog" aria-labelledby="cb-titel" aria-live="polite" data-ga={gaId} hidden>
+  <div class="cb-in">
+    <p><strong id="cb-titel">{t.titel}</strong> {t.tekst} <a href={t.href}>{t.meer}</a></p>
+    <div class="cb-knoppen">
+      <button type="button" data-keuze="denied">{t.nee}</button>
+      <button type="button" data-keuze="granted">{t.ja}</button>
+    </div>
+  </div>
+</div>
+<style is:global>
+  .cookiebanner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000; background: #fff; border-top: 3px solid #017a78; box-shadow: 0 -4px 18px rgba(0,0,0,.15); padding: .9rem 1rem; font-size: .9rem; line-height: 1.45; color: #1f2a2a; }
+  .cookiebanner[hidden] { display: none; }
+  .cb-in { max-width: 62rem; margin: 0 auto; display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; justify-content: space-between; }
+  .cb-in p { margin: 0; flex: 1 1 22rem; }
+  .cb-in a { color: #017a78; }
+  .cb-knoppen { display: flex; gap: .6rem; flex: 0 0 auto; }
+  .cb-knoppen button { min-width: 7.5rem; min-height: 44px; padding: .5rem 1.1rem; border: 2px solid #017a78; border-radius: 6px; background: #017a78; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+  .cb-knoppen button:hover { background: #05615f; border-color: #05615f; }
+  .cb-knoppen button:focus-visible { outline: 3px solid #05bdba; outline-offset: 2px; }
+  @media (max-width: 480px) { .cb-knoppen { width: 100%; } .cb-knoppen button { flex: 1; } }
+</style>
+<script>
+  // Consent Mode v2: standaard alles geweigerd. gtag.js wordt pas na "Accepteren" geladen.
+  const banner = document.querySelector<HTMLElement>('.cookiebanner');
+  const id = banner?.dataset.ga ?? '';
+  const sleutel = 'fgg-cookies';
+  const w = window as any;
+  w.dataLayer = w.dataLayer || [];
+  w.gtag = function () { w.dataLayer.push(arguments); };
+  w.gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  let geladen = false;
+  const laad = () => {
+    w['ga-disable-' + id] = false;
+    w.gtag('consent', 'update', { analytics_storage: 'granted' });
+    if (geladen) return;
+    geladen = true;
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.appendChild(s);
+    w.gtag('js', new Date());
+    w.gtag('config', id, { anonymize_ip: true, allow_google_signals: false, allow_ad_personalization_signals: false });
+  };
+  const wis = () => {
+    w['ga-disable-' + id] = true;
+    w.gtag('consent', 'update', { analytics_storage: 'denied' });
+    const namen = ['_ga', '_ga_' + id.replace('G-', ''), '_gid', '_gat'];
+    const delen = location.hostname.split('.');
+    const domeinen = ['', location.hostname, ...(delen.length > 1 ? ['.' + delen.slice(-2).join('.')] : [])];
+    namen.forEach((n) => domeinen.forEach((d) => { document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : ''); }));
+  };
+  const lees = () => { try { return localStorage.getItem(sleutel); } catch { return null; } };
+  const bewaar = (v: string) => { try { localStorage.setItem(sleutel, v); } catch {} };
+  const kies = (v: string) => { bewaar(v); if (banner) banner.hidden = true; if (v === 'granted') laad(); else wis(); };
+  if (banner && id) {
+    banner.querySelectorAll<HTMLButtonElement>('button[data-keuze]').forEach((b) => b.addEventListener('click', () => kies(b.dataset.keuze!)));
+    document.addEventListener('click', (e) => {
+      if ((e.target as Element).closest('[data-cookie-instellingen]')) { banner.hidden = false; banner.querySelector('button')?.focus(); }
+    });
+    const v = lees();
+    if (v === 'granted') laad(); else if (v !== 'denied') banner.hidden = false;
+  }
+</script>
