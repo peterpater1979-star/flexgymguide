@@ -21,7 +21,7 @@ Working at one of the tech companies or studying in Eindhoven for a while? You d
 | | Cancelling | Price | Good for |
 | --- | --- | --- | --- |
 | **ClassPass** | Any time, no notice period | Standard plan €59 a month (40 credits); smaller plans in the app | Variety at studios and gyms all over the city |
-| **Trainmore Flex** | Monthly | €89 to €94 per 4 weeks, depending on the club | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you often go more often too. For example at Lichttoren: Flex €89, 1 year €69, 2 years €62 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
+| **Trainmore Flex** | Monthly | €89 to €94 per 4 weeks, depending on the club | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you tend to go more often too. For example at Lichttoren: Flex €89, 1 year €69, 2 years €62 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
 | **Basic-Fit Flex** | No minimum term, 4 weeks' notice | From €34.98 per 4 weeks, plus €19.99 joining fee | Cheap and frequent training, open 24/7 |
 | **Drop-in class or class card** | Not needed | Varies per studio | Now and then at a favourite studio |
 
@@ -29,7 +29,7 @@ Working at one of the tech companies or studying in Eindhoven for a while? You d
 
 <h2 id="classpass">ClassPass: cancel any time</h2>
 
-With ClassPass you get credits every month for classes and gym visits at studios across Eindhoven. You are not tied down: you cancel whenever you want and keep training until the end of your month. Which studios there are, from reformer pilates to kickboxing, is on [ClassPass in Eindhoven](/nl/eindhoven/#classpass) (in Dutch).
+With ClassPass you get credits every month for classes and gym visits at studios across Eindhoven. You are not tied down: you cancel whenever you want and keep training until the end of your month. Which studios there are, from reformer Pilates to kickboxing, is on [ClassPass in Eindhoven](/nl/eindhoven/#classpass) (in Dutch).
 
 - **Plans in Eindhoven:** the standard plan is 40 credits for €59 a month. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
 - **Try it first:** 1 month free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
@@ -51,7 +51,7 @@ Trainmore is a premium gym chain with group classes and clubs in the city centre
 
 **A discount when you train more.** You get €1 off per workout, up to €28 per 4 weeks, also with Flex. At Lichttoren, for example, a 1-year contract with 3 workouts a week then costs €57 instead of €69. How it works: see [Gyms without a contract in the Netherlands](/nl/gyms-without-contract/#trainmore).
 
-Students get a discount on every access level: €62 per 4 weeks at Lichttoren with a 1-year contract, with no startup costs. With Flex you pay €29 one-off for the starter package; with a 2-year contract you don't. After a 1 or 2-year contract your membership continues at your own price and you can cancel it monthly. You cancel in the app; see [Cancelling Trainmore](/nl/cancel-trainmore/).
+Students get a discount on every access level: €62 per 4 weeks at Lichttoren with a 1-year contract, with no startup costs. With Flex you pay €29 one-off for the starter package; with a 2-year contract you don't. After a 1- or 2-year contract your membership continues at your own price and you can cancel it monthly. You cancel in the app; see [Cancelling Trainmore](/nl/cancel-trainmore/).
 
 <h2 id="basic-fit">Basic-Fit Flex: no minimum term</h2>
 
@@ -91,7 +91,7 @@ At Trainmore Lichttoren, Flex cost €89 per 4 weeks in December 2026 (Home), ag
 <details>
 <summary>Which gym in Eindhoven can I cancel monthly?</summary>
 
-Trainmore (Lichttoren and Strijp-S) and SportCity both have a Flex membership that you cancel monthly; Basic-Fit Flex has 4 weeks' notice. ClassPass you cancel any time, before your next month.
+Trainmore (Lichttoren and Strijp-S) and SportCity both have a Flex membership that you cancel monthly; Basic-Fit Flex has 4 weeks' notice. ClassPass can be cancelled any time, before your next month.
 
 </details>
 

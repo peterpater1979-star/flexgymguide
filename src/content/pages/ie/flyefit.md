@@ -99,7 +99,7 @@ Read more about Flyefit next to other options in [Dublin](/ie/dublin/#flyefit), 
 
 <h2 id="classpass">Flyefit or ClassPass?</h2>
 
-If you go to the same gym three times a week or more, Flyefit is usually cheaper. If you want to switch between yoga, pilates, boxing and spinning at different studios, or you train one to three times a week, a fitness pass like ClassPass often suits you better. Read [All about ClassPass](/ie/classpass/).
+If you go to the same gym three times a week or more, Flyefit is usually cheaper. If you want to switch between yoga, Pilates, boxing and spinning at different studios, or you train one to three times a week, a fitness pass like ClassPass often suits you better. Read [All about ClassPass](/ie/classpass/).
 
 ## Frequently asked questions
 

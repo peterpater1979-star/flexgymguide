@@ -20,7 +20,7 @@ Working in The Hague for a while, perhaps at one of the international organisati
 | | Cancelling | Price | Good for |
 | --- | --- | --- | --- |
 | **ClassPass** | Any time, no notice period | Standard plan €59 a month (40 credits); smaller plans in the app | Variety at studios and gyms all over the city |
-| **Trainmore Flex** | Monthly | €79 to €99 per 4 weeks, depending on the club | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you often go more often too. For example at Laan van NOI: Flex €99, 1 year €79, 2 years €72 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
+| **Trainmore Flex** | Monthly | €79 to €99 per 4 weeks, depending on the club | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you tend to go more often too. For example at Laan van NOI: Flex €99, 1 year €79, 2 years €72 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
 | **Basic-Fit Flex** | No minimum term, 4 weeks' notice | From €34.98 per 4 weeks, plus €19.99 joining fee | Cheap and frequent training, open 24/7 |
 | **SportCity Flex** | Monthly | €39.99 per 4 weeks at Hollands Spoor (City One), plus €9.99 joining fee; varies per club | Gym with group classes, day pass available |
 | **Drop-in class or class card** | Not needed | Varies per studio | Now and then at a favourite studio |
@@ -55,7 +55,7 @@ In The Hague, City costs only €5 per 4 weeks more than Home at Laan van NOI or
 
 **A discount when you train more.** You get €1 off per workout, up to €28 per 4 weeks, also with Flex and as a student. At Dagelijkse Groenmarkt, for example, a 1-year contract with 3 workouts a week then costs €47 instead of €59. How it works: see [Gyms without a contract in the Netherlands](/nl/gyms-without-contract/#trainmore).
 
-With Flex you pay €29 one-off for the starter package; with a 2-year contract you don't. After a 1 or 2-year contract your membership continues at your own price and you can cancel it monthly. You cancel in the app; see [Cancelling Trainmore](/nl/cancel-trainmore/).
+With Flex you pay €29 one-off for the starter package; with a 2-year contract you don't. After a 1- or 2-year contract your membership continues at your own price and you can cancel it monthly. You cancel in the app; see [Cancelling Trainmore](/nl/cancel-trainmore/).
 
 <h2 id="basic-fit">Basic-Fit Flex: no minimum term</h2>
 

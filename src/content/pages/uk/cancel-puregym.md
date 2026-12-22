@@ -23,7 +23,7 @@ You cancel a PureGym monthly membership yourself, in the Members' Area of the Pu
 | **Contract** | None on monthly memberships |
 | **Membership ends** | The day before your next payment is due |
 | **Cooling-off** | 14 days, for all memberships |
-| **Fixed term (6, 9 or 12 months)** | Ends automatically; leaving early gives 50% back of the remaining period |
+| **Fixed term (6, 9 or 12 months)** | Ends automatically; leave early and you get 50% of the remaining fees back |
 
 <h2 id="steps">How to cancel</h2>
 

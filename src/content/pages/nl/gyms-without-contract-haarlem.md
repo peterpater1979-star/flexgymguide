@@ -20,7 +20,7 @@ Haarlem has less choice than Amsterdam, but you can easily train without a yearl
 | | Cancelling | Price | Good for |
 | --- | --- | --- | --- |
 | **ClassPass** | Any time, no notice period | Standard plan €69 a month (47 credits); smaller plans in the app | Variety at studios and gyms all over the city |
-| **Trainmore Flex** | Monthly | €92 per 4 weeks (Home, Black Label) | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you often go more often too. For example at Hortusplein: Flex €92, 1 year €72, 2 years €65 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
+| **Trainmore Flex** | Monthly | €92 per 4 weeks (Home, Black Label) | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you tend to go more often too. For example at Hortusplein: Flex €92, 1 year €72, 2 years €65 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
 | **Basic-Fit Flex** | No minimum term, 4 weeks' notice | From €34.98 per 4 weeks, plus €19.99 joining fee | Cheap and frequent training, open 24/7 |
 | **Drop-in class or class card** | Not needed | Varies per studio | Now and then at a favourite studio |
 
@@ -52,7 +52,7 @@ To also train at the clubs in Amsterdam or elsewhere in the Netherlands, choose 
 
 **A discount when you train more.** You get €1 off per workout, up to €28 per 4 weeks, also with Flex and as a student. At Hortusplein, for example, a 1-year contract with 3 workouts a week then costs €60 instead of €72. How it works: see [Gyms without a contract in the Netherlands](/nl/gyms-without-contract/#trainmore).
 
-With Flex you pay €29 one-off for the starter package; with a 2-year contract you don't. After a 1 or 2-year contract your membership continues at your own price and you can cancel it monthly. You cancel in the app; see [Cancelling Trainmore](/nl/cancel-trainmore/).
+With Flex you pay €29 one-off for the starter package; with a 2-year contract you don't. After a 1- or 2-year contract your membership continues at your own price and you can cancel it monthly. You cancel in the app; see [Cancelling Trainmore](/nl/cancel-trainmore/).
 
 <h2 id="basic-fit">Basic-Fit Flex: no minimum term</h2>
 
@@ -92,7 +92,7 @@ Yes. With the same plan you book classes at studios in Amsterdam and other citie
 <details>
 <summary>Which gym in Haarlem can I cancel monthly?</summary>
 
-Trainmore on Hortusplein and SportCity both have a Flex membership that you cancel monthly; Basic-Fit Flex has 4 weeks' notice. ClassPass you cancel any time, before your next month.
+Trainmore on Hortusplein and SportCity both have a Flex membership that you cancel monthly; Basic-Fit Flex has 4 weeks' notice. ClassPass can be cancelled any time, before your next month.
 
 </details>
 

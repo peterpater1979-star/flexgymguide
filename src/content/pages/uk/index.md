@@ -21,7 +21,7 @@ Working out without a long contract at one gym comes down to two options: a fitn
 
 ### ClassPass
 
-One membership with credits for yoga, pilates, boxing, spin and gym visits at studios across the city, and abroad too.
+One membership with credits for yoga, Pilates, boxing, spin and gym visits at studios across the city, and abroad too.
 
 
 <div class="infoblok">

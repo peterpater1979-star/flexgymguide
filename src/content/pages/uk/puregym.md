@@ -39,7 +39,7 @@ PureGym is a budget gym chain with over 450 gyms across the UK, most of them ope
 | **Core** | £24.99 a month | Your home gym any time it's open; classes bookable 8 days ahead |
 | **Plus** | £31.99 a month | Multi-gym access, classes bookable 14 days ahead, a guest up to 4 times a month, freeze anytime, flavoured water |
 
-All plans are plus a joining fee from £10, and what each costs depends on the gym. You'll see the exact price when you pick a gym on the PureGym site. PureGym also offers students up to 30% off.
+All plans come with a joining fee from £10, and what each costs depends on the gym. You'll see the exact price when you pick a gym on the PureGym site. PureGym also offers students up to 30% off.
 
 <h2 id="jaar">What you pay in a year</h2>
 
@@ -83,7 +83,7 @@ PureGym has gyms in Northern Ireland too, which is part of the UK: prices are in
 
 <h2 id="classpass">PureGym or ClassPass?</h2>
 
-Do you go to the same gym three times a week or more and want to pay as little as possible? Then PureGym is often the cheaper choice. Want to switch between yoga, pilates, boxing and spinning in different studios, or do you work out one to three times a week? Then ClassPass often suits you better. Read [Gym pass or membership?](/guides/gym-pass-or-membership/)
+Do you go to the same gym three times a week or more and want to pay as little as possible? Then PureGym is often the cheaper choice. Want to switch between yoga, Pilates, boxing and spinning in different studios, or do you work out one to three times a week? Then ClassPass often suits you better. Read [Gym pass or membership?](/guides/gym-pass-or-membership/)
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.puregym.com/">Visit the PureGym website</a>

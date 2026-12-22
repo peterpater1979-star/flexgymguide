@@ -13,7 +13,7 @@ kicker: "City guide Düsseldorf"
 
 <div class="fotobanner foto-fitness-first-de" role="img" aria-label="Gym"></div>
 
-Just moved to Düsseldorf, perhaps for one of the Japanese or international companies, or not sure how long you will stay? You don't have to sign a long gym contract. On ClassPass you find reformer pilates, barre and yoga from Pempelfort to Oberkassel, Fitness First has 5 clubs with a monthly membership, and FitX, JOHN REED and McFit have flexible plans too. New in Germany? Read [Gyms without a contract in Germany](/de/gyms-without-contract/) for the German rules on notice periods and fees.
+Just moved to Düsseldorf, perhaps for one of the Japanese or international companies, or not sure how long you will stay? You don't have to sign a long gym contract. On ClassPass you find reformer Pilates, barre and yoga from Pempelfort to Oberkassel, Fitness First has 5 clubs with a monthly membership, and FitX, JOHN REED and McFit have flexible plans too. New in Germany? Read [Gyms without a contract in Germany](/de/gyms-without-contract/) for the German rules on notice periods and fees.
 
 <h2 id="short">In short</h2>
 
@@ -31,7 +31,7 @@ Just moved to Düsseldorf, perhaps for one of the Japanese or international comp
 
 With ClassPass you get credits every month for classes and gym visits at studios all over Düsseldorf. You are not tied down: you cancel whenever you want and keep training until the end of your month.
 
-Most studios are in the city centre, Pempelfort, Unterbilk, Flingern and Oberkassel, with lots of reformer pilates and barre, and outdoor bootcamps in the Rheinpark. The same plan works in Neuss, Meerbusch and Wuppertal. A selection per neighbourhood is on [ClassPass in Düsseldorf](/de/duesseldorf/#classpass) (in German).
+Most studios are in the city centre, Pempelfort, Unterbilk, Flingern and Oberkassel, with lots of reformer Pilates and barre, and outdoor bootcamps in the Rheinpark. The same plan works in Neuss, Meerbusch and Wuppertal. A selection per neighbourhood is on [ClassPass in Düsseldorf](/de/duesseldorf/#classpass) (in German).
 
 - **Plans in Düsseldorf:** the standard plan is 42 credits for €59 a month. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
 - **Try it first:** one month free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
@@ -71,7 +71,7 @@ Urban Sports Club is also available in Düsseldorf. You pay a fixed price per mo
 
 <h2 id="mcfit">McFit Flex: cancel monthly</h2>
 
-McFit has several gyms in Düsseldorf. With Flex you pay €49.90 a month and cancel monthly; with a 12 or 24-month contract it is cheaper. Prices and the first-month fee are explained in [Gyms without a contract in Germany](/de/gyms-without-contract/#mcfit).
+McFit has several gyms in Düsseldorf. With Flex you pay €49.90 a month and cancel monthly; with a 12- or 24-month contract it is cheaper. Prices and the first-month fee are explained in [Gyms without a contract in Germany](/de/gyms-without-contract/#mcfit).
 
 <h2 id="other">Other gyms in Düsseldorf with a flexible plan</h2>
 
@@ -91,7 +91,7 @@ Yes. With ClassPass you cancel any time, Fitness First and McFit have membership
 </details>
 
 <details>
-<summary>Where in Düsseldorf can I do reformer pilates without a contract?</summary>
+<summary>Where in Düsseldorf can I do reformer Pilates without a contract?</summary>
 
 With ClassPass, at studios in the city centre, Pempelfort, Unterbilk and Oberkassel, among others. A selection is on [ClassPass in Düsseldorf](/de/duesseldorf/#classpass) (in German).
 

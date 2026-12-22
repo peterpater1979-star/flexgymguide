@@ -28,7 +28,7 @@ You cancel Fitness First in Germany online, with the cancellation form on fitnes
 
 <h2 id="steps">How to cancel</h2>
 
-1. **Open the cancellation form** at fitnessfirst.de/kuendigung/antrag. Before that, Fitness First first offers you a pause.
+1. **Open the cancellation form** at fitnessfirst.de/kuendigung/antrag. Before that, Fitness First offers you a pause.
 2. **Fill in the form:** your club, your membership number, first and last name and your email address. Then choose the type of cancellation: "Ordentliche Kündigung" (regular) or "Außerordentliche Kündigung" (extraordinary, for an important reason). Giving a reason is optional.
 3. **Cancelling for an important reason,** such as health? You can upload proof as a photo (jpg or png, at most 2 MB).
 4. **Click "Jetzt kündigen"** and keep the confirmation email. Check the date your membership ends.

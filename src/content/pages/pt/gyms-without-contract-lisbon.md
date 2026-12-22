@@ -50,7 +50,7 @@ Many gym chains in Portugal offer plans with a minimum term (often 12 months) an
 
 <h2 id="drop-in">Drop-in classes and class packs</h2>
 
-Many yoga, pilates and boxing studios sell single classes or a pack of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
+Many yoga, Pilates and boxing studios sell single classes or a pack of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
 
 <h2 id="tips">Tips if you are new in Portugal</h2>
 

@@ -21,7 +21,7 @@ Anytime Fitness is a chain of small gyms that are open 24 hours a day, with more
 | **Type** | Gym open 24/7, staffed at set hours |
 | **Clubs** | Across the UK, including London and Manchester |
 | **Price** | Set per club. Examples: from £39.95 a month in Manchester Central, from £44.99 at Aldgate, London |
-| **Contract** | 12, 6 or 3-month agreement, or rolling monthly |
+| **Contract** | 12-, 6- or 3-month agreement, or rolling monthly |
 | **Joining or key fee** | One-off, for example £30 in Manchester Central or £40 at Aldgate |
 | **Students** | Student membership or discount at some clubs |
 | **Opening hours** | <span class="ja" aria-hidden="true">✓</span> 24/7, every day |
@@ -88,7 +88,7 @@ Rolling monthly costs **£180 more a year at Aldgate** and **£96 more in Manche
 | --- | --- |
 | train at least twice a week and stay put for a year | 12-month agreement |
 | are not sure yet, or might move | Rolling monthly |
-| want to try it for a season | 3 or 6-month agreement, if your club offers it |
+| want to try it for a season | 3- or 6-month agreement, if your club offers it |
 | study | Ask your club for the student price or discount |
 | travel a lot for work | Any Anytime membership: you can use clubs worldwide |
 | mainly want the cheapest gym near you | Compare with PureGym, which starts from £18.99 a month off-peak |
@@ -103,7 +103,7 @@ Rolling monthly costs **£180 more a year at Aldgate** and **£96 more in Manche
 
 <h2 id="cancel">Cancelling and freezing</h2>
 
-- **Cancel:** with the online cancellation form on your club's page, or at the club. A 3, 6 or 12-month agreement runs until the end of its term.
+- **Cancel:** with the online cancellation form on your club's page, or at the club. A 3-, 6- or 12-month agreement runs until the end of its term.
 - **Rolling monthly:** no fixed term. In Manchester Central you give one calendar month's notice; check the notice period with your own club.
 - **Freeze:** ask your club; whether you can and what it costs depends on the club.
 

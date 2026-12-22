@@ -43,7 +43,7 @@ Changed your mind about cancelling? Until the end date of your contract you can 
 
 <h2 id="pause">Rather take a break?</h2>
 
-- **Freezing.** With Comfort or Premium you can freeze your membership, up to 4 weeks at a time and twice a year. With Ultimate, pausing for free is included. Your term moves up accordingly.
+- **Freezing.** With Comfort or Premium you can freeze your membership, up to 4 weeks at a time and twice a year. With Ultimate, pausing for free is included. Your minimum term is extended accordingly.
 - **Medical.** With a valid medical certificate for at least a month you can suspend your membership, for € 5 admin costs.
 - **Moving.** You can keep training at another club. If there is no club within 5 km of your new address, you may cancel early with 4 weeks' notice. You need proof of your new address.
 

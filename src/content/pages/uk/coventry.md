@@ -51,7 +51,7 @@ Budget gym chain with 4 gyms in Coventry, most open 24/7. No contract: choose Of
 
 ### The Gym Group
 
-1 low-cost gym in Coventry, without a contract and most of them open 24/7. Classes are included in every membership: Off-peak, Standard or Ultimate.
+1 low-cost gym in Coventry, without a contract. Most Gym Group gyms are open 24/7. Classes are included in every membership: Off-peak, Standard or Ultimate.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Day pass (1, 3 or 5 days)</p>

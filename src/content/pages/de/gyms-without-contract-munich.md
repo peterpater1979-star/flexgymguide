@@ -31,7 +31,7 @@ Just moved to Munich, here for a semester, or not sure how long you will stay? Y
 
 With ClassPass you get credits every month for classes and gym visits at studios all over Munich. You are not tied down: you cancel whenever you want and keep training until the end of your month.
 
-Most studios are in Maxvorstadt, Schwabing, Glockenbachviertel and Haidhausen, with reformer pilates, Lagree, indoor cycling, bootcamps and yoga. A selection per neighbourhood is on [ClassPass in Munich](/de/classpass-muenchen/) (in German).
+Most studios are in Maxvorstadt, Schwabing, Glockenbachviertel and Haidhausen, with reformer Pilates, Lagree, indoor cycling, bootcamps and yoga. A selection per neighbourhood is on [ClassPass in Munich](/de/classpass-muenchen/) (in German).
 
 - **Plans in Munich:** the standard plan is 42 credits for €59 a month. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
 - **Try it first:** one month free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
@@ -71,7 +71,7 @@ Urban Sports Club is also available in Munich. You pay a fixed price per month a
 
 <h2 id="mcfit">McFit Flex: cancel monthly</h2>
 
-McFit has several gyms in Munich. With Flex you pay €49.90 a month and cancel monthly; with a 12 or 24-month contract it is cheaper. Prices and the first-month fee are explained in [Gyms without a contract in Germany](/de/gyms-without-contract/#mcfit).
+McFit has several gyms in Munich. With Flex you pay €49.90 a month and cancel monthly; with a 12- or 24-month contract it is cheaper. Prices and the first-month fee are explained in [Gyms without a contract in Germany](/de/gyms-without-contract/#mcfit).
 
 <h2 id="other">Other gyms in Munich with a flexible plan</h2>
 

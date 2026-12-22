@@ -30,7 +30,7 @@ A first class at a new studio can feel a bit daunting, especially when you're tr
 
 <div class="kolom kaart">
 
-### Yoga and pilates
+### Yoga and Pilates
 
 Fitted clothes that don't ride up when you bend. You usually train barefoot or in grip socks. Many studios have mats, but check this when you book.
 
