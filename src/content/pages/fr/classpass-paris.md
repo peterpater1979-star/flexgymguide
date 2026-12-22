@@ -125,7 +125,7 @@ Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour vo
 [Essaie ClassPass gratuitement et réserve des studios à Paris.](/go/classpass-fr/?epi=fgg-fr-classpass-paris)
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-paris">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-paris">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 <a class="knop knop-rand" href="/fr/paris/">Faire du sport à Paris</a>
 </div>

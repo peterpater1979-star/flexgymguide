@@ -26,7 +26,7 @@ noindex: true
 Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-rennes">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-rennes">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -168,7 +168,7 @@ Surtout dans le centre (Victor-Hugo, Jean-Janvier, Tour-d’Auvergne, Laennec), 
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-rennes">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-rennes">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

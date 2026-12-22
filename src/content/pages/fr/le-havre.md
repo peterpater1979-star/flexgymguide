@@ -25,7 +25,7 @@ Au Havre, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et
 Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-le-havre">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-le-havre">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -182,7 +182,7 @@ Au Havre, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu
 - Les studios de Reformer ont peu de machines : réserve quelques jours à l’avance et prends des chaussettes antidérapantes
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-le-havre">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-le-havre">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

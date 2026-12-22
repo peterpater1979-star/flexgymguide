@@ -28,7 +28,7 @@ L’offre ClassPass à Cannes même est petite, mais elle grandit vite dès que 
 Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-cannes">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-cannes">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -120,7 +120,7 @@ Une petite offre en ville, davantage au Cannet, à Antibes, Mougins et Mandelieu
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-cannes">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-cannes">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

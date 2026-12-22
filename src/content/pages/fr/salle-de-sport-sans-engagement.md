@@ -49,7 +49,7 @@ Tu reçois chaque mois des crédits pour des cours et des séances en salle. Tu 
 - **Résilier :** à tout moment, avant la date de renouvellement. Lis [Résilier ou mettre en pause ClassPass](/fr/resilier-classpass/).
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-salle-de-sport-sans-engagement">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-salle-de-sport-sans-engagement">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

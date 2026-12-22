@@ -104,7 +104,7 @@ Pour chaque sport, une sélection de studios. Tous les studios sont sur ClassPas
 [Essaie ClassPass gratuitement et réserve des studios à Toulouse.](/go/classpass-fr/?epi=fgg-fr-classpass-toulouse)
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-toulouse">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-toulouse">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 <a class="knop knop-rand" href="/fr/toulouse/">Faire du sport à Toulouse</a>
 </div>

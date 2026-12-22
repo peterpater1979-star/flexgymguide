@@ -107,7 +107,7 @@ Si tu débutes, commence par un cours de Reformer en petit groupe. Le Lagree est
 [Essaie ClassPass gratuitement et réserve des studios à Nice.](/go/classpass-fr/?epi=fgg-fr-classpass-nice)
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-nice">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-nice">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 <a class="knop knop-rand" href="/fr/nice/">Faire du sport à Nice</a>
 </div>

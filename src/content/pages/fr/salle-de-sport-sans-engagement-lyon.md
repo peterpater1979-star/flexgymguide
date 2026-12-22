@@ -41,7 +41,7 @@ Avec ClassPass, tu reçois chaque mois des crédits pour des cours et des séanc
 - **Les studios :** voir [ClassPass à Lyon](/fr/classpass-lyon/), par quartier et par sport.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-salle-de-sport-sans-engagement-lyon">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-salle-de-sport-sans-engagement-lyon">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

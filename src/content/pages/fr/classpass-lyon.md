@@ -99,7 +99,7 @@ Pour chaque sport, une sélection de studios. Clique sur le nom du sport pour vo
 [Essaie ClassPass gratuitement et réserve des studios à Lyon.](/go/classpass-fr/?epi=fgg-fr-classpass-lyon)
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-lyon">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-lyon">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 <a class="knop knop-rand" href="/fr/lyon/">Faire du sport à Lyon</a>
 </div>
