@@ -1,7 +1,7 @@
 ---
 title: "ON AIR en España: cuotas sin permanencia y gimnasios"
 path: "/es/on-air/"
-description: "Todo sobre ON AIR Fitness en España: gimnasios en Madrid, Barcelona, Málaga y Valencia, cuotas Essential, Original y Ultra sin permanencia, 4 semanas de preaviso y matrícula."
+description: "ON AIR Fitness en España: gimnasios en Madrid, Barcelona, Málaga y Valencia, cuotas Essential, Original y Ultra sin permanencia y matrícula."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

@@ -2,7 +2,7 @@
 title: "Rostudios opzeggen: opzegtermijn, Unlimited en bevriezen"
 seoTitle: "Rostudios opzeggen: opzegtermijn en zo werkt het"
 path: "/nl/rostudios-opzeggen/"
-description: "Zo zeg je Rostudios op: Unlimited zit een jaar vast, daarna 1 maand opzegtermijn, via je account of per e-mail. Standaard lidmaatschap, bevriezen, herroepen en alternatieven."
+description: "Zo zeg je Rostudios op: Unlimited zit een jaar vast, daarna 1 maand opzegtermijn, via je account of per e-mail. Bevriezen, herroepen en alternatieven."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"

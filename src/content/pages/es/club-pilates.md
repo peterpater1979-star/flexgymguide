@@ -2,7 +2,7 @@
 title: "Club Pilates en España: estudios, clase gratis y cómo funciona"
 seoTitle: "Club Pilates España: estudios y clase de prueba gratis"
 path: "/es/club-pilates/"
-description: "Club Pilates en España: pilates reformer en más de 40 estudios, clase de introducción gratis y precios de ejemplo: 4 clases 85 €, 8 clases 149 €, ilimitada 199 € al mes."
+description: "Club Pilates en España: pilates reformer en más de 40 estudios, introducción gratis, 4 clases 85 €, 8 clases 149 € e ilimitada 199 € al mes."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

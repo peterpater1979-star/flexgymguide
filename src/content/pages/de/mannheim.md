@@ -2,7 +2,7 @@
 title: "Flexibel trainieren in Mannheim"
 seoTitle: "Fitnessstudio Mannheim: flexibel trainieren ohne langen Vertrag"
 path: "/de/mannheim/"
-description: "Flexibel trainieren in Mannheim: mit Urban Sports Club, in 3 Fitness First Clubs oder bei McFit, FitX, clever fit, JOHN REED und Kieser. So findest du, was zu dir passt."
+description: "Flexibel trainieren in Mannheim: mit Urban Sports Club, in 3 Fitness First Clubs oder bei McFit, FitX, clever fit, JOHN REED und Kieser."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

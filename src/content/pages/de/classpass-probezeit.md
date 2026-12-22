@@ -2,7 +2,7 @@
 title: "ClassPass kostenlos testen: So funktioniert die Probezeit"
 seoTitle: "ClassPass Probeabo: 1 Monat gratis mit 10 Workouts"
 path: "/de/classpass-probezeit/"
-description: "ClassPass kostenlos testen: In Deutschland bekommst du 1 Monat gratis mit 10 Workouts. Welche Regeln gelten, was nach der Probezeit passiert und wie du rechtzeitig kündigst."
+description: "ClassPass kostenlos testen: in Deutschland 1 Monat gratis mit 10 Workouts. Welche Regeln gelten, was danach passiert und wie du rechtzeitig kündigst."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

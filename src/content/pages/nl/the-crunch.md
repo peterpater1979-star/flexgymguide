@@ -2,7 +2,7 @@
 title: "The Crunch: fitness en healthclub in Amsterdam-Noord"
 seoTitle: "The Crunch Amsterdam-Noord: prijzen, lessen en opzeggen"
 path: "/nl/the-crunch/"
-description: "Alles over The Crunch Fitness & Healthclub aan de Vlierweg in Amsterdam-Noord: Crunch Classic en Complete, groepslessen, sauna, gratis proefles, dagkaart en opzeggen."
+description: "The Crunch Fitness & Healthclub in Amsterdam-Noord: Crunch Classic en Complete, groepslessen, sauna, gratis proefles, dagkaart en opzeggen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"

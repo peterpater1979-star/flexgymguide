@@ -2,7 +2,7 @@
 title: "Neoness : formules, prix et pour qui c’est fait"
 seoTitle: "Neoness : tarifs et prix des abonnements"
 path: "/fr/neoness/"
-description: "Prix Neoness : Access 29,99 € et Prime 34,99 € toutes les 4 semaines avec engagement, Prime sans engagement dès 44,99 €. Frais d’adhésion, pause, résiliation et 270 clubs."
+description: "Prix Neoness : Access 29,99 € et Prime 34,99 € toutes les 4 semaines avec engagement, Prime sans engagement 44,99 €. Frais, pause et résiliation."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

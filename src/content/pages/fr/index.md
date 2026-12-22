@@ -1,7 +1,7 @@
 ---
 title: "Faire du sport sans engagement en France"
 path: "/fr/"
-description: "Faire du sport sans contrat long dans une seule salle ? Avec un pass sport comme ClassPass ou Urban Sports Club, un abonnement donne accès à des studios et salles. Voici comment ça marche."
+description: "Faire du sport sans contrat long ? Avec un pass sport comme ClassPass ou Urban Sports Club, un abonnement donne accès à des studios et salles."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

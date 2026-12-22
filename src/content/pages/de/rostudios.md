@@ -2,7 +2,7 @@
 title: "Rostudios: Indoor-Cycling und Reformer in Deutschland"
 seoTitle: "Rostudios: Rocycle und Roform, Preise und Studios"
 path: "/de/rostudios/"
-description: "Alles über Rostudios in Deutschland: Rocycle (Indoor-Cycling) und Roform (Reformer) in Berlin, Köln, München, Hamburg, Frankfurt, Düsseldorf und Münster. Unlimited, Einzelkurse und Kündigen."
+description: "Rostudios in Deutschland: Rocycle (Indoor-Cycling) und Roform (Reformer) in Berlin, Köln, München, Hamburg und mehr. Unlimited, Einzelkurse, Kündigen."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

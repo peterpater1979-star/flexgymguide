@@ -1,7 +1,7 @@
 ---
 title: "Anytime Fitness: 24 uur open, prijzen en clubs in Nederland"
 path: "/nl/anytime-fitness/"
-description: "Alles over Anytime Fitness in Nederland: sportscholen die dag en nacht open zijn, onder meer in Amsterdam, Rotterdam en Den Haag, prijzen per club met een jaar- of halfjaarabonnement, jongerentarief, opzeggen en trainen in het buitenland."
+description: "Anytime Fitness in Nederland: sportscholen die dag en nacht open zijn, prijzen per club, jaar- of halfjaarabonnement, jongerentarief en opzeggen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"

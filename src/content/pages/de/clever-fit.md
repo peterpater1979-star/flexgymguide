@@ -2,7 +2,7 @@
 title: "clever fit: Tarife, Preise, Laufzeit und Studios"
 seoTitle: "clever fit: Preise, Laufzeit und Kündigung"
 path: "/de/clever-fit/"
-description: "Alles über clever fit: über 500 Studios, Black Label Tarif, Flex oder 12 und 24 Monate, Aktivierungs- und Servicepauschale, Cross Check-in und Studios in deiner Stadt."
+description: "Alles über clever fit: über 500 Studios, Black Label, Flex oder 12 und 24 Monate, Aktivierungs- und Servicepauschale, Cross Check-in und Studios."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

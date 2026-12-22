@@ -1,7 +1,7 @@
 ---
 title: "PureGym Ireland: opening in Dublin in 2027"
 path: "/ie/puregym/"
-description: "PureGym is coming to Ireland: the first gyms are planned on Tara Street (College Square) and in the Parnell Centre in Dublin, early 2027. What we know, and where to train until then."
+description: "PureGym is coming to Ireland: first gyms planned on Tara Street and in the Parnell Centre in Dublin, early 2027. What we know and where to train now."
 lang: en
 land: ie
 byline: "Updated December 2026"

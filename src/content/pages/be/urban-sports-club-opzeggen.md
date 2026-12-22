@@ -2,7 +2,7 @@
 title: "Urban Sports Club opzeggen: zo doe je dat, termijn en wat je moet weten"
 seoTitle: "Urban Sports Club opzeggen in België: termijn en hoe"
 path: "/be/urban-sports-club-opzeggen/"
-description: "Zo zeg je Urban Sports Club op in België: schriftelijk via het opzegformulier of per e-mail, 3 dagen voor het einde van je abonnementsmaand, 14 dagen bedenktijd en alternatieven."
+description: "Zo zeg je Urban Sports Club op in België: via het opzegformulier of per e-mail, 3 dagen voor het einde van je abonnementsmaand, en alternatieven."
 lang: nl
 land: be
 byline: "Bijgewerkt in november 2026"

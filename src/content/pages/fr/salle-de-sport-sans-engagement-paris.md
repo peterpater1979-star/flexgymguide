@@ -2,7 +2,7 @@
 title: "Salle de sport sans engagement à Paris : les options mois par mois"
 seoTitle: "Salle de sport sans engagement à Paris : mois par mois"
 path: "/fr/salle-de-sport-sans-engagement-paris/"
-description: "Faire du sport à Paris sans engagement : ClassPass, Urban Sports Club, WellNess, RITM, ON AIR, Liberty Gym, Basic-Fit Flex. Ce que tu paies vraiment sur un an, et quelle option pour quel profil."
+description: "Sport à Paris sans engagement : ClassPass, Urban Sports Club, WellNess, RITM, ON AIR, Liberty Gym, Basic-Fit Flex. Ce que tu paies sur un an."
 lang: fr
 land: fr
 byline: "Mis à jour en décembre 2026"

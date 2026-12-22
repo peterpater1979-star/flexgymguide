@@ -2,7 +2,7 @@
 title: "ClassPass in Groningen: studio's per buurt en per sport"
 seoTitle: "ClassPass Groningen: studio's per buurt en per sport"
 path: "/nl/classpass-groningen/"
-description: "ClassPass in Groningen: studio's per buurt en per sport, van spinning bij Rocycle en Cyber cycle tot yoga, HIIT op de loopband, boksen, dans en open gym bij Trainmore."
+description: "ClassPass in Groningen: studio's per buurt en per sport, van spinning bij Rocycle tot yoga, HIIT, boksen, dans en open gym bij Trainmore."
 lang: nl
 land: nl
 byline: "Bijgewerkt in december 2026"

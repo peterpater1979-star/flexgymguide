@@ -2,7 +2,7 @@
 title: "Urban Sports Club: abonnementen, prijzen en steden in België"
 seoTitle: "Urban Sports Club in België: abonnementen en prijzen"
 path: "/be/urban-sports-club/"
-description: "Alles over Urban Sports Club in België: een sportpas met een vaste prijs per maand en check-ins bij partnerlocaties, abonnementen Essential tot Max en prijzen in Brussel."
+description: "Alles over Urban Sports Club in België: een sportpas met vaste maandprijs en check-ins bij partners, abonnementen Essential tot Max en prijzen."
 lang: nl
 land: be
 byline: "Bijgewerkt in november 2026"

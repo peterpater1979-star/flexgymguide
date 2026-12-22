@@ -2,7 +2,7 @@
 title: "Urban Sports Club: planes, precios y ciudades en España"
 seoTitle: "Urban Sports Club en España: planes, precios y ciudades"
 path: "/es/urban-sports-club/"
-description: "Todo sobre Urban Sports Club en España: una suscripción mensual con check-ins en gimnasios y estudios asociados, planes Essential a Max, precios en Madrid, Barcelona y Valencia, y qué centros hay en Valencia."
+description: "Urban Sports Club en España: suscripción mensual con check-ins en gimnasios y estudios, planes Essential a Max y precios en Madrid, Barcelona y Valencia."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

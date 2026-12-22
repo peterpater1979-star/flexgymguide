@@ -2,7 +2,7 @@
 title: "BEAT81: Functional Training in Berlin, Hamburg, Köln und München"
 seoTitle: "BEAT81: Preise, Kurse und Studios in vier Städten"
 path: "/de/beat81/"
-description: "Alles über BEAT81 in Berlin, Hamburg, Köln und München: Functional Training in der Gruppe, mit RIDE (Cycling) und HYBRID (Kraft und Cardio). Studios, Monatsabos ab 49 €, Kündigen."
+description: "BEAT81 in Berlin, Hamburg, Köln und München: Functional Training in der Gruppe, RIDE und HYBRID. Studios, Monatsabos ab 49 € und Kündigung."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

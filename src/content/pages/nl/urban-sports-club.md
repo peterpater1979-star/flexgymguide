@@ -2,7 +2,7 @@
 title: "Urban Sports Club: abonnementen, prijzen en steden in Nederland"
 seoTitle: "Urban Sports Club in Nederland: abonnementen en prijzen"
 path: "/nl/urban-sports-club/"
-description: "Alles over Urban Sports Club in Nederland: een sportpas met een vaste prijs per maand en check-ins bij partnerlocaties, abonnementen Essential tot Max en prijzen in Amsterdam en Rotterdam."
+description: "Urban Sports Club in Nederland: sportpas met vaste maandprijs en check-ins bij partners, Essential tot Max en prijzen in Amsterdam en Rotterdam."
 lang: nl
 land: nl
 byline: "Bijgewerkt in december 2026"

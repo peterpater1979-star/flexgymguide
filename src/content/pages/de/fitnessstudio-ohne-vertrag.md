@@ -2,7 +2,7 @@
 title: "Fitnessstudio ohne Vertrag in Deutschland: monatlich kündbare Optionen"
 seoTitle: "Fitnessstudio ohne Vertrag in Deutschland: monatlich kündbar"
 path: "/de/fitnessstudio-ohne-vertrag/"
-description: "Fitnessstudio ohne Vertrag: Urban Sports Club, ClassPass, Fitness First, McFit Flex, Basic-Fit Flex, JOHN REED und clever fit. Was du im Jahr wirklich zahlst, was Flex mehr kostet und deine Rechte beim Kündigen."
+description: "Fitnessstudio ohne Vertrag: Urban Sports Club, ClassPass, Fitness First, McFit Flex, Basic-Fit Flex und mehr. Was du im Jahr zahlst und wie du kündigst."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

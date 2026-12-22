@@ -2,7 +2,7 @@
 title: "Fitnessstudio ohne Vertrag in Frankfurt: monatlich kündbar trainieren"
 seoTitle: "Fitnessstudio ohne Vertrag in Frankfurt: monatlich kündbar"
 path: "/de/fitnessstudio-ohne-vertrag-frankfurt/"
-description: "Fitnessstudio in Frankfurt ohne Mindestlaufzeit: ClassPass, Fitness First, Urban Sports Club, McFit Flex und Reformer-Pilates ohne Vertrag. Was ein Jahr kostet und ab wann sich ein Vertrag lohnt."
+description: "Fitnessstudio in Frankfurt ohne Mindestlaufzeit: ClassPass, Fitness First, Urban Sports Club, McFit Flex und Reformer-Pilates. Was ein Jahr kostet."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

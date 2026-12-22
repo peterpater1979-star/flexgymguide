@@ -2,7 +2,7 @@
 title: "Planète Fitness : formules, prix et clubs"
 seoTitle: "Planète Fitness : tarifs 2026 et formules sans engagement"
 path: "/fr/planete-fitness/"
-description: "Tarifs Planète Fitness : 7,50 € par semaine avec ou sans engagement, tarif étudiant, pass jour 10 €. Salles ouvertes 7j/7 de 5h à 23h, en Normandie, à Nîmes, Lyon, Saint-Étienne, Dijon et ailleurs."
+description: "Tarifs Planète Fitness : 7,50 € par semaine avec ou sans engagement, tarif étudiant, pass jour 10 €. Salles ouvertes 7j/7 de 5h à 23h."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

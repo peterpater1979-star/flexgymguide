@@ -2,7 +2,7 @@
 title: "Go! Health Clubs: circuittraining van 30 minuten"
 seoTitle: "Go! Health Clubs: prijzen, clubs en opzeggen"
 path: "/nl/go-health-clubs/"
-description: "Alles over Go! Health Clubs: circuittraining van 30 minuten met een coach, clubs in onder meer Amsterdam, Rotterdam-Hillegersberg, Capelle en Ridderkerk, lidmaatschap van 1, 2 of 3 jaar, gratis proeftraining en opzeggen."
+description: "Go! Health Clubs: circuittraining van 30 minuten met een coach, clubs in Amsterdam, Rotterdam en omgeving, 1, 2 of 3 jaar, proeftraining en opzeggen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"

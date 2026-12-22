@@ -2,7 +2,7 @@
 title: "Freedom Leisure: leisure centres with gym and pool in the UK"
 seoTitle: "Freedom Leisure: memberships and leisure centres"
 path: "/uk/freedom-leisure/"
-description: "Everything about Freedom Leisure: a not-for-profit trust running over 130 leisure centres, with gym, pool and classes. Unlimited Membership in Brighton and Hove, and centres near Southampton and Bournemouth."
+description: "Freedom Leisure: a not-for-profit trust running over 130 leisure centres with gym, pool and classes. Unlimited Membership and centres in the south."
 lang: en
 land: uk
 byline: "Updated November 2026"

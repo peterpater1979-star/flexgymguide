@@ -2,7 +2,7 @@
 title: "Holmes Place: Premium-Clubs in Deutschland, Österreich und der Schweiz"
 seoTitle: "Holmes Place: Premium-Clubs in DE, Österreich und Schweiz"
 path: "/de/holmes-place/"
-description: "Alles über Holmes Place: 14 Premium-Clubs in Deutschland, Preise pro Club von Off-Peak bis Flexi, was du im Jahr zahlst, Probetraining, Kündigung und Clubs in Wien und der Schweiz."
+description: "Holmes Place: 14 Premium-Clubs in Deutschland, Preise pro Club von Off-Peak bis Flexi, Jahreskosten, Probetraining, Kündigung, Wien und Schweiz."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

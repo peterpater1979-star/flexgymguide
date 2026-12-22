@@ -2,7 +2,7 @@
 title: "Fitnessstudio ohne Vertrag in Berlin: monatlich kündbar trainieren"
 seoTitle: "Fitnessstudio ohne Vertrag in Berlin: monatlich kündbar"
 path: "/de/fitnessstudio-ohne-vertrag-berlin/"
-description: "Fitnessstudio in Berlin ohne Mindestlaufzeit: ClassPass, Fitness First, Urban Sports Club, McFit Flex und FitX. Was ein Jahr kostet, was der Aufpreis ohne Vertrag ist und was zu dir passt."
+description: "Fitnessstudio in Berlin ohne Mindestlaufzeit: ClassPass, Fitness First, Urban Sports Club, McFit Flex und FitX. Was ein Jahr ohne Vertrag kostet."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

@@ -2,7 +2,7 @@
 title: "Urban Sports Club opzeggen: zo doe je het, termijn en pauzeren"
 seoTitle: "Urban Sports Club opzeggen: termijn en zo werkt het"
 path: "/nl/urban-sports-club-opzeggen/"
-description: "Zo zeg je Urban Sports Club op: schriftelijk, een gewone e-mail is genoeg, uiterlijk 3 dagen voor de verlenging. Jaarabonnement, pauzeren, bedenktijd en alternatieven."
+description: "Zo zeg je Urban Sports Club op: schriftelijk, een e-mail is genoeg, uiterlijk 3 dagen voor de verlenging. Jaarabonnement, pauzeren en bedenktijd."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"

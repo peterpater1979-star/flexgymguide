@@ -1,7 +1,7 @@
 ---
 title: "WellNess Sport Club : formules, prix et clubs"
 path: "/fr/wellness-sport-club/"
-description: "Tout sur WellNess Sport Club en France : 12 clubs à Paris, Lyon, Marseille, Aix-en-Provence, Nantes, Grenoble et Clermont-Ferrand, prix sans engagement, offre étudiants et licence."
+description: "WellNess Sport Club : 12 clubs à Paris, Lyon, Marseille, Nantes, Grenoble et ailleurs, prix sans engagement, offre étudiants et licence."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

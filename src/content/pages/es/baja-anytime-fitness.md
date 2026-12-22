@@ -2,7 +2,7 @@
 title: "Darse de baja en Anytime Fitness: cómo hacerlo, preaviso y lo que debes saber"
 seoTitle: "Darse de baja en Anytime Fitness: cómo hacerlo y preaviso"
 path: "/es/baja-anytime-fitness/"
-description: "Cómo darte de baja en Anytime Fitness en España: el formulario «Cancelar mi suscripción» en la página de tu club o en el club, preaviso y permanencia según el club, pausa, mudanza y alternativas."
+description: "Cómo darte de baja en Anytime Fitness en España: el formulario de tu club o en recepción, preaviso y permanencia según el club, pausa y alternativas."
 lang: es
 land: es
 byline: "Actualizado en noviembre de 2026"

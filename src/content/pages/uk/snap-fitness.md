@@ -2,7 +2,7 @@
 title: "Snap Fitness: 24/7 gyms, contracts and cancelling in the UK"
 seoTitle: "Snap Fitness UK: contract, cancelling and freezing"
 path: "/uk/snap-fitness/"
-description: "Everything about Snap Fitness in the UK: around 110 small 24/7 gyms, classes included, access to clubs worldwide, monthly rolling or fixed term, 30 days' notice and freezing."
+description: "Snap Fitness in the UK: around 110 small 24/7 gyms, classes included, clubs worldwide, monthly rolling or fixed term, 30 days' notice and freezing."
 lang: en
 land: uk
 byline: "Updated November 2026"

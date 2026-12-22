@@ -2,7 +2,7 @@
 title: "Fitnessstudio ohne Vertrag in Hamburg: monatlich kündbar trainieren"
 seoTitle: "Fitnessstudio ohne Vertrag in Hamburg: monatlich kündbar"
 path: "/de/fitnessstudio-ohne-vertrag-hamburg/"
-description: "Fitnessstudio in Hamburg ohne Mindestlaufzeit: ClassPass, Fitness First, Urban Sports Club, McFit Flex und FitX. Was ein Jahr kostet, ab wann sich ein Vertrag lohnt und was zu dir passt."
+description: "Fitnessstudio in Hamburg ohne Mindestlaufzeit: ClassPass, Fitness First, Urban Sports Club, McFit Flex und FitX. Was ein Jahr ohne Vertrag kostet."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

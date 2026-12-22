@@ -2,7 +2,7 @@
 title: "Urban Sports Club et ClassPass : les différences"
 seoTitle: "Urban Sports Club et ClassPass : les différences"
 path: "/fr/urban-sports-club-et-classpass/"
-description: "Urban Sports Club et ClassPass côte à côte : prix fixe avec check-ins ou crédits par cours, prix, résiliation, pause et étranger. Ce qui correspond à ta façon de t’entraîner."
+description: "Urban Sports Club et ClassPass côte à côte : prix fixe avec check-ins ou crédits par cours, prix, résiliation, pause et étranger."
 lang: fr
 land: fr
 byline: "Mis à jour en décembre 2026"

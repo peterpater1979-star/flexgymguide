@@ -2,7 +2,7 @@
 title: "Sportpass oder Fitnessstudio-Mitgliedschaft? Was zu deinem Training passt"
 seoTitle: "Sportpass oder Fitnessstudio-Mitgliedschaft?"
 path: "/de/sportpass-oder-mitgliedschaft/"
-description: "Ein Sportpass wie Urban Sports Club oder ClassPass, oder eine Mitgliedschaft bei McFit oder Fitness First? Vergleich, für wen es passt und drei Fragen für deine Wahl."
+description: "Sportpass wie Urban Sports Club oder ClassPass, oder Mitgliedschaft bei McFit oder Fitness First? Vergleich und drei Fragen für deine Wahl."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

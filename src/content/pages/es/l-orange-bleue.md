@@ -1,7 +1,7 @@
 ---
 title: "L’Orange bleue en España: cuotas, permanencia y gimnasios"
 path: "/es/l-orange-bleue/"
-description: "Todo sobre L’Orange bleue en España: gimnasios en Madrid, Barcelona y Valencia, cuotas START, BOOST y PRIME, pack de inicio, descuento para estudiantes, sesión de prueba y la baja."
+description: "L’Orange bleue en España: gimnasios en Madrid, Barcelona y Valencia, cuotas START, BOOST y PRIME, pack de inicio, estudiantes y la baja."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

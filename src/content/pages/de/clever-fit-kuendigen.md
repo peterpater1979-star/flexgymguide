@@ -2,7 +2,7 @@
 title: "clever fit kündigen: so geht's, Fristen und was du wissen solltest"
 seoTitle: "clever fit kündigen: so geht's und welche Fristen gelten"
 path: "/de/clever-fit-kuendigen/"
-description: "So kündigst du clever fit: bei deinem Studio, mit der Frist aus deinem Vertrag. Was beim Flex-Tarif gilt, was nach der Erstlaufzeit gilt und welche Alternativen es gibt."
+description: "So kündigst du clever fit: bei deinem Studio, mit der Frist aus deinem Vertrag. Was bei Flex und nach der Erstlaufzeit gilt, und Alternativen."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

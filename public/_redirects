@@ -846,35 +846,9 @@
 /go/traininn-fr-vechtsport/  ws=:ws  https://partners.tradeinn.com/c/?si=20617&li=1874239&wi=442019&ws=:ws&dl=traininn%2Ffr%2Fequipement-sport-de-combat%2F11086%2Ff  302
 /go/traininn-fr-vechtsport/            https://partners.tradeinn.com/c/?si=20617&li=1874239&wi=442019&dl=traininn%2Ffr%2Fequipement-sport-de-combat%2F11086%2Ff  302
 
-# Amazon.nl (PartnerNet, tracking-ID flexgymguide-21): zoekpagina's voor de gids eerste les.
-/go/amazon-nl-sportkleding/  https://www.amazon.nl/s?k=sportkleding&tag=flexgymguide-21  302
-/go/amazon-nl-sportschoenen/  https://www.amazon.nl/s?k=sportschoenen&tag=flexgymguide-21  302
-/go/amazon-nl-waterfles/  https://www.amazon.nl/s?k=sport+waterfles&tag=flexgymguide-21  302
-/go/amazon-nl-handdoek/  https://www.amazon.nl/s?k=sporthanddoek+microvezel&tag=flexgymguide-21  302
-/go/amazon-nl-hangslot/  https://www.amazon.nl/s?k=hangslot+kluisje&tag=flexgymguide-21  302
-/go/amazon-nl-zwembril/  https://www.amazon.nl/s?k=zwembril&tag=flexgymguide-21  302
-/go/amazon-nl-bikini/  https://www.amazon.nl/s?k=bikini+dames&tag=flexgymguide-21  302
-/go/amazon-nl-badpak/  https://www.amazon.nl/s?k=badpak+dames&tag=flexgymguide-21  302
-/go/amazon-nl-zwembroek/  https://www.amazon.nl/s?k=zwembroek+heren&tag=flexgymguide-21  302
-/go/amazon-nl-badmuts/  https://www.amazon.nl/s?k=badmuts&tag=flexgymguide-21  302
-/go/amazon-nl-zwemhanddoek/  https://www.amazon.nl/s?k=zwemhanddoek+microvezel&tag=flexgymguide-21  302
-/go/amazon-nl-zwemtas/  https://www.amazon.nl/s?k=zwemtas&tag=flexgymguide-21  302
-/go/amazon-nl-yogasokken/  https://www.amazon.nl/s?k=antislip+sokken+yoga&tag=flexgymguide-21  302
-/go/amazon-nl-boksbandages/  https://www.amazon.nl/s?k=boksbandages&tag=flexgymguide-21  302
-/go/amazon-nl-bokshandschoenen/  https://www.amazon.nl/s?k=bokshandschoenen&tag=flexgymguide-21  302
-/go/amazon-nl-opvouwbare-fles/  https://www.amazon.nl/s?k=opvouwbare+waterfles&tag=flexgymguide-21  302
-/go/amazon-nl-reishanddoek/  https://www.amazon.nl/s?k=microvezel+handdoek+reis&tag=flexgymguide-21  302
-/go/amazon-nl-reisyogamat/  https://www.amazon.nl/s?k=opvouwbare+yogamat+reis&tag=flexgymguide-21  302
-/go/amazon-nl-weerstandsbanden/  https://www.amazon.nl/s?k=weerstandsbanden&tag=flexgymguide-21  302
-/go/amazon-nl-yogamat/  https://www.amazon.nl/s?k=yogamat&tag=flexgymguide-21  302
-/go/amazon-nl-springtouw/  https://www.amazon.nl/s?k=springtouw&tag=flexgymguide-21  302
-/go/amazon-nl-eiwitpoeder/  https://www.amazon.nl/s?k=eiwitpoeder&tag=flexgymguide-21  302
-/go/amazon-nl-shaker/  https://www.amazon.nl/s?k=shaker+eiwitshake&tag=flexgymguide-21  302
-/go/amazon-nl-eiwitrepen/  https://www.amazon.nl/s?k=eiwitrepen&tag=flexgymguide-21  302
 
 # Amazon.de (PartnerNet, tracking-ID flexgymguide0c-21): Suchseiten für den Ratgeber erstes Training (alleen DE; AT en CH sinds 7 nov 2026 via Traininn).
 /go/amazon-de-sportbekleidung/  https://www.amazon.de/s?k=sportbekleidung&tag=flexgymguide0c-21  302
-/go/amazon-de-sportschuhe/  https://www.amazon.de/s?k=sportschuhe&tag=flexgymguide0c-21  302
 /go/amazon-de-trinkflasche/  https://www.amazon.de/s?k=sport+trinkflasche&tag=flexgymguide0c-21  302
 /go/amazon-de-handtuch/  https://www.amazon.de/s?k=sporthandtuch+mikrofaser&tag=flexgymguide0c-21  302
 /go/amazon-de-schloss/  https://www.amazon.de/s?k=vorh%C3%A4ngeschloss+spind&tag=flexgymguide0c-21  302
@@ -887,13 +861,8 @@
 /go/amazon-de-widerstandsbaender/  https://www.amazon.de/s?k=widerstandsb%C3%A4nder&tag=flexgymguide0c-21  302
 /go/amazon-de-yogamatte/  https://www.amazon.de/s?k=yogamatte&tag=flexgymguide0c-21  302
 /go/amazon-de-springseil/  https://www.amazon.de/s?k=springseil&tag=flexgymguide0c-21  302
-/go/amazon-de-proteinpulver/  https://www.amazon.de/s?k=proteinpulver&tag=flexgymguide0c-21  302
 /go/amazon-de-shaker/  https://www.amazon.de/s?k=protein+shaker&tag=flexgymguide0c-21  302
 /go/amazon-de-proteinriegel/  https://www.amazon.de/s?k=proteinriegel&tag=flexgymguide0c-21  302
-/go/amazon-nl-sportkleding-dames/  https://www.amazon.nl/s?k=sportkleding+dames&tag=flexgymguide-21  302
-/go/amazon-nl-sportkleding-heren/  https://www.amazon.nl/s?k=sportkleding+heren&tag=flexgymguide-21  302
-/go/amazon-nl-sportschoenen-dames/  https://www.amazon.nl/s?k=sportschoenen+dames&tag=flexgymguide-21  302
-/go/amazon-nl-sportschoenen-heren/  https://www.amazon.nl/s?k=sportschoenen+heren&tag=flexgymguide-21  302
 /go/amazon-de-sportbekleidung-damen/  https://www.amazon.de/s?k=sportbekleidung+damen&tag=flexgymguide0c-21  302
 /go/amazon-de-sportbekleidung-herren/  https://www.amazon.de/s?k=sportbekleidung+herren&tag=flexgymguide0c-21  302
 /go/amazon-de-sportschuhe-damen/  https://www.amazon.de/s?k=sportschuhe+damen&tag=flexgymguide0c-21  302
@@ -985,10 +954,6 @@
 /go/traininn-nl-gripsokken/            https://partners.tradeinn.com/c/?si=20617&li=1874239&wi=442019&dl=traininn%2Fnl%2Ftavi-saavvy-breeze-pilates-grip-sokken%2F141579860%2Fp  302
 /go/traininn-nl-springtouw/  ws=:ws  https://partners.tradeinn.com/c/?si=20617&li=1874239&wi=442019&ws=:ws&dl=traininn%2Fnl%2Fbodybuilding-apparatuur-touwen%2F12063%2Fs  302
 /go/traininn-nl-springtouw/            https://partners.tradeinn.com/c/?si=20617&li=1874239&wi=442019&dl=traininn%2Fnl%2Fbodybuilding-apparatuur-touwen%2F12063%2Fs  302
-/go/bikeinn-nl-repen/  ws=:ws  https://partners.tradeinn.com/c/?si=20617&li=1874239&wi=442019&ws=:ws&dl=bikeinn%2Fnl%2Fvoeding%2F11543%2Ff%23fq%3Did_familia%3D11543%26sort%3Dprecio_win_142%3Basc%26fe%3D%26pf%3D%40id_subfamilia%3D16676%26start%3D0  302
-/go/bikeinn-nl-repen/            https://partners.tradeinn.com/c/?si=20617&li=1874239&wi=442019&dl=bikeinn%2Fnl%2Fvoeding%2F11543%2Ff%23fq%3Did_familia%3D11543%26sort%3Dprecio_win_142%3Basc%26fe%3D%26pf%3D%40id_subfamilia%3D16676%26start%3D0  302
-/go/bikeinn-nl-sportdrank/  ws=:ws  https://partners.tradeinn.com/c/?si=20617&li=1874239&wi=442019&ws=:ws&dl=bikeinn%2Fnl%2Fvoeding-dranken-en-supplementen%2F16679%2Fs  302
-/go/bikeinn-nl-sportdrank/            https://partners.tradeinn.com/c/?si=20617&li=1874239&wi=442019&dl=bikeinn%2Fnl%2Fvoeding-dranken-en-supplementen%2F16679%2Fs  302
 /go/traininn-no-bandages/  ws=:ws  https://partners.tradeinn.com/c/?si=20617&li=1874239&wi=442019&ws=:ws&dl=traininn%2Fno%2Fkampsportutstyr-bandasjer%2F15119%2Fs  302
 /go/traininn-no-bandages/            https://partners.tradeinn.com/c/?si=20617&li=1874239&wi=442019&dl=traininn%2Fno%2Fkampsportutstyr-bandasjer%2F15119%2Fs  302
 /go/bricoinn-no-cadenas/  ws=:ws  https://partners.tradeinn.com/c/?si=20617&li=1874239&wi=442019&ws=:ws&dl=bricoinn%2Fno%2Fhardware-hengelaser-og-lasebeslag%2F17700%2Fs%23fq%3Did_familia%3D11564%26sort%3Dv30_sum%3Bdesc%40tm17%3Basc%26fe%3D%26pf%3D%40marca%3D1363%40id_subfamilia%3D17700%26start%3D0  302

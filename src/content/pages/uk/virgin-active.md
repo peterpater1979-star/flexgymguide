@@ -1,7 +1,7 @@
 ---
 title: "Virgin Active: health clubs with pools and spas in the UK"
 path: "/uk/virgin-active/"
-description: "Everything about Virgin Active in the UK: 31 health clubs, 21 of them in London, with a pool, spa and unlimited classes, 12-month or monthly memberships, and access to other clubs by tier."
+description: "Virgin Active in the UK: 31 health clubs, 21 in London, with pool, spa and unlimited classes, 12-month or monthly memberships and access by tier."
 lang: en
 land: uk
 byline: "Updated November 2026"

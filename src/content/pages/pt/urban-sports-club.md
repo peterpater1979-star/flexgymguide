@@ -2,7 +2,7 @@
 title: "Urban Sports Club: planos, preços e cidades em Portugal"
 seoTitle: "Urban Sports Club em Portugal: planos e preços"
 path: "/pt/urban-sports-club/"
-description: "Tudo sobre o Urban Sports Club em Portugal: um passe desportivo com preço fixo por mês e check-ins em locais parceiros, planos Essential a Max e preços em Lisboa e no Porto."
+description: "Urban Sports Club em Portugal: passe com preço fixo por mês e check-ins em locais parceiros, planos Essential a Max e preços em Lisboa e Porto."
 lang: pt
 land: pt
 byline: "Atualizado em dezembro de 2026"

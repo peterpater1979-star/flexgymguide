@@ -1,7 +1,7 @@
 ---
 title: "Vondelgym: lidmaatschap, prijzen en gyms in Amsterdam"
 path: "/nl/vondelgym/"
-description: "Alles over Vondelgym in Amsterdam: drie gyms in West, Oost en Zuid met kracht, (kick)boksen, CrossFit, HYROX en yoga, lidmaatschap per 4 weken, studententarief, dagpas en opzeggen."
+description: "Vondelgym in Amsterdam: drie gyms met kracht, (kick)boksen, CrossFit, HYROX en yoga, lidmaatschap per 4 weken, studententarief, dagpas en opzeggen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"

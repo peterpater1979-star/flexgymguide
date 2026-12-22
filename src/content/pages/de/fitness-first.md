@@ -2,7 +2,7 @@
 title: "Fitness First: Clubs, Mitgliedschaft, Probetraining und Kündigung"
 seoTitle: "Fitness First Preise: RED und BLACK, Laufzeit, Kündigung"
 path: "/de/fitness-first/"
-description: "Fitness First Preise in Deutschland: was RED und BLACK pro Woche und im Jahr kosten, Startgebühr, Laufzeit 24, 12 oder 1 Monat, Studentenrabatt, Kündigung und Probetraining."
+description: "Fitness First Preise: was RED und BLACK pro Woche und im Jahr kosten, Startgebühr, Laufzeit 24, 12 oder 1 Monat, Studentenrabatt und Kündigung."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

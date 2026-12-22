@@ -2,7 +2,7 @@
 title: "Village Gym: health clubs with a pool, prices and contracts in the UK"
 seoTitle: "Village Gym: health clubs with a pool, prices and contracts"
 path: "/uk/village-gym/"
-description: "Everything about Village Gym in the UK: 35 health clubs at Village Hotels with an indoor pool, sauna and over 100 classes a week, Peak and Off Peak memberships, 12-month or 3-month terms, freezing and cancelling."
+description: "Village Gym in the UK: 35 health clubs at Village Hotels with pool, sauna and 100+ classes a week, Peak and Off Peak, terms, freezing and cancelling."
 lang: en
 land: uk
 byline: "Updated November 2026"

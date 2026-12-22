@@ -2,7 +2,7 @@
 title: "Sportfondsen: zwemmen, fitness en lessen in je eigen buurt"
 seoTitle: "Sportfondsen: prijzen, locaties en opzeggen"
 path: "/nl/sportfondsen/"
-description: "Alles over Sportfondsen: zwembaden en sportcentra in heel Nederland, zoals Mercator en Amsterdam-Oost in Amsterdam, en baden in Rotterdam, Nijmegen en Den Bosch. All-in fitness en zwemmen, losse kaarten, gratis dagpas en opzeggen."
+description: "Sportfondsen: zwembaden en sportcentra in heel Nederland, zoals Mercator in Amsterdam. All-in fitness en zwemmen, losse kaarten, dagpas en opzeggen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"

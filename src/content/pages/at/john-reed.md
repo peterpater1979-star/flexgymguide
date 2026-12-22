@@ -2,7 +2,7 @@
 title: "JOHN REED in Österreich: Clubs, Flex und Preise"
 seoTitle: "JOHN REED Österreich: Preise, Flex und Kündigung"
 path: "/at/john-reed/"
-description: "JOHN REED in Österreich: Fitnessclubs mit Design, Musik und Kursen in Wien, Linz und Salzburg. Flex monatlich kündbar, Preise je Club-Kategorie, Starterpaket und Kündigung."
+description: "JOHN REED in Österreich: Clubs mit Design, Musik und Kursen in Wien, Linz und Salzburg. Flex monatlich kündbar, Preise je Kategorie und Kündigung."
 lang: de
 land: at
 byline: "Aktualisiert im November 2026"

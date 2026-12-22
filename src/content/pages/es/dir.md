@@ -2,7 +2,7 @@
 title: "DiR: cuotas, precios y clubes en Barcelona"
 seoTitle: "DiR: precios y cuotas de los gimnasios"
 path: "/es/dir/"
-description: "Precios de DiR en Barcelona: cuota de todo el día desde 40,60 € al mes según el club, mañana, mediodía y fin de semana más baratas, Premium All Clubs, permanencia opcional y la baja."
+description: "Precios de DiR en Barcelona: cuota de todo el día desde 40,60 € al mes, franjas más baratas, Premium All Clubs, permanencia opcional y la baja."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

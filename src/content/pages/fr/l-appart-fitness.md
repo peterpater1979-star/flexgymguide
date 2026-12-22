@@ -2,7 +2,7 @@
 title: "L’Appart Fitness : formules, prix et salles"
 seoTitle: "L’Appart Fitness : tarifs 2026, formules et salles"
 path: "/fr/l-appart-fitness/"
-description: "Tarifs L’Appart Fitness : 39,96 € toutes les 4 semaines avec engagement d’un an, 49,96 € sans engagement. 118 salles, surtout autour de Lyon, tarif étudiant, séance d’essai et résiliation."
+description: "Tarifs L’Appart Fitness : 39,96 € toutes les 4 semaines avec engagement, 49,96 € sans. 118 salles, tarif étudiant, séance d’essai et résiliation."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

@@ -1,7 +1,7 @@
 ---
 title: "Gimnasio sin permanencia en Barcelona: opciones mes a mes"
 path: "/es/gimnasio-sin-permanencia-barcelona/"
-description: "Entrenar en Barcelona sin permanencia: ClassPass, Urban Sports Club, DiR, Basic-Fit Flex, VivaGym y Fitness Park. Lo que pagas en un año, cómo darse de baja y en qué fijarse."
+description: "Entrenar en Barcelona sin permanencia: ClassPass, Urban Sports Club, DiR, Basic-Fit Flex, VivaGym y Fitness Park. Lo que pagas en un año."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

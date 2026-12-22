@@ -2,7 +2,7 @@
 title: "Pass sport ou abonnement en salle ? Ce qui correspond à ta façon de t’entraîner"
 seoTitle: "Pass sport ou abonnement en salle ? Comment choisir"
 path: "/fr/pass-sport-ou-abonnement/"
-description: "Un pass sport comme ClassPass ou Urban Sports Club, ou un abonnement chez Basic-Fit ou Fitness Park ? Comparatif, pour qui c’est fait et trois questions pour choisir."
+description: "Pass sport comme ClassPass ou Urban Sports Club, ou abonnement chez Basic-Fit ou Fitness Park ? Comparatif et trois questions pour choisir."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

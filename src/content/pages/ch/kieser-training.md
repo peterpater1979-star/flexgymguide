@@ -2,7 +2,7 @@
 title: "Kieser Training in der Schweiz: Preise, Studios und für wen es passt"
 seoTitle: "Kieser Training Schweiz: Preise 2026 und Studios"
 path: "/ch/kieser-training/"
-description: "Was kostet Kieser Training in der Schweiz? Empfehlung ab CHF 1500 für 12 Monate oder ab CHF 2400 für 24 Monate. 21 Studios, davon 5 in Zürich, Checkliste und Kündigung."
+description: "Was kostet Kieser Training in der Schweiz? Ab CHF 1500 für 12 Monate oder ab CHF 2400 für 24 Monate. 21 Studios, davon 5 in Zürich, und Kündigung."
 lang: de
 land: ch
 byline: "Aktualisiert im Dezember 2026"

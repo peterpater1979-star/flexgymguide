@@ -2,7 +2,7 @@
 title: "Keepcool : formules, prix et pour qui c’est fait"
 seoTitle: "Keepcool : tarifs 2026 et prix des abonnements"
 path: "/fr/keepcool/"
-description: "Tarifs Keepcool (Keep Cool) : dès 29,99 € toutes les 4 semaines avec engagement d’un an, 44,99 € sans engagement. Frais d’inscription, formules, séance d’essai et villes."
+description: "Tarifs Keepcool : dès 29,99 € toutes les 4 semaines avec engagement d’un an, 44,99 € sans engagement. Frais, formules, séance d’essai et villes."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

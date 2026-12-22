@@ -2,7 +2,7 @@
 title: "GOfit: cuotas, precios y para quién es"
 seoTitle: "GOfit: precios y cuotas de los centros"
 path: "/es/go-fit/"
-description: "Precios de GOfit: cuota mensual sin permanencia de 51,30 a 61,62 €, Plan Plus de 57,80 a 68,12 € al mes, con piscinas, spa y clases. Matrícula, cuota familiar, centros y la baja."
+description: "Precios de GOfit: cuota sin permanencia de 51,30 a 61,62 €, Plan Plus de 57,80 a 68,12 € al mes, con piscinas, spa y clases. Matrícula y la baja."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

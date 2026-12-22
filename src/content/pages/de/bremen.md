@@ -2,7 +2,7 @@
 title: "Flexibel trainieren in Bremen"
 seoTitle: "Fitnessstudio Bremen: flexibel trainieren ohne langen Vertrag"
 path: "/de/bremen/"
-description: "Flexibel trainieren in Bremen: mit Urban Sports Club, in 3 Fitness First Clubs oder bei McFit, FitX, clever fit, Basic-Fit und Kieser. So findest du, was zu dir passt."
+description: "Flexibel trainieren in Bremen: mit Urban Sports Club, in 3 Fitness First Clubs oder bei McFit, FitX, clever fit, Basic-Fit und Kieser."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"
