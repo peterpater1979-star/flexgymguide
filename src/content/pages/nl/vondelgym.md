@@ -42,7 +42,7 @@ Vondelgym is een sportschool met drie gyms in Amsterdam: bij het Vondelpark, bij
 | **Running** | € 51,50 | Alleen de hardlooplessen |
 | **Student** | € 46,50 | Alle lessen behalve CrossFit en HYROX, doordeweeks van 9.00 tot 17.00 uur |
 
-Wil je ook CrossFit of HYROX? Bij Regular betaal je dan € 90 (1 keer per week) tot € 105 (2 keer per dag) per 4 weken. Je betaalt 13 keer per jaar. Nieuwe leden trainen in hun eigen gym; voor alle drie de gyms betaal je € 15 per 4 weken extra. Woont je partner al bij Vondelgym met een Regular-lidmaatschap, dan krijg je € 10 korting.
+Wil je ook CrossFit of HYROX? Bij Regular betaal je dan € 90 (1 keer per week) tot € 105 (2 keer per dag) per 4 weken. Je betaalt 13 keer per jaar. Nieuwe leden trainen in hun eigen gym; voor alle drie de gyms betaal je € 15 per 4 weken extra. Heeft je partner al een Regular-lidmaatschap bij Vondelgym, dan krijg je € 10 korting.
 
 **Jaarlidmaatschap:** Regular € 1.014 of off-peak € 798 per jaar. Je betaalt 12 periodes in plaats van 13, maar je kunt niet tussentijds opzeggen.
 

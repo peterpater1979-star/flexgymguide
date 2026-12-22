@@ -19,13 +19,13 @@ Geen zin om je een jaar aan één sportschool te binden? In Nederland kun je ook
 | | Opzeggen | Prijs | Goed voor |
 | --- | --- | --- | --- |
 | **Urban Sports Club** | 3 dagen voor de verlenging | Vanaf € 35 per maand (Essential) in Amsterdam en Rotterdam | Sportscholen, lessen en andere sporten met één pas |
-| **ClassPass** | Op elk moment, zonder opzegtermijn | Vanaf € 19 per maand (credits) | Afwisseling bij studio’s en gyms |
+| **ClassPass** | Op elk moment, zonder opzegtermijn | Vanaf € 19 per maand (credits) | Afwisseling bij studio's en gyms |
 | **Basic-Fit Flex** | 4 weken opzegtermijn | Vanaf € 34,98 per 4 weken, plus € 19,99 inschrijving | Goedkoop en vaak trainen, veel clubs 24/7 |
 | **SportCity Flex** | Maandelijks | Verschilt per club, bijvoorbeeld City One Flex € 42,99 per 4 weken in Amsterdam Lijnbaansgracht | Sportschool met alle live groepslessen |
 | **Trainmore Flex** | Maandelijks | Verschilt per club en toegangsniveau (Home, Area, City, Country) | Premium sportschool met groepslessen |
 | **Losse les of rittenkaart** | Niet nodig | Afhankelijk van de studio | Af en toe een les in je favoriete studio |
 
-<p class="klein">Prijzen van oktober en november 2026, overgenomen van onze pagina’s over elke aanbieder. De prijs kan per club verschillen. Controleer de actuele prijs altijd bij de aanbieder.</p>
+<p class="klein">Prijzen van oktober en november 2026, overgenomen van onze pagina's over elke aanbieder. De prijs kan per club verschillen. Controleer de actuele prijs altijd bij de aanbieder.</p>
 
 <h2 id="urban-sports-club">Urban Sports Club: een vaste prijs per maand</h2>
 
@@ -37,7 +37,7 @@ Met Urban Sports Club betaal je een vaste prijs per maand en check je in bij par
 
 <h2 id="classpass">ClassPass: altijd opzegbaar</h2>
 
-Met ClassPass krijg je elke maand credits voor lessen en gymbezoek bij studio’s in je stad. Je zegt op elk moment op, zonder opzegtermijn. Lees [ClassPass opzeggen](/nl/classpass-opzeggen/).
+Met ClassPass krijg je elke maand credits voor lessen en gymbezoek bij studio's in je stad. Je zegt op elk moment op, zonder opzegtermijn. Lees [ClassPass opzeggen](/nl/classpass-opzeggen/).
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/classpass/">Alles over ClassPass</a>
@@ -137,7 +137,7 @@ Blijf je zeker een jaar, dan is een contract goedkoper. Ben je maar een paar maa
 <details open>
 <summary>Kan ik in Nederland sporten zonder contract?</summary>
 
-Ja. Urban Sports Club, ClassPass, Basic-Fit Flex en SportCity Flex hebben een optie zonder lang contract, en veel studio’s verkopen losse lessen.
+Ja. Urban Sports Club, ClassPass, Basic-Fit Flex en SportCity Flex hebben een optie zonder lang contract, en veel studio's verkopen losse lessen.
 
 </details>
 

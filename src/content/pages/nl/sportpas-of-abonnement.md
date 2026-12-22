@@ -12,7 +12,7 @@ kicker: "Gids"
 
 <div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Gewichten in een sportschool"></div>
 
-Je kunt op twee manieren flexibel sporten: met een sportpas die bij veel studio's werkt, of met een abonnement bij een sportschoolketen met clubs door de hele stad. Allebei kan een goede keuze zijn. Het hangt vooral af van hoe vaak je traint en hoeveel afwisseling je wilt.
+Je kunt op twee manieren flexibel sporten: met een sportpas die bij veel studio's werkt, of met een abonnement bij een sportschoolketen met clubs door de hele stad. Allebei kunnen een goede keuze zijn. Het hangt vooral af van hoe vaak je traint en hoeveel afwisseling je wilt.
 
 <h2 id="kort">In het kort</h2>
 

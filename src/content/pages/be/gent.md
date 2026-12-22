@@ -10,7 +10,7 @@ crumb: "Gent"
 kicker: "Stadsgids Gent"
 ---
 
-Geen zin om vast te zitten aan één sportschool? In Gent boek je met een sportpas lessen bij studio's in de hele stad, of je kiest een sportschool met of zonder looptijd. Dit past bij jou. Geen contract? Lees [Sporten zonder contract in Gent](/be/sporten-zonder-contract-gent/).
+Geen zin om vast te zitten aan één sportschool? In Gent boek je met een sportpas lessen bij studio's in de hele stad, of je kiest een sportschool met of zonder looptijd. Hieronder zie je wat bij jou past. Geen contract? Lees [Sporten zonder contract in Gent](/be/sporten-zonder-contract-gent/).
 
 In Gent vind je het ClassPass-aanbod in het centrum, rond Dok-Noord en in Sint-Denijs-Westrem, en ook in Merelbeke. Je kunt er pilates, krachttraining, yoga en spinning doen. Handig als je graag afwisselt. Train je liever vaak aan toestellen? Dan zijn Basic-Fit en Jims ook in Gent.
 
@@ -40,7 +40,7 @@ Urban Sports Club zit ook in Gent. Een sportpas met een vaste prijs per maand: j
 
 ### ClassPass
 
-Yoga, pilates, krachttraining en meer met één abonnement met credits, bij studio’s in de hele stad. Maandelijks opzegbaar, en je abonnement werkt ook in andere steden.
+Yoga, pilates, krachttraining en meer met één abonnement met credits, bij studio's in de hele stad. Maandelijks opzegbaar, en je abonnement werkt ook in andere steden.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/be/classpass/">Bekijk ClassPass</a>
@@ -148,7 +148,7 @@ Centrum, Dok-Noord en Sint-Denijs-Westrem. Pilates, krachttraining, yoga en spin
 
 - Elke maand credits voor lessen en gymbezoek
 - Standaard 35 credits voor € 49 per maand
-- 1 maand gratis met 10 work-outs om te proberen
+- 1 maand gratis met 10 workouts om te proberen
 - Werkt ook in meer dan 2.500 steden in 31 landen
 
 ### Let op
@@ -229,10 +229,10 @@ Jims is een Belgische sportschoolketen met meer dan 80 clubs in België, waarvan
 
 <h2 id="proberen">ClassPass proberen in Gent</h2>
 
-Nieuw bij ClassPass? Je begint met een maand gratis en 10 work-outs.
+Nieuw bij ClassPass? Je begint met een maand gratis en 10 workouts.
 
 1. **Meld je aan** via de ClassPass-knop hierboven. Bij het aanmelden zie je het proefaanbod.
-2. **Boek je work-outs.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld een pilatesles, een spinningles en een krachttraining bij verschillende studio's.
+2. **Boek je workouts.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld een pilatesles, een spinningles en een krachttraining bij verschillende studio's.
 3. **Annuleer op tijd.** Annuleer je te laat of kom je niet opdagen, dan betaal je de gewone kosten, ook in de proefperiode.
 4. **Aan het einde** krijg je een herinnering per mail. Zeg je niet op, dan ga je over op het standaardabonnement: 35 credits voor € 49 per maand.
 

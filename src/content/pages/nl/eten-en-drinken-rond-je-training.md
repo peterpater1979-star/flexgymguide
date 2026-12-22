@@ -21,7 +21,7 @@ Je hoeft geen voedingsschema te volgen om lekker te trainen. Met een fles water,
 Voor een les van een uur of een gewone training in de sportschool heb je meestal genoeg aan water. Neem een eigen fles mee: in de meeste studio's en sportscholen kun je hem bijvullen.
 
 - **Drink voor je begint** een paar slokken, zeker als je de hele dag weinig hebt gedronken.
-- **Neem tijdens de les kleine slokjes**, vooral bij spinning, hiit of hot yoga.
+- **Neem tijdens de les kleine slokjes**, vooral bij spinning, HIIT of hot yoga.
 - **Sportdrank** is iets voor lange of heel zware trainingen. Voor een gewone les is water prima.
 
 <h2 id="voor">Voor de training: klein en licht</h2>

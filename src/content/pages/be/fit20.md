@@ -34,7 +34,7 @@ fit20 is personal training in een kleine studio: één keer per week train je 20
 
 <h2 id="abonnementen">Abonnementen</h2>
 
-fit20 biedt drie vormen aan: **Solo** (je traint alleen met je trainer), **Duo** (je traint met een vaste trainingspartner) en **Flex** (je traint ook samen, maar kunt je afspraak verzetten zonder rekening te houden met je partner). De prijs per maand hangt af van de studio, dus vraag die bij het studio in jouw buurt.
+fit20 biedt drie vormen aan: **Solo** (je traint alleen met je trainer), **Duo** (je traint met een vaste trainingspartner) en **Flex** (je traint ook samen, maar kunt je afspraak verzetten zonder rekening te houden met je partner). De prijs per maand hangt af van de studio, dus vraag die bij de studio in jouw buurt.
 
 Je gaat het lidmaatschap aan voor 6 of 12 maanden, daarna geldt een opzegtermijn van 1 maand. Bij inschrijving betaal je eenmalig € 99 startgeld voor het inrichten van de trainersapp en de administratie. Met je abonnement krijg je een door fit20 gecertificeerde trainer, je wekelijkse afspraak en je resultaten op je mobiel.
 

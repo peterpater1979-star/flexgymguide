@@ -12,7 +12,7 @@ kicker: "Aanbieder: boutique studio"
 
 <div class="fotobanner smal met-img" style="--pos: center 100%"><img src="/img/foto/rostudios-reformer-pilates-omgekeerde-v.webp" alt="Reformer pilates: vrouw in omgekeerde V-houding op de reformer" width="1000" height="595"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
-Rostudios is een boutique studio met twee soorten lessen: Rocycle, indoor cycling op muziek, en Roform, een les op de reformer die op pilates lijkt. Het merk heette eerst Rocycle en heeft studio's in België, Nederland en Duitsland. In België train je in Brussel (Elsene) en Antwerpen. Je boekt alles in de app van Rostudios, met een Unlimited-lidmaatschap of per les.
+Rostudios is een boutiquestudio met twee soorten lessen: Rocycle, indoor cycling op muziek, en Roform, een les op de reformer die op pilates lijkt. Het merk heette eerst Rocycle en heeft studio's in België, Nederland en Duitsland. In België train je in Brussel (Elsene) en Antwerpen. Je boekt alles in de app van Rostudios, met een Unlimited-lidmaatschap of per les.
 
 <h2 id="kort">In het kort</h2>
 

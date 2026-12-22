@@ -18,13 +18,13 @@ Geen zin om je een jaar aan één sportschool te binden? In Brussel kun je ook s
 
 | | Opzeggen | Prijs | Goed voor |
 | --- | --- | --- | --- |
-| **Urban Sports Club** | Maandabonnement, per maand opzegbaar | In Brussel vanaf € 35 per maand (Essential) | Een vaste prijs, inchecken bij sportscholen en studio’s |
-| **ClassPass** | Op elk moment, voor je verlengdatum | Standaard 35 credits voor € 49 per maand | Afwisseling bij studio’s in heel Brussel |
+| **Urban Sports Club** | Maandabonnement, per maand opzegbaar | In Brussel vanaf € 35 per maand (Essential) | Een vaste prijs, inchecken bij sportscholen en studio's |
+| **ClassPass** | Op elk moment, voor je verlengdatum | Standaard 35 credits voor € 49 per maand | Afwisseling bij studio's in heel Brussel |
 | **Basic-Fit Flex** | 4 weken opzegtermijn | Vanaf € 34,98 per 4 weken, plus € 19,99 inschrijfkosten | Vaak en voordelig trainen, veel clubs 24/7 |
 | **Jims Flex** | 4 weken opzegtermijn | Vanaf € 39,99 per 4 weken, inschrijfkosten normaal € 50 | Fitness en groepslessen met een coach |
 | **Losse les of rittenkaart** | Niet nodig | Afhankelijk van de studio | Af en toe een les in je favoriete studio |
 
-<p class="klein">Prijzen van oktober en november 2026, overgenomen van onze pagina’s over elke aanbieder. De prijs kan per club verschillen. Controleer de actuele prijs altijd bij de aanbieder.</p>
+<p class="klein">Prijzen van oktober en november 2026, overgenomen van onze pagina's over elke aanbieder. De prijs kan per club verschillen. Controleer de actuele prijs altijd bij de aanbieder.</p>
 
 <h2 id="urban-sports-club">Urban Sports Club: een vaste prijs per maand</h2>
 
@@ -36,7 +36,7 @@ Urban Sports Club zit ook in Brussel. Met een vaste prijs per maand check je in 
 
 <h2 id="classpass">ClassPass: altijd opzegbaar</h2>
 
-Met ClassPass krijg je elke maand credits voor lessen en gymbezoek bij studio’s in Brussel. Je zit nergens aan vast: je zegt op voor je verlengdatum en sport door tot het einde van je maand.
+Met ClassPass krijg je elke maand credits voor lessen en gymbezoek bij studio's in Brussel. Je zit nergens aan vast: je zegt op voor je verlengdatum en sport door tot het einde van je maand.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/be/classpass/">Alles over ClassPass</a>
@@ -70,7 +70,7 @@ Jims heeft 8 clubs in Brussel, met fitness en groepslessen met een coach. Met de
 <details open>
 <summary>Kan ik in Brussel sporten zonder contract?</summary>
 
-Ja. Urban Sports Club, ClassPass, Basic-Fit Flex en Jims Flex hebben een optie zonder lang contract, en veel studio’s verkopen losse lessen.
+Ja. Urban Sports Club, ClassPass, Basic-Fit Flex en Jims Flex hebben een optie zonder lang contract, en veel studio's verkopen losse lessen.
 
 </details>
 

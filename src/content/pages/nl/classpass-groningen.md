@@ -84,7 +84,7 @@ Groningen heeft twee spinningstudio's op ClassPass, en die zijn heel verschillen
 | | Rocycle (Rostudios) | Cyber cycle |
 | --- | --- | --- |
 | **Waar** | Binnenstad, aan het Boterdiep | Buiten de binnenstad, aan de Neutronstraat |
-| **Sfeer** | Spinning in een boutique-studio, in hetzelfde pand als reformer-pilates bij Roform | Spinning met techno en lichtshow |
+| **Sfeer** | Spinning in een boutiquestudio, in hetzelfde pand als reformer-pilates bij Roform | Spinning met techno en lichtshow |
 | **Handig als** | Je in of rond het centrum woont of werkt en ook pilates wilt doen | Je van een clubsfeer houdt; er is ook pilates |
 
 <h2 id="voor-wie">Voor wie past ClassPass in Groningen?</h2>
