@@ -37,7 +37,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Paderborn ist das Angebo
 
 <h3>Fitness First</h3>
 
-217 Clubs in Deutschland, davon 2 Clubs in Paderborn. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+218 Clubs in Deutschland, davon 2 Clubs in Paderborn. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
 </div>
@@ -122,7 +122,7 @@ FitX hat in Paderborn 1 Studio: Südring, rund um die Uhr geöffnet. 29 € im M
 
 <h2 id="fitness-first-clubs">Fitness First in Paderborn</h2>
 
-Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 2 Clubs in Paderborn. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Jeder Club ist ein RED oder BLACK Club; was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 2 Clubs in Paderborn. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Jeder Club ist ein RED oder BLACK Club; was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 | Club und Kategorie | Adresse |
 | --- | --- |

@@ -37,7 +37,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Münster ist das Angebot
 
 <h3>Fitness First</h3>
 
-217 Clubs in Deutschland, davon 2 Clubs in Münster. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+218 Clubs in Deutschland, davon 2 Clubs in Münster. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
 </div>
@@ -172,7 +172,7 @@ clever fit hat in Münster 1 Studio. Preise je nach Studio, oft auch monatlich k
 
 <h2 id="fitness-first-clubs">Fitness First in Münster</h2>
 
-Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 2 Clubs in Münster. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Ob ein Club ein RED oder BLACK Club ist und was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 2 Clubs in Münster. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Ob ein Club ein RED oder BLACK Club ist und was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 | Club | Adresse |
 | --- | --- |

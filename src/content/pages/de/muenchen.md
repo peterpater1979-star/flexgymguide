@@ -2,7 +2,7 @@
 title: "Flexibel trainieren in München"
 seoTitle: "Fitnessstudios in München: Ketten, Studios und Sportpässe"
 path: "/de/muenchen/"
-description: "Flexibel trainieren in München: mit ClassPass zwischen Studios wechseln oder bei Fitness First in 8 Clubs trainieren. So findest du, was zu dir passt."
+description: "Flexibel trainieren in München: mit ClassPass zwischen Studios wechseln oder bei Fitness First in 9 Clubs trainieren. So findest du, was zu dir passt."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"
@@ -10,7 +10,7 @@ crumb: "München"
 kicker: "Stadtguide München"
 ---
 
-München hat ein großes Angebot für flexibles Training, vor allem in der Maxvorstadt, in Schwabing, im Glockenbachviertel und in Haidhausen. Dort findest du auf ClassPass viele Studios für Reformer-Pilates, Lagree, Indoor-Cycling und Yoga. Für ein festes Gym gibt es Fitness First mit 8 Clubs, McFit, FitX und Basic-Fit. Hier siehst du, was zu dir passt. Willst du dich gar nicht binden? Lies [Fitnessstudio ohne Vertrag in München](/de/fitnessstudio-ohne-vertrag-muenchen/).
+München hat ein großes Angebot für flexibles Training, vor allem in der Maxvorstadt, in Schwabing, im Glockenbachviertel und in Haidhausen. Dort findest du auf ClassPass viele Studios für Reformer-Pilates, Lagree, Indoor-Cycling und Yoga. Für ein festes Gym gibt es Fitness First mit 9 Clubs, McFit, FitX und Basic-Fit. Hier siehst du, was zu dir passt. Willst du dich gar nicht binden? Lies [Fitnessstudio ohne Vertrag in München](/de/fitnessstudio-ohne-vertrag-muenchen/).
 
 <h2 id="blick">Auf einen Blick</h2>
 
@@ -37,7 +37,7 @@ Ein Abo auf Credit-Basis für Reformer-Pilates, Indoor-Cycling und Yoga, vor all
 
 ### Fitness First
 
-217 Clubs in Deutschland, 8 in München. Kurse und Sauna, BLACK oft mit Pool. Laufzeit 1, 12 oder 24 Monate.
+218 Clubs in Deutschland, 9 in München. Kurse und Sauna, BLACK oft mit Pool. Laufzeit 1, 12 oder 24 Monate.
 
 <div data-ff-actie></div>
 
@@ -319,7 +319,7 @@ Das Standard-Abo kostet in München 59 € im Monat für 42 Credits. Neu bei Cla
 
 ## Fitness First in München
 
-Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 8 in München, unter anderem in Laim, Schwabing, Haidhausen und Sendling und am Marienplatz. Alle Clubs mit Adresse und Kategorie findest du in der [Club-Übersicht](#fitness-first-clubs). Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 9 in München, unter anderem in Laim, Schwabing, Haidhausen und Sendling und am Marienplatz. Alle Clubs mit Adresse und Kategorie findest du in der [Club-Übersicht](#fitness-first-clubs). Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
@@ -361,6 +361,7 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 | --- | --- |
 | **Am Marienplatz** · BLACK<br><span class="klein">Kaufingerstraße 17</span> | Zentrale Lage, Wellness mit Sauna, Dampfbad und Solarium, Terrasse, Tee und Obst kostenlos, Performance Area, über 60 Kurse pro Woche (u. a. Zumba, BodyCombat, Pilates, Yoga, Indoor Cycling) |
 | **DER Bogen** · BLACK<br><span class="klein">Prinzregentenstraße 159</span> | Zentrale Lage, große Trainingsfläche, Functional Training Area, Hammer Strength Training, über 25 Kurse pro Woche (u. a. HYROX, WOD), kostenlose Parkplätze |
+| **Glockenbach Female** · BLACK<br><span class="klein">Klenzestraße 57B</span> | Neu eröffnet: nur für Frauen (Ladies Only), Reformer Pilates, Wellness mit Sauna |
 | **Haidhausen** · BLACK<br><span class="klein">Einsteinstraße 130</span> | 25-Meter-Pool, Wellness mit Sauna und Dampfbad, EGYM-Bereich, Functional Training Area, Performance Area, über 60 Kurse pro Woche (u. a. AquaFit, LES MILLS, HYROX, Pilates, Yoga, BoxCamp), kostenlose Parkplätze |
 | **Hofstatt** · BLACK<br><span class="klein">Sendlinger Straße 10</span> | Zentrale Lage, Functional Training Area, Performance Area, Recovery Area, Hammer Strength Training, moderner Cardio-Bereich, mehr als 10 Kurse pro Woche (u. a. HYROX, WOD) |
 | **Laim** · BLACK<br><span class="klein">Landsberger Straße 374</span> | 20-Meter-Pool, Wellness mit Sauna und Dampfbad, Terrasse, EGYM-Bereich, Recovery Area, Performance Area, über 70 Kurse pro Woche (u. a. Aqua Fit, HYROX, Pilates, YogaFlow, Zumba), kostenlose Parkplätze |
@@ -439,7 +440,7 @@ Nimm ClassPass. Dort liegen viele Studios nah beieinander, ideal für Abwechslun
 
 ### Du willst Gym, Kurse und Wellness an einem Ort
 
-Nimm Fitness First mit 8 Clubs in München. Probier ihn zuerst mit einem kostenlosen Probetraining aus.
+Nimm Fitness First mit 9 Clubs in München. Probier ihn zuerst mit einem kostenlosen Probetraining aus.
 
 [Zu Fitness First](/de/fitness-first/)
 

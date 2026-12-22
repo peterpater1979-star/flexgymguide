@@ -22,7 +22,7 @@ In Braunschweig trainierst du bei Fitness First in 1 Club. Außerdem findest du 
 
 <h3>Fitness First</h3>
 
-217 Clubs in Deutschland, davon 1 Club in Braunschweig. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
+218 Clubs in Deutschland, davon 1 Club in Braunschweig. Geräte, Kurse und Wellness. Laufzeit 1, 12 oder 24 Monate.
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kostenloses Probetraining</p>
 </div>
@@ -103,7 +103,7 @@ EASYFITNESS hat in Braunschweig 2 Studios: Münchenstraße und Lamme. Ab 27,99 �
 
 <h2 id="fitness-first-clubs">Fitness First in Braunschweig</h2>
 
-Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 1 Club in Braunschweig. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Jeder Club ist ein RED oder BLACK Club; was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 1 Club in Braunschweig. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Jeder Club ist ein RED oder BLACK Club; was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 | Club und Kategorie | Adresse |
 | --- | --- |

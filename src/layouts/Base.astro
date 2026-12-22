@@ -3,6 +3,7 @@ import '@fontsource-variable/inter';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Cookiebanner from '../components/Cookiebanner.astro';
 import type { Lang } from '../data/teksten';
 
 interface Props { title: string; seoTitle?: string; description?: string; lang?: Lang; land?: string; noindex?: boolean; alternates?: { hreflang: string; href: string }[]; jsonld?: object[]; locale?: string; image?: string; }
@@ -58,6 +59,7 @@ const cfToken = 'd03672559fa34150b63595ef88767899';
     <Header land={land} lang={lang} />
     <main><slot /></main>
     <Footer lang={lang} />
+    <Cookiebanner lang={lang} />
     <button type="button" class="naar-boven" aria-label={naarboven} title={naarboven} hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7" /></svg></button>
     <script>
       // Brede tabel die op het scherm niet past: korte hint erboven dat je opzij kunt schuiven. De CSS toont hem alleen op de telefoon.

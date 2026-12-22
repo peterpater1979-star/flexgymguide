@@ -148,7 +148,7 @@ Preise und Bedingungen ändern sich regelmäßig. Prüfe die aktuellen Angaben i
 | **Standorte in Wien** | Studios in Mariahilf, der Inneren Stadt, Landstraße, Neubau, Wieden und mehr | 3 Clubs in Wien und 1 in Vösendorf | Mehrere Studios in Wien | 3 Clubs in Wien |
 | **Kündigung** | Jederzeit anpassbar oder kündbar | Je nach Mitgliedschaft, prüfe die Bedingungen beim Club | Flex monatlich kündbar, sonst 12 Monate | – |
 | **Ausprobieren** | <span class="ja" aria-hidden="true">✓</span> Kostenloser Testzeitraum | <span class="ja" aria-hidden="true">✓</span> Kostenloses Probetraining | – | – |
-| **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Ja, in 31 Ländern | Auch 217 Clubs in Deutschland | Über 230 Studios in Deutschland, Österreich und Italien | Auch in Deutschland, der Schweiz, Portugal und Griechenland |
+| **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Ja, in 31 Ländern | Auch 218 Clubs in Deutschland | Über 230 Studios in Deutschland, Österreich und Italien | Auch in Deutschland, der Schweiz, Portugal und Griechenland |
 | **Mehr erfahren** | [Alles über ClassPass](/at/classpass/) | [Alles über Fitness First](/de/fitness-first/) | [Alles über McFit](/de/mcfit/) | [Alles über Holmes Place](/de/holmes-place/) |
 
 </div>
@@ -211,7 +211,7 @@ Viele Studios in der Inneren Stadt, in Mariahilf, Neubau, der Josefstadt und am 
 
 ## Fitness First in Wien
 
-Fitness First hat 3 Clubs in Wien und 1 in Vösendorf, dazu 217 Clubs in Deutschland. Alle Clubs in Wien mit Adresse und Kategorie findest du in der [Club-Übersicht](#fitness-first-clubs). Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich mit Sauna und Dampfbad. Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Fitness First hat 3 Clubs in Wien und 1 in Vösendorf, dazu 218 Clubs in Deutschland. Alle Clubs in Wien mit Adresse und Kategorie findest du in der [Club-Übersicht](#fitness-first-clubs). Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich mit Sauna und Dampfbad. Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 ### Das bekommst du
 

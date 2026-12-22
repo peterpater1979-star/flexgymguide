@@ -102,7 +102,7 @@ export const teksten = {
     footer: [
       { label: 'À propos', href: '/about/' },
       { label: 'Contact', href: '/contact/' },
-      { label: 'Confidentialité', href: '/privacy/' },
+      { label: 'Confidentialité', href: '/privacy/#fr' },
       { label: 'Publicité', href: '/disclosure/' },
       { label: 'Mentions légales', href: '/impressum/' },
     ],
@@ -132,7 +132,7 @@ export const teksten = {
     footer: [
       { label: 'Sobre nosotros', href: '/about/' },
       { label: 'Contacto', href: '/contact/' },
-      { label: 'Privacidad', href: '/privacy/' },
+      { label: 'Privacidad', href: '/privacy/#es' },
       { label: 'Publicidad', href: '/disclosure/' },
       { label: 'Aviso legal', href: '/impressum/' },
     ],

@@ -37,7 +37,7 @@ Ein Abo auf Credit-Basis für Yoga, Pilates und Bootcamp im Park, vor allem im Z
 
 ### Fitness First
 
-217 Clubs in Deutschland, 2 in Leipzig. Kurse und Sauna, BLACK oft mit Pool. Laufzeit 1, 12 oder 24 Monate.
+218 Clubs in Deutschland, 2 in Leipzig. Kurse und Sauna, BLACK oft mit Pool. Laufzeit 1, 12 oder 24 Monate.
 
 <div data-ff-actie></div>
 
@@ -222,7 +222,7 @@ Das Standard-Abo kostet in Leipzig 59 € im Monat für 42 Credits. Neu bei Clas
 
 ## Fitness First in Leipzig
 
-Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 2 in Leipzig: im Messehof und an der Thomaskirche. Alle Clubs mit Adresse und Kategorie findest du in der [Club-Übersicht](#fitness-first-clubs). Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 2 in Leipzig: im Messehof und an der Thomaskirche. Alle Clubs mit Adresse und Kategorie findest du in der [Club-Übersicht](#fitness-first-clubs). Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>

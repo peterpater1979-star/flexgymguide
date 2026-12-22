@@ -12,7 +12,11 @@ kicker: "Anbieter: Boutique-Studio"
 
 <div class="fotobanner smal foto-yttp" role="img" aria-label="Reformer Pilates"></div>
 
-YTTP ist eine deutsche Boutique-Studio-Kette für Reformer Pilates und Strength, ein Functional-Fitness-Training mit Gewichten. Dazu gibt es Pilates- und Barre-Kurse und eine Academy für Ausbildungen. Du buchst Kurse mit einer Membership, mit Punktekarten oder einzeln.
+YTTP steht für „Your Transformation to Power“ und ist eine Boutique-Studiokette. Du trainierst Reformer Pilates und Strength in kleinen, gut betreuten Kursen, in Berlin, Köln, Hamburg und Düsseldorf. Dazu gibt es Pilates- und Barre-Kurse und eine Academy für Ausbildungen. Gebucht wird flexibel: mit einer monatlich kündbaren Membership, mit Power Passes oder einzeln.
+
+<div class="knoppen">
+<a class="knop" href="https://www.yttp.de/" target="_blank" rel="noopener">Zur Website von YTTP</a>
+</div>
 
 <h2 id="kurz">Kurz und knapp</h2>
 
@@ -30,17 +34,17 @@ YTTP ist eine deutsche Boutique-Studio-Kette für Reformer Pilates und Strength,
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-yttp-2"><span>Reformer</span></div>
+<div class="fotokop foto-yttp-2 foto-vol"></div>
 
 ### Reformer Pilates
 
-Ein Kurs auf dem Reformer, einem Gerät mit Gleitwagen und Federn. Du trainierst kontrolliert und mit Fokus auf Kraft und Körpermitte. Grip-Socken sind in vielen Studios Pflicht. Du kaufst sie vor Ort, oder du bringst eigene <a href="/go/amazon-de-yogasocken/">Grip-Socken</a> mit.
+Ein Kurs auf dem Reformer, einem Gerät mit Gleitwagen und Federn. Du trainierst kontrolliert und mit Fokus auf Kraft und Körpermitte. Grip-Socken sind in vielen Studios Pflicht. Du kaufst sie vor Ort, oder du bringst eigene <a href="/go/amazon-de-yogasocken/" translate="no">Grip-Socken</a> mit.
 
 </div>
 
 <div class="kolom kaart">
 
-<div class="fotokop foto-yttp-strength"><span>Strength</span></div>
+<div class="fotokop foto-yttp-strength foto-vol"></div>
 
 ### Strength
 
@@ -52,21 +56,26 @@ Functional Fitness in der Gruppe: ein abwechslungsreiches Training für den ganz
 
 <h2 id="studios">Die Studios in Deutschland</h2>
 
+<details>
+<summary>Alle 11 Studios anzeigen</summary>
+
 | Stadt | Studio | Schwerpunkt |
 | --- | --- | --- |
-| **Berlin** | Kreuzberg (Reichenberger Straße 124, Hinterhof rechts) | Reformer |
 | **Berlin** | Bergmannkiez (Zossener Straße 55) | Reformer |
 | **Berlin** | Charlottenburg (Pestalozzistraße 77, 4. Etage) | Reformer |
 | **Berlin** | Friedrichshain (Grünberger Straße 44a, Hinterhof) | Reformer |
-| **Köln** | Belgisches Viertel (Spichern Straße 10, im Innenhof) | Pilates, Barre und Strength |
-| **Köln** | Belgisches Viertel (Brüsseler Straße 89-93) | Reformer |
-| **Köln** | Südstadt (Kartäuserwall 7-17, am Chlodwigplatz) | Reformer |
-| **Köln** | Belgisches Viertel (Flandrische Straße 4, am Rudolfplatz) | Strength |
+| **Berlin** | Kreuzberg (Reichenberger Straße 124, Hinterhof rechts) | Reformer |
+| **Düsseldorf** | Reformer Unterbilk | Reformer |
 | **Hamburg** | Neustadt (Kaiser-Wilhelm-Straße 14) | Reformer |
 | **Hamburg** | Ottensen (Borselstraße 14-18, Hinterhof rechts) | Reformer |
-| **Düsseldorf** | Reformer Unterbilk | Reformer |
+| **Köln** | Belgisches Viertel (Brüsseler Straße 89-93) | Reformer |
+| **Köln** | Belgisches Viertel (Flandrische Straße 4, am Rudolfplatz) | Strength |
+| **Köln** | Belgisches Viertel (Spichern Straße 10, im Innenhof) | Pilates, Barre und Strength |
+| **Köln** | Südstadt (Kartäuserwall 7-17, am Chlodwigplatz) | Reformer |
 
 Weitere Studios und neue Eröffnungen siehst du auf der Website von YTTP. Die Studios in Berlin, Hamburg und Düsseldorf haben wir auch bei ClassPass gefunden.
+
+</details>
 
 <div class="fotobanner smal foto-yttp-4" role="img" aria-label="Reformer Pilates Kurs"><span class="fotocredit">Foto: Gustavo Fring</span></div>
 
@@ -91,8 +100,6 @@ Weitere Studios und neue Eröffnungen siehst du auf der Website von YTTP. Die St
 - **Preise:** YTTP darf den Beitrag laufender Memberships bei Kostensteigerungen um höchstens 5 % pro Jahr anpassen, mit 6 Wochen Vorlauf.
 
 Willst du dich gar nicht binden, kauf Einzelstunden oder Power Passes.
-
-<p class="klein">Die vollständigen Bedingungen stehen auf yttp.de.</p>
 
 <h2 id="rechnen">Was kostet ein Kurs je nach Variante?</h2>
 
@@ -129,13 +136,6 @@ Willst du dich gar nicht binden, kauf Einzelstunden oder Power Passes.
 ## Häufige Fragen
 
 <details open>
-<summary>Was kostet YTTP?</summary>
-
-Die Memberships kosten 65 € (S), 119 € (M) und 139 € (L) pro Monat. Eine Einzelstunde kostet 18 €. Alle Preise von November 2026, laut yttp.de.
-
-</details>
-
-<details>
 <summary>Kann ich bei YTTP ohne Vertrag trainieren?</summary>
 
 Ja. Die Memberships sind monatlich kündbar, mit 7 Tagen Frist zum Monatsende, und du kannst auch einzelne Kurse oder Power Passes kaufen.
@@ -145,7 +145,7 @@ Ja. Die Memberships sind monatlich kündbar, mit 7 Tagen Frist zum Monatsende, u
 <details>
 <summary>In welchen Städten gibt es YTTP?</summary>
 
-Wir haben Studios in Berlin, Köln, Hamburg und Düsseldorf gefunden. Weitere Standorte und Eröffnungen siehst du auf yttp.de.
+Wir haben Studios in Berlin, Köln, Hamburg und Düsseldorf gefunden.
 
 </details>
 
@@ -155,11 +155,3 @@ Wir haben Studios in Berlin, Köln, Hamburg und Düsseldorf gefunden. Weitere St
 Auf ClassPass haben wir YTTP in Berlin, Hamburg und Düsseldorf gefunden. Mehr dazu in unserem [Überblick zu ClassPass](/de/classpass/).
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/de/berlin/">Training in Berlin</a>
-<a class="knop knop-rand" href="/de/koeln/">Training in Köln</a>
-<a class="knop knop-rand" href="/de/hamburg/">Training in Hamburg</a>
-<a class="knop knop-rand" href="/de/duesseldorf/">Training in Düsseldorf</a>
-<a class="knop knop-rand" href="https://www.yttp.de/">YTTP</a>
-</div>

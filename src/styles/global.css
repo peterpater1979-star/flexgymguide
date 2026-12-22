@@ -189,6 +189,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-yttp { --foto: url(/img/foto/yttp.webp); background-position: center 35%; }
 .foto-yttp-2 { --foto: url(/img/foto/yttp-2.webp); --foto-pos: center 25%; }
 .foto-yttp-4 { --foto: url(/img/foto/yttp-4.webp); background-position: center 30%; }
+.kaart > .fotokop.foto-vol, .kolom > .fotokop.foto-vol:first-child { height: auto; aspect-ratio: 3 / 2; background-image: linear-gradient(rgba(1, 122, 120, .04), rgba(1, 122, 120, .04)), var(--foto, none); background-size: cover; background-position: center; } /* hele foto zichtbaar, geen label */
 .foto-yttp-strength { --foto: url(/img/foto/yttp-strength.webp); --foto-pos: center 8%; }
 .foto-body-and-soul { --foto: url(/img/foto/body-and-soul.webp); --foto-pos: 50% 64%; background-position: 50% 64%; }
 .foto-body-and-soul-2 { --foto: url(/img/foto/body-and-soul-planks-trainerin.webp); background-position: center 40%; }
@@ -295,6 +296,14 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .banner-pub img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
 .banner-pub-klein { max-width: 300px; }
 .banner-pub-336 { max-width: 336px; }
+/* Tekstblok met een advertentiebanner ernaast (pc) of eronder (mobiel) */
+.met-banner { display: flex; flex-direction: column; gap: 0 2rem; margin: 1.5rem 0; }
+.met-banner > .banner-pub { margin: 1rem 0 0; }
+.met-banner > .aanbieder { margin: 0; }
+@media (min-width: 900px) {
+  .met-banner { display: grid; grid-template-columns: minmax(0, 1fr) 336px; align-items: start; }
+  .met-banner > .banner-pub { margin: 0; }
+}
 .tips-banner { display: flex; flex-direction: column; }
 .tips-banner > .banner-pub { order: -1; }
 @media (min-width: 900px) {

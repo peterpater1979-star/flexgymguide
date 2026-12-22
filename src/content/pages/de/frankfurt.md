@@ -37,7 +37,7 @@ Ein Abo auf Credit-Basis mit besonders viel Reformer-Pilates, dazu HIIT, Boxen u
 
 ### Fitness First
 
-217 Clubs in Deutschland, 11 in Frankfurt. Kurse und Sauna, BLACK oft mit Pool. Laufzeit 1, 12 oder 24 Monate.
+218 Clubs in Deutschland, 11 in Frankfurt. Kurse und Sauna, BLACK oft mit Pool. Laufzeit 1, 12 oder 24 Monate.
 
 <div data-ff-actie></div>
 
@@ -268,7 +268,7 @@ Das Standard-Abo kostet in Frankfurt 59 € im Monat für 42 Credits. Neu bei Cl
 
 ## Fitness First in Frankfurt
 
-Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 11 in Frankfurt, vom Opernplatz und der Zeil bis Bockenheim und Ostend, dazu Ladies-Clubs in Rödelheim und Sachsenhausen. Alle Clubs mit Adresse und Kategorie findest du in der [Club-Übersicht](#fitness-first-clubs). Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 11 in Frankfurt, vom Opernplatz und der Zeil bis Bockenheim und Ostend, dazu Ladies-Clubs in Rödelheim und Sachsenhausen. Alle Clubs mit Adresse und Kategorie findest du in der [Club-Übersicht](#fitness-first-clubs). Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>

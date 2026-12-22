@@ -37,7 +37,7 @@ Ein Abo auf Credit-Basis für Pilates, Barre, Yoga und Bootcamp, vor allem in Ep
 
 ### Fitness First
 
-217 Clubs in Deutschland, 17 in Hamburg. Kurse und Sauna, BLACK oft mit Pool. Laufzeit 1, 12 oder 24 Monate.
+218 Clubs in Deutschland, 17 in Hamburg. Kurse und Sauna, BLACK oft mit Pool. Laufzeit 1, 12 oder 24 Monate.
 
 <div data-ff-actie></div>
 
@@ -341,7 +341,7 @@ Das Standard-Abo kostet in Hamburg 59 € im Monat für 42 Credits. Neu bei Clas
 
 ## Fitness First in Hamburg
 
-Bei Fitness First trainierst du in 217 Clubs in Deutschland, davon 17 in Hamburg, von Altona und Eppendorf bis Harburg und Wandsbek, mehrere davon in der Innenstadt. Alle Clubs mit Adresse und Kategorie findest du in der [Club-Übersicht](#fitness-first-clubs). Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 17 in Hamburg, von Altona und Eppendorf bis Harburg und Wandsbek, mehrere davon in der Innenstadt. Alle Clubs mit Adresse und Kategorie findest du in der [Club-Übersicht](#fitness-first-clubs). Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>

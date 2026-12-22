@@ -44,7 +44,7 @@ Ein Abo mit Credits für Yoga, Pilates, Boxen, Spinning und Gym-Besuche in Studi
 
 ### Fitness First
 
-Fitnesskette mit Gym und Kursen: 217 Clubs in Deutschland und 12 in Österreich.
+Fitnesskette mit Gym und Kursen: 218 Clubs in Deutschland und 12 in Österreich.
 
 <div class="infoblok">
 <ul>
