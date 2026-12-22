@@ -155,20 +155,19 @@ Het inschrijfgeld is normaal € 9,99. De prijs verschilt flink per club: bij Le
 
 <h2 id="spullen">Nog iets nodig voor de sportschool?</h2>
 
-Mis je nog iets? Via deze links zoek je direct bij Amazon.nl:
+Mis je nog iets? Via deze links zoek je direct bij Decathlon:
 
 <ul class="spullen">
-<li class="i-kleding"><a href="/go/amazon-nl-sportkleding-dames/">Sportkleding dames</a></li>
-<li class="i-kleding"><a href="/go/amazon-nl-sportkleding-heren/">Sportkleding heren</a></li>
-<li class="i-schoen"><a href="/go/amazon-nl-sportschoenen-dames/">Sportschoenen dames</a></li>
-<li class="i-schoen"><a href="/go/amazon-nl-sportschoenen-heren/">Sportschoenen heren</a></li>
-<li class="i-fles"><a href="/go/amazon-nl-waterfles/">Waterfles</a></li>
-<li class="i-handdoek"><a href="/go/amazon-nl-handdoek/">Sporthanddoek</a></li>
-<li class="i-slot"><a href="/go/amazon-nl-hangslot/">Hangslot voor het kluisje</a></li>
-<li class="i-sok"><a href="/go/amazon-nl-yogasokken/">Gripsokken voor yoga en pilates</a></li>
+<li class="i-kleding"><a href="/go/decathlon-nl-sportkleding-dames/">Sportkleding dames</a></li>
+<li class="i-kleding"><a href="/go/decathlon-nl-sportkleding-heren/">Sportkleding heren</a></li>
+<li class="i-schoen"><a href="/go/decathlon-nl-sportschoenen-dames/">Sportschoenen dames</a></li>
+<li class="i-schoen"><a href="/go/decathlon-nl-sportschoenen-heren/">Sportschoenen heren</a></li>
+<li class="i-fles"><a href="/go/decathlon-nl-flessen/">Waterfles</a></li>
+<li class="i-handdoek"><a href="/go/decathlon-nl-sporthanddoeken/">Sporthanddoek</a></li>
+<li class="i-sok"><a href="/go/decathlon-nl-yogasokken/">Gripsokken voor yoga en pilates</a></li>
 </ul>
 
-<p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt! Als Amazon-partner verdienen wij aan in aanmerking komende aankopen.</p>
+<p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt!</p>
 
 ## Veelgestelde vragen
 

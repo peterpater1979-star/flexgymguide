@@ -1102,6 +1102,25 @@
 # Decathlon Nederland via Odyssey Partnerships (campagne 2713), goedgekeurd 22 dec 2026. Tracking via utm-parameters op decathlon.nl; geen aparte label-parameter bekend, dus geen fgg-label.
 /go/decathlon-nl/  https://www.decathlon.nl/?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
 
+# Decathlon NL categorielinks (Odyssey, utm-patroon van Peter); paden gecontroleerd op decathlon.nl 22-12-2026.
+/go/decathlon-nl-badmutsen/  https://www.decathlon.nl/sporten/zwemmen/badmutsen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-badpakken/  https://www.decathlon.nl/sporten/zwemmen/sportbadpakken?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-boksen/  https://www.decathlon.nl/sporten/boksen-en-kickboksen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-flessen/  https://www.decathlon.nl/sport-accessoires/flessen-en-hydratatie?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-sporthanddoeken/  https://www.decathlon.nl/sport-accessoires/sporthanddoeken?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-sportkleding-dames/  https://www.decathlon.nl/dames/sportkleding-dames?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-sportkleding-heren/  https://www.decathlon.nl/heren/heren-sportkleding?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-sportschoenen-dames/  https://www.decathlon.nl/dames/dames-schoenen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-sportschoenen-heren/  https://www.decathlon.nl/heren/schoenen-heren?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-springtouwen/  https://www.decathlon.nl/sporten/fitness/springtouwen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-tassen/  https://www.decathlon.nl/sport-accessoires/tassen-bagage?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-weerstandsbanden/  https://www.decathlon.nl/sporten/fitness/weerstandsbanden-en-fitness-elastieken?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-yogamatten/  https://www.decathlon.nl/sporten/yoga/yogamatten?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-yogasokken/  https://www.decathlon.nl/sporten/yoga/yoga-sokken?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-zwembrillen/  https://www.decathlon.nl/sporten/zwemmen/zwembrillen-volwassenen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-zwemkleding-dames/  https://www.decathlon.nl/sporten/zwemmen/sport-zwemkleding-dames?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+/go/decathlon-nl-zwemkleding-heren/  https://www.decathlon.nl/sporten/zwemmen/sport-zwemkleding-mannen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
+
 # Netlify-adres en www naar het hoofddomein
 https://www.flexgymguide.com/*  https://flexgymguide.com/:splat  301!
 

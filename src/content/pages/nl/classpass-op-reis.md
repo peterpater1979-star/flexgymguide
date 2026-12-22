@@ -57,16 +57,16 @@ Buiten Europa werkt het onder meer in de Verenigde Staten, Canada, Australië, N
 
 <h2 id="onderweg">Handig in je koffer</h2>
 
-Licht en klein, zodat het makkelijk in je bagage past. Via deze links zoek je bij Amazon.nl:
+Licht en klein, zodat het makkelijk in je bagage past. Via deze links zoek je bij Decathlon:
 
 <ul class="spullen">
-<li class="i-fles"><a href="/go/amazon-nl-opvouwbare-fles/">Opvouwbare waterfles</a></li>
-<li class="i-handdoek"><a href="/go/amazon-nl-reishanddoek/">Compacte microvezelhanddoek</a></li>
-<li class="i-mat"><a href="/go/amazon-nl-reisyogamat/">Opvouwbare reisyogamat</a></li>
-<li class="i-band"><a href="/go/amazon-nl-weerstandsbanden/">Weerstandsbanden voor in je hotelkamer</a></li>
+<li class="i-fles"><a href="/go/decathlon-nl-flessen/">Opvouwbare waterfles</a></li>
+<li class="i-handdoek"><a href="/go/decathlon-nl-sporthanddoeken/">Compacte microvezelhanddoek</a></li>
+<li class="i-mat"><a href="/go/decathlon-nl-yogamatten/">Opvouwbare reisyogamat</a></li>
+<li class="i-band"><a href="/go/decathlon-nl-weerstandsbanden/">Weerstandsbanden voor in je hotelkamer</a></li>
 </ul>
 
-<p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt! Als Amazon-partner verdienen wij aan in aanmerking komende aankopen.</p>
+<p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt!</p>
 
 <h2 id="checklist">Checklist</h2>
 

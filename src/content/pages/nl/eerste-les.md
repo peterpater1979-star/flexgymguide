@@ -73,24 +73,21 @@ Schoenen met een vlakke, stevige zool voor squats en tillen. Een handdoek voor o
 
 <h2 id="spullen">Nog iets nodig?</h2>
 
-Mis je nog iets? Via deze links zoek je direct bij Amazon.nl:
+Mis je nog iets? Via deze links zoek je direct bij Decathlon:
 
 <ul class="spullen">
-<li class="i-kleding"><a href="/go/amazon-nl-sportkleding-dames/">Sportkleding dames</a></li>
-<li class="i-kleding"><a href="/go/amazon-nl-sportkleding-heren/">Sportkleding heren</a></li>
-<li class="i-schoen"><a href="/go/amazon-nl-sportschoenen-dames/">Sportschoenen dames</a></li>
-<li class="i-schoen"><a href="/go/amazon-nl-sportschoenen-heren/">Sportschoenen heren</a></li>
-<li class="i-fles"><a href="/go/amazon-nl-waterfles/">Waterfles</a></li>
-<li class="i-handdoek"><a href="/go/amazon-nl-handdoek/">Sporthanddoek</a></li>
-<li class="i-slot"><a href="/go/amazon-nl-hangslot/">Hangslot voor het kluisje</a></li>
-<li class="i-sok"><a href="/go/amazon-nl-yogasokken/">Gripsokken voor yoga en pilates</a></li>
-<li class="i-bandage"><a href="/go/amazon-nl-boksbandages/">Boksbandages</a></li>
-<li class="i-handschoen"><a href="/go/amazon-nl-bokshandschoenen/">Bokshandschoenen</a></li>
+<li class="i-kleding"><a href="/go/decathlon-nl-sportkleding-dames/">Sportkleding dames</a></li>
+<li class="i-kleding"><a href="/go/decathlon-nl-sportkleding-heren/">Sportkleding heren</a></li>
+<li class="i-schoen"><a href="/go/decathlon-nl-sportschoenen-dames/">Sportschoenen dames</a></li>
+<li class="i-schoen"><a href="/go/decathlon-nl-sportschoenen-heren/">Sportschoenen heren</a></li>
+<li class="i-fles"><a href="/go/decathlon-nl-flessen/">Waterfles</a></li>
+<li class="i-handdoek"><a href="/go/decathlon-nl-sporthanddoeken/">Sporthanddoek</a></li>
+<li class="i-sok"><a href="/go/decathlon-nl-yogasokken/">Gripsokken voor yoga en pilates</a></li>
+<li class="i-bandage"><a href="/go/decathlon-nl-boksen/">Boksbandages</a></li>
+<li class="i-handschoen"><a href="/go/decathlon-nl-boksen/">Bokshandschoenen</a></li>
 </ul>
 
-<p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt! Als Amazon-partner verdienen wij aan in aanmerking komende aankopen.</p>
-
-<p class="klein commissie">Sportspullen kun je ook bij [Decathlon](/go/decathlon-nl/) bekijken. Ook hier krijgen wij een kleine commissie als je iets koopt, zonder extra kosten voor jou.</p>
+<p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt!</p>
 
 <h2 id="proberen">Verschillende studio's proberen</h2>
 
