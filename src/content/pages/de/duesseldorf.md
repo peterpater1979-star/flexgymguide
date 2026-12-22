@@ -153,7 +153,7 @@ Rostudios hat in Flingern-Nord und Pempelfort zwei Studios für Roform, Reformer
 
 <h3>YTTP</h3>
 
-Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Düsseldorf: 1 Reformer-Studio (Unterbilk).
+Boutique-Studio für Reformer-Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Düsseldorf: 1 Reformer-Studio (Unterbilk).
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kennenlernen: 2 Kurse für 29 €</p>
 </div>
@@ -202,7 +202,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Düsseldo
 
 <h3>YOUPILA</h3>
 
-Studio für Reformer Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro Kurs. In Düsseldorf: 4 Studios (Reformer und Barre in Unterbilk und Pempelfort).
+Studio für Reformer-Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro Kurs. In Düsseldorf: 4 Studios (Reformer und Barre in Unterbilk und Pempelfort).
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Neukunden: One Trial für 20 €</p>
 </div>
@@ -324,7 +324,7 @@ Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland
 
 <h2 id="fitness-first-clubs">Alle Fitness First Clubs in Düsseldorf</h2>
 
-Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED und BLACK Clubs, mit RED in den RED Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
+Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED und BLACK-Clubs, mit RED in den RED-Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
 
 | Club und Kategorie | Ausstattung und Angebot |
 | --- | --- |

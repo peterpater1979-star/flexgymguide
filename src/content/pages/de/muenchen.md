@@ -355,7 +355,7 @@ Flex kostet 49,90 € im Monat, mit 12 Monaten Laufzeit 29,90 € und mit 24 Mon
 
 <h2 id="fitness-first-clubs">Alle Fitness First Clubs in München</h2>
 
-Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED und BLACK Clubs, mit RED in den RED Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
+Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED und BLACK-Clubs, mit RED in den RED-Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
 
 | Club und Kategorie | Ausstattung und Angebot |
 | --- | --- |
@@ -410,7 +410,7 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **Kieser, 24 Monate** | 1.027 € | 24 Monate |
 | **ELEMENTS, 24 Monate** | 1.317 € | 24 Monate |
 
-<p class="klein">McFit, FitX, all inclusive Fitness, BEAT81, ClassPass, Rostudios, Kieser und ELEMENTS: 12 Monate; Basic-Fit und clever fit: 13 Mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, FitX 29 €, all inclusive Fitness 45 € Starterpaket ohne die halbjährliche Pauschale, Kieser Einführung ab 199 €, ELEMENTS 69 € Startpaket); bei clever fit ohne Gebühren, die je nach Studio verschieden sind. Fitness First fehlt, weil der Preis je nach Club verschieden ist: siehe <a href="/de/fitness-first/#mitgliedschaft">Fitness First Preise</a>. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+<p class="klein">McFit, FitX, all inclusive Fitness, BEAT81, ClassPass, Rostudios, Kieser und ELEMENTS: 12 Monate; Basic-Fit und clever fit: 13-mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, FitX 29 €, all inclusive Fitness 45 € Starterpaket ohne die halbjährliche Pauschale, Kieser Einführung ab 199 €, ELEMENTS 69 € Startpaket); bei clever fit ohne Gebühren, die je nach Studio verschieden sind. Fitness First fehlt, weil der Preis je nach Club verschieden ist: siehe <a href="/de/fitness-first/#mitgliedschaft">Fitness First Preise</a>. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
 
 Ohne Laufzeit zahlst du auch in München mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten, bei all inclusive Fitness rund 180 € gegenüber 23 Monaten, bei Basic-Fit rund 130 €. Eine Ausnahme ist FitX: Dort ist der normale Tarif schon monatlich kündbar. Bist du nur ein Semester oder ein paar Monate in München, sind FitX, ein Flex-Tarif, BEAT81 oder ClassPass am Ende oft günstiger als ein Jahresvertrag, den du nicht ausnutzt.
 
@@ -440,7 +440,7 @@ Nimm ClassPass. Dort liegen viele Studios nah beieinander, ideal für Abwechslun
 
 ### Du willst Gym, Kurse und Wellness an einem Ort
 
-Nimm Fitness First mit 9 Clubs in München. Probier ihn zuerst mit einem kostenlosen Probetraining aus.
+Nimm Fitness First mit 9 Clubs in München. Mach zuerst ein kostenloses Probetraining.
 
 [Zu Fitness First](/de/fitness-first/)
 

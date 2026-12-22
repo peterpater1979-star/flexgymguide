@@ -189,7 +189,7 @@ Kleine sportscholen die dag en nacht open zijn, onder meer in Amsterdam, Rotterd
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios"><span>Boutiquestudio</span></div>
 
 ### Rostudios
 

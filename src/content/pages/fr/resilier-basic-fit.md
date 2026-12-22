@@ -10,7 +10,7 @@ crumb: "Résilier Basic-Fit"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bancs et rack d'haltères dans l'espace poids libres chez Basic-Fit" width="1000" height="562"><span class="fotocredit">Photo: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bancs et rack d'haltères dans l'espace poids libres chez Basic-Fit" width="1000" height="562"><span class="fotocredit">Photo : Basic-Fit</span></div>
 
 Tu résilies Basic-Fit gratuitement via My Basic-Fit (site ou appli) ou à la borne orange en club. Le préavis est de 4 semaines, à compter de ta prochaine date de prélèvement. Si tu as un abonnement d'un an, il faut aussi attendre la fin de cette durée minimale.
 

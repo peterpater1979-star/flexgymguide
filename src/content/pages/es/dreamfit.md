@@ -41,7 +41,7 @@ Con **DREAM** entrenas en tu propio club. Algunos clubes tienen además una cuot
 | **Majadahonda** (Madrid) | 44,90 € al mes | PLUS 54,90 € al mes, con zona recovery (noviembre; en diciembre no aparecía en la página de alta) | 45 € |
 | **Sant Boi** (cerca de Barcelona) | 44,90 € al mes | PASS 46,90 € al mes | 45 € |
 
-- **Clases:** más de 600 clases colectivas al mes, también Les Mills y Hyrox, sin pago extra. También un análisis InBody. Las reservas en la app, hasta 14 días antes.
+- **Clases:** más de 600 clases colectivas al mes, también Les Mills y HYROX, sin pago extra. También un análisis InBody. Reservas en la app, hasta 14 días antes.
 - **Según el club:** sauna, baño turco, piscina de agua fría y parking.
 - **Con coste extra:** pilates con máquinas, taquilla de alquiler y entrenamiento personal.
 - **Pago:** el primer mes y la inscripción con tarjeta o en efectivo, después por domiciliación bancaria. Si te apuntas a mitad de mes, pagas la parte proporcional.
@@ -70,7 +70,7 @@ Con **DREAM** entrenas en tu propio club. Algunos clubes tienen además una cuot
 | --- | --- |
 | entrenas siempre en el mismo club | **DREAM** |
 | vives en un sitio y trabajas en otro con Dreamfit | **PASS**: solo 4 € más al mes en Aluche y Sant Boi |
-| quieres muchas clases incluidas (Les Mills, Hyrox) | Dreamfit: más de 600 clases al mes sin pago extra |
+| quieres muchas clases incluidas (Les Mills, HYROX) | Dreamfit: más de 600 clases al mes sin pago extra |
 | buscas lo más barato | [VivaGym](/es/vivagym/) o [Basic-Fit](/es/basic-fit/) |
 | entrenas a medianoche | Otra cadena: Dreamfit no abre 24 horas. Mira [Anytime Fitness](/es/anytime-fitness/) |
 | quieres variar entre estudios | [ClassPass](/es/classpass/) |
@@ -128,7 +128,7 @@ Más de 240 clubes en España, también sin permanencia. Lee [Todo sobre VivaGym
 
 ### ClassPass
 
-Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cuando quieras. Pruebas 1 mes gratis con 10 sesiones.
+Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cuando quieras. Puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>

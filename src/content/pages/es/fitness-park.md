@@ -116,7 +116,7 @@ Todos los clubes están en el [buscador de clubes de Fitness Park](https://lescl
 
 - **Sin permanencia**: te das de baja cuando quieras, con 4 semanas de preaviso desde que el club recibe tu correo.
 - **Con permanencia**: también con 4 semanas de preaviso, pero pagas la parte proporcional del periodo de permanencia que queda, junto con la última cuota. Nunca más que las cuotas que faltan hasta el final de la permanencia.
-- **Suspender por motivos médicos**: con un certificado médico oficial que indica que no puedes entrenar durante 3 meses o más. Durante ese tiempo no pagas y la permanencia no corre. No hay pausa por otros motivos.
+- **Suspender por motivos médicos**: con un certificado médico oficial que indique que no puedes entrenar durante 3 meses o más. Durante ese tiempo no pagas y la permanencia no corre. No hay pausa por otros motivos.
 - **Pago anual**: no puedes darte de baja antes del final del año, salvo en caso de fuerza mayor. El contrato termina solo, sin renovación automática.
 - **Cómo**: por correo electrónico a la dirección de tu club.
 - **A saber**: las cuotas pagadas no se devuelven por periodos que no usas.
@@ -167,7 +167,7 @@ Más barato, con clubes en toda España. Lee [Gimnasio sin permanencia en Madrid
 
 ### ClassPass
 
-Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cuando quieras. Pruebas 1 mes gratis con 10 sesiones.
+Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cuando quieras. Puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>

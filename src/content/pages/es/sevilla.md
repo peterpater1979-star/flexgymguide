@@ -22,7 +22,7 @@ En Sevilla, ClassPass tiene estudios en Triana, Los Remedios, Nervión y el Casc
 
 ### ClassPass
 
-Estudios de Triana y Los Remedios a Nervión y el Casco Antiguo, con una suscripción de créditos. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
+Estudios de Triana y Los Remedios a Nervión y el Casco Antiguo, con una suscripción de créditos. Cancelas cuando quieras, y ahora puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-sevilla">Prueba 1 mes gratis con 10 sesiones</a>

@@ -119,7 +119,7 @@ Más barato y con más gimnasios en España, con o sin permanencia. Lee [Todo so
 
 ### ClassPass
 
-Sin permanencia, ideal si te gusta variar entre estudios. Pruebas 1 mes gratis con 10 sesiones.
+Sin permanencia, ideal si te gusta variar entre estudios. Puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>

@@ -86,11 +86,11 @@ Voordelige sportschoolketen met 17 clubs in Amsterdam, veel dag en nacht open. V
 
 <div id="saints-stars" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-saints-stars"><span>Boutique studio</span></div>
+<div class="fotokop foto-saints-stars"><span>Boutiquestudio</span></div>
 
 <h3>Saints & Stars</h3>
 
-Saints & Stars is een boutique fitnessstudio met vier vestigingen in Amsterdam: bij het Leidseplein, in Oud-West, Oud-Zuid en De Pijp. Gold kost € 139 per 4 weken met een jaarlidmaatschap, of € 169 met Flex.
+Saints & Stars is een boutique-fitnessstudio met vier vestigingen in Amsterdam: bij het Leidseplein, in Oud-West, Oud-Zuid en De Pijp. Gold kost € 139 per 4 weken met een jaarlidmaatschap, of € 169 met Flex.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Nieuwe klanten: 3 lessen voor € 30</p>
@@ -140,7 +140,7 @@ BigGym heeft in Amsterdam een grote gym aan de Oostenburgermiddenstraat, op de O
 
 <h3>Anytime Fitness</h3>
 
-Anytime Fitness heeft in Amsterdam een club op de Zuidas, die 24 uur per dag open is. Met een jaarabonnement kost hij € 53,95 per 4 weken, met een halfjaarabonnement € 58,95.
+Anytime Fitness heeft in Amsterdam een club op de Zuidas, die 24 uur per dag open is. Met een jaarabonnement kost een lidmaatschap € 53,95 per 4 weken, met een halfjaarabonnement € 58,95.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/anytime-fitness/">Alles over Anytime Fitness</a>
@@ -150,7 +150,7 @@ Anytime Fitness heeft in Amsterdam een club op de Zuidas, die 24 uur per dag ope
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutiquestudio</span></div>
 
 <h3>Rostudios</h3>
 
@@ -172,7 +172,7 @@ Rostudios heeft vijf studio's in Amsterdam: Rocycle (indoor cycling) bij het Lei
 
 <h3>Go! Health Clubs</h3>
 
-Go! Health Clubs heeft een club aan de Overtoom, bij het Vondelpark: circuittraining van 30 minuten met een coach, small group trainingen en buitenlessen in het park. € 59 tot € 79 per 4 weken, met 1 tot 3 jaar looptijd.
+Go! Health Clubs heeft een club aan de Overtoom, bij het Vondelpark: circuittraining van 30 minuten met een coach, trainingen in kleine groepjes en buitenlessen in het park. € 59 tot € 79 per 4 weken, met 1 tot 3 jaar looptijd.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Gratis proeftraining</p>
@@ -226,7 +226,7 @@ Sportfondsen Mercator in West heeft een zwembad, fitness, sauna en meer dan 30 g
 
 <h3>The Crunch</h3>
 
-The Crunch aan de Vlierweg in Noord heeft fitness, groepslessen als spinning, boksen en Hyrox, een sauna en een fysiotherapeut. Crunch Classic kost € 69,95 per maand bij jaarlijkse betaling, een dagkaart € 20.
+The Crunch aan de Vlierweg in Noord heeft fitness, groepslessen als spinning, boksen en HYROX, een sauna en een fysiotherapeut. Crunch Classic kost € 69,95 per maand bij jaarlijkse betaling, een dagkaart € 20.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Gratis proefles</p>
@@ -265,7 +265,7 @@ Een sportpas en een sportschool kosten in Amsterdam ongeveer hetzelfde per jaar 
 | --- | --- |
 | zo goedkoop mogelijk wilt fitnessen, ook 's nachts | **Basic-Fit** |
 | vooral pilates, yoga of boksen doet bij studio's | **ClassPass** of **Urban Sports Club** |
-| twee keer per week of minder sport | **Urban Sports Club Essential** of een klein ClassPass-plan |
+| twee keer per week of minder sport | **Urban Sports Club Essential** of een klein ClassPass-abonnement |
 | gym en veel groepslessen wilt, met clubs in elke buurt | **Trainmore**: 31 clubs in Amsterdam |
 | ook wilt zwemmen | **Sportfondsen**: zwembad en fitness in West |
 | maar een paar maanden in Amsterdam bent | Een sportpas of **Flex**: maandelijks opzegbaar |

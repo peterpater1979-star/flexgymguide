@@ -22,7 +22,7 @@ En Málaga, ClassPass tiene estudios desde Teatinos y el Centro hasta Pedregalej
 
 ### ClassPass
 
-Estudios de Teatinos al Centro y Pedregalejo, y también en Torremolinos y Benalmádena, con una suscripción de créditos. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
+Estudios de Teatinos al Centro y Pedregalejo, y también en Torremolinos y Benalmádena, con una suscripción de créditos. Cancelas cuando quieras, y ahora puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-malaga">Prueba 1 mes gratis con 10 sesiones</a>

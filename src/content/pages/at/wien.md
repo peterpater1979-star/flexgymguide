@@ -300,7 +300,7 @@ Holmes Place ist eine Kette von Premium-Fitnessclubs mit 3 Clubs in Wien. Die Cl
 
 <h2 id="fitness-first-clubs">Alle Fitness First Clubs in Wien</h2>
 
-Alle drei Clubs in Wien sind RED Clubs. Mit einer RED-Mitgliedschaft trainierst du in allen RED Clubs, mit BLACK zusätzlich in den BLACK Clubs. Dazu kommt ein vierter Club in Vösendorf südlich von Wien. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
+Alle drei Clubs in Wien sind RED-Clubs. Mit einer RED-Mitgliedschaft trainierst du in allen RED-Clubs, mit BLACK zusätzlich in den BLACK-Clubs. Dazu kommt ein vierter Club in Vösendorf südlich von Wien. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
 
 | Club und Kategorie | Ausstattung und Angebot |
 | --- | --- |

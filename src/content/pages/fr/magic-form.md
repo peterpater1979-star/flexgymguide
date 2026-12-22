@@ -10,7 +10,7 @@ crumb: "Magic Form"
 kicker: "Fournisseur : salle de sport"
 ---
 
-<div class="fotobanner smal met-img h340" style="--pos: 50% 40%"><img src="/img/foto/magic-form-vrouw-dumbbells.webp" alt="Femme souriante près d'un rack d'haltères dans une salle de sport" width="1000" height="667"><span class="fotocredit">Foto: Olly</span></div>
+<div class="fotobanner smal met-img h340" style="--pos: 50% 40%"><img src="/img/foto/magic-form-vrouw-dumbbells.webp" alt="Femme souriante près d'un rack d'haltères dans une salle de sport" width="1000" height="667"><span class="fotocredit">Photo : Olly</span></div>
 
 Magic Form est une chaîne de 30 salles de sport, surtout en Île-de-France, avec cardio, musculation et, selon la formule, des cours collectifs avec coachs. Tu choisis entre Magic One pour un seul club, Magic+ avec plusieurs clubs et deux options, et Magic Full avec toutes les options. Tu peux t’engager pour 52 semaines et payer 10 € de moins toutes les 4 semaines, ou rester sans engagement.
 
@@ -46,7 +46,7 @@ Prix toutes les 4 semaines. Pour toutes les formules, tu paies 40 € de droits 
 - **Sans engagement :** Magic+ et Magic Full coûtent le même prix, 50 € toutes les 4 semaines. Magic Full te donne toutes les options du club au lieu de deux.
 - **Avec engagement :** tu économises 10 € toutes les 4 semaines sur Magic One et Magic+, en t’engageant pour 52 semaines.
 
-<div class="fotobanner smal met-img h340" style="--pos: 85% 50%"><img src="/img/foto/magic-form-vrouw-loopband.webp" alt="Femme souriante sur un tapis de course dans une salle de sport lumineuse" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: Olly</span></div>
+<div class="fotobanner smal met-img h340" style="--pos: 85% 50%"><img src="/img/foto/magic-form-vrouw-loopband.webp" alt="Femme souriante sur un tapis de course dans une salle de sport lumineuse" width="1000" height="667" loading="lazy"><span class="fotocredit">Photo : Olly</span></div>
 
 <h2 id="villes">Dans quelles villes ?</h2>
 

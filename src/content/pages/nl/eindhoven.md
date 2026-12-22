@@ -105,7 +105,7 @@ fit20 heeft een studio in Eindhoven Centrum: één keer per week 20 minuten krac
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutiquestudio</span></div>
 
 <h3>Rostudios</h3>
 

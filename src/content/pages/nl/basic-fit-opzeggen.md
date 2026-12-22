@@ -36,14 +36,14 @@ Liever per e-mail? Stuur dan je volledige naam, je lidnummer en het adres van je
 
 - **Jaarabonnement.** Het eerste jaar (52 weken) zit je vast. Zeg je niet uiterlijk 4 weken voor het einde op, dan loopt het daarna door voor onbepaalde tijd. Vanaf dat moment kun je op elk moment opzeggen, met 4 weken opzegtermijn.
 - **Flex.** Geen minimale looptijd: je zegt op elk moment op, met 4 weken opzegtermijn. Flex kost € 9,99 per 4 weken meer dan een jaarabonnement.
-- **Spijt van een online inschrijving?** Je hebt 14 dagen bedenktijd als je online hebt ingeschreven. Dat geldt niet als je in een club hebt ingeschreven, en niet via de app of de kiosk.
+- **Spijt van een online inschrijving?** Je hebt 14 dagen bedenktijd als je je online hebt ingeschreven. Dat geldt niet als je je in een club, via de app of bij de kiosk hebt ingeschreven.
 
 Bedenk je je? Tot de einddatum van je contract kun je de opzegging in My Basic-Fit terugdraaien.
 
 <h2 id="pauzeren">Liever pauzeren?</h2>
 
 - **Bevriezen.** Met Comfort of Premium kun je je lidmaatschap bevriezen, maximaal 4 weken per keer en twee keer per jaar. Bij Ultimate is gratis pauzeren inbegrepen. Je looptijd schuift dan op.
-- **Medisch.** Met een geldig medisch attest van minstens een maand kun je het lidmaatschap laten schorsen, tegen € 5 administratiekosten.
+- **Medisch.** Met een geldige medische verklaring voor minstens een maand kun je je lidmaatschap laten stopzetten, tegen € 5 administratiekosten.
 - **Verhuizen.** Je kunt bij een andere club blijven sporten. Is er binnen 5 km van je nieuwe adres geen club, dan mag je tussentijds opzeggen met 4 weken opzegtermijn. Je hebt dan een uittreksel van je nieuwe adres nodig.
 
 <h2 id="alternatief">Wat nu? Flexibele alternatieven</h2>

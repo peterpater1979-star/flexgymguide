@@ -24,7 +24,7 @@ Trainmore is een Nederlandse sportschoolketen met 56 eigen clubs. Met een lidmaa
 | --- | --- |
 | **Soort** | Sportschoolketen met eigen clubs |
 | **Clubs** | 56 in Nederland |
-| **Prijs** | Verschilt per club, toegangsniveau (Home, Area, City, Country) en looptijd, per 4 wkn. €1 korting per workout |
+| **Prijs** | Verschilt per club, toegangsniveau (Home, Area, City, Country) en looptijd, per 4 weken. € 1 korting per workout |
 | **Groepslessen** | <span class="ja" aria-hidden="true">✓</span> Inbegrepen (sommige lessen afhankelijk van je lidmaatschap) |
 | **Contract** | 2 jaar, 1 jaar of Flex (maandelijks opzegbaar) <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. Bijvoorbeeld bij Koningin Wilhelminaplein in Amsterdam (Home): Flex € 104, 1 jaar € 84, 2 jaar € 77 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). Na je contract wordt het geen Flex: je lidmaatschap loopt door tegen je eigen tarief en is dan maandelijks opzegbaar. <a href="#jaarkosten">Wat je per jaar betaalt</a></details> |
 | **Studenten** | Studentenprijs in elke club, bij elk toegangsniveau |
@@ -137,7 +137,7 @@ Elke club is anders ingericht. Overal vind je krachtapparaten, vrije gewichten e
 ### Ontspannen en gemak
 
 - **Sauna:** infrarood- of Finse sauna
-- **Ijsbaden, HydroMassage en red light**
+- **IJsbaden, HydroMassage en red light**
 - **Handdoekenservice**
 - **Zithoek** om na je training even bij te komen met koffie
 

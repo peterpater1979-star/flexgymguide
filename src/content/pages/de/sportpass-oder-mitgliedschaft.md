@@ -35,7 +35,7 @@ Du kannst auf zwei Arten flexibel trainieren: mit einem Sportpass, der in vielen
 Mit einem Sportpass zahlst du monatlich und bekommst Credits. Damit buchst du Kurse und Gym-Besuche in Studios, die mitmachen. In der einen Woche gehst du zum Yoga, in der nächsten zum Boxen am anderen Ende der Stadt.
 
 - Gut, wenn du Abwechslung magst oder noch nicht weißt, was dir Spaß macht
-- Gut bei ein- bis dreimal Training pro Woche
+- Gut bei ein bis drei Trainings pro Woche
 - Gut, wenn du oft reist oder zwischen zwei Städten pendelst
 - Beliebte Kurse zu Stoßzeiten kosten mehr Credits
 

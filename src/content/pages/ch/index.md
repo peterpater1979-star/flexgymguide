@@ -50,7 +50,7 @@ Ein Abo mit Credits für Yoga, Pilates, Boxen, Spinning und Gym-Besuche in Studi
 <div class="infoblok">
 <ul>
 <li>Gut, wenn du Abwechslung magst</li>
-<li>Gut bei ein- bis dreimal Training pro Woche</li>
+<li>Gut bei ein bis drei Trainings pro Woche</li>
 <li>Funktioniert auch in 30 anderen Ländern</li>
 </ul>
 </div>

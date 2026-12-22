@@ -115,7 +115,7 @@ Belgische sportschoolketen met meer dan 80 clubs, met fitness en groepslessen me
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios"><span>Boutiquestudio</span></div>
 
 ### Rostudios
 

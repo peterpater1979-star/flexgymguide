@@ -22,7 +22,7 @@ kicker: "Guía de ciudad Murcia"
 
 ### ClassPass
 
-Entrenamiento en grupo y EMS con una sola suscripción de créditos. La oferta es pequeña, pero tu plan vale también en otras ciudades. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
+Entrenamiento en grupo y EMS con una sola suscripción de créditos. La oferta es pequeña, pero tu plan vale también en otras ciudades. Cancelas cuando quieras, y ahora puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-murcia">Prueba 1 mes gratis con 10 sesiones</a>

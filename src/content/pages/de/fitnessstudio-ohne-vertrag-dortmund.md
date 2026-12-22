@@ -77,7 +77,7 @@ Bei jeder Laufzeit kommen eine Startgebühr (39 €) und ein Trainingspaket (39 
 
 <h2 id="urban-sports-club">Urban Sports Club: monatlich kündbar</h2>
 
-Urban Sports Club gibt es auch in Dortmund. Mit einem festen Preis pro Monat checkst du in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft kündigst du monatlich.
+Urban Sports Club gibt es auch in Dortmund. Mit einem festen Preis pro Monat checkst du in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft ist monatlich kündbar.
 
 | Mitgliedschaft | Pro Monat | Check-ins |
 | --- | --- | --- |
@@ -161,7 +161,7 @@ Ohne Laufzeit zahlst du pro Monat mehr, mit Laufzeit zahlst du die ganze Laufzei
 - **Kündigungsfrist.** „Monatlich kündbar“ heißt meist: mit einem Monat Frist.
 - **Wie oft du trainierst.** Trainierst du dreimal pro Woche oder öfter im selben Studio, ist ein Vertrag mit Laufzeit oft günstiger. Lies [Sportpass oder Mitgliedschaft?](/de/sportpass-oder-mitgliedschaft/)
 - **Pausieren.** Frag, ob du pausieren kannst, zum Beispiel für ein Auslandssemester.
-- **Probetraining.** Trainier zuerst probe, am besten zu der Uhrzeit, zu der du später gehst.
+- **Probetraining.** Mach zuerst ein Probetraining, am besten zu der Uhrzeit, zu der du später trainieren willst.
 
 ## Häufige Fragen
 

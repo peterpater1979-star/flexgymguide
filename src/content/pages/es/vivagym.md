@@ -96,7 +96,7 @@ Si estás poco tiempo en la ciudad, compara los pases con una cuota:
 
 <h2 id="baja">Darse de baja</h2>
 
-Te das de baja en el área de clientes de la web. Si lo pides antes del día 20, la baja vale a final de ese mes. En algunos clubes el plazo es el día 15. La baja solo está confirmada cuando recibes el correo de confirmación de VivaGym. Todo el detalle: [Darse de baja en VivaGym](/es/baja-vivagym/).
+Te das de baja en el área de clientes de la web. Si lo pides antes del día 20, la baja es efectiva a final de ese mes. En algunos clubes el plazo es el día 15. La baja solo está confirmada cuando recibes el correo de confirmación de VivaGym. Todo el detalle: [Darse de baja en VivaGym](/es/baja-vivagym/).
 
 <h3>Lo que dice el contrato</h3>
 
@@ -145,7 +145,7 @@ Gimnasio económico con clubes en toda España. Lee [Todo sobre Basic-Fit](/es/b
 
 ### ClassPass
 
-Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cuando quieras. Pruebas 1 mes gratis con 10 sesiones.
+Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cuando quieras. Puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>

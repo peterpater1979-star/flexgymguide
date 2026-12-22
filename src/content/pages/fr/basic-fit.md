@@ -10,7 +10,7 @@ crumb: "Basic-Fit"
 kicker: "Fournisseur : salle à petit prix"
 ---
 
-<div class="fotobanner smal foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Machines de musculation dans une salle chez Basic-Fit" width="1000" height="667"><span class="fotocredit">Photo: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Machines de musculation dans une salle chez Basic-Fit" width="1000" height="667"><span class="fotocredit">Photo : Basic-Fit</span></div>
 
 Basic-Fit est une chaîne de salles à petit prix, avec plus de 300 clubs en France, souvent ouverts 24h/24. Basic-Fit a aussi des clubs en Belgique, au Luxembourg, aux Pays-Bas, en Espagne et en Allemagne. Tu choisis une formule (Comfort, Premium ou Ultimate), avec un engagement d’un an ou en Flex, sans engagement.
 
@@ -60,7 +60,7 @@ Avec l’engagement d’un an, tu paies les 52 semaines même si tu arrêtes plu
 
 Pour les trois formules, le calcul donne le même résultat : **si tu restes 9 périodes de 4 semaines ou moins (environ 8 mois), Flex coûte moins cher.** À partir de 10 périodes, l’engagement d’un an revient moins cher. Exemple avec Comfort : 9 périodes en Flex font 334,81 € avec les frais, contre 344,86 € pour l’année avec engagement.
 
-<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks et plateforme de levage dans l'espace poids libres" width="1000" height="562" loading="lazy"><span class="fotocredit">Photo: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks et plateforme de levage dans l'espace poids libres" width="1000" height="562" loading="lazy"><span class="fotocredit">Photo : Basic-Fit</span></div>
 
 <h2 id="options">Options et extras</h2>
 
@@ -72,20 +72,20 @@ Pour les trois formules, le calcul donne le même résultat : **si tu restes 9 p
 | **Séance d’introduction avec un coach** (60 min) | 25 €, une fois | – |
 | **Day Pass** (une séance, valable 7 jours) | 11,99 € | – |
 
-<p class="klein">Un pass prépayé de trois visites existe aussi ; tu l’achètes au kiosk du club.</p>
+<p class="klein">Un pass prépayé de trois visites existe aussi ; tu l’achètes à la borne du club.</p>
 
-<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks et plateforme de levage dans l'espace poids libres" width="1000" height="562" loading="lazy"><span class="fotocredit">Photo: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks et plateforme de levage dans l'espace poids libres" width="1000" height="562" loading="lazy"><span class="fotocredit">Photo : Basic-Fit</span></div>
 
 <h2 id="pause">Mettre en pause et résilier</h2>
 
 - **Gel :** 2,99 € toutes les 4 semaines (inclus dans Ultimate), deux fois par an, 4 semaines maximum à chaque fois. Pendant le gel, tu ne paies pas ton abonnement et ton accès au club est coupé.
-- **Résilier :** depuis My Basic-Fit, l’appli Basic-Fit ou le kiosk de ton club. En Flex, et après la première année, le préavis est de 4 semaines. Tout est expliqué dans [Résilier Basic-Fit](/fr/resilier-basic-fit/).
+- **Résilier :** depuis My Basic-Fit, l’appli Basic-Fit ou la borne de ton club. En Flex, et après la première année, le préavis est de 4 semaines. Tout est expliqué dans [Résilier Basic-Fit](/fr/resilier-basic-fit/).
 
 <h2 id="villes">Basic-Fit dans ta ville</h2>
 
 Lis nos guides ville : [Paris](/fr/paris/), [Lyon](/fr/lyon/), [Marseille](/fr/marseille/), [Bordeaux](/fr/bordeaux/), [Nice](/fr/nice/), [Toulouse](/fr/toulouse/), [Nantes](/fr/nantes/), [Lille](/fr/lille/), [Strasbourg](/fr/strasbourg/), [Montpellier](/fr/montpellier/), [Rennes](/fr/rennes/), [Aix-en-Provence](/fr/aix-en-provence/) et [Cannes](/fr/cannes/).
 
-<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bancs et rack d'haltères dans l'espace poids libres" width="1000" height="562" loading="lazy"><span class="fotocredit">Photo: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bancs et rack d'haltères dans l'espace poids libres" width="1000" height="562" loading="lazy"><span class="fotocredit">Photo : Basic-Fit</span></div>
 
 <h2 id="profil">Quelle formule pour toi ?</h2>
 
@@ -167,7 +167,7 @@ Avec Premium ou Ultimate, tu t’entraînes dans tous les clubs Basic-Fit en Eur
 <details>
 <summary>Que se passe-t-il après la première année ?</summary>
 
-L’abonnement d’un an se prolonge automatiquement après les 52 semaines, pour une durée indéterminée. Ce n’est pas un passage en Flex : ta formule continue. Tu peux alors résilier quand tu veux, avec un préavis de 4 semaines, depuis My Basic-Fit, l’appli ou le kiosk de ton club. Si Basic-Fit augmente le prix pendant cette prolongation, il doit te prévenir par courrier 2 mois avant, et tu peux résilier.
+L’abonnement d’un an se prolonge automatiquement après les 52 semaines, pour une durée indéterminée. Ce n’est pas un passage en Flex : ta formule continue. Tu peux alors résilier quand tu veux, avec un préavis de 4 semaines, depuis My Basic-Fit, l’appli ou la borne de ton club. Si Basic-Fit augmente le prix pendant cette prolongation, il doit te prévenir par courrier 2 mois avant, et tu peux résilier.
 
 </details>
 
@@ -188,7 +188,7 @@ Si tu restes 9 périodes de 4 semaines ou moins (environ 8 mois), Flex coûte mo
 <details>
 <summary>Puis-je essayer Basic-Fit avant de m’inscrire ?</summary>
 
-Oui, avec le Day Pass à 11,99 € pour une séance, à utiliser dans les 7 jours après l’achat. Un pass de trois visites existe aussi, à acheter au kiosk du club.
+Oui, avec le Day Pass à 11,99 € pour une séance, à utiliser dans les 7 jours après l’achat. Un pass de trois visites existe aussi, à acheter à la borne du club.
 
 </details>
 

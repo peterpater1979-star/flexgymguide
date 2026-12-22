@@ -24,7 +24,7 @@ La oferta de ClassPass en Ibiza ciudad es más pequeña que en Palma, pero tiene
 
 ### ClassPass
 
-Yoga, pilates, fuerza y más con una sola suscripción de créditos, en estudios de toda la ciudad. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
+Yoga, pilates, fuerza y más con una sola suscripción de créditos, en estudios de toda la ciudad. Cancelas cuando quieras, y ahora puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-ibiza">Prueba 1 mes gratis con 10 sesiones</a>

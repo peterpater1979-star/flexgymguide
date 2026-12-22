@@ -92,7 +92,7 @@ Bei jeder Laufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED
 
 <h2 id="urban-sports-club">Urban Sports Club: monatlich kündbar</h2>
 
-Urban Sports Club gibt es auch in Hamburg. Mit einem festen Preis pro Monat checkst du in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft kündigst du monatlich.
+Urban Sports Club gibt es auch in Hamburg. Mit einem festen Preis pro Monat checkst du in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft ist monatlich kündbar.
 
 | Mitgliedschaft | Pro Monat | Check-ins |
 | --- | --- | --- |
@@ -151,9 +151,9 @@ Ohne Laufzeit zahlst du pro Monat mehr, mit Laufzeit zahlst du die ganze Laufzei
 <h3>Bevor du dich anmeldest</h3>
 
 - Frag nach allen einmaligen Gebühren (Anmeldung, Startgebühr, Trainingspaket, Chip oder Karte).
-- Lies die Kündigungsfrist: "monatlich kündbar" heißt oft einen Monat Frist.
+- Lies die Kündigungsfrist: „monatlich kündbar“ heißt oft einen Monat Frist.
 - Frag, ob du pausieren kannst, zum Beispiel für ein Auslandssemester.
-- Trainier zuerst probe, am besten zu der Uhrzeit, zu der du später gehst.
+- Mach zuerst ein Probetraining, am besten zu der Uhrzeit, zu der du später trainieren willst.
 - Rechne nach: Gehst du dreimal pro Woche oder öfter ins selbe Studio, ist eine längere Laufzeit meist günstiger.
 
 ## Häufige Fragen

@@ -62,7 +62,7 @@ JOHN REED teilt die Clubs in Kategorien (Cluster) ein. Mit deiner Mitgliedschaft
 
 Bei Flex fällt keine Trainings- und Servicepauschale an. Mit 12 oder 24 Monaten läuft der Vertrag danach monatlich weiter, zum gleichen Beitrag und mit einem Monat Frist. Nach 12 Monaten kann der Monatsbeitrag pro Vertragsjahr um 2 € steigen.
 
-**Was ist dabei?** In jedem Cluster das komplette Trainingsangebot mit Kursen und die Friends-Option: einmal im Monat am Wochenende eine Freundin oder einen Freund mitbringen. Ab Cluster 2 je nach Club auch Wellness, Getränke-Flat und Kids Club. Reformer Pilates ist nicht im Beitrag enthalten.
+**Was ist dabei?** In jedem Cluster das komplette Trainingsangebot mit Kursen und die Friends-Option: einmal im Monat am Wochenende eine Freundin oder einen Freund mitbringen. Ab Cluster 2 je nach Club auch Wellness, Getränke-Flat und Kids Club. Reformer-Pilates ist nicht im Beitrag enthalten.
 
 **Welcher Club in welchem Cluster?** Ein paar Beispiele: Cluster 1 sind unter anderem Berlin Kreuzberg, Prenzlauer Berg und Gesundbrunnen, Hamburg Harburg und Wandsbek, Düsseldorf Bilk, Dortmund, Bonn, Dresden und Mannheim. Cluster 2 sind unter anderem Düsseldorf Friedrichstadt, Essen, Duisburg, Leipzig, Augsburg, Regensburg und Potsdam. Cluster 3 sind Berlin Charlottenburg, Düsseldorf Arcaden, Hannover und Stuttgart. Höher eingestuft sind Berlin Friedrichshain und der Women's Club in Berlin (Cluster 4) sowie Berlin Bötzow (Cluster 8); deren Preise siehst du bei der Anmeldung auf der Website.
 
@@ -74,7 +74,7 @@ Bei Flex fällt keine Trainings- und Servicepauschale an. Mit 12 oder 24 Monaten
 | **12 Monate** | 560 € | 680 € | 880 € |
 | **24 Monate** (erstes Jahr) | 440 € | 560 € | 760 € |
 
-<p class="klein">Rechnung FlexGymGuide mit den Preisen von Dezember 2026: 12 Monatsbeiträge plus Anmeldegebühr, bei 12 und 24 Monaten plus zwei Trainings- und Servicepauschalen. Mit 24 Monaten bist du zwei Jahre gebunden: in Cluster 1 zahlst du über die ganze Laufzeit 830 €.</p>
+<p class="klein">Rechnung FlexGymGuide mit den Preisen vom Dezember 2026: 12 Monatsbeiträge plus Anmeldegebühr, bei 12 und 24 Monaten plus zwei Trainings- und Servicepauschalen. Mit 24 Monaten bist du zwei Jahre gebunden: in Cluster 1 zahlst du über die ganze Laufzeit 830 €.</p>
 
 **Was kostet die Freiheit von Flex?** Bleibst du ein ganzes Jahr, zahlst du mit Flex 210 € mehr als mit 12 Monaten (Cluster 1 und 2) oder 180 € mehr (Cluster 3).
 

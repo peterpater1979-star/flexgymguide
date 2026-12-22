@@ -150,7 +150,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein 
 
 <h2 id="fitness-first-clubs">Fitness First in Magdeburg</h2>
 
-Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 2 Clubs in Magdeburg. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Jeder Club ist ein RED oder BLACK Club; was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 2 Clubs in Magdeburg. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Jeder Club ist ein RED oder BLACK-Club; was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 | Club und Kategorie | Adresse |
 | --- | --- |

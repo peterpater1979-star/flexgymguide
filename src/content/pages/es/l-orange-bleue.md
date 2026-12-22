@@ -138,7 +138,7 @@ Cuotas sin permanencia y muchos más gimnasios en España. Lee [Todo sobre VivaG
 
 ### ClassPass
 
-Sin permanencia, ideal si te gusta variar de estudio. Pruebas 1 mes gratis con 10 sesiones.
+Sin permanencia, ideal si te gusta variar de estudio. Puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>

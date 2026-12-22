@@ -10,7 +10,7 @@ crumb: "Neoness"
 kicker: "Fournisseur : salle de sport"
 ---
 
-<div class="fotobanner smal met-img h340" style="--pos: center 30%"><img src="/img/foto/neoness-vrouw-latrekmachine.webp" alt="Femme à la machine de tirage dans une salle de sport" width="1000" height="667"><span class="fotocredit">Foto: Alexa Popovich</span></div>
+<div class="fotobanner smal met-img h340" style="--pos: center 30%"><img src="/img/foto/neoness-vrouw-latrekmachine.webp" alt="Femme à la machine de tirage dans une salle de sport" width="1000" height="667"><span class="fotocredit">Photo : Alexa Popovich</span></div>
 
 Neoness est une chaîne de salles de sport à petit prix, avec plus de 30 clubs, surtout à Paris et autour, et aussi à Lyon, Marseille, Aix-en-Provence et près de Nîmes. Avec ton abonnement, tu as accès à environ 270 clubs du réseau Neoness et Keepcool. Tu choisis entre trois formules : Access, Prime et Platinum, avec engagement. Prime existe aussi sans engagement, à prendre directement au club.
 
@@ -64,7 +64,7 @@ Avec ton abonnement, tu vas aussi dans les salles Keepcool : voir [Keepcool](/fr
 
 Le club est au 4/6 passage Louis Philippe (11e), à côté de la place de la Bastille, ouvert 7j/7 de 6h à 23h. Neoness annonce plus de 1 900 m² sur trois niveaux : un plateau de musculation de 420 m² avec 66 machines, en charges libres et guidées, un espace immersif de musculation, deux espaces cardio avec 70 machines, un espace cross training (kettlebells, TRX, jump box, battle rope) et un espace boxing. Il y a aussi un studio Bik’in, des séances de vélo en musique avec coach. Les vestiaires ont des douches et des casiers individuels. Si tu cherches surtout des squats et des fentes avec charges libres, demande à voir la zone de charges libres lors de la séance d’essai : le site ne détaille pas le matériel.
 
-<div class="fotobanner smal met-img h340" style="--pos: 35% 70%"><img src="/img/foto/neoness-vrouw-beenpers.webp" alt="Femme à la presse à cuisses dans une salle de sport sombre" width="1000" height="664" loading="lazy"><span class="fotocredit">Foto: Scott Webb</span></div>
+<div class="fotobanner smal met-img h340" style="--pos: 35% 70%"><img src="/img/foto/neoness-vrouw-beenpers.webp" alt="Femme à la presse à cuisses dans une salle de sport sombre" width="1000" height="664" loading="lazy"><span class="fotocredit">Photo : Scott Webb</span></div>
 
 <h2 id="pause">Pause, changement et résiliation</h2>
 

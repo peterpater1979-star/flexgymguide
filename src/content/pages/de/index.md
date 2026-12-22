@@ -26,7 +26,7 @@ Ein Abo mit Credits für Yoga, Pilates, Boxen, Spinning und Gym-Besuche in Studi
 <div class="infoblok">
 <ul>
 <li>Gut, wenn du Abwechslung magst</li>
-<li>Gut bei ein- bis dreimal Training pro Woche</li>
+<li>Gut bei ein bis drei Trainings pro Woche</li>
 <li>Funktioniert auch in 30 anderen Ländern</li>
 </ul>
 </div>
@@ -48,9 +48,9 @@ Fitnesskette mit Gym und Kursen: 218 Clubs in Deutschland und 12 in Österreich.
 
 <div class="infoblok">
 <ul>
-<li>Gut ab dreimal Training pro Woche</li>
+<li>Gut ab drei Trainings pro Woche</li>
 <li>Gut, wenn du einen festen Ort willst</li>
-<li>Meist nur in Deutschland</li>
+<li>Nur in Deutschland und Österreich</li>
 </ul>
 </div>
 

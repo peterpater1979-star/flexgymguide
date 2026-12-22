@@ -43,7 +43,7 @@ Der Monatspreis sagt nicht alles. Viele Studios verlangen eine Anmelde- oder Sta
 | **JOHN REED Flex** (Cluster 1) | 770 € | 12 × 60 € + 50 € Anmeldegebühr |
 | **Fitness First** RED (Berlin Schöneberg) | 892 € | 52 × 14,90 € + 39 € + 2 × 39 € |
 | **Urban Sports Club** Classic | 900 € | 12 × 75 € |
-| **Fitness First** BLACK (Berlin Gendarmenmarkt) | 1 516 € | 52 × 26,90 € + 39 € + 2 × 39 € |
+| **Fitness First** BLACK (Berlin Gendarmenmarkt) | 1.516 € | 52 × 26,90 € + 39 € + 2 × 39 € |
 
 <p class="klein">Berechnung FlexGymGuide mit den Preisen vom Dezember 2026, ohne Aktionen. Basic-Fit und clever fit rechnen pro 4 Wochen ab (13-mal im Jahr), Fitness First pro Woche.</p>
 
@@ -105,7 +105,7 @@ Bei 24 Monaten kannst du kostenlos bis zu 12 Wochen pausieren. Nur in Aktionen e
 
 <h2 id="urban-sports-club">Urban Sports Club: monatlich kündbar</h2>
 
-Mit Urban Sports Club zahlst du einen festen Preis pro Monat und checkst in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft kündigst du monatlich.
+Mit Urban Sports Club zahlst du einen festen Preis pro Monat und checkst in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft ist monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
@@ -158,7 +158,7 @@ Viele Yoga-, Pilates- und Boxstudios verkaufen auch Einzelstunden oder Karten f�
 <h2 id="letop">Worauf du achten solltest</h2>
 
 - **Einmalige Gebühren.** Viele Studios verlangen eine Anmelde- oder Startgebühr, auch ohne lange Laufzeit. Manche berechnen zusätzlich regelmäßig ein Trainings- oder Servicepaket.
-- **Kündigungsfrist.** "Monatlich kündbar" heißt meist: mit einem Monat Frist. Lies die Bedingungen.
+- **Kündigungsfrist.** „Monatlich kündbar“ heißt meist: mit einem Monat Frist. Lies die Bedingungen.
 - **Online kündigen.** Hast du den Vertrag online abgeschlossen, muss das Studio auf seiner Website einen Kündigungsbutton anbieten.
 - **Widerruf.** Schließt du online ab, kannst du in der Regel 14 Tage lang ohne Grund widerrufen. Unterschreibst du im Studio, gilt das meist nicht.
 - **Aktionen.** Gratiswochen oder ein niedriger Einstiegspreis gelten oft nur bei 12 oder 24 Monaten, nicht für Flex. Und nach der Aktion zahlst du den normalen Preis.
@@ -192,7 +192,7 @@ Mit den Preisen auf dieser Seite ist Basic-Fit Flex auf ein Jahr gerechnet am g�
 </details>
 
 <details>
-<summary>Ist "monatlich kündbar" dasselbe wie "ohne Vertrag"?</summary>
+<summary>Ist „monatlich kündbar“ dasselbe wie „ohne Vertrag“?</summary>
 
 Nicht ganz. Du hast trotzdem einen Vertrag, nur ohne lange Mindestlaufzeit. Nach deiner Kündigung zahlst du noch während der Frist: bei McFit und JOHN REED einen Monat, bei Basic-Fit 4 Wochen. Bei ClassPass kündigst du vor dem nächsten Verlängerungsdatum.
 

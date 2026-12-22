@@ -17,7 +17,7 @@ Saints & Stars is een boutique fitnessstudio met vier vestigingen in Amsterdam. 
 
 | | Saints & Stars |
 | --- | --- |
-| **Soort** | Boutique studio met groepslessen en open gym |
+| **Soort** | Boutiquestudio met groepslessen en open gym |
 | **Studio's** | Vier in Amsterdam: City (Leidseplein), Oud-West, Oud-Zuid en De Pijp |
 | **Lidmaatschap** | Gold € 139 of Premium € 199 per 4 weken met een jaarlidmaatschap |
 | **Zonder contract** | <span class="ja" aria-hidden="true">✓</span> Flex: € 30 per 4 weken meer, 4 weken opzegtermijn |

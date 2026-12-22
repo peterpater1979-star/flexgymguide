@@ -53,7 +53,7 @@ Naast het jaarabonnement heeft Basic-Fit Flex, zonder minimale looptijd: € 9,9
 | Premium | € 39,98 | Alle clubs in 6 landen, één gast per week, massagestoelen |
 | Ultimate | € 44,98 | Alle clubs in 6 landen, onbeperkt gasten, sportwater, gratis pauzeren |
 
-Bij alle Flex-abonnementen betaal je eenmalig € 19,99 inschrijfkosten, en de welkomstacties voor jaarabonnementen gelden er niet voor. Groepslessen zijn inbegrepen in clubs die ze aanbieden. Opzeggen doe je via Mijn Basic-Fit, de app of de zuil in de club.
+Bij alle Flex-abonnementen betaal je eenmalig € 19,99 inschrijfkosten, en de welkomstacties voor jaarabonnementen gelden er niet voor. Groepslessen zijn inbegrepen in clubs die ze aanbieden. Opzeggen doe je via My Basic-Fit, de app of de kiosk in de club.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/basic-fit/">Alles over Basic-Fit</a>

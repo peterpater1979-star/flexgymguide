@@ -180,7 +180,7 @@ Met de gratis proefperiode kun je ClassPass eerst testen. Zeg je in die periode 
 - **Minder plekken in de proefperiode:** sommige lessen hebben minder plekken voor proefleden.
 - **Te laat afzeggen kost geld:** zeg je later af dan 12 uur voor de les (of de grens van de studio), of kom je niet, dan betaal je kosten.
 - **Credits schuiven beperkt door:** ongebruikte credits gaan één maand mee, daarna vervallen ze.
-- **Kijk na een paar weken naar je abonnement:** houd je credits over, kies dan een kleiner abonnement; kom je tekort, dan is een groter voordeliger per credit. Wisselen kan wanneer je wilt.
+- **Kijk na een paar weken naar je abonnement:** houd je credits over, kies dan een kleiner abonnement; kom je tekort, dan is een groter abonnement voordeliger per credit. Wisselen kan wanneer je wilt.
 
 ## Veelgestelde vragen
 

@@ -96,7 +96,7 @@ Handig als je vaak traint, van boksen en kracht houdt, en dicht bij een van de d
 
 ### Saints & Stars
 
-Boutique studio met lessen in kleine groepen, ook boksen, op vier plekken in Amsterdam. Lees [Alles over Saints & Stars](/nl/saints-stars/).
+Boutiquestudio met lessen in kleine groepen, ook boksen, op vier plekken in Amsterdam. Lees [Alles over Saints & Stars](/nl/saints-stars/).
 
 </div>
 

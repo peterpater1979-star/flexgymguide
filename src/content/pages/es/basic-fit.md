@@ -119,7 +119,7 @@ Gimnasio con clases colectivas, con o sin permanencia. Lee [Todo sobre Fitness P
 
 ### ClassPass
 
-Ideal si te gusta variar y entrenas de una a tres veces por semana. Pruebas 1 mes gratis con 10 sesiones.
+Ideal si te gusta variar y entrenas de una a tres veces por semana. Puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>

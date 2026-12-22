@@ -72,7 +72,7 @@ Sportpass mit festem Monatspreis: Du checkst in Partnerstudios in Stuttgart ein.
 
 <h3>all inclusive Fitness</h3>
 
-Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Stuttgart: 1 Studio: Degerloch.
+Kurse, Getränke und je nach Studio Sauna inklusive. Flex 49,95 €, mit 23 Monaten 34,95 €. In Stuttgart: 1 Studio in Degerloch.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Probetraining online buchbar</p>
@@ -293,7 +293,7 @@ Flex kostet 49,90 € im Monat, mit 12 Monaten Laufzeit 29,90 € und mit 24 Mon
 
 <h2 id="fitness-first-clubs">Alle Fitness First Clubs in Stuttgart</h2>
 
-Alle vier Clubs sind RED Clubs. Mit einer RED-Mitgliedschaft trainierst du in allen RED Clubs, mit BLACK zusätzlich in den BLACK Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
+Alle vier Clubs sind RED-Clubs. Mit einer RED-Mitgliedschaft trainierst du in allen RED-Clubs, mit BLACK zusätzlich in den BLACK-Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
 
 | Club und Kategorie | Ausstattung und Angebot |
 | --- | --- |
@@ -338,7 +338,7 @@ Nimm ClassPass. Dort liegen viele Pilates- und Yogastudios nah beieinander.
 
 ### Du willst Gym, Kurse und Wellness an einem Ort
 
-Nimm Fitness First mit 4 Clubs in Stuttgart. Probier ihn zuerst mit einem kostenlosen Probetraining aus.
+Nimm Fitness First mit 4 Clubs in Stuttgart. Mach zuerst ein kostenloses Probetraining.
 
 [Zu Fitness First](/de/fitness-first/)
 

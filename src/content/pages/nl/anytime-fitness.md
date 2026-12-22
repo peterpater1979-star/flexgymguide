@@ -82,7 +82,7 @@ Alle clubs in Nederland vind je op [anytimefitness.nl](https://www.anytimefitnes
 
 ### Anytime Fitness
 
-Handig als je op rare tijden traint, of veel reist en in sportscholen over de hele wereld wilt trainen.
+Handig als je op ongewone tijden traint, of veel reist en in sportscholen over de hele wereld wilt trainen.
 
 </div>
 

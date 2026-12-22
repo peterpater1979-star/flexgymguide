@@ -108,7 +108,7 @@ BigGym heeft in Rotterdam een grote gym aan de Boezembocht in Crooswijk, met kra
 
 <h3>Anytime Fitness</h3>
 
-Anytime Fitness heeft in Rotterdam een club op de Kop van Zuid, die 24 uur per dag open is. Met een jaarabonnement kost hij € 45,95 per 4 weken, met een halfjaarabonnement € 51,95.
+Anytime Fitness heeft in Rotterdam een club op de Kop van Zuid, die 24 uur per dag open is. Met een jaarabonnement kost een lidmaatschap € 45,95 per 4 weken, met een halfjaarabonnement € 51,95.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/anytime-fitness/">Alles over Anytime Fitness</a>
@@ -118,7 +118,7 @@ Anytime Fitness heeft in Rotterdam een club op de Kop van Zuid, die 24 uur per d
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutiquestudio</span></div>
 
 <h3>Rostudios</h3>
 

@@ -189,7 +189,7 @@ Rostudios hat sechs Studios in Berlin: Rocycle (Indoor-Cycling) in Mitte, Friedr
 
 <h3>YTTP</h3>
 
-Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Berlin: 4 Studios (Reformer).
+Boutique-Studio für Reformer-Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Berlin: 4 Studios (Reformer).
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kennenlernen: 2 Kurse für 29 €</p>
 </div>
@@ -422,7 +422,7 @@ Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland
 
 <h2 id="fitness-first-clubs">Alle Fitness First Clubs in Berlin</h2>
 
-Jeder Club ist ein RED Club oder ein BLACK Club. Mit einer BLACK-Mitgliedschaft trainierst du in allen Clubs, mit RED in den RED Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
+Jeder Club ist ein RED-Club oder ein BLACK-Club. Mit einer BLACK-Mitgliedschaft trainierst du in allen Clubs, mit RED in den RED-Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
 
 | Club und Kategorie | Ausstattung und Angebot |
 | --- | --- |

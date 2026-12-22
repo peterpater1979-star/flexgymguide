@@ -22,7 +22,7 @@ Madrid tiene la oferta más amplia de España. Con ClassPass reservas yoga, Pila
 
 ### ClassPass
 
-Yoga, Pilates, fuerza y barre en estudios de Chamberí, Salamanca, Centro y muchos barrios más, con una suscripción de créditos. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
+Yoga, Pilates, fuerza y barre en estudios de Chamberí, Salamanca, Centro y muchos barrios más, con una suscripción de créditos. Cancelas cuando quieras, y ahora puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-madrid">Prueba 1 mes gratis con 10 sesiones</a>
