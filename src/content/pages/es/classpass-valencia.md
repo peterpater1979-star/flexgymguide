@@ -10,7 +10,7 @@ crumb: "ClassPass en Valencia"
 kicker: "Pase deportivo"
 ---
 
-En Valencia tienes con ClassPass estudios por toda la ciudad, sobre todo de Pilates, yoga y barre. Aquí encontrarás una selección por deporte, para ver rápido qué hay cerca de ti. La lista completa y actualizada está siempre en ClassPass.
+Con ClassPass tienes estudios por toda Valencia, sobre todo de Pilates, yoga y barre. Aquí encontrarás una selección por deporte, para ver rápido qué hay cerca de ti. La lista completa y actualizada está siempre en ClassPass.
 
 <h2 id="en-breve">En breve</h2>
 
@@ -44,7 +44,7 @@ El plan estándar de Valencia cuesta 49 € al mes por 30 créditos, es decir, u
 
 Con el plan estándar de 49 € al mes pagas 588 € al año (12 × 49 €), sin matrícula y sin ofertas. Si entrenas una o dos veces por semana, eso son unas 4 a 8 clases al mes, y los créditos del plan estándar suelen bastar. Si vas más, mira en la app si hay un plan con más créditos.
 
-<h2 id="que-elegir">¿Para quién encaja en Valencia?</h2>
+<h2 id="que-elegir">¿Para quién es ClassPass en Valencia?</h2>
 
 | Tu situación | Qué te ofrece ClassPass en Valencia |
 | --- | --- |

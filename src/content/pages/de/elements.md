@@ -13,7 +13,7 @@ zoekwoorden: "ELEMENTS Fitness Preise, ELEMENTS Fitnessstudio München, ELEMENTS
 
 <div class="fotobanner smal foto-gymketen" role="img" aria-label="Fitnessclub"></div>
 
-ELEMENTS ist eine Kette von Premium-Fitnessclubs mit sieben Studios in München, Frankfurt, Eschborn und Stuttgart. Neben Geräten und Kursen gibt es einen Wellnessbereich, in Stuttgart mit Hamam. Du bekommst bei der Mitgliedschaft Trainertermine, eine Geräteeinweisung und ein Getränke-Flat. ELEMENTS ist teurer als eine normale Fitnesskette; dafür sind die Studios größer ausgestattet.
+ELEMENTS ist eine Kette von Premium-Fitnessclubs mit sieben Studios in München, Frankfurt, Eschborn und Stuttgart. Neben Geräten und Kursen gibt es einen Wellnessbereich, in Stuttgart mit Hamam. Du bekommst bei der Mitgliedschaft Trainertermine, eine Geräteeinweisung und eine Getränke-Flat. ELEMENTS ist teurer als eine normale Fitnesskette; dafür sind die Studios größer ausgestattet.
 
 <h2 id="kurz">Kurz und knapp</h2>
 
@@ -42,7 +42,7 @@ Die Preise gelten pro Monat und sind in allen Studios gleich. In Stuttgart biete
 | **7 Monate** | 124 € | nicht im Angebot |
 | **1 Monat** | 139 € | nicht im Angebot |
 
-- **Startpaket Basic:** Einmalig 69 €. Darin sind das Getränke-Flat, regelmäßige Trainertermine und die Geräteeinweisung.
+- **Startpaket Basic:** Einmalig 69 €. Darin sind die Getränke-Flat, regelmäßige Trainertermine und die Geräteeinweisung.
 - **Startpaket Plus:** Optional 149 €, mit einer Stunde Personal Training und einem Monat Stilllegungsoption.
 - **Studententarif (YOUplus):** 84 € pro Monat mit 14 Monaten Laufzeit, plus Startpaket Basic. Du bist zwischen 16 und 26 Jahre alt und weist dein Studium oder deine Ausbildung nach. In Stuttgart brauchst du einen Wohnsitz in den PLZ-Gebieten 70, 71 oder 73.
 - **Jugendabo (YOUabo):** Für 14 bis 17 Jahre, 12 Monate Laufzeit, ohne Wellnessbereich. Es endet automatisch mit dem 18. Geburtstag. Die Aufnahmegebühr beträgt 90 €.
@@ -78,7 +78,7 @@ Kinderbetreuung und Pool gibt es nicht in jedem Studio. Prüfe das Angebot deine
 - **Frist bei Laufzeit über einem Monat:** Du kündigst mit einer Frist von einem Monat vor dem Ende deiner Laufzeit. Tust du das nicht, läuft der Vertrag auf unbestimmte Zeit weiter. Danach kündigst du jederzeit mit einem Monat Frist.
 - **Frist bei 1 Monat Laufzeit:** Der Vertrag verlängert sich auf unbestimmte Zeit und ist mit 14 Tagen Frist kündbar.
 - **Form:** Laut AGB brauchst du die Textform, eine E-Mail reicht also. ELEMENTS bietet auf der Website auch ein Online-Formular an („Verträge hier kündigen“): Du wählst dein Studio und klickst auf „jetzt kündigen“.
-- **Pause ohne Grund:** Mit 14 Monaten Laufzeit einen Kalendermonat, mit 24 Monaten zwei Kalendermonate. Pro Pausenmonat zahlst du 29 € Bearbeitungsgebühr, den Monatsbeitrag zahlst du in der Pause nicht, aber dein Vertrag wird um die Pause länger. Du beantragst sie in Textform, mindestens 3 Tage vorher. Für 6 und 12 Monate nennt die AGB keine Pause.
+- **Pause ohne Grund:** Mit 14 Monaten Laufzeit einen Kalendermonat, mit 24 Monaten zwei Kalendermonate. Pro Pausenmonat zahlst du 29 € Bearbeitungsgebühr, den Monatsbeitrag zahlst du in der Pause nicht, aber dein Vertrag wird um die Pause länger. Du beantragst sie in Textform, mindestens 3 Tage vorher. Für 6 und 12 Monate nennen die AGB keine Pause.
 - **Pause bei Verhinderung:** Zum Beispiel bei Krankheit oder Schwangerschaft, wenn ELEMENTS zustimmt. Der Zeitraum wird vorher festgelegt, und die Laufzeit verlängert sich um die Pause.
 - **Extras:** Handtuch- und Spindservice kannst du für die ganze Laufzeit oder monatlich kündbar buchen. Die Option mit Laufzeit verlängert sich wie dein Vertrag.
 - **Umzug?** Die AGB nennen dafür kein Sonderkündigungsrecht. Was gesetzlich gilt, liest du in [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
@@ -190,7 +190,7 @@ Für 24 und 14 Monate nicht: Die Monatspreise sind in allen Studios gleich. Vert
 <details>
 <summary>Was kostet ELEMENTS im ersten Jahr insgesamt?</summary>
 
-Mit 24 Monaten Laufzeit 1.317 € (12 mal 104 € plus 69 € Startpaket Basic), mit 14 Monaten 1.437 €. Spind und Handtuchservice kommen dazu, wenn du sie buchst.
+Mit 24 Monaten Laufzeit 1.317 € (12 × 104 € plus 69 € Startpaket Basic), mit 14 Monaten 1.437 €. Spind und Handtuchservice kommen dazu, wenn du sie buchst.
 
 </details>
 

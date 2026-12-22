@@ -11,7 +11,7 @@ kicker: "Guide"
 zoekwoorden: "résiliation Vita Liberté, Vita Liberte résilier, préavis Vita Liberté"
 ---
 
-<div class="fotobanner smal foto-vita-liberte" role="img" aria-label="Homme avec un kettlebell"><span class="fotocredit">Foto: Olly</span></div>
+<div class="fotobanner smal foto-vita-liberte" role="img" aria-label="Homme avec un kettlebell"><span class="fotocredit">Photo : Olly</span></div>
 
 Pour résilier Vita Liberté, tu envoies une lettre recommandée avec accusé de réception à ton club et tu rends ta carte de membre. Avec ETUDIANT ou FULL, tu es engagé 52 semaines, puis le préavis est de 8 semaines. Avec FREEDOM, le préavis est de 4 semaines.
 
@@ -31,29 +31,29 @@ Pour résilier Vita Liberté, tu envoies une lettre recommandée avec accusé de
 1. **Vérifie ta formule.** ETUDIANT ou FULL (52 semaines) ou FREEDOM (sans engagement) ? Et quand se terminent tes 52 semaines ?
 2. **Envoie une lettre recommandée avec accusé de réception** à ton club. Indique ton nom, ton numéro de membre et la date à laquelle tu veux arrêter.
 3. **Rends ta carte de membre** au club.
-4. **Compte le préavis** à partir de la date de réception : 8 semaines avec ETUDIANT ou FULL, 4 semaines avec FREEDOM. Les prélèvements continuent jusqu'à la fin du préavis.
-5. **Garde l'accusé de réception** comme preuve.
+4. **Compte le préavis** à partir de la date de réception : 8 semaines avec ETUDIANT ou FULL, 4 semaines avec FREEDOM. Les prélèvements continuent jusqu’à la fin du préavis.
+5. **Garde l’accusé de réception** comme preuve.
 
 <h2 id="force-majeure">Arrêter avant la fin des 52 semaines</h2>
 
-Pendant l'engagement de 52 semaines, tu ne peux arrêter que pour un motif légitime :
+Pendant l’engagement de 52 semaines, tu ne peux arrêter que pour un motif légitime :
 
-- une maladie ou un accident grave qui t'empêche durablement de faire du sport ;
+- une maladie ou un accident grave qui t’empêche durablement de faire du sport ;
 - un déménagement pour raisons professionnelles ;
 - la fin de ton contrat de travail ;
 - un décès.
 
-Envoie alors une lettre recommandée avec ta carte et un justificatif (certificat médical, attestation de l'employeur…). La résiliation prend effet 4 semaines après la réception de ta lettre.
+Envoie alors une lettre recommandée avec ta carte et un justificatif (certificat médical, attestation de l’employeur…). La résiliation prend effet 4 semaines après la réception de ta lettre.
 
 <h2 id="pause">Faire une pause au lieu de résilier</h2>
 
-- **Suspension :** si tu ne peux pas venir pendant plus de 4 semaines (hors vacances), par exemple pour raison médicale, ton abonnement peut être suspendu. Envoie ta carte et un justificatif. La fin de ton engagement est repoussée d'autant. Pour une raison médicale, il te faut un nouveau certificat médical pour reprendre.
+- **Suspension :** si tu ne peux pas venir pendant plus de 4 semaines (hors vacances), par exemple pour raison médicale, ton abonnement peut être suspendu. Envoie ta carte et un justificatif. La fin de ton engagement est repoussée d’autant. Pour une raison médicale, il te faut un nouveau certificat médical pour reprendre.
 - **Gel :** avec le Welcome Pack, tu peux geler tes prélèvements 28 jours de suite par an, sans justificatif.
 
 <h2 id="a-savoir">Bon à savoir</h2>
 
-- **Rétractation :** tu as 14 jours après ton inscription pour te rétracter, par lettre recommandée. Mais si tu as déjà utilisé le club, ce droit ne s'applique plus.
-- **Welcome Pack :** les frais d'inscription ne sont pas remboursés.
+- **Rétractation :** tu as 14 jours après ton inscription pour te rétracter, par lettre recommandée. Mais si tu as déjà utilisé le club, ce droit ne s’applique plus.
+- **Welcome Pack :** les frais d’inscription ne sont pas remboursés.
 - **Carte perdue :** une nouvelle carte coûte 10 €.
 - **Un litige ?** Les conditions générales prévoient un médiateur de la consommation (MTV Médiation Tourisme Voyage).
 - Chaque club est une franchise indépendante : en cas de doute, demande à ton club.
@@ -77,7 +77,7 @@ Par lettre recommandée avec accusé de réception à ton club, en rendant ta ca
 <details>
 <summary>Quel est le préavis chez Vita Liberté ?</summary>
 
-8 semaines avec ETUDIANT ou FULL, une fois les 52 semaines d'engagement terminées. 4 semaines avec FREEDOM, possible dès la fin des 4 premières semaines.
+8 semaines avec ETUDIANT ou FULL, une fois les 52 semaines d’engagement terminées. 4 semaines avec FREEDOM, possible dès la fin des 4 premières semaines.
 
 </details>
 

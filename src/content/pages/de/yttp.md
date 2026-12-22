@@ -24,7 +24,7 @@ YTTP steht für „Your Transformation to Power“ und ist eine Boutique-Studiok
 | --- | --- |
 | **Art** | Boutique-Studio mit Kursen: Reformer Pilates, Pilates, Barre und Strength |
 | **Studios** | Berlin (4), Köln (4), Hamburg (2), Düsseldorf (1) |
-| **Memberships** | S mit 4 Kursen pro Monat 65 €, M mit 8 Kursen 119 €, L mit so vielen Kursen, wie du willst 139 € |
+| **Memberships** | S mit 4 Kursen pro Monat 65 €, M mit 8 Kursen 119 €, L mit so vielen Kursen, wie du willst, 139 € |
 | **Einzelstunde** | 18 € pro Kurs |
 | **Kündigen** | Memberships sind monatlich kündbar |
 
@@ -70,7 +70,7 @@ Functional Fitness in der Gruppe: ein abwechslungsreiches Training für den ganz
 | **Hamburg** | Ottensen (Borselstraße 14-18, Hinterhof rechts) | Reformer |
 | **Köln** | Belgisches Viertel (Brüsseler Straße 89-93) | Reformer |
 | **Köln** | Belgisches Viertel (Flandrische Straße 4, am Rudolfplatz) | Strength |
-| **Köln** | Belgisches Viertel (Spichern Straße 10, im Innenhof) | Pilates, Barre und Strength |
+| **Köln** | Belgisches Viertel (Spichernstraße 10, im Innenhof) | Pilates, Barre und Strength |
 | **Köln** | Südstadt (Kartäuserwall 7-17, am Chlodwigplatz) | Reformer |
 
 Weitere Studios und neue Eröffnungen siehst du auf der Website von YTTP. Die Studios in Berlin, Hamburg und Düsseldorf haben wir auch bei ClassPass gefunden.
@@ -119,9 +119,9 @@ Willst du dich gar nicht binden, kauf Einzelstunden oder Power Passes.
 
 | Variante | Rechnung | 12 Monate |
 | --- | --- | --- |
-| **Membership S** | 12 mal 65 € | 780 € |
-| **Membership M** | 12 mal 119 € | 1.428 € |
-| **Membership L** | 12 mal 139 € | 1.668 € |
+| **Membership S** | 12 × 65 € | 780 € |
+| **Membership M** | 12 × 119 € | 1.428 € |
+| **Membership L** | 12 × 139 € | 1.668 € |
 | **24 Kurse per Power Pass** | einmal 299 € | 299 € (nur 24 Kurse) |
 
 <h2 id="wahl">Was passt zu dir?</h2>

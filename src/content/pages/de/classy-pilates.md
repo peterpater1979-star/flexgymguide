@@ -12,7 +12,7 @@ kicker: "Anbieter: Boutique-Studio"
 
 <div class="fotobanner smal foto-classy-pilates-2" role="img" aria-label="Seitstütz auf dem Reformer"></div>
 
-Classy Pilates ist ein Boutique-Studio für Reformer Pilates in Frankfurt am Main, mit Studios im Bahnhofsviertel, in Bornheim, in Sachsenhausen und weiteren Lagen. Du buchst Kurse online, mit einer Karte oder mit einer Mitgliedschaft. Alle Kurse dauern 50 Minuten.
+Classy Pilates ist ein Boutique-Studio für Reformer-Pilates in Frankfurt am Main, mit Studios im Bahnhofsviertel, in Bornheim, in Sachsenhausen und weiteren Lagen. Du buchst Kurse online, mit einer Karte oder mit einer Mitgliedschaft. Alle Kurse dauern 50 Minuten.
 
 <h2 id="kurz">Kurz und knapp</h2>
 

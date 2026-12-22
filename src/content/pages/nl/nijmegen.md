@@ -144,10 +144,10 @@ Basic-Fit is een voordelige sportschoolketen met meer dan 250 clubs in Nederland
 
 <h2 id="proberen">ClassPass proberen in Nijmegen</h2>
 
-Nieuw bij ClassPass? Je begint met een maand gratis en 10 work-outs.
+Nieuw bij ClassPass? Je begint met een maand gratis en 10 workouts.
 
 1. **Meld je aan.** Bij het aanmelden zie je het proefaanbod.
-2. **Boek je work-outs.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld functional training bij Riverland, kickboksen bij The Kickboxing Society en dans bij Passion With Flow.
+2. **Boek je workouts.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld functional training bij Riverland, kickboksen bij The Kickboxing Society en dans bij Passion With Flow.
 3. **Annuleer op tijd.** Annuleer je te laat of kom je niet opdagen, dan betaal je de gewone kosten, ook in de proefperiode.
 4. **Aan het einde** krijg je een herinnering per mail. Zeg je niet op, dan ga je over op het standaardabonnement in Nijmegen: 40 credits voor € 59 per maand.
 
@@ -165,7 +165,7 @@ Ja. Je kunt je credits ook gebruiken in andere Nederlandse steden, zoals Amsterd
 <details>
 <summary>Ik woon in Malden, Lent of Wijchen. Is dit ook iets voor mij?</summary>
 
-Ja. Vanuit Malden, Lent en Wijchen zijn de studio's en Basic-Fit-clubs in Nijmegen goed bereikbaar. Met ClassPass kun je daarnaast ook in andere steden sporten.
+Ja. Vanuit Malden, Lent en Wijchen zijn de studio's en Basic-Fit-clubs in Nijmegen goed bereikbaar. Met ClassPass kun je bovendien in andere steden sporten.
 
 </details>
 

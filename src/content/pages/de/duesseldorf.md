@@ -139,7 +139,7 @@ FitX hat in Düsseldorf 5 Studios in Derendorf, Flingern, Friedrichstadt, Holtha
 
 <h3>Rostudios</h3>
 
-Rostudios hat in Flingern-Nord und Pempelfort zwei Studios für Roform, Reformer-Kurse ähnlich wie Pilates. Unlimited kostet 79 € pro Monat bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+Rostudios hat in Flingern-Nord und Pempelfort zwei Studios für Roform, Reformer-Kurse ähnlich wie Pilates. Unlimited kostet 79 € alle 28 Tage bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
@@ -153,7 +153,7 @@ Rostudios hat in Flingern-Nord und Pempelfort zwei Studios für Roform, Reformer
 
 <h3>YTTP</h3>
 
-Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Düsseldorf: 1 Reformer-Studio (Unterbilk).
+Boutique-Studio für Reformer-Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Düsseldorf: 1 Reformer-Studio (Unterbilk).
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kennenlernen: 2 Kurse für 29 €</p>
 </div>
@@ -202,7 +202,7 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Düsseldo
 
 <h3>YOUPILA</h3>
 
-Studio für Reformer Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro Kurs. In Düsseldorf: 4 Studios (Reformer und Barre in Unterbilk und Pempelfort).
+Studio für Reformer-Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro Kurs. In Düsseldorf: 4 Studios (Reformer und Barre in Unterbilk und Pempelfort).
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Neukunden: One Trial für 20 €</p>
 </div>
@@ -324,7 +324,7 @@ Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland
 
 <h2 id="fitness-first-clubs">Alle Fitness First Clubs in Düsseldorf</h2>
 
-Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED und BLACK Clubs, mit RED in den RED Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
+Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED- und BLACK-Clubs, mit RED in den RED-Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
 
 | Club und Kategorie | Ausstattung und Angebot |
 | --- | --- |
@@ -345,7 +345,7 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **[JOHN REED](/de/john-reed/)** | Flex 60 bis 80 € je nach Club | Flex, 12 oder 24 Monate | 3 Clubs |
 | **[all inclusive Fitness](/de/all-inclusive-fitness/)** | Flex 49,95 €, mit 12 Monaten 39,95 €, mit 23 Monaten 34,95 € (zzgl. Pauschale), plus einmalig 45 € Starterpaket | Flex, 12 oder 23 Monate | 2 Studios: Flingern und Oberbilk |
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 5 Studios |
-| **[Rostudios](/de/rostudios/)** | Unlimited 79 €, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 2 Reformer-Studios (Flingern-Nord, Pempelfort) |
+| **[Rostudios](/de/rostudios/)** | Unlimited 79 € alle 28 Tage, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 2 Reformer-Studios (Flingern-Nord, Pempelfort) |
 | **[YTTP](/de/yttp/)** | Memberships ab 65 €, oder pro Kurs | Monatlich kündbar, oder pro Kurs ohne Vertrag | 1 Reformer-Studio (Unterbilk) |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 2 Studios (Oberkassel, Wehrhahn) |
 | **[YOUPILA](/de/youpila/)** | ONE Abo 120 €, oder Karten ab 25 € pro Kurs | Abo mindestens 12 Monate, oder Karten ohne Vertrag | 4 Studios (Reformer und Barre in Unterbilk und Pempelfort) |

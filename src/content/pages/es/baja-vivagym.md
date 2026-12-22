@@ -12,7 +12,7 @@ kicker: "Guía"
 
 <div class="fotobanner smal foto-vivagym" role="img" aria-label="Gimnasio"></div>
 
-Te das de baja en VivaGym en el área de clientes de la web. Si lo pides antes del día 20, la baja vale a final de ese mes. En algunos clubes el plazo es el día 15, así que compruébalo para tu club. La baja está confirmada cuando recibes el email de VivaGym.
+Te das de baja en VivaGym en el área de clientes de la web. Si lo pides antes del día 20, la baja es efectiva a final de ese mes. En algunos clubes el plazo es el día 15, así que compruébalo para tu club. La baja está confirmada cuando recibes el email de VivaGym.
 
 <h2 id="resumen">En resumen</h2>
 
@@ -46,7 +46,7 @@ Alberto Aguilera, Alfafar, Arturo Soria, Av. Burjassot, Ávila Estación, Canale
 
 - **¿Solo pagas demasiado?** Puedes cambiar de cuota en el área de clientes (Gestionar mi suscripción, Elige tu nueva cuota), por ejemplo de PRIME o FLEX a ONE. El cambio tiene un gasto administrativo, que ves antes de confirmar, y pierdes las promociones de tu cuota anterior.
 - **¿Tienes menos de 26 años?** La cuota ONE Student cuesta 2 € menos al mes que ONE.
-- **¿Quieres parar un tiempo?** El contrato prevé que puedes congelar tu cuota, con límites. Las condiciones las ves en el área de clientes.
+- **¿Quieres parar un tiempo?** Según el contrato, puedes congelar tu cuota, con límites. Las condiciones las ves en el área de clientes.
 - **Taquilla y extras:** se dan de baja con las mismas condiciones que tu cuota.
 
 <h2 id="permanencia">Con 12 meses de permanencia</h2>
@@ -61,7 +61,7 @@ Las cuotas de VivaGym no tienen permanencia, salvo que en tu club elijas la moda
 - **Renovación:** VivaGym te avisa por email al menos 30 días antes del final. Si no te das de baja antes del día 15 o 20 del mes anterior, se renueva otros 12 meses.
 - **Pago:** solo con tarjeta bancaria, no con domiciliación.
 
-<h2 id="saber">Bueno saber</h2>
+<h2 id="saber">Conviene saber</h2>
 
 - **Lo ya pagado no se devuelve.** Las cuotas pagadas no se devuelven por días que no usas. La primera cuota tampoco, salvo con el derecho de desistimiento.
 - **Desistimiento.** ¿Te apuntaste en la web? Tienes 14 días naturales para echarte atrás. Si ya has entrenado, pagas la parte que has usado. Si en los 12 meses anteriores ya estuviste inscrito en ese mismo club y entrenas allí durante esos 14 días, no te devuelven lo pagado.
@@ -99,7 +99,7 @@ En algunos clubes, VivaGym ofrece a antiguos socios una cuota prepago: un solo p
 <details open>
 <summary>¿Hasta qué día puedo darme de baja en VivaGym?</summary>
 
-Antes del día 20 del mes para que la baja valga a final de ese mes. En algunos clubes el plazo es el día 15.
+Antes del día 20 del mes para que la baja sea efectiva a final de ese mes. En algunos clubes el plazo es el día 15.
 
 </details>
 

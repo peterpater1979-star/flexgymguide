@@ -64,7 +64,7 @@ Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Neder
 
 ### Trainmore
 
-Eigen clubs met gym en groepslessen: 3 in Den Haag, 53 in heel Nederland. Bij Dagelijkse Groenmarkt vanaf € 52 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar. Met een contract krijg je € 1 korting per workout.
+Eigen clubs met gym en groepslessen: 3 in Den Haag, 56 in heel Nederland. Bij Dagelijkse Groenmarkt vanaf € 52 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar. Je krijgt € 1 korting per workout, ook met Flex.
 
 [Bekijk Trainmore](/nl/trainmore/)
 
@@ -90,7 +90,7 @@ Voordelige sportschoolketen met 8 clubs in Den Haag, veel dag en nacht open. Van
 
 <h3>Anytime Fitness</h3>
 
-Anytime Fitness heeft in Den Haag een club in Wateringse Veld, die 24 uur per dag open is. Met een jaarabonnement kost hij € 49,95 per 4 weken, met een halfjaarabonnement € 54,95.
+Anytime Fitness heeft in Den Haag een club in Wateringse Veld, die 24 uur per dag open is. Met een jaarabonnement kost een lidmaatschap € 49,95 per 4 weken, met een halfjaarabonnement € 54,95.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/anytime-fitness/">Alles over Anytime Fitness</a>
@@ -100,11 +100,11 @@ Anytime Fitness heeft in Den Haag een club in Wateringse Veld, die 24 uur per da
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutiquestudio</span></div>
 
 <h3>Rostudios</h3>
 
-Rostudios geeft aan de Amsterdamse Veerkade in het centrum Roform, lessen op de reformer die op pilates lijken. Unlimited kost € 79 per 28 dagen met 12 maanden looptijd, of je betaalt per les.
+Rostudios geeft aan de Amsterdamse Veerkade in het centrum Roform: lessen op de reformer, vergelijkbaar met pilates. Unlimited kost € 79 per 28 dagen met 12 maanden looptijd, of je betaalt per les.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Eerste 2 lessen voor nieuwe klanten: € 22</p>

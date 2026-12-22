@@ -1,6 +1,6 @@
 ---
 title: "Faire du sport au Havre en toute flexibilité"
-seoTitle: "Salle de sport sans engagement à Havre"
+seoTitle: "Salle de sport sans engagement au Havre"
 path: "/fr/le-havre/"
 description: "Au Havre, fais du sport sans être lié à une seule salle : ClassPass dans des studios de la ville, ou une salle avec ou sans engagement."
 lang: fr
@@ -22,10 +22,10 @@ Au Havre, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-le-havre">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-le-havre">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -182,7 +182,7 @@ Au Havre, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu
 - Les studios de Reformer ont peu de machines : réserve quelques jours à l’avance et prends des chaussettes antidérapantes
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-le-havre">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-le-havre">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

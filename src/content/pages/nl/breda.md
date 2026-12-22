@@ -126,10 +126,10 @@ Basic-Fit is een voordelige sportschoolketen met meer dan 250 clubs in Nederland
 
 <h2 id="proberen">ClassPass proberen in Breda</h2>
 
-Nieuw bij ClassPass? Je begint met een maand gratis en 10 work-outs.
+Nieuw bij ClassPass? Je begint met een maand gratis en 10 workouts.
 
 1. **Meld je aan.** Bij het aanmelden zie je het proefaanbod.
-2. **Boek je work-outs.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld spinning bij ML Studios, reformer pilates bij The Reform Room en boksen bij Levels.
+2. **Boek je workouts.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld spinning bij ML Studios, reformer pilates bij The Reform Room en boksen bij Levels.
 3. **Annuleer op tijd.** Annuleer je te laat of kom je niet opdagen, dan betaal je de gewone kosten, ook in de proefperiode.
 4. **Aan het einde** krijg je een herinnering per mail. Zeg je niet op, dan ga je over op het standaardabonnement in Breda: 40 credits voor € 59 per maand.
 
@@ -147,7 +147,7 @@ Ja. Je kunt je credits ook gebruiken in andere Nederlandse steden, zoals Amsterd
 <details>
 <summary>Ik woon in Etten-Leur of Oosterhout. Is dit ook iets voor mij?</summary>
 
-Ja. In Etten-Leur kun je met ClassPass terecht bij Personal Training Etten-Leur en Studio VitaHealth, en vanuit Etten-Leur en Oosterhout zijn de studio's en Basic-Fit-clubs in Breda goed bereikbaar. Met ClassPass kun je daarnaast ook in andere steden sporten.
+Ja. In Etten-Leur kun je met ClassPass terecht bij Personal Training Etten-Leur en Studio VitaHealth, en vanuit Etten-Leur en Oosterhout zijn de studio's en Basic-Fit-clubs in Breda goed bereikbaar. Met ClassPass kun je bovendien in andere steden sporten.
 
 </details>
 

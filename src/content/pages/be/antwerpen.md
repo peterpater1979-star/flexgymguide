@@ -11,7 +11,7 @@ kicker: "Stadsgids Antwerpen"
 noindex: true
 ---
 
-Geen zin om vast te zitten aan één sportschool? In Antwerpen boek je met een sportpas lessen bij studio's in de hele stad, of je kiest een sportschool met of zonder looptijd. Dit past bij jou. Geen contract? Lees [Sporten zonder contract in Antwerpen](/be/sporten-zonder-contract-antwerpen/).
+Geen zin om vast te zitten aan één sportschool? In Antwerpen boek je met een sportpas lessen bij studio's in de hele stad, of je kiest een sportschool met of zonder looptijd. Hieronder zie je wat bij jou past. Geen contract? Lees [Sporten zonder contract in Antwerpen](/be/sporten-zonder-contract-antwerpen/).
 
 In Antwerpen vind je het ClassPass-aanbod in het centrum, op het Zuid, het Eilandje, in Berchem en op Linkeroever, en ook in Mechelen, Sint-Niklaas en Brasschaat. Vooral pilates en krachttraining. Handig als je graag afwisselt. Train je liever vaak aan toestellen? Dan zijn Basic-Fit en Jims ook in Antwerpen.
 
@@ -41,7 +41,7 @@ Urban Sports Club zit ook in Antwerpen. Een sportpas met een vaste prijs per maa
 
 ### ClassPass
 
-Yoga, pilates, krachttraining en meer met één abonnement met credits, bij studio’s in de hele stad. Maandelijks opzegbaar, en je abonnement werkt ook in andere steden.
+Yoga, pilates, krachttraining en meer met één abonnement met credits, bij studio's in de hele stad. Maandelijks opzegbaar, en je abonnement werkt ook in andere steden.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/be/classpass/">Bekijk ClassPass</a>
@@ -83,7 +83,7 @@ Sportschoolketen met 3 clubs in Antwerpen, met fitness en groepslessen met een c
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutiquestudio</span></div>
 
 <h3>Rostudios</h3>
 
@@ -145,7 +145,7 @@ Centrum, het Zuid, Eilandje, Berchem en Linkeroever. Vooral pilates en krachttra
 
 - Elke maand credits voor lessen en gymbezoek
 - Standaard 35 credits voor € 49 per maand
-- 1 maand gratis met 10 work-outs om te proberen
+- 1 maand gratis met 10 workouts om te proberen
 - Werkt ook in meer dan 2.500 steden in 31 landen
 
 ### Let op
@@ -153,7 +153,7 @@ Centrum, het Zuid, Eilandje, Berchem en Linkeroever. Vooral pilates en krachttra
 - Hoeveel credits een les kost, hangt af van de studio en het tijdstip. Lessen buiten de spits zijn vaak goedkoper
 - Populaire avond- en weekendlessen raken snel vol: boek een paar dagen vooruit
 - Bij reformer pilates zijn antislipsokken bijna altijd verplicht
-- Ongebruikte credits kun je één maand doorschuiven, daarna vervallen ze
+- Ongebruikte credits gaan mee naar de volgende maand, tot het aantal credits van je abonnement
 - Altijd opzegbaar, vóór je volgende betaaldatum
 
 </details>
@@ -226,10 +226,10 @@ Jims is een Belgische sportschoolketen met meer dan 80 clubs in België, waarvan
 
 <h2 id="proberen">ClassPass proberen in Antwerpen</h2>
 
-Nieuw bij ClassPass? Je begint met een maand gratis en 10 work-outs.
+Nieuw bij ClassPass? Je begint met een maand gratis en 10 workouts.
 
 1. **Meld je aan** via de ClassPass-knop hierboven. Bij het aanmelden zie je het proefaanbod.
-2. **Boek je work-outs.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld pilates op het Zuid, krachttraining in Berchem en een les op het Eilandje.
+2. **Boek je workouts.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld pilates op het Zuid, krachttraining in Berchem en een les op het Eilandje.
 3. **Annuleer op tijd.** Annuleer je te laat of kom je niet opdagen, dan betaal je de gewone kosten, ook in de proefperiode.
 4. **Aan het einde** krijg je een herinnering per mail. Zeg je niet op, dan ga je over op het standaardabonnement: 35 credits voor € 49 per maand.
 

@@ -164,7 +164,7 @@ How to cancel online, what leaving early costs and how freezing works: [Cancel F
 
 ## Try Fitness First first
 
-Not sure yet? Book a free tour of a club of your choice. Some clubs also sell day passes for 1, 7 or 30 days, and Fenchurch Street, Oxford Circus and The Strand offer 5 and 10 session packs. New members get 2 guest passes to use in their first 30 days, so you can also come along with a friend who joins.
+Not sure yet? Book a free tour of a club of your choice. Some clubs also sell day passes for 1, 7 or 30 days, and Fenchurch Street, Oxford Circus and The Strand offer 5- and 10-session packs. New members get 2 guest passes to use in their first 30 days, so you can also come along with a friend who joins.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.fitnessfirst.co.uk/">Visit the Fitness First website</a>

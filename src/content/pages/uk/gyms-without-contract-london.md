@@ -103,7 +103,7 @@ Virgin Active has 21 health clubs in London, from the City to Kensington, Chiswi
 
 <h2 id="drop-in">Drop-in classes and class packs</h2>
 
-Many yoga, pilates, boxing and spin studios in London sell single classes or packs of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
+Many yoga, Pilates, boxing and spin studios in London sell single classes or packs of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
 
 <h2 id="tips">Tips</h2>
 

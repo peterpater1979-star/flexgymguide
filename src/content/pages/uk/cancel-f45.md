@@ -28,7 +28,7 @@ You cancel F45 through your own studio, or with the cancel form on the F45 websi
 1. **Check your agreement** for the notice period and any minimum term.
 2. **Contact your studio** or fill in the cancel form on the F45 website.
 3. **Wait for the confirmation:** your membership isn't cancelled until the studio has processed it.
-4. **Stop your payment** only after your last payment.
+4. **Stop your direct debit** only after your last payment.
 
 <h2 id="when">Good to know</h2>
 

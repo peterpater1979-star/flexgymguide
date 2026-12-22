@@ -23,7 +23,7 @@ En Barcelona tienes dos pases deportivos, ClassPass y Urban Sports Club, con est
 
 ### ClassPass
 
-Yoga, Pilates, fuerza y barre del Eixample a Poblenou y Gràcia, con una suscripción de créditos. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
+Yoga, Pilates, fuerza y barre del Eixample a Poblenou y Gràcia, con una suscripción de créditos. Cancelas cuando quieras, y ahora puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-barcelona">Prueba 1 mes gratis con 10 sesiones</a>

@@ -46,7 +46,7 @@ Sportschuhe mit flacher Sohle, oder barfuß, wenn das Studio das möchte. Bandag
 
 <div class="kolom kaart">
 
-### Indoor Cycling
+### Indoor-Cycling
 
 Ein atmungsaktives Shirt und Shorts oder Leggings, die nicht am Sattel hängen bleiben. Normale Sportschuhe reichen; Radschuhe sind praktisch, wenn die Räder Klickpedale haben.
 
@@ -84,7 +84,7 @@ Schuhe mit flacher, fester Sohle für Kniebeugen und Heben. Ein Handtuch für di
 <h2 id="etikette">Kleine Regeln, die jeder im Gym kennt</h2>
 
 - **Geräte abwischen**, wenn du fertig bist, mit dem Handtuch oder den Tüchern vor Ort.
-- **Hanteln und Scheiben zurücklegen.** Das sparst du anderen viel Zeit.
+- **Hanteln und Scheiben zurücklegen.** Das spart anderen viel Zeit.
 - **Nicht blockieren.** Wenn du zwischen den Sätzen am Handy bist, lass andere zwischendurch ans Gerät.
 - **Fragen ist erlaubt.** Wenn du ein Gerät nicht kennst, frag das Personal. Niemand erwartet, dass du alles weißt.
 - **Handy leise stellen**, besonders im Kurs.
@@ -159,7 +159,7 @@ Die meisten Fitnessstudios und viele Studios haben Duschen, aber nicht alle. Sch
 <details>
 <summary>Wie lange dauert ein erster Besuch?</summary>
 
-Plane für ein Gym eine Stunde ein, inklusive Ankommen, Umziehen und Einweisung. Ein Kurs dauert meist 45 bis 60 Minuten, dazu kommen zehn Minuten früher Ankommen und Umziehen.
+Plane für ein Gym eine Stunde ein, inklusive Ankommen, Umziehen und Einweisung. Ein Kurs dauert meist 45 bis 60 Minuten, dazu kommen zehn Minuten fürs frühere Ankommen und Umziehen.
 
 </details>
 

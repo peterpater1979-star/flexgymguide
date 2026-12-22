@@ -57,7 +57,7 @@ Dit zijn de maandabonnementen in Amsterdam in december 2026. In andere steden ka
 | 80 | € 115 | € 1,44 |
 | 140 | € 199 | € 1,42 |
 
-<p class="klein">Prijzen kunnen per stad en per moment verschillen; je ziet je eigen prijs op die pagina of in de app.</p>
+<p class="klein">Prijzen kunnen per stad en per moment verschillen; je ziet je eigen prijs bij het aanmelden of in de app.</p>
 
 ### Hoeveel lessen krijg je?
 
@@ -75,7 +75,7 @@ Een rekenvoorbeeld met het standaardabonnement in Amsterdam (47 credits, € 69)
 
 Het aantal credits voor een les ligt niet vast. Het hangt af van:
 
-- **De studio:** een boutique studio kost meestal meer credits dan een gewone sportschool
+- **De studio:** een boutiquestudio kost meestal meer credits dan een gewone sportschool
 - **Het tijdstip:** lessen op populaire tijden, zoals doordeweekse avonden en weekendochtenden, kosten vaak meer
 - **De vraag:** een les die snel volloopt, kan meer kosten dan een les met veel vrije plekken
 - **De stad:** de waarde van credits verschilt per stad en per land
@@ -96,11 +96,11 @@ Het loont dus om een paar opties te bekijken voordat je boekt.
 
 Een paar dingen die het boeken en afzeggen makkelijker maken:
 
-- **Wees er op tijd.** Kom het liefst 10 tot 15 minuten voor de start, dan kun je rustig omkleden. Sommige studio's beginnen stipt en laten laatkomers niet meer binnen.
-- **Toch liever een andere les?** Zeg je eerste les af en boek de nieuwe. Doe dat minstens 12 uur van tevoren, dan kost het je niets.
+- **Wees er op tijd.** Kom het liefst 10 tot 15 minuten voor de start, dan kun je je rustig omkleden. Sommige studio's beginnen stipt en laten laatkomers niet meer binnen.
+- **Toch liever een andere les?** Zeg de oorspronkelijke les af en boek de nieuwe. Doe dat minstens 12 uur van tevoren, dan kost het je niets.
 - **Afzeggen doe je in de app.** Zo krijg je je credits meteen terug en kan iemand anders je plekje krijgen.
 - **Binnen 12 uur toch verhinderd?** Zeg dan alsnog af. Dat is voordeliger dan niet komen en iemand anders kan je plekje nog krijgen.
-- **Onderweg opgehouden?** Pech onderweg of vast in het verkeer? Stuur de studio gerust een berichtje. Veel studio's zijn begripvol, al kun je daar niet altijd op rekenen.
+- **Opgehouden?** Pech onderweg of vast in het verkeer? Stuur de studio gerust een berichtje. Veel studio's zijn begripvol, al kun je daar niet altijd op rekenen.
 - **Waar zie je je boekingen?** In de app, bij je komende lessen. Daar zie je ook of een afzegging gelukt is: de les staat er dan niet meer en je krijgt een bevestigingsmail.
 - **Gaat de les niet door?** Valt de les uit of is de instructeur er niet, dan krijg je je credits gewoon terug.
 - **Toch als gemist aangemerkt terwijl je er was?** Laat het ClassPass binnen 14 dagen weten, dan zoeken ze het met de studio uit.

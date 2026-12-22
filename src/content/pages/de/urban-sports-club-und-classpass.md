@@ -23,7 +23,7 @@ Urban Sports Club und ClassPass sind beide Sportpässe: Mit einer Mitgliedschaft
 | **Wie oft** | Essential 8 Besuche im Monat, ab Classic 1 pro Tag | So oft, wie deine Credits reichen |
 | **Kündigung** | 3 Tage vor der Verlängerung | Jederzeit, am besten 48 Stunden vor der Verlängerung |
 | **Pause** | Monatlich: 1 bis 6 Monate | Oft eine kostenlose Pause von zwei Monaten |
-| **Im Ausland** | 6 europäische Länder | Über 2.500 Städte in 31 Ländern |
+| **Im Ausland** | 7 europäische Länder | Über 2.500 Städte in 31 Ländern |
 
 <h2 id="jahr">Was zahlst du in einem Jahr?</h2>
 
@@ -65,7 +65,7 @@ Bei Urban Sports Club gibt es außerdem Laufzeiten von einem oder zwei Jahren mi
 
 <h2 id="unterschied">Der wichtigste Unterschied</h2>
 
-**Urban Sports Club** rechnet in Besuchen. Du weisst im Voraus, wie oft du trainieren kannst, und welche Studios du nutzen kannst, hängt von deiner Mitgliedschaft ab. Wie oft du in dasselbe Studio darfst, legt jedes Studio selbst fest.
+**Urban Sports Club** rechnet in Besuchen. Du weißt im Voraus, wie oft du trainieren kannst, und welche Studios du nutzen kannst, hängt von deiner Mitgliedschaft ab. Wie oft du in dasselbe Studio darfst, legt jedes Studio selbst fest.
 
 **ClassPass** rechnet in Credits. Ein ruhiger Kurs am Vormittag kostet oft weniger Credits als ein beliebter Abendkurs. Du kannst also selbst entscheiden: mehr günstige Kurse oder weniger teure. Lies [ClassPass-Credits erklärt](/de/classpass-credits/).
 

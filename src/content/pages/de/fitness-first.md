@@ -39,22 +39,22 @@ Fitness First ist eine Fitnessstudiokette mit 218 Clubs in Deutschland und 12 Cl
 
 <h2 id="mitgliedschaft">Mitgliedschaft</h2>
 
-Jeder Fitness First Club ist entweder ein RED Club oder ein BLACK Club. Deine Mitgliedschaft bestimmt, wo du trainieren darfst. Den genauen Preis siehst du auf der Website beim Club deiner Wahl.
+Jeder Fitness First Club ist entweder ein RED-Club oder ein BLACK-Club. Deine Mitgliedschaft bestimmt, wo du trainieren darfst. Den genauen Preis siehst du auf der Website beim Club deiner Wahl.
 
 | | RED | BLACK |
 | --- | --- | --- |
-| **Clubs** | Alle Clubs in Deutschland, die kein BLACK Club sind | Alle RED und BLACK Clubs |
+| **Clubs** | Alle Clubs in Deutschland, die kein BLACK-Club sind | Alle RED und BLACK-Clubs |
 | **Varianten** | BASIC (Cardio und Geräte, weitere Zonen zubuchbar) oder ALL-IN | Ein Paket mit allem |
 | **Kurse** | Bei ALL-IN inklusive | Inklusive, auch Aqua, Yoga, Pilates und LES MILLS |
 | **Wellness** | Sauna, Dampfbad, Ruheraum und Solarium, meist mit separater Damensauna | Größere Wellnessbereiche mit Saunen, Dampfbädern, Pools und Ruheräumen, separate Damenbereiche |
 | **Getränke** | Getränke-Flat bei ALL-IN | Getränke-Flat, Tee-Stationen inklusive |
 | **Extras** | | Handtücher, Duschgel und Shampoo, WLAN, Zeitschriften, Netflix und Amazon Prime an den Cardiogeräten |
 
-In Berlin sind zum Beispiel Gendarmenmarkt, Steglitz und Zehlendorfer Welle BLACK Clubs, Wilmersdorf und Prenzlauer Berg RED Clubs. Außerdem gibt es Clubs nur für Frauen (Ladies), etwa in Pankow und Friedrichshain.
+In Berlin sind zum Beispiel Gendarmenmarkt, Steglitz und Zehlendorfer Welle BLACK-Clubs, Wilmersdorf und Prenzlauer Berg RED-Clubs. Außerdem gibt es Clubs nur für Frauen (Ladies), etwa in Pankow und Friedrichshain.
 
 <h3 id="preise">Preise</h3>
 
-Fitness First rechnet pro Woche ab. Der Preis hängt vom Club (RED oder BLACK), von der Variante und von der Laufzeit ab. Ein Beispiel: Im BLACK Club Berlin Gendarmenmarkt kostete eine Mitgliedschaft im November 2026 pro Woche:
+Fitness First rechnet pro Woche ab. Der Preis hängt vom Club (RED oder BLACK), von der Variante und von der Laufzeit ab. Ein Beispiel: Im BLACK-Club Berlin Gendarmenmarkt kostete eine Mitgliedschaft im November 2026 pro Woche:
 
 | Laufzeit | BLACK Gendarmenmarkt | Studierende bis 25 |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ Fitness First rechnet pro Woche ab. Der Preis hängt vom Club (RED oder BLACK), 
 | **12 Monate** | 20,90 € | 17,90 € |
 | **24 Monate** | 18,90 € | 15,90 € |
 
-Im RED Club Berlin Schöneberg zahlen Studierende 12,90 € pro Woche bei 1 Monat Laufzeit, 9,90 € bei 12 Monaten und 7,90 € bei 24 Monaten (Oktober 2026). RED ist also deutlich günstiger als BLACK.
+Im RED-Club Berlin Schöneberg zahlen Studierende 12,90 € pro Woche bei 1 Monat Laufzeit, 9,90 € bei 12 Monaten und 7,90 € bei 24 Monaten (Oktober 2026). RED ist also deutlich günstiger als BLACK.
 
 Ein zweites Beispiel aus Frankfurt, mit allen drei Varianten (Dezember 2026, ohne Aktionen):
 
@@ -110,7 +110,7 @@ Rechnen wir das erste Jahr durch: 52 Wochenbeiträge plus Startgebühr, Training
 | **12 Monate** | 684 € | 788 € | 1.152 € |
 | **24 Monate** | 580 € | 684 € | 1.048 € |
 
-<p class="klein">Rechnung FlexGymGuide mit den Frankfurter Preisen von Dezember 2026 (Bockenheim und Westend), ohne Aktionen und ohne Extras, gerundet. Mit 24 Monaten bist du zwei Jahre gebunden: Über die ganze Laufzeit zahlst du bei RED BASIC etwa 1.120 €.</p>
+<p class="klein">Rechnung FlexGymGuide mit den Frankfurter Preisen vom Dezember 2026 (Bockenheim und Westend), ohne Aktionen und ohne Extras, gerundet. Mit 24 Monaten bist du zwei Jahre gebunden: Über die ganze Laufzeit zahlst du bei RED BASIC etwa 1.120 €.</p>
 
 **Was kostet die Freiheit ohne Vertrag?** Mit 1 Monat Laufzeit zahlst du bei RED etwa 156 € im Jahr mehr als mit 12 Monaten, bei BLACK etwa 312 €. Gegenüber 24 Monaten sind es bei RED BASIC sogar 260 € im Jahr.
 
@@ -133,9 +133,9 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Mit 1 M
 
 <h3>Bevor du abschließt</h3>
 
-- Prüf, ob dein Club RED oder BLACK ist, und ob es ein Ladies Club ist.
+- Prüf, ob dein Club RED oder BLACK ist, und ob es ein Ladies-Club ist.
 - Rechne mit Startgebühr und Trainingspaket: Im ersten Jahr kommen 117 € dazu, in Clubs mit 49-€-Paket 137 €.
-- Vergleich BASIC plus Extras mit ALL-IN.
+- Vergleiche BASIC plus Extras mit ALL-IN.
 - Prüf die Öffnungszeiten und ob dein Club Sauna, Pool oder Kinderbetreuung hat.
 - Nutz zuerst das Probetraining, am besten zu der Uhrzeit, zu der du später trainierst.
 - Lies die Kündigungsfrist im Vertrag, bevor du unterschreibst.
@@ -144,10 +144,10 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Mit 1 M
 
 <h2 id="ausstattung">Ausstattung</h2>
 
-- **Gerätetraining und Cardio:** in jedem Club. In BLACK Clubs mit Netflix und Amazon Prime an den Cardiogeräten.
+- **Gerätetraining und Cardio:** in jedem Club. In BLACK-Clubs mit Netflix und Amazon Prime an den Cardiogeräten.
 - **Freihantel und Functional:** Olympic Squat Racks, Kurzhanteln bis 50 Kilo, Kettlebells, Sandbags und Functional Towers. Bei RED gehören dazu die PERFORMANCE, SELECT und RECOVERY AREA.
-- **Wellness:** Sauna und Dampfbad, in vielen BLACK Clubs auch ein Pool. Welche Clubs einen Pool haben, zeigt Fitness First in einer eigenen Übersicht.
-- **Personal Training:** in BLACK Clubs buchbar.
+- **Wellness:** Sauna und Dampfbad, in vielen BLACK-Clubs auch ein Pool. Welche Clubs einen Pool haben, zeigt Fitness First in einer eigenen Übersicht.
+- **Personal Training:** in BLACK-Clubs buchbar.
 - **Trainertermin:** Laut Fitness First bekommst du zum Start und danach jedes Halbjahr einen Termin mit einer Trainerin oder einem Trainer, inklusive Trainingsplan.
 - **Kinderbetreuung, Outdoor Training und Pool:** in vielen Clubs. Was dein Club bietet, steht auf seiner Clubseite.
 
@@ -155,11 +155,11 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Mit 1 M
 
 <h2 id="kurse">Kurse</h2>
 
-Kurse sind bei RED ALL-IN und BLACK inklusive. Das Angebot ist groß: LES MILLS, HYROX, Yoga, Pilates, Indoor Cycling, Body and Mind, Zumba, Dance, Fitness-Boxen, Jumping Fitness, TRX und in Clubs mit Pool auch Aqua. Eine Stunde dauert meist 45 bis 60 Minuten. Welche Kurse dein Club anbietet, siehst du im Kursplan auf der Website.
+Kurse sind bei RED ALL-IN und BLACK inklusive. Das Angebot ist groß: LES MILLS, HYROX, Yoga, Pilates, Indoor-Cycling, Body and Mind, Zumba, Dance, Fitness-Boxen, Jumping Fitness, TRX und in Clubs mit Pool auch Aqua. Eine Stunde dauert meist 45 bis 60 Minuten. Welche Kurse dein Club anbietet, siehst du im Kursplan auf der Website.
 
 <h2 id="studenten">Studentenrabatt</h2>
 
-Studierende, Schüler:innen und Azubis bis einschließlich 25 Jahre zahlen einen niedrigeren Wochenpreis, in RED und in BLACK Clubs, und keine Anmeldegebühr. Als Nachweis lädst du deine Immatrikulationsbescheinigung, deinen Ausbildungsvertrag oder deinen Schülerausweis in der App oder im Mitgliederbereich hoch. Mehr Tipps: [Sport im Studium](/de/sport-im-studium/).
+Studierende, Schüler:innen und Azubis bis einschließlich 25 Jahre zahlen einen niedrigeren Wochenpreis, in RED- und in BLACK-Clubs, und keine Anmeldegebühr. Als Nachweis lädst du deine Immatrikulationsbescheinigung, deinen Ausbildungsvertrag oder deinen Schülerausweis in der App oder im Mitgliederbereich hoch. Mehr Tipps: [Sport im Studium](/de/sport-im-studium/).
 
 <h2 id="freunde">Freunde mitbringen</h2>
 
@@ -368,7 +368,7 @@ Fitness First rechnet pro Woche ab, nicht pro Monat. Der Preis hängt vom Club, 
 <details>
 <summary>Welche einmaligen Kosten kommen bei Fitness First dazu?</summary>
 
-Eine Startgebühr von 39 € und ein Trainingspaket von 39 €, danach alle 6 Monate ein Trainingspaket Update für 39 €. Im ersten Jahr sind das zusammen 117 €. In einigen Clubs kostet das Trainingspaket 49 €. In Aktionen entfällt manchmal die Startgebühr.
+Eine Startgebühr von 39 € und ein Trainingspaket von 39 €, danach alle 6 Monate ein Trainingspaket-Update für 39 €. Im ersten Jahr sind das zusammen 117 €. In einigen Clubs kostet das Trainingspaket 49 €. In Aktionen entfällt manchmal die Startgebühr.
 
 </details>
 
@@ -396,7 +396,7 @@ Ja. Du kannst online ein kostenloses Probetraining buchen, einlösbar in allen F
 <details>
 <summary>Was ist der Unterschied zwischen RED und BLACK?</summary>
 
-Mit RED trainierst du in allen Clubs, die kein BLACK Club sind. Mit BLACK trainierst du in allen Clubs. BLACK Clubs haben größere Wellnessbereiche, oft mit Pool, und Extras wie Handtücher und Getränke.
+Mit RED trainierst du in allen Clubs, die kein BLACK-Club sind. Mit BLACK trainierst du in allen Clubs. BLACK-Clubs haben größere Wellnessbereiche, oft mit Pool, und Extras wie Handtücher und Getränke.
 
 </details>
 

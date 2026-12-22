@@ -84,7 +84,7 @@ OP3 Studios in Rottingdean for reformer Pilates, Three Sixty Fitness in Shoreham
 
 <div class="sportfotos">
 <figure><img src="/img/foto/classpass-sport/yoga_01.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
-<figure><img src="/img/foto/classpass-sport/mat-pilates_01.jpg" alt="Mat pilates" width="640" height="427" loading="lazy"><figcaption>Mat pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_01.jpg" alt="Mat Pilates" width="640" height="427" loading="lazy"><figcaption>Mat Pilates</figcaption></figure>
 <figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_08.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Photos: ClassPass</span></span><figcaption>Gym</figcaption></figure>
 </div>
 
@@ -146,7 +146,7 @@ Yes. The Freedom Leisure centres in Withdean, Moulsecoomb and Portslade and the 
 <details>
 <summary>What happens to credits I don't use?</summary>
 
-Unused credits roll over for one month. If you don't use them that month, they expire.
+Unused credits roll over to the next month, up to the number of credits in your plan. They don't keep building up: anything above that expires.
 
 </details>
 

@@ -10,7 +10,7 @@ crumb: "Urban Sports Club et ClassPass"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Grimpeur dans une salle de bloc"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Grimpeur dans une salle de bloc"><span class="fotocredit">Photo : Pavel Danilyuk</span></div>
 
 Urban Sports Club et ClassPass sont deux pass sport : avec un seul abonnement, tu t’entraînes dans de nombreux studios et salles. Mais ils fonctionnent différemment. Avec Urban Sports Club, tu paies un prix fixe pour un nombre de check-ins. Avec ClassPass, tu reçois des crédits, et chaque cours coûte un certain nombre de crédits. Voici les différences côte à côte.
 
@@ -23,7 +23,7 @@ Urban Sports Club et ClassPass sont deux pass sport : avec un seul abonnement, t
 | **Combien de fois** | 4, 10, 14 ou 18 visites par mois | Autant que tes crédits le permettent |
 | **Résiliation** | Préavis de 3 jours | À tout moment, au moins 48 heures avant le renouvellement |
 | **Pause** | Abonnement mensuel : 1 à 6 mois | Souvent une pause gratuite de deux mois |
-| **À l’étranger** | 6 pays européens | Plus de 2 500 villes dans 31 pays |
+| **À l’étranger** | 7 pays européens | Plus de 2 500 villes dans 31 pays |
 
 <div class="fotobanner smal foto-gids-usc-2" role="img" aria-label="Cours collectif en studio"></div>
 
@@ -104,7 +104,7 @@ Les deux pass sont sans engagement. Si tu vas dans la même salle trois fois par
 <details open>
 <summary>Lequel est le moins cher, Urban Sports Club ou ClassPass ?</summary>
 
-Ça dépend de combien de fois et de ce que tu fais. Avec Urban Sports Club, tu paies à Paris 35 à 165 € par mois pour un nombre fixe de visites. Avec ClassPass, le prix dépend du nombre de crédits, et le nombre de crédits par cours varie. Fais le calcul avec ton nombre de séances par mois.
+Ça dépend de la fréquence de tes séances et de ce que tu fais. Avec Urban Sports Club, tu paies à Paris 35 à 165 € par mois pour un nombre fixe de visites. Avec ClassPass, le prix dépend du nombre de crédits, et le nombre de crédits par cours varie. Fais le calcul avec ton nombre de séances par mois.
 
 </details>
 

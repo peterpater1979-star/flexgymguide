@@ -80,16 +80,16 @@ Laut AGB gelten Karten an allen Standorten. Bei den Preisen unten ist oft ein be
 | **10er-Karte** | 17 € (Studierende 15 €) | 1 Jahr |
 | **Flatrate, 1 Jahr** | 69 € pro Monat | 12 Monate, unbegrenzt |
 
-<p class="klein">Eigene Rechnung aus den Preisen unten (Stand Dezember 2026, Studio Charlottenburg). Beim Starter Package gilt der Preis nur einmal und nur für 3 Stunden.</p>
+<p class="klein">Eigene Rechnung aus den Preisen oben (Stand Dezember 2026, Studio Charlottenburg). Beim Starter Package gilt der Preis nur einmal und nur für 3 Stunden.</p>
 
 <h2 id="jahr">Was zahlst du in einem Jahr?</h2>
 
 | Variante | Rechnung | 12 Monate |
 | --- | --- | --- |
-| **Open Membership, 1 Studio** | 12 mal 79 € | 948 € |
-| **Open Membership, alle Studios** | 12 mal 99 € | 1.188 € |
+| **Open Membership, 1 Studio** | 12 × 79 € | 948 € |
+| **Open Membership, alle Studios** | 12 × 99 € | 1.188 € |
 | **Flatrate 1 Jahr** | einmal 828 € | 828 € |
-| **Flatrate 6 Monate, zweimal** | 2 mal 474 € | 948 € |
+| **Flatrate 6 Monate, zweimal** | 2 × 474 € | 948 € |
 | **10 Stunden pro Jahr** | 10er-Karte | 170 € |
 
 <p class="klein">Bei der Membership zahlst du mindestens 6 Monate: 474 € für ein Studio, 594 € für alle Studios. Alle Preise ohne Extras und ohne Workshops.</p>
@@ -102,7 +102,7 @@ Laut AGB gelten Karten an allen Standorten. Bei den Preisen unten ist oft ein be
 | gehst ein- bis zweimal pro Woche | 10er-Karte, 1 Jahr gültig, und du musst nichts kündigen |
 | gehst dreimal pro Woche oder öfter | Flatrate mit 1 Jahr oder Open Membership |
 | trainierst in mehr als einem Studio | Open Membership für alle Studios (99 €) oder Karten, die laut AGB an allen Standorten gelten |
-| bist Studierende oder Student | 10er-Karte für 150 € |
+| studierst | 10er-Karte für 150 € |
 
 <h2 id="checkliste">Checkliste vor dem Kauf</h2>
 
@@ -114,8 +114,8 @@ Laut AGB gelten Karten an allen Standorten. Bei den Preisen unten ist oft ein be
 
 <h2 id="kuendigen">Kündigen und Stornieren</h2>
 
-- **Mitgliedschaft:** Die Open Membership hat 6 Monate Mindestlaufzeit. Wenn du nicht vor Ende der 6 Monate kündigst, verlängert sie sich automatisch um weitere 6 Monate. Du zahlst jeden Monat. Online gekauft kannst du sie online in den Membership-Details kündigen, oder per E-Mail an das jeweilige Studio. Eine genaue Frist haben wir nicht gefunden, frag deshalb vor dem Abschluss bei Open Studios nach.
-- **Widerruf:** Bei Online-Käufen kannst du als Verbraucher laut Eversport-Hinweis innerhalb von 14 Tagen widerrufen, wenn ein Widerrufsrecht gilt.
+- **Mitgliedschaft:** Die Open Membership hat 6 Monate Mindestlaufzeit. Wenn du nicht vor Ende der 6 Monate kündigst, verlängert sie sich automatisch um weitere 6 Monate. Du zahlst jeden Monat. Hast du sie online gekauft, kündigst du sie online in den Membership-Details oder per E-Mail an das jeweilige Studio. Eine genaue Frist haben wir nicht gefunden, frag deshalb vor dem Abschluss bei Open Studios nach.
+- **Widerruf:** Bei Online-Käufen kannst du als Verbraucher laut Eversports-Hinweis innerhalb von 14 Tagen widerrufen, wenn ein Widerrufsrecht gilt.
 - **Karten:** Eine Monatskarte gilt ab der ersten Nutzung für einen Monat, eine 5er-Karte für 5 Wochen und eine 10er-Karte für 10 Wochen. Danach verfällt die Karte, du musst also nicht kündigen. Die Gültigkeit lässt sich laut AGB nicht verlängern.
 - **Persönlich:** Karten gelten nur für eine Person und sind nicht übertragbar.
 - **Nicht erscheinen:** Bei Abbruch oder Nichtteilnahme gibt es laut AGB keine Rückerstattung.

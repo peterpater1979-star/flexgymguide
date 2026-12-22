@@ -51,7 +51,7 @@ The student plan includes what ALL-IN offers. Not sure yet? Book a free trial se
 
 <h2 id="drop-in">Drop-in classes and class packs</h2>
 
-Many yoga, pilates and boxing studios in Vienna sell single classes or packs of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
+Many yoga, Pilates and boxing studios in Vienna sell single classes or packs of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
 
 <h2 id="tips">Tips</h2>
 

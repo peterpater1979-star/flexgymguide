@@ -45,7 +45,7 @@ Se cancelares durante o período experimental, o cancelamento é imediato. Perde
 
 1. **Põe um lembrete** uns dias antes do fim, para decidires a tempo.
 2. **Reserva com antecedência.** As aulas populares enchem depressa, sobretudo ao fim do dia e ao fim de semana.
-3. **Experimenta tipos de aula diferentes**, como yoga, cycling, força e dança. Assim descobres o que te serve.
+3. **Experimenta tipos de aula diferentes**, como ioga, cycling, força e dança. Assim descobres o que te serve.
 4. **Aproveita bem a tua visita por estúdio.** Escolhe a aula que te desperta mais curiosidade.
 5. **Procura também fora do teu bairro.** Na app podes pesquisar por tipo de aula, avaliação e hora.
 

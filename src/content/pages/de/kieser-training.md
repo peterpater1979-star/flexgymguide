@@ -94,7 +94,7 @@ Kieser hat 113 Studios in Deutschland, in fast allen größeren Städten. In uns
 | [Köln](/de/koeln/) | 4: Braunsfeld, Deutz, Neustadt-Nord, Rodenkirchen |
 | [Leipzig](/de/leipzig/) | 1: Mitte |
 | [München](/de/muenchen/) | 7: Giesing, Haidhausen, Neuhausen, Pasing, Schwabing, Sendling, Trudering |
-| [Stuttgart](/de/stuttgart/) | 2: Mitte, Feuerbach, und 1 in Fellbach |
+| [Stuttgart](/de/stuttgart/) | 2: Mitte und Feuerbach, dazu 1 in Fellbach |
 
 <details class="meer-steden">
 <summary>Weitere 23 Städte anzeigen</summary>

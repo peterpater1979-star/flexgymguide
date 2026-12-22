@@ -23,7 +23,7 @@ En Alicante, ClassPass tiene sobre todo estudios de Pilates Reformer, en el cent
 
 ### ClassPass
 
-Sobre todo Pilates Reformer, en el centro, el PAU 1 y Sant Joan d’Alacant, con una suscripción de créditos. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
+Sobre todo Pilates Reformer, en el centro, el PAU 1 y Sant Joan d’Alacant, con una suscripción de créditos. Cancelas cuando quieras, y ahora puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-alicante">Prueba 1 mes gratis con 10 sesiones</a>

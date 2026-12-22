@@ -29,7 +29,7 @@ Te das de baja en Anytime Fitness con el formulario «Cancelar mi suscripción»
 2. **Rellena el formulario** «Cancelar mi suscripción» en la página de tu club, o pide la baja en el club.
 3. **Guarda la confirmación** y comprueba la fecha de fin.
 
-<h2 id="saber">Bueno saber</h2>
+<h2 id="saber">Conviene saber</h2>
 
 - ¿Te mudas a más de 16 km? Puedes pasar tu cuota a otro club de Anytime Fitness sin coste, en vez de darte de baja.
 - Por ley, la empresa tiene que dejarte dar de baja por la misma vía con la que te diste de alta: si te apuntaste en línea, también puedes darte de baja en línea.

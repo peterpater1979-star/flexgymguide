@@ -29,8 +29,8 @@ En Synergym todas las cuotas son sin permanencia. Te das de baja en el área de 
 
 1. **Entra en tu área de socios** en synergym.es. Synergym solo acepta la baja por ahí.
 2. **Pide la baja entre el día 1 y el 19** del mes. Así ya no pagas la cuota del mes siguiente, que se cobra el día 1.
-3. **Espera el email de confirmación.** Hasta que lo recibes, la baja no está confirmada.
-4. **Comprueba tu cuenta** y que no se cobra la cuota siguiente.
+3. **Espera el email de confirmación.** Hasta que lo recibas, la baja no está confirmada.
+4. **Comprueba en tu cuenta** que no se cobra la cuota siguiente.
 
 ¿Tienes la cuota trimestral? Ten en cuenta que pagas 3 meses juntos: pide la baja antes del siguiente periodo.
 
@@ -103,7 +103,7 @@ Con Club Unlimited o la cuota trimestral: 2,99 € el primer mes, 3,99 € el se
 <details>
 <summary>¿Qué pasa si pido la baja el día 20 o más tarde?</summary>
 
-Entonces llegas tarde para el mes siguiente: el día 1 se cobra todavía una cuota más, y la baja vale para el mes después. Por eso conviene pedirla entre el día 1 y el 19.
+Entonces llegas tarde para el mes siguiente: el día 1 se cobra todavía una cuota más, y la baja vale para el mes posterior. Por eso conviene pedirla entre el día 1 y el 19.
 
 </details>
 

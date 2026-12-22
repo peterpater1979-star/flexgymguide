@@ -25,7 +25,7 @@ La oferta de ClassPass en Marbella es más pequeña que en Málaga, pero variada
 
 ### ClassPass
 
-Yoga, pilates, fuerza y más con una sola suscripción de créditos, en estudios de toda la ciudad. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
+Yoga, pilates, fuerza y más con una sola suscripción de créditos, en estudios de toda la ciudad. Cancelas cuando quieras, y ahora puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-marbella">Prueba 1 mes gratis con 10 sesiones</a>
@@ -134,7 +134,7 @@ En el centro, la Milla de Oro, Nueva Andalucía y San Pedro Alcántara, y a lo l
 - Los créditos por clase dependen del estudio y de la hora. Las clases fuera de las horas punta suelen costar menos
 - La oferta es más pequeña: mira también los estudios de Málaga si vas a menudo
 - En Pilates Reformer casi siempre piden calcetines antideslizantes
-- Puedes pasar los créditos no usados al mes siguiente; si tampoco los usas, caducan
+- Los créditos que no usas pasan al mes siguiente, hasta el número de créditos de tu plan
 - Cancelas cuando quieras, antes de la fecha de renovación
 
 </details>

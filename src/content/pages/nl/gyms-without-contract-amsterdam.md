@@ -20,7 +20,7 @@ Amsterdam gives you plenty of choice if you want to train without a yearly contr
 | | Cancelling | Price | Good for |
 | --- | --- | --- | --- |
 | **ClassPass** | Any time, no notice period | From €19 a month (11 credits) | Variety at studios and gyms all over the city |
-| **Trainmore Flex** | Monthly | €74 to €114 per 4 weeks, depending on the club | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you often go more often too. For example at Koningin Wilhelminaplein: Flex €104, 1 year €84, 2 years €77 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
+| **Trainmore Flex** | Monthly | €74 to €114 per 4 weeks, depending on the club | Premium gym with group classes, for frequent training <details class="cel"><summary>Flex or contract?</summary>A 1-year contract is €20 per 4 weeks cheaper than Flex, 2 years €27. And once you're committed, you tend to go more often too. For example at Koningin Wilhelminaplein: Flex €104, 1 year €84, 2 years €77 per 4 weeks. A one-year contract saves you about €260 a year (13 periods of 4 weeks). <a href="#trainmore">All prices</a></details> |
 | **Basic-Fit Flex** | No minimum term, 4 weeks' notice | From €34.98 per 4 weeks, plus €19.99 joining fee | Cheap and frequent training, open 24/7 |
 | **SportCity Flex** | Monthly | €42.99 per 4 weeks at Lijnbaansgracht (City One), plus €9.99 joining fee; varies per club | Gym with group classes, day pass available |
 | **Saints & Stars Flex** | 4 weeks' notice | Gold €169 per 4 weeks, Premium €229; credits €15 to €20 per class | Boutique studio with small-group classes, four studios |
@@ -54,7 +54,7 @@ Trainmore is a premium gym chain with group classes and clubs in the city centre
 
 **A discount when you train more.** You get €1 off per workout, up to €28 per 4 weeks, also with Flex. At Bos en Lommer, for example, Flex with 3 workouts a week then costs €62 instead of €74. How it works: see [Gyms without a contract in the Netherlands](/nl/gyms-without-contract/#trainmore).
 
-With Flex you pay €29 one-off for the starter package; with a 2-year contract you don't. Students get a discount on every access level: at Bos en Lommer €67 with Flex and €47 with a 1-year contract. After a 1 or 2-year contract your membership continues at your own price and you can cancel it monthly. You cancel in the app; see [Cancelling Trainmore](/nl/cancel-trainmore/).
+With Flex you pay €29 one-off for the starter package; with a 2-year contract you don't. Students get a discount on every access level: at Bos en Lommer €67 with Flex and €47 with a 1-year contract. After a 1- or 2-year contract your membership continues at your own price and you can cancel it monthly. You cancel in the app; see [Cancelling Trainmore](/nl/cancel-trainmore/).
 
 <h2 id="basic-fit">Basic-Fit Flex: no minimum term</h2>
 
@@ -91,7 +91,7 @@ Vondelgym has three gyms in Amsterdam, in West, East and South (Zuidas), with a 
 
 <h2 id="big-gym">BigGym Flex: cancel every 4 weeks</h2>
 
-BigGym has a large gym in Amsterdam, with weights, cardio, a HYROX zone and group classes, and you can train at all 16 BigGyms in the Netherlands. Unlimited Flex costs €45 per 4 weeks and you cancel every 4 weeks, in the BigGym app. With a 1 to 3 year contract you pay €30 to €35. You also pay a one-off €10 activation fee. Want to try first? A day pass costs €10.
+BigGym has a large gym in Amsterdam, with weights, cardio, a HYROX zone and group classes, and you can train at all 16 BigGyms in the Netherlands. Unlimited Flex costs €45 per 4 weeks and you cancel every 4 weeks, in the BigGym app. With a 1- to 3-year contract you pay €30 to €35. You also pay a one-off €10 activation fee. Want to try first? A day pass costs €10.
 
 <p class="klein">More in <a href="/nl/big-gym/">Alles over BigGym</a> (in Dutch).</p>
 

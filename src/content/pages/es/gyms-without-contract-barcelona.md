@@ -57,7 +57,7 @@ Prices per 4 weeks. With Flex you pay a €19.99 joining fee on every plan. Grou
 
 <h2 id="drop-in">Drop-in classes and class cards</h2>
 
-Many yoga, pilates and boxing studios sell single classes or a card for a number of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
+Many yoga, Pilates and boxing studios sell single classes or a card for a number of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
 
 <h2 id="tips">Tips if you are new in Spain</h2>
 

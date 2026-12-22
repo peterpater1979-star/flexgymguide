@@ -11,7 +11,7 @@ kicker: "Fournisseur : salle de sport"
 
 <div class="fotobanner smal foto-gigafit" role="img" aria-label="Salle de sport"></div>
 
-Gigafit est un réseau français de salles de sport en franchise, surtout en Île-de-France et dans des villes moyennes. Tu as un plateau de musculation et de cardio, des poids libres, du cross training et des cours collectifs. Chaque club fixe ses propres prix : la plupart des formules sont avec engagement d’un an, et certains clubs proposent aussi une formule sans engagement.
+Gigafit est un réseau français de salles de sport en franchise, surtout en Île-de-France et dans des villes moyennes. Tu as un plateau de musculation et de cardio, des poids libres, du cross-training et des cours collectifs. Chaque club fixe ses propres prix : la plupart des formules sont avec engagement d’un an, et certains clubs proposent aussi une formule sans engagement.
 
 <h2 id="resume">En bref</h2>
 
@@ -93,7 +93,7 @@ Gigafit a aussi des clubs entre autres à Beauvais, Dreux, Guérande, Dinard et 
 
 <h2 id="resilier">Résilier</h2>
 
-- **Avec engagement** : tu restes engagé jusqu’à la fin de l’année. Pour partir plus tôt pour une raison de santé ou professionnelle, tu joins un justificatif, selon les conditions de ton contrat.
+- **Avec engagement** : tu restes engagé jusqu’à la fin de l’année. Si tu pars plus tôt pour une raison de santé ou professionnelle, tu joins un justificatif, selon les conditions de ton contrat.
 - **Comment** : avec le formulaire de résiliation en ligne sur le site de Gigafit, en choisissant ton club.
 - **À savoir** : le préavis dépend de ton contrat et de ton club. Demande-le à l’accueil avant de t’inscrire.
 

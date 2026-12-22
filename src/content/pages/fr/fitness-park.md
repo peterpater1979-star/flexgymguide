@@ -10,7 +10,7 @@ crumb: "Fitness Park"
 kicker: "Fournisseur : salle de sport"
 ---
 
-<div class="fotobanner smal foto-fitness-park" role="img" aria-label="Salle de sport"><span class="fotocredit">Foto: Scott Webb</span></div>
+<div class="fotobanner smal foto-fitness-park" role="img" aria-label="Salle de sport"><span class="fotocredit">Photo : Scott Webb</span></div>
 
 Fitness Park est une chaîne française de salles de sport, avec plus de 300 clubs en France et aussi des clubs en Espagne. Les clubs sont ouverts 7j/7 de 6h à 23h, et certains 24h/24. Tu choisis entre trois formules, avec ou sans engagement.
 
@@ -51,7 +51,7 @@ Ce que chaque formule comprend en plus est indiqué sur le site de Fitness Park.
 
 Le club est au 4 place de la Bastille (12e), en face de l’Opéra Bastille, ouvert 7j/7 de 6h à 23h. Fitness Park annonce plus de 1 300 m² d’équipements Technogym et Hammer Strength, avec un espace musculation, du cardio-training, une zone Hyrox et un espace boxing en libre accès. Trois studios vidéo complètent l’offre : Studio Athletic (renforcement en circuit), Studio Bike (indoor cycling) et Studio Bench. Avec engagement, la formule Classic coûte 30 € toutes les 4 semaines, plus 30 € d’adhésion et 9 € par an pour le renouvellement du matériel. Le site ne parle pas de vélos connectés pour Zwift.
 
-<div class="fotobanner smal foto-fitness-park-2" role="img" aria-label="Femme qui s'entraîne avec un disque dans une salle de sport"><span class="fotocredit">Foto: Viridiana Or</span></div>
+<div class="fotobanner smal foto-fitness-park-2" role="img" aria-label="Femme qui s'entraîne avec un disque dans une salle de sport"><span class="fotocredit">Photo : Viridiana Or</span></div>
 
 <h2 id="villes">Dans quelles villes ?</h2>
 
@@ -86,11 +86,11 @@ Tous les clubs sont sur [fitnesspark.fr/club](https://www.fitnesspark.fr/club/).
 <h3>Comment résilier</h3>
 
 1. **Vérifie ton contrat.** Avec ou sans engagement ? Tu le vois dans ton espace adhérent.
-2. **Envoie ta demande** via « Résilier mon abonnement » dans l'espace adhérent, ou par lettre recommandée avec accusé de réception à ton club.
+2. **Envoie ta demande** via « Résilier mon abonnement » dans l’espace adhérent, ou par lettre recommandée avec accusé de réception à ton club.
 3. **Compte le préavis.** Sans engagement, la résiliation prend effet 4 semaines après le prochain prélèvement, et une période de 4 semaines commencée est due en entier.
-4. **Garde la confirmation** jusqu'au dernier prélèvement.
+4. **Garde la confirmation** jusqu’au dernier prélèvement.
 
-Avec engagement : si tu n'envoies rien au moins 4 semaines avant la fin des 52 semaines, ton abonnement continue. Tu résilies ensuite comme sans engagement.
+Avec engagement : si tu n’envoies rien au moins 4 semaines avant la fin des 52 semaines, ton abonnement continue. Tu résilies ensuite comme sans engagement.
 
 <h2 id="choix">Fitness Park, Basic-Fit ou ClassPass ?</h2>
 

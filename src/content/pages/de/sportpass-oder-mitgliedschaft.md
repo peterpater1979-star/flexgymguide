@@ -25,7 +25,7 @@ Du kannst auf zwei Arten flexibel trainieren: mit einem Sportpass, der in vielen
 | **Kündigung** | 3 Tage vor der Verlängerung | Jederzeit | Online über das Kündigungsformular, die Frist hängt von der Mitgliedschaft ab | Mit Flex monatlich |
 | **Angebot** | Gyms, Yoga, Pilates, Boxen und mehr | Yoga, Pilates, Boxen, Spinning, Kraft, Gyms und mehr | Geräte, Kurse bei ALL-IN und BLACK, Wellness | Fitness und Kraft, Live-Kurse in teilnehmenden Studios |
 | **Standorte** | Über 17.200 Partnerstandorte | Studios in über 2.500 Städten | 218 Clubs in Deutschland, 12 in Österreich | Über 230 Studios |
-| **Länder** | 6 <details class="cel"><summary>Welche Länder?</summary>Belgien, Deutschland, Frankreich, Niederlande, Portugal und Spanien.</details> | 31 <details class="cel"><summary>Welche Länder?</summary><strong>Europa:</strong> Belgien, Dänemark, Deutschland, Finnland, Frankreich, Irland, Niederlande, Norwegen, Österreich, Portugal, Schweden, Schweiz, Spanien, Vereinigtes Königreich<br><strong>Nordamerika:</strong> Kanada, USA<br><strong>Südamerika:</strong> Brasilien, Chile<br><strong>Naher Osten:</strong> Katar, Kuwait, Vereinigte Arabische Emirate<br><strong>Asien:</strong> Hongkong, Indien, Indonesien, Japan, Malaysia, Philippinen, Singapur, Thailand<br><strong>Ozeanien:</strong> Australien, Neuseeland</details> | 2 <details class="cel"><summary>Welche Länder?</summary>Deutschland und Österreich.</details> | 3 <details class="cel"><summary>Welche Länder?</summary>Deutschland, Italien und Österreich.</details> |
+| **Länder** | 7 <details class="cel"><summary>Welche Länder?</summary>Belgien, Deutschland, Frankreich, Niederlande, Österreich, Portugal und Spanien.</details> | 31 <details class="cel"><summary>Welche Länder?</summary><strong>Europa:</strong> Belgien, Dänemark, Deutschland, Finnland, Frankreich, Irland, Niederlande, Norwegen, Österreich, Portugal, Schweden, Schweiz, Spanien, Vereinigtes Königreich<br><strong>Nordamerika:</strong> Kanada, USA<br><strong>Südamerika:</strong> Brasilien, Chile<br><strong>Naher Osten:</strong> Katar, Kuwait, Vereinigte Arabische Emirate<br><strong>Asien:</strong> Hongkong, Indien, Indonesien, Japan, Malaysia, Philippinen, Singapur, Thailand<br><strong>Ozeanien:</strong> Australien, Neuseeland</details> | 2 <details class="cel"><summary>Welche Länder?</summary>Deutschland und Österreich.</details> | 3 <details class="cel"><summary>Welche Länder?</summary>Deutschland, Italien und Österreich.</details> |
 | **Ausprobieren** | <a href="https://urbansportsclub.com/de/prices/berlin?duration=monthly">Monatlich kündbar →</a> | <a href="/go/classpass-de/?epi=fgg-de-sportpass-oder-mitgliedschaft">1 Monat gratis mit 10 Workouts →</a> | <a href="/go/fitness-first-de-probetraining/?clickref=fgg-de-sportpass-oder-mitgliedschaft-probe">Kostenloses Probetraining →</a> | <a href="https://www.mcfit.com/de/mitgliedschaft">Flex: monatlich kündbar →</a> |
 
 **Weitere Fitnessketten:** [FitX](/de/fitx/) · [clever fit](/de/clever-fit/) · [JOHN REED](/de/john-reed/) · [Basic-Fit](/de/basic-fit/) · [Kieser](/de/kieser-training/).
@@ -35,7 +35,7 @@ Du kannst auf zwei Arten flexibel trainieren: mit einem Sportpass, der in vielen
 Mit einem Sportpass zahlst du monatlich und bekommst Credits. Damit buchst du Kurse und Gym-Besuche in Studios, die mitmachen. In der einen Woche gehst du zum Yoga, in der nächsten zum Boxen am anderen Ende der Stadt.
 
 - Gut, wenn du Abwechslung magst oder noch nicht weißt, was dir Spaß macht
-- Gut bei ein- bis dreimal Training pro Woche
+- Gut bei ein bis drei Trainings pro Woche
 - Gut, wenn du oft reist oder zwischen zwei Städten pendelst
 - Beliebte Kurse zu Stoßzeiten kosten mehr Credits
 
@@ -45,7 +45,7 @@ Mit einem Sportpass zahlst du monatlich und bekommst Credits. Damit buchst du Ku
 
 Mit einer Mitgliedschaft bei einer Fitnessstudiokette zahlst du einen festen Monatsbeitrag und trainierst so oft du willst. Je nach Mitgliedschaft in einem Club oder in allen Clubs der Kette. Viele Ketten bieten auch Kurse und Wellness an.
 
-- Gut bei dreimal Training pro Woche oder öfter
+- Gut bei drei Trainings pro Woche oder mehr
 - Gut, wenn du eine feste Routine an einem Ort magst
 - Pro Besuch oft günstiger, wenn du oft gehst
 - Prüfe Vertragslaufzeit und Kündigungsfrist vor dem Abschluss

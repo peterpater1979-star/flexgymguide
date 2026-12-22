@@ -21,7 +21,7 @@ You cancel Trainmore in the Trainmore app or through the online contact form. Th
 | --- | --- |
 | **Where** | Online only: in the Trainmore app or through the contact form on the website |
 | **Notice period** | One month |
-| **1 or 2-year contract** | Cancel for the end of the term; after that at any time, with one month's notice |
+| **1- or 2-year contract** | Cancel for the end of the term; after that at any time, with one month's notice |
 | **Flex** | Cancel monthly |
 | **Cooling-off period** | 14 days after signing up, free of charge |
 | **Stopping early** | Only by paying the rest of your contract |
@@ -54,7 +54,7 @@ If Trainmore raises its prices, you hear about it 30 days in advance by email or
 
 Stopping because you don't want to be tied down anymore, or because you want more variety? These options have no long contract:
 
-- **Simply stay after your contract:** after a 1 or 2-year contract your membership continues at your own rate and you can cancel any month, with one month's notice. You don't need to switch to Flex, which costs more.
+- **Simply stay after your contract:** after a 1- or 2-year contract your membership continues at your own rate and you can cancel any month, with one month's notice. You don't need to switch to Flex, which costs more.
 - **Monthly gyms in your city:** see the overviews for [Amsterdam](/nl/gyms-without-contract-amsterdam/), [Rotterdam](/nl/gyms-without-contract-rotterdam/), [The Hague](/nl/gyms-without-contract-the-hague/), [Utrecht](/nl/gyms-without-contract-utrecht/), [Eindhoven](/nl/gyms-without-contract-eindhoven/), [Groningen](/nl/gyms-without-contract-groningen/) and [Haarlem](/nl/gyms-without-contract-haarlem/).
 
 ## Frequently asked questions

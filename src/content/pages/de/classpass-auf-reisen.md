@@ -57,7 +57,7 @@ Das heißt nicht, dass dein Urlaub teurer wird. Du buchst im Ausland mit den Cre
 
 1. **Schau dein Guthaben an.** Teile es durch die Wochen bis zum Ende deines Abozeitraums. So siehst du, wie viele Credits pro Woche frei sind.
 2. **Suche dein Reiseziel schon zu Hause** und notiere dir zwei oder drei Kurse mit ihrem Preis in Credits.
-3. **Rechne einen Puffer ein.** Beliebte Kurse am Abend sind oft teurer als ruhige am Vormittag; dann bleiben dir mehr Credits für weitere Besuche.
+3. **Rechne einen Puffer ein.** Beliebte Kurse am Abend sind oft teurer als ruhige am Vormittag. Wählst du ruhigere Zeiten, bleiben dir mehr Credits für weitere Besuche.
 4. **Sieh nach, was nicht verbraucht wird.** Ungenutzte Credits gehen im Rahmen deines Abos in den nächsten Monat über.
 
 <h2 id="zielorte">Passende Ziele für den Einstieg</h2>

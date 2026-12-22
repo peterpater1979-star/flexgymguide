@@ -10,7 +10,7 @@ crumb: "Braunschweig"
 kicker: "Stadtguide Braunschweig"
 ---
 
-In Braunschweig trainierst du bei Fitness First in 1 Club. Außerdem findest du hier Urban Sports Club, EASYFITNESS und Kieser. Wie du ohne langen Vertrag flexibel bleibst, zeigt dieser Überblick. Hier siehst du, was zu dir passt.
+In Braunschweig trainierst du bei Fitness First in 1 Club. Außerdem findest du hier Urban Sports Club, EASYFITNESS und Kieser. Wie du ohne langen Vertrag flexibel bleibst, zeigt dieser Überblick.
 
 <h2 id="blick">Auf einen Blick</h2>
 
@@ -103,7 +103,7 @@ EASYFITNESS hat in Braunschweig 2 Studios: Münchenstraße und Lamme. Ab 29,99 �
 
 <h2 id="fitness-first-clubs">Fitness First in Braunschweig</h2>
 
-Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 1 Club in Braunschweig. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Jeder Club ist ein RED oder BLACK Club; was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 1 Club in Braunschweig. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Jeder Club ist ein RED- oder BLACK-Club; was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 | Club und Kategorie | Adresse |
 | --- | --- |

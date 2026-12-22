@@ -64,7 +64,7 @@ Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Neder
 
 ### Trainmore
 
-Eigen clubs met gym en groepslessen: 3 in Utrecht, 53 in heel Nederland. Bij Muntgebouw vanaf € 72 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar. Met een contract krijg je € 1 korting per workout.
+Eigen clubs met gym en groepslessen: 3 in Utrecht, 56 in heel Nederland. Bij Muntgebouw vanaf € 72 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar. Je krijgt € 1 korting per workout, ook met Flex.
 
 [Bekijk Trainmore](/nl/trainmore/)
 
@@ -104,7 +104,7 @@ BigGym heeft in Utrecht een grote gym aan de Proostwetering, met kracht, cardio,
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutiquestudio</span></div>
 
 <h3>Rostudios</h3>
 

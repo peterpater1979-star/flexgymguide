@@ -48,7 +48,7 @@ ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credi
 ### Credits
 
 - Het aantal credits per les verschilt per studio en tijdstip. Een les op een populair tijdstip kan meer credits kosten
-- Ongebruikte credits van een maand kun je één maand doorschuiven. Gebruik je ze dan nog niet, dan vervallen ze
+- Ongebruikte credits gaan mee naar de volgende maand, tot het aantal credits van je abonnement. Opsparen gaat niet: wat daarboven komt, vervalt
 
 </div>
 
@@ -179,8 +179,8 @@ Met de gratis proefperiode kun je ClassPass eerst testen. Zeg je in die periode 
 - **Automatische verlenging:** na de proefperiode betaal je elke maand. ClassPass stuurt je vóór het einde van de proefperiode een herinnering per mail. Wil je niet door, zeg dan vóór die datum op.
 - **Minder plekken in de proefperiode:** sommige lessen hebben minder plekken voor proefleden.
 - **Te laat afzeggen kost geld:** zeg je later af dan 12 uur voor de les (of de grens van de studio), of kom je niet, dan betaal je kosten.
-- **Credits schuiven beperkt door:** ongebruikte credits gaan één maand mee, daarna vervallen ze.
-- **Kijk na een paar weken naar je abonnement:** houd je credits over, kies dan een kleiner abonnement; kom je tekort, dan is een groter voordeliger per credit. Wisselen kan wanneer je wilt.
+- **Credits schuiven beperkt door:** ongebruikte credits gaan mee naar de volgende maand, tot het aantal credits van je abonnement. Wat daarboven komt, vervalt.
+- **Kijk na een paar weken naar je abonnement:** houd je credits over, kies dan een kleiner abonnement; kom je tekort, dan is een groter abonnement voordeliger per credit. Wisselen kan wanneer je wilt.
 
 ## Veelgestelde vragen
 
@@ -208,7 +208,7 @@ Ja, ClassPass heeft geen opzegtermijn. Zeg op vóór je volgende verlengingsdatu
 <details>
 <summary>Wat gebeurt er met credits die ik niet gebruik?</summary>
 
-Ongebruikte credits kun je één maand doorschuiven. Gebruik je ze in die maand nog niet, dan vervallen ze.
+Ongebruikte credits gaan mee naar de volgende maand, tot het aantal credits van je abonnement. Opsparen gaat niet: wat daarboven komt, vervalt.
 
 </details>
 

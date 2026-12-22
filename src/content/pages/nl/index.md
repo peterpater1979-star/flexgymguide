@@ -120,7 +120,7 @@ Voordelige sportschoolketen met ongeveer 250 clubs in Nederland, veel daarvan da
 
 ### Trainmore
 
-Een lidmaatschap met gym en groepslessen in 53 clubs in heel Nederland. Met een contract krijg je €1 korting per workout, dus hoe vaker je gaat, hoe minder je betaalt.
+Een lidmaatschap met gym en groepslessen in 56 clubs in heel Nederland. Je krijgt € 1 korting per workout, ook met Flex, dus hoe vaker je gaat, hoe minder je betaalt.
 
 
 <div class="infoblok">
@@ -189,11 +189,11 @@ Kleine sportscholen die dag en nacht open zijn, onder meer in Amsterdam, Rotterd
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios"><span>Boutiquestudio</span></div>
 
 ### Rostudios
 
-Indoor cycling (Rocycle) en reformer (Roform) in Amsterdam, Rotterdam, Den Haag, Utrecht en Groningen. Unlimited € 79 per maand, of per les.
+Indoor cycling (Rocycle) en reformer (Roform) in Amsterdam, Rotterdam, Den Haag, Utrecht en Groningen. Unlimited € 79 per 28 dagen, of per les.
 
 
 <div class="infoblok">
@@ -392,7 +392,7 @@ Mis je nog iets? Via deze links zoek je direct bij Decathlon:
 <details open>
 <summary>Wat kost ClassPass in Nederland?</summary>
 
-Dat hangt af van het aantal credits per maand. Het kleinste abonnement kost €19 per maand voor 11 credits, het grootste €199 voor 140 credits (oktober 2026). Controleer de actuele prijzen bij ClassPass.
+Dat hangt af van het aantal credits per maand. Het kleinste abonnement kost € 19 per maand voor 11 credits, het grootste € 199 voor 140 credits (oktober 2026). Controleer de actuele prijzen bij ClassPass.
 
 </details>
 

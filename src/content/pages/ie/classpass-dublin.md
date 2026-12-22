@@ -76,7 +76,7 @@ TRIB3 in Beacon South Quarter and Cherrywood, hot yoga at 360 Hot Yoga, HIIT at 
 
 <div class="sportfotos">
 <figure><img src="/img/foto/classpass-sport/hiit_01.jpg" alt="HIIT" width="640" height="427" loading="lazy"><figcaption>HIIT</figcaption></figure>
-<figure><img src="/img/foto/classpass-sport/reformer_05.jpg" alt="Reformer pilates" width="640" height="427" loading="lazy"><figcaption>Reformer pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_05.jpg" alt="Reformer Pilates" width="640" height="427" loading="lazy"><figcaption>Reformer Pilates</figcaption></figure>
 <figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_05.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Photos: ClassPass</span></span><figcaption>Gym</figcaption></figure>
 </div>
 

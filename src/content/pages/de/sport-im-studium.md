@@ -24,7 +24,7 @@ Im Studium willst du Sport machen, ohne viel Geld auszugeben und ohne dich lange
 
 <h2 id="instelling">Hochschulsport</h2>
 
-Viele Universitäten und Hochschulen haben ein eigenes Sportangebot. Als Studierende:r zahlst du dort oft wenig pro Semester, für Kurse, einen Fitnessraum und oft auch Mannschaftssport. Schau auf der Website deiner Hochschule, was es gibt. Der Nachteil: Du bist an die Orte und Zeiten dieses Angebots gebunden.
+Viele Universitäten und Hochschulen haben ein eigenes Sportangebot. Im Studium zahlst du dort oft wenig pro Semester, für Kurse, einen Fitnessraum und oft auch Mannschaftssport. Schau auf der Website deiner Hochschule, was es gibt. Der Nachteil: Du bist an die Orte und Zeiten dieses Angebots gebunden.
 
 <h2 id="budget">Discount-Fitnessstudio</h2>
 

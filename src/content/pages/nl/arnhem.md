@@ -126,10 +126,10 @@ Basic-Fit is een voordelige sportschoolketen met meer dan 250 clubs in Nederland
 
 <h2 id="proberen">ClassPass proberen in Arnhem</h2>
 
-Nieuw bij ClassPass? Je begint met een maand gratis en 10 work-outs.
+Nieuw bij ClassPass? Je begint met een maand gratis en 10 workouts.
 
 1. **Meld je aan.** Bij het aanmelden zie je het proefaanbod.
-2. **Boek je work-outs.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld boksen bij YOU The Gym, aerial bij Aerial Studio en yoga bij Room4 Yoga in Velp.
+2. **Boek je workouts.** Je kunt elke studio of sportschool één keer bezoeken, bijvoorbeeld boksen bij YOU The Gym, aerial bij Aerial Studio en yoga bij Room4 Yoga in Velp.
 3. **Annuleer op tijd.** Annuleer je te laat of kom je niet opdagen, dan betaal je de gewone kosten, ook in de proefperiode.
 4. **Aan het einde** krijg je een herinnering per mail. Zeg je niet op, dan ga je over op het standaardabonnement in Arnhem: 40 credits voor € 59 per maand.
 
@@ -147,7 +147,7 @@ Ja. Je kunt je credits ook gebruiken in andere Nederlandse steden, zoals Utrecht
 <details>
 <summary>Ik woon in Velp, Oosterbeek of Duiven. Is dit ook iets voor mij?</summary>
 
-Ja. Met ClassPass is er yoga bij Room4 Yoga in Velp en bij Life-Force Yoga in Westervoort, vlak bij Duiven. Daarnaast zijn de studio's en Basic-Fit-clubs in Arnhem goed bereikbaar. Met ClassPass kun je daarnaast ook in andere steden sporten.
+Ja. Met ClassPass is er yoga bij Room4 Yoga in Velp en bij Life-Force Yoga in Westervoort, vlak bij Duiven. Daarnaast zijn de studio's en Basic-Fit-clubs in Arnhem goed bereikbaar. Met ClassPass kun je bovendien in andere steden sporten.
 
 </details>
 

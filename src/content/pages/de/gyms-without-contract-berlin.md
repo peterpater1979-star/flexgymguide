@@ -60,7 +60,7 @@ Without a minimum term you also pay a startup fee (€39) and a training package
 
 With ClassPass you get credits every month for classes and gym visits at studios all over Berlin, from Kreuzberg to Charlottenburg. You are not tied down: you cancel whenever you want and keep training until the end of your month.
 
-Most studios are in Mitte, Prenzlauer Berg, Kreuzberg, Friedrichshain and Charlottenburg, from Lagree and reformer pilates to boxing, rowing and indoor cycling. A selection per district is on [ClassPass in Berlin](/de/classpass-berlin/) (in German).
+Most studios are in Mitte, Prenzlauer Berg, Kreuzberg, Friedrichshain and Charlottenburg, from Lagree and reformer Pilates to boxing, rowing and indoor cycling. A selection per district is on [ClassPass in Berlin](/de/classpass-berlin/) (in German).
 
 - **Plans in Berlin:** the standard plan is 42 credits for €59 a month. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
 - **Try it first:** one month free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
@@ -109,13 +109,13 @@ Urban Sports Club is also available in Berlin. You pay a fixed price per month a
 
 <h2 id="mcfit">McFit Flex: cancel monthly</h2>
 
-McFit has several gyms in Berlin. With Flex you pay €49.90 a month and cancel monthly; with a 12 or 24-month contract it is cheaper. Prices and the first-month fee are explained in [Gyms without a contract in Germany](/de/gyms-without-contract/#mcfit).
+McFit has several gyms in Berlin. With Flex you pay €49.90 a month and cancel monthly; with a 12- or 24-month contract it is cheaper. Prices and the first-month fee are explained in [Gyms without a contract in Germany](/de/gyms-without-contract/#mcfit).
 
 <h2 id="other">Other gyms in Berlin with a flexible plan</h2>
 
 - **FitX:** more than ten gyms, €29 a month, cancel monthly, plus a €29 joining fee.
 - **JOHN REED:** several clubs, Flex from €60 to €80 a month, cancel monthly.
-- **Basic-Fit:** several clubs, Flex €34.98 per 4 weeks (€9.99 more than the yearly contract), 4 weeks notice, plus a €19.99 joining fee.
+- **Basic-Fit:** several clubs, Flex €34.98 per 4 weeks (€9.99 more than the yearly contract), 4 weeks' notice, plus a €19.99 joining fee.
 - **clever fit:** several gyms, most with a monthly plan.
 - **Holmes Place:** 6 premium clubs in Berlin; shortest minimum term 6 months (Flexi Premium, on average €145.72 to €175.70 a month), then monthly.
 
@@ -141,7 +141,7 @@ Without a term you pay more per month; with a term you pay the full term, even i
 | are in Berlin for a semester or a few months | ClassPass, or Fitness First with a 1-month term |
 | mainly want cheap gym access | FitX or McFit Flex |
 | want gym, classes and other sports all over the city | Urban Sports Club Classic |
-| want boutique classes like reformer pilates, Lagree or indoor cycling | ClassPass |
+| want boutique classes like reformer Pilates, Lagree or indoor cycling | ClassPass |
 | want a premium gym with pool, sauna and lots of classes | Fitness First BLACK at Gendarmenmarkt |
 | are a student | Fitness First student rate: €12.90 per week without a minimum term at the RED club in Schöneberg |
 

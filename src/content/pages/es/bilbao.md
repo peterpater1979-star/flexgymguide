@@ -22,7 +22,7 @@ Bilbao tiene una oferta más pequeña en ClassPass, sobre todo en Abando y el En
 
 ### ClassPass
 
-Fuerza, entrenamiento funcional, Pilates, barre y fitboxing, sobre todo en Abando y el Ensanche, con una suscripción de créditos. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
+Fuerza, entrenamiento funcional, Pilates, barre y fitboxing, sobre todo en Abando y el Ensanche, con una suscripción de créditos. Cancelas cuando quieras, y ahora puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-bilbao">Prueba 1 mes gratis con 10 sesiones</a>

@@ -122,7 +122,7 @@ Seven clubs in Dublin, Cork, Ashbourne, Drogheda and Naas, most with a pool. €
 <ul>
 <li>Good if you want to train at any hour</li>
 <li>Prices differ per gym</li>
-<li>Monthly: 30 days’ notice</li>
+<li>Monthly: 30 days' notice</li>
 </ul>
 </div>
 
@@ -145,7 +145,7 @@ Six health clubs in Dublin with pools and group classes included. One Global mem
 <ul>
 <li>Good if you want a pool and classes in one place</li>
 <li>Prices not published online</li>
-<li>Minimum term, then 60 days’ notice</li>
+<li>Minimum term, then 60 days' notice</li>
 </ul>
 </div>
 

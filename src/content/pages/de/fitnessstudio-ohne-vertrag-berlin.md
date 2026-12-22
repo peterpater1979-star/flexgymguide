@@ -24,7 +24,7 @@ Neu in Berlin, nur für ein Semester hier oder einfach keine Lust auf zwei Jahre
 | **McFit Flex** | Monatlich | 49,90 € im Monat, im ersten Monat 88,90 € | Günstig und oft trainieren |
 | **Einzelstunde oder 10er-Karte** | Nicht nötig | Je nach Studio | Ab und zu ein Kurs in deinem Lieblingsstudio |
 
-<p class="klein">Preise von Dezember 2026. ClassPass: Standort Berlin. Fitness First: Clubs Schöneberg (RED) und Gendarmenmarkt (BLACK). Urban Sports Club: monatliche Mitgliedschaft Berlin. McFit: Preise auf mcfit.com. Prüfe den aktuellen Preis immer beim Anbieter.</p>
+<p class="klein">Preise vom Dezember 2026. ClassPass: Standort Berlin. Fitness First: Clubs Schöneberg (RED) und Gendarmenmarkt (BLACK). Urban Sports Club: monatliche Mitgliedschaft Berlin. McFit: Preise auf mcfit.com. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 
 <h2 id="jahr">Was du in einem Jahr bezahlst</h2>
 
@@ -87,7 +87,7 @@ Bei jeder Laufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED
 
 <h2 id="urban-sports-club">Urban Sports Club: monatlich kündbar</h2>
 
-Urban Sports Club kommt aus Berlin. Mit einem festen Preis pro Monat checkst du in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft kündigst du monatlich.
+Urban Sports Club kommt aus Berlin. Mit einem festen Preis pro Monat checkst du in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft ist monatlich kündbar.
 
 | Mitgliedschaft | Pro Monat | Check-ins |
 | --- | --- | --- |
@@ -121,7 +121,7 @@ McFit hat mehrere Studios in Berlin. Mit Flex zahlst du 49,90 € im Monat und k
 | Du … | Dann passt am besten |
 | --- | --- |
 | bist nur für ein Semester oder ein paar Monate in Berlin | ClassPass oder Fitness First mit 1 Monat Laufzeit |
-| willst vor allem günstig an Geräte | FitX oder McFit Flex |
+| willst vor allem günstig an Geräten trainieren | FitX oder McFit Flex |
 | willst Gym, Kurse und andere Sportarten in der ganzen Stadt | Urban Sports Club Classic |
 | willst Boutique-Kurse wie Reformer-Pilates, Lagree oder Indoor-Cycling | ClassPass |
 | willst ein Premium-Studio mit Pool, Sauna und vielen Kursen | Fitness First BLACK am Gendarmenmarkt |
@@ -130,9 +130,9 @@ McFit hat mehrere Studios in Berlin. Mit Flex zahlst du 49,90 € im Monat und k
 <h3>Bevor du dich anmeldest</h3>
 
 - Frag nach allen einmaligen Gebühren (Anmeldung, Startgebühr, Trainingspaket, Chip oder Karte).
-- Lies die Kündigungsfrist: "monatlich kündbar" heißt oft einen Monat Frist.
+- Lies die Kündigungsfrist: „monatlich kündbar“ heißt oft einen Monat Frist.
 - Frag, ob du pausieren kannst, zum Beispiel für ein Auslandssemester.
-- Trainier zuerst probe, am besten zu der Uhrzeit, zu der du später gehst.
+- Mach zuerst ein Probetraining, am besten zu der Uhrzeit, zu der du später trainieren willst.
 - Rechne nach: Gehst du dreimal pro Woche oder öfter ins selbe Studio, ist eine längere Laufzeit meist günstiger.
 
 ## Häufige Fragen

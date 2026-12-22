@@ -56,7 +56,7 @@ Sim, em muitos casos. Quando começas a cancelar, o ClassPass oferece muitas vez
 
 Não vês esta oferta? Pede uma pausa por chat, por exemplo depois de uma lesão. O ClassPass decide caso a caso.
 
-Tens só menos tempo durante uns tempos? Um plano mais pequeno costuma ser mais simples: mudas tu mesmo, e começa na tua próxima data de renovação.
+Tens menos tempo durante uma temporada? Um plano mais pequeno costuma ser mais simples: mudas tu mesmo, e começa na tua próxima data de renovação.
 
 <h2 id="antes">Antes de cancelar</h2>
 

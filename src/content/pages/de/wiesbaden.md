@@ -154,7 +154,7 @@ In Wiesbaden hat AG Medical Fitness 2 Studios: Delkenheim und Mainz-Kostheim. Mo
 
 <h2 id="fitness-first-clubs">Fitness First in Wiesbaden</h2>
 
-Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 2 Clubs in Wiesbaden. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Ob ein Club ein RED oder BLACK Club ist und was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 2 Clubs in Wiesbaden. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Ob ein Club ein RED- oder BLACK-Club ist und was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 | Club | Adresse |
 | --- | --- |

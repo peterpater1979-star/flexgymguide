@@ -12,7 +12,7 @@ kicker: "Guide the UK"
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Gym"></div>
 
-Don’t want to be tied to one gym for a year? In the UK you can also train with a membership you cancel any time, or only pay when you go. These are your options.
+Don't want to be tied to one gym for a year? In the UK you can also train with a membership you cancel any time, or only pay when you go. These are your options.
 
 <h2 id="kort">In short</h2>
 
@@ -21,7 +21,7 @@ Don’t want to be tied to one gym for a year? In the UK you can also train with
 | **ClassPass** | Anytime, before your renewal date | For example 36 credits for £49 a month; varies by city | Variety at studios in your city |
 | **PureGym** | At least 4 working days before your next payment | From £18.99 a month (Off-Peak), plus a joining fee from £10 | Training often for little money, mostly 24/7 |
 | **The Gym Group** | At least four working days before your next payment | Budget prices that vary by gym | Training on a budget, classes included |
-| **Fitness First** | Minimum term from 1 month, one calendar month’s notice | Varies by club and membership tier | Gym with classes, 17 clubs in London |
+| **Fitness First** | Minimum term from 1 month, one calendar month's notice | Varies by club and membership tier | Gym with classes, 17 clubs in London |
 | **Single classes or class packs** | Not needed | Depends on the studio | A class now and then at your favourite studio |
 
 <p class="klein">Prices from October and November 2026, taken from our pages about each provider. Prices can differ per gym. Always check the current price with the provider.</p>
@@ -61,7 +61,7 @@ Fitness First has 25 clubs, 17 of them in London. The shortest minimum term is 1
 <h2 id="letop">What to watch out for</h2>
 
 - **Joining fees.** Many gyms charge a one-off fee, also without a contract.
-- **Notice.** “No contract” doesn’t always mean you can stop the same day: check how far ahead you need to cancel.
+- **Notice.** "No contract" doesn't always mean you can stop the same day: check how far ahead you need to cancel.
 - **How often you go.** If you train three times a week or more at the same place, a cheap gym usually works out cheaper per visit than a pass. If you want variety, a pass suits you better.
 
 ## Frequently asked questions
@@ -76,7 +76,7 @@ Yes. ClassPass, PureGym, The Gym Group and Fitness First have options without a 
 <details>
 <summary>Can I combine ClassPass and a gym?</summary>
 
-Yes. Many people train at a budget gym and use ClassPass now and then for a class their gym doesn’t offer.
+Yes. Many people train at a budget gym and use ClassPass now and then for a class their gym doesn't offer.
 
 </details>
 

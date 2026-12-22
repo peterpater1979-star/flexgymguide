@@ -56,7 +56,7 @@ Ce que chaque club propose exactement est indiqué sur la page du club.
 | Ville | Clubs |
 | --- | --- |
 | [Paris](/fr/paris/) | Porte Maillot (17e), République (11e) |
-| [Lyon](/fr/lyon/) | Confluence, Vendôme, Gambetta, et autour de Lyon Villeurbanne Gratte-Ciel et Tassin la Demi-Lune |
+| [Lyon](/fr/lyon/) | Confluence, Vendôme, Gambetta, et autour de Lyon Villeurbanne Gratte-Ciel et Tassin-la-Demi-Lune |
 | [Marseille](/fr/marseille/) | Prado |
 | [Aix-en-Provence](/fr/aix-en-provence/) | Centre (rue Gontard) |
 | [Nantes](/fr/nantes/) | Cité des Congrès |
@@ -73,9 +73,9 @@ Les deux clubs parisiens sont ouverts 7j/7, du lundi au vendredi de 7h à 22h et
 
 <h2 id="resilier">Comment résilier</h2>
 
-1. **Vérifie la date de fin** dans les conditions générales de vente, ou demande-la à l'accueil.
-2. **Résilie à l'accueil** de ton club, ou envoie une lettre recommandée avec accusé de réception à ton club.
-3. **Garde une preuve :** l'accusé de réception, ou une confirmation écrite de l'accueil.
+1. **Vérifie la date de fin** dans les conditions générales de vente, ou demande-la à l’accueil.
+2. **Résilie à l’accueil** de ton club, ou envoie une lettre recommandée avec accusé de réception à ton club.
+3. **Garde une preuve :** l’accusé de réception, ou une confirmation écrite de l’accueil.
 
 <h2 id="choix">WellNess Sport Club, Keepcool ou ClassPass ?</h2>
 

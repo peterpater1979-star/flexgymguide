@@ -1,7 +1,7 @@
 ---
 title: "Saints & Stars: lidmaatschap, credits en studio's in Amsterdam"
 path: "/nl/saints-stars/"
-description: "Saints & Stars in Amsterdam: vier boutique studio's met HIIT, boksen, spinning, yoga en reformer, Gold of Premium, Flex of jaarlid en opzeggen."
+description: "Saints & Stars in Amsterdam: vier boutiquestudio's met HIIT, boksen, spinning, yoga en reformer, Gold of Premium, Flex of jaarlid en opzeggen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"
@@ -11,13 +11,13 @@ kicker: "Aanbieder: boutique studio"
 
 <div class="fotobanner smal foto-saints-stars" role="img" aria-label="Sportschool"></div>
 
-Saints & Stars is een boutique fitnessstudio met vier vestigingen in Amsterdam. Je doet lessen in kleine groepen: HIIT, boksen, spinning, kracht, Hyrox-training, yoga, sculpt en reformer pilates, en in sommige studio's train je ook zelf in de open gym. Je kiest een lidmaatschap per 4 weken, of je koopt credits en betaalt per les.
+Saints & Stars is een boutiquestudio met vier vestigingen in Amsterdam. Je doet lessen in kleine groepen: HIIT, boksen, spinning, kracht, HYROX-training, yoga, sculpt en reformer pilates, en in sommige studio's train je ook zelf in de open gym. Je kiest een lidmaatschap per 4 weken, of je koopt credits en betaalt per les.
 
 <h2 id="kort">In het kort</h2>
 
 | | Saints & Stars |
 | --- | --- |
-| **Soort** | Boutique studio met groepslessen en open gym |
+| **Soort** | Boutiquestudio met groepslessen en open gym |
 | **Studio's** | Vier in Amsterdam: City (Leidseplein), Oud-West, Oud-Zuid en De Pijp |
 | **Lidmaatschap** | Gold € 139 of Premium € 199 per 4 weken met een jaarlidmaatschap |
 | **Zonder contract** | <span class="ja" aria-hidden="true">✓</span> Flex: € 30 per 4 weken meer, 4 weken opzegtermijn |
@@ -81,7 +81,7 @@ De studio's zijn elke dag open, doordeweeks meestal van 6 of 7 uur 's ochtends t
 
 ### Saints & Stars
 
-Handig als je meerdere keren per week lessen in kleine groepen wilt, op een vaste plek, en het budget hebt voor een boutique studio.
+Handig als je meerdere keren per week lessen in kleine groepen wilt, op een vaste plek, en het budget hebt voor een boutiquestudio.
 
 </div>
 

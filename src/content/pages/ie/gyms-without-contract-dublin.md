@@ -81,7 +81,7 @@ For a stay of a week or more, the BD Gyms monthly membership is usually the chea
 
 <h2 id="drop-in">Drop-in classes and class packs</h2>
 
-Many yoga, pilates and boxing studios sell single classes or a pack of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
+Many yoga, Pilates and boxing studios sell single classes or a pack of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
 
 <h2 id="tips">What to watch for</h2>
 

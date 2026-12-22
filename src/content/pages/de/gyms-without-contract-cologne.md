@@ -72,7 +72,7 @@ Urban Sports Club is also available in Cologne. You pay a fixed price per month 
 
 <h2 id="mcfit">McFit Flex: cancel monthly</h2>
 
-McFit has several gyms in Cologne. With Flex you pay €49.90 a month and cancel monthly; with a 12 or 24-month contract it is cheaper. Prices and the first-month fee are explained in [Gyms without a contract in Germany](/de/gyms-without-contract/#mcfit).
+McFit has several gyms in Cologne. With Flex you pay €49.90 a month and cancel monthly; with a 12- or 24-month contract it is cheaper. Prices and the first-month fee are explained in [Gyms without a contract in Germany](/de/gyms-without-contract/#mcfit).
 
 <h2 id="other">Other gyms in Cologne with a flexible plan</h2>
 

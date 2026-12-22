@@ -137,7 +137,7 @@ Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Frankfurt: 1
 
 <h3>Rostudios</h3>
 
-Rostudios hat in Bornheim ein Studio für Roform, Reformer-Kurse ähnlich wie Pilates. Unlimited kostet 79 € pro Monat bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+Rostudios hat in Bornheim ein Studio für Roform, Reformer-Kurse ähnlich wie Pilates. Unlimited kostet 79 € alle 28 Tage bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
@@ -187,7 +187,7 @@ clever fit hat in Frankfurt ein Studio in Höchst. Preise je nach Studio, zum Be
 
 <h3>Classy Pilates</h3>
 
-Classy Pilates hat in Frankfurt 6 Studios für Reformer Pilates und Powerformer, vom Bahnhofsviertel bis Bornheim. Karten ab 19,95 € pro Kurs, Einzelkurs 28 €.
+Classy Pilates hat in Frankfurt 6 Studios für Reformer-Pilates und Powerformer, vom Bahnhofsviertel bis Bornheim. Karten ab 19,95 € pro Kurs, Einzelkurs 28 €.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/classy-pilates/">Alles über Classy Pilates</a>
@@ -304,7 +304,7 @@ Flex kostet 49,90 € im Monat, mit 12 Monaten Laufzeit 29,90 € und mit 24 Mon
 
 <h2 id="fitness-first-clubs">Alle Fitness First Clubs in Frankfurt</h2>
 
-Jeder Club ist ein RED Club oder ein BLACK Club. Mit einer BLACK-Mitgliedschaft trainierst du in allen Clubs, mit RED in den RED Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
+Jeder Club ist ein RED-Club oder ein BLACK-Club. Mit einer BLACK-Mitgliedschaft trainierst du in allen Clubs, mit RED in den RED-Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
 
 | Club und Kategorie | Ausstattung und Angebot |
 | --- | --- |
@@ -339,10 +339,10 @@ Jeder Club ist ein RED Club oder ein BLACK Club. Mit einer BLACK-Mitgliedschaft 
 | **[ELEMENTS](/de/elements/)** | 24 Monate: 104 €, 1 Monat: 139 €, plus einmalig 69 € Startpaket | 1, 7, 14 oder 24 Monate | 2 Studios (Eschenheimer Turm, Henninger Turm), dazu 1 in Eschborn |
 | **[Basic-Fit](/de/basic-fit/)** | Ab 24,99 € pro 4 Wochen, Flex 9,99 € mehr | 52 Wochen oder Flex | 2 Clubs |
 | **[Drops Barre](/de/drops-barre/)** | Unlimited ab 89 €, Einzelstunde 20 € | 6 oder 12 Monate, oder pro Kurs ohne Vertrag | 1 Studio (Barre) |
-| **[Rostudios](/de/rostudios/)** | Unlimited 79 €, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 1 Reformer-Studio (Bornheim) |
+| **[Rostudios](/de/rostudios/)** | Unlimited 79 € alle 28 Tage, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 1 Reformer-Studio (Bornheim) |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 3 Studios |
 | **[clever fit](/de/clever-fit/)** | Je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn) | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio (Höchst) |
-| **[Classy Pilates](/de/classy-pilates/)** | Karten ab 19,95 € pro Kurs (20er Karte), Einzelkurs 28 €, Mitgliedschaft: frag nach | Karten ohne Vertrag, Mitgliedschaft 1, 6 oder 12 Monate | 6 Reformer-Studios |
+| **[Classy Pilates](/de/classy-pilates/)** | Karten ab 19,95 € pro Kurs (20er-Karte), Einzelkurs 28 €, Mitgliedschaft: frag nach | Karten ohne Vertrag, Mitgliedschaft 1, 6 oder 12 Monate | 6 Reformer-Studios |
 | **[Barry's](/de/barrys/)** | Ab 180 € pro 30 Tage (8 Kurse) | Mitgliedschaft jederzeit kündbar | 1 Studio (Opernplatz 14) |
 
 <p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
@@ -362,7 +362,7 @@ Jeder Club ist ein RED Club oder ein BLACK Club. Mit einer BLACK-Mitgliedschaft 
 | **Fitness First BLACK, 12 Monate** (Opernplatz) | 1.151,80 € | 12 Monate, alle Clubs |
 | **ELEMENTS, 24 Monate** | 1.317 € | 24 Monate |
 
-<p class="klein">McFit, ClassPass und ELEMENTS: 12 Monate; Basic-Fit: 13 Mal 4 Wochen; Fitness First: 52 Wochen. Mit Startgebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, Fitness First bei jeder Laufzeit 39 € Startgebühr plus 2 × 39 € Trainingspaket, ELEMENTS 69 €). Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+<p class="klein">McFit, ClassPass und ELEMENTS: 12 Monate; Basic-Fit: 13-mal 4 Wochen; Fitness First: 52 Wochen. Mit Startgebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, Fitness First bei jeder Laufzeit 39 € Startgebühr plus 2 × 39 € Trainingspaket, ELEMENTS 69 €). Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
 
 Ohne Vertrag zahlst du in Frankfurt deutlich mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten Laufzeit, bei Fitness First RED BASIC rund 160 €, bei Basic-Fit rund 130 €. Bleibst du sicher ein Jahr, lohnt sich die Laufzeit. Bist du nur ein paar Monate in Frankfurt, etwa für ein Praktikum, ist Flex oder ClassPass am Ende günstiger.
 
@@ -392,7 +392,7 @@ Nimm ClassPass. Frankfurt hat besonders viele Reformer-Studios, vom Nordend bis 
 
 ### Du willst Gym, Kurse und Wellness an einem Ort
 
-Nimm Fitness First mit 11 Clubs in Frankfurt. Probier ihn zuerst mit einem kostenlosen Probetraining aus.
+Nimm Fitness First mit 11 Clubs in Frankfurt. Mach zuerst ein kostenloses Probetraining.
 
 [Zu Fitness First](/de/fitness-first/)
 

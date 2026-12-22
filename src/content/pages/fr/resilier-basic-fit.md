@@ -10,9 +10,9 @@ crumb: "Résilier Basic-Fit"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bancs et rack d'haltères dans l'espace poids libres chez Basic-Fit" width="1000" height="562"><span class="fotocredit">Photo: Basic-Fit</span></div>
+<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bancs et rack d'haltères dans l'espace poids libres chez Basic-Fit" width="1000" height="562"><span class="fotocredit">Photo : Basic-Fit</span></div>
 
-Tu résilies Basic-Fit gratuitement via My Basic-Fit (site ou appli) ou à la borne orange en club. Le préavis est de 4 semaines, à compter de ta prochaine date de prélèvement. Si tu as un abonnement d'un an, il faut aussi attendre la fin de cette durée minimale.
+Tu résilies Basic-Fit gratuitement via My Basic-Fit (site ou appli) ou à la borne orange en club. Le préavis est de 4 semaines, à compter de ta prochaine date de prélèvement. Si tu as un abonnement d’un an, il faut aussi attendre la fin de cette durée minimale.
 
 <h2 id="resume">En bref</h2>
 
@@ -25,13 +25,13 @@ Tu résilies Basic-Fit gratuitement via My Basic-Fit (site ou appli) ou à la bo
 
 <h2 id="etapes">Comment résilier</h2>
 
-1. **Connecte-toi à My Basic-Fit** sur le site ou dans l'appli, ou va à la borne orange de ton club.
+1. **Connecte-toi à My Basic-Fit** sur le site ou dans l’appli, ou va à la borne orange de ton club.
 2. **Choisis la résiliation** de ton abonnement. Tu y vois aussi la date de fin.
-3. **Garde la confirmation.** Les prélèvements ne s'arrêtent qu'à la fin du préavis.
+3. **Garde la confirmation.** Les prélèvements ne s’arrêtent qu’à la fin du préavis.
 
-Méfie-toi des services de résiliation d'autres entreprises : ils ne travaillent pas avec Basic-Fit et peuvent facturer des frais, alors que la résiliation elle-même est gratuite.
+Méfie-toi des services de résiliation d’autres entreprises : ils ne travaillent pas avec Basic-Fit et peuvent facturer des frais, alors que la résiliation elle-même est gratuite.
 
-Tu changes d'avis ? Jusqu'à la date de fin, tu peux annuler ta résiliation. Après cette date, ce n'est plus possible.
+Tu changes d’avis ? Jusqu’à la date de fin, tu peux annuler ta résiliation. Après cette date, ce n’est plus possible.
 
 <p class="klein">Pour les cas particuliers (déménagement, raison médicale, pause), consulte les conditions générales de Basic-Fit ou le service client.</p>
 
@@ -49,21 +49,21 @@ Tu quittes Basic-Fit parce que tu veux plus de variété, ou parce que tu ne veu
 <details open>
 <summary>Quel est le préavis chez Basic-Fit ?</summary>
 
-4 semaines, à compter de ta prochaine date de prélèvement. Avec un abonnement d'un an, tu dois aussi attendre la fin de la durée minimale.
+4 semaines, à compter de ta prochaine date de prélèvement. Avec un abonnement d’un an, tu dois aussi attendre la fin de la durée minimale.
 
 </details>
 
 <details>
 <summary>La résiliation est-elle payante ?</summary>
 
-Non, via My Basic-Fit et la borne en club, c'est gratuit.
+Non, via My Basic-Fit et la borne en club, c’est gratuit.
 
 </details>
 
 <details>
 <summary>Puis-je annuler ma résiliation ?</summary>
 
-Oui, jusqu'à la date de fin de ton contrat.
+Oui, jusqu’à la date de fin de ton contrat.
 
 </details>
 

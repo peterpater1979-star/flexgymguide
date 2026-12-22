@@ -28,7 +28,7 @@ L’Appart Fitness est une chaîne française de salles de sport, avec 118 salle
 | **Horaires** | 7j/7, de 6h à 23h |
 | **Plusieurs salles** | <span class="ja" aria-hidden="true">✓</span> Les salles de la même catégorie ou d’une catégorie moins chère |
 
-<p class="klein">Selon les conditions générales, les salles ont trois catégories de prix, selon l’emplacement. À Archamps, Cessy et Epagny, tu paies 10 € de plus toutes les 4 semaines.</p>
+<p class="klein">Selon les conditions générales, les salles ont trois catégories de prix, selon l’emplacement. À Archamps, Cessy et Épagny, tu paies 10 € de plus toutes les 4 semaines.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.lappartfitness.com/">Voir le site de L’Appart Fitness</a>
@@ -54,7 +54,7 @@ Avec chaque formule, tu as accès au plateau muscu-cardio, aux cours collectifs,
 | [Lyon](/fr/lyon/) | Huit salles en ville (1er, 2e, 3e, 6e, 7e, 8e, 9e), et Villeurbanne, Caluire-et-Cuire et beaucoup d’autres autour |
 | [Saint-Étienne](/fr/saint-etienne/) | Bergson, Fauriel, Monthieu, et Andrézieux-Bouthéon |
 | [Dijon](/fr/dijon/) | Centre, Bourroches, Toison d’Or |
-| [Annecy](/fr/annecy/) | Annecy Centre, Pringy, Epagny |
+| [Annecy](/fr/annecy/) | Annecy Centre, Pringy, Épagny |
 | [Nice](/fr/nice/) | Nice |
 | [Bordeaux](/fr/bordeaux/) | Talence |
 | [Clermont-Ferrand](/fr/clermont-ferrand/) | Aubière |

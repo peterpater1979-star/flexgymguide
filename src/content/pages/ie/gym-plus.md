@@ -56,7 +56,7 @@ Gym Plus is an Irish group of seven clubs with a gym and classes. Several clubs 
 
 <h2 id="year">What you pay in a year</h2>
 
-| | Monthly (12 × ) | Year upfront | You save |
+| | Monthly (12 ×) | Year upfront | You save |
 | --- | --- | --- | --- |
 | **All clubs except Cork** | €828 | €690 | €138 |
 | **Cork** | €708 | €590 | €118 |
@@ -80,7 +80,7 @@ Paying a year upfront is like getting two months free. The minimum spend on a mo
 <h3>Before you join</h3>
 
 - Use the free 1-day guest pass, at the time you'd normally go.
-- Ask the joining fee, and whether there's a student rate at your club.
+- Ask about the joining fee, and whether there's a student rate at your club.
 - Check which club has what: not every club has a pool or the same classes.
 - Plan the 3-month minimum term and 30 days' notice.
 - Going away for a while? Freezing costs €10 a month, with 15 days' notice.

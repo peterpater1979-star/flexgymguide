@@ -121,7 +121,7 @@ Se riippuu siitä, montako krediittiä saat kuukaudessa. Ajankohtaiset hinnat l�
 <details>
 <summary>Mitä käyttämättömille krediiteille tapahtuu?</summary>
 
-Käyttämättömät krediitit voit siirtää seuraavaan kuukauteen. Jos et käytä niitä silloinkaan, ne vanhenevat.
+Käyttämättömät krediitit siirtyvät seuraavaan kuukauteen, enintään tilauksesi krediittimäärän verran. Rajan ylittävät krediitit vanhenevat.
 
 </details>
 

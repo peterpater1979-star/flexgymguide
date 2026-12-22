@@ -29,7 +29,7 @@ Wien hat auf ClassPass ein vielseitiges Angebot, mit vielen Studios in der Inner
 
 <h2 id="preise">ClassPass in Wien: Abos und Kosten</h2>
 
-In Wien wählst du aus fünf Abos. Nach dem Gratismonat läufst du automatisch ins Standard-Abo mit 35 Credits um 49 € im Monat. Danach kannst du jederzeit auf ein anderes Abo umsteigen oder kündigen.
+In Wien wählst du aus fünf Abos. Nach dem Gratismonat wechselst du automatisch ins Standard-Abo mit 35 Credits um 49 € im Monat. Danach kannst du jederzeit auf ein anderes Abo umsteigen oder kündigen.
 
 | Abo | Monat | Jahr | Pro Credit |
 | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ Heels-Dance bei Vienna Heels in der Guglgasse und Kangatraining, bei dem Mamas u
 
 ### Außerhalb der Stadt
 
-Beyond Pilates in Klosterneuburg, Mrs. Sporty (für Frauen) in Mödling und Wolkersdorf und Kanga mit Iris in Enzersdorf an der Fischa.
+Beyond Pilates in Klosterneuburg, Mrs.Sporty (für Frauen) in Mödling und Wolkersdorf und Kanga mit Iris in Enzersdorf an der Fischa.
 
 <h2 id="sportarten">Nach Sportart</h2>
 
@@ -96,7 +96,7 @@ Pro Sportart eine Auswahl an Studios. Klick auf die Sportart, um alle Studios be
 - **[Pilates und Lagree](https://classpass.com/search/vienna/pilates-classes/4CVtiHHZ9YT):** unter anderem DIE DER Studio, Beyond Pilates, MOVEHAUS Lagree, BÅL Studios und die Yogagalerie
 - **[Barre](https://classpass.com/search/vienna/barre-classes/4CK74fsyNHD):** unter anderem Doktor Yoga und Beyond Pilates in Klosterneuburg
 - **[Yoga](https://classpass.com/search/vienna/yoga-classes/69hKXHZoEa3):** unter anderem Doktor Yoga in der Inneren Stadt, in Mariahilf und in Neubau, Vinyasa Vibes Vienna, die Yogagalerie und Yoga mit Diana
-- **[Bootcamp und Krafttraining](https://classpass.com/search/vienna/bootcamp-classes/5FPcKaFA1Tu):** unter anderem HyperActive, BÅL Studios, fitfellows, Cumbirobic und Mrs. Sporty
+- **[Bootcamp und Krafttraining](https://classpass.com/search/vienna/bootcamp-classes/5FPcKaFA1Tu):** unter anderem HyperActive, BÅL Studios, fitfellows, Cumbirobic und Mrs.Sporty
 - **[HIIT](https://classpass.com/search/vienna/hiit-classes/5YWNz4drPsD):** unter anderem Les-Mills-Kurse bei fitfellows
 - **[Tanz](https://classpass.com/search/vienna/dance-classes/3pLrcCUaJ8F):** unter anderem Heels-Dance bei Vienna Heels, Pole Dance bei Pole Angels, Tanzkurse bei Confidance und Salsa und Step-Aerobic bei Cumbirobic
 - **[Kampfsport](https://classpass.com/search/vienna/martial-arts-classes/3ovxodT1H8B):** unter anderem Capoeira bei Vem Camara und Filmkampf bei Fighting for Film

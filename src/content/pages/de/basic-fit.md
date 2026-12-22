@@ -40,7 +40,7 @@ Basic-Fit ist eine günstige Fitnesskette aus den Niederlanden mit fast 100 Club
 | **Premium** | 29,99 € | 39,98 € |
 | **Ultimate** | 34,99 € | 44,98 € |
 
-Preise pro 4 Wochen. Du zahlst alle vier Wochen im Voraus, also 13 Mal im Jahr.
+Preise pro 4 Wochen. Du zahlst alle vier Wochen im Voraus, also 13-mal im Jahr.
 
 | | Comfort | Premium | Ultimate |
 | --- | --- | --- | --- |
@@ -134,7 +134,7 @@ Ja, mit Premium oder Ultimate trainierst du auch in den Basic-Fit-Clubs in den N
 </details>
 
 <details>
-<summary>Warum zahle ich 13 Mal im Jahr?</summary>
+<summary>Warum zahle ich 13-mal im Jahr?</summary>
 
 Basic-Fit bucht alle vier Wochen ab, nicht einmal pro Kalendermonat. Ein Jahr hat 52 Wochen, also 13 Zahlungen.
 

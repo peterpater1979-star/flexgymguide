@@ -79,7 +79,7 @@ Voordelige sportschoolketen met 6 clubs in Eindhoven, veel dag en nacht open.
 
 ### Trainmore
 
-Eigen clubs met gym en groepslessen: 2 in Eindhoven, 53 in heel Nederland. Bij Lichttoren vanaf € 60 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar. Met een contract krijg je € 1 korting per workout.
+Eigen clubs met gym en groepslessen: 2 in Eindhoven, 56 in heel Nederland. Bij Lichttoren vanaf € 60 per 4 weken met een contract van 2 jaar, of Flex: maandelijks opzegbaar. Je krijgt € 1 korting per workout, ook met Flex.
 
 [Bekijk Trainmore](/nl/trainmore/)
 
@@ -105,7 +105,7 @@ fit20 heeft een studio in Eindhoven Centrum: één keer per week 20 minuten krac
 
 <div id="rostudios" class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-rostudios-tegel"><span>Boutique studio</span></div>
+<div class="fotokop foto-rostudios-tegel"><span>Boutiquestudio</span></div>
 
 <h3>Rostudios</h3>
 

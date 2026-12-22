@@ -12,7 +12,7 @@ kicker: "Fornecedor: ginásio"
 
 <div class="fotobanner smal foto-vivagym" role="img" aria-label="Ginásio"></div>
 
-O VivaGym é uma cadeia de ginásios espanhola com mais de 40 ginásios em Portugal. Conheces talvez o nome Fitness Hut: o VivaGym comprou o Fitness Hut em 2018, e desde o fim de 2024 os ginásios chamam-se VivaGym. Os planos são sem fidelização. O preço depende do ginásio; vês o preço na página do teu ginásio em vivagym.com.
+O VivaGym é uma cadeia de ginásios espanhola com mais de 40 ginásios em Portugal. Talvez conheças o nome Fitness Hut: o VivaGym comprou o Fitness Hut em 2018, e desde o fim de 2024 os ginásios chamam-se VivaGym. Os planos são sem fidelização. O preço depende do ginásio; vês o preço na página do teu ginásio em vivagym.com.
 
 <h2 id="resumo">Em resumo</h2>
 
@@ -27,7 +27,7 @@ O VivaGym é uma cadeia de ginásios espanhola com mais de 40 ginásios em Portu
 | **No estrangeiro** | <span class="ja" aria-hidden="true">✓</span> Com PRIME também em Espanha |
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.vivagym.com/pt-pt/">Ir para o site da VivaGym</a>
+<a class="knop knop-rand" href="https://www.vivagym.com/pt-pt/">Ir para o site do VivaGym</a>
 </div>
 
 <h2 id="planos">Os planos</h2>
@@ -137,5 +137,5 @@ Depende do ginásio. O VivaGym mostra o preço na página de cada ginásio. Uma 
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.vivagym.com/pt-pt/">Ir para o site da VivaGym</a>
+<a class="knop knop-rand" href="https://www.vivagym.com/pt-pt/">Ir para o site do VivaGym</a>
 </div>

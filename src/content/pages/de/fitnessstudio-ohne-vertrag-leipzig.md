@@ -39,7 +39,7 @@ Mit ClassPass bekommst du jeden Monat Credits für Kurse und Gym-Besuche in Stud
 
 <h2 id="fitness-first">Fitness First: Mitgliedschaft ohne Mindestlaufzeit</h2>
 
-Fitness First hat in Leipzig 2 Clubs, beide an der Petersstraße: Messehof und Thomaskirche. Du wählst zwischen 1, 12 oder 24 Monaten Laufzeit; mit 1 Monat kündigst du monatlich. Der Preis hängt vom Club und vom Tarif ab, und ein Probetraining ist kostenlos. Lies [Fitness First kündigen](/de/fitness-first-kuendigen/).
+Fitness First hat in Leipzig 2 Clubs, beide an der Petersstraße: Messehof und Thomaskirche. Du wählst zwischen 1, 12 und 24 Monaten Laufzeit; mit 1 Monat kündigst du monatlich. Der Preis hängt vom Club und vom Tarif ab, und ein Probetraining ist kostenlos. Lies [Fitness First kündigen](/de/fitness-first-kuendigen/).
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
@@ -47,7 +47,7 @@ Fitness First hat in Leipzig 2 Clubs, beide an der Petersstraße: Messehof und T
 
 <h2 id="urban-sports-club">Urban Sports Club: monatlich kündbar</h2>
 
-Urban Sports Club gibt es auch in Leipzig. Mit einem festen Preis pro Monat checkst du in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft kündigst du monatlich.
+Urban Sports Club gibt es auch in Leipzig. Mit einem festen Preis pro Monat checkst du in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft ist monatlich kündbar.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>

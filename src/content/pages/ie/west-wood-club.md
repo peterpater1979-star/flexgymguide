@@ -55,7 +55,7 @@ West Wood Club doesn't list its prices online. Ask your club for the current rat
 
 <h2 id="classes">Classes and facilities</h2>
 
-Group classes such as Les Mills, yoga, Pilates, spinning, aquafit and BoxFit are free with every membership. Depending on the club you also get swimming pools, a spa with sauna, steam room and jacuzzi, tennis, padel or squash, a ladies-only gym and a teen gym. There is childcare and swimming lessons for children, sometimes at an extra cost.
+Group classes such as Les Mills, yoga, Pilates, spinning, aquafit and BoxFit are free with every membership. Depending on the club you also get swimming pools, a spa with sauna, steam room and jacuzzi, tennis, padel or squash, a ladies-only gym and a teen gym. There are childcare and swimming lessons for children, sometimes at an extra cost.
 
 <h2 id="opening-hours">Opening hours</h2>
 

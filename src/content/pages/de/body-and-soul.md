@@ -2,7 +2,7 @@
 title: "body + soul: Fitnessclubs in München und Umgebung"
 seoTitle: "body + soul: Clubs, Preise und Kündigen"
 path: "/de/body-and-soul/"
-description: "Alles über body + soul in München und Umgebung: Centers, Mitgliedschaft, Day Pass, 1-Monats-Gutschein, Pause und Kündigen."
+description: "Alles über body + soul in München und Umgebung: Center, Mitgliedschaft, Day Pass, 1-Monats-Gutschein, Pause und Kündigen."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"
@@ -32,7 +32,7 @@ body + soul wurde 1995 in Ottobrunn gegründet und ist ein Fitnessanbieter mit C
 | | body + soul |
 | --- | --- |
 | **Art** | Fitnessclub mit Geräten, Kursen und je nach Center Sauna und Pool |
-| **Centers** | 9 in München, dazu Brunnthal und Erding |
+| **Center** | 9 in München, dazu Brunnthal und Erding |
 | **Mitgliedschaft** | Preis auf Anfrage im Center, Laufzeit 1, 12 oder 18 Monate |
 | **Startgebühr** | Einmalig, die Höhe steht im Vertrag |
 | **1 Monat inklusive Startgebühr** | 143 € (Gutschein) |
@@ -44,7 +44,7 @@ body + soul wurde 1995 in Ottobrunn gegründet und ist ein Fitnessanbieter mit C
 <a class="knop knop-rand" href="https://www.bodyandsoul.de/">Zur Website von body + soul</a>
 </div>
 
-<h2 id="centers">Die Centers</h2>
+<h2 id="centers">Die Center</h2>
 
 Nicht jedes Münchner Center hat alles. Laut body + soul gibt es im Center München Mitte keinen Sportpool, keinen Wellnessbereich und keine Kletterwand. Einen Kids Club gibt es nicht in den Centern Theresienhöhe, München Mitte und WERK12. Keine Kletterwand haben außerdem Englischer Garten, Theresienhöhe, Sendling und WERK12.
 
@@ -84,7 +84,7 @@ Das Kursprogramm pro Center siehst du auf der Website von body + soul.
 | Du willst … | Kosten | Lohnt sich, wenn … |
 | --- | --- | --- |
 | **ein Center einmal testen** | Day Pass 25 € | du nur ein- oder zweimal kommen willst |
-| **einen Monat ohne Vertrag trainieren** | 1-Monats-Gutschein 143 € | du mindestens 6 Mal gehst (6 Day Passes kosten schon 150 €) |
+| **einen Monat ohne Vertrag trainieren** | 1-Monats-Gutschein 143 € | du mindestens sechsmal gehst (6 Day Passes kosten schon 150 €) |
 | **danach Mitglied werden** | Startgebühr entfällt nach dem Gutschein | du direkt im Anschluss eine Mitgliedschaft abschließt |
 | **erst nur Fragen stellen** | Beratung und Führung kostenlos ([Termin buchen](https://www.bodyandsoul.de/probetraining-beratung/)) | du dir das Center ohne Training anschauen willst |
 
@@ -95,15 +95,15 @@ Das Kursprogramm pro Center siehst du auf der Website von body + soul.
 | nur ein paar Monate in München bist | 1 Monat Laufzeit: Kündigung mit 14 Tagen Frist zum Monatsende |
 | sicher ein Jahr bleibst | 12 Monate: frag, wie viel günstiger der Monatsbeitrag ist |
 | eine Pause brauchen könntest | mindestens 12 Monate: dann 1 Monat Pause pro Kalenderjahr |
-| lieber verschiedene Studios mischst | [ClassPass in München](/de/classpass-muenchen/): sechs body + soul Centers sind dabei |
+| lieber verschiedene Studios mischst | [ClassPass in München](/de/classpass-muenchen/): sechs body + soul Center sind dabei |
 
 <h3>Vor dem Abschluss fragen</h3>
 
 - Wie hoch sind Monatsbeitrag und Startgebühr bei 1, 12 und 18 Monaten?
 - Was kostet die Pause (Verwaltungsgebühr)?
-- Hat dein Center alles, was du willst? München Mitte hat keinen Sportpool und keine Sauna, mehrere Centers haben keine Kletterwand oder keinen Kids Club.
+- Hat dein Center alles, was du willst? München Mitte hat keinen Sportpool und keine Sauna, mehrere Center haben keine Kletterwand oder keinen Kids Club.
 - Gilt deine Mitgliedschaft in allen Centern? Laut body + soul ja.
-- Wann ist die Kündigungsfrist, und wohin schickst du die Kündigung?
+- Wie lang ist die Kündigungsfrist, und wohin schickst du die Kündigung?
 
 <h2 id="kuendigen">Kündigen und Pause</h2>
 
@@ -157,7 +157,7 @@ Ja. Laut body + soul bist du als Mitglied in allen Centern zu Hause. Auch der Da
 <details>
 <summary>Ist body + soul auf ClassPass?</summary>
 
-Ja, wir haben sechs Centers bei ClassPass gefunden: Englischer Garten, Hirschgarten, München Mitte, München Nord, Sendling und Theresienhöhe. Mehr dazu in unserem [Überblick zu ClassPass in München](/de/classpass-muenchen/).
+Ja, wir haben sechs Center bei ClassPass gefunden: Englischer Garten, Hirschgarten, München Mitte, München Nord, Sendling und Theresienhöhe. Mehr dazu in unserem [Überblick zu ClassPass in München](/de/classpass-muenchen/).
 
 </details>
 

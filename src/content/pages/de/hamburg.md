@@ -184,7 +184,7 @@ Boutique-Studio für Barre-Kurse. Unlimited ab 89 € pro Monat. In Hamburg: 1 S
 
 <h3>Rostudios</h3>
 
-Rostudios hat in Hamburg Roform (Reformer) in Altona und Rocycle (Indoor-Cycling) in Hoheluft. Unlimited kostet 79 € pro Monat bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
+Rostudios hat in Hamburg Roform (Reformer) in Altona und Rocycle (Indoor-Cycling) in Hoheluft. Unlimited kostet 79 € alle 28 Tage bei 12 Monaten Laufzeit, oder du zahlst pro Kurs.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/rostudios/">Alles über Rostudios</a>
@@ -198,7 +198,7 @@ Rostudios hat in Hamburg Roform (Reformer) in Altona und Rocycle (Indoor-Cycling
 
 <h3>YTTP</h3>
 
-Boutique-Studio für Reformer Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Hamburg: 2 Reformer-Studios (Neustadt, Ottensen).
+Boutique-Studio für Reformer-Pilates und Strength. Memberships ab 65 € pro Monat, monatlich kündbar. In Hamburg: 2 Reformer-Studios (Neustadt, Ottensen).
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Kennenlernen: 2 Kurse für 29 €</p>
 </div>
@@ -265,7 +265,7 @@ clever fit hat in Hamburg ein Studio in Finkenwerder, mit Sauna und Les-Mills-Ku
 
 <h3>YOUPILA</h3>
 
-Studio für Reformer Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro Kurs. In Hamburg: 1 Reformer-Studio (Hoheluft).
+Studio für Reformer-Pilates. Abo 120 € pro Monat, oder Karten ab 25 € pro Kurs. In Hamburg: 1 Reformer-Studio (Hoheluft).
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Neukunden: One Trial für 20 €</p>
 </div>
@@ -395,7 +395,7 @@ Holmes Place ist eine Kette von Premium-Fitnessclubs mit 14 Clubs in Deutschland
 
 <h2 id="fitness-first-clubs">Alle Fitness First Clubs in Hamburg</h2>
 
-Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED und BLACK Clubs, mit RED in den RED Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
+Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED- und BLACK-Clubs, mit RED in den RED-Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
 
 | Club und Kategorie | Ausstattung und Angebot |
 | --- | --- |
@@ -438,12 +438,12 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 4 Studios |
 | **[Basic-Fit](/de/basic-fit/)** | Ab 24,99 € pro 4 Wochen, Flex 9,99 € mehr | 52 Wochen oder Flex | 1 Club (Barmbek) |
 | **[Drops Barre](/de/drops-barre/)** | Unlimited ab 89 €, Einzelstunde 20 € | 6 oder 12 Monate, oder pro Kurs ohne Vertrag | 1 Studio (Barre) |
-| **[Rostudios](/de/rostudios/)** | Unlimited 79 €, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 2 Studios (Rocycle und Roform) |
+| **[Rostudios](/de/rostudios/)** | Unlimited 79 € alle 28 Tage, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 2 Studios (Rocycle und Roform) |
 | **[YTTP](/de/yttp/)** | Memberships ab 65 €, oder pro Kurs | Monatlich kündbar, oder pro Kurs ohne Vertrag | 2 Reformer-Studios (Neustadt, Ottensen) |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 6 Studios |
 | **[clever fit](/de/clever-fit/)** | Je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn) | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio (Finkenwerder) |
 | **[EASYFITNESS](/de/easyfitness/)** | Ab 29,99 € | Flex, 12 oder 24 Monate | 4 Studios |
-| **[YOUPILA](/de/youpila/)** | ONE Abo 120 €, oder Karten ab 25 € pro Kurs | Abo mindestens 12 Monate. Karten ohne Vertrag | 1 Reformer-Studio (Hoheluft) |
+| **[YOUPILA](/de/youpila/)** | ONE Abo 120 €, oder Karten ab 25 € pro Kurs | Abo mindestens 12 Monate, oder Karten ohne Vertrag | 1 Reformer-Studio (Hoheluft) |
 | **[BEAT81](/de/beat81/)** | Ab 49 € pro Monat (4 Workouts) | Monatlich abgerechnet, Kündigung 1 Monat vorher | Studios in Uhlenhorst, Schanze und Neustadt |
 
 <p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
@@ -468,7 +468,7 @@ Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **Kieser, 24 Monate** | 1.027 € | 24 Monate |
 | **YOUPILA ONE Abo** | 1.440 € | 12 Monate |
 
-<p class="klein">McFit, EASYFITNESS, FitX, BEAT81, ClassPass, JOHN REED, YTTP, Rostudios, Kieser und YOUPILA: 12 Monate; Basic-Fit und clever fit: 13 Mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, FitX 29 €, Kieser Einführung ab 199 €); bei EASYFITNESS, clever fit und JOHN REED ohne Anmeldegebühr, die je nach Studio verschieden ist. Fitness First und Holmes Place fehlen, weil der Preis je nach Club verschieden ist oder nicht online steht: siehe <a href="/de/fitness-first/#mitgliedschaft">Fitness First Preise</a>. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+<p class="klein">McFit, EASYFITNESS, FitX, BEAT81, ClassPass, JOHN REED, YTTP, Rostudios, Kieser und YOUPILA: 12 Monate; Basic-Fit und clever fit: 13-mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, FitX 29 €, Kieser Einführung ab 199 €); bei EASYFITNESS, clever fit und JOHN REED ohne Anmeldegebühr, die je nach Studio verschieden ist. Fitness First und Holmes Place fehlen, weil der Preis je nach Club verschieden ist oder nicht online steht: siehe <a href="/de/fitness-first/#mitgliedschaft">Fitness First Preise</a>. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
 
 Ohne Laufzeit zahlst du auch in Hamburg mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten, bei Basic-Fit rund 130 €. FitX ist schon im normalen Tarif monatlich kündbar. Für Reformer-Pilates liegen die Kosten deutlich höher: YTTP ab rund 780 €, YOUPILA rund 1.440 € im Jahr. Trainierst du nur ab und zu im Studio, ist ClassPass oft günstiger, weil du Pilates, Cycling und Gym mit einem Abo mischst.
 

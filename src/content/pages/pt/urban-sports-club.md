@@ -12,7 +12,7 @@ kicker: "Fornecedor: passe desportivo"
 
 <div class="fotobanner smal foto-urban-sports" role="img" aria-label="Escalador num ginásio de escalada"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
 
-O Urban Sports Club é um passe desportivo com um preço fixo por mês. Com a tua subscrição fazes check-in em locais parceiros: ginásio, yoga, pilates, boxe, natação, escalada e outras atividades. Quanto mais alto o teu plano, mais visitas por mês e mais locais tens. O passe está em Lisboa, no Porto e noutros países europeus.
+O Urban Sports Club é um passe desportivo com um preço fixo por mês. Com a tua subscrição fazes check-in em locais parceiros: ginásio, ioga, pilates, boxe, natação, escalada e outras atividades. Quanto mais alto o teu plano, mais visitas por mês e mais locais tens. O passe está em Lisboa, no Porto e noutros países europeus.
 
 <h2 id="resumo">Em resumo</h2>
 
@@ -92,7 +92,7 @@ Não sabes se vais ser constante? Começa com a mensal. Podes sempre mudar para 
 
 - Os locais disponíveis dependem do teu plano
 - O número de visitas por local pode ser limitado
-- Cancelas com 3 dias de antecedência antes da renovação
+- Cancelas até 3 dias antes da renovação
 
 </div>
 
@@ -109,7 +109,7 @@ Todas as cidades e locais estão em urbansportsclub.com.
 
 <h2 id="paises">Em que países?</h2>
 
-O Urban Sports Club tem locais parceiros na Alemanha, Bélgica, Espanha, França, Países Baixos e Portugal. Em viagem, usas a tua subscrição no local, conforme o teu plano. Os preços e a oferta variam por país e cidade.
+O Urban Sports Club tem locais parceiros na Alemanha, Áustria, Bélgica, Espanha, França, Países Baixos e Portugal. Em viagem, usas a tua subscrição no local, conforme o teu plano. Os preços e a oferta variam por país e cidade.
 
 <p class="klein">A oferta pode mudar.</p>
 
@@ -133,14 +133,14 @@ Em Lisboa e no Porto, a subscrição mensal custa 35 € (Essential), 75 € (Cl
 <details>
 <summary>O Urban Sports Club tem fidelização?</summary>
 
-Não, com a subscrição mensal: cancelas com 3 dias de antecedência antes da renovação. As subscrições de 1 e 2 anos são mais baratas, mas têm fidelização de 12 ou 24 meses. Vê [Paga menos com 1 ou 2 anos](#fidelizacao).
+Não, com a subscrição mensal: cancelas até 3 dias antes da renovação. As subscrições de 1 e 2 anos são mais baratas, mas têm fidelização de 12 ou 24 meses. Vê [Paga menos com 1 ou 2 anos](#fidelizacao).
 
 </details>
 
 <details>
 <summary>Quantas vezes posso ir ao mesmo local?</summary>
 
-Cada local decide. Só podes fazer um check-in por local e por dia. O limite do teu plano (por exemplo, 10 visitas no Classic) conta-se por mês de subscrição; todos os check-ins contam, também as aulas online em direto, mas não os vídeos a pedido. Além disso, cada local tem o seu próprio limite por mês de calendário, independente do teu plano. Em alguns parceiros há um limite comum para todos os seus locais. O limite de um local vês no perfil do local, na app ou no site.
+Cada local decide. Só podes fazer um check-in por local e por dia. O limite do teu plano (por exemplo, 10 visitas no Classic) conta-se por mês de subscrição; todos os check-ins contam, também as aulas online em direto, mas não os vídeos a pedido. Além disso, cada local tem o seu próprio limite por mês de calendário, independente do teu plano. Em alguns parceiros há um limite comum para todos os seus locais. O limite de cada local está no perfil do local, na app ou no site.
 
 </details>
 

@@ -20,7 +20,7 @@ You can cancel ClassPass at any time, with no fee and no notice period. Do it at
 | --- | --- | --- | --- |
 | **How** | Settings in the app or on the website | When you cancel, ClassPass often offers a pause; otherwise ask via chat | Account, then Manage plan |
 | **When** | At least 48 hours before your renewal date | Two months, from your next renewal date | From your next renewal date |
-| **Cost** | Free | Free: you switch to ClassPass Lite at 0 a month | The lower monthly price |
+| **Cost** | Free | Free: you switch to ClassPass Lite, with no monthly fee | The lower monthly price |
 | **Your credits** | Lost when your membership ends, rollover credits too | Not usable during the pause, available again afterwards | The usual rollover rules |
 
 <h2 id="cancel">How to cancel</h2>
@@ -47,7 +47,7 @@ If you cancel during the free trial, it takes effect straight away: your credits
 
 <h2 id="pause">Can you pause ClassPass?</h2>
 
-Yes, in many cases. When you start cancelling, ClassPass often first offers a free two-month pause. You switch to ClassPass Lite, at 0 a month.
+Yes, in many cases. When you start cancelling, ClassPass often first offers a free two-month pause. You switch to ClassPass Lite, with no monthly fee.
 
 - You pay nothing during the pause.
 - You can't use your credits during the pause. Unused credits are available again afterwards.

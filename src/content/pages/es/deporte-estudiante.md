@@ -44,7 +44,7 @@ ClassPass no tiene descuento para estudiantes. Aun así puede encajarte si quier
 
 <h2 id="gratis">Hacer deporte gratis</h2>
 
-Correr, ir en bici, un parque de calistenia o un vídeo de yoga en casa no cuestan nada. Muchas ciudades tienen también zonas de deporte al aire libre gratuitas. Útil entre medias, o cuando no quieres una cuota durante un tiempo.
+Correr, ir en bici, un parque de calistenia o un vídeo de yoga en casa no cuestan nada. Muchas ciudades tienen también zonas de deporte al aire libre gratuitas. Útil entre una cuota y otra, o cuando quieres hacer una pausa.
 
 <h2 id="kiezen">¿Qué te encaja?</h2>
 

@@ -12,13 +12,13 @@ kicker: "Aanbieder: boutique studio"
 
 <div class="fotobanner smal met-img" style="--pos: center 100%"><img src="/img/foto/rostudios-reformer-pilates-omgekeerde-v.webp" alt="Reformer pilates: vrouw in omgekeerde V-houding op de reformer" width="1000" height="595"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
-Rostudios is een boutique studio met twee soorten lessen: Rocycle, indoor cycling op muziek, en Roform, een les op de reformer die op pilates lijkt. Het merk heette eerst Rocycle en heeft studio's in Nederland, België en Duitsland. Je boekt alles in de app van Rostudios, met een Unlimited-lidmaatschap of per les.
+Rostudios is een boutiquestudio met twee soorten lessen: Rocycle, indoor cycling op muziek, en Roform, een les op de reformer die op pilates lijkt. Het merk heette eerst Rocycle en heeft studio's in Nederland, België en Duitsland. Je boekt alles in de app van Rostudios, met een Unlimited-lidmaatschap of per les.
 
 <h2 id="kort">In het kort</h2>
 
 | | Rostudios |
 | --- | --- |
-| **Soort** | Boutique studio met groepslessen: indoor cycling (Rocycle) en reformer (Roform) |
+| **Soort** | Boutiquestudio met groepslessen: indoor cycling (Rocycle) en reformer (Roform) |
 | **Studio's** | Vijf in Amsterdam, drie in Utrecht, twee in Rotterdam, en verder Den Haag, Groningen en Eindhoven |
 | **Unlimited** | € 79 per 28 dagen, één les per dag, 12 maanden vast (Amsterdam) |
 | **Met credits** | 4 lessen € 44 of 8 lessen € 79 per 28 dagen (Amsterdam) |
@@ -83,11 +83,11 @@ Rostudios noemt de prijzen per stad. Dit zijn de prijzen voor Amsterdam (decembe
 | **4 lessen** | € 54 | 3 maanden |
 | **8 lessen** | € 104 | 6 maanden |
 
-- **Unlimited:** je boekt maximaal één les per dag. Unlimited-leden boeken tot drie weken vooruit en krijgen een week eerder toegang tot de boeking. De looptijd is minimaal 12 maanden, daarna opzegbaar.
+- **Unlimited:** je boekt maximaal één les per dag. Unlimited-leden boeken tot drie weken vooruit, een week eerder dan anderen. De looptijd is minimaal 12 maanden, daarna opzegbaar.
 - **Credits-lidmaatschap:** je krijgt elke 28 dagen een vast aantal credits voor Rocycle en Roform. Het lidmaatschap verlengt automatisch.
 - **Lespakketten:** je betaalt per les, zonder abonnement.
 - **Te laat afmelden:** afmelden kan tot 12 uur voor de les. Meld je je met Unlimited later af of kom je niet, dan betaal je € 10.
-- **Cadeaubon:** cadeaukaarten gaan van € 20 tot € 500.
+- **Cadeaubon:** van € 20 tot € 500.
 
 <h3>Kennismakingsaanbod</h3>
 

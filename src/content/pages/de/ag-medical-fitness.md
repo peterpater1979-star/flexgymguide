@@ -102,7 +102,7 @@ Der monatlich kündbare AG Pass kostet 25 € pro Woche. Mit 12 Monaten Mindestl
 <details>
 <summary>Kann ich bei AG Medical Fitness monatlich kündigen?</summary>
 
-Ja, mit dem AG Pass ohne feste Bindung. Die 12-Monats-Mitgliedschaft ist günstiger, aber länger gebunden. Bei einem Monat Erstlaufzeit gilt eine Frist von 14 Tagen, in Textform. Die 12-Monats-Mitgliedschaft ist länger gebunden: Dort kündigst du 1 Monat vor Ablauf der Laufzeit.
+Ja, mit dem AG Pass ohne feste Bindung. Die 12-Monats-Mitgliedschaft ist günstiger, aber länger gebunden. Bei einem Monat Erstlaufzeit gilt eine Frist von 14 Tagen, in Textform. Bei der 12-Monats-Mitgliedschaft kündigst du 1 Monat vor Ablauf der Laufzeit.
 
 </details>
 

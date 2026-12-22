@@ -121,7 +121,7 @@ Das hängt von der Anzahl Credits pro Monat ab. Die aktuellen Preise findest du 
 <details>
 <summary>Was passiert mit Credits, die ich nicht nutze?</summary>
 
-Ungenutzte Credits kannst du einen Monat mitnehmen. Nutzt du sie auch dann nicht, verfallen sie.
+Ungenutzte Credits gehen in den nächsten Monat über, bis zur Zahl der Credits deines Abos. Ansparen geht nicht: Was darüber liegt, verfällt.
 
 </details>
 

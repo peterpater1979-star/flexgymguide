@@ -119,7 +119,7 @@ Det avhenger av hvor mange kreditter du får per måned. Du finner de aktuelle p
 <details>
 <summary>Hva skjer med kreditter jeg ikke bruker?</summary>
 
-Ubrukte kreditter kan du ta med til neste måned. Bruker du dem ikke da heller, utløper de.
+Ubrukte kreditter overføres til neste måned, opptil antallet kreditter i abonnementet ditt. Kreditter over den grensen går ut.
 
 </details>
 

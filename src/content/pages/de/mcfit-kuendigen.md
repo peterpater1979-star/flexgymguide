@@ -12,13 +12,13 @@ kicker: "Guide"
 
 <div class="fotobanner smal foto-mcfit met-img"><img src="/img/foto/mcfit.webp" alt="Kunstrasenbahn zum Sprinten und Schlittenschieben im Studio bei McFit" width="900" height="506"><span class="fotocredit">Foto: RSG Group</span></div>
 
-Du kündigst McFit online über den Link "Mitgliedschaft kündigen" auf mcfit.com. Bei einem Vertrag über 12 oder 24 Monate kündigst du in der Regel mit einem Monat Frist zum Ende der Mindestlaufzeit. Den Flex-Tarif kannst du monatlich kündigen.
+Du kündigst McFit online über den Link „Mitgliedschaft kündigen“ auf mcfit.com. Bei einem Vertrag über 12 oder 24 Monate kündigst du in der Regel mit einem Monat Frist zum Ende der Mindestlaufzeit. Den Flex-Tarif kannst du monatlich kündigen.
 
 <h2 id="kurz">Kurz gesagt</h2>
 
 | | |
 | --- | --- |
-| **Wo** | Online über "Mitgliedschaft kündigen" auf mcfit.com |
+| **Wo** | Online über „Mitgliedschaft kündigen“ auf mcfit.com |
 | **12 oder 24 Monate** | Kündigung zum Ende der Mindestlaufzeit, in der Regel mit einem Monat Frist (steht so beim Tarif 12 Monate Premium) |
 | **Nach der Mindestlaufzeit** | Bei Verträgen seit März 2022 monatlich kündbar, mit einem Monat Frist (gesetzliche Regel) |
 | **Flex** | Monatlich kündbar |
@@ -26,7 +26,7 @@ Du kündigst McFit online über den Link "Mitgliedschaft kündigen" auf mcfit.co
 
 <h2 id="schritte">So kündigst du</h2>
 
-1. **Öffne mcfit.com** und klick unten auf der Seite auf "Mitgliedschaft kündigen". Du kommst zu einem Formular im Hilfebereich.
+1. **Öffne mcfit.com** und klick unten auf der Seite auf „Mitgliedschaft kündigen“. Du kommst zu einem Formular im Hilfebereich.
 2. **Füll das Formular aus** mit deinen Daten und deiner Mitgliedsnummer.
 3. **Bewahr die Bestätigung auf.** Prüf, zu welchem Datum deine Mitgliedschaft endet.
 
@@ -71,7 +71,7 @@ Mit dem Flex-Tarif ja. Bei 12 oder 24 Monaten erst nach Ende der Mindestlaufzeit
 <details>
 <summary>Kann ich bei McFit online kündigen?</summary>
 
-Ja, über den Link "Mitgliedschaft kündigen" auf mcfit.com.
+Ja, über den Link „Mitgliedschaft kündigen“ auf mcfit.com.
 
 </details>
 

@@ -10,7 +10,7 @@ crumb: "Urban Sports Club"
 kicker: "Fournisseur : pass sport"
 ---
 
-<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Grimpeur dans une salle de bloc"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
+<div class="fotobanner smal foto-urban-sports" role="img" aria-label="Grimpeur dans une salle de bloc"><span class="fotocredit">Photo : Pavel Danilyuk</span></div>
 
 Urban Sports Club est un pass sport avec un prix fixe par mois. Avec ton abonnement, tu fais des check-ins dans des salles de sport et des studios partenaires : salle, yoga, Pilates, boxe, natation, escalade et d’autres activités. Plus ta formule est élevée, plus tu as de visites par mois et de lieux accessibles. Le pass est présent dans de nombreuses villes en France et dans d’autres pays européens.
 
@@ -24,7 +24,7 @@ Urban Sports Club est un pass sport avec un prix fixe par mois. Avec ton abonnem
 | **En ligne** | <span class="ja" aria-hidden="true">✓</span> Cours en direct en ligne et vidéos à la demande illimitées |
 | **Préavis** | 3 jours avant le renouvellement |
 | **Villes** | Paris et de nombreuses autres villes en France |
-| **À l’étranger** | <span class="ja" aria-hidden="true">✓</span> Lieux partenaires dans 6 pays européens |
+| **À l’étranger** | <span class="ja" aria-hidden="true">✓</span> Lieux partenaires dans 7 pays européens |
 
 <p class="klein">Les prix peuvent varier selon la ville.</p>
 
@@ -56,7 +56,7 @@ Prix de l’abonnement mensuel à Paris en décembre 2026. Selon le lieu, tu peu
 | **Premium** | 115 € | 104 € | 99 € |
 | **Max** | 165 € | 154 € | 149 € |
 
-Avec Classic, tu paies 900 € par an au mois, 768 € avec l’abonnement d’un an (132 € de moins) et 708 € par an avec l’abonnement de deux ans (192 € de moins par an).
+Avec Classic, tu paies 900 € par an avec l’abonnement mensuel, 768 € avec l’abonnement d’un an (132 € de moins) et 708 € par an avec l’abonnement de deux ans (192 € de moins par an).
 
 **À savoir avant de t’engager :**
 
@@ -147,7 +147,7 @@ Toutes les villes et tous les lieux sont sur urbansportsclub.com.
 
 <h2 id="pays">Dans quels pays ?</h2>
 
-Urban Sports Club a des lieux partenaires dans 6 pays européens : l’Allemagne, la Belgique, l’Espagne, la France, les Pays-Bas et le Portugal. En voyage dans l’un de ces pays, tu utilises ton abonnement sur place, selon ta formule. Les prix et l’offre varient selon le pays et la ville.
+Urban Sports Club a des lieux partenaires dans 7 pays européens : l’Allemagne, l’Autriche, la Belgique, l’Espagne, la France, les Pays-Bas et le Portugal. En voyage dans l’un de ces pays, tu utilises ton abonnement sur place, selon ta formule. Les prix et l’offre varient selon le pays et la ville.
 
 <p class="klein">L’offre peut évoluer.</p>
 
@@ -192,7 +192,7 @@ Cela dépend du lieu : tous les jours, ou 4 ou 8 fois par mois. Tu ne peux faire
 <details>
 <summary>Puis-je utiliser Urban Sports Club dans une autre ville ?</summary>
 
-Oui. Ton abonnement fonctionne dans les lieux partenaires d’autres villes françaises et des cinq autres pays où le pass est présent (Allemagne, Belgique, Espagne, Pays-Bas et Portugal), selon ta formule.
+Oui. Ton abonnement fonctionne dans les lieux partenaires d’autres villes françaises et des six autres pays où le pass est présent (Allemagne, Autriche, Belgique, Espagne, Pays-Bas et Portugal), selon ta formule.
 
 </details>
 

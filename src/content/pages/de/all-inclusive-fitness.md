@@ -103,7 +103,7 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Flex is
 | trainierst sicher ein Jahr | ALL IN 12 Monate |
 | willst den niedrigsten Monatspreis und bleibst lange | ALL IN 23 Monate |
 | willst Sauna, Solarium und Kurse | Ein Studio, das sie hat; alle Tarife enthalten alle Leistungen |
-| bist oft in anderen Städten | Jede Mitgliedschaft, du trainierst in allen Studios der Kette |
+| bist oft in anderen Städten | Jede Mitgliedschaft: Du trainierst in allen Studios der Kette |
 
 <h3>Bevor du abschließt</h3>
 

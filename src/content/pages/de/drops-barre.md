@@ -83,15 +83,15 @@ Willst du dich gar nicht binden, kauf eine Einzelstunde, eine Karte oder Unlimit
 | **Karte 8 Stunden** | 136 € | 17 € |
 | **Karte 12 Stunden** | 180 € | 15 € |
 
-<p class="klein">Eigene Rechnung aus den Preisen unten. Das Angebot First 3 Drops gilt nur einmal zum Kennenlernen.</p>
+<p class="klein">Eigene Rechnung aus den Preisen oben. Das Angebot First 3 Drops gilt nur einmal zum Kennenlernen.</p>
 
 <h2 id="jahr">Was zahlst du in einem Jahr mit Unlimited?</h2>
 
 | Variante | Rechnung | 12 Monate |
 | --- | --- | --- |
-| **Unlimited, 12 Monate Laufzeit** | 12 mal 89 € | 1.068 € |
-| **Unlimited, 6 Monate Laufzeit** | 12 mal 109 € | 1.308 € |
-| **Unlimited, 1 Monat** | 12 mal 119 € | 1.428 € |
+| **Unlimited, 12 Monate Laufzeit** | 12 × 89 € | 1.068 € |
+| **Unlimited, 6 Monate Laufzeit** | 12 × 109 € | 1.308 € |
+| **Unlimited, 1 Monat** | 12 × 119 € | 1.428 € |
 
 <p class="klein">Mit 6 Monaten Laufzeit bindest du dich für mindestens 654 €, mit 12 Monaten für 1.068 €.</p>
 

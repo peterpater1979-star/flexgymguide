@@ -115,7 +115,7 @@ There is no single ClassPass price. Every city has its own standard plan, and ar
 
 ## Step by step
 
-1. **Start your free trial.** Sign up and get trial credits to try classes and gym visits.
+1. **Start your free trial.** Sign up and get a set number of free workouts to try classes and gym visits.
 2. **Find classes near you.** Search by city, neighbourhood or postcode, and filter by activity and time.
 3. **Book with credits.** Reserve your spot in the app. No separate account at the studio needed.
 4. **Pick a plan after the trial.** Choose the number of credits that fits how often you train.

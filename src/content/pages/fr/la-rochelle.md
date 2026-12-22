@@ -12,7 +12,7 @@ kicker: "Guide ville La Rochelle"
 
 À La Rochelle, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 1 chaîne de salles : Keepcool. L’offre en salles est petite : il n’y a pas de Basic-Fit, et le club Keepcool de La Rochelle se trouve en fait à Puilboreau, juste à l’est de la ville.
 
-L’offre ClassPass à La Rochelle est encore petite : pour l’instant surtout des séances d’électrostimulation avec un coach chez Iron Bodyfit. Ça vaut le coup si tu veux t’entraîner sans engagement ou si tu voyages souvent, car tes crédits marchent aussi à Bordeaux, à Nantes et ailleurs. Tu préfères une salle classique ? Keepcool est présent en ville.
+L’offre ClassPass à La Rochelle est encore petite : pour l’instant surtout des séances d’électrostimulation avec un coach chez Iron Bodyfit. Ça vaut le coup si tu veux t’entraîner sans engagement ou si tu voyages souvent, car tes crédits marchent aussi à Bordeaux, à Nantes et ailleurs. Tu préfères une salle classique ? Keepcool a un club juste à côté, à Puilboreau.
 
 <h2 id="en-bref">En bref</h2>
 
@@ -24,10 +24,10 @@ L’offre ClassPass à La Rochelle est encore petite : pour l’instant surtout 
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-la-rochelle">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-la-rochelle">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -104,7 +104,7 @@ Une petite offre : Iron Bodyfit La Rochelle (avenue de la Porte Royale), séance
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-la-rochelle">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-la-rochelle">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 
@@ -130,7 +130,7 @@ L’essai est réservé aux nouveaux membres. Tout le détail dans [Essayer Clas
 <details open>
 <summary>Peut-on faire du sport sans engagement à La Rochelle ?</summary>
 
-Oui. ClassPass se résilie à tout moment. À La Rochelle, cette salle a une formule sans engagement : Keepcool. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
+Oui. ClassPass se résilie à tout moment. À La Rochelle, Keepcool a une formule sans engagement. Les préavis sont comparés dans [Salle de sport sans engagement](/fr/salle-de-sport-sans-engagement/).
 
 </details>
 

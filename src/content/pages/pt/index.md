@@ -29,7 +29,7 @@ Um preço fixo por mês para check-ins em mais de 17.200 locais parceiros.
 <li>10 check-ins por mês</li>
 <li>Até 8 aulas online ao vivo</li>
 <li>Vídeos a pedido ilimitados</li>
-<li>Cancelas com 3 dias de antecedência da renovação</li>
+<li>Cancelas até 3 dias antes da renovação</li>
 </ul>
 </div>
 

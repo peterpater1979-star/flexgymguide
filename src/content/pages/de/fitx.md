@@ -58,7 +58,7 @@ Bei FitX gibt es keinen günstigeren Tarif mit langer Laufzeit. Du zahlst also k
 | --- | --- |
 | **Erstes Jahr** | 377 € (12 × 29 € plus 29 € Anmeldegebühr) |
 | **Jedes weitere Jahr** | 348 € |
-| **Pro Training bei 2-mal pro Woche** | etwa 3,60 € im ersten Jahr |
+| **Pro Training bei zweimal pro Woche** | etwa 3,60 € im ersten Jahr |
 | **Pro Training bei 3-mal pro Woche** | etwa 2,40 € im ersten Jahr |
 
 Zum Vergleich, auch monatlich kündbar (erstes Jahr, Dezember 2026): [JOHN REED](/de/john-reed/) Flex in Cluster 1 kostet 770 €, [Fitness First](/de/fitness-first/) RED BASIC mit 1 Monat Laufzeit in Frankfurt etwa 840 €. Dafür bekommst du dort je nach Club Sauna oder Wellness, die FitX nicht bietet.
@@ -71,7 +71,7 @@ Zum Vergleich, auch monatlich kündbar (erstes Jahr, Dezember 2026): [JOHN REED]
 
 | Du … | FitX? |
 | --- | --- |
-| willst günstig an Geräte und Hanteln, auch spät abends oder nachts | Ja, die Studios sind rund um die Uhr geöffnet |
+| willst günstig an Geräten und mit Hanteln trainieren, auch spät abends oder nachts | Ja, die Studios sind rund um die Uhr geöffnet |
 | willst Kurse ohne Aufpreis | Ja, mindestens 37 Live-Kurse pro Woche |
 | willst als Frau auch mal für dich trainieren | Ja, jedes Studio hat ein Lady Gym |
 | willst nach dem Training in die Sauna | Eher nicht, schau dir [Fitness First](/de/fitness-first/) oder [JOHN REED](/de/john-reed/) an |
@@ -146,7 +146,7 @@ FitX hat Studios in diesen Städten aus unserem Ratgeber:
 - [Bochum](/de/bochum/#fitx): Innenstadt, Riemke, Harpen und Wattenscheid
 - [Bonn](/de/bonn/#fitx): Duisdorf
 - [Bremen](/de/bremen/#fitx): Mitte, Walle und Oslebshausen
-- [Dortmund](/de/dortmund/#fitx): Nordstadt, Phoenix See und Kley
+- [Dortmund](/de/dortmund/#fitx): Nordstadt, Phoenix-See und Kley
 - [Dresden](/de/dresden/#fitx): Freiberger Straße
 - [Duisburg](/de/duisburg/#fitx): Hafen, Rheinhausen und Hamborn
 - [Essen](/de/essen/#fitx): Nordviertel, Bergerhausen und Limbecker Platz

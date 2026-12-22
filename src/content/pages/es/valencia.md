@@ -22,7 +22,7 @@ Valencia tiene mucha oferta en ClassPass, sobre todo en Ruzafa y L’Eixample, e
 
 ### ClassPass
 
-Estudios sobre todo en Ruzafa y L’Eixample, y clases al aire libre en el jardín del Turia, con una suscripción de créditos. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
+Estudios sobre todo en Ruzafa y L’Eixample, y clases al aire libre en el jardín del Turia, con una suscripción de créditos. Cancelas cuando quieras, y ahora puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-valencia">Prueba 1 mes gratis con 10 sesiones</a>

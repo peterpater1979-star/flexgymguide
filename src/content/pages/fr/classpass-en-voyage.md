@@ -22,15 +22,15 @@ Ton abonnement ClassPass ne fonctionne pas seulement dans ta ville. En vacances,
 | **Où** | Dans 31 pays, dont 14 en Europe |
 | **Frais en plus ?** | Non, tu réserves avec les crédits de ton propre abonnement |
 | **Crédits** | Un cours peut coûter plus ou moins de crédits que chez toi |
-| **Annuler** | Gratuit jusqu'à 12 heures avant ; les frais après varient selon le pays |
-| **Comment** | Cherche dans l'appli par ville, quartier ou ta position actuelle |
+| **Annuler** | Gratuit jusqu’à 12 heures avant ; les frais après varient selon le pays |
+| **Comment** | Cherche dans l’appli par ville, quartier ou ta position actuelle |
 
 <h2 id="hoe">Comment ça marche</h2>
 
-1. **Ouvre l'appli** et touche Rechercher en bas.
+1. **Ouvre l’appli** et touche Rechercher en bas.
 2. **Choisis ton lieu :** ta position actuelle, ou une ville, un quartier ou un code postal. Tu peux aussi le faire sur le site, via la page de recherche.
 3. **Regarde les crédits.** Pour chaque cours, tu vois combien de crédits il coûte sur place.
-4. **Réserve comme d'habitude.** Les crédits sont déduits de ton solde habituel.
+4. **Réserve comme d’habitude.** Les crédits sont déduits de ton solde habituel.
 
 <h2 id="waar">Où ClassPass fonctionne-t-il ?</h2>
 
@@ -38,29 +38,29 @@ En Europe, ClassPass est présent dans 14 pays :
 
 [Pays-Bas](/nl/classpass/) · [Belgique](/be/classpass/) · [Allemagne](/de/classpass/) · [Autriche](/at/classpass/) · [Suisse](/ch/classpass/) · [Royaume-Uni](/uk/classpass/) · [Irlande](/ie/classpass/) · [France](/fr/classpass/) · [Espagne](/es/classpass/) · [Portugal](/pt/classpass/) · [Danemark](/dk/classpass/) · [Suède](/se/classpass/) · [Norvège](/no/classpass/) · [Finlande](/fi/classpass/)
 
-Hors d'Europe, il fonctionne entre autres aux États-Unis, au Canada, en Australie, en Nouvelle-Zélande, au Japon, à Singapour, à Hong Kong, en Thaïlande, en Malaisie, aux Philippines, en Indonésie, en Inde, aux Émirats arabes unis, au Brésil et au Chili. ClassPass s'agrandit sans cesse ; la liste la plus récente est dans l'appli.
+Hors d’Europe, il fonctionne entre autres aux États-Unis, au Canada, en Australie, en Nouvelle-Zélande, au Japon, à Singapour, à Hong Kong, en Thaïlande, en Malaisie, aux Philippines, en Indonésie, en Inde, aux Émirats arabes unis, au Brésil et au Chili. ClassPass s’agrandit sans cesse ; la liste la plus récente est dans l’appli.
 
 <div class="fotobanner smal foto-gids-reizen-2" role="img" aria-label="Yoga sur la plage"></div>
 
 <h2 id="letop">À quoi faire attention</h2>
 
 - **Valeur des crédits différente.** Chaque ville est différente : le même type de cours peut coûter plus de crédits dans une ville que dans une autre. Jette donc un œil avant de réserver.
-- **Annuler.** Tu annules gratuitement jusqu'à 12 heures avant le début, sauf si le studio a un délai plus tôt. Ensuite, tu paies des frais, dont le montant varie selon le pays. Tu récupères quand même tes crédits. Le Japon a ses propres règles.
-- **Décalage horaire.** Si tu réserves de chez toi un cours à destination, vérifie bien l'heure de début sur place.
-- **Essai.** Pendant l'essai, d'autres règles peuvent s'appliquer. Tu vois ce qui s'applique à toi lors de l'inscription.
+- **Annuler.** Tu annules gratuitement jusqu’à 12 heures avant le début, sauf si le studio fixe un délai plus long. Ensuite, tu paies des frais, dont le montant varie selon le pays. Tu récupères quand même tes crédits. Le Japon a ses propres règles.
+- **Décalage horaire.** Si tu réserves un cours depuis chez toi, vérifie bien l’heure de début sur place.
+- **Essai.** Pendant l’essai, d’autres règles peuvent s’appliquer. Tu vois ce qui s’applique à toi lors de l’inscription.
 
 <h2 id="tips">Conseils pour la route</h2>
 
 1. **Garde quelques crédits.** Les crédits non utilisés passent au mois suivant, dans la limite de ton abonnement. Un mois calme avant ton voyage te donne donc un peu plus.
-2. **Regarde à l'avance.** Cherche ta destination depuis chez toi, pour savoir quels studios il y a et ce qu'ils coûtent.
+2. **Regarde à l’avance.** Cherche ta destination depuis chez toi, pour savoir quels studios il y a et ce qu’ils coûtent.
 3. **Réserve tôt.** Les cours populaires se remplissent vite, en vacances aussi.
-4. **Pense aussi à une salle de sport.** Une séance dans une salle près de ton hôtel est un moyen simple de t'entraîner entre deux visites.
+4. **Pense aussi à une salle de sport.** Une séance dans une salle près de ton hôtel est un moyen simple de t’entraîner entre deux visites.
 
 <h2 id="checklist">Check-list</h2>
 
-- [ ] Cherche ta destination dans l'appli
+- [ ] Cherche ta destination dans l’appli
 - [ ] Regarde combien de crédits coûtent les cours sur place
-- [ ] Vérifie l'heure de début sur place
+- [ ] Vérifie l’heure de début sur place
 - [ ] Emporte tes affaires de sport : voir [Ton premier cours](/fr/premier-cours/)
 
 <figure class="banner-pub">
@@ -71,31 +71,31 @@ Hors d'Europe, il fonctionne entre autres aux États-Unis, au Canada, en Austral
 ## Questions fréquentes
 
 <details open>
-<summary>ClassPass coûte-t-il plus cher à l'étranger ?</summary>
+<summary>ClassPass coûte-t-il plus cher à l’étranger ?</summary>
 
-Non. Il n'y a pas de supplément, et tu réserves avec les crédits de ton propre abonnement. Un cours peut toutefois coûter plus ou moins de crédits que chez toi.
+Non. Il n’y a pas de supplément, et tu réserves avec les crédits de ton propre abonnement. Un cours peut toutefois coûter plus ou moins de crédits que chez toi.
 
 </details>
 
 <details>
 <summary>Dois-je changer mon abonnement quand je voyage ?</summary>
 
-Non. Tu cherches dans l'appli là où tu es et tu réserves sur place. Ton abonnement reste le même.
+Non. Tu cherches dans l’appli là où tu es et tu réserves sur place. Ton abonnement reste le même.
 
 </details>
 
 <details>
-<summary>ClassPass fonctionne-t-il hors d'Europe ?</summary>
+<summary>ClassPass fonctionne-t-il hors d’Europe ?</summary>
 
 Oui, entre autres aux États-Unis, au Japon, en Australie et à Singapour. La liste complète est plus haut.
 
 </details>
 
-<p class="klein">Les règles peuvent changer ; l'appli montre ce qui s'applique maintenant.</p>
+<p class="klein">Les règles peuvent changer ; l’appli montre ce qui s’applique maintenant.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/fr/credits-classpass/">Les crédits ClassPass expliqués</a>
 <a class="knop knop-rand" href="/fr/essai-classpass/">Essai gratuit d’un mois</a>
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-en-voyage">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-en-voyage">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>

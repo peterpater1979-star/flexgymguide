@@ -91,7 +91,7 @@ Se uma aula custar entre 5 e 7 créditos, o plano padrão dá para cerca de 5 a 
 
 É nestas cidades que tens mais escolha com o ClassPass:
 
-- **Lisboa**: Santos, Príncipe Real, Chiado, Campo de Ourique, Saldanha, Belém e Restelo. Sobretudo yoga e Pilates, e também em Algés e Amadora
+- **Lisboa**: Santos, Príncipe Real, Chiado, Campo de Ourique, Saldanha, Belém e Restelo. Sobretudo ioga e pilates, e também em Algés e Amadora
 - **Porto**: por enquanto uma oferta pequena, sobretudo ginásios e treino de força. Vê na app o que há perto de ti
 
 Na app vês que estúdios e ginásios participam perto de ti.
@@ -137,7 +137,7 @@ Em Lisboa pagas de 19 € (11 créditos) a 119 € (86 créditos) por mês. O pl
 <details>
 <summary>O que acontece aos créditos que não uso?</summary>
 
-Podes passar os créditos não usados para o mês seguinte. Se também não os usares nesse mês, expiram.
+Os créditos que não usas passam para o mês seguinte, até ao número de créditos do teu plano. Não se acumulam: o que ultrapassa esse limite expira.
 
 </details>
 

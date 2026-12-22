@@ -10,7 +10,7 @@ crumb: "Mainz"
 kicker: "Stadtguide Mainz"
 ---
 
-In Mainz trainierst du bei Fitness First in 1 Club, dazu gibt es AG Medical Fitness. Außerdem findest du hier Urban Sports Club und Kieser. Wie du ohne langen Vertrag flexibel bleibst, zeigt dieser Überblick. Hier siehst du, was zu dir passt.
+In Mainz trainierst du bei Fitness First in 1 Club, dazu gibt es AG Medical Fitness. Außerdem findest du hier Urban Sports Club und Kieser. Wie du ohne langen Vertrag flexibel bleibst, zeigt dieser Überblick.
 
 <h2 id="blick">Auf einen Blick</h2>
 
@@ -136,7 +136,7 @@ In Mainz hat AG Medical Fitness 3 Studios: Finthen, Gonsenheim und Hechtsheim. M
 
 <h2 id="fitness-first-clubs">Fitness First in Mainz</h2>
 
-Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 1 Club in Mainz. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Jeder Club ist ein RED oder BLACK Club; was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
+Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 1 Club in Mainz. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Jeder Club ist ein RED- oder BLACK-Club; was die Mitgliedschaft kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft). Unsicher? Dann buch zuerst ein kostenloses Probetraining.
 
 | Club und Kategorie | Adresse |
 | --- | --- |

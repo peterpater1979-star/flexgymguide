@@ -24,7 +24,7 @@ La oferta de ClassPass en Ibiza ciudad es más pequeña que en Palma, pero tiene
 
 ### ClassPass
 
-Yoga, pilates, fuerza y más con una sola suscripción de créditos, en estudios de toda la ciudad. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
+Yoga, pilates, fuerza y más con una sola suscripción de créditos, en estudios de toda la ciudad. Cancelas cuando quieras, y ahora puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-ibiza">Prueba 1 mes gratis con 10 sesiones</a>
@@ -117,7 +117,7 @@ Una oferta más pequeña, repartida por Eivissa ciudad y Marina Botafoch, y tamb
 - Los estudios de Pilates y Lagree tienen pocas máquinas: reserva con unos días de antelación, sobre todo en temporada alta
 - En Pilates Reformer y Lagree casi siempre piden calcetines antideslizantes
 - En F45 Training tienes que llevar tu propia toalla: sin toalla no puedes entrenar
-- Puedes pasar los créditos no usados al mes siguiente; si tampoco los usas, caducan
+- Los créditos que no usas pasan al mes siguiente, hasta el número de créditos de tu plan
 - Cancelas cuando quieras, antes de la fecha de renovación
 
 </details>

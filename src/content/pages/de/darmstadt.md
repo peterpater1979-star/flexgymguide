@@ -205,14 +205,14 @@ Neu bei ClassPass? Du startest mit einem Monat gratis und 10 Workouts.
 
 1. **Melde dich an** über den ClassPass-Button oben. Das Probeangebot siehst du bei der Anmeldung.
 2. **Buche deine Workouts.** Du kannst jedes Studio einmal besuchen, zum Beispiel Reformer-Pilates bei Balance Yoga, einen Aerial-Kurs bei Slow Motion und Kurse in Frankfurt.
-3. **Storniere rechtzeitig.** Stornierst du zu spät oder kommst nicht, zahlst du die übliche Gebühr, auch in der Probezeit.
+3. **Storniere rechtzeitig.** Stornierst du zu spät oder kommst du nicht, zahlst du die übliche Gebühr, auch in der Probezeit.
 4. **Am Ende** bekommst du eine Erinnerung per E-Mail. Kündigst du nicht, wechselst du ins Standard-Abo in Darmstadt: 42 Credits für 59 € im Monat.
 
 Das Probeangebot gilt nur für neue Mitglieder. Alles zu den Regeln liest du unter [ClassPass Probezeit](/de/classpass-probezeit/).
 
 <h2 id="fitness-first-clubs">Alle Fitness First Clubs in Darmstadt</h2>
 
-Die Clubs sind RED Clubs oder BLACK Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED und BLACK Clubs, mit RED in den RED Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
+Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft trainierst du in allen RED- und BLACK-Clubs, mit RED in den RED-Clubs. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
 
 | Club und Kategorie | Ausstattung und Angebot |
 | --- | --- |

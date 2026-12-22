@@ -117,7 +117,7 @@ ROD, ce sont des cours à haute intensité en petits groupes : HYROX Training, b
 | [Paris](/fr/paris/) | Champs-Élysées (76 avenue des Champs-Élysées), Ternes (71 avenue des Ternes), La Fontaine (56 rue Jean de La Fontaine), La Motte-Picquet (62 avenue de La Motte-Picquet), Saint-Germain (71 boulevard Saint-Germain), et Boulogne-Billancourt juste à côté (18 rue de la Saussière) |
 | [Nantes](/fr/nantes/) | Canclaux (7 rue Clémence Royer, piscine), Jules Verne (14 boulevard Jules Verne, piscine) |
 
-À Paris, les clubs sont ouverts du lundi au vendredi de 7 h à 22 h, et le samedi et le dimanche de 9 h à 19 h. À Nantes, Jules Verne est ouvert du lundi au vendredi de 9 h à 21 h 30, le samedi de 9 h à 18 h 30 et le dimanche de 9 h 30 à 13 h ; Canclaux du lundi au vendredi de 8 h 30 à 21 h 30, le samedi de 9 h à 14 h et le dimanche de 9 h 30 à 13 h. Les jours fériés aux horaires du dimanche (sauf le 1er janvier, le 1er mai et le 25 décembre).
+À Paris, les clubs sont ouverts du lundi au vendredi de 7 h à 22 h, et le samedi et le dimanche de 9 h à 19 h. À Nantes, Jules Verne est ouvert du lundi au vendredi de 9 h à 21 h 30, le samedi de 9 h à 18 h 30 et le dimanche de 9 h 30 à 13 h ; Canclaux du lundi au vendredi de 8 h 30 à 21 h 30, le samedi de 9 h à 14 h et le dimanche de 9 h 30 à 13 h. Les jours fériés, les clubs suivent les horaires du dimanche (sauf le 1er janvier, le 1er mai et le 25 décembre).
 
 <h2 id="resilier">Suspendre et résilier</h2>
 
@@ -132,9 +132,9 @@ ROD, ce sont des cours à haute intensité en petits groupes : HYROX Training, b
 <h3>Comment résilier</h3>
 
 1. **Vérifie ta formule.** Liberté ou Essentiel ?
-2. **Envoie une lettre recommandée** avec accusé de réception à l'adresse indiquée dans les conditions générales de vente de RITM.
+2. **Envoie une lettre recommandée** avec accusé de réception à l’adresse indiquée dans les conditions générales de vente de RITM.
 3. **Envoie-la à temps :** au moins 10 jours avant le prochain prélèvement.
-4. **Garde l'accusé de réception.**
+4. **Garde l’accusé de réception.**
 
 </details>
 

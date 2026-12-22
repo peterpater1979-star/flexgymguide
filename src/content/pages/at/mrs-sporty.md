@@ -43,7 +43,7 @@ Zum Probetraining brauchst du nur Sportkleidung und Sportschuhe. Schließt du ei
 
 <h2 id="preise">Was kostet Mrs.Sporty?</h2>
 
-Einen Einheitspreis gibt es nicht. Laufzeit und Preis wählst du im Club, deshalb sind die Preise laut Mrs.Sporty "sehr individuell". Frag beim Probetraining nach dem Monatsbeitrag, der Laufzeit und der Kündigungsfrist.
+Einen Einheitspreis gibt es nicht. Laufzeit und Preis wählst du im Club, deshalb sind die Preise laut Mrs.Sporty „sehr individuell“. Frag beim Probetraining nach dem Monatsbeitrag, der Laufzeit und der Kündigungsfrist.
 
 Die Clubs bieten laut Mrs.Sporty Mitgliedschaften wie Basic, Comfort und Premium an. Was in welcher Stufe steckt, legt der Club fest. Gib auf [mrssporty.at](https://www.mrssporty.at/preise-angebote/) deine Postleitzahl ein, dann siehst du direkt die Preisseite deines Clubs.
 

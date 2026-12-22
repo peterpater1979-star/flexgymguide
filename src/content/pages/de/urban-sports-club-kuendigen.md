@@ -18,7 +18,7 @@ Eine monatliche Mitgliedschaft bei Urban Sports Club kündigst du spätestens 3 
 
 | | |
 | --- | --- |
-| **Wie** | In Textform: Kündigungsformular auf ihrer Website oder eine einfache E-Mail |
+| **Wie** | In Textform: Kündigungsformular auf der Website oder eine einfache E-Mail |
 | **Frist (monatlich)** | 3 Tage vor dem Ende deines Abrechnungszeitraums |
 | **Frist (1 oder 2 Jahre)** | 3 Tage vor dem Vertragsende |
 | **Pause** | Monatliche Mitgliedschaft: 1 bis 6 volle Monate; bei 1 oder 2 Jahren nicht möglich |
@@ -27,7 +27,7 @@ Eine monatliche Mitgliedschaft bei Urban Sports Club kündigst du spätestens 3 
 <h2 id="schritte">So kündigst du</h2>
 
 1. **Schau nach, wann dein Abrechnungszeitraum endet.** Kündige spätestens 3 Tage vorher, sonst verlängert sich die Mitgliedschaft um einen Monat.
-2. **Kündige in Textform.** Nutze das Kündigungsformular, das unten auf ihrer Website verlinkt ist, oder schreib eine E-Mail. Laut den Mitgliedschaftsbedingungen reicht eine einfache E-Mail.
+2. **Kündige in Textform.** Nutze das Kündigungsformular, das unten auf der Website von Urban Sports Club verlinkt ist, oder schreib eine E-Mail. Laut den Mitgliedschaftsbedingungen reicht eine einfache E-Mail.
 3. **Bewahr die Bestätigung auf** und prüf, dass danach nichts mehr abgebucht wird.
 
 <h2 id="fristen">Wann kannst du aufhören?</h2>
@@ -40,8 +40,6 @@ Eine monatliche Mitgliedschaft bei Urban Sports Club kündigst du spätestens 3 
 <h2 id="pause">Pausieren statt kündigen?</h2>
 
 Mit einer monatlichen Mitgliedschaft kannst du insgesamt 1 bis 6 volle Monate pausieren. Die Pause beginnt mit dem nächsten Abrechnungszeitraum. Beantrage sie spätestens einen Werktag vor dem Ende des laufenden Zeitraums. Eine Mitgliedschaft für 1 oder 2 Jahre kannst du nicht pausieren.
-
-<p class="klein">August 2024) und ihre Preisseite für Berlin (November 2026).</p>
 
 <h2 id="alternativen">Und jetzt? Flexible Alternativen</h2>
 
@@ -63,7 +61,7 @@ Hörst du auf, weil du anders trainieren willst? Das sind Möglichkeiten ohne la
 <details>
 <summary>Kann ich Urban Sports Club per E-Mail kündigen?</summary>
 
-Ja. Laut den Mitgliedschaftsbedingungen reicht für eine Kündigung die Textform, eine einfache E-Mail genügt. Auf ihrer Website gibt es auch ein Kündigungsformular.
+Ja. Laut den Mitgliedschaftsbedingungen reicht für eine Kündigung die Textform, eine einfache E-Mail genügt. Auf der Website von Urban Sports Club gibt es auch ein Kündigungsformular.
 
 </details>
 

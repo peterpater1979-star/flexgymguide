@@ -32,7 +32,7 @@ Neue Mitglieder können ClassPass zuerst testen. Du besuchst dann mehrere Studio
 
 - **Einmal pro Standort.** Du kannst jedes Studio einmal besuchen. Buchst du einen Kurs und sagst ihn ab, kannst du dort während der Probezeit nicht noch einmal buchen.
 - **Weniger Plätze möglich.** Für Testmitglieder können die Plätze pro Kurs begrenzt sein, je nach Studio.
-- **Stornogebühren gelten auch.** Sagst du zu spät ab oder erscheinst nicht, zahlst du die übliche Gebühr, auch in der Probezeit.
+- **Stornogebühren gelten auch.** Sagst du zu spät ab oder erscheinst du nicht, zahlst du die übliche Gebühr, auch in der Probezeit.
 - **Extra Credits.** Bei manchen Probeangeboten kannst du zusätzliche Credits kaufen, zum Beispiel für einen zweiten Besuch.
 - **Früher wechseln.** Bei manchen Angeboten kannst du sofort zu einem Monatsabo wechseln. Dann kannst du auch öfter ins selbe Studio.
 
@@ -50,7 +50,7 @@ Eine Kündigung während der Probezeit gilt sofort. Du verlierst deine übrigen 
 
 1. **Stell dir eine Erinnerung** ein paar Tage vor dem Ende, damit du rechtzeitig entscheiden kannst.
 2. **Buch im Voraus.** Beliebte Kurse sind schnell voll, vor allem abends und am Wochenende.
-3. **Probier verschiedene Kurse aus**, etwa Yoga, Indoor Cycling, Krafttraining und Tanz. So findest du heraus, was zu dir passt.
+3. **Probier verschiedene Kurse aus**, etwa Yoga, Indoor-Cycling, Krafttraining und Tanz. So findest du heraus, was zu dir passt.
 4. **Nutz deinen einen Besuch pro Studio gut.** Wähle den Kurs, auf den du am neugierigsten bist.
 5. **Schau auch außerhalb deines Viertels.** In der App kannst du nach Kursart, Bewertung und Uhrzeit suchen.
 

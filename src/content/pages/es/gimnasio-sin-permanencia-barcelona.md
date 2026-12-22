@@ -19,7 +19,7 @@ kicker: "Guía Barcelona"
 | --- | --- | --- | --- |
 | **ClassPass** | En cualquier momento, sin preaviso | Plan estándar 59 € al mes (37 créditos); más pequeños en la app | Variar entre estudios y gimnasios por todo Barcelona |
 | **Urban Sports Club** | Suscripción mensual: 3 días de preaviso | Essential 35 €, Classic 75 €, Premium 115 €, Max 165 € al mes | Un precio fijo al mes, con check-ins en gimnasios y estudios asociados |
-| **ON AIR** | 4 semanas de preaviso | Desde 31,96 € cada 4 semanas, más 30 € de matrícula y 10 € al año | Un gimnasio grande de gama alta; un gimnasio (Universitat) |
+| **ON AIR** | 4 semanas de preaviso | Desde 31,96 € cada 4 semanas, más 30 € de matrícula y 10 € al año | Un gimnasio grande de gama alta; un club (Universitat) |
 | **[DiR](/es/dir/)** | Hasta el día 15 del mes anterior al vencimiento, sin permanencia | Todo el día de 40,60 a 44,10 € al mes según el club; mañana, mediodía o fin de semana más baratas | Un club de barrio completo, a menudo con piscina |
 | **Basic-Fit Flex** | 4 semanas de preaviso, sin permanencia | Desde 29,98 € cada 4 semanas, más 19,99 € de inscripción | Entrenar a menudo y barato |
 | **VivaGym** | Sin permanencia | Desde 31,90 € al mes (Universitat), más 29 € de matrícula y seguro de accidentes | Un gimnasio barato con clases; FLEX para 3 clubes de la zona |
@@ -67,7 +67,7 @@ Precios cada 4 semanas. Con Flex pagas 19,99 € de inscripción en todos los pl
 
 **¿Pausar?** Con la opción de congelación (2,99 € cada 4 semanas, se añade al inscribirte, incluida en Ultimate) puedes congelar tu suscripción dos veces al año, un máximo de 4 semanas cada vez. Durante la congelación no pagas la cuota.
 
-<p class="klein">En la página aparecía Flex con +4,99 €, pero en una de las preguntas frecuentes ponía 9,99 €: comprueba siempre el precio actual con Basic-Fit. Darse de baja: mira <a href="/es/baja-basic-fit/">Darse de baja de Basic-Fit</a>.</p>
+<p class="klein">En la página aparecía Flex con +4,99 €, pero en una de las preguntas frecuentes ponía 9,99 €: comprueba siempre el precio actual con Basic-Fit. Darse de baja: mira <a href="/es/baja-basic-fit/">Darse de baja en Basic-Fit</a>.</p>
 
 <h2 id="vivagym">VivaGym: todas las cuotas sin permanencia</h2>
 
@@ -150,7 +150,7 @@ Depende de cuántas veces vayas. Para unas pocas clases al mes, un plan pequeño
 <details>
 <summary>¿Puedo combinar ClassPass y un gimnasio?</summary>
 
-Sí. Mucha gente entrena en su gimnasio y de vez en cuando hace con ClassPass una clase que allí no tienen.
+Sí. Mucha gente entrena en su gimnasio y de vez en cuando hace con ClassPass una clase que allí no hay.
 
 </details>
 

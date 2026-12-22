@@ -54,7 +54,7 @@ HIIT bij Saints & Stars aan de Lijnbaansgracht en bij F45 aan het Frederiksplein
 
 ### Jordaan en Westerpark
 
-HIIT bij RUSH en Double Shift, yoga en pilates bij EQUAL en KC Move Studio aan de Rozengracht, pilates bij PLTS aan de Lindengracht, yoga bij YOGI, Yoga Circle en De Nieuwe Yogaschool en Thaiboksen bij Mejiro Gym aan de Lauriergracht. In Westerpark zit GymBase.
+HIIT bij RUSH en Double Shift, yoga en pilates bij EQUAL en KC Move Studio aan de Rozengracht, pilates bij PLTS aan de Lindengracht, yoga bij YOGI, Yoga Circle en De Nieuwe Yogaschool en thaiboksen bij Mejiro Gym aan de Lauriergracht. In Westerpark zit GymBase.
 
 ### Oud-West en West
 

@@ -22,10 +22,10 @@ kicker: "Guide ville Bordeaux"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bordeaux">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bordeaux">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -196,19 +196,19 @@ Quelques studios par sport, entre autres :
 
 <h3>Par quartier</h3>
 
-- **Centre, Pey-Berland et Saint-Pierre:** The Sport Society place Pey-Berland, yoga et Pilates chez Yoga Pop passage des Argentiers et chez Yoon Studio rue Maucoudinat, Pilates chez Black Milk rue de Cheverus et chez Define Studio rue du Temple, cours chez Satnam Club rue Vital-Carles, Oxxy Club rue Huguerie et Le Spot Fitness Club rue Neuve.
-- **Quinconces, Jardin public et cours d’Albret:** Lagree chez Lagree Lab cours de Verdun, cycling chez Dynamo Cycling et yoga avec YogaTravelers cours d’Albret, et cycling chez Balancelab.co rue Fondaudège.
-- **Chartrons et Bassins à flot:** Boxe chez NOW BOXING STUDIO quai des Chartrons et chez Battling Club Bordeaux, yoga chez Bikram Yoga Bordeaux et RIISE cours de la Martinique, cours chez Lemon Twist Social Club rue Ducau et chez L’Art et Fact Studio cours du Médoc, HIIT et running chez Method Training, CrossFit chez Crossfit 3 moons et Square Gym cours Saint-Louis, et EXPERT SPORTIF aux Bassins à flot.
-- **Saint-Genès et Victoire:** Pilates et yoga chez Soda Studio Saint-Genès, yoga chez Nalynn Yoga rue de Saint-Genès et bootcamp chez Calvin and Lane cours Pasteur.
-- **La Bastide (rive droite):** Yoga et Pilates au Bivouac Darwin quai des Queyries, Soda Studio Belvédère, Maison Aim et Swedish Fit cours Le Rouzic.
-- **Caudéran:** Pilates et yoga chez Maison Fitzen avenue de la République, HIIT, Pilates et cycling chez La Bulle d O avenue d’Eysines et cours chez Fedor Club.
+- **Centre, Pey-Berland et Saint-Pierre :** The Sport Society place Pey-Berland, yoga et Pilates chez Yoga Pop passage des Argentiers et chez Yoon Studio rue Maucoudinat, Pilates chez Black Milk rue de Cheverus et chez Define Studio rue du Temple, cours chez Satnam Club rue Vital-Carles, Oxxy Club rue Huguerie et Le Spot Fitness Club rue Neuve.
+- **Quinconces, Jardin public et cours d’Albret :** Lagree chez Lagree Lab cours de Verdun, cycling chez Dynamo Cycling et yoga avec YogaTravelers cours d’Albret, et cycling chez Balancelab.co rue Fondaudège.
+- **Chartrons et Bassins à flot :** Boxe chez NOW BOXING STUDIO quai des Chartrons et chez Battling Club Bordeaux, yoga chez Bikram Yoga Bordeaux et RIISE cours de la Martinique, cours chez Lemon Twist Social Club rue Ducau et chez L’Art et Fact Studio cours du Médoc, HIIT et running chez Method Training, CrossFit chez Crossfit 3 moons et Square Gym cours Saint-Louis, et EXPERT SPORTIF aux Bassins à flot.
+- **Saint-Genès et Victoire :** Pilates et yoga chez Soda Studio Saint-Genès, yoga chez Nalynn Yoga rue de Saint-Genès et bootcamp chez Calvin and Lane cours Pasteur.
+- **La Bastide (rive droite) :** Yoga et Pilates au Bivouac Darwin quai des Queyries, Soda Studio Belvédère, Maison Aim et Swedish Fit cours Le Rouzic.
+- **Caudéran :** Pilates et yoga chez Maison Fitzen avenue de la République, HIIT, Pilates et cycling chez La Bulle d O avenue d’Eysines et cours chez Fedor Club.
 
 À Bordeaux, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer un mois gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 
 </details>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bordeaux">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bordeaux">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

@@ -1,6 +1,6 @@
 ---
 title: "Faire du sport au Mans en toute flexibilité"
-seoTitle: "Salle de sport sans engagement à Mans"
+seoTitle: "Salle de sport sans engagement au Mans"
 path: "/fr/le-mans/"
 description: "Au Mans, fais du sport sans être lié à une seule salle : ClassPass dans des studios de la ville, ou une salle avec ou sans engagement."
 lang: fr
@@ -22,10 +22,10 @@ Au Mans, tu as le choix entre les pass sport ClassPass et Urban Sports Club, et 
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-le-mans">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-le-mans">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Voir ClassPass</a>
 </div>
 
@@ -198,7 +198,7 @@ Au Mans, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu 
 - Avec peu d’adresses, regarde d’abord les plannings dans l’application avant de t’abonner
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-le-mans">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-le-mans">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

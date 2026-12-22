@@ -26,7 +26,7 @@ Jetts is a chain of 24/7 gyms that started in Australia and is growing fast in t
 | **Students** | Student membership at some gyms, £5 to £10 a month cheaper |
 | **Classes** | <span class="ja" aria-hidden="true">✓</span> All classes included |
 | **Other gyms** | <span class="ja" aria-hidden="true">✓</span> All Jetts gyms listed on the website |
-| **Minimum age** | 16, with a parent or guardian for 16 and 17-year-olds |
+| **Minimum age** | 16, with a parent or guardian for 16- and 17-year-olds |
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://jetts.co.uk/">Visit the Jetts website</a>
@@ -96,7 +96,7 @@ The same chain can cost almost twice as much depending on the gym. Because your 
 
 - **Monthly (direct debit):** rolling, no fixed term. Unlimited 24/7 access and all classes.
 - **Paid In Advance:** you pay up front for a set period. No refund during that period.
-- **Off Peak:** weekdays from 10pm to 4pm, and all day at weekends.
+- **Off Peak:** weekdays from 10am to 4pm, and all day at weekends.
 - **Staffed Access:** only during staffed hours.
 
 Every membership starts with a 7-day cooling-off period: cancel within 7 days by email and you get your fees back.

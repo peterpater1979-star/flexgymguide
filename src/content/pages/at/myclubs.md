@@ -40,7 +40,7 @@ myClubs ist ein Sportpass aus Österreich. Mit einer Mitgliedschaft buchst du Ku
 | **UNLIMITED** | 109 € pro Monat | 1 pro Tag | Bis zu 4 Besuche pro Studio, 1 Special Workout pro Monat |
 | **Prepaid TEN** | 169 € einmalig | 10 | Alle Studios, auch alle beim selben Studio. Ohne Ablaufdatum |
 
-Die Mitgliedschaft startet direkt nach dem Kauf. Special Workouts sind zum Beispiel Tennisplatz, EMS, Wakeboarden oder Reformer Pilates: Bei UNLIMITED ist eines pro Monat inklusive, bei FLEX 4 und TEN kostet ein Special Workout 2 Trainings. Die meisten Kurse musst du reservieren; kostenlos stornieren geht innerhalb der Stornofrist. Bei UNLIMITED fällt eine Gebühr an, wenn du ein gebuchtes Training nicht wahrnimmst. Was jede Mitgliedschaft genau enthält, steht auf ihrer Website.
+Die Mitgliedschaft startet direkt nach dem Kauf. Special Workouts sind zum Beispiel Tennisplatz, EMS, Wakeboarden oder Reformer Pilates: Bei UNLIMITED ist eines pro Monat inklusive, bei FLEX 4 und TEN kostet ein Special Workout 2 Trainings. Die meisten Kurse musst du reservieren; kostenlos stornieren geht innerhalb der Stornofrist. Bei UNLIMITED fällt eine Gebühr an, wenn du ein gebuchtes Training nicht wahrnimmst. Was jede Mitgliedschaft genau enthält, steht auf der Website von myClubs.
 
 <h2 id="rechnen">Was kostet ein Training?</h2>
 
@@ -50,7 +50,7 @@ Die Mitgliedschaft startet direkt nach dem Kauf. Special Workouts sind zum Beisp
 | **UNLIMITED** | 109 € pro Monat | 3,63 € bei täglichem Training (30 Tage) | 1.308 € |
 | **Prepaid TEN** | 169 € einmalig | 16,90 € | Kein Abo |
 
-UNLIMITED lohnt sich erst, wenn du mehr als etwa acht Mal im Monat trainierst. FLEX 4 passt, wenn du ein- bis zweimal pro Woche gehst.
+UNLIMITED lohnt sich erst, wenn du mehr als etwa achtmal im Monat trainierst. FLEX 4 passt, wenn du ein- bis zweimal pro Woche gehst.
 
 <h2 id="so-funktioniert-es">So funktioniert es</h2>
 

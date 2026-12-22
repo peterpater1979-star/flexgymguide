@@ -22,7 +22,7 @@ kicker: "Guía de ciudad Zaragoza"
 
 ### ClassPass
 
-Fuerza, F45, pilates y yoga con una sola suscripción de créditos. Tu plan vale también en otras ciudades. Cancelas cuando quieras, y ahora pruebas 1 mes gratis con 10 sesiones.
+Fuerza, F45, pilates y yoga con una sola suscripción de créditos. Tu plan vale también en otras ciudades. Cancelas cuando quieras, y ahora puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-zaragoza">Prueba 1 mes gratis con 10 sesiones</a>

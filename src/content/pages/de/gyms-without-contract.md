@@ -100,7 +100,7 @@ clever fit has more than 500 gyms, run by franchise partners. Most of them offer
 
 <h2 id="drop-in">Drop-in classes and 10-class cards</h2>
 
-Many yoga, pilates and boxing studios sell single classes or a card for a number of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
+Many yoga, Pilates and boxing studios sell single classes or a card for a number of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
 
 <h2 id="tips">Tips if you are new in Germany</h2>
 

@@ -56,7 +56,7 @@ Naast het maandabonnement heeft Urban Sports Club een abonnement van 1 jaar en v
 | **Premium** | € 115 | € 104 | € 99 |
 | **Max** | € 165 | € 154 | € 149 |
 
-Met Classic betaal je per maand opzegbaar € 900 per jaar, met een jaarabonnement € 768 (€ 132 minder) en met een abonnement van 2 jaar € 708 per jaar (€ 192 per jaar minder).
+Met een maandelijks opzegbaar Classic-abonnement betaal je € 900 per jaar, met een jaarabonnement € 768 (€ 132 minder) en met een abonnement van 2 jaar € 708 per jaar (€ 192 per jaar minder).
 
 **Goed om te weten voordat je vastzit:**
 
@@ -69,7 +69,7 @@ Weet je nog niet of je het volhoudt? Begin met maandelijks. Je kunt later altijd
 <h2 id="zo-werkt-het">Zo werkt het</h2>
 
 1. **Kies een abonnement.** Hoe hoger het abonnement, hoe meer bezoeken en partnerlocaties.
-2. **Zoek een locatie** in de app: een gym, studio of les bij jou thuis of je werk in de buurt.
+2. **Zoek een locatie** in de app: een gym, studio of les bij jou in de buurt of bij je werk.
 3. **Check in** op de locatie met de app. Lessen reserveer je vaak vooraf.
 
 <div class="kolommen">
@@ -112,7 +112,7 @@ Alle steden en locaties staan op urbansportsclub.com.
 
 <h2 id="landen">In welke landen?</h2>
 
-Urban Sports Club heeft partnerlocaties in Duitsland, België, Spanje, Frankrijk, Nederland en Portugal. Op reis gebruik je je abonnement ter plekke, afhankelijk van je abonnement. Prijzen en aanbod verschillen per land en stad.
+Urban Sports Club heeft partnerlocaties in Duitsland, Oostenrijk, België, Spanje, Frankrijk, Nederland en Portugal. Op reis gebruik je je abonnement ter plekke, afhankelijk van je abonnement. Prijzen en aanbod verschillen per land en stad.
 
 <p class="klein">Het aanbod kan veranderen.</p>
 
@@ -150,7 +150,7 @@ Een jaarabonnement is goedkoper: Classic kost dan € 64 in plaats van € 75 pe
 <details>
 <summary>Hoe vaak mag ik naar dezelfde locatie?</summary>
 
-Dat bepaalt elke locatie zelf. Per locatie kun je één keer per dag inchecken. Het limiet van je abonnement (bijvoorbeeld 10 bezoeken bij Classic) telt per abonnementsmaand en alle check-ins tellen mee, ook live onlinelessen, maar video on demand niet. Daarnaast heeft elke locatie een eigen limiet per kalendermaand, los van je abonnement. Bij sommige partners geldt één limiet voor al hun locaties samen. Het limiet van een locatie vind je in het profiel van de locatie, in de app of op de website.
+Dat bepaalt elke locatie zelf. Per locatie kun je één keer per dag inchecken. De limiet van je abonnement (bijvoorbeeld 10 bezoeken bij Classic) telt per abonnementsmaand en alle check-ins tellen mee, ook live onlinelessen, maar video on demand niet. Daarnaast heeft elke locatie een eigen limiet per kalendermaand, los van je abonnement. Bij sommige partners geldt één limiet voor al hun locaties samen. De limiet van een locatie vind je in het profiel van de locatie, in de app of op de website.
 
 </details>
 

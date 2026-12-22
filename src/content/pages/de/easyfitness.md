@@ -78,7 +78,7 @@ Jedes Studio zeigt seine Tarife auf der eigenen Studioseite. In der Online-Anmel
 
 </div>
 
-**Nicht jedes Studio ist gleich.** EASYFITNESS-Studios werden von Franchisepartnern geführt. Ein Beispiel: In Rostock (Walter-Stoecker-Straße) ist das Studio ein "The Smart Gym" mit eigenen Preisen: 29,99 € (Standard) oder 34,99 € (All Inclusive) mit 12 Monaten, Flex 44,99 €, dazu 39 € Anmeldegebühr und 20 € für den Transponder. Eine Tageskarte kostet dort 9,99 €.
+**Nicht jedes Studio ist gleich.** EASYFITNESS-Studios werden von Franchisepartnern geführt. Ein Beispiel: In Rostock (Walter-Stoecker-Straße) ist das Studio ein „The Smart Gym“ mit eigenen Preisen: 29,99 € (Standard) oder 34,99 € (All Inclusive) mit 12 Monaten, Flex 44,99 €, dazu 39 € Anmeldegebühr und 20 € für den Transponder. Eine Tageskarte kostet dort 9,99 €.
 
 **Wo du trainieren kannst:** Mit einer normalen Mitgliedschaft trainierst du in allen klassischen EASYFITNESS-Studios in Deutschland. Die Formate The Smart Gym, EMS und Premium gehören nicht dazu.
 
@@ -173,7 +173,7 @@ Günstiger pro Monat. Kündige mindestens einen Monat vor Ende der Laufzeit, son
 <h3>So kündigst du</h3>
 
 1. **Schau in deinen Vertrag:** Welcher Tarif, und wann endet die Laufzeit?
-2. **Kündige bei deinem Studio**, über den Link "Mitgliedschaft kündigen" auf easyfitness.club oder per E-Mail an dein Studio. Die E-Mail-Adresse steht auf der Studioseite.
+2. **Kündige bei deinem Studio**, über den Link „Mitgliedschaft kündigen“ auf easyfitness.club oder per E-Mail an dein Studio. Die E-Mail-Adresse steht auf der Studioseite.
 3. **Bewahr die Bestätigung auf** und prüf, zu welchem Datum dein Vertrag endet.
 
 Hast du online abgeschlossen, kannst du innerhalb von 14 Tagen widerrufen.

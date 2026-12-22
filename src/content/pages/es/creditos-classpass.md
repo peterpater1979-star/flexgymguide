@@ -69,7 +69,7 @@ Por eso vale la pena mirar varias opciones antes de reservar.
 6. **Elige el plan que encaje.** Si a menudo te quedas sin créditos, un plan más grande puede salir mejor. Si siempre te sobran, uno más pequeño te ahorra dinero.
 7. **Mira antes de viajar.** El valor de los créditos en el extranjero puede ser distinto que en casa. Lee [ClassPass de viaje](/es/classpass-de-viaje/).
 
-<h2 id="reservar">Bueno saber</h2>
+<h2 id="reservar">Conviene saber</h2>
 
 Algunas cosas que facilitan reservar y cancelar:
 

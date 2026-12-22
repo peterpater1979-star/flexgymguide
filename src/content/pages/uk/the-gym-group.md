@@ -207,7 +207,7 @@ Not on monthly plans. Saver plans run for 9 or 12 months and are paid up front.
 </details>
 
 <details>
-<summary>How do I cancel my The Gym Group membership?</summary>
+<summary>How do I cancel my membership at The Gym Group?</summary>
 
 Cancel a monthly membership at least four working days before your next payment date. Within 14 days of joining you can cancel and get a refund, minus the cost of any visits.
 

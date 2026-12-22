@@ -120,7 +120,7 @@ Det afhænger af, hvor mange credits du får om måneden. De aktuelle priser fin
 <details>
 <summary>Hvad sker der med credits, jeg ikke bruger?</summary>
 
-Ubrugte credits kan du tage med til næste måned. Bruger du dem heller ikke da, udløber de.
+Ubrugte credits overføres til næste måned, op til antallet af credits i dit abonnement. Credits over den grænse udløber.
 
 </details>
 

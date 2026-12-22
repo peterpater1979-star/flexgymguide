@@ -89,7 +89,7 @@ Bei jeder Laufzeit kommen eine Startgebühr und ein Trainingspaket dazu; wie RED
 
 <h2 id="urban-sports-club">Urban Sports Club: monatlich kündbar</h2>
 
-Urban Sports Club gibt es auch in Frankfurt. Mit einem festen Preis pro Monat checkst du in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft kündigst du monatlich.
+Urban Sports Club gibt es auch in Frankfurt. Mit einem festen Preis pro Monat checkst du in Partnerstudios ein, je nach Mitgliedschaft fürs Gym, für Kurse oder andere Sportarten. Die monatliche Mitgliedschaft ist monatlich kündbar.
 
 | Mitgliedschaft | Pro Monat | Check-ins |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ Frankfurt hat viele Reformer-Studios. Bei einigen kaufst du einzelne Kurse oder 
 | Studio | Ohne Vertrag | Mit Laufzeit |
 | --- | --- | --- |
 | **[Classy Pilates](/de/classy-pilates/)** (6 Reformer-Studios) | Einzelkurs 28 €, mit der 20er-Karte ab 19,95 € pro Kurs | Mitgliedschaft 1, 6 oder 12 Monate: frag nach |
-| **[Rostudios](/de/rostudios/)** (Reformer in Bornheim) | Pro Kurs | Unlimited 79 € im Monat, 12 Monate |
+| **[Rostudios](/de/rostudios/)** (Reformer in Bornheim) | Pro Kurs | Unlimited 79 € alle 28 Tage, 12 Monate |
 | **[Drops Barre](/de/drops-barre/)** (Barre) | Einzelstunde 20 € | Unlimited ab 89 € im Monat, 6 oder 12 Monate |
 
 Gehst du einmal pro Woche, ist eine Karte oft günstiger als ein Abo. Willst du verschiedene Studios ausprobieren, ist ClassPass eine Alternative.
@@ -148,7 +148,7 @@ Ohne Laufzeit zahlst du pro Monat mehr, mit Laufzeit zahlst du die ganze Laufzei
 | --- | --- |
 | bist nur für ein Projekt, ein Semester oder ein paar Monate in Frankfurt | ClassPass oder Fitness First mit 1 Monat Laufzeit |
 | arbeitest im Bankenviertel und trainierst in der Mittagspause | Fitness First BLACK am Opernplatz, oder ClassPass in der Innenstadt und im Westend |
-| willst vor allem günstig an Geräte | Basic-Fit Flex oder McFit Flex |
+| willst vor allem günstig an Geräten trainieren | Basic-Fit Flex oder McFit Flex |
 | willst Gym, Kurse und andere Sportarten in der ganzen Stadt | Urban Sports Club Classic |
 | willst Reformer-Pilates ohne Abo | ClassPass, oder eine Karte bei Classy Pilates |
 | studierst | Fitness First Studententarif: im RED-Club Preungesheim 11,90 € pro Woche ohne Mindestlaufzeit |
@@ -156,9 +156,9 @@ Ohne Laufzeit zahlst du pro Monat mehr, mit Laufzeit zahlst du die ganze Laufzei
 <h3>Bevor du dich anmeldest</h3>
 
 - Frag nach allen einmaligen Gebühren (Anmeldung, Startgebühr, Trainingspaket, Chip oder Karte).
-- Lies die Kündigungsfrist: "monatlich kündbar" heißt oft einen Monat Frist.
+- Lies die Kündigungsfrist: „monatlich kündbar“ heißt oft einen Monat Frist.
 - Frag, ob du pausieren kannst, zum Beispiel für ein Auslandssemester.
-- Trainier zuerst probe, am besten zu der Uhrzeit, zu der du später gehst.
+- Mach zuerst ein Probetraining, am besten zu der Uhrzeit, zu der du später trainieren willst.
 - Rechne nach: Gehst du dreimal pro Woche oder öfter ins selbe Studio, ist eine längere Laufzeit meist günstiger.
 
 ## Häufige Fragen

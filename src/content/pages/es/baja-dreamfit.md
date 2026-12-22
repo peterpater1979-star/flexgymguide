@@ -46,7 +46,7 @@ Te das de baja en Dreamfit en la recepción de tu club o en el área personal de
 <h2 id="extras">Pilates con máquinas y taquilla de alquiler</h2>
 
 - **Con tu baja se acaban también:** si dejas Dreamfit, el pilates con máquinas y la taquilla de alquiler se cancelan solos. Vacía la taquilla antes de irte.
-- **Solo quieres dejar el extra:** firma el formulario de baja en la recepción del club, antes del día 20 del mes anterior al mes en que quieres terminar.
+- **¿Solo quieres dejar el extra?** Firma el formulario de baja en la recepción del club, antes del día 20 del mes anterior al mes en que quieres terminar.
 - **Recibo devuelto:** si un recibo no se paga, Dreamfit cobra 3,90 € de gastos.
 
 <h2 id="pausa">¿Y si solo quieres parar un tiempo?</h2>

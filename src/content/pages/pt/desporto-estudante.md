@@ -33,7 +33,7 @@ Um ginásio low cost costuma ser barato por mês e tem muitos espaços. Mas aten
 
 <h2 id="classpass">ClassPass</h2>
 
-O ClassPass não tem desconto para estudantes. Mesmo assim pode servir-te se gostas de variar: yoga numa semana, cycling ou boxe na seguinte. Assim manténs o custo baixo:
+O ClassPass não tem desconto para estudantes. Mesmo assim pode servir-te se gostas de variar: ioga numa semana, cycling ou boxe na seguinte. Assim manténs o custo baixo:
 
 - **Começa pelo período experimental.** Descobres de graça os estúdios de que gostas. Lê [Experimentar o ClassPass](/pt/experimentar-classpass/).
 - **Depois escolhe um plano pequeno.** Os planos variam de cidade para cidade; o mais pequeno vês na app.
@@ -44,7 +44,7 @@ O ClassPass não tem desconto para estudantes. Mesmo assim pode servir-te se gos
 
 <h2 id="gratis">Fazer desporto de graça</h2>
 
-Correr, andar de bicicleta, um parque de calistenia ou um vídeo de yoga em casa não custam nada. Muitas cidades têm também espaços de desporto ao ar livre gratuitos. Prático entretanto, ou quando não queres uma mensalidade durante algum tempo.
+Correr, andar de bicicleta, um parque de calistenia ou um vídeo de ioga em casa não custam nada. Muitas cidades têm também espaços de desporto ao ar livre gratuitos. Útil nos intervalos, ou quando não queres uma mensalidade durante algum tempo.
 
 <h2 id="kiezen">O que combina contigo?</h2>
 

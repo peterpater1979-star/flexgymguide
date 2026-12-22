@@ -42,7 +42,7 @@ Village Gym is a chain of 35 health clubs at Village Hotels across the UK. Every
 | **Off Peak Results** | Off-peak hours on weekdays, any time at weekends | Initial 12-month agreement |
 | **Off Peak Flexible** | Off-peak hours on weekdays, any time at weekends | At least 3 months, then 90 days' notice |
 
-Off-peak hours differ per club, for example 8am to 5pm on weekdays in Newcastle, Nottingham and Cheadle. There are also memberships for students, for 16 to 22-year-olds, for NHS and emergency services staff, and through some employers. Teenagers of 14 and 15 can join, but only train with a parent or guardian in the club.
+Off-peak hours differ per club, for example 8am to 5pm on weekdays in Newcastle, Nottingham and Cheadle. There are also memberships for students, for 16- to 22-year-olds, for NHS and emergency services staff, and through some employers. Teenagers of 14 and 15 can join, but only train with a parent or guardian in the club.
 
 <h2 id="prices">Prices</h2>
 

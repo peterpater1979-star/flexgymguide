@@ -31,7 +31,7 @@ In Haarlem is de keus kleiner dan in Amsterdam, maar je kunt prima zonder jaarco
 Met ClassPass krijg je elke maand credits voor lessen en gymbezoeken bij studio's door heel Haarlem. Je zit nergens aan vast: je zegt op wanneer je wilt, en je traint door tot het einde van je maand. Welke studio's er zijn, van reformer-pilates tot kickboksen, zie je op [ClassPass in Haarlem](/nl/haarlem/#classpass).
 
 - **Abonnement in Haarlem:** het standaardabonnement is 47 credits voor € 69 per maand, net als in Amsterdam. Er zijn kleinere en grotere abonnementen; die zie je in de app. Zie [ClassPass-credits uitgelegd](/nl/classpass-credits/).
-- **Eerst proberen:** 1 maand gratis met 10 work-outs. Lees [ClassPass gratis proberen](/nl/classpass-proefperiode/).
+- **Eerst proberen:** 1 maand gratis met 10 workouts. Lees [ClassPass gratis proberen](/nl/classpass-proefperiode/).
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>

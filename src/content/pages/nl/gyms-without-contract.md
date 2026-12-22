@@ -40,7 +40,7 @@ With ClassPass you get credits every month for classes and gym visits at studios
 
 Trainmore has 56 clubs in the Netherlands. The price depends on your club and your access: Home (your own club), Area (part of Amsterdam), City (all clubs in your city) or Country (all clubs in the Netherlands). With Flex you cancel monthly; a 1-year contract is €20 per 4 weeks cheaper, 2 years €27. After a contract your membership continues at your own price and you can cancel it monthly.
 
-**A discount when you train more.** You get €1 off per workout, at most one a day and €28 per 4 weeks, with Flex, with a 1 or 2-year contract and with a student membership. You check in and out with the QR code in the Trainmore app and train for at least 30 minutes; a group class on its own doesn't count. Train three times a week and that saves about €12 per 4 weeks.
+**A discount when you train more.** You get €1 off per workout, at most one a day and €28 per 4 weeks, with Flex, with a 1- or 2-year contract and with a student membership. You check in and out with the QR code in the Trainmore app and train for at least 30 minutes; a group class on its own doesn't count. Train three times a week and that saves about €12 per 4 weeks.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/cancel-trainmore/">Cancelling Trainmore</a>
@@ -66,11 +66,11 @@ SportCity has Flex, which you cancel monthly, next to contracts of 3 months, 1 o
 
 <h2 id="big-gym">BigGym Flex: cancel every 4 weeks</h2>
 
-BigGym has 16 large gyms in the Netherlands, with strength, cardio and group classes. With Unlimited Flex you cancel every 4 weeks in the BigGym app; in Utrecht it cost €45 per 4 weeks in November 2026, and €30 to €35 with a 1 to 3-year contract. A day pass is also possible.
+BigGym has 16 large gyms in the Netherlands, with strength, cardio and group classes. With Unlimited Flex you cancel every 4 weeks in the BigGym app; in Utrecht it cost €45 per 4 weeks in November 2026, and €30 to €35 with a 1- to 3-year contract. A day pass is also possible.
 
 <h2 id="drop-in">Drop-in classes and class cards</h2>
 
-Many yoga, pilates and boxing studios sell single classes or a card for a number of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
+Many yoga, Pilates and boxing studios sell single classes or a card for a number of classes. You only pay when you go, which is handy if you have one favourite studio. Check the studio's website; prices and validity differ.
 
 <h2 id="tips">Tips if you are new in the Netherlands</h2>
 

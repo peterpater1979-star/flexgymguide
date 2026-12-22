@@ -32,7 +32,7 @@ Un abonnement avec des crédits pour le yoga, le pilates, la boxe, le spinning e
 </div>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-land">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-land">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 
@@ -68,11 +68,11 @@ Un prix fixe par mois pour des check-ins dans plus de 17 200 salles et studios p
 
 ### Basic-Fit
 
-Plus de 300 clubs en France, souvent ouverts 24h/24. Abonnement d'un an dès 24,99 € toutes les 4 semaines, ou Flex sans engagement pour 9,99 € de plus.
+Plus de 300 clubs en France, souvent ouverts 24h/24. Abonnement d’un an dès 24,99 € toutes les 4 semaines, ou Flex sans engagement pour 9,99 € de plus.
 
 <div class="infoblok">
 <ul>
-<li>Idéal si tu t'entraînes trois fois par semaine ou plus</li>
+<li>Idéal si tu t’entraînes trois fois par semaine ou plus</li>
 <li>Idéal si tu veux un lieu fixe</li>
 <li>Flex : préavis de 4 semaines</li>
 </ul>
@@ -94,9 +94,9 @@ Plus de 300 clubs en France, ouverts 7j/7, certains 24h/24. Sans engagement dès
 
 <div class="infoblok">
 <ul>
-<li>Idéal si tu t'entraînes trois fois par semaine ou plus</li>
+<li>Idéal si tu t’entraînes trois fois par semaine ou plus</li>
 <li>Cours collectifs dans ta salle</li>
-<li>Frais d'adhésion : 49 € sans engagement, 30 € avec</li>
+<li>Frais d’adhésion : 49 € sans engagement, 30 € avec</li>
 </ul>
 </div>
 
@@ -364,7 +364,7 @@ Studios boutique à Paris et Levallois : Bootcamp, Boxing, Cycling, Reformer et 
 <div class="infoblok">
 <ul>
 <li>Idéal si tu aimes les cours collectifs intenses</li>
-<li>Sessions à l'unité, sans abonnement</li>
+<li>Sessions à l’unité, sans abonnement</li>
 <li>9 hubs à Paris et Levallois-Perret</li>
 </ul>
 </div>
@@ -491,7 +491,7 @@ Tu peux modifier, mettre en pause ou résilier ton abonnement à tout moment.
 </div>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-land">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-land">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

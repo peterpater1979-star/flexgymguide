@@ -39,7 +39,7 @@ myClubs ist ein Sportpass, mit dem du Kurse und Trainings bei Partnerstudios buc
 | **FLEX 8** | CHF 185 pro Monat | 8 pro Monat | Bis zu 4 Besuche pro Partner |
 | **Prepaid TEN** | CHF 299 einmalig | 10 | Alle Studios, 24 Monate gültig |
 
-Die meisten Kurse musst du reservieren; kostenlos stornieren geht innerhalb der Stornofrist. Was jedes Abo genau enthält, steht auf ihrer Website.
+Die meisten Kurse musst du reservieren; kostenlos stornieren geht innerhalb der Stornofrist. Was jedes Abo genau enthält, steht auf der Website von myClubs.
 
 <h2 id="rechnen">Was kostet ein Training?</h2>
 
@@ -103,7 +103,7 @@ FLEX 4 kostet CHF 95 im Monat für 4 Trainings, FLEX 8 CHF 185 im Monat für 8 T
 <details>
 <summary>Ist myClubs monatlich kündbar?</summary>
 
-Ja, FLEX 4 und FLEX 8 sind monatlich kündbar. Die genauen Bedingungen stehen auf ihrer Website.
+Ja, FLEX 4 und FLEX 8 sind monatlich kündbar. Die genauen Bedingungen stehen auf der Website von myClubs.
 
 </details>
 

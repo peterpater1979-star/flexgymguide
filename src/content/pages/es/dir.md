@@ -42,7 +42,7 @@ DiR es una cadena de gimnasios de Barcelona, con 37 clubes: 21 en la ciudad y el
 | **Fin de semana** | Tu club, sábado y domingo | 22,40 € | 24,30 € |
 | **Premium All Clubs** | Todos los clubes, a cualquier hora | 89,10 € | 89,10 € |
 
-Son precios "desde", al mes. Cada club tiene su propio precio: en DiR Gràcia pagas lo mismo que en Av. Madrid, salvo Mediodía (38,60 €). Premium All Clubs cuesta 89,10 € en todos.
+Son precios «desde», al mes. Cada club tiene su propio precio: en DiR Gràcia pagas lo mismo que en Av. Madrid, salvo Mediodía (38,60 €). Premium All Clubs cuesta 89,10 € en todos.
 
 - **Sin permanencia o con 12 meses:** la cuota normal es mes a mes. Si te comprometes 12 meses, tienes un 10 % de descuento sobre la cuota mensual. Si te vas antes, pagas las mensualidades que faltan.
 - **Incluido según el club:** salas de fitness y clases colectivas. Piscina y toalla no van incluidas en Todo el día: se añaden como extra.
@@ -129,7 +129,7 @@ DiR tiene dos tipos de club. Los **DiR** son clubes grandes, casi todos con pisc
 
 <p class="klein">DiR Esportiu Rocafort no está en la tabla. Las instalaciones pueden cambiar; mira la página de tu club.</p>
 
-**¿Qué cuesta tu club?** Solo hemos comprobado los precios de DiR Campus, Av. Madrid y Gràcia (ver [las cuotas](#cuotas)). Para otro club, como Diagonal, Maragall o Sant Cugat, haz así: entra en la página de alta de DiR, elige el club y la cuota, y pon tu fecha de nacimiento. Te sale el precio mensual "desde" de ese club. Compáralo con los precios de arriba y mira si los extras (piscina, toalla) van incluidos.
+**¿Qué cuesta tu club?** Solo hemos comprobado los precios de DiR Campus, Av. Madrid y Gràcia (ver [las cuotas](#cuotas)). Para otro club, como Diagonal, Maragall o Sant Cugat, haz lo siguiente: entra en la página de alta de DiR, elige el club y la cuota, y pon tu fecha de nacimiento. Te sale el precio mensual «desde» de ese club. Compáralo con los precios de arriba y mira si los extras (piscina, toalla) van incluidos.
 
 Fuera de Barcelona, DiR tiene clubes en Sant Cugat del Vallès (DiR Sant Cugat, 10.500 m²), Sabadell, Sant Quirze del Vallès, Cornellà, Mataró (DiR Paradise, con 2 piscinas interiores y pádel), Premià de Dalt (Maresme), Parets del Vallès, Polinyà, Palau-solità i Plegamans, Manresa, Vic, Piera, Figueres, Platja d’Aro, Tarragona (Golf Costa Daurada) y Alp (Fontanals). Todos los clubes están en [dir.cat](https://www.dir.cat/es/).
 
@@ -153,7 +153,7 @@ Fuera de Barcelona, DiR tiene clubes en Sant Cugat del Vallès (DiR Sant Cugat, 
 
 1. **Mira tu cuota.** ¿Sin permanencia o con 12 meses? ¿Cuándo vence tu recibo?
 2. **Pide la baja** en la recepción de tu club, o por la misma vía con la que te diste de alta (por ejemplo, online).
-3. **Hazlo antes del día 15** del mes anterior al vencimiento. Ejemplo: tu cuota vence el 1 de marzo, pues avisa como muy tarde el 15 de febrero.
+3. **Hazlo antes del día 15** del mes anterior al vencimiento. Ejemplo: si tu cuota vence el 1 de marzo, avisa como muy tarde el 15 de febrero.
 4. **Guarda la confirmación.** La baja nunca se aplica con efecto retroactivo.
 
 </details>
@@ -182,7 +182,7 @@ Gimnasios grandes con muchas clases incluidas, sin permanencia, sobre todo en Ma
 
 ### ClassPass
 
-Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cuando quieras. Pruebas 1 mes gratis con 10 sesiones.
+Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cuando quieras. Puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>

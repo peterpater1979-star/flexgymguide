@@ -56,7 +56,7 @@ Un haut respirant et un short ou legging qui ne s’accroche pas à la selle. De
 
 ### Musculation
 
-Des chaussures à semelle plate et ferme pour les squats et les levées. Une serviette pour les bancs et des vêtements qui te laissent voir ta posture.
+Des chaussures à semelle plate et ferme pour les squats et les soulevés de terre. Une serviette pour les bancs et des vêtements qui te laissent voir ta posture.
 
 </div>
 
@@ -89,7 +89,7 @@ Des chaussures à semelle plate et ferme pour les squats et les levées. Une ser
 - **Pose des questions.** Si tu ne connais pas une machine, demande au personnel. Personne ne s’attend à ce que tu saches tout.
 - **Mets ton téléphone en silencieux**, surtout en cours.
 
-<h2 id="sac">Checklist pour ton sac</h2>
+<h2 id="sac">Check-list pour ton sac</h2>
 
 - [ ] Tenue de sport et chaussures adaptées
 - [ ] Gourde pleine

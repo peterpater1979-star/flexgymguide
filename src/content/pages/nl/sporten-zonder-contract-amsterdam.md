@@ -12,7 +12,7 @@ kicker: "Stadsgids Amsterdam"
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Sportschool"></div>
 
-In Amsterdam heb je veel keus als je zonder jaarcontract wilt sporten: ClassPass met studio's in de hele stad, Trainmore met 31 clubs, SportCity, BigGym en Basic-Fit, en boutique-gyms als Saints & Stars en Vondelgym die je per 4 weken of per les betaalt. Dit zijn de opties, met prijzen per club.
+In Amsterdam heb je veel keus als je zonder jaarcontract wilt sporten: ClassPass met studio's in de hele stad, Trainmore met 31 clubs, SportCity, BigGym en Basic-Fit, en boutiquegyms als Saints & Stars en Vondelgym die je per 4 weken of per les betaalt. Dit zijn de opties, met prijzen per club.
 
 <h2 id="kort">In het kort</h2>
 
@@ -22,7 +22,7 @@ In Amsterdam heb je veel keus als je zonder jaarcontract wilt sporten: ClassPass
 | **Trainmore Flex** | Maandelijks | € 74 tot € 114/4 wkn, afhankelijk van de club | Premium sportschool met groepslessen, voor wie vaak traint <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. En als je vastzit, ga je vaak ook vaker. Bijvoorbeeld bij Koningin Wilhelminaplein: Flex € 104, 1 jaar € 84, 2 jaar € 77 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). <a href="#trainmore">Alle prijzen</a></details> |
 | **Basic-Fit Flex** | Zonder minimale looptijd, opzegtermijn 4 weken | Vanaf € 34,98/4 wkn, plus € 19,99 inschrijving | Goedkoop en vaak trainen, 24/7 open |
 | **SportCity Flex** | Maandelijks | € 42,99/4 wkn bij Lijnbaansgracht (City One), plus € 9,99 inschrijfgeld; verschilt per club | Gym met groepslessen, ook een dagpas |
-| **Saints & Stars Flex** | 4 weken opzegtermijn | Gold € 169/4 wkn, Premium € 229; credits € 15 tot € 20 per les | Boutique studio met lessen in kleine groepen, vier studio's |
+| **Saints & Stars Flex** | 4 weken opzegtermijn | Gold € 169/4 wkn, Premium € 229; credits € 15 tot € 20 per les | Boutiquestudio met lessen in kleine groepen, vier studio's |
 | **Vondelgym** | Per 4 weken, één periode opzegtermijn | Regular € 84,50/4 wkn, alleen gym € 61,50, student € 46,50, plus € 15 inschrijfgeld; dagpas € 19,50 | Gym met boksen en groepslessen, drie gyms |
 | **BigGym Flex** | Elke 4 weken, 4 weken opzegtermijn | € 45/4 wkn, plus € 10 activatie; dagpas € 10 | Grote gym met groepslessen en HYROX, alle 16 BigGyms |
 | **Losse les of rittenkaart** | Niet nodig | Verschilt per studio | Af en toe een les bij je favoriete studio |
@@ -34,7 +34,7 @@ In Amsterdam heb je veel keus als je zonder jaarcontract wilt sporten: ClassPass
 Met ClassPass krijg je elke maand credits voor lessen en gymbezoeken bij studio's door heel Amsterdam. Je zit nergens aan vast: je zegt op wanneer je wilt, en je traint door tot het einde van je maand.
 
 - **Abonnementen in Amsterdam:** van 11 credits voor € 19 tot 140 credits voor € 199 per maand. Het standaardabonnement is 47 credits voor € 69. Zie [ClassPass-credits uitgelegd](/nl/classpass-credits/#abonnementen).
-- **Eerst proberen:** 1 maand gratis met 10 work-outs. Lees [ClassPass gratis proberen](/nl/classpass-proefperiode/).
+- **Eerst proberen:** 1 maand gratis met 10 workouts. Lees [ClassPass gratis proberen](/nl/classpass-proefperiode/).
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/nl/classpass/">Alles over ClassPass</a>
@@ -81,7 +81,7 @@ City Plus kost iets meer. Het inschrijfgeld is normaal € 9,99. De prijs versch
 
 <h2 id="saints-stars">Saints & Stars: Flex of per les</h2>
 
-Saints & Stars is een boutique studio met vier vestigingen in Amsterdam, met HIIT, boksen, spinning, kracht, yoga en reformer pilates. Met Flex zit je nergens aan vast: Gold kost € 169 en Premium € 229 per 4 weken, met 4 weken opzegtermijn. Wil je helemaal geen lidmaatschap, koop dan credits: van € 20 voor één les tot € 15 per les bij 20 lessen, 12 maanden geldig.
+Saints & Stars is een boutiquestudio met vier vestigingen in Amsterdam, met HIIT, boksen, spinning, kracht, yoga en reformer pilates. Met Flex zit je nergens aan vast: Gold kost € 169 en Premium € 229 per 4 weken, met 4 weken opzegtermijn. Wil je helemaal geen lidmaatschap, koop dan credits: van € 20 voor één les tot € 15 per les bij 20 lessen, 12 maanden geldig.
 
 <p class="klein">Meer in <a href="/nl/saints-stars/">Alles over Saints & Stars</a>.</p>
 

@@ -87,7 +87,7 @@ Precios cada 4 semanas. El contrato anual dura al menos 52 semanas; después te 
 <h2 id="pausar">Pausar y darse de baja</h2>
 
 - **Congelar:** 2,99 € cada 4 semanas (incluido en Ultimate), dos veces al año, un máximo de 4 semanas cada vez.
-- **Darse de baja:** lee [Darse de baja de Basic-Fit](/es/baja-basic-fit/).
+- **Darse de baja:** lee [Darse de baja en Basic-Fit](/es/baja-basic-fit/).
 
 <h2 id="ciudades">Basic-Fit en tu ciudad</h2>
 
@@ -119,7 +119,7 @@ Gimnasio con clases colectivas, con o sin permanencia. Lee [Todo sobre Fitness P
 
 ### ClassPass
 
-Ideal si te gusta variar y entrenas de una a tres veces por semana. Pruebas 1 mes gratis con 10 sesiones.
+Ideal si te gusta variar y entrenas de una a tres veces por semana. Puedes probarlo 1 mes gratis con 10 sesiones.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/classpass/">Ver ClassPass</a>

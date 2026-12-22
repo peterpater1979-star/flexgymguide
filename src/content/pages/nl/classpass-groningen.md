@@ -84,7 +84,7 @@ Groningen heeft twee spinningstudio's op ClassPass, en die zijn heel verschillen
 | | Rocycle (Rostudios) | Cyber cycle |
 | --- | --- | --- |
 | **Waar** | Binnenstad, aan het Boterdiep | Buiten de binnenstad, aan de Neutronstraat |
-| **Sfeer** | Spinning in een boutique-studio, in hetzelfde pand als reformer-pilates bij Roform | Spinning met techno en lichtshow |
+| **Sfeer** | Spinning in een boutiquestudio, in hetzelfde pand als reformer-pilates bij Roform | Spinning met techno en lichtshow |
 | **Handig als** | Je in of rond het centrum woont of werkt en ook pilates wilt doen | Je van een clubsfeer houdt; er is ook pilates |
 
 <h2 id="voor-wie">Voor wie past ClassPass in Groningen?</h2>
@@ -139,7 +139,7 @@ Ja. Bij Trainmore aan de Munnekeholm en de Oude Ebbingestraat, bij Gym Now en bi
 <details>
 <summary>Wat gebeurt er met credits die ik niet gebruik?</summary>
 
-Die kun je één maand doorschuiven. Gebruik je ze in die maand nog niet, dan vervallen ze.
+Die gaan mee naar de volgende maand, tot het aantal credits van je abonnement. Opsparen gaat niet: wat daarboven komt, vervalt.
 
 </details>
 

@@ -38,7 +38,7 @@ Pas envie de t’engager un an ? En France, la plupart des grandes chaînes ont 
 
 <h2 id="pass-sport">Un pass sport : plusieurs salles et studios</h2>
 
-Avec un pass sport, tu n’es pas lié à une seule salle. Tu réserves des cours ou des séances dans des studios et des salles partenaires de ta ville : yoga, pilates, boxe, spinning, musculation et plus.
+Avec un pass sport, tu n’es pas lié à une seule salle. Tu réserves des cours ou des séances dans des studios et des salles partenaires de ta ville : yoga, Pilates, boxe, spinning, musculation et plus.
 
 ### ClassPass
 
@@ -49,7 +49,7 @@ Tu reçois chaque mois des crédits pour des cours et des séances en salle. Tu 
 - **Résilier :** à tout moment, avant la date de renouvellement. Lis [Résilier ou mettre en pause ClassPass](/fr/resilier-classpass/).
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-salle-de-sport-sans-engagement">Profitez d’un mois gratuit avec 10 séances</a>
+<a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-salle-de-sport-sans-engagement">Profite d’un mois gratuit avec 10 séances</a>
 <a class="knop knop-rand" href="/fr/classpass/">Tout sur ClassPass</a>
 </div>
 

@@ -11,7 +11,7 @@ kicker: "Fournisseur : salle de sport"
 zoekwoorden: "Vita Liberte, Vitaliberté, Vita Liberté tarif"
 ---
 
-<div class="fotobanner smal foto-vita-liberte-pagina" role="img" aria-label="Homme à la machine de musculation"><span class="fotocredit">Foto: Olly</span></div>
+<div class="fotobanner smal foto-vita-liberte-pagina" role="img" aria-label="Homme à la machine de musculation"><span class="fotocredit">Photo : Olly</span></div>
 
 Vita Liberté est un réseau de salles de sport en franchise, avec l’envie de rendre le sport accessible. Tu choisis entre deux formules, avec ou sans engagement, et il existe un tarif étudiant. Ton abonnement te donne accès à toutes les salles du réseau, 7 jours sur 7.
 
@@ -51,13 +51,13 @@ Sans engagement, tu paies 10 € de plus toutes les 4 semaines. Tu restes plus d
 - **Packs de séances :** 10, 25 ou 56 séances à utiliser comme tu veux, sans abonnement.
 - **Tarif Tribu :** un tarif préférentiel si tu t’inscris en famille.
 
-<p class="klein">Les conditions des options se voient en club.</p>
+<p class="klein">Renseigne-toi en club sur les conditions des options.</p>
 
 <h2 id="welcome-pack">Le Welcome Pack</h2>
 
 Le Welcome Pack coûte 49,90 €, une seule fois. Il comprend les frais d’inscription, ta carte de membre et la possibilité de geler tes prélèvements 28 jours de suite dans l’année, sans justificatif. C’est pratique pour les vacances.
 
-<div class="fotobanner smal foto-vita-liberte" role="img" aria-label="Homme avec un kettlebell"><span class="fotocredit">Foto: Olly</span></div>
+<div class="fotobanner smal foto-vita-liberte" role="img" aria-label="Homme avec un kettlebell"><span class="fotocredit">Photo : Olly</span></div>
 
 <h2 id="villes">Dans quelles villes ?</h2>
 

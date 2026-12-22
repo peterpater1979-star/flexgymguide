@@ -119,7 +119,7 @@ It depends on how many credits you get each month. You'll find the current price
 <details>
 <summary>What happens to credits I don't use?</summary>
 
-You can roll over unused credits for one month. If you don't use them then, they expire.
+Unused credits roll over to the next month, up to the number of credits in your plan. They don't keep building up: anything above that expires.
 
 </details>
 

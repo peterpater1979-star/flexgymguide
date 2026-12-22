@@ -191,7 +191,7 @@ Viele Studios in der Inneren Stadt, in Mariahilf, Neubau, der Josefstadt und am 
 ### Achte darauf
 
 - Die Credits pro Kurs unterscheiden sich je nach Studio und Uhrzeit
-- Nicht genutzte Credits kannst du einen Monat mitnehmen. Nutzt du sie dann nicht, verfallen sie
+- Ungenutzte Credits gehen in den nächsten Monat über, bis zur Zahl der Credits deines Abos. Ansparen geht nicht: Was darüber liegt, verfällt
 
 </details>
 
@@ -216,7 +216,7 @@ Fitness First hat 3 Clubs in Wien und 1 in Vösendorf, dazu 218 Clubs in Deutsch
 ### Das bekommst du
 
 - Zugang zu allen oder ausgewählten Clubs, je nach Mitgliedschaft
-- Kurse in Wien, unter anderem Indoor Cycling, Les Mills und Pilates
+- Kurse in Wien, unter anderem Indoor-Cycling, Les Mills und Pilates
 - Freihantelbereich mit Squat Racks, Cardio- und Gerätetraining und Functional Training
 - Wellnessbereich mit Sauna und Dampfbad
 - Der Club in Vösendorf ist täglich von 6 bis 24 Uhr geöffnet und hat einen eigenen Frauenbereich
@@ -300,7 +300,7 @@ Holmes Place ist eine Kette von Premium-Fitnessclubs mit 3 Clubs in Wien. Die Cl
 
 <h2 id="fitness-first-clubs">Alle Fitness First Clubs in Wien</h2>
 
-Alle drei Clubs in Wien sind RED Clubs. Mit einer RED-Mitgliedschaft trainierst du in allen RED Clubs, mit BLACK zusätzlich in den BLACK Clubs. Dazu kommt ein vierter Club in Vösendorf südlich von Wien. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
+Alle drei Clubs in Wien sind RED-Clubs. Mit einer RED-Mitgliedschaft trainierst du in allen RED-Clubs, mit BLACK zusätzlich in den BLACK-Clubs. Dazu kommt ein vierter Club in Vösendorf südlich von Wien. Was das kostet, liest du unter [Fitness First Preise](/de/fitness-first/#mitgliedschaft).
 
 | Club und Kategorie | Ausstattung und Angebot |
 | --- | --- |

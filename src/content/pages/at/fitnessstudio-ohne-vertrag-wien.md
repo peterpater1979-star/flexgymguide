@@ -107,14 +107,14 @@ Viele Yoga-, Pilates- und Boxstudios verkaufen auch Einzelstunden oder Karten f�
 | willst viele verschiedene Kurse und Studios ausprobieren | ClassPass oder myClubs FLEX 4 |
 | trainierst fast jeden Tag, aber gern an verschiedenen Orten | myClubs UNLIMITED |
 | willst ein festes Gym mit Kursen und Sauna, weißt aber nicht, ob du ein Jahr bleibst | Fitness First mit 1 Monat Laufzeit |
-| willst vor allem günstig an Geräte trainieren | JOHN REED oder clever fit mit Flex-Tarif |
+| willst vor allem günstig an Geräten trainieren | JOHN REED oder clever fit mit Flex-Tarif |
 | gehst nur ab und zu in ein Lieblingsstudio | Einzelstunde oder 10er-Karte, oder myClubs TEN |
 | studierst | Fitness First Studententarif (ALL-IN-Leistungen zum BASIS-Preis) |
 
 <h2 id="achtung">Darauf solltest du achten</h2>
 
 - **Einmalige Gebühren.** Viele Studios verlangen eine Anmelde- oder Startgebühr. Manche berechnen zusätzlich regelmäßig ein Service- oder Trainingspaket.
-- **Kündigungsfrist.** "Monatlich kündbar" heißt oft: ein Monat Kündigungsfrist. Lies die Bedingungen.
+- **Kündigungsfrist.** „Monatlich kündbar“ heißt oft: ein Monat Kündigungsfrist. Lies die Bedingungen.
 - **Bindung.** Ein Vertrag mit Mindestlaufzeit ist günstiger pro Monat, aber du kommst vor Ende der Laufzeit meist nicht heraus.
 - **Pausieren.** Fragst du vor dem Abschluss, ob du pausieren kannst (Urlaub, Verletzung, Auslandssemester), sparst du dir später das Kündigen.
 - **Wie oft du trainierst.** Trainierst du dreimal pro Woche oder öfter am selben Ort, ist ein fester Vertrag oft günstiger. Lies [Sportpass oder Mitgliedschaft?](/de/sportpass-oder-mitgliedschaft/)

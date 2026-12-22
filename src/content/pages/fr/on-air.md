@@ -28,7 +28,7 @@ ON AIR Fitness est une chaîne de grandes salles de sport haut de gamme, avec pl
 | **Âge minimum** | 16 ans avec autorisation parentale (14 ans accompagné d’un parent) |
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://onair-fitness.fr/">Voir le site de ON AIR</a>
+<a class="knop knop-rand" href="https://onair-fitness.fr/">Voir le site d’ON AIR</a>
 </div>
 
 <h2 id="formules">Les formules</h2>
@@ -84,7 +84,7 @@ Tous les clubs sont sur [onair-fitness.fr](https://onair-fitness.fr/club/).
 
 - **Sans engagement annuel** : tu résilies quand tu veux, avec un préavis de 8 semaines à partir du jour où ON AIR reçoit ta demande. Tu gardes l’accès jusqu’à la fin du préavis.
 - **Comment** : dans ton espace membre en ligne, ou par lettre recommandée à ton club.
-- **À savoir** : changer de formule coûte 15 €, une carte perdue aussi 15 €.
+- **À savoir** : changer de formule coûte 15 €, remplacer une carte perdue aussi.
 
 <h3>Comment résilier</h3>
 
@@ -160,5 +160,5 @@ On trouve ON AIR sur ClassPass à Malakoff, près de Paris, et à Bordeaux, avec
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://onair-fitness.fr/">Voir le site de ON AIR</a>
+<a class="knop knop-rand" href="https://onair-fitness.fr/">Voir le site d’ON AIR</a>
 </div>

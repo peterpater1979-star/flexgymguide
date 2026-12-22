@@ -137,7 +137,7 @@ In Brussel betaal je van € 15 (9 credits) tot € 89 (64 credits) per maand. H
 <details>
 <summary>Wat gebeurt er met credits die ik niet gebruik?</summary>
 
-Ongebruikte credits kun je één maand doorschuiven. Gebruik je ze in die maand nog niet, dan vervallen ze.
+Ongebruikte credits gaan mee naar de volgende maand, tot het aantal credits van je abonnement. Opsparen gaat niet: wat daarboven komt, vervalt.
 
 </details>
 
