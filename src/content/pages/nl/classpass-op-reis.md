@@ -60,7 +60,6 @@ Buiten Europa werkt het onder meer in de Verenigde Staten, Canada, Australië, N
 Licht en klein, zodat het makkelijk in je bagage past. Via deze links zoek je bij Decathlon:
 
 <ul class="spullen">
-<li class="i-fles"><a href="/go/decathlon-nl-flessen/">Opvouwbare waterfles</a></li>
 <li class="i-handdoek"><a href="/go/decathlon-nl-sporthanddoeken/">Compacte microvezelhanddoek</a></li>
 <li class="i-mat"><a href="/go/decathlon-nl-yogamatten/">Opvouwbare reisyogamat</a></li>
 <li class="i-band"><a href="/go/decathlon-nl-weerstandsbanden/">Weerstandsbanden voor in je hotelkamer</a></li>

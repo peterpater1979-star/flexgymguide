@@ -25,7 +25,6 @@ Voor een les van een uur of een gewone training in de sportschool heb je meestal
 
 <ul class="spullen">
 <li class="i-fles"><a href="/go/decathlon-nl-flessen/">Sport waterfles</a></li>
-<li class="i-fles"><a href="/go/decathlon-nl-flessen/">Opvouwbare waterfles</a></li>
 </ul>
 
 <h2 id="voor">Voor de training: klein en licht</h2>
