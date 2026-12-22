@@ -1107,7 +1107,6 @@
 /go/decathlon-nl-badpakken/  https://www.decathlon.nl/sporten/zwemmen/sportbadpakken?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
 /go/decathlon-nl-boksen/  https://www.decathlon.nl/sporten/boksen-en-kickboksen?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
 /go/decathlon-nl-hangslot/  https://www.decathlon.nl/p/cijferhangslot-voor-backpacken-travel-tsa-zwart/123706/c1m8577798?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
-/go/decathlon-nl-shaker/  https://www.decathlon.nl/p/mp/shaker-shakebeker-bpa-en-dehp-vrij-lichtroze-1-stuk-800ml/3b0955d8-435a-496e-b332-b8d6f53f69ca/c260?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
 /go/decathlon-nl-flessen/  https://www.decathlon.nl/sport-accessoires/bidons?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
 /go/decathlon-nl-sporthanddoeken/  https://www.decathlon.nl/sport-accessoires/sporthanddoeken?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
 /go/decathlon-nl-sportkleding-dames/  https://www.decathlon.nl/dames/sportkleding-dames?utm_source=Odyssey_Partnerships&utm_medium=affiliate&utm_campaign=2713  302
@@ -1166,6 +1165,8 @@ https://www.flexgymguide.com/*  https://flexgymguide.com/:splat  301!
 /go/body-supplies-nl-eiwitten/            https://www.awin1.com/cread.php?awinmid=131810&awinaffid=371173&clickref=fgg-nl-index&ued=https%3A%2F%2Fwww.body-supplies.nl%2Feiwitten%2F  302
 /go/body-supplies-nl-repen/  clickref=:clickref  https://www.awin1.com/cread.php?awinmid=131810&awinaffid=371173&clickref=:clickref&ued=https%3A%2F%2Fwww.body-supplies.nl%2Feiwitten%2Feiwitrepen%2F  302
 /go/body-supplies-nl-repen/            https://www.awin1.com/cread.php?awinmid=131810&awinaffid=371173&clickref=fgg-nl-index&ued=https%3A%2F%2Fwww.body-supplies.nl%2Feiwitten%2Feiwitrepen%2F  302
+/go/body-supplies-nl-shaker/  clickref=:clickref  https://www.awin1.com/cread.php?awinmid=131810&awinaffid=371173&clickref=:clickref&ued=https%3A%2F%2Fwww.body-supplies.nl%2Fzoeken%2F%3Fq%3Dshaker  302
+/go/body-supplies-nl-shaker/            https://www.awin1.com/cread.php?awinmid=131810&awinaffid=371173&clickref=fgg-nl-index&ued=https%3A%2F%2Fwww.body-supplies.nl%2Fzoeken%2F%3Fq%3Dshaker  302
 
 # OS Nutrition DE via Awin (awinmid 122516), aangesloten 27 nov 2026. Alleen eiwit/supplementen op /de/essen-und-trinken-rund-ums-training/; overige productlinks blijven Amazon.de. Label in clickref (fgg-de-[pagina]-[product]); zonder parameter fgg-de-index. Categorielink op os-nutrition.com, geen claims, geen acties.
 /go/os-nutrition-de-proteine/  clickref=:clickref  https://www.awin1.com/cread.php?awinmid=122516&awinaffid=371173&clickref=:clickref&ued=https%3A%2F%2Fos-nutrition.com%2Fcollections%2Fproteine  302
