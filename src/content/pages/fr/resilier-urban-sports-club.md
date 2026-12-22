@@ -6,7 +6,6 @@ description: "Comment résilier Urban Sports Club en France : abonnement mensuel
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"
-verbergByline: true
 crumb: "Résilier Urban Sports Club"
 kicker: "Guide"
 ---

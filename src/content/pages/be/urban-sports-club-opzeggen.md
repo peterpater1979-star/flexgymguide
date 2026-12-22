@@ -6,7 +6,6 @@ description: "Zo zeg je Urban Sports Club op in België: schriftelijk via het op
 lang: nl
 land: be
 byline: "Bijgewerkt in november 2026"
-verbergByline: true
 crumb: "Urban Sports Club opzeggen"
 kicker: "Gids"
 ---

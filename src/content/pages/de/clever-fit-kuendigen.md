@@ -6,7 +6,6 @@ description: "So kündigst du clever fit: bei deinem Studio, mit der Frist aus d
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"
-verbergByline: true
 crumb: "clever fit kündigen"
 kicker: "Guide"
 ---

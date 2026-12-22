@@ -6,7 +6,6 @@ description: "So kündigst du Rostudios: Unlimited läuft 12 Monate, danach mit 
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"
-verbergByline: true
 crumb: "Rostudios kündigen"
 kicker: "Guide"
 ---

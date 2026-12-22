@@ -6,7 +6,6 @@ description: "Como cancelar o VivaGym em Portugal na app ou na área de cliente:
 lang: pt
 land: pt
 byline: "Atualizado em novembro de 2026"
-verbergByline: true
 crumb: "Cancelar o VivaGym"
 kicker: "Guia"
 ---

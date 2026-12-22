@@ -5,7 +5,6 @@ description: "So kündigst du Fitness First online über das Kündigungsformular
 lang: de
 land: de
 byline: "Aktualisiert im Oktober 2026"
-verbergByline: true
 crumb: "Fitness First kündigen"
 kicker: "Guide"
 noindex: true

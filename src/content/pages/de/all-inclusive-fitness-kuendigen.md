@@ -6,7 +6,6 @@ description: "So kündigst du all inclusive Fitness (AI Fitness): Mindestlaufzei
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"
-verbergByline: true
 crumb: "all inclusive Fitness kündigen"
 kicker: "Guide"
 ---

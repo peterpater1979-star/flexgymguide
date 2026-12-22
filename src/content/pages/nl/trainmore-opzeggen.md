@@ -6,7 +6,6 @@ description: "Zo zeg je Trainmore op via de app of het online contactformulier. 
 lang: nl
 land: nl
 byline: "Bijgewerkt in december 2026"
-verbergByline: true
 crumb: "Trainmore opzeggen"
 kicker: "Gids"
 ---

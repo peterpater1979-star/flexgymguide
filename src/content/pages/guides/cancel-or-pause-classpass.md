@@ -6,7 +6,6 @@ description: "How to cancel ClassPass in the app or on the website, when to do i
 lang: en
 land: guides
 byline: "Updated October 2026"
-verbergByline: true
 crumb: "Cancel or pause ClassPass"
 kicker: "Guide"
 ---

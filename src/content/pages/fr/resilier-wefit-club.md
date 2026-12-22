@@ -6,7 +6,6 @@ description: "Comment résilier Wefit.club : lettre recommandée à ton club ou 
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"
-verbergByline: true
 crumb: "Résilier Wefit.club"
 kicker: "Guide"
 zoekwoorden: "résiliation Wefit club, Wefit.club résilier, préavis Wefit"

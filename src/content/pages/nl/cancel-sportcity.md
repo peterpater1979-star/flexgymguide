@@ -7,7 +7,6 @@ description: "How to cancel SportCity in the app, by email or in the club. The o
 lang: en
 land: nl
 byline: "Updated December 2026"
-verbergByline: true
 crumb: "Cancelling SportCity"
 kicker: "Guide"
 ---

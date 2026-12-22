@@ -6,7 +6,6 @@ description: "Comment résilier Basic-Fit via My Basic-Fit, l'appli ou la borne 
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"
-verbergByline: true
 crumb: "Résilier Basic-Fit"
 kicker: "Guide"
 ---

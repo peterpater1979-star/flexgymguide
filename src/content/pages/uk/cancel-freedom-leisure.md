@@ -6,7 +6,6 @@ description: "How to cancel a Freedom Leisure membership: contact your home cent
 lang: en
 land: uk
 byline: "Updated November 2026"
-verbergByline: true
 crumb: "Cancel Freedom Leisure"
 kicker: "Guide"
 ---

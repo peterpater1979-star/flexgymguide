@@ -6,7 +6,6 @@ description: "Cómo darte de baja en Basic-Fit en My Basic-Fit, la app o el quio
 lang: es
 land: es
 byline: "Actualizado en noviembre de 2026"
-verbergByline: true
 crumb: "Baja en Basic-Fit"
 kicker: "Guía"
 ---

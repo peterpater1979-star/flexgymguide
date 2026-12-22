@@ -6,7 +6,6 @@ description: "Cómo darte de baja en Anytime Fitness en España: el formulario �
 lang: es
 land: es
 byline: "Actualizado en noviembre de 2026"
-verbergByline: true
 crumb: "Baja en Anytime Fitness"
 kicker: "Guía"
 ---

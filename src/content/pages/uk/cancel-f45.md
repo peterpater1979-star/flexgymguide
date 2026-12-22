@@ -6,7 +6,6 @@ description: "How to cancel F45 Training in the UK: through your own studio or t
 lang: en
 land: uk
 byline: "Updated November 2026"
-verbergByline: true
 crumb: "Cancel F45 Training"
 kicker: "Guide"
 ---
