@@ -87,7 +87,7 @@ Precios cada 4 semanas. El contrato anual dura al menos 52 semanas; después te 
 <h2 id="pausar">Pausar y darse de baja</h2>
 
 - **Congelar:** 2,99 € cada 4 semanas (incluido en Ultimate), dos veces al año, un máximo de 4 semanas cada vez.
-- **Darse de baja:** lee [Darse de baja de Basic-Fit](/es/baja-basic-fit/).
+- **Darse de baja:** lee [Darse de baja en Basic-Fit](/es/baja-basic-fit/).
 
 <h2 id="ciudades">Basic-Fit en tu ciudad</h2>
 

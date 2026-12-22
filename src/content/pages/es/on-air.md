@@ -51,7 +51,7 @@ Pagas cada 4 semanas, 13 cuotas al año. A eso se suman 30 € de matrícula y 1
 | **Media al mes (primer año)** | unos 38 € | unos 47 € | unos 51 € |
 | **Segundo año (13 cuotas y garantía)** | 425,48 € | 529,48 € | 581,48 € |
 
-Como la cuota es cada 4 semanas y no cada mes, el año tiene una cuota más que 12. Si comparas con un gimnasio que cobra mensualmente, usa la media al mes de la tabla.
+Como la cuota es cada 4 semanas y no mensual, al año pagas 13 cuotas en lugar de 12. Si comparas con un gimnasio que cobra mensualmente, usa la media al mes de la tabla.
 
 <h2 id="perfil">¿Qué cuota te conviene?</h2>
 

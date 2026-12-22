@@ -133,7 +133,7 @@ Depende de cuántas veces vayas. Para unas pocas clases al mes, un plan pequeño
 <details>
 <summary>¿Puedo combinar ClassPass y un gimnasio?</summary>
 
-Sí. Mucha gente entrena en su gimnasio y de vez en cuando hace con ClassPass una clase que allí no tienen.
+Sí. Mucha gente entrena en su gimnasio y de vez en cuando hace con ClassPass una clase que allí no hay.
 
 </details>
 
