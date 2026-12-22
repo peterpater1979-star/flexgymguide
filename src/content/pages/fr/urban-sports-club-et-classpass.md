@@ -104,7 +104,7 @@ Les deux pass sont sans engagement. Si tu vas dans la même salle trois fois par
 <details open>
 <summary>Lequel est le moins cher, Urban Sports Club ou ClassPass ?</summary>
 
-Ça dépend de combien de fois et de ce que tu fais. Avec Urban Sports Club, tu paies à Paris 35 à 165 € par mois pour un nombre fixe de visites. Avec ClassPass, le prix dépend du nombre de crédits, et le nombre de crédits par cours varie. Fais le calcul avec ton nombre de séances par mois.
+Ça dépend de la fréquence de tes séances et de ce que tu fais. Avec Urban Sports Club, tu paies à Paris 35 à 165 € par mois pour un nombre fixe de visites. Avec ClassPass, le prix dépend du nombre de crédits, et le nombre de crédits par cours varie. Fais le calcul avec ton nombre de séances par mois.
 
 </details>
 

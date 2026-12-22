@@ -79,7 +79,7 @@ Pour chaque sport, une sélection de studios. Tous les studios sont sur ClassPas
 - **Danse :** entre autres la pole dance chez Miss Pole, rue Boulbonne et rue d’Alsace-Lorraine
 - **Accès à la salle :** entre autres GARY’S à Montaudran
 
-<h2 id="pour-qui">Pour qui ClassPass est fait à Toulouse ?</h2>
+<h2 id="pour-qui">À qui s’adresse ClassPass à Toulouse ?</h2>
 
 | Ta situation | Ce que ça donne à Toulouse |
 | --- | --- |
@@ -121,8 +121,8 @@ Pour chaque sport, une sélection de studios. Tous les studios sont sur ClassPas
 <h2 id="avant">Avant de t’abonner</h2>
 
 - **Pendant l’essai, un studio = une séance.** Tu peux aller une fois dans chaque studio. À Toulouse, ça te laisse le temps de tester par exemple le Pilates chez Body Pilates, la barre chez Ora Club et le HYROX chez H Training Club.
-- **L’abonnement continue tout seul.** Après l’essai, ClassPass passe à l’abonnement mensuel. Si tu ne veux pas continuer, arrête avant la date indiquée dans l’appli.
-- **Annuler trop tard coûte des frais.** En dessous de 12 heures avant le cours ou si tu ne viens pas, tu paies des frais. Le délai exact est indiqué au moment de réserver.
+- **L’abonnement continue tout seul.** Après l’essai, ton abonnement mensuel démarre. Si tu ne veux pas continuer, arrête avant la date indiquée dans l’appli.
+- **Annuler trop tard coûte des frais.** Moins de 12 heures avant le cours, ou si tu ne viens pas, tu paies des frais. Le délai exact est indiqué au moment de réserver.
 - **Les crédits qui restent passent au mois suivant,** dans la limite de ton abonnement. Au-delà, ils expirent.
 
 <h2 id="questions">Questions fréquentes</h2>
@@ -130,7 +130,7 @@ Pour chaque sport, une sélection de studios. Tous les studios sont sur ClassPas
 <details>
 <summary>Combien coûte ClassPass à Toulouse ?</summary>
 
-L’abonnement standard coûte 59 € par mois pour 37 crédits. Le nombre de crédits par cours dépend du studio et de l’heure, donc le nombre de cours que tu fais avec varie. Plus d’infos : [Les crédits ClassPass expliqués](/fr/credits-classpass/).
+L’abonnement standard coûte 59 € par mois pour 37 crédits. Le nombre de crédits par cours dépend du studio et de l’heure : le nombre de cours que tu peux faire varie donc. Plus d’infos : [Les crédits ClassPass expliqués](/fr/credits-classpass/).
 
 </details>
 

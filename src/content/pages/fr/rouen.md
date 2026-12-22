@@ -22,7 +22,7 @@ kicker: "Guide ville Rouen"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-rouen">Profite d’un mois gratuit avec 10 séances</a>
@@ -85,7 +85,7 @@ Coachs et cours en petits groupes. À Rouen : Rouen Centre, et aussi à Mont-Sai
 
 ### Accrosport
 
-À Rouen, Accrosport a deux clubs : aux Docks 76, un grand club avec musculation, cardio, Cycling et cours collectifs, et rue Saint-Julien, et un autre à Bihorel. Prix milieu de gamme, avec ou sans engagement ; les tarifs à jour sont sur le site d’Accrosport.
+À Rouen, Accrosport a deux clubs : aux Docks 76, un grand club avec musculation, cardio, cycling et cours collectifs, et rue Saint-Julien. Il y en a un autre à Bihorel. Prix milieu de gamme, avec ou sans engagement ; les tarifs à jour sont sur le site d’Accrosport.
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Séance découverte à 5 €, une fois par personne</p>

@@ -30,7 +30,7 @@ Nice a une belle offre sur ClassPass, avec beaucoup de Pilates Reformer et de La
 
 <h2 id="budget">Ton budget ClassPass à Nice</h2>
 
-À la fin de l’essai, ClassPass passe automatiquement à l’abonnement standard de Nice : 59 € par mois pour 37 crédits. Un crédit te revient donc à environ 1,59 €. Tu peux changer de formule ou arrêter à tout moment.
+À la fin de l’essai, ton abonnement passe automatiquement à l’abonnement standard de Nice : 59 € par mois pour 37 crédits. Un crédit te revient donc à environ 1,59 €. Tu peux changer de formule ou arrêter à tout moment.
 
 Ce que donnent ces 37 crédits selon le prix du cours :
 
@@ -88,7 +88,7 @@ Pour chaque sport, une sélection de studios.
 | Cours | En pratique | Où à Nice, entre autres |
 | --- | --- | --- |
 | **Pilates Reformer** | Pilates sur un chariot avec ressorts, mouvements contrôlés, souvent en petit groupe | Panterra, Le Temple, Studio 52, A CASA FIT, All You Club, The New Me, et Studio A (aussi en Neoformer) |
-| **Lagree** | Sur une machine proche du Reformer, mais lent et très intense, les muscles travaillent sans pause | Shakeen Studio, Pulse Effect, INHER Studio, My Time Coaching |
+| **Lagree** | Sur une machine proche du Reformer, avec des mouvements lents et très intenses : les muscles travaillent sans pause | Shakeen Studio, Pulse Effect, INHER Studio, My Time Coaching |
 
 Si tu débutes, commence par un cours de Reformer en petit groupe. Le Lagree est plus dur pour une première fois.
 

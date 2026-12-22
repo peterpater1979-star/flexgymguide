@@ -22,7 +22,7 @@ kicker: "Guide ville Toulouse"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-toulouse">Profite d’un mois gratuit avec 10 séances</a>
@@ -203,7 +203,7 @@ Sans engagement, tu paies plus : environ 150 € de plus par an chez Basic-Fit e
 | tu restes quelques mois seulement | **Basic-Fit Flex** ou **Fitness Park sans engagement** |
 | tu veux des cours collectifs inclus | **Fitness Park** ou **Keepcool** (petits groupes avec coach) |
 | tu veux une grande salle haut de gamme | **ON AIR** à Blagnac |
-| tu veux varier pilates, yoga et HIIT dans plusieurs studios | **ClassPass** ou **Urban Sports Club** |
+| tu veux varier Pilates, yoga et HIIT dans plusieurs studios | **ClassPass** ou **Urban Sports Club** |
 
 <h3>Avant de t’inscrire</h3>
 

@@ -63,11 +63,11 @@ HIIT chez Barry’s rue Réaumur, cycling chez EPISOD Bourse, EPISOD Louvre et S
 
 ### Le Marais (3e, 4e)
 
-Boxe chez Le Cercle Boxing et danse chez DECIBEL rue Quincampoix, barre chez BarreShape, Lagree chez Lagreeness rue Saint-Martin, yoga chez RIISE, barre chez POSES rue des Filles du Calvaire, Reformer chez Reformation rue du Temple, boxe chez Apollo Sporting Club et des cours chez Capsule Club rue de Turbigo.
+Boxe chez Le Cercle Boxing et danse chez DECIBEL rue Quincampoix, barre chez BarreShape, Lagree chez Lagreeness rue Saint-Martin, yoga chez RIISE, barre chez POSES rue des Filles-du-Calvaire, Reformer chez Reformation rue du Temple, boxe chez Apollo Sporting Club et des cours chez Capsule Club rue de Turbigo.
 
 ### Canal Saint-Martin et Grands Boulevards (10e)
 
-Yoga chez jivamukti quai de Jemmapes, Pilates et barre chez EPISOD place Jacques Bonsergent et chez KAH Studio, cours chez Les Ailes du Canal, cycling chez SPACE CYCLE et barre chez POSES rue de l’Échiquier, HIIT chez DRIP et Slowe Wellness House, ballet fitness chez Fit’Ballet Bonne-Nouvelle, Krav Maga Paris boulevard de Strasbourg et pole dance chez Wild Pole Studio.
+Yoga chez jivamukti quai de Jemmapes, Pilates et barre chez EPISOD place Jacques-Bonsergent et chez KAH Studio, cours chez Les Ailes du Canal, cycling chez SPACE CYCLE et barre chez POSES rue de l’Échiquier, HIIT chez DRIP et Slowe Wellness House, ballet fitness chez Fit’Ballet Bonne-Nouvelle, Krav Maga Paris boulevard de Strasbourg et pole dance chez Wild Pole Studio.
 
 ### Pigalle et le 9e
 
@@ -83,7 +83,7 @@ Cours chez RITM boulevard Saint-Germain, HIIT chez KURV Studio et Pilates chez S
 
 ### Champs-Élysées et le 8e
 
-Cours chez RITM avenue des Champs-Élysées, boxe chez Punch Studios rue de Berri, cycling chez Dynamo Cycling rue la Boétie, Lagree chez Silo Lagree Studio boulevard Malesherbes et Pilates chez Pilates Social Club rue Tronchet.
+Cours chez RITM avenue des Champs-Élysées, boxe chez Punch Studios rue de Berri, cycling chez Dynamo Cycling rue La Boétie, Lagree chez Silo Lagree Studio boulevard Malesherbes et Pilates chez Pilates Social Club rue Tronchet.
 
 ### Le 16e et le 17e
 

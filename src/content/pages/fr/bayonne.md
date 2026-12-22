@@ -24,7 +24,7 @@ kicker: "Guide ville Bayonne"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-bayonne">Profite d’un mois gratuit avec 10 séances</a>

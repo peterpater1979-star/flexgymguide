@@ -22,7 +22,7 @@ kicker: "Guide ville Lyon"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-lyon">Profite d’un mois gratuit avec 10 séances</a>
@@ -99,7 +99,7 @@ Coachs et cours en petits groupes. À Lyon : notamment Part-Dieu, Confluence, F�
 
 <h3 id="wellness-sport-club-lyon">WellNess Sport Club</h3>
 
-À Lyon, WellNess Sport Club a trois clubs : Confluence, Vendôme et Gambetta, et autour de Lyon un club à Villeurbanne (Gratte-Ciel) et un à Tassin la Demi-Lune. Liberté coûte 59 € par mois, Express 54 € (pas aux heures de pointe du lundi au jeudi).
+À Lyon, WellNess Sport Club a trois clubs : Confluence, Vendôme et Gambetta, et autour de Lyon un club à Villeurbanne (Gratte-Ciel) et un à Tassin-la-Demi-Lune. Liberté coûte 59 € par mois, Express 54 € (pas aux heures de pointe du lundi au jeudi).
 
 <div class="infoblok kort">
 <p class="proef"><span aria-hidden="true">✓</span> Séance d’essai sur rendez-vous</p>

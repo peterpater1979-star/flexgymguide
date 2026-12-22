@@ -22,7 +22,7 @@ kicker: "Guide ville Paris"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans de nombreux studios de la ville : yoga, pilates, boxe, salle et plus. Aussi valable à l’étranger. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans de nombreux studios de la ville : yoga, Pilates, boxe, salle et plus. Aussi valable à l’étranger. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-paris">Profite d’un mois gratuit avec 10 séances</a>

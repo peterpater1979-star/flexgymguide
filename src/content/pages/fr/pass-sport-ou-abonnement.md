@@ -26,8 +26,8 @@ Il y a deux façons de faire du sport sans être lié à un seul petit studio : 
 | **Résiliation** | 3 jours avant le renouvellement | À tout moment, avant le renouvellement | En Flex : préavis de 4 semaines | Sans engagement : 4 semaines avant le prélèvement |
 | **Activités** | Salles, yoga, Pilates, boxe et plus | Yoga, Pilates, boxe, spinning, musculation, salles et plus | Fitness et musculation | Fitness, musculation et cours collectifs |
 | **Lieux** | Plus de 17 200 lieux partenaires | Studios dans plus de 2 500 villes | Plus de 300 clubs en France | Plus de 300 clubs en France |
-| **Pays** | 6 <details class="cel"><summary>Quels pays ?</summary>Allemagne, Belgique, Espagne, France, Pays-Bas et Portugal.</details> | 31 <details class="cel"><summary>Quels pays ?</summary><strong>Europe:</strong> Allemagne, Autriche, Belgique, Danemark, Espagne, Finlande, France, Irlande, Norvège, Pays-Bas, Portugal, Royaume-Uni, Suède, Suisse<br><strong>Amérique du Nord:</strong> Canada, États-Unis<br><strong>Amérique du Sud:</strong> Brésil, Chili<br><strong>Moyen-Orient:</strong> Émirats arabes unis, Koweït, Qatar<br><strong>Asie:</strong> Hong Kong, Inde, Indonésie, Japon, Malaisie, Philippines, Singapour, Thaïlande<br><strong>Océanie:</strong> Australie, Nouvelle-Zélande</details> | 6 <details class="cel"><summary>Quels pays ?</summary>Allemagne, Belgique, Espagne, France, Luxembourg et Pays-Bas. Avec Premium ou Ultimate, tu t’entraînes dans tous les clubs.</details> | 2 <details class="cel"><summary>Quels pays ?</summary>France et Espagne.</details> |
-| **Essayer** | <a href="https://urbansportsclub.com/fr/prices/paris?duration=monthly">Abonnement mensuel, préavis de 3 jours →</a> | <a href="/go/classpass-fr/?epi=fgg-fr-pass-sport-ou-abonnement">un mois gratuit avec 10 séances →</a> | <a href="https://www.basic-fit.com/fr-fr/prix">Flex sans engagement →</a> | <a href="https://www.fitnesspark.fr/">Formules sans engagement →</a> |
+| **Pays** | 6 <details class="cel"><summary>Quels pays ?</summary>Allemagne, Belgique, Espagne, France, Pays-Bas et Portugal.</details> | 31 <details class="cel"><summary>Quels pays ?</summary><strong>Europe :</strong> Allemagne, Autriche, Belgique, Danemark, Espagne, Finlande, France, Irlande, Norvège, Pays-Bas, Portugal, Royaume-Uni, Suède, Suisse<br><strong>Amérique du Nord :</strong> Canada, États-Unis<br><strong>Amérique du Sud :</strong> Brésil, Chili<br><strong>Moyen-Orient :</strong> Émirats arabes unis, Koweït, Qatar<br><strong>Asie :</strong> Hong Kong, Inde, Indonésie, Japon, Malaisie, Philippines, Singapour, Thaïlande<br><strong>Océanie :</strong> Australie, Nouvelle-Zélande</details> | 6 <details class="cel"><summary>Quels pays ?</summary>Allemagne, Belgique, Espagne, France, Luxembourg et Pays-Bas. Avec Premium ou Ultimate, tu t’entraînes dans tous les clubs.</details> | 2 <details class="cel"><summary>Quels pays ?</summary>France et Espagne.</details> |
+| **Essayer** | <a href="https://urbansportsclub.com/fr/prices/paris?duration=monthly">Abonnement mensuel, préavis de 3 jours →</a> | <a href="/go/classpass-fr/?epi=fgg-fr-pass-sport-ou-abonnement">Un mois gratuit avec 10 séances →</a> | <a href="https://www.basic-fit.com/fr-fr/prix">Flex sans engagement →</a> | <a href="https://www.fitnesspark.fr/">Formules sans engagement →</a> |
 
 **Autres chaînes de salles :** [Keepcool](/fr/keepcool/) · [L’Orange bleue](/fr/l-orange-bleue/) · [ON AIR](/fr/on-air/) · [L’Appart Fitness](/fr/l-appart-fitness/) · [Magic Form](/fr/magic-form/).
 
@@ -77,7 +77,7 @@ Envie d’essayer le yoga, la boxe et le spinning ? Un pass sport. Surtout de la
 
 ### Tu voyages beaucoup ?
 
-Un pass sport fonctionne aussi dans d’autres pays. La plupart des chaînes de salles seulement dans leur propre pays.
+Un pass sport fonctionne aussi dans d’autres pays. La plupart des chaînes de salles ne fonctionnent que dans leur propre pays.
 
 </div>
 

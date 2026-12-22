@@ -86,11 +86,11 @@ Tous les clubs sont sur [fitnesspark.fr/club](https://www.fitnesspark.fr/club/).
 <h3>Comment résilier</h3>
 
 1. **Vérifie ton contrat.** Avec ou sans engagement ? Tu le vois dans ton espace adhérent.
-2. **Envoie ta demande** via « Résilier mon abonnement » dans l'espace adhérent, ou par lettre recommandée avec accusé de réception à ton club.
+2. **Envoie ta demande** via « Résilier mon abonnement » dans l’espace adhérent, ou par lettre recommandée avec accusé de réception à ton club.
 3. **Compte le préavis.** Sans engagement, la résiliation prend effet 4 semaines après le prochain prélèvement, et une période de 4 semaines commencée est due en entier.
-4. **Garde la confirmation** jusqu'au dernier prélèvement.
+4. **Garde la confirmation** jusqu’au dernier prélèvement.
 
-Avec engagement : si tu n'envoies rien au moins 4 semaines avant la fin des 52 semaines, ton abonnement continue. Tu résilies ensuite comme sans engagement.
+Avec engagement : si tu n’envoies rien au moins 4 semaines avant la fin des 52 semaines, ton abonnement continue. Tu résilies ensuite comme sans engagement.
 
 <h2 id="choix">Fitness Park, Basic-Fit ou ClassPass ?</h2>
 

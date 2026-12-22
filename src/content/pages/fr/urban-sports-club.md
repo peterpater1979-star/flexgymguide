@@ -56,7 +56,7 @@ Prix de l’abonnement mensuel à Paris en décembre 2026. Selon le lieu, tu peu
 | **Premium** | 115 € | 104 € | 99 € |
 | **Max** | 165 € | 154 € | 149 € |
 
-Avec Classic, tu paies 900 € par an au mois, 768 € avec l’abonnement d’un an (132 € de moins) et 708 € par an avec l’abonnement de deux ans (192 € de moins par an).
+Avec Classic, tu paies 900 € par an avec l’abonnement mensuel, 768 € avec l’abonnement d’un an (132 € de moins) et 708 € par an avec l’abonnement de deux ans (192 € de moins par an).
 
 **À savoir avant de t’engager :**
 

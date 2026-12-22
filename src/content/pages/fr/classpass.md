@@ -75,12 +75,12 @@ ClassPass est un pass sport : tu paies un abonnement mensuel et tu reçois des c
 
 Nouveau sur ClassPass ? En France, tu commences actuellement par un essai gratuit d’un mois avec 10 séances. Voici comment ça marche :
 
-1. **Inscris-toi** via le bouton ci-dessous. Tu vois l'offre d'essai au moment de t'inscrire.
-2. **Réserve tes séances.** Tu peux aller dans chaque studio ou salle une fois. Les séances que tu n'utilises pas expirent à la fin de l'essai.
-3. **Annule à temps.** Si tu annules un cours trop tard ou ne viens pas, tu paies les frais habituels, même pendant l'essai.
+1. **Inscris-toi** via le bouton ci-dessous. Tu vois l’offre d’essai au moment de t’inscrire.
+2. **Réserve tes séances.** Tu peux aller dans chaque studio ou salle une fois. Les séances que tu n’utilises pas expirent à la fin de l’essai.
+3. **Annule à temps.** Si tu annules un cours trop tard ou ne viens pas, tu paies les frais habituels, même pendant l’essai.
 4. **À la fin**, tu reçois un rappel par e-mail. Si tu ne résilies pas, tu passes automatiquement à une formule mensuelle. Le prix dépend de ta ville : à Paris actuellement 52 crédits pour 79 € par mois, à Lyon, Toulouse ou Nice 37 crédits pour 59 €.
 
-L'essai est réservé aux nouveaux membres, une fois par personne. Tout le détail dans [Essayer ClassPass gratuitement](/fr/essai-classpass/).
+L’essai est réservé aux nouveaux membres, une fois par personne. Tout le détail dans [Essayer ClassPass gratuitement](/fr/essai-classpass/).
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass-essai">Profite d’un mois gratuit avec 10 séances</a>

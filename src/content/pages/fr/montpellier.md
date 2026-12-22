@@ -22,7 +22,7 @@ kicker: "Guide ville Montpellier"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-montpellier">Profite d’un mois gratuit avec 10 séances</a>
@@ -160,10 +160,10 @@ Quelques studios par sport, entre autres :
 
 <h3>Par quartier</h3>
 
-- **Centre (Écusson, Arceaux, Saint-Roch):** Lagree et Pilates chez Lemon Studio place du Marché-aux-Fleurs, yoga et Pilates chez JOY Maison Wellness rue Estelle, yoga chez L’Intuitive Yoga rue Magnol, aux Arceaux, et salle et renforcement chez Ethik Sport Club à Saint-Roch.
-- **Prés d’Arènes et le sud:** Pilates Reformer chez PIA avenue Germaine-Tillion, salle et renforcement chez Training Go aux Prés d’Arènes et chez Movida Club rue Favre-de-Saint-Castor.
-- **Castelnau-le-Lez:** Pilates Reformer chez The New Me route de Nîmes, renforcement chez Training Go avenue de l’Aube-Rouge, et renforcement et boxe chez Ethik Sport Club chemin de Borie.
-- **Lattes, Pérols et Mauguio:** Pilates et yoga chez Le Club dans le complexe Moov à Lattes, Pilates et renforcement chez Calesa Studio à Lattes (pensé pour les femmes), Training Go à Pérols et Pilates et yoga chez HOLIN à Mauguio.
+- **Centre (Écusson, Arceaux, Saint-Roch) :** Lagree et Pilates chez Lemon Studio place du Marché-aux-Fleurs, yoga et Pilates chez JOY Maison Wellness rue Estelle, yoga chez L’Intuitive Yoga rue Magnol, aux Arceaux, et salle et renforcement chez Ethik Sport Club à Saint-Roch.
+- **Prés d’Arènes et le sud :** Pilates Reformer chez PIA avenue Germaine-Tillion, salle et renforcement chez Training Go aux Prés d’Arènes et chez Movida Club rue Favre-de-Saint-Castor.
+- **Castelnau-le-Lez :** Pilates Reformer chez The New Me route de Nîmes, renforcement chez Training Go avenue de l’Aube-Rouge, et renforcement et boxe chez Ethik Sport Club chemin de Borie.
+- **Lattes, Pérols et Mauguio :** Pilates et yoga chez Le Club dans le complexe Moov à Lattes, Pilates et renforcement chez Calesa Studio à Lattes (pensé pour les femmes), Training Go à Pérols et Pilates et yoga chez HOLIN à Mauguio.
 
 À Montpellier, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer un mois gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 

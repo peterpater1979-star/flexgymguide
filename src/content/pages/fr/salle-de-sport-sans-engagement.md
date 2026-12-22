@@ -38,7 +38,7 @@ Pas envie de t’engager un an ? En France, la plupart des grandes chaînes ont 
 
 <h2 id="pass-sport">Un pass sport : plusieurs salles et studios</h2>
 
-Avec un pass sport, tu n’es pas lié à une seule salle. Tu réserves des cours ou des séances dans des studios et des salles partenaires de ta ville : yoga, pilates, boxe, spinning, musculation et plus.
+Avec un pass sport, tu n’es pas lié à une seule salle. Tu réserves des cours ou des séances dans des studios et des salles partenaires de ta ville : yoga, Pilates, boxe, spinning, musculation et plus.
 
 ### ClassPass
 

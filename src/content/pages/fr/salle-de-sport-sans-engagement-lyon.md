@@ -55,7 +55,7 @@ Urban Sports Club est aussi présent à Lyon. C’est un pass sport avec un prix
 
 <h2 id="wellness-sport-club">WellNess Sport Club : tout inclus, sans engagement</h2>
 
-À Lyon, WellNess Sport Club a trois clubs : Confluence, Vendôme et Gambetta, et autour de Lyon un club à Villeurbanne (Gratte-Ciel) et un à Tassin la Demi-Lune. Toutes les formules sont sans engagement et comprennent la salle, les cours collectifs et les cours aquatiques. Liberté coûte 59 € par mois, Express 54 € (pas aux heures de pointe du lundi au jeudi).
+À Lyon, WellNess Sport Club a trois clubs : Confluence, Vendôme et Gambetta, et autour de Lyon un club à Villeurbanne (Gratte-Ciel) et un à Tassin-la-Demi-Lune. Toutes les formules sont sans engagement et comprennent la salle, les cours collectifs et les cours aquatiques. Liberté coûte 59 € par mois, Express 54 € (pas aux heures de pointe du lundi au jeudi).
 
 - **En plus :** une licence (149 €) et un dépôt de garantie de 2 mois.
 - **Étudiants de moins de 26 ans :** 49 € par mois, licence à 49 €.

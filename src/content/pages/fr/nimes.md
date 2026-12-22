@@ -22,7 +22,7 @@ kicker: "Guide ville Nîmes"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-nimes">Profite d’un mois gratuit avec 10 séances</a>
@@ -189,7 +189,7 @@ Oui. ClassPass se résilie à tout moment. À Nîmes, ces salles ont une formule
 <details>
 <summary>Je suis étudiant à Nîmes : par où commencer ?</summary>
 
-Pense d’abord au sport universitaire : à l’IUT de Nîmes, il passe par le SUAPS de l’Université de Montpellier. L’inscription se fait en général en début d’année ou de semestre.
+Pense d’abord au sport universitaire : à l’IUT de Nîmes, il est organisé par le SUAPS de l’Université de Montpellier. L’inscription se fait en général en début d’année ou de semestre.
 
 </details>
 

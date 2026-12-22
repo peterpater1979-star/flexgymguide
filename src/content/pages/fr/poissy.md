@@ -25,7 +25,7 @@ Il n’y a pas encore de studio ClassPass à Poissy même, mais tu trouves une s
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-poissy">Profite d’un mois gratuit avec 10 séances</a>

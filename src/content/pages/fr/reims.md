@@ -23,7 +23,7 @@ Pas envie d’être lié à une seule salle ? À Reims, tu peux réserver des co
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-reims">Profite d’un mois gratuit avec 10 séances</a>

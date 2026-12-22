@@ -41,7 +41,7 @@ Wefit.club est un réseau de 57 salles de sport en franchise, surtout dans l’O
 | --- | --- | --- |
 | **Standard** | 45 € | Cardio, musculation, cours collectifs, appli, accès multiclub, accès libre de 6h à 23h |
 | **Premium** | 50 € | Standard, plus un programme d’entraînement, les replays et un bilan santé |
-| **VIP** | 60 € | Premium, plus inviter un ami, plus de flexibilité et un pack sportif |
+| **VIP** | 60 € | Premium, plus la possibilité d’inviter un ami, plus de flexibilité et un pack sportif |
 
 Prix sans engagement, toutes les 4 semaines. Avec un engagement d’un an, tu paies moins : le prix dépend du club et se voit sur le site quand tu choisis ton club. Tu ajoutes 60 € de frais d’adhésion à ta première inscription. Les formules et les options peuvent changer selon le club.
 

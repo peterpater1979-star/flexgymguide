@@ -22,7 +22,7 @@ kicker: "Guide ville Strasbourg"
 
 ### ClassPass
 
-Un abonnement à crédits pour réserver dans différents studios. un mois gratuit avec 10 séances pour essayer.
+Un abonnement à crédits pour réserver dans différents studios. Un mois gratuit avec 10 séances pour essayer.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-strasbourg">Profite d’un mois gratuit avec 10 séances</a>
@@ -142,9 +142,9 @@ Quelques studios par sport, entre autres :
 
 <h3>Par quartier</h3>
 
-- **Grande Île:** Pilates Reformer chez The New Me ruelle des Pelletiers, Pilates classique en petit groupe chez Harmonie Pilates rue des Orfèvres, et yoga chez Swedish Fit rue des Greniers.
-- **Neudorf et le boulevard de Nancy:** Boxing, cycling et Pilates en groupe chez O’Zone Hiit Studios boulevard de Nancy, et cours collectifs chez Swedish Fit rue du Lazaret et rue de la Charité.
-- **Au nord et à l’ouest de Strasbourg:** À Lampertheim, Pilates et barre chez POSES et boxe sur sacs à eau et bootcamp chez Cercle Boxing Strasbourg, à la même adresse. Pilates aussi chez Studio Pilates Pascalin à Souffelweyersheim, et Pilates Reformer et yoga chez Core & Cup à Wiwersheim.
+- **Grande Île :** Pilates Reformer chez The New Me ruelle des Pelletiers, Pilates classique en petit groupe chez Harmonie Pilates rue des Orfèvres, et yoga chez Swedish Fit rue des Greniers.
+- **Neudorf et le boulevard de Nancy :** Boxing, cycling et Pilates en groupe chez O’Zone Hiit Studios boulevard de Nancy, et cours collectifs chez Swedish Fit rue du Lazaret et rue de la Charité.
+- **Au nord et à l’ouest de Strasbourg :** À Lampertheim, Pilates et barre chez POSES et boxe sur sacs à eau et bootcamp chez Cercle Boxing Strasbourg, à la même adresse. Pilates aussi chez Studio Pilates Pascalin à Souffelweyersheim, et Pilates Reformer et yoga chez Core & Cup à Wiwersheim.
 
 À Strasbourg, l’abonnement standard coûte 59 € par mois pour 37 crédits, et tu peux d’abord essayer un mois gratuitement avec 10 séances. Le fonctionnement des crédits est expliqué dans [Tout sur ClassPass](/fr/classpass/).
 

@@ -51,7 +51,7 @@ Sans engagement, tu paies 10 € de plus toutes les 4 semaines. Tu restes plus d
 - **Packs de séances :** 10, 25 ou 56 séances à utiliser comme tu veux, sans abonnement.
 - **Tarif Tribu :** un tarif préférentiel si tu t’inscris en famille.
 
-<p class="klein">Les conditions des options se voient en club.</p>
+<p class="klein">Renseigne-toi en club sur les conditions des options.</p>
 
 <h2 id="welcome-pack">Le Welcome Pack</h2>
 
