@@ -76,6 +76,7 @@ Ga je zwemmen bij Sportfondsen? Via deze links zoek je direct bij Decathlon:
 <li class="i-badmuts"><a href="/go/decathlon-nl-badmutsen/">Badmuts</a></li>
 <li class="i-handdoek"><a href="/go/decathlon-nl-sporthanddoeken/">Handdoek</a></li>
 <li class="i-tas"><a href="/go/decathlon-nl-tassen/">Zwemtas</a></li>
+<li class="i-slot"><a href="/go/decathlon-nl-hangslot/">Hangslot voor het kluisje</a></li>
 </ul>
 
 <p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt!</p>

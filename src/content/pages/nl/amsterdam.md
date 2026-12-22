@@ -345,6 +345,7 @@ Mis je nog iets? Via deze links zoek je direct bij Decathlon:
 <li class="i-schoen"><a href="/go/decathlon-nl-sportschoenen-heren/">Sportschoenen heren</a></li>
 <li class="i-fles"><a href="/go/decathlon-nl-flessen/">Waterfles</a></li>
 <li class="i-handdoek"><a href="/go/decathlon-nl-sporthanddoeken/">Sporthanddoek</a></li>
+<li class="i-slot"><a href="/go/decathlon-nl-hangslot/">Hangslot voor het kluisje</a></li>
 <li class="i-sok"><a href="/go/decathlon-nl-yogasokken/">Gripsokken voor yoga en pilates</a></li>
 </ul>
 
