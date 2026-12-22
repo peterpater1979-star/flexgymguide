@@ -121,7 +121,7 @@ Det beror på hur många krediter du får per månad. Aktuella priser hittar du 
 <details>
 <summary>Vad händer med krediter som jag inte använder?</summary>
 
-Oanvända krediter kan du ta med till nästa månad. Använder du dem inte då heller går de ut.
+Oanvända krediter förs över till nästa månad, upp till antalet krediter i ditt abonnemang. Krediter över den gränsen går ut.
 
 </details>
 

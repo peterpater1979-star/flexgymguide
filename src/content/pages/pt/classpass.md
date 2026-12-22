@@ -137,7 +137,7 @@ Em Lisboa pagas de 19 € (11 créditos) a 119 € (86 créditos) por mês. O pl
 <details>
 <summary>O que acontece aos créditos que não uso?</summary>
 
-Podes passar os créditos não usados para o mês seguinte. Se também não os usares nesse mês, expiram.
+Os créditos que não usas passam para o mês seguinte, até ao número de créditos do teu plano. Não se acumulam: o que ultrapassa esse limite expira.
 
 </details>
 

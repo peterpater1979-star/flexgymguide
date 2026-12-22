@@ -191,7 +191,7 @@ Viele Studios in der Inneren Stadt, in Mariahilf, Neubau, der Josefstadt und am 
 ### Achte darauf
 
 - Die Credits pro Kurs unterscheiden sich je nach Studio und Uhrzeit
-- Nicht genutzte Credits kannst du einen Monat mitnehmen. Nutzt du sie dann nicht, verfallen sie
+- Ungenutzte Credits gehen in den nächsten Monat über, bis zur Zahl der Credits deines Abos. Ansparen geht nicht: Was darüber liegt, verfällt
 
 </details>
 

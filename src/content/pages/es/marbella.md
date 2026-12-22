@@ -134,7 +134,7 @@ En el centro, la Milla de Oro, Nueva Andalucía y San Pedro Alcántara, y a lo l
 - Los créditos por clase dependen del estudio y de la hora. Las clases fuera de las horas punta suelen costar menos
 - La oferta es más pequeña: mira también los estudios de Málaga si vas a menudo
 - En Pilates Reformer casi siempre piden calcetines antideslizantes
-- Puedes pasar los créditos no usados al mes siguiente; si tampoco los usas, caducan
+- Los créditos que no usas pasan al mes siguiente, hasta el número de créditos de tu plan
 - Cancelas cuando quieras, antes de la fecha de renovación
 
 </details>

@@ -127,7 +127,7 @@ A small choice, in the city centre, Shandon, Ballintemple and Douglas. Mostly st
 - Credits per class vary by studio and time of day. Off-peak classes often cost less
 - Popular evening and weekend classes fill up fast: book a few days ahead
 - For reformer Pilates, grip socks are almost always required
-- Unused credits roll over for one month, then they expire
+- Unused credits roll over to the next month, up to the number of credits in your plan
 - Cancel any time before your next billing date
 
 </details>

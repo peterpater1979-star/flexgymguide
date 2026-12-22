@@ -160,7 +160,7 @@ Para cada deporte, una selección de estudios. Haz clic en el nombre del deporte
 - **Renovación automática:** después de la prueba gratis, ClassPass cobra el plan cada mes. ClassPass te avisa por correo antes de que termine la prueba. Si no quieres seguir, date de baja antes de esa fecha.
 - **Plazas en la prueba:** durante la prueba puede haber menos plazas en algunas clases.
 - **Cancelar tarde cuesta:** si no vas a una clase o la cancelas demasiado tarde, pagas una penalización. Mira el plazo de cancelación de cada estudio al reservar.
-- **Créditos que sobran:** puedes pasar créditos no usados al mes siguiente. Si tampoco los usas ese mes, caducan.
+- **Créditos que sobran:** los créditos que no usas pasan al mes siguiente, hasta el número de créditos de tu plan. Lo que supera ese límite caduca.
 - **Elige el plan después de unas semanas:** mira cuántos créditos gastas de verdad y si te sobran o te faltan. Puedes cancelar cuando quieras. Un plan con más créditos puedes activarlo enseguida, pero un plan más pequeño se aplica a partir del siguiente ciclo de facturación.
 
 <h2 id="preguntas">Preguntas frecuentes</h2>

@@ -231,7 +231,7 @@ A huge choice, spread across the whole city, from HIIT at Barry's and 1Rebel to 
 ### Watch out for
 
 - Credits per class vary by studio and time of day
-- Unused credits roll over for one month. If you still don't use them, they expire
+- Unused credits roll over to the next month, up to the number of credits in your plan. They don't keep building up: anything above that expires
 
 </details>
 

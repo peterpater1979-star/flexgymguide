@@ -47,7 +47,7 @@ ClassPass is a fitness pass: you pay one monthly fee and get credits in return. 
 ### Credits
 
 - Credits per class vary by studio and time of day. A class at a popular time can cost more credits
-- Unused credits roll over for one month. If you still don't use them, they expire
+- Unused credits roll over to the next month, up to the number of credits in your plan. They don't keep building up: anything above that expires
 
 </div>
 
@@ -97,8 +97,6 @@ ClassPass is a fitness pass: you pay one monthly fee and get credits in return. 
 </div>
 
 </div>
-
-Mostly training in the gym, several times a week? Then also take a look at [Fitness First](/uk/fitness-first/), a gym chain with its own clubs.
 
 <h2 id="prices">What ClassPass costs in the UK</h2>
 
@@ -201,7 +199,7 @@ Yes, you can change, pause or cancel your plan any time. Check the exact terms w
 <details>
 <summary>What happens to credits I don't use?</summary>
 
-Unused credits roll over for one month. If you don't use them that month, they expire.
+Unused credits roll over to the next month, up to the number of credits in your plan. They don't keep building up: anything above that expires.
 
 </details>
 
@@ -222,7 +220,6 @@ Yes, wherever ClassPass is active: in more than 2,500 cities in 31 countries, at
 ### More about the UK
 
 - [Flexible fitness in the UK](/uk/)
-- [Fitness First](/uk/fitness-first/)
 
 </div>
 

@@ -146,7 +146,7 @@ Yes. The Freedom Leisure centres in Withdean, Moulsecoomb and Portslade and the 
 <details>
 <summary>What happens to credits I don't use?</summary>
 
-Unused credits roll over for one month. If you don't use them that month, they expire.
+Unused credits roll over to the next month, up to the number of credits in your plan. They don't keep building up: anything above that expires.
 
 </details>
 

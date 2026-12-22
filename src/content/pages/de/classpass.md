@@ -47,7 +47,7 @@ ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür C
 ### Credits
 
 - Die Credits pro Kurs unterscheiden sich je nach Studio und Uhrzeit. Ein Kurs zu einer beliebten Zeit kann mehr Credits kosten
-- Nicht genutzte Credits kannst du einen Monat mitnehmen. Nutzt du sie dann nicht, verfallen sie
+- Ungenutzte Credits gehen in den nächsten Monat über, bis zur Zahl der Credits deines Abos. Ansparen geht nicht: Was darüber liegt, verfällt
 - Es gibt kein Tageslimit: Du kannst auch mehrere Kurse an einem Tag buchen
 
 </div>
@@ -115,8 +115,6 @@ In München und Frankfurt gibt es außerdem drei Abos mit unbegrenztem Gym-Zugan
 </div>
 
 </div>
-
-Trainierst du vor allem im Gym und mehrmals pro Woche? Dann schau dir auch [Fitness First](/de/fitness-first/) an, eine Fitnessstudiokette mit eigenen Clubs.
 
 <figure class="banner-pub banner-pub-klein">
 <figcaption>Anzeige</figcaption>
@@ -204,7 +202,7 @@ Ja, du kannst dein Abo jederzeit ändern, pausieren oder kündigen. Prüfe die g
 <details>
 <summary>Was passiert mit Credits, die ich nicht nutze?</summary>
 
-Nicht genutzte Credits kannst du einen Monat mitnehmen. Nutzt du sie in diesem Monat nicht, verfallen sie.
+Ungenutzte Credits gehen in den nächsten Monat über, bis zur Zahl der Credits deines Abos. Ansparen geht nicht: Was darüber liegt, verfällt.
 
 </details>
 
@@ -225,7 +223,6 @@ Ja, überall dort, wo ClassPass aktiv ist: in über 2.500 Städten in 31 Länder
 ### Mehr über Deutschland
 
 - [Flexibel trainieren in Deutschland](/de/)
-- [Fitness First](/de/fitness-first/)
 
 </div>
 

@@ -117,7 +117,7 @@ Una oferta más pequeña, repartida por Eivissa ciudad y Marina Botafoch, y tamb
 - Los estudios de Pilates y Lagree tienen pocas máquinas: reserva con unos días de antelación, sobre todo en temporada alta
 - En Pilates Reformer y Lagree casi siempre piden calcetines antideslizantes
 - En F45 Training tienes que llevar tu propia toalla: sin toalla no puedes entrenar
-- Puedes pasar los créditos no usados al mes siguiente; si tampoco los usas, caducan
+- Los créditos que no usas pasan al mes siguiente, hasta el número de créditos de tu plan
 - Cancelas cuando quieras, antes de la fecha de renovación
 
 </details>

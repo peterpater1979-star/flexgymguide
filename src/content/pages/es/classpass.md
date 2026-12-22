@@ -147,7 +147,7 @@ Depende del número de créditos al mes. Consulta los precios actuales en la web
 <details>
 <summary>¿Qué pasa con los créditos que no uso?</summary>
 
-Puedes pasar los créditos no usados al mes siguiente. Si tampoco los usas ese mes, caducan.
+Los créditos que no usas pasan al mes siguiente, hasta el número de créditos de tu plan. No se acumulan: lo que supera ese límite caduca.
 
 </details>
 

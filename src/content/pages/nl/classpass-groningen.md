@@ -139,7 +139,7 @@ Ja. Bij Trainmore aan de Munnekeholm en de Oude Ebbingestraat, bij Gym Now en bi
 <details>
 <summary>Wat gebeurt er met credits die ik niet gebruik?</summary>
 
-Die kun je één maand doorschuiven. Gebruik je ze in die maand nog niet, dan vervallen ze.
+Die gaan mee naar de volgende maand, tot het aantal credits van je abonnement. Opsparen gaat niet: wat daarboven komt, vervalt.
 
 </details>
 

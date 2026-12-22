@@ -156,7 +156,7 @@ Elsene, Etterbeek, Sint-Joost-ten-Node, Sint-Gillis en Vorst. Vooral yoga en pil
 - Hoeveel credits een les kost, hangt af van de studio en het tijdstip. Lessen buiten de spits zijn vaak goedkoper
 - Populaire avond- en weekendlessen raken snel vol: boek een paar dagen vooruit
 - Bij reformer pilates zijn antislipsokken bijna altijd verplicht
-- Ongebruikte credits kun je één maand doorschuiven, daarna vervallen ze
+- Ongebruikte credits gaan mee naar de volgende maand, tot het aantal credits van je abonnement
 - Altijd opzegbaar, vóór je volgende betaaldatum
 
 </details>

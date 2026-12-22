@@ -152,7 +152,7 @@ Cela dépend du nombre de crédits par mois. Consulte les prix actuels sur le si
 <details>
 <summary>Que deviennent les crédits non utilisés ?</summary>
 
-Tu peux reporter tes crédits non utilisés sur le mois suivant. Si tu ne les utilises pas ce mois-là, ils expirent.
+Les crédits non utilisés passent au mois suivant, jusqu’au nombre de crédits de ton abonnement. Ils ne s’accumulent pas : ce qui dépasse expire.
 
 </details>
 

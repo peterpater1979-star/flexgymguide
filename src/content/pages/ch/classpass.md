@@ -141,7 +141,7 @@ In Zürich zahlst du von CHF 20 (12 Credits) bis CHF 199 (134 Credits) pro Monat
 <details>
 <summary>Was passiert mit Credits, die ich nicht nutze?</summary>
 
-Ungenutzte Credits kannst du einen Monat mitnehmen. Nutzt du sie auch dann nicht, verfallen sie.
+Ungenutzte Credits gehen in den nächsten Monat über, bis zur Zahl der Credits deines Abos. Ansparen geht nicht: Was darüber liegt, verfällt.
 
 </details>
 
