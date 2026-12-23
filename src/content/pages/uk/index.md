@@ -1,7 +1,7 @@
 ---
 title: "Flexible fitness in the UK"
 path: "/uk/"
-description: "Working out without a long gym contract comes down to two options: a fitness pass like ClassPass, or a gym chain with flexible terms. Here's what suits you."
+description: "Working out without a long gym contract comes down to two options: a fitness pass like ClassPass, or a gym chain with flexible terms. What suits you?"
 lang: en
 land: uk
 byline: "Updated November 2026"

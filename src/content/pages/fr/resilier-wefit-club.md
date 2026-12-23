@@ -2,7 +2,7 @@
 title: "Résilier Wefit.club : comment faire, préavis et ce qu'il faut savoir"
 seoTitle: "Résilier Wefit.club : préavis et démarche"
 path: "/fr/resilier-wefit-club/"
-description: "Comment résilier Wefit.club : lettre recommandée à ton club ou formulaire en ligne, préavis de 8 semaines, motifs pour arrêter pendant l’engagement de 12 mois."
+description: "Résilier Wefit.club : lettre recommandée à ton club ou formulaire en ligne, préavis de 8 semaines, motifs pour arrêter pendant l’engagement de 12 mois."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

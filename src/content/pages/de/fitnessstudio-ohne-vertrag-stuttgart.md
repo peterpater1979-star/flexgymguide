@@ -2,7 +2,7 @@
 title: "Fitnessstudio ohne Vertrag in Stuttgart: monatlich kündbar trainieren"
 seoTitle: "Fitnessstudio Stuttgart monatlich kündbar, ohne Vertrag"
 path: "/de/fitnessstudio-ohne-vertrag-stuttgart/"
-description: "Fitnessstudio in Stuttgart ohne Mindestlaufzeit: ClassPass, Fitness First, Urban Sports Club, McFit Flex und Einzelstunden. Was es kostet und wie du kündigst."
+description: "Fitnessstudio in Stuttgart ohne Mindestlaufzeit: ClassPass, Fitness First, Urban Sports Club, McFit Flex, Einzelstunden. Kosten und Kündigung."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

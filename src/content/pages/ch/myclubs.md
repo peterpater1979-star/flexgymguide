@@ -2,7 +2,7 @@
 title: "myClubs: Abos und Preise in der Schweiz"
 seoTitle: "myClubs in der Schweiz: Abos und Preise"
 path: "/ch/myclubs/"
-description: "Alles über myClubs in der Schweiz: ein Sportpass für Studios und Kurse in Zürich und anderen Städten, mit FLEX 4, FLEX 8 und TEN, Preisen in CHF und Kündigung."
+description: "Alles über myClubs in der Schweiz: ein Sportpass für Studios und Kurse in Zürich und anderen Städten mit FLEX 4, FLEX 8 und TEN, Preisen in CHF, Kündigung."
 lang: de
 land: ch
 byline: "Aktualisiert im Dezember 2026"

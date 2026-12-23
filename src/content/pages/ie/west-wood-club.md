@@ -1,7 +1,7 @@
 ---
 title: "West Wood Club: clubs, memberships, classes and cancelling"
 path: "/ie/west-wood-club/"
-description: "All about West Wood Club in Dublin: six health clubs with pools, free group classes, Global membership for all clubs, student rates, who it suits and cancelling."
+description: "West Wood Club in Dublin: six health clubs with pools, free group classes, Global membership for all clubs, student rates, who it suits and cancelling."
 lang: en
 land: ie
 byline: "Updated December 2026"

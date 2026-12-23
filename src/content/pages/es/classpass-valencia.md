@@ -2,7 +2,7 @@
 title: "ClassPass en Valencia: estudios por deporte"
 seoTitle: "ClassPass Valencia: estudios por deporte y prueba gratis"
 path: "/es/classpass-valencia/"
-description: "ClassPass en Valencia: estudios por deporte en Ruzafa y L’Eixample y más, del Pilates, el yoga y el barre al HIIT y el boxeo. Precio, prueba gratis y consejos."
+description: "ClassPass en Valencia: estudios por deporte en Ruzafa y L’Eixample y más, del Pilates, yoga y barre al HIIT y boxeo. Precio, prueba gratis y consejos."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

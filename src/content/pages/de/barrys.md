@@ -2,7 +2,7 @@
 title: "Barry's: HIIT mit Laufband in Berlin und Frankfurt"
 seoTitle: "Barry's: Preise, Kurse und Studios in Berlin und Frankfurt"
 path: "/de/barrys/"
-description: "Alles über Barry's in Berlin und Frankfurt: HIIT-Kurse mit Laufband und Krafttraining. Studios, Preise für Einzelkurs, Kurspakete und Mitgliedschaft, Kündigen."
+description: "Barry's in Berlin und Frankfurt: HIIT-Kurse mit Laufband und Krafttraining. Studios, Preise für Einzelkurs, Kurspakete, Mitgliedschaft, Kündigen."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

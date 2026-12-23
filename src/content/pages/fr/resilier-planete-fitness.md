@@ -2,7 +2,7 @@
 title: "Résilier Planète Fitness : comment faire, préavis et ce qu'il faut savoir"
 seoTitle: "Résilier Planète Fitness : préavis et démarche"
 path: "/fr/resilier-planete-fitness/"
-description: "Comment résilier Planète Fitness : lettre recommandée à ton club ou formulaire en ligne dans l’appli, préavis de 8 semaines, suspension par mail et rétractation."
+description: "Résilier Planète Fitness : lettre recommandée au club ou formulaire en ligne dans l’appli, préavis de 8 semaines, suspension par mail, rétractation."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

@@ -2,7 +2,7 @@
 title: "Flexibel trainieren in Wien"
 seoTitle: "Fitnessstudios in Wien: Ketten, Studios und Sportpässe"
 path: "/at/wien/"
-description: "Flexibel trainieren in Wien: ClassPass mit Studios in vielen Bezirken oder Fitness First mit 3 Clubs in Wien und 1 in Vösendorf. So findest du, was zu dir passt."
+description: "Flexibel trainieren in Wien: ClassPass mit Studios in vielen Bezirken oder Fitness First mit 3 Clubs in Wien und 1 in Vösendorf. Was passt zu dir?"
 lang: de
 land: at
 byline: "Aktualisiert im November 2026"

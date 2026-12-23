@@ -2,7 +2,7 @@
 title: "Fitnessstudio ohne Vertrag in Leipzig: monatlich kündbare Optionen"
 seoTitle: "Fitnessstudio ohne Vertrag in Leipzig: monatlich kündbar"
 path: "/de/fitnessstudio-ohne-vertrag-leipzig/"
-description: "Trainieren in Leipzig ohne lange Laufzeit: Urban Sports Club, ClassPass, McFit Flex, JOHN REED Flex und clever fit. Preise, Kündigungsfristen und worauf du achten solltest."
+description: "Trainieren in Leipzig ohne lange Laufzeit: Urban Sports Club, ClassPass, McFit Flex, JOHN REED Flex und clever fit. Preise, Fristen und worauf du achtest."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

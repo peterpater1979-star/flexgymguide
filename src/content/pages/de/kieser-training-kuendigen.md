@@ -2,7 +2,7 @@
 title: "Kieser kündigen: so geht's, Fristen und was du wissen solltest"
 seoTitle: "Kieser kündigen: so geht's und welche Fristen gelten"
 path: "/de/kieser-training-kuendigen/"
-description: "So kündigst du deine Mitgliedschaft bei Kieser: schriftlich bei deinem Studio, Laufzeit 12 oder 24 Monate, was nach der Erstlaufzeit gilt, und flexible Alternativen."
+description: "So kündigst du deine Mitgliedschaft bei Kieser: schriftlich beim Studio, Laufzeit 12 oder 24 Monate, was nach der Erstlaufzeit gilt, flexible Alternativen."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

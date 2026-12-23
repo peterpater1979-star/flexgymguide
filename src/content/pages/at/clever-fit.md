@@ -2,7 +2,7 @@
 title: "clever fit in Österreich: Tarife, Preise und Studios in Wien"
 seoTitle: "clever fit Österreich: Preise, Laufzeit und Wien"
 path: "/at/clever-fit/"
-description: "clever fit in Österreich: Red, Black und Gold Label, monatlich kündbar oder 6 bis 24 Monate, Pause bis 6 Monate und Studios in Wien, zum Beispiel in der Brigittenau."
+description: "clever fit in Österreich: Red, Black und Gold Label, monatlich kündbar oder 6 bis 24 Monate, Pause bis 6 Monate, Studios in Wien, etwa Brigittenau."
 lang: de
 land: at
 byline: "Aktualisiert im Dezember 2026"

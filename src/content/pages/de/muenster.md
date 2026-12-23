@@ -2,7 +2,7 @@
 title: "Flexibel trainieren in Münster"
 seoTitle: "Fitnessstudio Münster: flexibel trainieren ohne langen Vertrag"
 path: "/de/muenster/"
-description: "Flexibel trainieren in Münster: mit Urban Sports Club, in 2 Fitness First Clubs oder bei McFit, FitX, clever fit und Kieser. So findest du, was zu dir passt."
+description: "Flexibel trainieren in Münster: mit Urban Sports Club, in 2 Fitness First Clubs oder bei McFit, FitX, clever fit und Kieser. Was passt zu dir?"
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

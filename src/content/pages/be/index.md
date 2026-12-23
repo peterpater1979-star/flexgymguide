@@ -1,7 +1,7 @@
 ---
 title: "Flexibel sporten in België"
 path: "/be/"
-description: "Sporten zonder lang contract bij één sportschool? Met ClassPass train je met één abonnement bij studio's en gyms in Brussel, Antwerpen en Gent. Zo werkt het."
+description: "Sporten zonder lang contract bij één sportschool? Met ClassPass train je met één abonnement bij studio's en gyms in Brussel, Antwerpen en Gent."
 lang: nl
 land: be
 byline: "Bijgewerkt in november 2026"

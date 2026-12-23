@@ -2,7 +2,7 @@
 title: "Mrs.Sporty: Fitnessstudio für Frauen, Training und Preise"
 seoTitle: "Mrs.Sporty: Training, Preise und Kündigung"
 path: "/de/mrs-sporty/"
-description: "Alles über Mrs.Sporty: Fitnessstudio nur für Frauen mit über 250 Clubs, 30 Minuten Training zwei- bis dreimal pro Woche, lokale Preise und Clubs in deiner Stadt."
+description: "Mrs.Sporty: Fitnessstudio nur für Frauen mit über 250 Clubs, 30 Minuten Training zwei- bis dreimal pro Woche, lokale Preise, Clubs in deiner Stadt."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

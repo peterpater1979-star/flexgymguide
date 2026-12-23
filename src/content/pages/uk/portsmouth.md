@@ -2,7 +2,7 @@
 title: "Flexible fitness in Portsmouth"
 seoTitle: "Gyms in Portsmouth: flexible fitness without a contract"
 path: "/uk/portsmouth/"
-description: "Flexible fitness in Portsmouth: ClassPass, The Gym Group, Village Gym and David Lloyd compared. Fitness pass, low-cost gyms without a contract and health clubs."
+description: "Flexible fitness in Portsmouth: ClassPass, The Gym Group, Village Gym and David Lloyd compared. Fitness pass, low-cost gyms with no contract, health clubs."
 lang: en
 land: uk
 byline: "Updated November 2026"

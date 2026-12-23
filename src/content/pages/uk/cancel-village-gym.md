@@ -2,7 +2,7 @@
 title: "Cancel Village Gym: how to do it, notice period and what to know"
 seoTitle: "Cancel Village Gym: notice period and how to do it"
 path: "/uk/cancel-village-gym/"
-description: "How to cancel Village Gym: by email to Member Services, a 12-month Results agreement or Flexible with 90 days' notice, freezing for £10 a month and alternatives."
+description: "How to cancel Village Gym: email Member Services, 12-month Results agreement or Flexible with 90 days' notice, freezing for £10 a month, alternatives."
 lang: en
 land: uk
 byline: "Updated November 2026"
