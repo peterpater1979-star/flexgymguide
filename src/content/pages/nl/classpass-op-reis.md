@@ -40,6 +40,20 @@ In Europa werkt ClassPass in 14 landen:
 
 Buiten Europa werkt het onder meer in de Verenigde Staten, Canada, Australië, Nieuw-Zeeland, Japan, Singapore, Hongkong, Thailand, Maleisië, de Filipijnen, Indonesië, India, de Verenigde Arabische Emiraten, Brazilië en Chili. ClassPass breidt steeds uit; de nieuwste lijst zie je in de app.
 
+<h2 id="bestemmingen">Populaire bestemmingen</h2>
+
+Op deze plekken heeft ClassPass een breed aanbod. Per stad hebben we de studio's per wijk en sport op een rij gezet. Die pagina's zijn in de taal van het land zelf.
+
+- **[Barcelona](/es/classpass-barcelona/)** (Spaans): pilates, barre, yoga, HIIT, boksen en dans, vooral in de Eixample, Gràcia en Poblenou. Er zijn ook lessen bij het strand, zoals paddle surf. Ook in de buurt van Camp Nou, in Les Corts en Sants, vind je ClassPass-studio's voor onder meer boksen, yoga en training.
+- **[Madrid](/es/classpass-madrid/)** (Spaans): pilates, Lagree, yoga, HIIT en boksen, vooral in Salamanca, Chamberí en het centrum.
+- **[Valencia](/es/classpass-valencia/)** (Spaans): pilates, yoga, barre en HIIT, vooral in Ruzafa en de Eixample, met buitenlessen in de Turia-tuin.
+- **[Parijs](/fr/classpass-paris/)** (Frans): Lagree, reformer pilates, boksen en dans, verspreid over de hele stad, onder meer in Le Marais en bij het Canal Saint-Martin.
+- **[Londen](/uk/classpass-london/)** (Engels): HIIT, reformer pilates, boksen, yoga en spinning, van het West End tot Hackney en Clapham.
+- **[Berlijn](/de/classpass-berlin/)** (Duits): Lagree, reformer pilates, yoga, boksen en dans, vooral in Mitte, Prenzlauer Berg en Kreuzberg.
+- **[Wenen](/at/classpass-wien/)** (Duits): reformer pilates, Lagree, yoga, bootcamp en dans, vooral in het centrum en rond Mariahilf en Neubau.
+
+Zit jouw bestemming er niet bij? Zoek dan in de app op de stad; ClassPass werkt in meer dan 2.500 steden.
+
 <div class="fotobanner smal foto-gids-reizen-2" role="img" aria-label="Yoga op het strand"></div>
 
 <h2 id="letop">Waar je op let</h2>
