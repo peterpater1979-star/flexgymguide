@@ -64,7 +64,7 @@ Basic-Fit heeft Flex zonder minimale looptijd: € 9,99 per 4 weken meer dan het
 
 <h2 id="sportcity">SportCity Flex: maandelijks opzegbaar</h2>
 
-SportCity heeft clubs in heel Nederland, ook in Amsterdam. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland). Bij allebei kun je kiezen voor Flex, 3 maanden, 1 jaar of 2 jaar, met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen.
+SportCity heeft clubs in heel Nederland, ook in Amsterdam. Je kiest tussen City One (één club) en City Plus (tot 121 clubs, afhankelijk van je thuisclub). Bij allebei kun je kiezen voor Flex, 3 maanden, 1 jaar of 2 jaar, met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen.
 
 Zo zag City One er in december 2026 uit bij SportCity Amsterdam Lijnbaansgracht, per 4 weken:
 

@@ -52,7 +52,7 @@ Sportpas met een vaste prijs per maand: je checkt in bij partnerlocaties in Den 
 
 ### SportCity
 
-Gym met groepslessen, met City One (één club) of City Plus (121 clubs in Nederland). Flex vanaf € 39,99 per 4 weken bij Hollands Spoor; de prijs verschilt per club.
+Gym met groepslessen, met City One (één club) of City Plus (tot 121 clubs, afhankelijk van je thuisclub). Flex vanaf € 39,99 per 4 weken bij Hollands Spoor; de prijs verschilt per club.
 
 [Bekijk SportCity](/nl/sportcity/)
 

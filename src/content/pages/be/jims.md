@@ -1,7 +1,7 @@
 ---
 title: "Jims: abonnementen, prijzen en groepslessen in België"
 path: "/be/jims/"
-description: "Alles over Jims in België: meer dan 75 clubs, Fitness, Group of All-in, doorlopend, flexibel of prepaid, jaarprijs, jongerentarief en probeerdag."
+description: "Alles over Jims in België: meer dan 80 clubs, Fitness, Group of All-in, doorlopend, flexibel of prepaid, jaarprijs, jongerentarief en probeerdag."
 lang: nl
 land: be
 byline: "Bijgewerkt in december 2026"
@@ -11,7 +11,7 @@ kicker: "Aanbieder: sportschoolketen"
 
 <div class="fotobanner smal foto-jims" role="img" aria-label="Sportschool"></div>
 
-Jims is een Belgische sportschoolketen met meer dan 75 clubs in België. Je kiest alleen fitness, of ook groepslessen met een coach, zoals Small Group Training en de "Cubes" voor bijvoorbeeld indoor cycling. Er is een flexibel abonnement dat je met 4 weken opzegtermijn stopzet.
+Jims is een Belgische sportschoolketen met meer dan 80 clubs in België. Je kiest alleen fitness, of ook groepslessen met een coach, zoals Small Group Training en de "Cubes" voor bijvoorbeeld indoor cycling. Er is een flexibel abonnement dat je met 4 weken opzegtermijn stopzet.
 
 <h2 id="kort">In het kort</h2>
 
