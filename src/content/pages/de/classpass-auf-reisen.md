@@ -60,16 +60,20 @@ Das heißt nicht, dass dein Urlaub teurer wird. Du buchst im Ausland mit den Cre
 3. **Rechne einen Puffer ein.** Beliebte Kurse am Abend sind oft teurer als ruhige am Vormittag. Wählst du ruhigere Zeiten, bleiben dir mehr Credits für weitere Besuche.
 4. **Sieh nach, was nicht verbraucht wird.** Ungenutzte Credits gehen im Rahmen deines Abos in den nächsten Monat über.
 
-<h2 id="zielorte">Passende Ziele für den Einstieg</h2>
+<h2 id="zielorte">Beliebte Reiseziele</h2>
 
-In diesen Städten haben wir Studios nach Stadtteil und Sportart zusammengestellt:
+In diesen Städten haben wir die Studios nach Stadtteil und Sportart zusammengestellt. Die Seiten sind in der Sprache des jeweiligen Landes.
 
-- [Berlin](/de/classpass-berlin/), [Hamburg](/de/classpass-hamburg/), [München](/de/classpass-muenchen/) und [Köln](/de/classpass-koeln/) in Deutschland
-- [Wien](/at/classpass-wien/) in Österreich
-- [Amsterdam](/nl/classpass-amsterdam/) in den Niederlanden
-- [Madrid](/es/classpass-madrid/) und [Barcelona](/es/classpass-barcelona/) in Spanien
-- [Paris](/fr/classpass-paris/) in Frankreich
-- [London](/uk/classpass-london/) im Vereinigten Königreich
+- **[Berlin](/de/classpass-berlin/)**: Lagree, Reformer-Pilates, Yoga, Boxen und Tanz, vor allem in Mitte, Prenzlauer Berg und Kreuzberg.
+- **[Hamburg](/de/classpass-hamburg/)**, **[München](/de/classpass-muenchen/)** und **[Köln](/de/classpass-koeln/)**: Studios für Pilates, Yoga, HIIT und mehr, nach Stadtteil geordnet.
+- **[Wien](/at/classpass-wien/)**: Reformer-Pilates, Lagree, Yoga, Bootcamp und Tanz, vor allem in der Inneren Stadt sowie rund um Mariahilf und Neubau.
+- **[Barcelona](/es/classpass-barcelona/)** (Spanisch): Pilates, Barre, Yoga, HIIT, Boxen und Tanz, vor allem im Eixample, in Gràcia und Poblenou. Dazu Kurse am Strand, etwa Paddle Surf. Auch in der Nähe des Camp Nou, in Les Corts und Sants, findest du ClassPass-Studios, unter anderem für Boxen, Yoga und Training.
+- **[Madrid](/es/classpass-madrid/)** (Spanisch): Pilates, Lagree, Yoga, HIIT und Boxen, vor allem in Salamanca, Chamberí und im Zentrum.
+- **[Paris](/fr/classpass-paris/)** (Französisch): Lagree, Reformer-Pilates, Boxen und Tanz, über die ganze Stadt verteilt, unter anderem im Marais und am Canal Saint-Martin.
+- **[London](/uk/classpass-london/)** (Englisch): HIIT, Reformer-Pilates, Boxen, Yoga und Indoor-Cycling, vom West End bis Hackney und Clapham.
+- **[Amsterdam](/nl/classpass-amsterdam/)** (Niederländisch): Pilates, Yoga, Spinning, HIIT, Boxen und Tanz, vom Zentrum bis De Pijp und Oost.
+
+Dein Ziel ist nicht dabei? Such in der App einfach nach der Stadt; ClassPass gibt es in mehr als 2.500 Städten.
 
 <div class="fotobanner smal foto-gids-reizen-2" role="img" aria-label="Yoga am Strand"></div>
 
