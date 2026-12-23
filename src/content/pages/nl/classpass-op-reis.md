@@ -44,7 +44,7 @@ Buiten Europa werkt het onder meer in de Verenigde Staten, Canada, Australië, N
 
 Op deze plekken heeft ClassPass een breed aanbod. Per stad hebben we de studio's per wijk en sport op een rij gezet. Die pagina's zijn in de taal van het land zelf.
 
-- **[Barcelona](/es/classpass-barcelona/)** (Spaans): pilates, barre, yoga, HIIT, boksen en dans, vooral in de Eixample, Gràcia en Poblenou. Er zijn ook lessen bij het strand, zoals paddle surf.
+- **[Barcelona](/es/classpass-barcelona/)** (Spaans): pilates, barre, yoga, HIIT, boksen en dans, vooral in de Eixample, Gràcia en Poblenou. Er zijn ook lessen bij het strand, zoals paddle surf. Ook in de buurt van Camp Nou, in Les Corts en Sants, vind je ClassPass-studio's voor onder meer boksen, yoga en training.
 - **[Madrid](/es/classpass-madrid/)** (Spaans): pilates, Lagree, yoga, HIIT en boksen, vooral in Salamanca, Chamberí en het centrum.
 - **[Valencia](/es/classpass-valencia/)** (Spaans): pilates, yoga, barre en HIIT, vooral in Ruzafa en de Eixample, met buitenlessen in de Turia-tuin.
 - **[Parijs](/fr/classpass-paris/)** (Frans): Lagree, reformer pilates, boksen en dans, verspreid over de hele stad, onder meer in Le Marais en bij het Canal Saint-Martin.

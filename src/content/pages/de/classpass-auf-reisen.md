@@ -67,7 +67,7 @@ In diesen Städten haben wir die Studios nach Stadtteil und Sportart zusammenges
 - **[Berlin](/de/classpass-berlin/)**: Lagree, Reformer-Pilates, Yoga, Boxen und Tanz, vor allem in Mitte, Prenzlauer Berg und Kreuzberg.
 - **[Hamburg](/de/classpass-hamburg/)**, **[München](/de/classpass-muenchen/)** und **[Köln](/de/classpass-koeln/)**: Studios für Pilates, Yoga, HIIT und mehr, nach Stadtteil geordnet.
 - **[Wien](/at/classpass-wien/)**: Reformer-Pilates, Lagree, Yoga, Bootcamp und Tanz, vor allem in der Inneren Stadt sowie rund um Mariahilf und Neubau.
-- **[Barcelona](/es/classpass-barcelona/)** (Spanisch): Pilates, Barre, Yoga, HIIT, Boxen und Tanz, vor allem im Eixample, in Gràcia und Poblenou. Dazu Kurse am Strand, etwa Paddle Surf.
+- **[Barcelona](/es/classpass-barcelona/)** (Spanisch): Pilates, Barre, Yoga, HIIT, Boxen und Tanz, vor allem im Eixample, in Gràcia und Poblenou. Dazu Kurse am Strand, etwa Paddle Surf. Auch in der Nähe des Camp Nou, in Les Corts und Sants, findest du ClassPass-Studios, unter anderem für Boxen, Yoga und Training.
 - **[Madrid](/es/classpass-madrid/)** (Spanisch): Pilates, Lagree, Yoga, HIIT und Boxen, vor allem in Salamanca, Chamberí und im Zentrum.
 - **[Paris](/fr/classpass-paris/)** (Französisch): Lagree, Reformer-Pilates, Boxen und Tanz, über die ganze Stadt verteilt, unter anderem im Marais und am Canal Saint-Martin.
 - **[London](/uk/classpass-london/)** (Englisch): HIIT, Reformer-Pilates, Boxen, Yoga und Indoor-Cycling, vom West End bis Hackney und Clapham.
