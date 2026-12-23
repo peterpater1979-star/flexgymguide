@@ -1,7 +1,7 @@
 ---
 title: "Gym Plus: clubs, memberships, prices and cancelling"
 path: "/ie/gym-plus/"
-description: "All about Gym Plus in Ireland: seven clubs in Dublin, Cork, Ashbourne, Drogheda and Naas, from €59 a month, pools and classes included, contract and cancelling."
+description: "Gym Plus in Ireland: seven clubs in Dublin, Cork, Ashbourne, Drogheda and Naas, from €59 a month, pools and classes included, contract and cancelling."
 lang: en
 land: ie
 byline: "Updated December 2026"

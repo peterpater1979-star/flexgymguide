@@ -2,7 +2,7 @@
 title: "YTTP: Reformer Pilates und Strength in Berlin, Köln, Hamburg und Düsseldorf"
 seoTitle: "YTTP: Reformer Pilates und Strength, Preise und Studios"
 path: "/de/yttp/"
-description: "Alles über YTTP in Deutschland: Reformer Pilates und Strength in Berlin, Köln, Hamburg und Düsseldorf. Studios, Memberships S, M und L, Einzelstunden und Kündigen."
+description: "YTTP in Deutschland: Reformer Pilates und Strength in Berlin, Köln, Hamburg und Düsseldorf. Studios, Memberships S, M, L, Einzelstunden, Kündigen."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

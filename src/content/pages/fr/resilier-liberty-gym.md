@@ -2,7 +2,7 @@
 title: "Résilier Liberty Gym : comment faire, préavis et ce qu'il faut savoir"
 seoTitle: "Résilier Liberty Gym : préavis et démarche"
 path: "/fr/resilier-liberty-gym/"
-description: "Comment résilier Liberty Gym : lettre recommandée ou remise au club, préavis de 8 semaines, engagement de 12 mois selon la formule, motifs légitimes et rétractation."
+description: "Comment résilier Liberty Gym : lettre recommandée ou remise au club, préavis de 8 semaines, engagement de 12 mois selon la formule, motifs légitimes."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

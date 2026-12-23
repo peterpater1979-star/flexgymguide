@@ -2,7 +2,7 @@
 title: "Salle de sport sans engagement en France : les options mois par mois"
 seoTitle: "Salle de sport sans engagement : prix des chaînes"
 path: "/fr/salle-de-sport-sans-engagement/"
-description: "Salle de sport sans engagement : Basic-Fit Flex, Fitness Park, Keepcool, Neoness, ON AIR, L’Appart Fitness, ClassPass et Urban Sports Club. Prix et préavis."
+description: "Salle de sport sans engagement : Basic-Fit Flex, Fitness Park, Keepcool, Neoness, ON AIR, L’Appart Fitness, ClassPass, Urban Sports Club. Prix et préavis."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

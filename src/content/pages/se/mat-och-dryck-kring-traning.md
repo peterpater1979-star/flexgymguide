@@ -1,7 +1,7 @@
 ---
 title: "Mat och dryck kring träningen: enkelt och smidigt"
 path: "/se/mat-och-dryck-kring-traning/"
-description: "Vad ska du dricka och äta före och efter ett pass eller gymbesök? Vatten, ett litet mellanmål och proteinpulver om du vill: praktiska tips utan stora löften."
+description: "Vad ska du dricka och äta före och efter ett pass eller gymbesök? Vatten, ett litet mellanmål och proteinpulver om du vill: praktiska tips utan löften."
 lang: sv
 land: se
 noindex: true

@@ -2,7 +2,7 @@
 title: "Salle de sport sans engagement à Toulouse : les options mois par mois"
 seoTitle: "Salle de sport sans engagement à Toulouse : mois par mois"
 path: "/fr/salle-de-sport-sans-engagement-toulouse/"
-description: "Faire du sport à Toulouse sans engagement d’un an : ClassPass, Urban Sports Club, ON AIR, Fitness Park et plus. Les prix, la résiliation et ce à quoi faire attention."
+description: "Faire du sport à Toulouse sans engagement d’un an : ClassPass, Urban Sports Club, ON AIR, Fitness Park et plus. Prix, résiliation et points d’attention."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

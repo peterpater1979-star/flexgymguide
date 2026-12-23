@@ -3,7 +3,7 @@ title: "Gyms without a contract in Berlin: monthly and pay-as-you-go options"
 seoTitle: "Gyms without a contract in Berlin: monthly and pay-as-you-go"
 path: "/de/gyms-without-contract-berlin/"
 vertaling: "/de/fitnessstudio-ohne-vertrag-berlin/"
-description: "No-contract gyms in Berlin: ClassPass, Fitness First, Urban Sports Club, McFit Flex and FitX. What a year costs, when a contract pays off and what suits you."
+description: "No-contract gyms in Berlin: ClassPass, Fitness First, Urban Sports Club, McFit Flex and FitX. What a year costs, when a contract pays off, what suits you."
 lang: en
 land: de
 byline: "Updated December 2026"

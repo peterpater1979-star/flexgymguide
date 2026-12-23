@@ -2,7 +2,7 @@
 title: "Cancel The Gym Group: deadline, refunds and Saver plans"
 seoTitle: "Cancel The Gym Group: deadline and refunds"
 path: "/uk/cancel-the-gym-group/"
-description: "Cancelling The Gym Group: no contract on monthly plans, cancel at least four working days before your next payment, how to cancel by direct debit or card, the 14-day refund and Saver plans."
+description: "Cancel The Gym Group: no contract on monthly plans, cancel four working days before your next payment; direct debit or card, 14-day refund, Saver plans."
 lang: en
 land: uk
 byline: "Updated November 2026"

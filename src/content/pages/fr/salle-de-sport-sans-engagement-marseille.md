@@ -2,7 +2,7 @@
 title: "Salle de sport sans engagement à Marseille : les options mois par mois"
 seoTitle: "Salle de sport sans engagement à Marseille : mois par mois"
 path: "/fr/salle-de-sport-sans-engagement-marseille/"
-description: "Faire du sport à Marseille sans engagement d’un an : ClassPass, Urban Sports Club, WellNess Sport Club, ON AIR et plus. Les prix, la résiliation et ce à quoi faire attention."
+description: "Faire du sport à Marseille sans engagement d’un an : ClassPass, Urban Sports Club, WellNess Sport Club, ON AIR et plus. Prix, résiliation, vigilance."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

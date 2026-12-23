@@ -2,7 +2,7 @@
 title: "Golden Butterfly Gym: Standorte, Angebot und Preise in Augsburg"
 seoTitle: "Golden Butterfly Gym: Haunstetten, Pfersee und Gersthofen"
 path: "/de/golden-butterfly-gym/"
-description: "Alles über Golden Butterfly Gym in Augsburg und Gersthofen: 3 Standorte, Gerätetraining, Reformer Pilates, ZenTaoYoga, DanceFit, Preise, Probetraining und Kündigen."
+description: "Alles über Golden Butterfly Gym in Augsburg und Gersthofen: 3 Standorte, Gerätetraining, Reformer Pilates, DanceFit, Preise, Probetraining, Kündigen."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

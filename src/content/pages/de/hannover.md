@@ -2,7 +2,7 @@
 title: "Flexibel trainieren in Hannover"
 seoTitle: "Fitnessstudio Hannover: flexibel trainieren ohne langen Vertrag"
 path: "/de/hannover/"
-description: "Flexibel trainieren in Hannover: mit Urban Sports Club, in 2 Fitness First Clubs oder bei McFit, FitX, JOHN REED und Kieser. So findest du, was zu dir passt."
+description: "Flexibel trainieren in Hannover: mit Urban Sports Club, in 2 Fitness First Clubs oder bei McFit, FitX, JOHN REED und Kieser. Was passt zu dir?"
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

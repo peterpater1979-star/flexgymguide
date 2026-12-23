@@ -2,7 +2,7 @@
 title: "Dreamfit: cuotas, precios y para quién es"
 seoTitle: "Dreamfit: precios y cuotas sin permanencia"
 path: "/es/dreamfit/"
-description: "Precios de Dreamfit: DREAM desde 42,90 € al mes sin permanencia, PASS para todos los clubes, 45 € de inscripción, pase puntual de 15 €, la baja y los 26 clubes."
+description: "Precios de Dreamfit: DREAM desde 42,90 € al mes sin permanencia, PASS para todos los clubes, 45 € de inscripción, pase puntual de 15 €, baja y 26 clubes."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

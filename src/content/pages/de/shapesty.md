@@ -2,7 +2,7 @@
 title: "Shapesty: Lagree auf dem Megaformer in Berlin"
 seoTitle: "Shapesty: Lagree, Preise und Studios in Berlin"
 path: "/de/shapesty/"
-description: "Alles über Shapesty in Berlin: Lagree-Kurse auf dem Megaformer. Studios in Mitte und Charlottenburg, Preise für Einzelkurs, Pakete und Mitgliedschaft, Laufzeit."
+description: "Shapesty in Berlin: Lagree-Kurse auf dem Megaformer. Studios in Mitte und Charlottenburg, Preise für Einzelkurs, Pakete, Mitgliedschaft und Laufzeit."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

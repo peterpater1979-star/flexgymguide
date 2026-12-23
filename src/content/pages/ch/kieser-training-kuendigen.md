@@ -2,7 +2,7 @@
 title: "Kieser kündigen in der Schweiz: so geht's und was du wissen solltest"
 seoTitle: "Kieser kündigen Schweiz: so geht's und welche Frist gilt"
 path: "/ch/kieser-training-kuendigen/"
-description: "So kündigst du dein Kieser-Abo in der Schweiz: schriftlich bei deinem Studio, Laufzeit 12 oder 24 Monate, Frist aus deinem Vertrag, und flexible Alternativen."
+description: "So kündigst du dein Kieser-Abo in der Schweiz: schriftlich bei deinem Studio, Laufzeit 12 oder 24 Monate, Frist aus dem Vertrag und flexible Alternativen."
 lang: de
 land: ch
 byline: "Aktualisiert im November 2026"

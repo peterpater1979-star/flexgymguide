@@ -2,7 +2,7 @@
 title: "Sportpas of sportschoolabonnement? Wat past bij hoe jij traint"
 seoTitle: "Sportpas of sportschoolabonnement? Wat past bij jou"
 path: "/nl/sportpas-of-abonnement/"
-description: "Een sportpas zoals Urban Sports Club of ClassPass, of een abonnement bij een sportschoolketen? Hoe het werkt, voor wie het past en drie vragen die helpen kiezen."
+description: "Een sportpas zoals Urban Sports Club of ClassPass, of een abonnement bij een sportschoolketen? Hoe het werkt, voor wie en drie vragen om te kiezen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in november 2026"

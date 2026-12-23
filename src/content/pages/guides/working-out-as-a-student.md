@@ -1,7 +1,7 @@
 ---
 title: "Working out as a student: cheap and flexible options"
 path: "/guides/working-out-as-a-student/"
-description: "Which fitness options you have as a student, what suits which timetable, why ClassPass has no student discount and how to keep flexible training affordable."
+description: "Which fitness options you have as a student, what suits which timetable, why ClassPass has no student discount and how to keep flexible training cheap."
 lang: en
 land: guides
 byline: "Updated November 2026"

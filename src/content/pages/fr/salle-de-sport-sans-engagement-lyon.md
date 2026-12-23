@@ -2,7 +2,7 @@
 title: "Salle de sport sans engagement à Lyon : les options mois par mois"
 seoTitle: "Salle de sport sans engagement à Lyon : mois par mois"
 path: "/fr/salle-de-sport-sans-engagement-lyon/"
-description: "Faire du sport à Lyon sans engagement d’un an : ClassPass, Urban Sports Club, WellNess Sport Club, ON AIR et plus. Les prix, la résiliation et ce à quoi faire attention."
+description: "Faire du sport à Lyon sans engagement d’un an : ClassPass, Urban Sports Club, WellNess Sport Club, ON AIR et plus. Prix, résiliation et points d’attention."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"
