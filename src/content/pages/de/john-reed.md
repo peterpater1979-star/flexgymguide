@@ -2,7 +2,7 @@
 title: "JOHN REED: Flex, Preise, Clubs und McFit inklusive"
 seoTitle: "JOHN REED Fitness: Preise, Flex und Kündigung"
 path: "/de/john-reed/"
-description: "Alles über JOHN REED: Fitnessclubs mit Design, Musik und Kursen, Flex monatlich kündbar ab 60 € im Monat, McFit-Studios inklusive, und Clubs in deiner Stadt."
+description: "Alles über JOHN REED: Fitnessclubs mit Design, Musik und Kursen, Flex monatlich kündbar ab 60 € im Monat, McFit-Studios inklusive, Clubs in deiner Stadt."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

@@ -2,7 +2,7 @@
 title: "Mrs.Sporty in Österreich: Fitnessstudio für Frauen in Wien"
 seoTitle: "Mrs.Sporty Österreich: Clubs in Wien und Preise"
 path: "/at/mrs-sporty/"
-description: "Mrs.Sporty in Österreich: Fitnessstudio nur für Frauen mit rund 50 Clubs, davon viele in Wien. 30 Minuten Training, kostenloses Probetraining und Preise je Club."
+description: "Mrs.Sporty in Österreich: Fitnessstudio nur für Frauen mit rund 50 Clubs, viele in Wien. 30 Minuten Training, kostenloses Probetraining, Preise je Club."
 lang: de
 land: at
 byline: "Aktualisiert im Dezember 2026"

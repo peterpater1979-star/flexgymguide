@@ -1,7 +1,7 @@
 ---
 title: "PureGym: no-contract gym memberships, prices and plans"
 path: "/uk/puregym/"
-description: "PureGym UK in December 2026: Off-Peak £18.99, Core £24.99, Plus £31.99 a month plus joining fee from £10. Yearly cost, student discount, classes and how to choose."
+description: "PureGym UK in December 2026: Off-Peak £18.99, Core £24.99, Plus £31.99 a month plus joining fee from £10. Yearly cost, student discount, how to choose."
 lang: en
 land: uk
 byline: "Updated December 2026"

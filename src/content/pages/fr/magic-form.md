@@ -2,7 +2,7 @@
 title: "Magic Form : formules, prix et sans engagement"
 seoTitle: "Magic Form : tarifs et prix des abonnements"
 path: "/fr/magic-form/"
-description: "Prix Magic Form : Magic One dès 30 €, Magic+ 40 € toutes les 4 semaines avec engagement, Magic Full sans engagement 50 €. Droits d’entrée, options et 30 salles."
+description: "Prix Magic Form : Magic One dès 30 €, Magic+ 40 € les 4 semaines avec engagement, Magic Full sans engagement 50 €. Droits d’entrée, options, 30 salles."
 lang: fr
 land: fr
 byline: "Mis à jour en novembre 2026"

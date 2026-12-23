@@ -142,7 +142,7 @@ Bij Trainmore Leiden Breestraat betaal je € 89 per 4 weken met Flex, € 69 me
 
 <h2 id="sportcity">Ook in Leiden: SportCity</h2>
 
-SportCity heeft 5 clubs in Leiden: Steenschuur, Lammenschans, Groenoord, Anthony Fokkerweg en Vlietlijn. Je kiest tussen City One (één club) en City Plus (121 clubs in Nederland), met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen. Zo zag City One er in december 2026 uit bij SportCity Leiden Groenoord, per 4 weken:
+SportCity heeft 5 clubs in Leiden: Steenschuur, Lammenschans, Groenoord, Anthony Fokkerweg en Vlietlijn. Je kiest tussen City One (één club) en City Plus (tot 121 clubs, afhankelijk van je thuisclub), met alle live groepslessen inbegrepen en 14 dagen bedenktijd. Bij allebei mag je vijf keer per maand iemand meenemen. Zo zag City One er in december 2026 uit bij SportCity Leiden Groenoord, per 4 weken:
 
 | Looptijd | City One |
 | --- | --- |

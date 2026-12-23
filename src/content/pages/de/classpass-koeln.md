@@ -2,7 +2,7 @@
 title: "ClassPass in Köln: Studios nach Veedel und Sportart"
 seoTitle: "ClassPass Köln: Studios nach Veedel und 1 Monat gratis"
 path: "/de/classpass-koeln/"
-description: "ClassPass in Köln: Studios nach Veedel und Sportart, von Barre, Reformer-Pilates und Indoor-Cycling bis Yoga, MMA, Outdoor-Fitness und Tanz von Salsa bis Pole Dance."
+description: "ClassPass in Köln: Studios nach Veedel und Sportart, von Barre, Reformer-Pilates und Indoor-Cycling bis Yoga, MMA, Outdoor-Fitness und Tanz."
 lang: de
 land: de
 byline: "Aktualisiert im Dezember 2026"

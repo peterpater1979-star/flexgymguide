@@ -2,7 +2,7 @@
 title: "Basic-Fit kündigen: so geht's, Fristen und was du wissen solltest"
 seoTitle: "Basic-Fit kündigen: so geht's und welche Fristen gelten"
 path: "/de/basic-fit-kuendigen/"
-description: "So kündigst du Basic-Fit in Deutschland: online, in der App, am Terminal oder per E-Mail. Frist von 4 Wochen, Jahresvertrag oder Flex, Pause und Alternativen."
+description: "So kündigst du Basic-Fit in Deutschland: online, in der App, am Terminal oder per E-Mail. Frist von 4 Wochen, Jahresvertrag oder Flex, Pause, Alternativen."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

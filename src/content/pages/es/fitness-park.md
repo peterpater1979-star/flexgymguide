@@ -2,7 +2,7 @@
 title: "Fitness Park en España: cuotas, precios y para quién es"
 seoTitle: "Cuotas Fitness Park 2026: precios, permanencia y baja"
 path: "/es/fitness-park/"
-description: "¿Cuánto cuesta Fitness Park? Classic desde 27 € y Ultimate desde 47 € cada 4 semanas. Lo que pagas en un año, cuándo compensa la permanencia, condiciones y la baja."
+description: "¿Cuánto cuesta Fitness Park? Classic desde 27 € y Ultimate desde 47 € cada 4 semanas. Lo que pagas en un año, cuándo compensa la permanencia y la baja."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

@@ -2,7 +2,7 @@
 title: "Basic-Fit in Deutschland: Comfort, Premium, Ultimate und Flex"
 seoTitle: "Basic-Fit Deutschland: Preise, Flex und Kündigung"
 path: "/de/basic-fit/"
-description: "Basic-Fit in Deutschland: Comfort, Premium und Ultimate mit Jahresvertrag oder Flex. Preise pro 4 Wochen, Anmeldegebühr, Kündigung und Clubs in deiner Stadt."
+description: "Basic-Fit in Deutschland: Comfort, Premium und Ultimate mit Jahresvertrag oder Flex. Preise pro 4 Wochen, Anmeldegebühr, Kündigung, Clubs in deiner Stadt."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"

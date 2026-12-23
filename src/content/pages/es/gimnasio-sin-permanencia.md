@@ -2,7 +2,7 @@
 title: "Gimnasio sin permanencia en España: las opciones mes a mes"
 seoTitle: "Gimnasio sin permanencia: precios de las cadenas"
 path: "/es/gimnasio-sin-permanencia/"
-description: "Gimnasios sin permanencia en España: Basic-Fit Flex, VivaGym, Synergym, Dreamfit, Fitness Park, ON AIR, GOfit, ClassPass y Urban Sports Club: precios y preaviso."
+description: "Gimnasios sin permanencia en España: Basic-Fit Flex, VivaGym, Synergym, Dreamfit, Fitness Park, ON AIR, GOfit, ClassPass y Urban Sports Club. Precios."
 lang: es
 land: es
 byline: "Actualizado en noviembre de 2026"

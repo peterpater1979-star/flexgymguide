@@ -2,7 +2,7 @@
 title: "Sporten zonder contract in Nederland: de opties per maand"
 seoTitle: "Sportschool zonder contract in Nederland: per maand"
 path: "/nl/sporten-zonder-contract/"
-description: "Sporten in Nederland zonder jaarcontract: Urban Sports Club, ClassPass, Basic-Fit Flex, SportCity Flex en Trainmore Flex. Prijzen, opzegtermijnen en waar je op let."
+description: "Sporten zonder jaarcontract: Urban Sports Club, ClassPass, Basic-Fit Flex, SportCity Flex en Trainmore Flex. Prijzen, opzegtermijnen en aandachtspunten."
 lang: nl
 land: nl
 byline: "Bijgewerkt in december 2026"

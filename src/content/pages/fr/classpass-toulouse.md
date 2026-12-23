@@ -2,7 +2,7 @@
 title: "ClassPass à Toulouse : studios par quartier et par sport"
 seoTitle: "ClassPass Toulouse : studios par quartier et essai gratuit"
 path: "/fr/classpass-toulouse/"
-description: "ClassPass à Toulouse : les studios par quartier et par sport, du Pilates, du yoga et de la barre au HYROX, au bootcamp, à la pole dance et aux arts martiaux."
+description: "ClassPass à Toulouse : les studios par quartier et par sport, du Pilates et du yoga au HYROX, au bootcamp, à la pole dance et aux arts martiaux."
 lang: fr
 land: fr
 byline: "Mis à jour en décembre 2026"

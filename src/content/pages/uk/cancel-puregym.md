@@ -2,7 +2,7 @@
 title: "Cancel PureGym: deadline, cooling-off and freezing"
 seoTitle: "Cancel PureGym: how to do it and the deadline"
 path: "/uk/cancel-puregym/"
-description: "How to cancel PureGym online in the Members' Area: the 4-working-day deadline, the 14-day cooling-off period, fixed-term memberships, freezing and alternatives."
+description: "How to cancel PureGym online in the Members' Area: the 4-working-day deadline, the 14-day cooling-off period, fixed-term plans, freezing, alternatives."
 lang: en
 land: uk
 byline: "Updated November 2026"

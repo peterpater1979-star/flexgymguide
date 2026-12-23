@@ -2,7 +2,7 @@
 title: "Cancelar o Urban Sports Club: como fazer, prazo e o que deves saber"
 seoTitle: "Cancelar o Urban Sports Club: prazo e como fazer"
 path: "/pt/cancelar-urban-sports-club/"
-description: "Como cancelar o Urban Sports Club em Portugal: por escrito, 3 dias antes do fim do teu mês de subscrição, direito de livre resolução de 14 dias e alternativas."
+description: "Como cancelar o Urban Sports Club em Portugal: por escrito, 3 dias antes do fim do mês de subscrição, livre resolução de 14 dias e alternativas."
 lang: pt
 land: pt
 byline: "Atualizado em novembro de 2026"

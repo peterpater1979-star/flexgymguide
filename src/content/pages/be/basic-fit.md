@@ -1,7 +1,7 @@
 ---
 title: "Basic-Fit in België: abonnementen, Flex en prijzen"
 path: "/be/basic-fit/"
-description: "Alles over Basic-Fit in België: meer dan 230 clubs, Comfort, Premium of Ultimate, jaarabonnement of Flex, wat het kost als student, inschrijfkosten en opzeggen."
+description: "Alles over Basic-Fit in België: meer dan 230 clubs, Comfort, Premium of Ultimate, jaarabonnement of Flex, prijs als student, inschrijfkosten en opzeggen."
 lang: nl
 land: be
 byline: "Bijgewerkt in december 2026"

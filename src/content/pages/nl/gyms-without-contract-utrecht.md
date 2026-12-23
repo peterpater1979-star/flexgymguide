@@ -60,7 +60,7 @@ Basic-Fit has Flex with no minimum term: €9.99 per 4 weeks more than the yearl
 
 <h2 id="sportcity">SportCity Flex: cancel monthly</h2>
 
-SportCity has clubs all over the Netherlands, including Utrecht. You choose between City One (one club) and City Plus (121 clubs in the Netherlands). Both come as Flex, 3 months, 1 year or 2 years, with all live group classes included and a 14-day cooling-off period. With both you can bring someone along five times a month.
+SportCity has clubs all over the Netherlands, including Utrecht. You choose between City One (one club) and City Plus (up to 121 clubs, depending on your home club). Both come as Flex, 3 months, 1 year or 2 years, with all live group classes included and a 14-day cooling-off period. With both you can bring someone along five times a month.
 
 This is what City One cost in December 2026 at SportCity Utrecht Westerdijk, per 4 weeks:
 

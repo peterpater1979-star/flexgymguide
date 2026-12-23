@@ -2,7 +2,7 @@
 title: "PureGym kündigen in der Schweiz: so geht's und welche Fristen gelten"
 seoTitle: "PureGym kündigen (Schweiz): Frist und so geht's"
 path: "/ch/puregym-kuendigen/"
-description: "So kündigst du PureGym in der Schweiz: im Mitgliederbereich oder in der App, spätestens 10 Tage vor Ende der Laufzeit. Verlängerung, Pause und Alternativen."
+description: "So kündigst du PureGym in der Schweiz: im Mitgliederbereich oder in der App, spätestens 10 Tage vor Laufzeitende. Verlängerung, Pause und Alternativen."
 lang: de
 land: ch
 byline: "Aktualisiert im November 2026"

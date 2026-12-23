@@ -2,7 +2,7 @@
 title: "Basic-Fit en España: cuotas, Flex sin permanencia y precios"
 seoTitle: "Basic-Fit precios 2026: cuotas y Flex sin permanencia"
 path: "/es/basic-fit/"
-description: "Precios de Basic-Fit en España: Comfort desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 €. Inscripción, cuotas y la baja."
+description: "Precios de Basic-Fit en España: Comfort desde 24,99 € cada 4 semanas con contrato anual, o Flex sin permanencia desde 29,98 €. Inscripción y baja."
 lang: es
 land: es
 byline: "Actualizado en diciembre de 2026"

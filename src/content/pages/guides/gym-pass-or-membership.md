@@ -1,7 +1,7 @@
 ---
 title: "Gym pass or gym membership? What suits how you train"
 path: "/guides/gym-pass-or-membership/"
-description: "A fitness pass like ClassPass or a membership at PureGym, The Gym Group or Fitness First? A comparison, who each suits, and three questions that help you choose."
+description: "A fitness pass like ClassPass or a membership at PureGym, The Gym Group or Fitness First? A comparison, who each suits and three questions to ask."
 lang: en
 land: guides
 byline: "Updated November 2026"

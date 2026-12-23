@@ -1,7 +1,7 @@
 ---
 title: "Entrenar sin permanencia en España"
 path: "/es/"
-description: "¿Deporte sin un contrato largo? Con un pase como ClassPass o Urban Sports Club, una suscripción da acceso a estudios y gimnasios en Madrid, Barcelona y más."
+description: "¿Deporte sin contrato largo? Con un pase como ClassPass o Urban Sports Club, una suscripción da acceso a estudios y gimnasios en Madrid, Barcelona y más."
 lang: es
 land: es
 byline: "Actualizado en noviembre de 2026"

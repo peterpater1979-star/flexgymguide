@@ -2,7 +2,7 @@
 title: "Fitnessstudio ohne Vertrag in München: monatlich kündbar trainieren"
 seoTitle: "Fitnessstudio ohne Vertrag in München: monatlich kündbar"
 path: "/de/fitnessstudio-ohne-vertrag-muenchen/"
-description: "Fitnessstudio in München ohne Mindestlaufzeit: ClassPass, Fitness First, Urban Sports Club, McFit Flex und Einzelstunden. Was es kostet und wie du kündigst."
+description: "Fitnessstudio in München ohne Mindestlaufzeit: ClassPass, Fitness First, Urban Sports Club, McFit Flex, Einzelstunden. Kosten und Kündigung."
 lang: de
 land: de
 byline: "Aktualisiert im November 2026"
