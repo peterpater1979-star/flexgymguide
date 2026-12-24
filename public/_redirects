@@ -1234,3 +1234,5 @@ https://www.flexgymguide.com/*  https://flexgymguide.com/:splat  301!
 /go/decathlon-be-sporthanddoeken/            https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=&dl=nl%2Faccessoires%2Fhanddoeken  302
 /go/decathlon-be-yogasokken/  ws=:ws  https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=:ws&dl=nl%2Falle-sporten%2Fyoga%2Fyogasokken-dames  302
 /go/decathlon-be-yogasokken/            https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=&dl=nl%2Falle-sporten%2Fyoga%2Fyogasokken-dames  302
+/go/decathlon-be-hangslot/  ws=:ws  https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=:ws&dl=nl%2Fp%2Fstevig-cijferhangslot-voor-backpacken-travel-tsa-zwart%2F123706%2Fc1m8577798  302
+/go/decathlon-be-hangslot/            https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=&dl=nl%2Fp%2Fstevig-cijferhangslot-voor-backpacken-travel-tsa-zwart%2F123706%2Fc1m8577798  302

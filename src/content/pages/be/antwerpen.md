@@ -282,6 +282,7 @@ Mis je nog iets? Via deze links zoek je direct bij Decathlon:
 <li class="i-schoen"><a href="/go/decathlon-be-sportschoenen-heren/?ws=fgg-be-antwerpen-schoenen-heren">Sportschoenen heren</a></li>
 <li class="i-fles"><a href="/go/decathlon-be-flessen/?ws=fgg-be-antwerpen-fles">Waterfles</a></li>
 <li class="i-handdoek"><a href="/go/decathlon-be-sporthanddoeken/?ws=fgg-be-antwerpen-handdoek">Sporthanddoek</a></li>
+<li class="i-slot"><a href="/go/decathlon-be-hangslot/?ws=fgg-be-antwerpen-hangslot">Hangslot voor het kluisje</a></li>
 <li class="i-sok"><a href="/go/decathlon-be-yogasokken/?ws=fgg-be-antwerpen-gripsokken">Gripsokken voor yoga en pilates</a></li>
 </ul>
 
