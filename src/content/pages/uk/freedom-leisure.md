@@ -49,7 +49,12 @@ What a membership includes depends on the area. Two examples:
 
 Contract, notice period and freezing aren't listed on the centre pages. Ask your centre before you join.
 
-How to cancel: [Cancel Freedom Leisure](/uk/cancel-freedom-leisure/).
+<h3 id="cancel">How to cancel</h3>
+
+1. **Check your agreement** for the notice period and whether you pay monthly or yearly.
+2. **Email or write to your home centre** with your name, membership number and the date you want to leave.
+3. **Keep the confirmation** with your end date.
+4. **Stop your direct debit** only after your last payment.
 
 <h2 id="compare">Freedom Leisure, a gym chain or ClassPass?</h2>
 

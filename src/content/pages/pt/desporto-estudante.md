@@ -8,6 +8,7 @@ byline: "Atualizado em novembro de 2026"
 verbergByline: true
 crumb: "Desporto para estudantes"
 kicker: "Guia"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Treino em casa com o portátil"><span class="fotocredit">Foto: Marta Wave</span></div>

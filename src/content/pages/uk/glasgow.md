@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Glasgow"
 kicker: "City guide Glasgow"
+noindex: google
 ---
 
 Glasgow has a lot of reformer Pilates on ClassPass, from Tradeston and the city centre to the West End and the Southside. For a gym without a contract there are The Gym Group, with 7 gyms, and PureGym, and David Lloyd and Village Gym are here too. Here's what each costs and how flexible it is. Don't want a contract? Read [Gyms without a contract in Glasgow](/uk/gyms-without-contract-glasgow/).

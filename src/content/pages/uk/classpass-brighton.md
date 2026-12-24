@@ -7,6 +7,7 @@ land: uk
 byline: "Updated December 2026"
 crumb: "ClassPass in Brighton"
 kicker: "Provider: fitness pass"
+noindex: google
 ---
 
 Brighton and Hove have one of the widest choices on ClassPass outside London, from reformer Pilates and hot yoga to indoor cycling, boxing and strength classes on the beach. Below is a selection by area and by type of workout, so you can see what is near you. The full, up-to-date list is always on ClassPass itself.

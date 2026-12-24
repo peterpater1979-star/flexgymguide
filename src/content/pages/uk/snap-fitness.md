@@ -55,7 +55,12 @@ Most other clubs are in smaller towns across England and Wales, and there is one
 - **Fixed term:** the 30 days' notice only applies after your first term, for example 12 months. Leaving earlier costs a fee set out in your membership terms.
 - **Freeze:** up to 3 months a year according to Snap's FAQs, at up to £3 a month depending on the club. Some clubs have their own rules, so check with yours. You can't cancel while your membership is frozen.
 
-Step by step: [Cancel Snap Fitness](/uk/cancel-snap-fitness/).
+<h3>How to cancel</h3>
+
+1. **Check your agreement:** rolling monthly or a fixed term, and when your term ends.
+2. **Email your home club** with your name, membership number and the date you want to leave.
+3. **Keep the reply** with the date your membership ends.
+4. **Stop your direct debit** only after your last payment.
 
 <h2 id="compare">Snap Fitness, Anytime Fitness or ClassPass?</h2>
 

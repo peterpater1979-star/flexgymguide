@@ -12,10 +12,10 @@ const { page } = Astro.props as { page: CollectionEntry<'pages'> };
 const { Content } = await render(page);
 const d = page.data;
 const stad = /^\/(nl|de|uk)\/[^/]+\/$/.test(d.path);
-const tip = !d.noindex && !d.path.startsWith('/contact/');
+const tip = d.noindex !== true && !d.path.startsWith('/contact/');
 const affiliate = /\]\(\/go\/|href="\/go\//.test(page.body ?? '');
 // Zoekfunctie (Pagefind): alleen geïndexeerde pagina's. De titel telt zwaar mee; land en taal bepalen de volgorde van de resultaten.
-const zoek = !d.noindex;
+const zoek = d.noindex !== true;
 const zoekAttr = zoek ? { 'data-pagefind-body': '' } : {};
 // Zelfde pagina in een andere taal of ander land (hreflang): zie src/data/vertalingen.ts.
 const groep = d.noindex ? [] : await hreflangGroep(d.path);
@@ -25,7 +25,7 @@ const alternates = groep.length > 1
 // Structured data: website en organisatie op de homepage, artikel met datum op gidsen en aanbiederpagina's.
 const url = new URL(d.path, 'https://flexgymguide.com').href;
 const datum = gewijzigd(page.filePath);
-const jsonld: object[] = d.noindex ? [] : d.path === '/'
+const jsonld: object[] = d.noindex === true ? [] : d.path === '/'
   ? [{ '@context': 'https://schema.org', ...organisatie }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'FlexGymGuide', url, inLanguage: 'en', publisher: { '@id': organisatie['@id'] } }]
   : d.path === '/about/'
     ? [{ '@context': 'https://schema.org', '@type': 'ProfilePage', url, mainEntity: { '@type': 'Person', '@id': 'https://flexgymguide.com/about/#peter-pater', name: 'Peter Pater', url, image: 'https://flexgymguide.com/img/peter-pater.webp', homeLocation: { '@type': 'Place', name: 'Amsterdam' }, worksFor: organisatie } }]
@@ -36,7 +36,7 @@ const jsonld: object[] = d.noindex ? [] : d.path === '/'
 const khTaal = { es: 'es', fr: 'fr', de: 'de', nl: 'nl', be: 'nl', pt: 'pt', uk: 'en' } as const;
 type KhLand = keyof typeof khTaal;
 const khLand = d.land in khTaal && d.lang === khTaal[d.land as KhLand] ? (d.land as KhLand) : null;
-const khStad = khLand && /^(Guía de ciudad|Guide ville|Stadtguide|Stadsgids|Guia da cidade|City guide)/.test(d.kicker ?? '') && /^\/[a-z]{2}\/[^/]+\/$/.test(d.path) && !/(sin-permanencia|sans-engagement|ohne-vertrag|zonder-contract|sem-fidelizacao|without-contract)/.test(d.path) && !d.noindex ? d.path.split('/')[2] : null;
+const khStad = khLand && /^(Guía de ciudad|Guide ville|Stadtguide|Stadsgids|Guia da cidade|City guide)/.test(d.kicker ?? '') && /^\/[a-z]{2}\/[^/]+\/$/.test(d.path) && !/(sin-permanencia|sans-engagement|ohne-vertrag|zonder-contract|sem-fidelizacao|without-contract)/.test(d.path) && d.noindex !== true ? d.path.split('/')[2] : null;
 const keuzehulp = khLand && (d.path === `/${khLand}/` || khStad);
 // Maker in de byline: link naar /about/, met het anker van de taal als die er een eigen alinea heeft.
 const overAnker: Record<string, string> = { nl: '#nl', de: '#de', fr: '#fr', es: '#es' };

@@ -23,7 +23,7 @@ const zonderContract = cfg.zc;
 const pages = await getCollection('pages', (p) => !p.data.draft && p.data.land === land);
 const paden = new Set(pages.map((p) => p.data.path));
 const steden = pages
-  .filter((p) => p.data.lang === cfg.lang && cfg.kicker.test(p.data.kicker ?? '') && !p.data.noindex && !p.data.path.includes(zonderContract) && /^\/[a-z]{2}\/[^/]+\/$/.test(p.data.path))
+  .filter((p) => p.data.lang === cfg.lang && cfg.kicker.test(p.data.kicker ?? '') && p.data.noindex !== true && !p.data.path.includes(zonderContract) && /^\/[a-z]{2}\/[^/]+\/$/.test(p.data.path))
   .map((p) => {
     const slug = p.data.path.split('/')[2];
     const zc = `/${land}/${zonderContract}-${slug}/`;

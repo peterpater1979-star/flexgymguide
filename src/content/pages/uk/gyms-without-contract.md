@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Gyms without a contract in the UK"
 kicker: "Guide the UK"
+noindex: google
 ---
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Gym"></div>

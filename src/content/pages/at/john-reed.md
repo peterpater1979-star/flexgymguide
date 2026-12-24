@@ -8,6 +8,7 @@ land: at
 byline: "Aktualisiert im November 2026"
 crumb: "JOHN REED"
 kicker: "Anbieter: Fitnessclub"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-john-reed met-img"><img src="/img/foto/john-reed.webp" alt="Reformer-Pilates-Studio in einem Backsteingewölbe bei JOHN REED" width="900" height="601"><span class="fotocredit">Foto: JOHN REED</span></div>

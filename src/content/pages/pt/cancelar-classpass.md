@@ -8,6 +8,7 @@ land: pt
 byline: "Atualizado em outubro de 2026"
 crumb: "Cancelar o ClassPass"
 kicker: "Guia"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-classpass-mat-pilates_01 met-img"><img src="/img/foto/classpass-mat-pilates_01.webp" alt="Aula de Pilates no solo" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>

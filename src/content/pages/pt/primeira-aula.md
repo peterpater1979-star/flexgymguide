@@ -9,6 +9,7 @@ byline: "Atualizado em novembro de 2026"
 verbergByline: true
 crumb: "A tua primeira aula"
 kicker: "Guia"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Treino no ginásio"></div>

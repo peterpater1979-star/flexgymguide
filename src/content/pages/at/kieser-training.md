@@ -97,7 +97,13 @@ Die Laufzeit ist meist 12 oder 24 Monate. Die Kündigungsfrist steht in deinem V
 2. Kündige schriftlich bei deinem Studio, per Brief oder E-Mail, mit Name, Mitgliedsnummer und Enddatum.
 3. Lass dir die Kündigung mit dem Enddatum bestätigen.
 
-Du kündigst immer bei dem Studio, in dem du Mitglied bist. Alle Details: [Kieser kündigen](/at/kieser-training-kuendigen/).
+Du kündigst immer bei dem Studio, in dem du Mitglied bist.
+
+<h3>So kündigst du</h3>
+
+1. **Schau in deinen Vertrag:** Wie lange läuft er, welche Frist gilt, und verlängert er sich automatisch?
+2. **Kündige schriftlich bei deinem Studio**, per Brief oder E-Mail, mit Name, Mitgliedsnummer und gewünschtem Enddatum.
+3. **Bewahr die Bestätigung auf.**
 
 </details>
 
@@ -107,7 +113,7 @@ Du kündigst immer bei dem Studio, in dem du Mitglied bist. Alle Details: [Kiese
 - **Preis im Studio erfragen:** Die Preise auf dieser Seite sind eine Empfehlung. Frag nach dem Preis deines Studios.
 - **Einführung klären:** Die Einführung kostet laut Kieser 150 €. Frag, was genau enthalten ist.
 - **Laufzeit prüfen:** 12 oder 24 Monate? Frag, ob es eine kürzere Laufzeit gibt.
-- **Kündigungsfrist notieren:** Sie steht im Vertrag. Mehr unter [Kieser kündigen](/at/kieser-training-kuendigen/).
+- **Kündigungsfrist notieren:** Sie steht im Vertrag. Mehr unter [Kieser kündigen](/at/kieser-training/#kuendigen).
 - **Weg zum Studio:** Zweimal pro Woche klappt nur, wenn das Studio nah an Wohnort oder Arbeit liegt. Außerhalb von Wien gibt es nur Graz, Linz und Salzburg.
 - **Arbeitgeber fragen:** Vielleicht gibt es Sonderkonditionen.
 

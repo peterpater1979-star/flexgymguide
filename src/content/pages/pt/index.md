@@ -221,7 +221,7 @@ Falta-te alguma coisa? Com estes links vais diretamente à Traininn, a loja de f
 
 - **[Cancelar o VivaGym](/pt/cancelar-vivagym/)** · como e até que dia
 - **[Cancelar a Element Gyms](/pt/cancelar-element-gyms/)** · aviso prévio
-- **[Cancelar o Urban Sports Club](/pt/cancelar-urban-sports-club/)** · prazo e alternativas
+- **[Cancelar o Urban Sports Club](/pt/urban-sports-club/#cancelar)** · prazo e alternativas
 - **[Cancelar o Holmes Place](/pt/holmes-place/#cancelar)** · prazo e alternativas
 
 </details>

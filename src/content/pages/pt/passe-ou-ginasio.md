@@ -8,6 +8,7 @@ land: pt
 byline: "Atualizado em novembro de 2026"
 crumb: "Passe ou ginásio?"
 kicker: "Guia"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-gids-sportpas-1" role="img" aria-label="Discos de pesos num ginásio"></div>

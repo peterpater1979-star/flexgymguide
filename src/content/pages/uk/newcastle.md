@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Newcastle"
 kicker: "City guide Newcastle"
+noindex: google
 ---
 
 Newcastle has a small choice on ClassPass, mostly gyms across Tyneside, with reformer Pilates on the Quayside and group training in Gosforth. For a gym without a contract there are The Gym Group, with 3 gyms, and PureGym, and David Lloyd and Village Gym are here too. Here's what each costs and how flexible it is.

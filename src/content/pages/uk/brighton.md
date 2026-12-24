@@ -9,6 +9,7 @@ byline: "Updated November 2026"
 verbergByline: true
 crumb: "Brighton"
 kicker: "City guide Brighton"
+noindex: google
 ---
 
 In Brighton you can book studios across the city with a fitness pass, or join a gym without a long contract. For a low-cost gym there are The Gym Group, with 3 gyms, and PureGym, with 2 gyms, and David Lloyd is here too. Here's what each costs and how flexible it is.

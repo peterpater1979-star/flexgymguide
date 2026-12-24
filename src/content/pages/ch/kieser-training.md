@@ -9,6 +9,7 @@ byline: "Aktualisiert im Dezember 2026"
 crumb: "Kieser Training"
 kicker: "Anbieter: Krafttraining an Maschinen"
 zoekwoorden: "Kieser Preise Schweiz, Kieser Zürich, Kieser Abo"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-kieser" role="img" aria-label="Krafttraining"></div>
@@ -96,7 +97,13 @@ Die Laufzeit ist meist 12 oder 24 Monate. Die Kündigungsfrist steht in deinem V
 2. Kündige schriftlich bei deinem Studio, rechtzeitig vor Ablauf. Am sichersten ist ein eingeschriebener Brief; frag dein Studio, ob eine E-Mail reicht.
 3. Lass dir die Kündigung mit dem Enddatum bestätigen.
 
-Du kündigst immer bei dem Studio, in dem du Mitglied bist. Alle Details: [Kieser kündigen](/ch/kieser-training-kuendigen/).
+Du kündigst immer bei dem Studio, in dem du Mitglied bist.
+
+<h3>So kündigst du</h3>
+
+1. **Such deinen Vertrag heraus.** Dort stehen Laufzeit, Kündigungsfrist und ob sich das Abo automatisch verlängert. Hast du keine Kopie mehr, frag in deinem Studio danach.
+2. **Kündige schriftlich bei deinem Studio**, rechtzeitig vor Ablauf. Am sichersten ist ein eingeschriebener Brief; frag dein Studio, ob eine E-Mail reicht.
+3. **Lass dir die Kündigung bestätigen**, mit dem Enddatum.
 
 </details>
 
@@ -106,7 +113,7 @@ Du kündigst immer bei dem Studio, in dem du Mitglied bist. Alle Details: [Kiese
 - **Preis im Studio erfragen:** Die Preise auf dieser Seite sind eine Empfehlung. Frag nach dem Preis deines Studios.
 - **Einführung klären:** Frag, ob dafür Kosten anfallen und was enthalten ist.
 - **Laufzeit prüfen:** 12 oder 24 Monate? Frag, ob es eine kürzere Laufzeit gibt.
-- **Verlängerung und Frist notieren:** Beides steht im Vertrag. Mehr unter [Kieser kündigen](/ch/kieser-training-kuendigen/).
+- **Verlängerung und Frist notieren:** Beides steht im Vertrag. Mehr unter [Kieser kündigen](/ch/kieser-training/#kuendigen).
 - **Weg zum Studio:** Zweimal pro Woche klappt nur, wenn das Studio nah an Wohnort oder Arbeit liegt.
 - **Arbeitgeber und Krankenkasse fragen:** Vielleicht gibt es Sonderkonditionen oder einen Beitrag der Zusatzversicherung.
 

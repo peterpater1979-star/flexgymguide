@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Birmingham"
 kicker: "City guide Birmingham"
+noindex: google
 ---
 
 Birmingham has plenty of low-cost gyms: The Gym Group has 9 in the city and PureGym 7, all without a contract on monthly plans, and David Lloyd is here too. On ClassPass you mostly find gym access across the West Midlands, with a few boutique studios. Here's what each costs and how flexible it is. Don't want a contract? Read [Gyms without a contract in Birmingham](/uk/gyms-without-contract-birmingham/).

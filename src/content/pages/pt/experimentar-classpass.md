@@ -8,6 +8,7 @@ land: pt
 byline: "Atualizado em outubro de 2026"
 crumb: "Experimentar o ClassPass"
 kicker: "Guia"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-classpass-boxing_05 met-img"><img src="/img/foto/classpass-boxing_05.webp" alt="Aula de boxe" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>

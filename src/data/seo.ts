@@ -32,7 +32,10 @@ export function hreflangGroep(path: string): Promise<Taalpagina[]> {
 async function maakGroepen() {
   const { getCollection } = await import('astro:content');
   const { groepen } = await import('./vertalingen');
-  const paginas = (await getCollection('pages', (p) => !p.data.draft && !p.data.noindex)).map((p) => p.data);
+  const alle = await getCollection('pages', (p) => !p.data.draft);
+  // Pagina's met noindex: 'google' (alleen uit Google) doen niet mee in hreflang, maar mogen in vertalingen.ts blijven staan.
+  const alleenGoogle = new Set(alle.filter((p) => p.data.noindex === 'google').map((p) => p.data.path));
+  const paginas = alle.filter((p) => !p.data.noindex).map((p) => p.data);
   const per = new Map(paginas.map((p) => [p.path, p]));
   const ouder = new Map<string, string>();
   const wortel = (x: string): string => { while (ouder.has(x)) x = ouder.get(x)!; return x; };
@@ -40,7 +43,7 @@ async function maakGroepen() {
   // DK/SE/NO/FI staan sinds dec 2026 tijdelijk op noindex; hun vertalingen blijven in vertalingen.ts staan voor later.
   const geparkeerd = /^\/(dk|se|no|fi)\//;
   for (const g0 of groepen) {
-    const g = g0.filter((p) => !geparkeerd.test(p));
+    const g = g0.filter((p) => !geparkeerd.test(p) && !alleenGoogle.has(p));
     for (const p of g) if (!per.has(p)) throw new Error(`vertalingen.ts: pagina ${p} bestaat niet (of is noindex/concept)`);
     g.slice(1).forEach((p) => koppel(g[0], p));
   }

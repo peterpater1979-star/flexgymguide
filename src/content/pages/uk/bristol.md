@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Bristol"
 kicker: "City guide Bristol"
+noindex: google
 ---
 
 In Bristol you can mix reformer Pilates, barre, spin and boxing on ClassPass, from Clifton to the Harbourside, or train at a low-cost gym without a contract: The Gym Group has 4 gyms in the city and PureGym 5. David Lloyd and Village Gym are here too. Here's what each costs and how flexible it is.
