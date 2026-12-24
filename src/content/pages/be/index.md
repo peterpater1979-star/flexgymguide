@@ -179,17 +179,16 @@ Je kunt je abonnement altijd aanpassen, pauzeren of opzeggen.
 
 <h2 id="spullen">Nog iets nodig voor de sportschool?</h2>
 
-Mis je nog iets? Via deze links ga je direct naar Traininn, de fitnesswinkel van Tradeinn:
+Mis je nog iets? Via deze links zoek je direct bij Decathlon:
 
 <ul class="spullen">
-<li class="i-kleding"><a href="/go/traininn-nl-kleding-dames/?ws=fgg-be-index-kleding-dames">Sportkleding dames</a></li>
-<li class="i-kleding"><a href="/go/traininn-nl-kleding-heren/?ws=fgg-be-index-kleding-heren">Sportkleding heren</a></li>
-<li class="i-schoen"><a href="/go/traininn-nl-schoenen-dames/?ws=fgg-be-index-schoenen-dames">Sportschoenen dames</a></li>
-<li class="i-schoen"><a href="/go/traininn-nl-schoenen-heren/?ws=fgg-be-index-schoenen-heren">Sportschoenen heren</a></li>
-<li class="i-fles"><a href="/go/traininn-nl-fles/?ws=fgg-be-index-fles">Waterfles</a></li>
-<li class="i-handdoek"><a href="/go/traininn-nl-handdoek/?ws=fgg-be-index-handdoek">Sporthanddoek</a></li>
-<li class="i-slot"><a href="/go/bricoinn-nl-cadenas/?ws=fgg-be-index-hangslot">Hangslot voor het kluisje</a></li>
-<li class="i-sok"><a href="/go/traininn-nl-gripsokken/?ws=fgg-be-index-gripsokken">Gripsokken voor yoga en pilates</a></li>
+<li class="i-kleding"><a href="/go/decathlon-be-sportkleding-dames/?ws=fgg-be-index-kleding-dames">Sportkleding dames</a></li>
+<li class="i-kleding"><a href="/go/decathlon-be-sportkleding-heren/?ws=fgg-be-index-kleding-heren">Sportkleding heren</a></li>
+<li class="i-schoen"><a href="/go/decathlon-be-sportschoenen-dames/?ws=fgg-be-index-schoenen-dames">Sportschoenen dames</a></li>
+<li class="i-schoen"><a href="/go/decathlon-be-sportschoenen-heren/?ws=fgg-be-index-schoenen-heren">Sportschoenen heren</a></li>
+<li class="i-fles"><a href="/go/decathlon-be-flessen/?ws=fgg-be-index-fles">Waterfles</a></li>
+<li class="i-handdoek"><a href="/go/decathlon-be-sporthanddoeken/?ws=fgg-be-index-handdoek">Sporthanddoek</a></li>
+<li class="i-sok"><a href="/go/decathlon-be-yogasokken/?ws=fgg-be-index-gripsokken">Gripsokken voor yoga en pilates</a></li>
 </ul>
 
 <p class="klein commissie">Koop je via deze links, dan krijgen wij een kleine commissie. Jij betaalt niets extra en zo blijft deze gids gratis. Bedankt!</p>
