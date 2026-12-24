@@ -109,7 +109,12 @@ Every membership starts with a 7-day cooling-off period: cancel within 7 days by
 - **Paid In Advance:** runs until the end of the period you paid for.
 - **Freeze:** possible under the Jetts hold policy. Ask your gym about the length and cost. You can't cancel while your membership is frozen.
 
-Step by step: [Cancel Jetts](/uk/cancel-jetts/).
+<h3>How to cancel</h3>
+
+1. **Email your home gym** with your name, membership details and the request to cancel.
+2. **Send it before the 1st** of the month to keep the number of payments down.
+3. **Keep the confirmation** with your end date.
+4. **Stop your direct debit** only after your last payment.
 
 <h2 id="compare">Jetts, PureGym or ClassPass?</h2>
 

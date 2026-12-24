@@ -271,7 +271,7 @@ Fehlt dir noch etwas? Diese Links führen dich direkt zu Traininn, dem Fitness-S
 - **[JOHN REED kündigen](/at/john-reed/#kuendigen)** · Fristen und Alternativen
 - **[Mrs.Sporty kündigen](/at/mrs-sporty/#kuendigen)** · Fristen und Alternativen
 - **[myClubs kündigen](/at/myclubs/#kuendigen)** · Fristen und Alternativen
-- **[Kieser kündigen](/at/kieser-training-kuendigen/)** · Frist und so geht's
+- **[Kieser kündigen](/at/kieser-training/#kuendigen)** · Frist und so geht's
 
 </details>
 

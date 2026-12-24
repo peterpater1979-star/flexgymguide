@@ -119,7 +119,11 @@ O Urban Sports Club tem locais parceiros na Alemanha, Áustria, Bélgica, Espanh
 - **Subscrição de 1 ou 2 anos**: tens fidelização até ao fim; depois passa a mensal e cancelas com 3 dias de antecedência.
 - **Direito de livre resolução**: 14 dias após a inscrição, sem indicar motivo.
 
-Passo a passo: [Cancelar o Urban Sports Club](/pt/cancelar-urban-sports-club/).
+<h3>Como cancelar</h3>
+
+1. **Vê quando termina o teu mês de subscrição.**
+2. **Cancela por escrito**, com o formulário no site ou por email, pelo menos 3 dias antes dessa data.
+3. **Guarda o email de confirmação.**
 
 ## Perguntas frequentes
 

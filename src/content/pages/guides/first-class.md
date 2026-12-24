@@ -9,6 +9,7 @@ byline: "Updated November 2026"
 verbergByline: true
 crumb: "Your first class"
 kicker: "Guide"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-gids-eerste-les-1" role="img" aria-label="Workout at the gym"></div>

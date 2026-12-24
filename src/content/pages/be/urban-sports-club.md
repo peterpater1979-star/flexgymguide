@@ -8,6 +8,7 @@ land: be
 byline: "Bijgewerkt in november 2026"
 crumb: "Urban Sports Club"
 kicker: "Aanbieder: sportpas"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-urban-sports" role="img" aria-label="Klimmer in een boulderhal"><span class="fotocredit">Foto: Pavel Danilyuk</span></div>
@@ -99,7 +100,11 @@ Urban Sports Club heeft partnerlocaties in Duitsland, Oostenrijk, België, Spanj
 - **Maandabonnement**: 3 dagen voor het einde van je abonnementsmaand opzeggen.
 - **Bedenktijd**: 14 dagen na je aanmelding, zonder opgaaf van reden.
 
-Stap voor stap: [Urban Sports Club opzeggen](/be/urban-sports-club-opzeggen/).
+<h3>Zo zeg je op</h3>
+
+1. **Kijk wanneer je abonnementsmaand afloopt.** Zeg uiterlijk 3 dagen daarvoor op, anders loopt je abonnement een maand door.
+2. **Zeg schriftelijk op**, met het opzegformulier op hun site of met een e-mail.
+3. **Bewaar de bevestiging** en controleer dat er daarna niets meer wordt afgeschreven.
 
 ## Veelgestelde vragen
 

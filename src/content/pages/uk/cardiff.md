@@ -9,6 +9,7 @@ byline: "Updated November 2026"
 verbergByline: true
 crumb: "Cardiff"
 kicker: "City guide Cardiff"
+noindex: google
 ---
 
 In Cardiff you can book studios across the city with a fitness pass, or join a gym without a long contract. For a low-cost gym there are The Gym Group, with 2 gyms, and PureGym, with 4 gyms, and David Lloyd and Village Gym are here too. Here's what each costs and how flexible it is.

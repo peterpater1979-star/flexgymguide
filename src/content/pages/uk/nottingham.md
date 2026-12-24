@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Nottingham"
 kicker: "City guide Nottingham"
+noindex: google
 ---
 
 In Nottingham you find reformer Pilates in West Bridgford and the Lace Market, F45 at the Waterside and pole fitness on ClassPass. For a gym without a contract there are The Gym Group, with 5 gyms, and PureGym, with 6, and David Lloyd, Virgin Active and Village Gym are here too. Here's what each costs and how flexible it is.

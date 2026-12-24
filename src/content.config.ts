@@ -17,7 +17,8 @@ const pages = defineCollection({
     verbergByline: z.boolean().optional(), // alleen de zichtbare regel verbergen; de Article-schema blijft
     updated: z.coerce.date().optional(),
     draft: z.boolean().default(false), // concept: wordt niet gebouwd
-    noindex: z.boolean().default(false),
+    // true = uit alle zoekmachines; 'google' = alleen uit Google (meta googlebot), Bing en anderen indexeren wel. Beide niet in sitemap/hreflang.
+    noindex: z.union([z.boolean(), z.literal('google')]).default(false),
     vertaling: z.string().optional(), // pad van dezelfde pagina in een andere taal (hreflang); hoeft maar aan één kant
     zoekwoorden: z.string().optional(), // extra zoektermen voor de zoekfunctie (synoniemen, schrijfwijzen), niet zichtbaar
   }),

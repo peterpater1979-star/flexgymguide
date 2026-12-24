@@ -18,6 +18,5 @@ export const groepen: string[][] = [
   // Opzegpagina's van dezelfde keten
   ['/nl/basic-fit-opzeggen/', '/nl/cancel-basic-fit/', '/be/basic-fit-opzeggen/', '/de/basic-fit-kuendigen/', '/fr/resilier-basic-fit/', '/es/baja-basic-fit/'],
   ['/es/baja-vivagym/', '/pt/cancelar-vivagym/'],
-  ['/uk/cancel-puregym/', '/ch/puregym-kuendigen/'],
   ['/nl/urban-sports-club-opzeggen/', '/de/urban-sports-club-kuendigen/'],
 ];

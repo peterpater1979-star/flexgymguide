@@ -8,6 +8,7 @@ land: ch
 byline: "Aktualisiert im Dezember 2026"
 crumb: "myClubs"
 kicker: "Anbieter: Sportpass"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-myclubs" role="img" aria-label="Training im Studio"></div>

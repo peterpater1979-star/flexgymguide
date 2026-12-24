@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Liverpool"
 kicker: "City guide Liverpool"
+noindex: google
 ---
 
 In Liverpool you can book HIIT at Barry's, indoor cycling and reformer Pilates on ClassPass, from the Baltic Triangle to Allerton. For a gym without a contract there are The Gym Group, with 3 gyms in the city, and PureGym, and David Lloyd and Village Gym are here too. Here's what each costs and how flexible it is.

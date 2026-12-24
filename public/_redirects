@@ -1203,3 +1203,16 @@ https://www.flexgymguide.com/*  https://flexgymguide.com/:splat  301!
 /es/classpass-malaga/  /es/malaga/  301
 /es/classpass-sevilla/  /es/sevilla/  301
 /uk/classpass-edinburgh/  /uk/edinburgh/  301
+
+# Dec 2026: opzegpagina's niet-focuslanden samengevoegd met de aanbiederpagina
+/uk/cancel-nuffield-health/  /uk/nuffield-health/  301
+/uk/cancel-snap-fitness/  /uk/snap-fitness/  301
+/uk/cancel-jetts/  /uk/jetts/  301
+/uk/cancel-freedom-leisure/  /uk/freedom-leisure/  301
+/uk/cancel-f45/  /uk/f45/  301
+/be/urban-sports-club-opzeggen/  /be/urban-sports-club/  301
+/pt/cancelar-urban-sports-club/  /pt/urban-sports-club/  301
+/at/kieser-training-kuendigen/  /at/kieser-training/  301
+/ch/kieser-training-kuendigen/  /ch/kieser-training/  301
+/ch/puregym-kuendigen/  /ch/puregym/  301
+/ch/gyms-without-contract-zurich/  /ch/fitnessstudio-ohne-vertrag-zuerich/  301

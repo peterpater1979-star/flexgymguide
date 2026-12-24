@@ -5,7 +5,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import type { Lang } from '../data/teksten';
 
-interface Props { title: string; seoTitle?: string; description?: string; lang?: Lang; land?: string; noindex?: boolean; alternates?: { hreflang: string; href: string }[]; jsonld?: object[]; locale?: string; image?: string; }
+interface Props { title: string; seoTitle?: string; description?: string; lang?: Lang; land?: string; noindex?: boolean | 'google'; alternates?: { hreflang: string; href: string }[]; jsonld?: object[]; locale?: string; image?: string; }
 const { title, seoTitle, description = 'An independent guide to fitness passes and gyms with flexible memberships, country by country.', lang = 'en', land = 'global', noindex = false, alternates = [], jsonld = [], locale, image } = Astro.props;
 // Google toont ongeveer 60 tekens. De merknaam komt er alleen achter als het past; anders telt de zoekterm meer.
 const kaal = seoTitle ?? title;
@@ -38,7 +38,7 @@ const cfToken = 'd03672559fa34150b63595ef88767899';
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {noindex && <meta name="robots" content="noindex" />}
+    {noindex && <meta name={noindex === 'google' ? 'googlebot' : 'robots'} content="noindex" />}
     {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={new URL(a.href, Astro.site)} />)}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />

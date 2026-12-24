@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Manchester"
 kicker: "City guide Manchester"
+noindex: google
 ---
 
 Manchester has a big choice on ClassPass, from HIIT at Barry's and F45 to reformer Pilates around Deansgate, the Northern Quarter and Ancoats. For a gym without a contract there are The Gym Group, with 8 gyms in and around the city, and PureGym, and David Lloyd, Virgin Active, Anytime Fitness and Village Gym are here too. Here's what each costs and how flexible it is. Don't want a contract? Read [Gyms without a contract in Manchester](/uk/gyms-without-contract-manchester/).

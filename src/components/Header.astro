@@ -37,7 +37,7 @@ const huidig = menu.main.find((m) => m.land === land);
 // Korte landnaam op smalle schermen, zodat de kop op één regel past.
 const kort = ({ 'United Kingdom': 'UK' } as Record<string, string>)[huidig?.label ?? ''];
 // Verwijzingen in de melding: eigen land + ClassPass in dat land; op de homepage en gidsen de landenlijst + de ClassPass-gids.
-const paden = new Set((await getCollection('pages', (p) => !p.data.draft && !p.data.noindex)).map((p) => p.data.path));
+const paden = new Set((await getCollection('pages', (p) => !p.data.draft && p.data.noindex !== true)).map((p) => p.data.path));
 const verwijzingen = huidig && land !== 'guides'
   ? [{ label: huidig.label, href: huidig.href }, ...(paden.has(`/${land}/classpass/`) ? [{ label: 'ClassPass', href: `/${land}/classpass/` }] : [])]
   : [{ label: landenLabel, href: '#landen' }, { label: 'ClassPass', href: '/guides/how-classpass-works/' }];

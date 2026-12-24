@@ -20,14 +20,14 @@ function wijzigingsdata() {
 }
 const lastmod = wijzigingsdata();
 
-// Pagina's met noindex: true horen niet in de sitemap.
+// Pagina's met noindex: true of noindex: google horen niet in de sitemap.
 function noindexPaden() {
   const paden = new Set();
   for (const f of readdirSync('src/content/pages', { recursive: true })) {
     if (!String(f).endsWith('.md')) continue;
     const tekst = readFileSync(`src/content/pages/${f}`, 'utf8');
     const pad = tekst.match(/^path: "?([^"\n]+)"?$/m)?.[1];
-    if (pad && /^noindex: true$/m.test(tekst)) paden.add(new URL(pad, 'https://flexgymguide.com').href);
+    if (pad && /^noindex: "?(true|google)"?$/m.test(tekst)) paden.add(new URL(pad, 'https://flexgymguide.com').href);
   }
   return paden;
 }

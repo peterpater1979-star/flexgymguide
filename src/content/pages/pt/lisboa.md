@@ -8,6 +8,7 @@ land: pt
 byline: "Atualizado em novembro de 2026"
 crumb: "Lisboa"
 kicker: "Guia da cidade Lisboa"
+noindex: google
 ---
 
 Não te apetece ficar preso a um só ginásio? Em Lisboa podes reservar aulas em estúdios de toda a cidade com um passe desportivo, treinar num ginásio sem fidelização ou escolher um clube premium com piscina. Vê o que te convém. Não queres fidelização nenhuma? Lê [Ginásio sem fidelização em Lisboa](/pt/ginasio-sem-fidelizacao-lisboa/).

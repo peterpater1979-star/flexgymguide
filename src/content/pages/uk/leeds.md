@@ -8,6 +8,7 @@ land: uk
 byline: "Updated November 2026"
 crumb: "Leeds"
 kicker: "City guide Leeds"
+noindex: google
 ---
 
 Leeds has a good mix on ClassPass: indoor cycling at RYDE, reformer Pilates, yoga and CrossFit, from the city centre to Chapel Allerton and Horsforth. For a gym without a contract there are The Gym Group, with 4 gyms, and PureGym, and David Lloyd and Village Gym are here too. Here's what each costs and how flexible it is. Don't want a contract? Read [Gyms without a contract in Leeds](/uk/gyms-without-contract-leeds/).

@@ -8,6 +8,7 @@ land: at
 byline: "Aktualisiert im Dezember 2026"
 crumb: "Mrs.Sporty"
 kicker: "Anbieter: Fitnessclub für Frauen"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-mrs-sporty met-img"><img src="/img/foto/mrs-sporty.webp" alt="Frauengruppe beim Training mit Kurzhanteln im Studio bei Mrs.Sporty" width="900" height="450"><span class="fotocredit">Foto: Mrs.Sporty</span></div>

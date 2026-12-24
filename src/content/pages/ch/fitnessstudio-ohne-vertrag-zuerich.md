@@ -8,6 +8,7 @@ land: ch
 byline: "Aktualisiert im Oktober 2026"
 crumb: "Fitnessstudio ohne Vertrag in Zürich"
 kicker: "Stadtguide Zürich"
+noindex: google
 ---
 
 <div class="fotobanner foto-gymketen" role="img" aria-label="Fitnessstudio"></div>
@@ -94,5 +95,4 @@ Ja. Viele trainieren in ihrem Studio und buchen ab und zu über ClassPass einen 
 <div class="knoppen">
 <a class="knop knop-rand" href="/ch/">Trainieren in der Schweiz</a>
 <a class="knop knop-rand" href="/de/sportpass-oder-mitgliedschaft/">Sportpass oder Mitgliedschaft?</a>
-<a class="knop knop-rand" href="/ch/gyms-without-contract-zurich/">In English</a>
 </div>

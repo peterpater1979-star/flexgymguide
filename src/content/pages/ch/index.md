@@ -7,6 +7,7 @@ land: ch
 byline: "Aktualisiert im November 2026"
 crumb: "Schweiz"
 kicker: "Länderguide Schweiz"
+noindex: google
 ---
 
 Keine Lust auf einen langen Vertrag in einem einzigen Studio? Mit einem Sportpass wie ClassPass trainierst du mit einem Abo in verschiedenen Studios und Gyms. Hier liest du, wie das in der Schweiz funktioniert und in welchen Städten.
@@ -238,10 +239,10 @@ Fehlt dir noch etwas? Diese Links führen dich direkt zu Traininn, dem Fitness-S
 <details class="lees-meer">
 <summary>Kündigen? Wähle deinen Anbieter</summary>
 
-- **[PureGym kündigen](/ch/puregym-kuendigen/)** · Frist und so geht's
+- **[PureGym kündigen](/ch/puregym/#kuendigen)** · Frist und so geht's
 - **[Activ Fitness kündigen](/ch/activ-fitness/#kuendigen)** · Fristen und Alternativen
 - **[myClubs kündigen](/ch/myclubs/#kuendigen)** · Fristen und Alternativen
-- **[Kieser kündigen](/ch/kieser-training-kuendigen/)** · Frist und so geht's
+- **[Kieser kündigen](/ch/kieser-training/#kuendigen)** · Frist und so geht's
 
 </details>
 

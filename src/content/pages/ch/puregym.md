@@ -7,6 +7,7 @@ land: ch
 byline: "Aktualisiert im Dezember 2026"
 crumb: "PureGym"
 kicker: "Anbieter: Fitnesskette"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-puregym" role="img" aria-label="Fitnessstudio"></div>
@@ -27,7 +28,7 @@ PureGym ist eine günstige Fitnesskette, die in der Schweiz früher basefit.swis
 
 <p class="klein">Die Preise sind je nach Standort verschieden.</p>
 
-Willst du aufhören? Lies [PureGym kündigen](/ch/puregym-kuendigen/): Frist, Verlängerung und Pause.
+Willst du aufhören? Lies [Kündigen und pausieren](#kuendigen): Frist, Verlängerung und Pause.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.puregym.swiss/">Zur Website von PureGym</a>
@@ -60,6 +61,28 @@ PureGym-Studios sind Qualitop-zertifiziert und von Krankenkassen anerkannt. Laut
 
 Dazu gibt es Zusatzangebote ab CHF 17.50 pro Monat, nur in ausgewählten Studios: Getränke, Solarium, Nutrition und Live Group Fitness.
 
+<h2 id="kuendigen">Kündigen und pausieren</h2>
+
+Du kündigst PureGym online, im Mitgliederbereich auf puregym.swiss oder in der PureGym-App. Eine mündliche Kündigung im Studio oder am Telefon ist nicht gültig.
+
+<h3>So kündigst du</h3>
+
+1. **Log dich ein** im Mitgliederbereich oder in der App.
+2. **Kündige dein Abo** spätestens 10 Tage vor Ende deiner laufenden Periode.
+3. **Warte auf die Bestätigung per E-Mail.** Erst mit dieser Bestätigung gilt deine Mitgliedschaft als gekündigt.
+
+Kannst du dich nicht einloggen? Laut den FAQ von PureGym kannst du dann per E-Mail an swiss.info@puregym.com kündigen.
+
+<h3>Fristen</h3>
+
+- **Monatsabo:** läuft laufend weiter; du kündigst spätestens 10 Tage vor Ende des laufenden Monats.
+- **Jahresabo:** 12 Monate gebunden. Kündigst du nicht spätestens 10 Tage vor Ende der Laufzeit, verlängert es sich. Die Rechnung für die Verlängerung kommt etwa 4 Wochen vorher.
+- **Ältere Jahresabos:** Für bestimmte Unlimited- und Premium-Jahresabos von vor Juni 2024 gilt eine Frist von nur einem Tag.
+
+<h3>Pausieren</h3>
+
+Mit einem Monatsabo kannst du bis zu 2 Monate pro Kalenderjahr pausieren, in der App oder im Mitgliederbereich. Die Pause beginnt beim nächsten Verlängerungsdatum. Bei Core kostet sie eine Gebühr, bei Premium ist sie gratis. Ein Jahresabo kannst du nicht pausieren.
+
 <h2 id="classpass">PureGym oder ClassPass?</h2>
 
 Trainierst du dreimal pro Woche oder öfter im selben Studio? Dann ist PureGym meistens günstiger. Willst du zwischen Yoga, Pilates, Boxen und Spinning in verschiedenen Studios wechseln oder trainierst du ein- bis dreimal pro Woche, passt ClassPass oft besser. Lies [Sportpass oder Mitgliedschaft?](/de/sportpass-oder-mitgliedschaft/)
@@ -74,7 +97,7 @@ Trainierst du dreimal pro Woche oder öfter im selben Studio? Dann ist PureGym m
 <details>
 <summary>Kann ich bei PureGym jederzeit kündigen?</summary>
 
-Beim Monatsabo ja, es läuft fortlaufend und du kannst es pausieren oder kündigen. Das Jahresabo läuft zwölf Monate. Die Schritte findest du unter [PureGym kündigen](/ch/puregym-kuendigen/).
+Beim Monatsabo ja, es läuft fortlaufend und du kannst es pausieren oder kündigen. Das Jahresabo läuft zwölf Monate. Die Schritte findest du unter [Kündigen und pausieren](#kuendigen).
 </details>
 
 <details>

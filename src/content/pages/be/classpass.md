@@ -8,6 +8,7 @@ land: be
 byline: "Bijgewerkt in december 2026"
 crumb: "ClassPass"
 kicker: "Sportpas"
+noindex: google
 ---
 
 <div class="fotobanner smal foto-classpass-cycling_02 met-img"><img src="/img/foto/classpass-cycling_02.webp" alt="Spinningles" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>

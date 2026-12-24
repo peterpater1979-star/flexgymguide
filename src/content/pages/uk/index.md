@@ -413,11 +413,11 @@ Missing something? Most links take you straight to Traininn, the fitness shop of
 - **[Cancel David Lloyd](/uk/david-lloyd/#cancel)** · notice period and alternatives
 - **[Cancel Village Gym](/uk/cancel-village-gym/)** · notice period and alternatives
 - **[Cancel Virgin Active](/uk/virgin-active/#cancel)** · notice period and alternatives
-- **[Cancel Nuffield Health](/uk/cancel-nuffield-health/)** · how to cancel and notice period
-- **[Cancel Snap Fitness](/uk/cancel-snap-fitness/)** · how to cancel and notice period
-- **[Cancel Jetts](/uk/cancel-jetts/)** · how to cancel and notice period
-- **[Cancel F45 Training](/uk/cancel-f45/)** · how to cancel and notice period
-- **[Cancel Freedom Leisure](/uk/cancel-freedom-leisure/)** · how to cancel and notice period
+- **[Cancel Nuffield Health](/uk/nuffield-health/#cancel)** · how to cancel and notice period
+- **[Cancel Snap Fitness](/uk/snap-fitness/#cancel)** · how to cancel and notice period
+- **[Cancel Jetts](/uk/jetts/#cancel)** · how to cancel and notice period
+- **[Cancel F45 Training](/uk/f45/#cancel)** · how to cancel and notice period
+- **[Cancel Freedom Leisure](/uk/freedom-leisure/#cancel)** · how to cancel and notice period
 
 </details>
 
