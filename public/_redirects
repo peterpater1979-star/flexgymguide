@@ -1216,3 +1216,23 @@ https://www.flexgymguide.com/*  https://flexgymguide.com/:splat  301!
 /ch/kieser-training-kuendigen/  /ch/kieser-training/  301
 /ch/puregym-kuendigen/  /ch/puregym/  301
 /ch/gyms-without-contract-zurich/  /ch/fitnessstudio-ohne-vertrag-zuerich/  301
+
+# Decathlon Belgie via Odyssey/glp8.net (si=23694, li=2011499, media 442019), deeplink van Peter 24 dec 2026. ws = label fgg-be-[pagina]-[product] via ?ws= op de link; zonder parameter lege ws. dl = pad op decathlon.be (zonder voorafgaande slash). Paden gecontroleerd op decathlon.be 24-12-2026 (links uit de eigen navigatie).
+/go/decathlon-be/  ws=:ws  https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=:ws&dl=nl  302
+/go/decathlon-be/            https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=&dl=nl  302
+/go/decathlon-be-sportkleding-dames/  ws=:ws  https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=:ws&dl=nl%2Fdames%2Fkledij  302
+/go/decathlon-be-sportkleding-dames/            https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=&dl=nl%2Fdames%2Fkledij  302
+/go/decathlon-be-sportkleding-heren/  ws=:ws  https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=:ws&dl=nl%2Fheren%2Fkledij  302
+/go/decathlon-be-sportkleding-heren/            https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=&dl=nl%2Fheren%2Fkledij  302
+/go/decathlon-be-sportschoenen-dames/  ws=:ws  https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=:ws&dl=nl%2Fdames%2Fschoenen  302
+/go/decathlon-be-sportschoenen-dames/            https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=&dl=nl%2Fdames%2Fschoenen  302
+/go/decathlon-be-sportschoenen-heren/  ws=:ws  https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=:ws&dl=nl%2Fheren%2Fschoenen  302
+/go/decathlon-be-sportschoenen-heren/            https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=&dl=nl%2Fheren%2Fschoenen  302
+/go/decathlon-be-flessen/  ws=:ws  https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=:ws&dl=nl%2Faccessoires%2Fwaterfles-en-hydratatie  302
+/go/decathlon-be-flessen/            https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=&dl=nl%2Faccessoires%2Fwaterfles-en-hydratatie  302
+/go/decathlon-be-sporthanddoeken/  ws=:ws  https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=:ws&dl=nl%2Faccessoires%2Fhanddoeken  302
+/go/decathlon-be-sporthanddoeken/            https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=&dl=nl%2Faccessoires%2Fhanddoeken  302
+/go/decathlon-be-yogasokken/  ws=:ws  https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=:ws&dl=nl%2Falle-sporten%2Fyoga%2Fyogasokken-dames  302
+/go/decathlon-be-yogasokken/            https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=&dl=nl%2Falle-sporten%2Fyoga%2Fyogasokken-dames  302
+/go/decathlon-be-hangslot/  ws=:ws  https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=:ws&dl=nl%2Fp%2Fstevig-cijferhangslot-voor-backpacken-travel-tsa-zwart%2F123706%2Fc1m8577798  302
+/go/decathlon-be-hangslot/            https://glp8.net/c/?si=23694&li=2011499&wi=442019&ws=&dl=nl%2Fp%2Fstevig-cijferhangslot-voor-backpacken-travel-tsa-zwart%2F123706%2Fc1m8577798  302
