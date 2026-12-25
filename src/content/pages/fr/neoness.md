@@ -5,14 +5,22 @@ path: "/fr/neoness/"
 description: "Prix Neoness : Access 29,99 € et Prime 34,99 € toutes les 4 semaines avec engagement, Prime sans engagement 44,99 €. Frais, pause et résiliation."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Neoness"
 kicker: "Fournisseur : salle de sport"
 ---
 
-<div class="fotobanner smal met-img h340" style="--pos: center 30%"><img src="/img/foto/neoness-vrouw-latrekmachine.webp" alt="Femme à la machine de tirage dans une salle de sport" width="1000" height="667"><span class="fotocredit">Photo : Alexa Popovich</span></div>
+<div class="intro-foto">
+
+<div class="fotobanner met-img h340" style="--pos: center 30%"><img src="/img/foto/neoness-vrouw-latrekmachine.webp" alt="Femme à la machine de tirage dans une salle de sport" width="1000" height="667"><span class="fotocredit">Photo : Alexa Popovich</span></div>
+
+<div class="intro-tekst">
 
 Neoness est une chaîne de salles de sport à petit prix, avec plus de 30 clubs, surtout à Paris et autour, et aussi à Lyon, Marseille, Aix-en-Provence et près de Nîmes. Avec ton abonnement, tu as accès à environ 270 clubs du réseau Neoness et Keepcool. Tu choisis entre trois formules : Access, Prime et Platinum, avec engagement. Prime existe aussi sans engagement, à prendre directement au club.
+
+</div>
+
+</div>
 
 <h2 id="resume">En bref</h2>
 
@@ -44,7 +52,7 @@ Neoness est une chaîne de salles de sport à petit prix, avec plus de 30 clubs,
 - **Frais :** 49 € de frais d’adhésion pour toutes les formules, plus 9,90 € par an pour l’entretien.
 - **Access ou Prime ?** Pour 5 € de plus toutes les 4 semaines, Prime ajoute les cours collectifs illimités, la carte duo et la pause vacances. Avec Access, tu ne peux pas mettre ton abonnement en pause.
 
-<p class="klein">Prix affichés sur neoness.fr en novembre 2026, sans les offres temporaires.</p>
+<p class="klein">Prix affichés sur neoness.fr en décembre 2026, sans les offres temporaires.</p>
 
 <h2 id="villes">Dans quelles villes ?</h2>
 
@@ -54,7 +62,7 @@ Neoness a plus de 30 clubs, surtout à Paris et autour :
 <li><a href="/fr/paris/"><strong>Paris</strong></a> <span class="klein">19 clubs, et Boulogne-Billancourt, La Défense, Asnières (2), Colombes, Ivry-sur-Seine, Kremlin-Villejuif et Fontenay-sous-Bois</span></li>
 <li><a href="/fr/lyon/"><strong>Lyon</strong></a> <span class="klein">Part-Dieu et Mairie du 8e</span></li>
 <li><a href="/fr/marseille/"><strong>Marseille</strong></a> <span class="klein">Vieux-Port</span></li>
-<li><a href="/fr/aix-en-provence/"><strong>Aix-en-Provence</strong></a></li>
+<li><a href="/fr/aix-en-provence/"><strong>Aix-en-Provence</strong></a> <span class="klein">Avenue du Club Hippique</span></li>
 <li><a href="/fr/nimes/"><strong>Nîmes</strong></a> <span class="klein">Marguerittes</span></li>
 </ul>
 
@@ -137,10 +145,10 @@ Avec engagement, Access coûte 29,99 € et Prime 34,99 € toutes les 4 semaine
 
 </details>
 
-<details>
+<details id="keepcool">
 <summary>Peut-on aller dans les salles Keepcool avec Neoness ?</summary>
 
-Oui. Ton abonnement donne accès à environ 270 clubs du réseau Neoness et Keepcool.
+Oui. Les trois formules (Access, Prime et Platinum) donnent accès à environ 270 clubs du réseau Neoness et Keepcool. Tu entres avec le badge virtuel dans l’appli, et cela marche aussi dans l’autre sens : un abonné Keepcool peut venir chez Neoness. Lis [Tout sur Keepcool](/fr/keepcool/).
 
 </details>
 

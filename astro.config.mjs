@@ -33,7 +33,7 @@ function noindexPaden() {
 }
 const zonderIndex = noindexPaden();
 
-// Actie van Fitness First DE: src/data/fitness-first-actie.json (tekst + einddatum). Vervangt <div data-ff-actie></div> door een infoblok,
+// Actie van Fitness First DE: src/data/fitness-first-actie.json (tekst + einddatum). Vervangt <div data-ff-actie></div> door een infoblok (tegels), <div data-ff-actie="pagina"></div> door infoblok + banner,
 // of haalt de marker weg als er geen actie is of de einddatum (laatste dag, Europe/Berlin) voorbij is. Werkt bij elke build.
 function fitnessFirstActie() {
   const { tekst = '', einddatum = '' } = JSON.parse(readFileSync('src/data/fitness-first-actie.json', 'utf8'));
@@ -43,9 +43,11 @@ function fitnessFirstActie() {
   const info = actief ? `<div class="infoblok kort actie"><p class="proef"><span aria-hidden="true">✓</span> ${esc(tekst.trim())}</p></div>` : '';
   const banner = actief ? `<figure class="banner-pub banner-pub-336"><figcaption>Anzeige</figcaption><a href="/go/fitness-first-de-actie-banner/?clickref=fgg-de-fitness-first-actie" rel="sponsored nofollow noopener" target="_blank"><img src="https://www.awin1.com/cshow.php?s=4534363&v=15968&q=376982&r=371173" width="336" height="280" loading="lazy" onerror="this.closest('figure').hidden=true" alt="Fitness First Aktion"></a></figure>` : '';
   // Infoblok en banner staan naast elkaar (pc) of onder elkaar (mobiel).
+  // Op de tegels (/de/ en stadspagina's) alleen het infoblok; de banner staat alleen op /de/fitness-first/ (marker met "pagina").
   const html = actief ? `<div class="met-banner">${info}${banner}</div>` : '';
+  const htmlTegel = actief ? info : '';
   const walk = (node) => {
-    if (node.type === 'raw') node.value = node.value.replaceAll('<div data-ff-actie></div>', html).replaceAll('<div data-ff-banner></div>', '');
+    if (node.type === 'raw') node.value = node.value.replaceAll('<div data-ff-actie="pagina"></div>', html).replaceAll('<div data-ff-actie></div>', htmlTegel).replaceAll('<div data-ff-banner></div>', '');
     node.children?.forEach(walk);
   };
   return (tree) => walk(tree);
