@@ -55,6 +55,7 @@ Keepcool est une chaîne française de salles de sport, avec plus de 270 salles 
 - **Cours en vidéo** à suivre dans la salle ou à la maison
 - **Coaching individuel** en plus, dès 45 € la séance
 - **Réserver :** tu réserves ta place en Small Group dans l’appli Keepcool ou par téléphone auprès de ton club.
+- **Réseau Neoness-Keepcool :** avec un abonnement Neoness, tu peux aussi aller dans les salles Keepcool, et inversement, avec le badge virtuel dans l’appli. Lis [Tout sur Neoness](/fr/neoness/).
 - **Carte duo (Prime) :** ton invité vient s’entraîner avec toi, pas sans toi.
 
 <h2 id="villes">Dans quelles villes ?</h2>
@@ -174,6 +175,13 @@ Dès 29,99 € toutes les 4 semaines avec engagement d’un an, ou 44,99 € san
 <summary>Puis-je essayer Keepcool gratuitement ?</summary>
 
 Oui. Tu peux faire une séance d’essai gratuite par an, dans la salle de ton choix, avec un coach.
+
+</details>
+
+<details>
+<summary>Peut-on aller dans les salles Neoness avec un abonnement Keepcool ?</summary>
+
+Oui. Keepcool et Neoness font partie du même réseau, et ton abonnement te donne accès aux salles des deux enseignes. Tu entres avec le badge virtuel dans l’appli. Lis aussi [Tout sur Neoness](/fr/neoness/).
 
 </details>
 
