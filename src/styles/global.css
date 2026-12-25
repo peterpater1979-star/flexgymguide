@@ -47,8 +47,8 @@ main { padding-top: 0; }
 .kolommen { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 1.5rem 0; }
 .kolommen > .kaart:only-child { max-width: 26rem; }
 @media (min-width: 720px) { .kolommen.drie { grid-template-columns: repeat(3, 1fr); } }
-@media (min-width: 640px) { .kolommen.vier { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1000px) { .kolommen.vier { grid-template-columns: repeat(4, 1fr); } .kolommen.vier > .breed { grid-column: span 3; } .kolommen.vier > .breed2 { grid-column: span 2; } }
+@media (min-width: 640px) { .kolommen.vier { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .kolommen.vier { grid-template-columns: repeat(4, minmax(0, 1fr)); } .kolommen.vier > .breed { grid-column: span 3; } .kolommen.vier > .breed2 { grid-column: span 2; } }
 .kaart.klein-blok { font-size: .95rem; }
 .kolom > :first-child { margin-top: 0; }
 .kaart { background: var(--white); border-radius: var(--radius); padding: 1.75rem; box-shadow: var(--shadow); }
@@ -304,6 +304,9 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
   .met-banner { display: grid; grid-template-columns: minmax(0, 1fr) 336px; align-items: start; }
   .met-banner > .banner-pub { margin: 0; }
 }
+/* In een tegel (smalle kolom): altijd onder elkaar, banner schaalt mee */
+.kolommen .met-banner { display: flex; flex-direction: column; margin: 1rem 0 0; min-width: 0; }
+.kolommen .met-banner > .banner-pub { margin: .75rem 0 0; max-width: 100%; }
 .tips-banner { display: flex; flex-direction: column; }
 .tips-banner > .banner-pub { order: -1; }
 @media (min-width: 900px) {
