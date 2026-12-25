@@ -145,7 +145,7 @@ Avec engagement, Access coûte 29,99 € et Prime 34,99 € toutes les 4 semaine
 
 </details>
 
-<details>
+<details id="keepcool">
 <summary>Peut-on aller dans les salles Keepcool avec Neoness ?</summary>
 
 Oui. Les trois formules (Access, Prime et Platinum) donnent accès à environ 270 clubs du réseau Neoness et Keepcool. Tu entres avec le badge virtuel dans l’appli, et cela marche aussi dans l’autre sens : un abonné Keepcool peut venir chez Neoness. Lis [Tout sur Keepcool](/fr/keepcool/).

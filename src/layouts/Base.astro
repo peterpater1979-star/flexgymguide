@@ -88,6 +88,8 @@ const cfToken = 'd03672559fa34150b63595ef88767899';
       const naarAnker = () => {
         const doel = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
         if (!doel) return;
+        // Een uitklapblok (<details id="…">) gaat open als je er via een anker naartoe linkt.
+        if (doel.tagName === 'DETAILS') doel.open = true;
         let n = 0, stop = false;
         const zelf = () => { stop = true; };
         ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach((e) => addEventListener(e, zelf, { once: true, passive: true }));
