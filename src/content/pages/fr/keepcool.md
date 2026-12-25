@@ -5,7 +5,7 @@ path: "/fr/keepcool/"
 description: "Tarifs Keepcool : dès 29,99 € toutes les 4 semaines avec engagement d’un an, 44,99 € sans engagement. Frais, formules, séance d’essai et villes."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Keepcool"
 kicker: "Fournisseur : salle de sport"
 zoekwoorden: "Keep Cool, Keepcool tarif"
@@ -40,13 +40,13 @@ Keepcool est une chaîne française de salles de sport, avec plus de 270 salles 
 | **Access** | 29,99 € toutes les 4 semaines, accès à toutes les salles et vidéos | 52 semaines |
 | **Prime** | 34,99 € toutes les 4 semaines, avec Small Groups illimités, carte duo et pause vacances | 56 semaines |
 | **Sans engagement** | 44,99 € toutes les 4 semaines | Aucun |
-| **Platinium** | 159,20 € par mois, tout Prime plus une séance de coaching individuel par semaine | 6 mois |
+| **Platinium** | 199 € par mois, tout Prime plus une séance de coaching individuel par semaine | 6 mois |
 
 - **Selon la zone :** Access et Prime coûtent jusqu’à 5 € de plus dans certaines villes.
 - **Frais :** 39 € de frais d’inscription, plus 9,90 € par an pour l’entretien.
 - **Access ou Prime ?** Pour 5 € de plus, Prime ajoute les Small Groups illimités, la carte duo (un invité le vendredi, le samedi et pendant les vacances scolaires) et la pause vacances jusqu’à 30 jours.
 
-<p class="klein">Prix affichés sur keepcool.fr en novembre 2026, sans les offres temporaires.</p>
+<p class="klein">Prix affichés sur keepcool.fr en décembre 2026, sans les offres temporaires.</p>
 
 <h2 id="salles">Ce que tu trouves dans les salles</h2>
 

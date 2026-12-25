@@ -5,7 +5,7 @@ path: "/fr/neoness/"
 description: "Prix Neoness : Access 29,99 € et Prime 34,99 € toutes les 4 semaines avec engagement, Prime sans engagement 44,99 €. Frais, pause et résiliation."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Neoness"
 kicker: "Fournisseur : salle de sport"
 ---
@@ -44,7 +44,7 @@ Neoness est une chaîne de salles de sport à petit prix, avec plus de 30 clubs,
 - **Frais :** 49 € de frais d’adhésion pour toutes les formules, plus 9,90 € par an pour l’entretien.
 - **Access ou Prime ?** Pour 5 € de plus toutes les 4 semaines, Prime ajoute les cours collectifs illimités, la carte duo et la pause vacances. Avec Access, tu ne peux pas mettre ton abonnement en pause.
 
-<p class="klein">Prix affichés sur neoness.fr en novembre 2026, sans les offres temporaires.</p>
+<p class="klein">Prix affichés sur neoness.fr en décembre 2026, sans les offres temporaires.</p>
 
 <h2 id="villes">Dans quelles villes ?</h2>
 
