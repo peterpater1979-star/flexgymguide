@@ -342,7 +342,7 @@ Oui. Keepcool et Neoness font partie du même réseau, et ton abonnement te donn
 <details>
 <summary>Keepcool est-il sur ClassPass ?</summary>
 
-Certaines salles Keepcool sont sur ClassPass, par exemple à Puteaux, à Marseille (5e et Rabatau) et à Plan de Campagne. Les salles qui participent en ce moment sont dans l’app ClassPass.
+Certaines salles Keepcool sont sur ClassPass, par exemple à Puteaux, à Marseille (5e et Rabatau) et à Plan de Campagne. Les salles qui participent en ce moment sont dans l’app ClassPass. Lis [Tout sur ClassPass](/fr/classpass/).
 
 </details>
 
