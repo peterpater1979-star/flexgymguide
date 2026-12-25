@@ -60,33 +60,16 @@ Keepcool est une chaîne française de salles de sport, avec plus de 270 salles 
 
 <h2 id="villes">Dans quelles villes ?</h2>
 
-Selon la liste de keepcool.fr (décembre 2026), il y a 246 salles Keepcool, dans plus de 170 villes, en France métropolitaine, en outre-mer et à Bruxelles. Voici où elles se trouvent, les villes avec le plus de salles en premier :
+Selon la liste de keepcool.fr (décembre 2026), il y a 246 salles Keepcool, dans plus de 170 villes, en France métropolitaine, en outre-mer et à Bruxelles. Voici où elles se trouvent, par ordre alphabétique :
 
 <details class="meer-steden">
 <summary>Voir toutes les villes et les salles</summary>
 
 <ul class="stedenlijst">
-<li><a href="/fr/marseille/"><strong>Marseille</strong></a> <span class="klein">11 salles : 5e, Castellane, Château-Gombert, Chutes Lavie, Cinq Avenues, Cours Julien, Joliette, La Valentine, Les Olives, Rabatau, Sainte-Anne</span></li>
-<li><a href="/fr/paris/"><strong>Paris</strong></a> <span class="klein">8 salles : 14e Denfert-Rochereau, 15e Convention, 18e Marcadet, 2e Cléry, 4e Bastille, 5e Saint-Germain, 8e Monceau, 9e Châteaudun</span></li>
-<li><a href="/fr/lyon/"><strong>Lyon</strong></a> <span class="klein">7 salles : 2e Confluence, 3e Félix Faure, 3e Montchat, 8e, 9e Vaise, Part-Dieu, Sky56</span></li>
-<li><a href="/fr/nantes/"><strong>Nantes</strong></a> <span class="klein">7 salles : Beaujoire, Centre Hôtel-Dieu, Centre Saint-Mihiel, Jules Verne, Pôle Sud, Ragon, Route de Vannes</span></li>
-<li><a href="/fr/aix-en-provence/"><strong>Aix-en-Provence</strong></a> <span class="klein">5 salles : Centre, La Duranne, La Pioline, Les Milles, Rotonde</span></li>
-<li><strong>Nancy</strong> <span class="klein">4 salles : Artem, Centre Commanderie, Essey, Gare</span></li>
-<li><a href="/fr/nice/"><strong>Nice</strong></a> <span class="klein">4 salles : Etoile, Garibaldi, Gorbella, Promenade</span></li>
-<li><a href="/fr/avignon/"><strong>Avignon</strong></a> <span class="klein">3 salles : Fontcouverte, le Pontet, Les Angles</span></li>
-<li><a href="/fr/brest/"><strong>Brest</strong></a> <span class="klein">3 salles : Guipavas, Plouzané, Port</span></li>
-<li><a href="/fr/lille/"><strong>Lille</strong></a> <span class="klein">3 salles : Lille, Centre, Solferino</span></li>
-<li><strong>Metz</strong> <span class="klein">3 salles : Gare, Saint Julien, Sud</span></li>
-<li><a href="/fr/nimes/"><strong>Nîmes</strong></a> <span class="klein">3 salles : Centre, Mas Carbonnel, Ouest</span></li>
-<li><a href="/fr/strasbourg/"><strong>Strasbourg</strong></a> <span class="klein">3 salles : Cathédrale, Homme de Fer, Les Halles</span></li>
-<li><a href="/fr/toulouse/"><strong>Toulouse</strong></a> <span class="klein">3 salles : Atlanta, Capitole, Matabiau</span></li>
-<li><a href="/fr/dijon/"><strong>Dijon</strong></a> <span class="klein">2 salles : Quetigny, Valmy</span></li>
-<li><strong>Grenoble</strong> <span class="klein">2 salles : Comboire, Saint-Martin-D’Hères</span></li>
-<li><a href="/fr/orleans/"><strong>Orléans</strong></a> <span class="klein">2 salles : Centre, Fleury-les-Aubrais</span></li>
-<li><a href="/fr/saint-etienne/"><strong>Saint-Étienne</strong></a> <span class="klein">2 salles : Saint-Étienne, La Fouillouse</span></li>
 <li><strong>Abbeville</strong> <span class="klein">1 salle</span></li>
 <li><strong>Agde</strong> <span class="klein">1 salle</span></li>
 <li><strong>Agen - Boé</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/aix-en-provence/"><strong>Aix-en-Provence</strong></a> <span class="klein">5 salles : Centre, La Duranne, La Pioline, Les Milles, Rotonde</span></li>
 <li><strong>Aix-les-Bains</strong> <span class="klein">1 salle</span></li>
 <li><strong>Albi</strong> <span class="klein">1 salle</span></li>
 <li><strong>Alès</strong> <span class="klein">1 salle</span></li>
@@ -100,18 +83,20 @@ Selon la liste de keepcool.fr (décembre 2026), il y a 246 salles Keepcool, dans
 <li><strong>Arles Fourchon</strong> <span class="klein">1 salle</span></li>
 <li><strong>Aubagne</strong> <span class="klein">1 salle</span></li>
 <li><strong>Aubenas</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/avignon/"><strong>Avignon</strong></a> <span class="klein">3 salles : Fontcouverte, le Pontet, Les Angles</span></li>
 <li><strong>Bagnols-sur-Cèze</strong> <span class="klein">1 salle</span></li>
 <li><strong>Barentin</strong> <span class="klein">1 salle</span></li>
 <li><strong>Beaune</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/beziers/"><strong>Béziers</strong></a> <span class="klein">1 salle</span></li>
 <li><strong>Bollène</strong> <span class="klein">1 salle</span></li>
 <li><a href="/fr/bordeaux/"><strong>Bordeaux</strong></a> <span class="klein">1 salle (Centre Parlement)</span></li>
 <li><strong>Bourg-en-Bresse</strong> <span class="klein">1 salle</span></li>
 <li><strong>Bourges</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/brest/"><strong>Brest</strong></a> <span class="klein">3 salles : Guipavas, Plouzané, Port</span></li>
 <li><strong>Briancon</strong> <span class="klein">1 salle</span></li>
 <li><strong>Brignoles</strong> <span class="klein">1 salle</span></li>
 <li><strong>Bron</strong> <span class="klein">1 salle</span></li>
 <li><strong>Bruxelles Toison D’Or</strong> <span class="klein">1 salle</span></li>
-<li><a href="/fr/beziers/"><strong>Béziers</strong></a> <span class="klein">1 salle</span></li>
 <li><strong>Cagnes-Sur-Mer</strong> <span class="klein">1 salle</span></li>
 <li><strong>Cahors</strong> <span class="klein">1 salle</span></li>
 <li><strong>Callian</strong> <span class="klein">1 salle</span></li>
@@ -120,8 +105,8 @@ Selon la liste de keepcool.fr (décembre 2026), il y a 246 salles Keepcool, dans
 <li><strong>Cazères</strong> <span class="klein">1 salle</span></li>
 <li><strong>Cenon</strong> <span class="klein">1 salle</span></li>
 <li><strong>Cesson Viasilva</strong> <span class="klein">1 salle</span></li>
-<li><strong>Chambray-lès-Tours</strong> <span class="klein">1 salle</span></li>
 <li><strong>Chambéry</strong> <span class="klein">1 salle (Centre)</span></li>
+<li><strong>Chambray-lès-Tours</strong> <span class="klein">1 salle</span></li>
 <li><strong>Champigny-sur-Marne</strong> <span class="klein">1 salle</span></li>
 <li><strong>Chartres</strong> <span class="klein">1 salle</span></li>
 <li><strong>Choisy-le-Roi</strong> <span class="klein">1 salle</span></li>
@@ -133,6 +118,7 @@ Selon la liste de keepcool.fr (décembre 2026), il y a 246 salles Keepcool, dans
 <li><strong>Cournon</strong> <span class="klein">1 salle</span></li>
 <li><strong>Craponne</strong> <span class="klein">1 salle</span></li>
 <li><strong>Crolles</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/dijon/"><strong>Dijon</strong></a> <span class="klein">2 salles : Quetigny, Valmy</span></li>
 <li><strong>Draguignan</strong> <span class="klein">1 salle</span></li>
 <li><strong>Dreux</strong> <span class="klein">1 salle</span></li>
 <li><strong>Eragny</strong> <span class="klein">1 salle</span></li>
@@ -144,6 +130,7 @@ Selon la liste de keepcool.fr (décembre 2026), il y a 246 salles Keepcool, dans
 <li><strong>Fréjus La Palud</strong> <span class="klein">1 salle</span></li>
 <li><strong>Gap</strong> <span class="klein">1 salle</span></li>
 <li><strong>Gennevilliers</strong> <span class="klein">1 salle</span></li>
+<li><strong>Grenoble</strong> <span class="klein">2 salles : Comboire, Saint-Martin-D’Hères</span></li>
 <li><strong>Guilers</strong> <span class="klein">1 salle</span></li>
 <li><strong>Haguenau</strong> <span class="klein">1 salle</span></li>
 <li><strong>Houssen</strong> <span class="klein">1 salle</span></li>
@@ -151,6 +138,8 @@ Selon la liste de keepcool.fr (décembre 2026), il y a 246 salles Keepcool, dans
 <li><strong>Istres</strong> <span class="klein">1 salle</span></li>
 <li><strong>La Brède</strong> <span class="klein">1 salle</span></li>
 <li><strong>La Chapelle Sur Erdre</strong> <span class="klein">1 salle</span></li>
+<li><strong>La Martinique</strong> <span class="klein">3 salles : Ducos, Fort-de-France, Robert Creolis</span></li>
+<li><strong>La Réunion</strong> <span class="klein">10 salles : Le Tampon, Quartier-Francais, Saint-Benoit, Sainte-Clotilde, Sainte-Marie Duparc, Saint-Gilles-Éperon, Saint-Joseph, Saint-Leu, Saint-Louis, Saint-Pierre</span></li>
 <li><a href="/fr/la-rochelle/"><strong>La Rochelle</strong></a> <span class="klein">1 salle</span></li>
 <li><strong>La Teste</strong> <span class="klein">1 salle</span></li>
 <li><strong>La Valette</strong> <span class="klein">1 salle</span></li>
@@ -166,32 +155,42 @@ Selon la liste de keepcool.fr (décembre 2026), il y a 246 salles Keepcool, dans
 <li><strong>Les Clayes-sous-Bois</strong> <span class="klein">1 salle</span></li>
 <li><strong>Lesneven</strong> <span class="klein">1 salle</span></li>
 <li><strong>Levallois</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/lille/"><strong>Lille</strong></a> <span class="klein">3 salles : Lille, Centre, Solferino</span></li>
 <li><strong>Lingolsheim</strong> <span class="klein">1 salle</span></li>
 <li><a href="/fr/lorient/"><strong>Lorient</strong></a> <span class="klein">1 salle</span></li>
+<li><a href="/fr/lyon/"><strong>Lyon</strong></a> <span class="klein">7 salles : 2e Confluence, 3e Félix Faure, 3e Montchat, 8e, 9e Vaise, Part-Dieu, Sky56</span></li>
+<li><strong>Mâcon Nord</strong> <span class="klein">1 salle</span></li>
 <li><strong>Malakoff</strong> <span class="klein">1 salle</span></li>
 <li><strong>Manosque</strong> <span class="klein">1 salle</span></li>
 <li><strong>Mantes-La-Ville</strong> <span class="klein">1 salle</span></li>
 <li><strong>Marly-Le-Roi</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/marseille/"><strong>Marseille</strong></a> <span class="klein">11 salles : 5e, Castellane, Château-Gombert, Chutes Lavie, Cinq Avenues, Cours Julien, Joliette, La Valentine, Les Olives, Rabatau, Sainte-Anne</span></li>
 <li><strong>Merignac Capeyron</strong> <span class="klein">1 salle</span></li>
-<li><strong>Mont Saint Aignan</strong> <span class="klein">1 salle</span></li>
+<li><strong>Metz</strong> <span class="klein">3 salles : Gare, Saint Julien, Sud</span></li>
 <li><strong>Mont-de-Marsan</strong> <span class="klein">1 salle</span></li>
+<li><strong>Mont Saint Aignan</strong> <span class="klein">1 salle</span></li>
 <li><strong>Montauban</strong> <span class="klein">1 salle</span></li>
 <li><strong>Montbrison</strong> <span class="klein">1 salle</span></li>
+<li><strong>Montélimar</strong> <span class="klein">1 salle</span></li>
 <li><a href="/fr/montpellier/"><strong>Montpellier</strong></a> <span class="klein">1 salle (Euromédecine)</span></li>
 <li><strong>Montrouge</strong> <span class="klein">1 salle</span></li>
-<li><strong>Montélimar</strong> <span class="klein">1 salle</span></li>
 <li><strong>Mulhouse Wittenheim</strong> <span class="klein">1 salle</span></li>
-<li><strong>Mâcon Nord</strong> <span class="klein">1 salle</span></li>
+<li><strong>Nancy</strong> <span class="klein">4 salles : Artem, Centre Commanderie, Essey, Gare</span></li>
+<li><a href="/fr/nantes/"><strong>Nantes</strong></a> <span class="klein">7 salles : Beaujoire, Centre Hôtel-Dieu, Centre Saint-Mihiel, Jules Verne, Pôle Sud, Ragon, Route de Vannes</span></li>
 <li><strong>Narbonne</strong> <span class="klein">1 salle</span></li>
 <li><strong>Nemours</strong> <span class="klein">1 salle</span></li>
 <li><strong>Neudorf</strong> <span class="klein">1 salle</span></li>
 <li><strong>Neudorf Ribeauvillé</strong> <span class="klein">1 salle</span></li>
 <li><strong>Nevers</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/nice/"><strong>Nice</strong></a> <span class="klein">4 salles : Etoile, Garibaldi, Gorbella, Promenade</span></li>
+<li><a href="/fr/nimes/"><strong>Nîmes</strong></a> <span class="klein">3 salles : Centre, Mas Carbonnel, Ouest</span></li>
 <li><strong>Niort</strong> <span class="klein">1 salle</span></li>
 <li><strong>Nort-sur-Erdre</strong> <span class="klein">1 salle</span></li>
 <li><strong>Obernai</strong> <span class="klein">1 salle</span></li>
 <li><strong>Orange</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/orleans/"><strong>Orléans</strong></a> <span class="klein">2 salles : Centre, Fleury-les-Aubrais</span></li>
 <li><strong>Pamiers</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/paris/"><strong>Paris</strong></a> <span class="klein">8 salles : 14e Denfert-Rochereau, 15e Convention, 18e Marcadet, 2e Cléry, 4e Bastille, 5e Saint-Germain, 8e Monceau, 9e Châteaudun</span></li>
 <li><strong>Pau</strong> <span class="klein">1 salle</span></li>
 <li><strong>Perigueux</strong> <span class="klein">1 salle</span></li>
 <li><strong>Perpignan</strong> <span class="klein">1 salle (Château Roussillon)</span></li>
@@ -215,6 +214,7 @@ Selon la liste de keepcool.fr (décembre 2026), il y a 246 salles Keepcool, dans
 <li><strong>Rousset Peynier</strong> <span class="klein">1 salle</span></li>
 <li><strong>Saint-André-de-Cubzac</strong> <span class="klein">1 salle</span></li>
 <li><strong>Saint-Cyprien</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/saint-etienne/"><strong>Saint-Étienne</strong></a> <span class="klein">2 salles : Saint-Étienne, La Fouillouse</span></li>
 <li><strong>Saint-Germain-en-Laye</strong> <span class="klein">1 salle</span></li>
 <li><strong>Saint-Maximin-la-Sainte-Baume</strong> <span class="klein">1 salle</span></li>
 <li><strong>Saint-Médard-en-Jalles</strong> <span class="klein">1 salle</span></li>
@@ -230,8 +230,10 @@ Selon la liste de keepcool.fr (décembre 2026), il y a 246 salles Keepcool, dans
 <li><strong>Sens</strong> <span class="klein">1 salle</span></li>
 <li><strong>Sorbiers</strong> <span class="klein">1 salle</span></li>
 <li><strong>Souffelweyersheim</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/strasbourg/"><strong>Strasbourg</strong></a> <span class="klein">3 salles : Cathédrale, Homme de Fer, Les Halles</span></li>
 <li><strong>Tarbes</strong> <span class="klein">1 salle</span></li>
 <li><strong>Thionville</strong> <span class="klein">1 salle</span></li>
+<li><a href="/fr/toulouse/"><strong>Toulouse</strong></a> <span class="klein">3 salles : Atlanta, Capitole, Matabiau</span></li>
 <li><strong>Trégueux - Saint-Brieuc</strong> <span class="klein">1 salle</span></li>
 <li><strong>Uzès</strong> <span class="klein">1 salle</span></li>
 <li><strong>Valenciennes</strong> <span class="klein">1 salle</span></li>
@@ -242,8 +244,6 @@ Selon la liste de keepcool.fr (décembre 2026), il y a 246 salles Keepcool, dans
 <li><strong>Villeneuve D’Ascq</strong> <span class="klein">1 salle</span></li>
 <li><strong>Villeurbanne - Charpennes</strong> <span class="klein">1 salle</span></li>
 <li><strong>Vitrolles</strong> <span class="klein">1 salle</span></li>
-<li><strong>La Martinique</strong> <span class="klein">3 salles : Ducos, Fort-de-France, Robert Creolis</span></li>
-<li><strong>La Réunion</strong> <span class="klein">10 salles : Le Tampon, Quartier-Francais, Saint-Benoit, Sainte-Clotilde, Sainte-Marie Duparc, Saint-Gilles-Éperon, Saint-Joseph, Saint-Leu, Saint-Louis, Saint-Pierre</span></li>
 </ul>
 
 </details>
