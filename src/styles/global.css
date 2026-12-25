@@ -507,8 +507,8 @@ footer :focus-visible { outline-color: #fff; }
 .intro-foto { margin: 0 0 1.5rem; }
 .intro-foto > .fotobanner { margin: 0 0 1rem; }
 @media (min-width: 900px) {
-  .intro-foto { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 42%); gap: 2rem; align-items: stretch; }
-  .intro-foto > .fotobanner { grid-column: 2; grid-row: 1; margin: 0; height: auto; min-height: 280px; }
-  .intro-foto > .intro-tekst { grid-column: 1; grid-row: 1; align-self: center; }
+  .intro-foto { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 34%); gap: 2.5rem; align-items: center; }
+  .intro-foto > .fotobanner { grid-column: 2; grid-row: 1; margin: 0; height: auto; aspect-ratio: 3 / 2; }
+  .intro-foto > .intro-tekst { grid-column: 1; grid-row: 1; }
   .intro-foto .intro-tekst > p { margin: 0; }
 }
