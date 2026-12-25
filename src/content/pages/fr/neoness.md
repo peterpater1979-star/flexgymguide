@@ -10,9 +10,17 @@ crumb: "Neoness"
 kicker: "Fournisseur : salle de sport"
 ---
 
-<div class="fotobanner smal met-img h340" style="--pos: center 30%"><img src="/img/foto/neoness-vrouw-latrekmachine.webp" alt="Femme à la machine de tirage dans une salle de sport" width="1000" height="667"><span class="fotocredit">Photo : Alexa Popovich</span></div>
+<div class="intro-foto">
+
+<div class="fotobanner met-img h340" style="--pos: center 30%"><img src="/img/foto/neoness-vrouw-latrekmachine.webp" alt="Femme à la machine de tirage dans une salle de sport" width="1000" height="667"><span class="fotocredit">Photo : Alexa Popovich</span></div>
+
+<div class="intro-tekst">
 
 Neoness est une chaîne de salles de sport à petit prix, avec plus de 30 clubs, surtout à Paris et autour, et aussi à Lyon, Marseille, Aix-en-Provence et près de Nîmes. Avec ton abonnement, tu as accès à environ 270 clubs du réseau Neoness et Keepcool. Tu choisis entre trois formules : Access, Prime et Platinum, avec engagement. Prime existe aussi sans engagement, à prendre directement au club.
+
+</div>
+
+</div>
 
 <h2 id="resume">En bref</h2>
 
