@@ -62,7 +62,7 @@ Neoness a plus de 30 clubs, surtout à Paris et autour :
 <li><a href="/fr/paris/"><strong>Paris</strong></a> <span class="klein">19 clubs, et Boulogne-Billancourt, La Défense, Asnières (2), Colombes, Ivry-sur-Seine, Kremlin-Villejuif et Fontenay-sous-Bois</span></li>
 <li><a href="/fr/lyon/"><strong>Lyon</strong></a> <span class="klein">Part-Dieu et Mairie du 8e</span></li>
 <li><a href="/fr/marseille/"><strong>Marseille</strong></a> <span class="klein">Vieux-Port</span></li>
-<li><a href="/fr/aix-en-provence/"><strong>Aix-en-Provence</strong></a></li>
+<li><a href="/fr/aix-en-provence/"><strong>Aix-en-Provence</strong></a> <span class="klein">Avenue du Club Hippique</span></li>
 <li><a href="/fr/nimes/"><strong>Nîmes</strong></a> <span class="klein">Marguerittes</span></li>
 </ul>
 
