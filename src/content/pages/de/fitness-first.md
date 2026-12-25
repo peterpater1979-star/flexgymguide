@@ -92,7 +92,7 @@ Das Trainingspaket umfasst zweimal im Jahr eine Anamnese und eine Körperanalyse
 
 Mit RED BASIC kannst du Extras für je 2 € pro Woche dazubuchen: EGYM (chipgesteuerte Kraftgeräte), PERFORMANCE (Freihantel und Plate Loaded), Getränke-Flat und Massage-Flat. Bei RED ALL-IN und BLACK ist mehr inklusive, etwa Kurse und die Getränke-Flat. Ein einziges Extra kostet schon so viel wie der Aufpreis von BASIC auf ALL-IN (2 € pro Woche).
 
-<div data-ff-actie></div>
+<div data-ff-actie="pagina"></div>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first">Mitgliedschaft abschließen</a>
