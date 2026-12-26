@@ -10,12 +10,20 @@ crumb: "XTRAFIT"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-<div class="fotobanner smal foto-xtrafit met-img"><img src="/img/foto/gewichten.webp" alt="Bunte Hantelscheiben an einem Ständer im Fitnessstudio" width="1000" height="667"></div>
+<div class="intro-foto">
+
+<div class="fotobanner met-img"><img src="/img/foto/gewichten.webp" alt="Bunte Hantelscheiben an einem Ständer im Fitnessstudio" width="1000" height="667"></div>
+
+<div class="intro-tekst">
 
 XTRAFIT ist eine Fitnesskette aus Köln mit 20 Studios in 13 Städten, die meisten davon in Nordrhein-Westfalen und im Rhein-Main-Gebiet. Kurse und Getränke sind schon im günstigsten Tarif dabei, und du trainierst mit jeder Mitgliedschaft in allen Studios. Viele Studios sind rund um die Uhr geöffnet.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://xtrafit.de/">Zur Website von XTRAFIT</a>
+</div>
+
+</div>
+
 </div>
 
 <h2 id="kurz">Kurz und knapp</h2>
@@ -63,9 +71,17 @@ XTRAFIT hat drei Tarife. Der größte Unterschied: Bei BASIC fehlen Wellness und
 
 <p class="klein">Rechnung FlexGymGuide mit den Preisen vom Dezember 2026, ohne Aktionen.</p>
 
+<div class="intro-foto">
+
+<div class="fotobanner met-img"><img src="/img/foto/gymketen.webp" alt="Person nimmt zwei Kurzhanteln aus dem Hantelregal" width="1000" height="667" loading="lazy"></div>
+
+<div class="intro-tekst">
+
 FLEX hat dieselben Leistungen wie PLUS und kostet 20 € mehr im Monat. Über ein ganzes Jahr zahlst du für die Freiheit also 240 € extra. Bleibst du höchstens 7 Monate, ist FLEX trotzdem günstiger als PLUS: 7 Monate kosten 413 € statt 468 €, jeweils ohne Anmeldegebühr. Bei 8 Monaten sind es mit 472 € schon etwas mehr. Rechne den Kündigungsmonat mit ein.
 
-<div class="fotobanner smal foto-gymketen met-img"><img src="/img/foto/gymketen.webp" alt="Person nimmt zwei Kurzhanteln aus dem Hantelregal" width="1000" height="667" loading="lazy"></div>
+</div>
+
+</div>
 
 <h2 id="wahl">Was passt zu dir?</h2>
 
