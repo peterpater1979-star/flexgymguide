@@ -5,7 +5,7 @@ path: "/de/essen/"
 description: "Flexibel trainieren in Essen: mit Urban Sports Club, bei Fitness First oder bei McFit, FitX, Basic-Fit, JOHN REED und Kieser."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Essen"
 kicker: "Stadtguide Essen"
 ---
@@ -170,9 +170,27 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Essen: 2 
 
 </div>
 
+<div id="xtrafit" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-xtrafit"><span>Günstige Fitnesskette</span></div>
+
+<h3>XTRAFIT</h3>
+
+XTRAFIT hat in Essen 1 Studio in Vogelheim, rund um die Uhr geöffnet. Ab 29 € im Monat mit 12 Monaten Laufzeit, Kurse inklusive. FLEX kostet 59 €.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> 14 Tage testen, plus 30 € Anmeldegebühr</p>
 </div>
 
-<p class="klein">Preise von Oktober und November 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
+</div>
+
+</div>
+
+<p class="klein">Preise von Oktober bis Dezember 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
 
 <h2 id="fitness-first-clubs">Fitness First in Essen</h2>
 
@@ -186,6 +204,38 @@ Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 1 Club in Ess
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>
 
+<h2 id="xtrafit-studios">XTRAFIT in Essen</h2>
+
+XTRAFIT hat 1 Studio in Essen. Mit jeder Mitgliedschaft trainierst du in allen Studios der Kette, auch in anderen Städten. EGYM ist digitales Krafttraining und gehört zu PLUS und FLEX.
+
+| Studio | Geöffnet | EGYM |
+| --- | --- | --- |
+| **Vogelheim**<br><span class="klein">Bottroper Straße 244</span> | 24/7 | Ja |
+
+<details>
+<summary>XTRAFIT in 12 weiteren Städten</summary>
+
+<ul class="stedenlijst">
+<li><a href="/de/bonn/#xtrafit-studios"><strong>Bonn</strong></a> <span class="klein">1 Studio</span></li>
+<li><a href="/de/frankfurt/#xtrafit-studios"><strong>Frankfurt</strong></a> <span class="klein">2 Studios</span></li>
+<li><a href="/de/hamburg/#xtrafit-studios"><strong>Hamburg</strong></a> <span class="klein">1 Studio</span></li>
+<li><strong>Krefeld</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/koeln/#xtrafit-studios"><strong>Köln</strong></a> <span class="klein">6 Studios</span></li>
+<li><strong>Langenfeld</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/mainz/#xtrafit-studios"><strong>Mainz</strong></a> <span class="klein">1 Studio</span></li>
+<li><strong>Offenbach</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Reutlingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Sindelfingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Unna</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/wiesbaden/#xtrafit-studios"><strong>Wiesbaden</strong></a> <span class="klein">2 Studios</span></li>
+</ul>
+
+</details>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
 <h2 id="andere">Weitere Fitnessstudios in Essen</h2>
 
 | Anbieter | Preis pro Monat | Laufzeit | In Essen |
@@ -196,8 +246,9 @@ Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 1 Club in Ess
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 3 Studios: Nordviertel, Bergerhausen und Limbecker Platz |
 | **[Basic-Fit](/de/basic-fit/)** | Ab 24,99 € pro 4 Wochen, Flex 9,99 € mehr | 52 Wochen oder Flex | 4 Clubs, u. a. Limbecker Straße und Willy-Brandt-Platz |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 2 Studios: Rüttenscheid und Zentrum |
+| **[XTRAFIT](/de/xtrafit/)** | BASIC 29 €, PLUS 39 €, FLEX 59 €, plus einmalig 30 € Anmeldegebühr | FLEX 1 Monat, BASIC und PLUS 12 Monate | 1 Studio: Vogelheim |
 
-<p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
+<p class="klein">Preise von November und Dezember 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 
 ## Was passt zu dir in Essen?
 
@@ -257,7 +308,7 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 <details open>
 <summary>Welche Fitnessstudios in Essen sind monatlich kündbar?</summary>
 
-McFit, JOHN REED und Basic-Fit haben einen Flex-Tarif. FitX ist monatlich kündbar. Urban Sports Club ist monatlich kündbar. Bei Fitness First hängt die Laufzeit von der Mitgliedschaft ab. Mehr dazu unter [Fitnessstudio ohne Vertrag](/de/fitnessstudio-ohne-vertrag/).
+McFit, JOHN REED und Basic-Fit haben einen Flex-Tarif. FitX ist monatlich kündbar. Urban Sports Club ist monatlich kündbar. Bei Fitness First hängt die Laufzeit von der Mitgliedschaft ab. XTRAFIT ist mit dem Tarif FLEX monatlich kündbar. Mehr dazu unter [Fitnessstudio ohne Vertrag](/de/fitnessstudio-ohne-vertrag/).
 
 </details>
 

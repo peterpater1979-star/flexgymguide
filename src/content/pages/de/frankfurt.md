@@ -163,6 +163,24 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Frankfurt
 
 </div>
 
+<div id="xtrafit" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-xtrafit"><span>Günstige Fitnesskette</span></div>
+
+<h3>XTRAFIT</h3>
+
+XTRAFIT hat in Frankfurt 2 Studios: Nord (rund um die Uhr geöffnet) und Zeil (ohne Sauna). Ab 29 € im Monat mit 12 Monaten Laufzeit, Kurse inklusive. FLEX kostet 59 €.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> 14 Tage testen, plus 30 € Anmeldegebühr</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
+</div>
+
 <div id="clever-fit" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
@@ -215,7 +233,7 @@ HIIT mit Laufband und Krafttraining, 1 Studio in Frankfurt (Opernplatz 14). Ab 1
 
 </div>
 
-<p class="klein">Preise von Oktober und November 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
+<p class="klein">Preise von Oktober bis Dezember 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
 
 <div class="kolommen">
 
@@ -332,6 +350,39 @@ Jeder Club ist ein RED-Club oder ein BLACK-Club. Mit einer BLACK-Mitgliedschaft 
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>
 
+<h2 id="xtrafit-studios">Alle XTRAFIT Studios in Frankfurt</h2>
+
+XTRAFIT hat 2 Studios in Frankfurt. Mit jeder Mitgliedschaft trainierst du in allen Studios der Kette, auch in anderen Städten. EGYM ist digitales Krafttraining und gehört zu PLUS und FLEX.
+
+| Studio | Geöffnet | EGYM |
+| --- | --- | --- |
+| **Nord**<br><span class="klein">Berner Straße 109</span> | 24/7 | Nein |
+| **Zeil** (ohne Sauna)<br><span class="klein">Kurt-Schumacher-Straße 32</span> | 6 bis 24 Uhr | Nein |
+
+<details>
+<summary>XTRAFIT in 12 weiteren Städten</summary>
+
+<ul class="stedenlijst">
+<li><a href="/de/bonn/#xtrafit-studios"><strong>Bonn</strong></a> <span class="klein">1 Studio</span></li>
+<li><a href="/de/essen/#xtrafit-studios"><strong>Essen</strong></a> <span class="klein">1 Studio</span></li>
+<li><a href="/de/hamburg/#xtrafit-studios"><strong>Hamburg</strong></a> <span class="klein">1 Studio</span></li>
+<li><strong>Krefeld</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/koeln/#xtrafit-studios"><strong>Köln</strong></a> <span class="klein">6 Studios</span></li>
+<li><strong>Langenfeld</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/mainz/#xtrafit-studios"><strong>Mainz</strong></a> <span class="klein">1 Studio</span></li>
+<li><strong>Offenbach</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Reutlingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Sindelfingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Unna</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/wiesbaden/#xtrafit-studios"><strong>Wiesbaden</strong></a> <span class="klein">2 Studios</span></li>
+</ul>
+
+</details>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
 <h2 id="andere">Weitere Fitnessstudios in Frankfurt</h2>
 
 | Anbieter | Preis pro Monat | Laufzeit | In Frankfurt |
@@ -341,11 +392,12 @@ Jeder Club ist ein RED-Club oder ein BLACK-Club. Mit einer BLACK-Mitgliedschaft 
 | **[Drops Barre](/de/drops-barre/)** | Unlimited ab 89 €, Einzelstunde 20 € | 6 oder 12 Monate, oder pro Kurs ohne Vertrag | 1 Studio (Barre) |
 | **[Rostudios](/de/rostudios/)** | Unlimited 79 € alle 28 Tage, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 1 Reformer-Studio (Bornheim) |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 3 Studios |
+| **[XTRAFIT](/de/xtrafit/)** | BASIC 29 €, PLUS 39 €, FLEX 59 €, plus einmalig 30 € Anmeldegebühr | FLEX 1 Monat, BASIC und PLUS 12 Monate | 2 Studios (Nord und Zeil) |
 | **[clever fit](/de/clever-fit/)** | Je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn) | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio (Höchst) |
 | **[Classy Pilates](/de/classy-pilates/)** | Karten ab 19,95 € pro Kurs (20er-Karte), Einzelkurs 28 €, Mitgliedschaft: frag nach | Karten ohne Vertrag, Mitgliedschaft 1, 6 oder 12 Monate | 6 Reformer-Studios |
 | **[Barry's](/de/barrys/)** | Ab 180 € pro 30 Tage (8 Kurse) | Mitgliedschaft jederzeit kündbar | 1 Studio (Opernplatz 14) |
 
-<p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
+<p class="klein">Preise von November und Dezember 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 
 <h2 id="jahr">Was kostet ein Jahr Training in Frankfurt?</h2>
 
@@ -353,16 +405,19 @@ Jeder Club ist ein RED-Club oder ein BLACK-Club. Mit einer BLACK-Mitgliedschaft 
 | --- | --- | --- |
 | **Basic-Fit Comfort, Jahresvertrag** | 344,86 € | 52 Wochen |
 | **McFit, 24 Monate** | 348,30 € | 24 Monate |
+| **XTRAFIT BASIC** | 378 € | 12 Monate |
 | **McFit, 12 Monate** | 427,80 € | 12 Monate |
 | **Basic-Fit Comfort Flex** | 474,73 € | 4 Wochen Kündigungsfrist |
+| **XTRAFIT PLUS** | 498 € | 12 Monate |
 | **Fitness First RED BASIC, 12 Monate** (Preungesheim) | 579,80 € | 12 Monate |
 | **McFit Flex** | 637,80 € | Monatlich kündbar |
 | **ClassPass Standard** (42 Credits) | 708 € | Jederzeit kündbar |
 | **Fitness First RED BASIC, ohne Laufzeit** (Preungesheim) | 735,80 € | Monatlich kündbar |
+| **XTRAFIT FLEX** | 738 € | Monatlich kündbar |
 | **Fitness First BLACK, 12 Monate** (Opernplatz) | 1.151,80 € | 12 Monate, alle Clubs |
 | **ELEMENTS, 24 Monate** | 1.317 € | 24 Monate |
 
-<p class="klein">McFit, ClassPass und ELEMENTS: 12 Monate; Basic-Fit: 13-mal 4 Wochen; Fitness First: 52 Wochen. Mit Startgebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, Fitness First bei jeder Laufzeit 39 € Startgebühr plus 2 × 39 € Trainingspaket, ELEMENTS 69 €). Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+<p class="klein">McFit, XTRAFIT, ClassPass und ELEMENTS: 12 Monate; Basic-Fit: 13-mal 4 Wochen; Fitness First: 52 Wochen. Mit Startgebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, XTRAFIT 30 €, Fitness First bei jeder Laufzeit 39 € Startgebühr plus 2 × 39 € Trainingspaket, ELEMENTS 69 €). Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
 
 Ohne Vertrag zahlst du in Frankfurt deutlich mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten Laufzeit, bei Fitness First RED BASIC rund 160 €, bei Basic-Fit rund 130 €. Bleibst du sicher ein Jahr, lohnt sich die Laufzeit. Bist du nur ein paar Monate in Frankfurt, etwa für ein Praktikum, ist Flex oder ClassPass am Ende günstiger.
 
@@ -439,7 +494,7 @@ Vor allem im Nordend, in Bornheim, im Ostend, in Sachsenhausen und in der Innens
 <details>
 <summary>Welche Fitnessstudios in Frankfurt sind monatlich kündbar?</summary>
 
-McFit und Basic-Fit haben einen Flex-Tarif, und bei clever fit gibt es meist einen monatlich kündbaren Tarif. ClassPass kannst du jederzeit kündigen. Mehr dazu unter [Fitnessstudio ohne Vertrag in Frankfurt](/de/fitnessstudio-ohne-vertrag-frankfurt/).
+McFit und Basic-Fit haben einen Flex-Tarif, und bei clever fit gibt es meist einen monatlich kündbaren Tarif. ClassPass kannst du jederzeit kündigen. XTRAFIT ist mit dem Tarif FLEX monatlich kündbar. Mehr dazu unter [Fitnessstudio ohne Vertrag in Frankfurt](/de/fitnessstudio-ohne-vertrag-frankfurt/).
 
 </details>
 

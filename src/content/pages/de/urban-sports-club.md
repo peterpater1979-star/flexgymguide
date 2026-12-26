@@ -121,6 +121,7 @@ Live-Onlinekurse buchst du wie einen Kurs vor Ort: Essential bis zu 8, die ander
 - **Pausieren:** Du kannst deine Mitgliedschaft jederzeit pausieren, ab dem nächsten Mitgliedschaftszyklus.
 - **Kündigen:** 3 Tage vor dem Ende des laufenden Zyklus.
 - **Limit erreicht:** Hast du das Check-in-Limit bei einem Partner erreicht, kannst du dort nicht mehr einchecken. Am Ersten jedes Monats werden die Limits zurückgesetzt.
+- **Mitgliedskarte:** Manche Partner verlangen zusätzlich eine eigene Mitgliedskarte. Bei Fitness First zahlst du dafür zum Beispiel einmalig 5 € direkt im Studio, trainieren kannst du nur mit Karte, bei Verlust sind erneut 5 € fällig. Das steht im Profil des Studios unter „Wichtige Infos“.
 
 <h2 id="staedte">In welchen Städten?</h2>
 
@@ -209,6 +210,13 @@ Mit 1 Jahr Laufzeit zahlst du bei Classic 64 € statt 75 € im Monat, wenn du 
 <summary>Wie oft kann ich ins selbe Studio?</summary>
 
 Das hängt vom Studio ab. In Deutschland hast du mit Classic, Premium und Max ein Limit von einem Check-in pro Tag, mit Essential 8 pro Monat. Jeder Standort kann außerdem eigene Check-in-Limits haben, die unabhängig vom Limit deiner Mitgliedschaft gelten. Manche Anbieter wenden ein gemeinsames Limit auf alle ihre Standorte an; dann verteilen sich die Besuche eines Kalendermonats auf alle Standorte des Anbieters. Mit größeren Mitgliedschaften sind bei bestimmten Standorten meist mehr Besuche möglich. Details findest du im Profil des jeweiligen Standorts. Alle Check-in-Arten (vor Ort, Plus-Standorte, Live-Online-Workouts) zählen für dein Limit, bei Essential das monatliche, bei Classic, Premium und Max das tägliche. Video on Demand zählt nicht.
+
+</details>
+
+<details>
+<summary>Gibt es bei Partnerstudios zusätzliche Kosten?</summary>
+
+Das hängt vom Studio ab. Manche Partner verlangen eine eigene Mitgliedskarte, ohne die kein Training möglich ist. Bei Fitness First zahlst du dafür zum Beispiel einmalig 5 € direkt im Studio, bei Verlust der Karte noch einmal 5 €. Ob das auch für dein Studio gilt, steht im Profil des Studios unter „Wichtige Infos“.
 
 </details>
 

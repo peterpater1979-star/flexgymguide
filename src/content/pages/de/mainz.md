@@ -5,7 +5,7 @@ path: "/de/mainz/"
 description: "Flexibel trainieren in Mainz: ClassPass, Fitness First mit 1 Club, dazu AG Medical Fitness. So findest du, was zu dir passt."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Mainz"
 kicker: "Stadtguide Mainz"
 ---
@@ -116,6 +116,24 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. Es gibt ein 
 
 </div>
 
+<div id="xtrafit" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-xtrafit"><span>Günstige Fitnesskette</span></div>
+
+<h3>XTRAFIT</h3>
+
+XTRAFIT hat in Mainz 1 Studio in Bretzenheim, rund um die Uhr geöffnet. Ab 29 € im Monat mit 12 Monaten Laufzeit, Kurse inklusive. FLEX kostet 59 €.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> 14 Tage testen, plus 30 € Anmeldegebühr</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
+</div>
+
 <div id="ag-medical-fitness" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-ag-medical-fitness"><span>Fitnessstudio</span></div>
@@ -132,7 +150,7 @@ In Mainz hat AG Medical Fitness 3 Studios: Finthen, Gonsenheim und Hechtsheim. M
 
 </div>
 
-<p class="klein">Preise von Oktober und November 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
+<p class="klein">Preise von Oktober bis Dezember 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
 
 <h2 id="fitness-first-clubs">Fitness First in Mainz</h2>
 
@@ -146,6 +164,38 @@ Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 1 Club in Mai
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>
 
+<h2 id="xtrafit-studios">XTRAFIT in Mainz</h2>
+
+XTRAFIT hat 1 Studio in Mainz. Mit jeder Mitgliedschaft trainierst du in allen Studios der Kette, auch in anderen Städten. EGYM ist digitales Krafttraining und gehört zu PLUS und FLEX.
+
+| Studio | Geöffnet | EGYM |
+| --- | --- | --- |
+| **Bretzenheim**<br><span class="klein">Haifa-Allee 26</span> | 24/7 | Ja |
+
+<details>
+<summary>XTRAFIT in 12 weiteren Städten</summary>
+
+<ul class="stedenlijst">
+<li><a href="/de/bonn/#xtrafit-studios"><strong>Bonn</strong></a> <span class="klein">1 Studio</span></li>
+<li><a href="/de/essen/#xtrafit-studios"><strong>Essen</strong></a> <span class="klein">1 Studio</span></li>
+<li><a href="/de/frankfurt/#xtrafit-studios"><strong>Frankfurt</strong></a> <span class="klein">2 Studios</span></li>
+<li><a href="/de/hamburg/#xtrafit-studios"><strong>Hamburg</strong></a> <span class="klein">1 Studio</span></li>
+<li><strong>Krefeld</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/koeln/#xtrafit-studios"><strong>Köln</strong></a> <span class="klein">6 Studios</span></li>
+<li><strong>Langenfeld</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Offenbach</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Reutlingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Sindelfingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Unna</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/wiesbaden/#xtrafit-studios"><strong>Wiesbaden</strong></a> <span class="klein">2 Studios</span></li>
+</ul>
+
+</details>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
 <h2 id="andere">Weitere Fitnessstudios in Mainz</h2>
 
 | Anbieter | Preis pro Monat | Laufzeit | In Mainz |
@@ -153,9 +203,10 @@ Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 1 Club in Mai
 | **[McFit](/de/mcfit/)** | Flex 49,90 €, mit 24 Monaten 24,90 € | Flex, 12 oder 24 Monate | 2 Studios: Mainz und Mainz-Neustadt |
 | **[FitX](/de/fitx/)** | 29 €, plus 29 € Anmeldegebühr | Monatlich kündbar | 2 Studios: Hechtsheim und Mombach (in Planung) |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 1 Studio: Große Bleiche |
+| **[XTRAFIT](/de/xtrafit/)** | BASIC 29 €, PLUS 39 €, FLEX 59 €, plus einmalig 30 € Anmeldegebühr | FLEX 1 Monat, BASIC und PLUS 12 Monate | 1 Studio: Bretzenheim |
 | **[AG Medical Fitness](/de/ag-medical-fitness/)** | Monatlich kündbar 25 € pro Woche, mit 12 Monaten 19 € pro Woche, plus einmalig 29 € Aktivierungsgebühr | Monatlich kündbar oder 12 Monate | 3 Studios: Finthen, Gonsenheim, Hechtsheim |
 
-<p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
+<p class="klein">Preise von November und Dezember 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 
 ## Was passt zu dir in Mainz?
 
@@ -205,7 +256,7 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 <details open>
 <summary>Welche Fitnessstudios in Mainz sind monatlich kündbar?</summary>
 
-Bei Fitness First wählst du eine Laufzeit von 24, 12 oder 1 Monat. Je kürzer die Laufzeit, desto höher der Wochenpreis. AG Medical Fitness gibt es monatlich kündbar. Urban Sports Club ist monatlich kündbar. Mehr dazu unter [Fitnessstudio ohne Vertrag](/de/fitnessstudio-ohne-vertrag/).
+Bei Fitness First wählst du eine Laufzeit von 24, 12 oder 1 Monat. Je kürzer die Laufzeit, desto höher der Wochenpreis. AG Medical Fitness gibt es monatlich kündbar. Urban Sports Club ist monatlich kündbar. XTRAFIT ist mit dem Tarif FLEX monatlich kündbar. Mehr dazu unter [Fitnessstudio ohne Vertrag](/de/fitnessstudio-ohne-vertrag/).
 
 </details>
 

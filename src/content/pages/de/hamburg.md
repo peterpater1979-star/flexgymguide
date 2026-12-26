@@ -241,6 +241,24 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Hamburg: 
 
 </div>
 
+<div id="xtrafit" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-xtrafit"><span>Günstige Fitnesskette</span></div>
+
+<h3>XTRAFIT</h3>
+
+XTRAFIT hat in Hamburg 1 Studio in Wandsbek, täglich von 6 bis 24 Uhr geöffnet. Ab 29 € im Monat mit 12 Monaten Laufzeit, Kurse inklusive. FLEX kostet 59 €.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> 14 Tage testen, plus 30 € Anmeldegebühr</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
+</div>
+
 <div id="clever-fit" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
@@ -296,7 +314,7 @@ Functional Training in der Gruppe (RIDE und HYBRID), Studios in Uhlenhorst, Scha
 
 </div>
 
-<p class="klein">Preise von Oktober und November 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
+<p class="klein">Preise von Oktober bis Dezember 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
 
 <div class="kolommen">
 
@@ -429,6 +447,38 @@ Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft traini
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>
 
+<h2 id="xtrafit-studios">XTRAFIT in Hamburg</h2>
+
+XTRAFIT hat 1 Studio in Hamburg. Mit jeder Mitgliedschaft trainierst du in allen Studios der Kette, auch in anderen Städten. EGYM ist digitales Krafttraining und gehört zu PLUS und FLEX.
+
+| Studio | Geöffnet | EGYM |
+| --- | --- | --- |
+| **Wandsbek**<br><span class="klein">Wandsbeker Marktstraße 103-105</span> | 6 bis 24 Uhr | Nein |
+
+<details>
+<summary>XTRAFIT in 12 weiteren Städten</summary>
+
+<ul class="stedenlijst">
+<li><a href="/de/bonn/#xtrafit-studios"><strong>Bonn</strong></a> <span class="klein">1 Studio</span></li>
+<li><a href="/de/essen/#xtrafit-studios"><strong>Essen</strong></a> <span class="klein">1 Studio</span></li>
+<li><a href="/de/frankfurt/#xtrafit-studios"><strong>Frankfurt</strong></a> <span class="klein">2 Studios</span></li>
+<li><strong>Krefeld</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/koeln/#xtrafit-studios"><strong>Köln</strong></a> <span class="klein">6 Studios</span></li>
+<li><strong>Langenfeld</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/mainz/#xtrafit-studios"><strong>Mainz</strong></a> <span class="klein">1 Studio</span></li>
+<li><strong>Offenbach</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Reutlingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Sindelfingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Unna</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/wiesbaden/#xtrafit-studios"><strong>Wiesbaden</strong></a> <span class="klein">2 Studios</span></li>
+</ul>
+
+</details>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
 <h2 id="andere">Weitere Fitnessstudios in Hamburg</h2>
 
 | Anbieter | Preis pro Monat | Laufzeit | In Hamburg |
@@ -441,12 +491,13 @@ Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **[Rostudios](/de/rostudios/)** | Unlimited 79 € alle 28 Tage, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 2 Studios (Rocycle und Roform) |
 | **[YTTP](/de/yttp/)** | Memberships ab 65 €, oder pro Kurs | Monatlich kündbar, oder pro Kurs ohne Vertrag | 2 Reformer-Studios (Neustadt, Ottensen) |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 6 Studios |
+| **[XTRAFIT](/de/xtrafit/)** | BASIC 29 €, PLUS 39 €, FLEX 59 €, plus einmalig 30 € Anmeldegebühr | FLEX 1 Monat, BASIC und PLUS 12 Monate | 1 Studio (Wandsbek) |
 | **[clever fit](/de/clever-fit/)** | Je nach Studio, zum Beispiel ab 29,90 € pro Monat (Berlin-Marzahn) | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio (Finkenwerder) |
 | **[EASYFITNESS](/de/easyfitness/)** | Ab 29,99 € | Flex, 12 oder 24 Monate | 4 Studios |
 | **[YOUPILA](/de/youpila/)** | ONE Abo 120 €, oder Karten ab 25 € pro Kurs | Abo mindestens 12 Monate, oder Karten ohne Vertrag | 1 Reformer-Studio (Hoheluft) |
 | **[BEAT81](/de/beat81/)** | Ab 49 € pro Monat (4 Workouts) | Monatlich abgerechnet, Kündigung 1 Monat vorher | Studios in Uhlenhorst, Schanze und Neustadt |
 
-<p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
+<p class="klein">Preise von November und Dezember 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 
 <h2 id="jahr">Was kostet ein Jahr Training in Hamburg?</h2>
 
@@ -456,19 +507,22 @@ Die Clubs sind RED-Clubs oder BLACK-Clubs. Mit einer BLACK-Mitgliedschaft traini
 | **McFit, 24 Monate** | 348,30 € | 24 Monate |
 | **EASYFITNESS** (ab) | ab 359,88 € | Je nach Studio und Laufzeit |
 | **FitX** | 377 € | Monatlich kündbar |
+| **XTRAFIT BASIC** | 378 € | 12 Monate |
 | **McFit, 12 Monate** | 427,80 € | 12 Monate |
 | **Basic-Fit Comfort Flex** | 474,73 € | 4 Wochen Kündigungsfrist |
+| **XTRAFIT PLUS** | 498 € | 12 Monate |
 | **clever fit, 12 Monate** (Beispiel) | 583,70 € | 12 Monate |
 | **BEAT81** (4 Workouts im Monat) | 588 € | Kündigung 1 Monat vorher |
 | **McFit Flex** | 637,80 € | Monatlich kündbar |
 | **ClassPass Standard** (42 Credits) | 708 € | Jederzeit kündbar |
 | **JOHN REED Flex** | ab 720 € | Monatlich kündbar |
+| **XTRAFIT FLEX** | 738 € | Monatlich kündbar |
 | **YTTP** (ab) | ab 780 € | Monatlich kündbar |
 | **Rostudios Unlimited** | 948 € | 12 Monate |
 | **Kieser, 24 Monate** | 1.027 € | 24 Monate |
 | **YOUPILA ONE Abo** | 1.440 € | 12 Monate |
 
-<p class="klein">McFit, EASYFITNESS, FitX, BEAT81, ClassPass, JOHN REED, YTTP, Rostudios, Kieser und YOUPILA: 12 Monate; Basic-Fit und clever fit: 13-mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, FitX 29 €, Kieser Einführung ab 199 €); bei EASYFITNESS, clever fit und JOHN REED ohne Anmeldegebühr, die je nach Studio verschieden ist. Fitness First und Holmes Place fehlen, weil der Preis je nach Club verschieden ist oder nicht online steht: siehe <a href="/de/fitness-first/#mitgliedschaft">Fitness First Preise</a>. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+<p class="klein">McFit, XTRAFIT, EASYFITNESS, FitX, BEAT81, ClassPass, JOHN REED, YTTP, Rostudios, Kieser und YOUPILA: 12 Monate; Basic-Fit und clever fit: 13-mal 4 Wochen. Mit einmaligen Gebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, XTRAFIT 30 €, FitX 29 €, Kieser Einführung ab 199 €); bei EASYFITNESS, clever fit und JOHN REED ohne Anmeldegebühr, die je nach Studio verschieden ist. Fitness First und Holmes Place fehlen, weil der Preis je nach Club verschieden ist oder nicht online steht: siehe <a href="/de/fitness-first/#mitgliedschaft">Fitness First Preise</a>. Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
 
 Ohne Laufzeit zahlst du auch in Hamburg mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten, bei Basic-Fit rund 130 €. FitX ist schon im normalen Tarif monatlich kündbar. Für Reformer-Pilates liegen die Kosten deutlich höher: YTTP ab rund 780 €, YOUPILA rund 1.440 € im Jahr. Trainierst du nur ab und zu im Studio, ist ClassPass oft günstiger, weil du Pilates, Cycling und Gym mit einem Abo mischst.
 
@@ -552,7 +606,7 @@ Am günstigsten trainierst du bei Basic-Fit mit Jahresvertrag (rund 345 € im e
 <details>
 <summary>Welche Fitnessstudios in Hamburg sind monatlich kündbar?</summary>
 
-McFit, Basic-Fit, JOHN REED und EASYFITNESS haben einen Flex-Tarif, und bei clever fit gibt es meist einen monatlich kündbaren Tarif. Auch FitX ist monatlich kündbar. ClassPass kannst du jederzeit kündigen. Mehr dazu unter [Fitnessstudio ohne Vertrag in Hamburg](/de/fitnessstudio-ohne-vertrag-hamburg/).
+McFit, Basic-Fit, JOHN REED und EASYFITNESS haben einen Flex-Tarif, und bei clever fit gibt es meist einen monatlich kündbaren Tarif. Auch FitX ist monatlich kündbar. ClassPass kannst du jederzeit kündigen. XTRAFIT ist mit dem Tarif FLEX monatlich kündbar. Mehr dazu unter [Fitnessstudio ohne Vertrag in Hamburg](/de/fitnessstudio-ohne-vertrag-hamburg/).
 
 </details>
 

@@ -213,6 +213,24 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Köln: 4 
 
 </div>
 
+<div id="xtrafit" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-xtrafit"><span>Günstige Fitnesskette</span></div>
+
+<h3>XTRAFIT</h3>
+
+XTRAFIT hat in Köln 6 Studios, u. a. in Ehrenfeld, Ossendorf und auf der Schildergasse, meist rund um die Uhr geöffnet. Ab 29 € im Monat mit 12 Monaten Laufzeit, Kurse inklusive. FLEX kostet 59 €.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> 14 Tage testen, plus 30 € Anmeldegebühr</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
+</div>
+
 <div id="beat81" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-beat81"><span>Boutique-Studio</span></div>
@@ -233,7 +251,7 @@ Functional Training in der Gruppe (RIDE und HYBRID), 4 Studios in Köln (Rudi, Z
 
 </div>
 
-<p class="klein">Preise von Oktober und November 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
+<p class="klein">Preise von Oktober bis Dezember 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
 
 <div class="kolommen">
 
@@ -365,6 +383,43 @@ Jeder Club ist ein RED-Club oder ein BLACK-Club. Mit einer BLACK-Mitgliedschaft 
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>
 
+<h2 id="xtrafit-studios">Alle XTRAFIT Studios in Köln</h2>
+
+XTRAFIT hat 6 Studios in Köln. Mit jeder Mitgliedschaft trainierst du in allen Studios der Kette, auch in anderen Städten. EGYM ist digitales Krafttraining und gehört zu PLUS und FLEX.
+
+| Studio | Geöffnet | EGYM |
+| --- | --- | --- |
+| **Buchheim**<br><span class="klein">Germaniastraße 47</span> | 24/7 | Ja |
+| **Ehrenfeld**<br><span class="klein">Am Gleisdreieck 1-5</span> | 24/7 | Ja |
+| **Marsdorf**<br><span class="klein">Max-Planck-Straße 2</span> | 24/7 | Nein |
+| **Ossendorf**<br><span class="klein">Am Coloneum 2a</span> | 24/7 | Ja |
+| **Poll**<br><span class="klein">Rolshover Straße 227</span> | 24/7 | Nein |
+| **Zentrum**<br><span class="klein">Schildergasse 33</span> | 6 bis 24 Uhr | Ja |
+
+<details>
+<summary>XTRAFIT in 12 weiteren Städten</summary>
+
+<ul class="stedenlijst">
+<li><a href="/de/bonn/#xtrafit-studios"><strong>Bonn</strong></a> <span class="klein">1 Studio</span></li>
+<li><a href="/de/essen/#xtrafit-studios"><strong>Essen</strong></a> <span class="klein">1 Studio</span></li>
+<li><a href="/de/frankfurt/#xtrafit-studios"><strong>Frankfurt</strong></a> <span class="klein">2 Studios</span></li>
+<li><a href="/de/hamburg/#xtrafit-studios"><strong>Hamburg</strong></a> <span class="klein">1 Studio</span></li>
+<li><strong>Krefeld</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Langenfeld</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/mainz/#xtrafit-studios"><strong>Mainz</strong></a> <span class="klein">1 Studio</span></li>
+<li><strong>Offenbach</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Reutlingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Sindelfingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Unna</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/wiesbaden/#xtrafit-studios"><strong>Wiesbaden</strong></a> <span class="klein">2 Studios</span></li>
+</ul>
+
+</details>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
 <h2 id="andere">Weitere Fitnessstudios in Köln</h2>
 
 | Anbieter | Preis pro Monat | Laufzeit | In Köln |
@@ -376,9 +431,10 @@ Jeder Club ist ein RED-Club oder ein BLACK-Club. Mit einer BLACK-Mitgliedschaft 
 | **[Rostudios](/de/rostudios/)** | Unlimited 79 € alle 28 Tage, oder pro Kurs | 12 Monate, oder pro Kurs ohne Vertrag | 3 Studios (Rocycle und Roform) |
 | **[YTTP](/de/yttp/)** | Memberships ab 65 €, oder pro Kurs | Monatlich kündbar, oder pro Kurs ohne Vertrag | 4 Studios (Reformer, Pilates und Strength) |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 4 Studios |
+| **[XTRAFIT](/de/xtrafit/)** | BASIC 29 €, PLUS 39 €, FLEX 59 €, plus einmalig 30 € Anmeldegebühr | FLEX 1 Monat, BASIC und PLUS 12 Monate | 6 Studios (Buchheim, Ehrenfeld, Marsdorf, Ossendorf, Poll und Zentrum) |
 | **[BEAT81](/de/beat81/)** | Ab 49 € pro Monat (4 Workouts) | Monatlich abgerechnet, Kündigung 1 Monat vorher | 4 Studios (Rudi, Zülpi, Lindenthal, Sülz) |
 
-<p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
+<p class="klein">Preise von November und Dezember 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 
 <h2 id="jahr">Was kostet ein Jahr Training in Köln?</h2>
 
@@ -386,18 +442,21 @@ Jeder Club ist ein RED-Club oder ein BLACK-Club. Mit einer BLACK-Mitgliedschaft 
 | --- | --- | --- |
 | **Basic-Fit Comfort, Jahresvertrag** | 344,86 € | 52 Wochen |
 | **McFit, 24 Monate** | 348,30 € | 24 Monate |
+| **XTRAFIT BASIC** | 378 € | 12 Monate |
 | **McFit, 12 Monate** | 427,80 € | 12 Monate |
 | **all inclusive Fitness, 23 Monate** | 464,40 € | 23 Monate |
 | **Basic-Fit Comfort Flex** | 474,73 € | 4 Wochen Kündigungsfrist |
+| **XTRAFIT PLUS** | 498 € | 12 Monate |
 | **BEAT81** (4 Workouts im Monat) | 588 € | Kündigung 1 Monat vorher |
 | **McFit Flex** | 637,80 € | Monatlich kündbar |
 | **all inclusive Fitness Flex** | 644,40 € | Monatlich kündbar |
 | **ClassPass Standard** (42 Credits) | 708 € | Jederzeit kündbar |
 | **Fitness First RED BASIC, 12 Monate** (Breite Straße) | 735,80 € | 12 Monate |
+| **XTRAFIT FLEX** | 738 € | Monatlich kündbar |
 | **Fitness First RED BASIC, ohne Laufzeit** (Breite Straße) | 891,80 € | Monatlich kündbar |
 | **Fitness First BLACK, 12 Monate** (Mediapark) | 1.151,80 € | 12 Monate, alle Clubs |
 
-<p class="klein">McFit, all inclusive Fitness, BEAT81 und ClassPass: 12 Monate; Basic-Fit: 13-mal 4 Wochen; Fitness First: 52 Wochen. Mit Startgebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, all inclusive Fitness 45 € Starterpaket, ohne die halbjährliche Pauschale; Fitness First bei jeder Laufzeit 39 € Startgebühr plus 2 × 39 € Trainingspaket). Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
+<p class="klein">McFit, XTRAFIT, all inclusive Fitness, BEAT81 und ClassPass: 12 Monate; Basic-Fit: 13-mal 4 Wochen; Fitness First: 52 Wochen. Mit Startgebühren, soweit wir sie kennen (Basic-Fit 19,99 €, McFit Flex 39 €, XTRAFIT 30 €, all inclusive Fitness 45 € Starterpaket, ohne die halbjährliche Pauschale; Fitness First bei jeder Laufzeit 39 € Startgebühr plus 2 × 39 € Trainingspaket). Preise Oktober bis Dezember 2026, ohne Aktionen.</p>
 
 Ohne Laufzeit zahlst du auch in Köln deutlich mehr: bei McFit rund 280 € im Jahr gegenüber 12 Monaten, bei Fitness First RED BASIC rund 160 €, bei all inclusive Fitness rund 180 € gegenüber 23 Monaten, bei Basic-Fit rund 130 €. Bist du nur ein Semester oder ein paar Monate in Köln, sind Flex, BEAT81 oder ClassPass am Ende oft günstiger.
 
@@ -474,7 +533,7 @@ Unter anderem Salsa und Bachata, Hip Hop, Ballett und Contemporary, Zumba, Pole 
 <details>
 <summary>Welche Fitnessstudios in Köln sind monatlich kündbar?</summary>
 
-McFit und Basic-Fit haben einen Flex-Tarif ohne lange Bindung. ClassPass kannst du jederzeit kündigen. Mehr dazu unter [Fitnessstudio ohne Vertrag in Köln](/de/fitnessstudio-ohne-vertrag-koeln/).
+McFit und Basic-Fit haben einen Flex-Tarif ohne lange Bindung. ClassPass kannst du jederzeit kündigen. XTRAFIT ist mit dem Tarif FLEX monatlich kündbar. Mehr dazu unter [Fitnessstudio ohne Vertrag in Köln](/de/fitnessstudio-ohne-vertrag-koeln/).
 
 </details>
 
