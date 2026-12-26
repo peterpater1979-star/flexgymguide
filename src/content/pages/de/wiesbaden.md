@@ -5,7 +5,7 @@ path: "/de/wiesbaden/"
 description: "Flexibel trainieren in Wiesbaden: mit Urban Sports Club, in 2 Fitness First Clubs oder bei McFit, clever fit und Kieser. So findest du, was zu dir passt."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Wiesbaden"
 kicker: "Stadtguide Wiesbaden"
 ---
@@ -116,6 +116,24 @@ Betreutes Krafttraining an Maschinen, zweimal pro Woche 30 Minuten. In Wiesbaden
 
 </div>
 
+<div id="xtrafit" class="kolom kaart aanbiederkaart">
+
+<div class="fotokop foto-xtrafit"><span>Günstige Fitnesskette</span></div>
+
+<h3>XTRAFIT</h3>
+
+XTRAFIT hat in Wiesbaden 2 Studios: Hauptbahnhof (rund um die Uhr geöffnet) und Äppelallee. Ab 29 € im Monat mit 12 Monaten Laufzeit, Kurse inklusive. FLEX kostet 59 €.
+
+<div class="infoblok kort">
+<p class="proef"><span aria-hidden="true">✓</span> 14 Tage testen, plus 30 € Anmeldegebühr</p>
+</div>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
+</div>
+
 <div id="clever-fit" class="kolom kaart aanbiederkaart">
 
 <div class="fotokop foto-clever-fit"><span>Günstige Fitnesskette</span></div>
@@ -150,7 +168,7 @@ In Wiesbaden hat AG Medical Fitness 2 Studios: Delkenheim und Mainz-Kostheim. Mo
 
 </div>
 
-<p class="klein">Preise von Oktober und November 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
+<p class="klein">Preise von Oktober bis Dezember 2026, laut den Anbietern. Prüfe die aktuellen Angaben immer beim Anbieter.</p>
 
 <h2 id="fitness-first-clubs">Fitness First in Wiesbaden</h2>
 
@@ -172,10 +190,11 @@ Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 2 Clubs in Wi
 | **[all inclusive Fitness](/de/all-inclusive-fitness/)** | Flex 49,95 €, mit 12 Monaten 39,95 €, mit 23 Monaten 34,95 € (zzgl. Pauschale), plus einmalig 45 € Starterpaket | Flex, 12 oder 23 Monate | 1 Studio |
 | **[McFit](/de/mcfit/)** | Flex 49,90 €, mit 24 Monaten 24,90 € | Flex, 12 oder 24 Monate | 1 Studio |
 | **[Kieser](/de/kieser-training/)** | 89 € mit 12 Monaten, 69 € mit 24 Monaten, plus Einführung ab 199 € (je nach Studio) | 12 oder 24 Monate | 1 Studio: Biebrich |
+| **[XTRAFIT](/de/xtrafit/)** | BASIC 29 €, PLUS 39 €, FLEX 59 €, plus einmalig 30 € Anmeldegebühr | FLEX 1 Monat, BASIC und PLUS 12 Monate | 2 Studios: Äppelallee und Hauptbahnhof |
 | **[clever fit](/de/clever-fit/)** | Je nach Studio | Meist monatlich kündbar oder 6 bis 24 Monate | 1 Studio: Nordenstadt |
 | **[AG Medical Fitness](/de/ag-medical-fitness/)** | Monatlich kündbar 25 € pro Woche, mit 12 Monaten 19 € pro Woche, plus einmalig 29 € Aktivierungsgebühr | Monatlich kündbar oder 12 Monate | 2 Studios: Delkenheim und Mainz-Kostheim |
 
-<p class="klein">Preise von November 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
+<p class="klein">Preise von November und Dezember 2026, laut den Websites der Anbieter. Prüfe den aktuellen Preis immer beim Anbieter.</p>
 
 ## Was passt zu dir in Wiesbaden?
 
@@ -235,7 +254,7 @@ Fehlt dir noch etwas? Über diese Links suchst du direkt bei Amazon.de:
 <details open>
 <summary>Welche Fitnessstudios in Wiesbaden sind monatlich kündbar?</summary>
 
-McFit hat einen Flex-Tarif. Bei clever fit gibt es in vielen Studios einen monatlich kündbaren Tarif. Urban Sports Club ist monatlich kündbar. Bei Fitness First hängt die Laufzeit von der Mitgliedschaft ab. Mehr dazu unter [Fitnessstudio ohne Vertrag](/de/fitnessstudio-ohne-vertrag/).
+McFit hat einen Flex-Tarif. Bei clever fit gibt es in vielen Studios einen monatlich kündbaren Tarif. Urban Sports Club ist monatlich kündbar. Bei Fitness First hängt die Laufzeit von der Mitgliedschaft ab. XTRAFIT ist mit dem Tarif FLEX monatlich kündbar. Mehr dazu unter [Fitnessstudio ohne Vertrag](/de/fitnessstudio-ohne-vertrag/).
 
 </details>
 

@@ -112,6 +112,7 @@ McFit hat mehrere Studios in Frankfurt. Mit Flex zahlst du 49,90 € im Monat un
 
 - **clever fit:** 1 Studio in Höchst, meist mit monatlich kündbarem Tarif.
 - **Basic-Fit:** 2 Clubs, Flex 34,98 € pro 4 Wochen, also 9,99 € mehr als der Jahresvertrag, mit 4 Wochen Kündigungsfrist.
+- **[XTRAFIT](/de/xtrafit/):** 2 Studios (Nord und Zeil), Tarif FLEX für 59 € im Monat, monatlich kündbar, plus einmalig 30 € Anmeldegebühr.
 - **ELEMENTS:** 2 Premium-Studios (Eschenheimer Turm und Henninger Turm), dazu 1 in Eschborn. Mit 1 Monat Laufzeit 139 € im Monat, plus einmalig 69 € Startpaket.
 - **Barry's:** 1 Studio am Opernplatz, Mitgliedschaft ab 180 € pro 30 Tage (8 Kurse), jederzeit kündbar.
 
