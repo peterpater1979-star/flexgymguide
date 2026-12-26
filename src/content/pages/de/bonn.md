@@ -204,6 +204,38 @@ Bei Fitness First trainierst du in 218 Clubs in Deutschland, davon 1 Club in Bon
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>
 
+<h2 id="xtrafit-studios">XTRAFIT in Bonn</h2>
+
+XTRAFIT hat 1 Studio in Bonn. Mit jeder Mitgliedschaft trainierst du in allen Studios der Kette, auch in anderen Städten. EGYM ist digitales Krafttraining und gehört zu PLUS und FLEX.
+
+| Studio | Geöffnet | EGYM |
+| --- | --- | --- |
+| **Zentrum**<br><span class="klein">Am Hauptbahnhof 6</span> | 24/7 | Ja |
+
+<details>
+<summary>XTRAFIT in 12 weiteren Städten</summary>
+
+<ul class="stedenlijst">
+<li><a href="/de/essen/#xtrafit-studios"><strong>Essen</strong></a> <span class="klein">1 Studio</span></li>
+<li><a href="/de/frankfurt/#xtrafit-studios"><strong>Frankfurt</strong></a> <span class="klein">2 Studios</span></li>
+<li><a href="/de/hamburg/#xtrafit-studios"><strong>Hamburg</strong></a> <span class="klein">1 Studio</span></li>
+<li><strong>Krefeld</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/koeln/#xtrafit-studios"><strong>Köln</strong></a> <span class="klein">6 Studios</span></li>
+<li><strong>Langenfeld</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/mainz/#xtrafit-studios"><strong>Mainz</strong></a> <span class="klein">1 Studio</span></li>
+<li><strong>Offenbach</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Reutlingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Sindelfingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Unna</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/wiesbaden/#xtrafit-studios"><strong>Wiesbaden</strong></a> <span class="klein">2 Studios</span></li>
+</ul>
+
+</details>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
 <h2 id="andere">Weitere Fitnessstudios in Bonn</h2>
 
 | Anbieter | Preis pro Monat | Laufzeit | In Bonn |

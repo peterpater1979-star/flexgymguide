@@ -350,6 +350,39 @@ Jeder Club ist ein RED-Club oder ein BLACK-Club. Mit einer BLACK-Mitgliedschaft 
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
 </div>
 
+<h2 id="xtrafit-studios">Alle XTRAFIT Studios in Frankfurt</h2>
+
+XTRAFIT hat 2 Studios in Frankfurt. Mit jeder Mitgliedschaft trainierst du in allen Studios der Kette, auch in anderen Städten. EGYM ist digitales Krafttraining und gehört zu PLUS und FLEX.
+
+| Studio | Geöffnet | EGYM |
+| --- | --- | --- |
+| **Nord**<br><span class="klein">Berner Straße 109</span> | 24/7 | Nein |
+| **Zeil** (ohne Sauna)<br><span class="klein">Kurt-Schumacher-Straße 32</span> | 6 bis 24 Uhr | Nein |
+
+<details>
+<summary>XTRAFIT in 12 weiteren Städten</summary>
+
+<ul class="stedenlijst">
+<li><a href="/de/bonn/#xtrafit-studios"><strong>Bonn</strong></a> <span class="klein">1 Studio</span></li>
+<li><a href="/de/essen/#xtrafit-studios"><strong>Essen</strong></a> <span class="klein">1 Studio</span></li>
+<li><a href="/de/hamburg/#xtrafit-studios"><strong>Hamburg</strong></a> <span class="klein">1 Studio</span></li>
+<li><strong>Krefeld</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/koeln/#xtrafit-studios"><strong>Köln</strong></a> <span class="klein">6 Studios</span></li>
+<li><strong>Langenfeld</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/mainz/#xtrafit-studios"><strong>Mainz</strong></a> <span class="klein">1 Studio</span></li>
+<li><strong>Offenbach</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Reutlingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Sindelfingen</strong> <span class="klein">1 Studio</span></li>
+<li><strong>Unna</strong> <span class="klein">1 Studio</span></li>
+<li><a href="/de/wiesbaden/#xtrafit-studios"><strong>Wiesbaden</strong></a> <span class="klein">2 Studios</span></li>
+</ul>
+
+</details>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/xtrafit/">Alles über XTRAFIT</a>
+</div>
+
 <h2 id="andere">Weitere Fitnessstudios in Frankfurt</h2>
 
 | Anbieter | Preis pro Monat | Laufzeit | In Frankfurt |

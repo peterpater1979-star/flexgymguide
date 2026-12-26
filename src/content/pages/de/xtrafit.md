@@ -101,15 +101,10 @@ Ohne Anmeldung geht es mit dem Wochenticket: 7 Tage Training, erhältlich im Stu
 
 <h2 id="studios">Alle Studios</h2>
 
-Das Team ist überall täglich von 8 bis 22 Uhr da.
+Das Team ist überall täglich von 8 bis 22 Uhr da. Die meisten Studios hat XTRAFIT in Köln:
 
 | Studio | Geöffnet | EGYM |
 | --- | --- | --- |
-| **Bonn-Zentrum**<br><span class="klein">Am Hauptbahnhof 6</span> | 24/7 | Ja |
-| **Essen-Vogelheim**<br><span class="klein">Bottroper Straße 244</span> | 24/7 | Ja |
-| **Frankfurt-Nord**<br><span class="klein">Berner Straße 109</span> | 24/7 | Nein |
-| **Frankfurt-Zeil** (ohne Sauna)<br><span class="klein">Kurt-Schumacher-Straße 32</span> | 6 bis 24 Uhr | Nein |
-| **Hamburg-Wandsbek**<br><span class="klein">Wandsbeker Marktstraße 103-105</span> | 6 bis 24 Uhr | Nein |
 | **Köln-Buchheim**<br><span class="klein">Germaniastraße 47</span> | 24/7 | Ja |
 | **Köln-Ehrenfeld**<br><span class="klein">Am Gleisdreieck 1-5</span> | 24/7 | Ja |
 | **Köln-Marsdorf**<br><span class="klein">Max-Planck-Straße 2</span> | 24/7 | Nein |
@@ -118,10 +113,15 @@ Das Team ist überall täglich von 8 bis 22 Uhr da.
 | **Köln-Zentrum**<br><span class="klein">Schildergasse 33</span> | 6 bis 24 Uhr | Ja |
 
 <details>
-<summary>Weitere 9 Studios anzeigen</summary>
+<summary>14 Studios in 12 weiteren Städten anzeigen</summary>
 
 | Studio | Geöffnet | EGYM |
 | --- | --- | --- |
+| **Bonn-Zentrum**<br><span class="klein">Am Hauptbahnhof 6</span> | 24/7 | Ja |
+| **Essen-Vogelheim**<br><span class="klein">Bottroper Straße 244</span> | 24/7 | Ja |
+| **Frankfurt-Nord**<br><span class="klein">Berner Straße 109</span> | 24/7 | Nein |
+| **Frankfurt-Zeil** (ohne Sauna)<br><span class="klein">Kurt-Schumacher-Straße 32</span> | 6 bis 24 Uhr | Nein |
+| **Hamburg-Wandsbek**<br><span class="klein">Wandsbeker Marktstraße 103-105</span> | 6 bis 24 Uhr | Nein |
 | **Krefeld-Cracau**<br><span class="klein">Oppumer Straße 53-61</span> | 24/7 | Ja |
 | **Langenfeld-Berghausen**<br><span class="klein">Raiffeisenstraße 15-16</span> | 24/7 | Nein |
 | **Mainz-Bretzenheim**<br><span class="klein">Haifa-Allee 26</span> | 24/7 | Ja |
@@ -155,13 +155,13 @@ BASIC und PLUS haben eine Mindestlaufzeit von 12 Monaten. Du kündigst mit einem
 
 XTRAFIT hat Studios in diesen Städten aus unserem Ratgeber:
 
-- [Köln](/de/koeln/#xtrafit): Buchheim, Ehrenfeld, Marsdorf, Ossendorf, Poll und Zentrum
-- [Frankfurt](/de/frankfurt/#xtrafit): Nord und Zeil
-- [Wiesbaden](/de/wiesbaden/#xtrafit): Äppelallee und Hauptbahnhof
-- [Bonn](/de/bonn/#xtrafit): am Hauptbahnhof
-- [Essen](/de/essen/#xtrafit): Vogelheim
-- [Hamburg](/de/hamburg/#xtrafit): Wandsbek
-- [Mainz](/de/mainz/#xtrafit): Bretzenheim
+- [Köln](/de/koeln/#xtrafit-studios): Buchheim, Ehrenfeld, Marsdorf, Ossendorf, Poll und Zentrum
+- [Frankfurt](/de/frankfurt/#xtrafit-studios): Nord und Zeil
+- [Wiesbaden](/de/wiesbaden/#xtrafit-studios): Äppelallee und Hauptbahnhof
+- [Bonn](/de/bonn/#xtrafit-studios): am Hauptbahnhof
+- [Essen](/de/essen/#xtrafit-studios): Vogelheim
+- [Hamburg](/de/hamburg/#xtrafit-studios): Wandsbek
+- [Mainz](/de/mainz/#xtrafit-studios): Bretzenheim
 
 ## Häufige Fragen
 
