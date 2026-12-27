@@ -34,6 +34,19 @@ L’Appart Fitness est une chaîne française de salles de sport, avec 118 salle
 <a class="knop knop-rand" href="https://www.lappartfitness.com/">Voir le site de L’Appart Fitness</a>
 </div>
 
+<h2 id="concept">Ce qui fait L’Appart Fitness</h2>
+
+L’Appart Fitness mise sur le sport à la carte : tu choisis ton rythme, seul, en petit groupe ou avec un coach. Le réseau appartient à Fitnessea Group et compte, selon L’Appart Fitness, 70 franchisés.
+
+- **Quatre façons de t’entraîner.** Le plateau muscu-cardio en libre-service, les cours collectifs, les Small Groups et le coaching personnalisé. Tu peux les mélanger selon ta semaine.
+- **Un plateau complet.** Machines guidées pour démarrer, machines libres pour aller plus loin, et un espace de cross-training avec kettlebells, slam balls, cordes ondulatoires et barres de traction. Les coachs te montrent comment utiliser les machines.
+- **Beaucoup de cours collectifs.** Du renforcement musculaire (BodyPump, par exemple) au cardio (RPM, Body Combat), en passant par le yoga, le Pilates, la danse et les sports de combat. Il y a même des cours pour les 12-16 ans, et des activités aquatiques dans plusieurs salles.
+- **Les Small Groups.** Des séances intensives de 45 minutes en petit comité, avec un nouveau WOD (workout du jour) à chaque fois, qui mélange cardio et renforcement musculaire avec kettlebell, TRX, boxe ou battle rope. Ils sont accessibles à tous les niveaux, selon le club.
+- **Une appli complète.** Avec Joy by L’Appart Fitness, tu réserves tes cours, tu vois la liste d’attente quand un cours est complet, tu entres dans ton club avec ton QR code (même hors ligne) et tu suis des programmes et plus de 400 vidéos à la demande.
+- **Du coaching si tu veux.** Un coach personnel adapte le programme à ton objectif, et le club propose aussi des plans alimentaires avec une diététicienne-nutritionniste.
+
+Les activités varient d’une salle à l’autre : regarde le planning de ton club avant de t’inscrire.
+
 <h2 id="formules">Les formules</h2>
 
 | Formule | Prix toutes les 4 semaines | Engagement |
