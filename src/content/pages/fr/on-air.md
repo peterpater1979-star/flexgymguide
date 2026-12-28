@@ -33,6 +33,8 @@ ON AIR Fitness est une chaîne de grandes salles de sport haut de gamme, avec pl
 
 <h2 id="concept">Ce qui fait ON AIR</h2>
 
+<img class="deco-rond" src="/img/foto/on-air-rond-roeimachine.webp" alt="Femme à la machine de tirage horizontal dans une salle de sport" width="360" height="360" loading="lazy">
+
 ON AIR Fitness mise sur la simplicité : un abonnement sans engagement annuel, un accès illimité à tous les clubs du réseau, et de grandes salles où tu t’entraînes en libre-service. Le prix est donné par semaine (dès 7,99 €), ce qui rend l’abonnement facile à comparer.
 
 - **Sans engagement annuel.** Tous les abonnements s’arrêtent avec 8 semaines de préavis.
@@ -55,12 +57,14 @@ Tu paies toutes les 4 semaines, donc 13 fois par an. En plus, tu paies 50 € de
 
 <h2 id="salles">Ce que tu trouves dans les salles</h2>
 
+<img class="deco-rond" src="/img/foto/on-air-rond-halterschijf.webp" alt="Disque de musculation noir sur un rack rouge" width="360" height="360" loading="lazy">
+
 - **De grandes salles**, de 900 à 5 000 m²
 - **Force, musculation guidée, cardio, boxing et haltérophilie**
 - **Un espace réservé aux femmes**
 - **Cours collectifs** dans certains clubs : zumba, yoga, Pilates, cours Les Mills
 
-<div class="fotobanner smal met-img h340" style="--pos: center 40%"><img src="/img/foto/on-air-vrouw-roeimachine.webp" alt="Femme à la machine de tirage horizontal dans une salle de sport" width="1000" height="667" loading="lazy"><span class="fotocredit">Photo : Achi Murusidze</span></div>
+<p class="klein">Photos : Achi Murusidze et Dubtastic.</p>
 
 <h2 id="villes">Dans quelles villes ?</h2>
 
