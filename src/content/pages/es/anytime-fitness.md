@@ -33,7 +33,7 @@ Anytime Fitness es una cadena de gimnasios pequeños, abiertos las 24 horas, con
 
 <h2 id="concepto">Qué ofrece Anytime Fitness</h2>
 
-Anytime Fitness es entrenar en un gimnasio pequeño y cercano, donde los entrenadores te conocen por tu nombre. La idea es que entrenes cuando te venga bien: los clubes están abiertos las 24 horas, todos los días del año.
+Anytime Fitness es entrenar en un gimnasio pequeño y cercano, donde los entrenadores saben quién eres. La idea es que entrenes cuando te venga bien: los clubes están abiertos las 24 horas, todos los días del año.
 
 - **Siempre abierto.** Con una sola llave o con la app entras en tu club a cualquier hora, y también en los clubes de otros países.
 - **Clubes pequeños y tranquilos.** Son clubes de tamaño humano, con aparatos modernos, donde según la cadena casi nunca hay cola.

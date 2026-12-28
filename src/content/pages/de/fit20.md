@@ -32,6 +32,18 @@ fit20 ist Personal Training in einem kleinen Studio: Einmal pro Woche trainierst
 <a class="knop knop-rand" href="https://www.fit20.com/de/studios">Zur Website von fit20</a>
 </div>
 
+<h2 id="konzept">Wofür fit20 steht</h2>
+
+fit20 will Krafttraining so einfach machen, dass du wirklich dabeibleibst. Dafür reicht ein fester Termin pro Woche: 20 Minuten, ein Trainer, kein Drumherum.
+
+- **Langsam und intensiv.** Du bewegst relativ schwere Gewichte ruhig und kontrolliert. Das ist kurz, aber fordernd.
+- **Ein Trainer an deiner Seite.** Er kommt aus der fit20 Academy, achtet bei jeder Übung auf deine Haltung und motiviert dich, wenn es schwer wird.
+- **Keine Sporttasche.** Im kühlen Studio schwitzt du kaum. Umziehen und Duschen kannst du dir sparen.
+- **Ruhige Atmosphäre.** Kein voller Trainingsraum und kein Warten auf Geräte.
+- **Fortschritt zum Nachlesen.** Deine Ergebnisse findest du nach jeder Einheit in der fit20 App.
+
+fit20 passt zu dir, wenn du wenig Zeit hast oder dich in großen Studios nicht wohlfühlst. Wer Kurse, Ausdauer oder Gesellschaft sucht, ist woanders besser aufgehoben.
+
 <h2 id="preise">Mitgliedschaften</h2>
 
 Das sind die unverbindlichen Preisempfehlungen pro Person und Monat. Dein Studio kann davon abweichen.

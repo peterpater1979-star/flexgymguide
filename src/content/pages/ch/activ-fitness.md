@@ -36,10 +36,10 @@ Activ Fitness ist eine Schweizer Fitnesskette der movemi AG mit über 120 Studio
 Activ Fitness will mehr sein als ein Studio mit Geräten: Die Schweizer Kette verbindet Kraft, Cardio, Kurse, Wellness und Gesundheit unter einem Dach. Auf der eigenen Seite steht das Motto, den ersten Schritt zu einem «activen Lifestyle» zu machen.
 
 - **Kraft und Functional Zone.** Geräte, freie Gewichte und eine Functional Zone zum Muskelaufbau.
-- **Cardio.** Bereiche für Ausdauertraining und mehr Leistung.
+- **Cardio.** Bereiche für dein Ausdauertraining.
 - **Rund 30 Kurse.** Gruppenkurse zum gemeinsamen Training.
 - **Wellnesszone.** Ein Bereich zum Erholen nach dem Training.
-- **Gesundheit mit Partnern.** Professionelle Partner für den Gesundheitsfokus.
+- **Gesundheit mit Partnern.** Für Gesundheitsthemen arbeitet die Kette mit professionellen Partnern.
 - **Kinderbetreuung.** Während du trainierst, werden deine Kinder von qualifiziertem Personal betreut.
 
 Angebot und Ausstattung unterscheiden sich je nach Studio: Prüfe im Club deiner Wahl, welche Bereiche es gibt.

@@ -33,16 +33,16 @@ Snap Fitness is a chain of small 24/7 gyms with more than 100 clubs in the UK, m
 
 <h2 id="concept">What Snap Fitness stands for</h2>
 
-Snap Fitness describes itself as a simple, supportive gym for real life. Most locations are open 24/7, and the idea is a welcoming, judgment-free place where you can work out on your own schedule and build consistency over time.
+Snap Fitness wants to be an inclusive, welcoming gym that fits around your life. Doors open around the clock, contracts are flexible, and members describe the atmosphere on its site as friendly, like being part of a wider family.
 
-- **24/7 access.** Most locations are open around the clock, so you can train early, late or anytime in between. Access hours vary by location.
-- **Flexible membership.** Many locations offer month-to-month memberships instead of long-term contracts. Prices are set by each gym.
-- **Quieter than big gyms.** Because of 24/7 access, Snap Fitness says its locations are typically less crowded, and some members choose off-peak times.
-- **Locally owned.** Gyms are run by local owners who are connected to their community.
-- **For every level.** The gyms are built to be welcoming to beginners, with easy-to-use equipment and optional coaching or training support.
-- **Value, not just low price.** Snap Fitness says it focuses on straightforward pricing and a modern, clean gym, without paying for amenities you don't need.
+- **Train anytime.** With 24/7 access and multi-club access, you’re not tied to one timetable or one location.
+- **Classes in your membership.** The group timetable includes the likes of Reformer Pilates, Ride, Yoga and Core.
+- **Personal trainers on hand.** They can build a plan with you and help you improve your technique.
+- **Recovery tools.** Snap Fitness gives recovery a place next to weights and classes.
+- **The Snap App.** It’s free for members, tracks your progress and has on-demand workouts.
+- **Rooted locally.** Gyms support local charities through Snap Cares, and young athletes through Grassroots to Greatness.
 
-Facilities and services differ per club, so check your local gym.
+It suits you if you want a friendly local gym with long hours and no heavy commitment. Facilities and classes differ per club, so check your local gym.
 
 <h2 id="gyms">Snap Fitness in your city</h2>
 

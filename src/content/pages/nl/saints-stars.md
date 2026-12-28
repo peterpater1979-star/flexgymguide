@@ -34,12 +34,12 @@ Saints & Stars noemt zichzelf een wereld van training, wellness en herstel in vi
 
 - **15+ signature classes.** Van HIIT en boksen tot kracht, yoga en Reformer. Onbeperkt workouts zijn bij elk lidmaatschap inbegrepen.
 - **Ruime open gyms.** Je traint er op je eigen manier, alleen of met een personal trainer.
-- **Wellness en herstel.** Sauna, ijsbaden, rode-lichttherapie, compressie en zuurstoftherapie zijn er om na je training te herstellen.
+- **Wellness en herstel.** Er zijn onder meer een sauna en ijsbaden, en het aanbod gaat verder met rood licht, compressie en zuurstoftherapie.
 - **Luxe afwerking.** De clubs hebben sfeervolle interieurs, onbeperkt verse handdoeken, SKINS-producten en Dyson-stylingtools.
 - **Eén lidmaatschap, vier clubs.** Beide lidmaatschappen geven toegang tot alle clubs, waaronder de eerste club in Amsterdam-West en een club in een historische kerk.
 - **Een community.** Saints & Stars wil meer zijn dan een gym: een plek waar leden samen trainen, racen en vieren.
 
-Het past vooral bij wie een premium ervaring zoekt, met lessen in kleine groepen en voorzieningen voor ná de training.
+Het past vooral bij wie een premium ervaring zoekt, met een breed lesaanbod en voorzieningen voor ná de training.
 
 <h2 id="prijzen">Lidmaatschappen</h2>
 

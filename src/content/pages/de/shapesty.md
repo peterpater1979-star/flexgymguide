@@ -31,6 +31,18 @@ Shapesty ist ein Boutique-Studio für Lagree in Berlin. Lagree ist ein intensive
 <a class="knop knop-rand" href="https://shapesty.com/">Zur Website von Shapesty</a>
 </div>
 
+<h2 id="konzept">Wofür Shapesty steht</h2>
+
+Shapesty hat sich auf eine einzige Methode spezialisiert: Lagree. Sieht ruhig aus, ist es aber nicht. Langsame, kontrollierte Bewegungen gegen konstanten Widerstand machen die Kurse zu einem echten Kraftakt.
+
+- **Der Megaformer.** Das Gerät arbeitet mit Federn und lässt sich an dein Niveau anpassen.
+- **Intensiv ohne Sprünge.** Die Muskeln bleiben lange unter Spannung, ganz ohne Schwung und harte Landungen.
+- **Alles in 45 Minuten.** Kraft, Ausdauer, Beweglichkeit und Balance in einem Format.
+- **Höchstens 12 Personen.** So haben die Trainer Zeit, dich direkt zu korrigieren.
+- **Studio und Shop.** Shapesty bietet auch ausgewählte Sportkleidung an.
+
+Shapesty passt zu dir, wenn du Pilates auf dem Reformer magst und eine Stufe intensiver trainieren willst. Der Fokus liegt klar auf Technik.
+
 <h2 id="studios">Die Studios in Berlin</h2>
 
 | Studio | Adresse |

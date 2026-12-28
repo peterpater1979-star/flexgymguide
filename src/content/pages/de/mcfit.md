@@ -30,6 +30,18 @@ McFit ist nach Mitgliederzahl die größte Fitnessstudiokette Deutschlands, mit 
 
 <p class="klein">Preise und Bedingungen ändern sich regelmäßig. Prüfe die aktuelle Situation immer bei McFit.</p>
 
+<h2 id="konzept">Wofür McFit steht</h2>
+
+McFit steht für unkompliziertes Training zum günstigen Preis, mit viel Eisen und einem Augenzwinkern. „Schluss mit Eisenmangel“ heißt es dort, und gemeint ist das wörtlich: rund 40 Tonnen Hanteln und Gewichte pro Studio.
+
+- **Stark im Krafttraining.** Freie Gewichte sind das Herzstück, dazu kommen Geräte von gym80, made in Germany.
+- **Trainingsvielfalt.** Cardio, Functional Training mit Kettlebells, Sandbags und Battle Ropes und ein separater Bereich für Frauen.
+- **Große Kursauswahl.** Von Boxen, HIIT und Cycling bis Yoga, Pilates und Rückentraining, in den teilnehmenden Studios.
+- **Coaches nach Bedarf.** Du kannst eine Einheit mit einem Coach buchen oder dir einen Personal Trainer aussuchen.
+- **Studios im Umbau.** McFit modernisiert nach und nach alle Standorte, mit neuem Design und neuen Geräten.
+
+McFit passt zu dir, wenn du selbstständig trainierst, gern Gewichte bewegst und auf den Preis achtest. Schau dir dein Studio vorher an, denn die Ausstattung ist nicht überall gleich.
+
 <h2 id="preise">Tarife und Preise</h2>
 
 So sahen die Preise im Dezember 2026 aus, pro Monat:

@@ -29,6 +29,18 @@ ON AIR Fitness es una cadena francesa de gimnasios grandes y de gama alta, con m
 <a class="knop knop-rand" href="https://www.onairfitness.es/">Ir a la web de ON AIR</a>
 </div>
 
+<h2 id="concepto">Qué ofrece ON AIR</h2>
+
+ON AIR apuesta por clubes grandes, con máquinas de gama alta y espacio para estilos muy distintos. La invitación es superarte en cada sesión, a tu ritmo o en una clase.
+
+- **Certificado HYROX.** ON AIR es HYROX Training Club, así que puedes preparar la competición, con carrera y estaciones funcionales, en tu gimnasio de siempre.
+- **Hybrid Training en grupo reducido.** Las clases combinan fuerza, resistencia y técnica con trineos, kettlebells y jaulas de cross training. El entrenador guía y corrige.
+- **Boxeo y MMA.** Según el club, también hay clases de deportes de contacto.
+- **Una sala solo para mujeres.** Para quien prefiere entrenar con más tranquilidad.
+- **Una red grande.** ON AIR habla de más de 126 clubes en España y en el extranjero, y todas las cuotas dan acceso a ellos.
+
+ON AIR encaja contigo si te gusta la fuerza o el entrenamiento funcional y valoras las instalaciones. Las clases y las zonas cambian según el club.
+
 <h2 id="cuotas">Las cuotas</h2>
 
 | Cuota | Cada 4 semanas | A la semana | Además |

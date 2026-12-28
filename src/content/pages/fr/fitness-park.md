@@ -30,6 +30,19 @@ Fitness Park est une chaîne française de salles de sport, avec plus de 300 clu
 <a class="knop knop-rand" href="https://www.fitnesspark.fr/">Voir le site de Fitness Park</a>
 </div>
 
+<h2 id="concept">Ce qui fait Fitness Park</h2>
+
+Fitness Park s’adresse à ceux qui veulent se dépasser : des salles spacieuses et récentes, avec une large place pour la musculation, la force et la préparation physique. Le réseau annonce plus de 360 clubs en France et à l’étranger.
+
+- **La force au premier plan.** Certains clubs ont un espace powerlifting et haltérophilie, avec du matériel d’entraînement et de compétition.
+- **Prêt pour l’HYROX.** Des espaces dédiés te permettent de préparer la course dans de bonnes conditions, à côté du cross-training.
+- **Boxe en libre accès.** Dans les clubs équipés, tu t’entraînes au sac quand tu veux.
+- **Des cours à la carte.** Vidéo en studio ou avec coach : tu n’es pas obligé de suivre un horaire fixe.
+- **Un espace réservé aux femmes.** Il existe dans une partie des salles.
+- **Une appli et un programme de fidélité.** L’appli t’accompagne avant, pendant et après ta séance. Le programme, gratuit, récompense ta régularité.
+
+C’est un bon choix si tu t’entraînes en autonomie et que tu veux du matériel complet. Les espaces varient d’un club à l’autre : vérifie la fiche du tien.
+
 <h2 id="formules">Les formules</h2>
 
 | Toutes les 4 semaines | Sans engagement | Avec engagement |

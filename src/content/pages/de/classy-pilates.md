@@ -25,6 +25,17 @@ Classy Pilates ist ein Boutique-Studio für Reformer-Pilates in Frankfurt am Mai
 | **Mitgliedschaft** | Mindestlaufzeit 1, 6 oder 12 Monate, Preis: frag nach |
 | **Kurs absagen** | Bis 12 Stunden vor Kursbeginn |
 
+<h2 id="konzept">Wofür Classy Pilates steht</h2>
+
+„Move with intention“ lautet das Motto von Classy Pilates. Das Studio konzentriert sich ganz auf Frankfurt und auf hochwertiges Pilates: persönlich angeleitet, mit Blick auf saubere Technik statt auf Tempo.
+
+- **Klassik trifft moderne Technik.** Die Reformer-Kurse verbinden die Methode von Joseph Pilates mit neueren Trainingsformen.
+- **Von präzise bis kraftvoll.** Mat ist ruhig und fließend, Reformer vielseitig, Powerformer langsam, kontrolliert und richtig anstrengend.
+- **Barre als Ergänzung.** Im Studio Bahnhofsviertel Ladies kommen auch elegante Barre-Elemente dazu.
+- **Nah an deinem Alltag.** Sechs Studios in der Stadt, und dein Guthaben gilt an allen Standorten.
+
+Classy Pilates passt zu dir, wenn du an Haltung, Kontrolle und Kraft arbeiten willst und ein kleineres Studio einem großen Gym vorziehst.
+
 <h2 id="kurse">Reformer, Powerformer und mehr</h2>
 
 <div class="kolommen">

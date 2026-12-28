@@ -33,7 +33,7 @@ Anytime Fitness is een keten van kleine sportscholen die 24 uur per dag open zij
 
 <h2 id="concept">Waar Anytime Fitness voor staat</h2>
 
-Anytime Fitness is sporten in een kleinschalige, gezellige club waar de trainers je bij naam kennen. Je kunt er elke dag van het jaar binnen, ook op feestdagen, en dat is de kern van het concept: je sport wanneer het jou uitkomt, niet wanneer de club open is.
+Anytime Fitness is sporten in een kleinschalige, gezellige club waar de trainers weten wie je bent. Je kunt er elke dag van het jaar binnen, ook op feestdagen, en dat is de kern van het concept: je sport wanneer het jou uitkomt, niet wanneer de club open is.
 
 - **Altijd open, overal.** Met één sleutel of de app kom je in alle clubs, in Nederland en in het buitenland. Met de AF Access Pass gebruik je je telefoon als sleutel.
 - **Rustig en schoon.** De clubs zijn klein en worden schoon gehouden, dus je staat volgens Anytime Fitness nooit in de rij voor een apparaat. Je hebt een privédouche en een eigen kleedkamer, en de koffie is gratis.

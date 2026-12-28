@@ -32,6 +32,18 @@ Urban Sports Club is een sportpas met een vaste prijs per maand. Met je abonneme
 <a class="knop knop-rand" href="https://urbansportsclub.com/nl/prices/amsterdam?duration=monthly">Actuele prijzen op urbansportsclub.com</a>
 </div>
 
+<h2 id="concept">Waar Urban Sports Club voor staat</h2>
+
+Urban Sports Club is er voor wie niet wil kiezen. In plaats van één sportschool krijg je met één abonnement toegang tot veel verschillende gyms, studio’s en baden, en beslis je per keer waar je zin in hebt.
+
+- **Afwisseling.** Maandag yoga, woensdag krachttraining en in het weekend zwemmen of klimmen: het valt allemaal onder hetzelfde abonnement.
+- **Vier niveaus.** Je kiest zelf hoe vaak en hoe breed je wilt sporten, van Essential tot Max.
+- **Duidelijke kosten.** Je betaalt een vast bedrag per maand en rekent niet per les in credits.
+- **Ook thuis.** Live onlinelessen en video’s horen erbij, voor de dagen dat je de deur niet uit wilt.
+- **Mee op reis.** Je kunt ook inchecken bij partnerlocaties in andere Europese landen.
+
+Urban Sports Club komt het best tot zijn recht in een grote stad, waar je veel partners in de buurt hebt. Ga je altijd naar dezelfde gym, dan is een gewoon lidmaatschap daar vaak voordeliger.
+
 <h2 id="abonnementen">De abonnementen in Amsterdam en Rotterdam</h2>
 
 | Abonnement | Prijs per maand | Bezoeken per maand | Live onlinelessen | Video on demand |

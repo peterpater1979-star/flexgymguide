@@ -31,6 +31,18 @@ Magic Form est une chaîne de 30 salles de sport, surtout en Île-de-France, ave
 <a class="knop knop-rand" href="https://magic-form.fr/">Voir le site de Magic Form</a>
 </div>
 
+<h2 id="concept">Ce qui fait Magic Form</h2>
+
+Chez Magic Form, le maître mot est « ensemble ». Le réseau mise sur la bonne humeur et sur des coachs présents en vrai, avec une devise simple : bouger, kiffer, partager.
+
+- **Des cours en nombre.** Le réseau annonce plus de 2 000 entraînements par semaine, conçus pour tous les niveaux.
+- **Des coachs « en chair et en os ».** Magic Form met ses coachs en avant : ils animent les cours et t’encouragent, que tu débutes ou non.
+- **Un choix très large.** Cardio, renforcement, cours chorégraphiés, Les Mills, mais aussi yoga, pilates et stretching pour les moments plus calmes.
+- **Des cours qui sortent de l’ordinaire.** Le planning comprend aussi des formats plus originaux, à découvrir dans ton club.
+- **Un ton détendu.** On vient pour se dépenser et se faire du bien, pas pour la performance à tout prix.
+
+Magic Form convient bien si c’est le groupe qui te motive. Le planning change selon la salle : regarde les cours de ton club avant de choisir ta formule.
+
 <h2 id="formules">Les formules</h2>
 
 | Formule | Avec engagement 52 semaines | Sans engagement | Ce que tu as |

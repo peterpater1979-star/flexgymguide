@@ -32,6 +32,18 @@ O Holmes Place é uma cadeia de clubes de fitness premium com clubes em vários 
 <a class="knop knop-rand" href="https://www.holmesplace.com/pt/pt">Ir para o site do Holmes Place</a>
 </div>
 
+<h2 id="conceito">O que oferece o Holmes Place</h2>
+
+O Holmes Place vê o clube como um lugar para cuidares de ti, não só para treinares. A ideia da marca é que uma vida mais ativa é mais fácil em comunidade.
+
+- **Treino com acompanhamento.** Há personal training, nutrição e fisioterapia para quem quer mais do que uma sala de máquinas.
+- **Muitas aulas.** O horário é largo e inclui aulas exclusivas da marca.
+- **Água e calor.** A piscina, o jacuzzi, a sauna e o banho turco fazem parte da experiência em todos os clubes.
+- **Tempo para ficar.** O lounge e o restaurante convidam a prolongar a visita.
+- **Também para famílias.** Muitos clubes têm um espaço para crianças.
+
+O Holmes Place é indicado para quem vai usar a piscina, as aulas e o spa. Se só procuras musculação, um ginásio low-cost chega.
+
 <h2 id="clubes">O que tem cada clube</h2>
 
 Segundo o Holmes Place, todos os clubes em Portugal têm:

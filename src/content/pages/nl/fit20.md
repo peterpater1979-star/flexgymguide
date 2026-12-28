@@ -32,6 +32,18 @@ fit20 is personal training in een kleine studio: één keer per week train je 20
 <a class="knop knop-rand" href="https://www.fit20.com/nl/home">Naar de website van fit20</a>
 </div>
 
+<h2 id="concept">Waar fit20 voor staat</h2>
+
+fit20 draait om één belofte: krachttraining die je echt volhoudt. Eén vaste afspraak van 20 minuten per week, met een trainer naast je. Meer hoef je niet te plannen.
+
+- **Langzaam en zwaar.** Je doet de oefeningen rustig en gecontroleerd, met relatief zware gewichten. Daardoor is de training kort, maar wel pittig.
+- **Altijd persoonlijke aandacht.** Een trainer die is opgeleid via de fit20 Academy begeleidt elke oefening en let op je houding. Op een scherm zie je je eigen techniek terug.
+- **Geen sporttas nodig.** De studio is koel, zodat je nauwelijks zweet. Je traint in je gewone kleren en hoeft na afloop niet te douchen.
+- **Rust.** Geen volle zaal en geen wachttijd bij apparaten: je komt op je eigen tijd en bent zo weer weg.
+- **Je ziet je vooruitgang.** Na elke training staan je resultaten per oefening in de fit20 App.
+
+fit20 past bij wie weinig tijd heeft, sportscholen liever mijdt of graag een stok achter de deur heeft. Zoek je variatie, cardio of een groep, kijk dan verder.
+
 <h2 id="prijzen">Abonnementen</h2>
 
 Dit zijn de adviesprijzen per persoon per maand. Je studio kan er iets van afwijken.

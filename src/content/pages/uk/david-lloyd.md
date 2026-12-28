@@ -33,6 +33,18 @@ David Lloyd is a chain of large health clubs with more than 100 clubs in the UK 
 <a class="knop knop-rand" href="https://www.davidlloyd.co.uk/">Visit the David Lloyd website</a>
 </div>
 
+<h2 id="concept">What David Lloyd stands for</h2>
+
+David Lloyd is a place to spend half a day, not just an hour. The clubs combine sport, relaxation and social life, and there’s something for every member of the family.
+
+- **Racquet sports.** Tennis is the classic, and many clubs add padel, pickleball, squash or badminton. You can play friends or join a league.
+- **Pools for every mood.** Swim lengths, book a lesson or splash about with the children, indoors and at most clubs outdoors too.
+- **Time to unwind.** Hydro pools, saunas and steam rooms are there after your workout, and some clubs have a full Spa Retreat or Spa Garden.
+- **A real club feel.** Members eat, meet friends and even work in the Clubrooms.
+- **Family first.** Children have their own classes, clubs and lessons.
+
+It suits families, racquet players and anyone who will use more than the gym floor. If you just want to lift weights, you’d be paying for a lot you don’t use.
+
 <h2 id="memberships">Memberships</h2>
 
 | Membership | What you get |

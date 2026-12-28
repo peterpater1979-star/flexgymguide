@@ -31,6 +31,18 @@ Barry's ist ein Boutique-Studio für HIIT-Kurse mit Laufband und Krafttraining. 
 <a class="knop knop-rand" href="https://www.barrys.com/">Zur Website von Barry's</a>
 </div>
 
+<h2 id="konzept">Wofür Barry's steht</h2>
+
+Barry's ist bekannt für den Red Room: rotes, gedimmtes Licht, laute Musik und ein Coach, der die ganze Gruppe durch Intervalle führt. Aus einem harten Training wird so fast eine Clubnacht.
+
+- **Laufband und Boden.** Du wechselst zwischen Intervallen auf dem Woodway-Laufband und Krafttraining mit Gewichten.
+- **Du bestimmst das Tempo.** Der Coach nennt Bereiche für Geschwindigkeit und Steigung. Gehen, joggen oder sprinten: Alles ist erlaubt.
+- **Laufen ist kein Muss.** Mit „Double Floor“ bleibst du den ganzen Kurs beim Krafttraining.
+- **Fester Wochenplan.** Jeder Tag hat einen eigenen Muskelschwerpunkt, das Programm wechselt jede Woche.
+- **Alles vor Ort.** Es gibt Handtücher und Schließfächer, dazu die Fuel Bar für den Shake nach dem Kurs. Die meisten Studios haben auch Duschen.
+
+Barry's passt zu dir, wenn du gern an deine Grenze gehst und dich von Musik antreiben lässt. Beim ersten Mal kommst du am besten 15 Minuten früher, dann zeigt dir das Team alles.
+
 <h2 id="studios">Die Studios</h2>
 
 | Stadt | Adresse |

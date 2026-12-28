@@ -43,9 +43,8 @@ Wefit.club mise sur la motivation : des salles modernes et conviviales, à taill
 - **Des coachs qualifiés.** Les coachs sportifs diplômés d’État t’accompagnent, pour la musculation comme pour les cours.
 - **Des cours variés, en live ou en studio cinéma.** Les cours collectifs s’adaptent à tous les niveaux, avec des concepts très différents. Dans un studio cinéma, tu suis un cours sur grand écran, ce qui facilite les horaires.
 - **Une appli complète.** Dans l’appli, tu trouves les horaires, les cours, les réservations, les replays, ton programme personnalisé et les événements du club.
-- **Un réseau en croissance.** Wefit.club a ouvert une nouvelle salle à Changé le 1er novembre, avec cardio, musculation, cross-training et cours collectifs en cinéma.
 
-Wefit.club convient à ceux qui préfèrent une salle de ville moyenne, où les coachs te connaissent, à un grand club impersonnel.
+Wefit.club convient à ceux qui aiment varier les cours et préfèrent une salle à taille humaine, avec un coach à qui demander conseil.
 
 <h2 id="formules">Les formules</h2>
 

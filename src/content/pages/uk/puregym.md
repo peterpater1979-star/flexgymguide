@@ -31,6 +31,18 @@ PureGym is a budget gym chain with over 450 gyms across the UK, most of them ope
 <a class="knop knop-rand" href="https://www.puregym.com/">Visit the PureGym website</a>
 </div>
 
+<h2 id="concept">What PureGym stands for</h2>
+
+PureGym opened its first gym in Leeds in 2009 with a simple belief: everyone should be able to enjoy being active. It has grown to more than 700 gyms worldwide by keeping things affordable and leaving out what most people never use.
+
+- **Only what matters.** No pools or cafés, but plenty of equipment and space.
+- **Judgement-free.** PureGym wants beginners to feel as welcome as regulars, and says it aims to be “feel-good-fit” rather than just gym-fit.
+- **Something for every goal.** Classes run from high-energy to mindful, and personal trainers can help you build confidence.
+- **Independently checked.** All its UK gyms hold FITcert Level 4, an independent audit of safety, management and member experience.
+- **A useful app.** You use it for classes, workouts and your membership.
+
+It suits you if you want a well-equipped gym at a low price and the freedom to leave. Popular gyms can be busy at peak times, so quieter hours are worth trying.
+
 <h2 id="plans">The plans</h2>
 
 | Plan | Typical price | What you get |

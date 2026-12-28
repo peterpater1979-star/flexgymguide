@@ -34,6 +34,18 @@ Los antiguos gimnasios McFit en España ahora son de Basic-Fit. Si eras socio de
 <a class="knop knop-rand" href="https://www.basic-fit.com/es-es/precios">Ir a la web de Basic-Fit</a>
 </div>
 
+<h2 id="concepto">Qué ofrece Basic-Fit</h2>
+
+Basic-Fit quiere que entrenar sea fácil y asequible. Con más de 1.700 clubes en Europa, según la cadena, apuesta por la cercanía y la autonomía: vas cuando te viene bien y decides tú qué hacer.
+
+- **Horarios amplios.** Muchos clubes abren las 24 horas, todos los días.
+- **Una app con más de 1.000 entrenamientos.** Te da ideas y estructura aunque entrenes sin entrenador.
+- **Clases en directo.** Las clases colectivas entran en todas las cuotas, en los clubes que las ofrecen.
+- **Báscula de análisis corporal.** Mide, entre otras cosas, la masa muscular y la grasa corporal, y guarda los resultados en la app para que compares.
+- **Entrenar en compañía.** Con Premium traes a alguien una vez por semana, y con Ultimate siempre que quieras.
+
+Basic-Fit va bien si ya sabes entrenar por tu cuenta o quieres aprender con la app, y si buscas un club cerca. Si prefieres mucha atención personal, un estudio pequeño te dará más.
+
 <h2 id="cuotas">Las cuotas</h2>
 
 | | Contrato anual | Flex | Qué incluye |

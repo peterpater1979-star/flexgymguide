@@ -35,6 +35,18 @@ Liberty Gym est un réseau de salles de sport à petit prix, en franchise. Les s
 <a class="knop knop-rand" href="https://libertygym.fr/clubs/">Voir le site de Liberty Gym</a>
 </div>
 
+<h2 id="concept">Ce qui fait Liberty Gym</h2>
+
+« Vous êtes libre mais vous n’êtes pas seul » : la phrase résume bien Liberty Gym. Ce réseau, très présent dans le Grand Est, réunit des horaires larges, des clubs à taille humaine et des coachs disponibles pour t’aider.
+
+- **Ouvert toute l’année.** Les clubs annoncent des horaires de 6h à 23h, 365 jours par an, dimanches et jours fériés compris.
+- **Des douches et vestiaires individuels.** Un vrai plus si tu tiens à ton intimité.
+- **Des coachs diplômés.** Ils te guident et te conseillent pendant tes séances.
+- **Des espaces variés.** Cardio, machines guidées, poids libres, cross-training, étirements et du matériel dédié aux fessiers.
+- **Des cours avec coach.** Cours collectifs, biking et small group training, selon le planning de chaque club.
+
+Liberty Gym veut être un « troisième lieu » entre le travail et la maison. C’est une bonne piste si tu cherches une salle de quartier plutôt qu’un très grand complexe.
+
 <h2 id="formules">Les formules</h2>
 
 | | Paris 20e (par mois) | Bastia – Biguglia (toutes les 4 semaines) | Champagnole (toutes les 4 semaines) |

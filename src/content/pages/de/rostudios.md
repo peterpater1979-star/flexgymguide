@@ -26,6 +26,18 @@ Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien un
 
 <p class="klein">In München sind die Mitgliedschaften gleich, die Pakete teurer. In anderen Städten können die Preise abweichen.</p>
 
+<h2 id="konzept">Wofür Rostudios steht</h2>
+
+„Your macrodose of happiness“ nennt Rostudios sein Versprechen. Es geht nicht um Bestzeiten, sondern um das Gefühl danach: Du kommst rein, die Musik trägt dich, und für 45 oder 50 Minuten ist der Kopf frei.
+
+- **Musik als Motor.** Sie steht im Zentrum jeder Class und gibt Tempo und Atem vor.
+- **Licht und Stimmung.** Rocycle läuft bei gedimmtem Licht, im Rhythmus der Gruppe.
+- **Zwei Gegenpole.** Rocycle gibt Energie, Roform bringt Ruhe: Kraft, Beweglichkeit und Atem auf dem Reformer.
+- **Körper und Kopf.** Rostudios will dich durch Bewegung wieder in Kontakt mit dir selbst bringen.
+- **Einfach gebucht.** Kurse, Pakete und Mitgliedschaft verwaltest du in der App.
+
+Rostudios passt zu dir, wenn du dich von Musik und Gruppe mitreißen lässt. Es gibt nicht in jeder Stadt beide Kursarten.
+
 <h2 id="kurse">Rocycle und Roform</h2>
 
 <div class="kolommen">

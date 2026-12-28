@@ -28,6 +28,18 @@ YTTP steht für „Your Transformation to Power“ und ist eine Boutique-Studiok
 | **Einzelstunde** | 18 € pro Kurs |
 | **Kündigen** | Memberships sind monatlich kündbar |
 
+<h2 id="konzept">Wofür YTTP steht</h2>
+
+Der Name ist Programm: „Your Transformation to Power“. YTTP verbindet die Präzision von Pilates mit modernem Krafttraining, in Studios, die urban wirken und jeweils ihren eigenen Charakter haben.
+
+- **Pilates mit Kraft.** Reformer, Barre und Functional Fitness kommen unter einem Dach zusammen. Du kannst ruhige und fordernde Kurse mischen.
+- **Strength mit System.** Coaches führen durch eine klar aufgebaute Class mit alltagsnahen Bewegungen wie Heben, Tragen und Drücken.
+- **Für jedes Level.** Du brauchst keine Vorkenntnisse. Fortgeschrittene Kurse sind im Kursplan gekennzeichnet.
+- **Eigene Academy.** YTTP bildet selbst aus und bietet Workshops an.
+- **Ruhe im Kurs.** Das Handy bleibt aus, und du kommst am besten 5 bis 10 Minuten früher.
+
+YTTP passt zu dir, wenn du bewusst und angeleitet trainieren möchtest und Wert auf Atmosphäre legst. Freies Gerätetraining steht hier nicht im Mittelpunkt.
+
 <h2 id="kurse">Reformer und Strength</h2>
 
 <div class="kolommen">

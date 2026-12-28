@@ -30,6 +30,18 @@ Gym Plus is an Irish group of seven clubs with a gym and classes. Several clubs 
 <a class="knop knop-rand" href="https://gymplus.ie/">Visit the Gym Plus website</a>
 </div>
 
+<h2 id="concept">What Gym Plus stands for</h2>
+
+Gym Plus mixes a modern gym with the warmth of a neighbourhood club. All ages are welcome, and five of the seven clubs are set up for families.
+
+- **Classes for everyone.** Whether you’re learning to use a barbell or love indoor cycling, instructors adapt the class to your level.
+- **Swimming for young and old.** Clubs with a pool offer lane swimming with live timetables, and a structured programme for children from age three.
+- **A health suite to unwind.** Several clubs have a sauna and steam room.
+- **Upgraded equipment.** The gym floors have been renewed.
+- **Friendly team.** Members often mention the atmosphere and the helpful staff in the reviews on its website.
+
+It suits families, and anyone who wants classes and a swim in one membership.
+
 <h2 id="clubs">The clubs</h2>
 
 | Club | Where | Extras |

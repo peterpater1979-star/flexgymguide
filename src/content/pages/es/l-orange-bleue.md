@@ -30,6 +30,18 @@ L’Orange bleue es una cadena francesa de gimnasios, con unos 400 gimnasios en 
 <a class="knop knop-rand" href="https://www.lorangebleue.es/">Ir a la web de L’Orange bleue</a>
 </div>
 
+<h2 id="concepto">Qué ofrece L’Orange bleue</h2>
+
+L’Orange bleue nació en Rennes en 1996 con la idea de que el fitness fuera para todo el mundo, no solo para unos pocos. Treinta años después, su lema sigue siendo claro: deporte sin límites y entrenadores de verdad.
+
+- **Un entrenador que está ahí.** Es el sello de la casa: hay apoyo profesional en la sala, y la cadena forma a sus entrenadores en sus propias escuelas.
+- **Clases Yako.** Son clases propias, con coreografías y música nuevas cada dos meses. Hay fuerza, baile, bici, step y movilidad.
+- **Clases sin límite.** Te apuntas a todas las que quieras, sea cual sea tu cuota.
+- **Small group training.** En grupos pequeños trabajas con más atención del entrenador.
+- **Para todas las edades y niveles.** El ambiente cercano cuenta tanto como los resultados.
+
+L’Orange bleue te conviene si te motivan las clases y agradeces que alguien te guíe. Las actividades dependen del gimnasio, así que mira el horario del tuyo.
+
 <h2 id="cuotas">Las cuotas</h2>
 
 | Cuota | Precio | Permanencia | Además |

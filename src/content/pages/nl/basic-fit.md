@@ -31,7 +31,7 @@ Basic-Fit is een voordelige sportschoolketen met clubs in heel Nederland en in B
 
 <h2 id="concept">Waar Basic-Fit voor staat</h2>
 
-Basic-Fit wil sporten makkelijk en betaalbaar maken. Met meer dan 1.600 clubs is het de grootste sportschoolketen van Europa, en door die schaal houdt de keten de prijs laag zonder dat je iets hoeft in te leveren op het gemak. Zelfstandig sporten staat centraal: je komt wanneer het jou past en bepaalt zelf wat je doet.
+Basic-Fit wil sporten makkelijk en betaalbaar maken. Met meer dan 1.700 clubs is het volgens Basic-Fit zelf de grootste sportschoolketen van Europa, dus vaak zit er wel een in de buurt. Zelfstandig sporten staat centraal: je komt wanneer het jou past en bepaalt zelf wat je doet.
 
 - **Altijd een club in de buurt.** Steeds meer clubs zijn 24/7 open, en met Premium of Ultimate train je in alle clubs in Europa.
 - **Ruim en overzichtelijk.** Clubs zijn ruim opgezet en sfeervol ingericht. Douchen kost niets en je kunt je spullen gratis in een locker bewaren. Neem wel je eigen slotje mee.

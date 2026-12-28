@@ -29,6 +29,17 @@ BD Gyms is an Irish gym chain with four gyms in Dublin and one in Portlaoise. Th
 <a class="knop knop-rand" href="https://bdgyms.com/">Visit the BD Gyms website</a>
 </div>
 
+<h2 id="concept">What BD Gyms stands for</h2>
+
+BD Gyms keeps membership refreshingly simple: one monthly price, no joining fee and no contract, whichever gym you choose. In return you get what the chain calls high-energy spaces and a welcoming community.
+
+- **One clear deal.** Every membership gives full access to your gym, so there are no levels to compare.
+- **Classes included.** You can join group training or stick to your own plan.
+- **Easy to try.** With a guest pass you can see whether the gym suits you.
+- **Early starts.** On weekdays the doors open at 6am.
+
+It suits you if you want a lively local gym without small print. If you need to train in several places, a chain with multi-gym access is handier.
+
 <h2 id="gyms">The gyms</h2>
 
 | Gym | Area |

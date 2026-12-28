@@ -30,6 +30,18 @@ Flyefit is an Irish gym chain with 22 gyms: most in Dublin, plus Cork and Galway
 <a class="knop knop-rand" href="https://www.flyefit.ie/">Visit the Flyefit website</a>
 </div>
 
+<h2 id="concept">What Flyefit stands for</h2>
+
+Flyefit is a home-grown Irish chain that keeps fitness affordable and fun. The focus is on energy, with a busy class timetable that is included in your membership.
+
+- **Classes in every flavour.** Flyefit counts more than 1,000 classes a week across its gyms, from Spin, yoga and Pilates to dance and step.
+- **Strength made easy.** Classes such as Strong teach you to use dumbbells and kettlebells, with a coach who checks your form.
+- **Heated training.** Blanchardstown, Jervis Street and Northside have a heated chamber with heart-rate tracking.
+- **At home too.** There are over 150 online classes for every level.
+- **Freedom.** You can stay for a month or for years.
+
+It suits you if you want variety without a big bill or a long commitment. If you’re after a pool or sauna, look at a health club such as [West Wood Club](/ie/west-wood-club/) or [Gym Plus](/ie/gym-plus/).
+
 <h2 id="memberships">The memberships</h2>
 
 | | Monthly | Every 3 months | Per year |

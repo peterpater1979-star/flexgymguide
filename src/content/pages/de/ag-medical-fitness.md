@@ -34,14 +34,14 @@ AG Medical Fitness ist eine Studiokette mit 17 Standorten, vor allem im Raum Mai
 
 <h2 id="konzept">Wofür AG Medical Fitness steht</h2>
 
-AG Medical Fitness setzt auf medizinisch fundiertes Training mit persönlicher Betreuung. Statt mit einem Standardplan zu starten, beginnst du mit einer Messung von Kraft, Beweglichkeit und Belastbarkeit. Darauf baut dein individueller Trainingsplan auf, und das Team betreut dich so, dass es weiß, wo du stehst.
+AG Medical Fitness setzt nach eigenen Angaben auf medizinisch fundiertes Training mit persönlicher Betreuung. Statt mit einem Standardplan zu starten, beginnst du mit einer Messung von Kraft, Beweglichkeit und Belastbarkeit. Darauf baut dein individueller Trainingsplan auf, und das Team betreut dich so, dass es weiß, wo du stehst.
 
-- **Training mit Plan.** Der Start ist eine Diagnostik, danach bekommst du einen Plan, der zu dir passt, keine Vorlage.
+- **Training mit Plan.** Der Start ist eine Messung, danach bekommst du einen Plan, der zu dir passt, keine Vorlage.
 - **Betreuung im Studio.** Das Team begleitet dich persönlich, vom Einstieg bis zum Alltag im Studio.
 - **Für alle, auch für Einsteiger.** Das Konzept richtet sich an Menschen, die gezielt und mit Anleitung trainieren möchten, zum Beispiel nach einer Pause oder zum Einstieg.
 - **Ausgezeichnet.** Eine unabhängige 16-köpfige Fachjury hat AG Medical Fitness unter die 100 besten Fitnessstudios in Deutschland, Österreich und der Schweiz gewählt, unter anderem für Angebotsvielfalt, Kundenbewertungen, Digitalisierung und Teamqualität.
 
-Das Angebot kann je nach Studio unterschiedlich sein. Frag im Studio deiner Wahl nach Messung, Kursen und Kassenangeboten.
+Das Angebot kann je nach Studio unterschiedlich sein. Frag im Studio deiner Wahl nach Messung und Kursen.
 
 <h2 id="studios">Die Studios</h2>
 

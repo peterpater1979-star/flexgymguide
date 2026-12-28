@@ -30,6 +30,18 @@ A Element Gyms é uma cadeia portuguesa de ginásios low-cost, com mais de 50 gi
 <a class="knop knop-rand" href="https://elementgyms.pt/">Ir para o site da Element Gyms</a>
 </div>
 
+<h2 id="conceito">O que oferece a Element Gyms</h2>
+
+“O ginásio que acaba com as tuas desculpas”: a Element Gyms fica-se pelo essencial e fá-lo com humor. Não há receção, não há aulas de grupo e não há contratos longos. É só aparecer e treinar.
+
+- **Simples do início ao fim.** A adesão é digital e entras diretamente, sem filas.
+- **Sem surpresas.** O duche e o seguro estão incluídos, e a cadeia promete não ter taxas escondidas.
+- **Ao teu ritmo.** Tu decides o treino e a hora, sem um horário de aulas a seguir.
+- **Treinar acompanhado.** Com o plano Premium podes levar alguém contigo.
+- **Uma ideia de comunidade.** A Element quer tornar o movimento parte do dia a dia de mais pessoas.
+
+A Element Gyms é ideal se já sabes treinar sozinho e queres pagar pouco. Se precisas de aulas ou de alguém que te acompanhe, escolhe outro tipo de ginásio.
+
 <h2 id="planos">Os planos</h2>
 
 | | Preço por semana | Taxa de inscrição | Ginásios |
