@@ -32,6 +32,17 @@ myClubs ist ein Sportpass aus Österreich. Mit einer Mitgliedschaft buchst du Ku
 <a class="knop knop-rand" href="https://www.myclubs.com/at/de/prices/">Aktuelle Preise auf myclubs.com</a>
 </div>
 
+<h2 id="konzept">Wofür myClubs steht</h2>
+
+myClubs steht für Abwechslung ohne Knebelvertrag. Statt dich an ein Studio zu binden, probierst du dich durch über 35 Sportarten und kombinierst sie, wie du Lust hast.
+
+- **Neues entdecken.** Heute Yoga, morgen Tennis, nächste Woche Boxen: Eine Mitgliedschaft reicht dafür.
+- **Passend zu deinem Rhythmus.** Es gibt ein Paket für gelegentliches Training, eines für jeden Tag und einen 10er-Block ganz ohne Abo.
+- **Faire Bindung.** Du kündigst monatlich und kannst kostenlos pausieren.
+- **In Österreich zu Hause.** Das Angebot ist vor allem in Wien groß.
+
+myClubs passt zu dir, wenn dir ein einziges Studio schnell langweilig wird. Trainierst du immer am selben Ort, rechne nach, ob eine Mitgliedschaft dort günstiger ist.
+
 <h2 id="mitgliedschaften">Die Mitgliedschaften</h2>
 
 | Mitgliedschaft | Preis | Trainings | Gut zu wissen |

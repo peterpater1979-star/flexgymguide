@@ -31,6 +31,18 @@ clever fit ist nach Zahl der Studios die größte Fitnesskette Deutschlands, mit
 
 <p class="klein">Preise und Bedingungen ändern sich regelmäßig und hängen vom Studio ab. Prüfe den Preis immer auf der Seite deines Studios.</p>
 
+<h2 id="konzept">Wofür clever fit steht</h2>
+
+clever fit will, dass du so trainierst, wie es zu dir passt. Angefangen hat alles 2004 mit einem Studio in München, seit 2025 gehört die Kette zu Basic-Fit. Jedes Studio wird weiterhin vor Ort geführt.
+
+- **Mehr als Geräte.** Je nach Studio gibt es Functional Training, TRX, EGYM, HYROX, Boxen, Kurse und virtuelles Radfahren mit MyRide.
+- **Entspannen gehört dazu.** Viele Studios haben Massageliegen oder Solarium, manche auch Sauna, Außenbereich oder sogar ein Schwimmbad.
+- **Unterstützung, wenn du sie brauchst.** Einsteiger bekommen Hilfe, Erfahrene trainieren einfach los.
+- **Fortschritt sichtbar machen.** In vielen Studios zeigt eine Körperanalyse, wie du dich entwickelst.
+- **Alltagstauglich.** In einigen Studios gibt es Kinderbetreuung, und die App begleitet dich.
+
+clever fit passt zu dir, wenn du ein Studio in deiner Nähe mit etwas Komfort suchst. Der Unterschied zwischen den Standorten ist groß: Vergleiche, wenn du die Wahl hast.
+
 <h2 id="preise">Was kostet clever fit?</h2>
 
 Einen Einheitspreis gibt es nicht. Jedes Studio zeigt seine Tarife auf der eigenen Seite, manche Studios nennen sie nur vor Ort (die Tageskarte kostet zum Beispiel in Berlin-Charlottenburg 14,90 € und gibt es nur im Studio). Ein Beispiel aus Berlin-Marzahn (Dezember 2026, laut Studioseite):

@@ -31,6 +31,19 @@ Snap Fitness is a chain of small 24/7 gyms with more than 100 clubs in the UK, m
 <a class="knop knop-rand" href="https://www.snapfitness.com/uk">Visit the Snap Fitness website</a>
 </div>
 
+<h2 id="concept">What Snap Fitness stands for</h2>
+
+Snap Fitness wants to be an inclusive, welcoming gym that fits around your life. Doors open around the clock, contracts are flexible, and members describe the atmosphere on its site as friendly, like being part of a wider family.
+
+- **Train anytime.** With 24/7 access and multi-club access, you’re not tied to one timetable or one location.
+- **Classes in your membership.** The group timetable includes the likes of Reformer Pilates, Ride, Yoga and Core.
+- **Personal trainers on hand.** They can build a plan with you and help you improve your technique.
+- **Recovery tools.** Snap Fitness gives recovery a place next to weights and classes.
+- **The Snap App.** It’s free for members, tracks your progress and has on-demand workouts.
+- **Rooted locally.** Gyms support local charities through Snap Cares, and young athletes through Grassroots to Greatness.
+
+It suits you if you want a friendly local gym with long hours and no heavy commitment. Facilities and classes differ per club, so check your local gym.
+
 <h2 id="gyms">Snap Fitness in your city</h2>
 
 <ul class="stedenlijst">

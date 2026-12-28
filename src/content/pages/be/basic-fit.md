@@ -28,6 +28,17 @@ Basic-Fit heeft meer dan 230 clubs in België, waarvan meer dan 170 dag en nacht
 <a class="knop knop-rand" href="https://www.basic-fit.com/nl-be/prijzen">Naar de website van Basic-Fit</a>
 </div>
 
+<h2 id="concept">Waar Basic-Fit voor staat</h2>
+
+Basic-Fit wil sporten makkelijk en betaalbaar maken. Je traint zelfstandig, op het moment dat jou past, in een van de vele clubs in België of daarbuiten.
+
+- **Een app als houvast.** Met meer dan 1.000 workouts weet je ook zonder trainer wat je kunt doen.
+- **Je voortgang meten.** De Body Analyzer meet onder meer spiermassa en vetpercentage, en de app bewaart je resultaten.
+- **Lessen in de club.** Livegroepslessen horen bij je lidmaatschap in clubs die ze aanbieden.
+- **Samen gaan.** Met Premium neem je elke week iemand mee, met Ultimate altijd.
+
+Basic-Fit past bij wie graag zelf aan de slag gaat en een club dichtbij zoekt. Wil je meer begeleiding, kijk dan ook naar [Jims](/be/jims/).
+
 <h2 id="abonnementen">De abonnementen</h2>
 
 | | Jaarabonnement | Flex | Wat je krijgt |

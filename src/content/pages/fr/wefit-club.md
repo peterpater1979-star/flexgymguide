@@ -35,6 +35,17 @@ Wefit.club est un réseau de 57 salles de sport en franchise, surtout dans l’O
 <a class="knop knop-rand" href="https://wefit.club/nos-clubs-wefit/">Voir le site de Wefit.club</a>
 </div>
 
+<h2 id="concept">Ce qui fait Wefit.club</h2>
+
+Wefit.club mise sur la motivation : des salles modernes et conviviales, à taille humaine, avec des coachs diplômés d’État qui te guident à chaque étape. Le réseau dit vouloir te faire « bouger et sourire », que tu sois débutant ou confirmé.
+
+- **Une ambiance décontractée.** Les clubs sont accueillants et pensés pour que tu t’entraînes avec plaisir.
+- **Des coachs qualifiés.** Les coachs sportifs diplômés d’État t’accompagnent, pour la musculation comme pour les cours.
+- **Des cours variés, en live ou en studio cinéma.** Les cours collectifs s’adaptent à tous les niveaux, avec des concepts très différents. Dans un studio cinéma, tu suis un cours sur grand écran, ce qui facilite les horaires.
+- **Une appli complète.** Dans l’appli, tu trouves les horaires, les cours, les réservations, les replays, ton programme personnalisé et les événements du club.
+
+Wefit.club convient à ceux qui aiment varier les cours et préfèrent une salle à taille humaine, avec un coach à qui demander conseil.
+
 <h2 id="formules">Les formules</h2>
 
 | | Sans engagement | Ce qui est inclus |
@@ -57,6 +68,9 @@ Musculation, cardio, cours collectifs et des coachs. Tu as un accès libre de 6h
 
 Wefit.club est surtout présent en Anjou et dans l’Ouest. Les 57 clubs :
 
+<details class="lees-meer">
+<summary>Voir les 57 clubs</summary>
+
 - **Maine-et-Loire :** [Angers](/fr/angers/#wefit-club) (Lac de Maine et Station Foch), Trélazé, Montreuil-Juigné, Mûrs-Érigné, Verrières-en-Anjou, Cholet, Saumur, Baugé, Beaupréau, Bécon-les-Granits, Chalonnes-sur-Loire, Chemillé-en-Anjou, Doué-la-Fontaine, Le Lion-d’Angers, Le Louroux-Béconnais, Longué-Jumelles et Saint-Georges-sur-Loire
 - **Loire-Atlantique :** Blain, Chaumes-en-Retz, Guérande, Herbignac, Le Loroux-Bottereau, Ligné, Savenay et Varades
 - **Vendée :** La Roche-sur-Yon, Chantonnay, Les Essarts, Les Herbiers et Saint-Jean-de-Monts
@@ -64,6 +78,8 @@ Wefit.club est surtout présent en Anjou et dans l’Ouest. Les 57 clubs :
 - **Bretagne :** Belz, Elven, Guidel et Locmiquélic, près de [Lorient](/fr/lorient/#wefit-club), Questembert, Carhaix-Plouguer, Fougères – Lécousse, Loudéac et Romillé
 - **Touraine et Centre :** Saint-Avertin, près de [Tours](/fr/tours/#wefit-club), Loches, Neuillé-Pont-Pierre, Sainte-Maure-de-Touraine, Buzançais et La Charité-sur-Loire
 - **Ailleurs :** Audenge (Gironde), Loudun (Vienne), Pacy-sur-Eure (Eure), Serres-Castet (Pyrénées-Atlantiques) et Vire (Calvados)
+
+</details>
 
 Les clubs sont sur [wefit.club](https://wefit.club/nos-clubs-wefit/).
 

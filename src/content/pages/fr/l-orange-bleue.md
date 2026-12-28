@@ -121,6 +121,9 @@ Les cours collectifs portent le nom Yako, un concept propre à L’Orange bleue.
 
 <h2 id="villes">Dans quelles villes ?</h2>
 
+<details class="lees-meer">
+<summary>Voir toutes les villes</summary>
+
 | Ville | Salles |
 | --- | --- |
 | [Paris](/fr/paris/) | En proche banlieue : Montrouge, Vanves, Clichy, Villejuif |
@@ -144,6 +147,8 @@ Les cours collectifs portent le nom Yako, un concept propre à L’Orange bleue.
 | [Avignon](/fr/avignon/) | Vedène |
 | [Bayonne](/fr/bayonne/) | Bayonne – BAB |
 | [Lorient](/fr/lorient/) | Lorient, Lanester |
+
+</details>
 
 Toutes les salles sont sur [lorangebleue.fr](https://www.lorangebleue.fr/nos-salles/). Sur le site, certaines salles sont encore « en projet » : vérifie sur la page de la salle qu’elle est bien ouverte.
 

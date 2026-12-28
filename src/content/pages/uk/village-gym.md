@@ -33,6 +33,18 @@ Village Gym is a chain of 35 health clubs at Village Hotels across the UK. Every
 <a class="knop knop-rand" href="https://www.villagegym.co.uk/">Visit the Village Gym website</a>
 </div>
 
+<h2 id="concept">What Village Gym stands for</h2>
+
+Village Gym, which now also calls itself Village Health and Wellness Clubs, wants every visit to have a purpose. Good equipment, a packed timetable and time to recover come together in one place, next to a hotel, a pub and a coffee bar.
+
+- **Know where you start.** A Wellness Check gives you a starting point, and Technogym Biostrength machines help you train with the right load.
+- **An official HYROX Training Club.** There are weekly HYROX classes and simulation events, with dedicated studios at selected clubs.
+- **Classes for every mood.** Think Les Mills, Burn, VCycle and yoga, with Reformer Pilates or padel at some clubs.
+- **Recovery counts.** After training there’s the pool, sauna and steam room. Selected clubs add cold plunge pools or a salt sauna.
+- **A social side.** There’s a Run Club, and many members stay for a coffee or a meal.
+
+It suits you if you want a full health club without the formality, and enjoy training towards a goal with others.
+
 <h2 id="memberships">Memberships</h2>
 
 | Membership | Access | Term |

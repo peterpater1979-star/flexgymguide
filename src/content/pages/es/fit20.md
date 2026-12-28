@@ -32,6 +32,18 @@ fit20 es entrenamiento personal en un estudio pequeño: una vez por semana entre
 <a class="knop knop-rand" href="https://www.fit20.com/es/home">Ir a la web de fit20</a>
 </div>
 
+<h2 id="concepto">Qué ofrece fit20</h2>
+
+fit20 parte de una idea sencilla: es más fácil ser constante si entrenar te ocupa poco tiempo. Por eso la semana se reduce a una cita fija de 20 minutos, siempre con tu entrenador.
+
+- **Movimientos lentos y controlados.** Trabajas con pesos relativamente altos y sin prisa. Es una sesión corta, pero exigente.
+- **Atención personal de verdad.** Tu entrenador está a tu lado en cada ejercicio, cuida tu postura y te anima cuando cuesta.
+- **Sin bolsa de deporte.** El estudio se mantiene fresco para que apenas sudes: vienes con tu ropa de diario.
+- **Un ambiente tranquilo.** No hay sala llena ni esperas para usar las máquinas.
+- **Resultados a la vista.** Después de cada sesión puedes ver en la app cómo avanzas en cada ejercicio.
+
+fit20 es buena opción si tienes poco tiempo o si los gimnasios grandes no van contigo. Si buscas clases, cardio o ambiente de grupo, te convendrá más otro tipo de centro.
+
 <h2 id="precios">Cuotas</h2>
 
 Estos son los precios recomendados por persona y al mes. Tu estudio puede aplicar algo distinto.

@@ -32,6 +32,19 @@ Basic-Fit ist eine günstige Fitnesskette aus den Niederlanden mit fast 100 Club
 | **Kurse** | Live-Kurse in Clubs, die sie anbieten, und Video-Workouts in der App |
 | **Im Ausland** | <span class="ja" aria-hidden="true">✓</span> Mit Premium oder Ultimate in allen Clubs in den sechs Ländern |
 
+<h2 id="konzept">Wofür Basic-Fit steht</h2>
+
+Basic-Fit will Training einfach und bezahlbar machen. Mit über 1.700 Clubs ist die Kette nach eigenen Angaben die größte Fitnesskette Europas. Selbstständiges Training steht im Mittelpunkt: Du kommst, wann es dir passt, und entscheidest selbst, was du machst.
+
+- **Rund um die Uhr trainieren.** Alle Mitgliedschaften beinhalten unbegrenzten 24/7-Zugang. Mit Premium und Ultimate trainierst du in allen 24/7-Clubs in Europa.
+- **Eine App mit Workouts.** In der Basic-Fit App findest du über 1.000 Workouts, damit du auch ohne Trainer weißt, was du tun kannst.
+- **Body Analyzer inklusive.** Der Body Analyzer misst unter anderem Muskelmasse und Körperfett, und die App speichert die Ergebnisse.
+- **Gemeinsam trainieren.** Mit Premium nimmst du einmal pro Woche jemanden mit, mit Ultimate bei jedem Training.
+- **Sporttasche inklusive.** Die holst du im Club ab, sobald du mit dem Training beginnst.
+- **Flexibel bleiben.** Du kannst deine Mitgliedschaft bis zu 4 Wochen, zweimal im Jahr, einfrieren (bei Ultimate inklusive).
+
+Basic-Fit passt vor allem zu dir, wenn du selbstständig trainieren möchtest und einen Club in der Nähe suchst. Wenn du mehr Betreuung oder kleine Gruppen willst, schau dir auch [ClassPass](/de/classpass/) an.
+
 <h2 id="preise">Mitgliedschaften und Preise</h2>
 
 | | Jahresvertrag | Flex |

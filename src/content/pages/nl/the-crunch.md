@@ -30,6 +30,17 @@ The Crunch is een fitness- en healthclub met één club, aan de Vlierweg in Amst
 <a class="knop knop-rand" href="https://www.thecrunch.nl/gratis-proefles/">Gratis proefles</a>
 </div>
 
+<h2 id="concept">Waar The Crunch voor staat</h2>
+
+The Crunch in Amsterdam-Noord noemt zich een fitness- en healthclub: een plek waar gezondheid en lifestyle samenkomen. Leden worden begeleid en gemotiveerd door een team van trainers, of je nu sterker wilt worden of vooral wilt ontspannen.
+
+- **Kracht, cardio en lessen.** Er is een zaal met kracht- en cardioapparaten en een rooster met groepslessen, zoals spinning, Zumba, boksen en HYROX.
+- **Wellness erbij.** De club heeft een sauna en stoombad, zodat je na je training kunt blijven.
+- **Begeleiding.** Een team van gekwalificeerde trainers en personal training als je extra hulp wilt.
+- **Zorg in huis.** In de club zit een breed zorgplatform, waar zowel leden als niet-leden bij specialisten terechtkunnen.
+
+The Crunch past bij wie in Amsterdam-Noord woont of werkt en een volledige club met wellness zoekt.
+
 <h2 id="prijzen">Lidmaatschappen</h2>
 
 De prijzen gelden bij jaarlijkse betaling.

@@ -31,6 +31,17 @@ Nuffield Health is a healthcare charity with more than 100 Fitness & Wellbeing g
 <a class="knop knop-rand" href="https://www.nuffieldhealth.com/gyms">Visit the Nuffield Health website</a>
 </div>
 
+<h2 id="concept">What Nuffield Health stands for</h2>
+
+Nuffield Health isn’t a typical gym chain. It is a registered charity that has worked for more than 65 years to “build a healthier nation”, and it runs hospitals and medical centres alongside its gyms. Its income goes back into that purpose.
+
+- **Fitness and health under one roof.** Besides the gym floor, the organisation offers personal training, physiotherapy and health assessments.
+- **More than a weights room.** Most gyms have a pool, and many add a sauna and steam room.
+- **Classes included.** Group classes are part of the membership, so you can mix them with your own training.
+- **Community work.** Through its Programmes For All, the charity opens up its services to more people locally.
+
+It suits you if you like a calm, well-equipped club and the idea of a gym with a social purpose. If you only want a weights floor at the lowest price, a budget gym makes more sense.
+
 <h2 id="gyms">Nuffield Health in your city</h2>
 
 <ul class="stedenlijst">

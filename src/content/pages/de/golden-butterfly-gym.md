@@ -30,6 +30,18 @@ Golden Butterfly Gym ist ein Studio mit Kursen und Gerätetraining in Augsburg u
 <a class="knop knop-rand" href="https://zentaoyogamiddleway.com/">Zur Website von Golden Butterfly Gym</a>
 </div>
 
+<h2 id="konzept">Wofür Golden Butterfly Gym steht</h2>
+
+Golden Butterfly Gym versteht Training ganzheitlich: Körper, Geist und Seele sollen zusammenkommen. Das Studio aus Augsburg hat dafür eigene Konzepte entwickelt und verbindet östliche Bewegungslehre mit modernem Training.
+
+- **ZenTaoYoga Middleway.** Das eigene Yoga-System zieht sich durch einen großen Teil des Angebots.
+- **SuperCoach.** Funktionelles Training, bei dem auch mentales Coaching dazugehört.
+- **Persönliche Betreuung.** Trainingspläne werden auf dich zugeschnitten, für den Einstieg ebenso wie für Fortgeschrittene.
+- **Viel Auswahl.** Reformer Pilates am Tower, Tanz mit DanceFit World und DanceFit Balkan, Geräte und Kurse.
+- **Platz für Frauen.** An zwei Standorten gibt es Ladies-Only-Bereiche oder -Trainings.
+
+Golden Butterfly Gym passt zu dir, wenn du mehr suchst als Geräte und dir eine persönliche Atmosphäre wichtig ist. Nicht jeder Standort hat das ganze Angebot.
+
 <h2 id="standorte">Die Standorte</h2>
 
 | Standort | Adresse | Angebot laut Website |

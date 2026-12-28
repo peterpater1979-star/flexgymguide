@@ -23,6 +23,17 @@ Rostudios is een boutiquestudio met twee soorten lessen: Rocycle, indoor cycling
 | **Unlimited** | Brussel € 79 per 28 dagen, Antwerpen € 49 per maand (alleen reformer, november 2026), 12 maanden vast |
 | **Per les** | <span class="ja" aria-hidden="true">✓</span> Brussel: losse les € 13, 4 lessen € 48, 8 lessen € 88 |
 
+<h2 id="concept">Waar Rostudios voor staat</h2>
+
+“Your macrodose of happiness”, zo noemt Rostudios zijn belofte. Het gaat niet om records, maar om het gevoel na afloop: je stapt binnen, de muziek neemt je mee en je hoofd wordt even leeg.
+
+- **Muziek is de motor.** Ze staat centraal in elke les en bepaalt het ritme van je training.
+- **Sfeer.** Rocycle doe je bij gedimd licht, samen met de groep op de maat.
+- **Twee uitersten.** Rocycle geeft energie, Roform brengt rust: kracht, mobiliteit en ademhaling op de reformer.
+- **Lichaam en hoofd.** Rostudios wil dat je door te bewegen ook mentaal weer bij jezelf komt.
+
+Rostudios past bij wie zich graag laat meeslepen door muziek en een groep. Wil je fietsen, dan moet je in België in Brussel zijn.
+
 <h2 id="lessen">Rocycle en Roform</h2>
 
 <div class="kolommen">

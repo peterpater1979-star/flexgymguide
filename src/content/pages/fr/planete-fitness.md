@@ -33,6 +33,19 @@ Planète Fitness est un réseau de salles de sport à petit prix, avec 22 clubs 
 <a class="knop knop-rand" href="https://www.planetefitness.com/">Voir le site de Planète Fitness</a>
 </div>
 
+<h2 id="concept">Ce qui fait Planète Fitness</h2>
+
+Planète Fitness se présente comme une salle de sport « nouvelle génération » : des espaces dédiés à l’effort et d’autres à la détente, dans des clubs ouverts de 5h ou 6h à 23h, 7 jours sur 7. L’idée est simple : un abonnement sans engagement de durée, et des salles accessibles presque toute la journée.
+
+- **Des horaires très larges.** Les clubs ouvrent tôt le matin et ferment à 23h, sans interruption, tous les jours de l’année.
+- **Plusieurs clubs avec une seule carte.** Ta carte te donne accès aux clubs Planète Fitness des autres villes, et l’option Multiclub ouvre tout le réseau, plus les autres salles Planète Fitness de ta ville.
+- **Cours collectifs et activités.** Selon la salle, tu trouves du cardio-training, de la musculation, du cross-training, du boxing, du biking, de la zumba, et dans certains clubs des cours aquatiques ou une piscine.
+- **Une appli pratique.** Avec l’appli Planète Fitness, tu vois les plannings, tu réserves tes cours en ligne et tu reçois les infos de ton club.
+- **Un accueil pour bien démarrer.** Un conseiller présente le club, et tu peux faire un bilan avec un coach ou apprendre à utiliser les machines.
+- **Dès 16 ans.** Entre 16 et 18 ans, il faut une autorisation parentale signée.
+
+Planète Fitness plaît surtout à ceux qui veulent s’entraîner à leur rythme, dans une salle proche de chez eux, sans s’engager sur la durée.
+
 <h2 id="formules">Les formules</h2>
 
 | | Avec engagement d’un an | Sans engagement | Étudiant |

@@ -34,6 +34,19 @@ L’Appart Fitness est une chaîne française de salles de sport, avec 118 salle
 <a class="knop knop-rand" href="https://www.lappartfitness.com/">Voir le site de L’Appart Fitness</a>
 </div>
 
+<h2 id="concept">Ce qui fait L’Appart Fitness</h2>
+
+L’Appart Fitness mise sur le sport à la carte : tu choisis ton rythme, seul, en petit groupe ou avec un coach. Le réseau appartient à Fitnessea Group et compte, selon L’Appart Fitness, 70 franchisés.
+
+- **Quatre façons de t’entraîner.** Le plateau muscu-cardio en libre-service, les cours collectifs, les Small Groups et le coaching personnalisé. Tu peux les mélanger selon ta semaine.
+- **Un plateau complet.** Machines guidées pour démarrer, machines libres pour aller plus loin, et un espace de cross-training avec kettlebells, slam balls, cordes ondulatoires et barres de traction. Les coachs te montrent comment utiliser les machines.
+- **Beaucoup de cours collectifs.** Du renforcement musculaire (BodyPump, par exemple) au cardio (RPM, Body Combat), en passant par le yoga, le Pilates, la danse et les sports de combat. Il y a même des cours pour les 12-16 ans, et des activités aquatiques dans plusieurs salles.
+- **Les Small Groups.** Des séances intensives de 45 minutes en petit comité, avec un nouveau WOD (workout du jour) à chaque fois, qui mélange cardio et renforcement musculaire avec kettlebell, TRX, boxe ou battle rope. Ils sont accessibles à tous les niveaux, selon le club.
+- **Une appli complète.** Avec Joy by L’Appart Fitness, tu réserves tes cours, tu vois la liste d’attente quand un cours est complet, tu entres dans ton club avec ton QR code (même hors ligne) et tu suis des programmes et plus de 400 vidéos à la demande.
+- **Du coaching si tu veux.** Un coach personnel adapte le programme à ton objectif, et le club propose aussi des plans alimentaires avec une diététicienne-nutritionniste.
+
+Les activités varient d’une salle à l’autre : regarde le planning de ton club avant de t’inscrire.
+
 <h2 id="formules">Les formules</h2>
 
 | Formule | Prix toutes les 4 semaines | Engagement |
@@ -46,7 +59,32 @@ Avec chaque formule, tu as accès au plateau muscu-cardio, aux cours collectifs,
 
 **Absent quelques semaines ?** Sans engagement d’un an, tu peux mettre ton abonnement en sommeil une fois par an, jusqu’à 4 semaines. Tu paies alors 2,50 € par semaine. Préviens ton club 2 semaines avant.
 
+<h2 id="annee">Ce que tu paies sur un an</h2>
+
+Tu paies toutes les 4 semaines, donc 13 fois par an, plus 49 € de frais d’inscription la première année.
+
+| | Avec engagement | Sans engagement |
+| --- | --- | --- |
+| **Par période de 4 semaines** | 39,96 € | 49,96 € |
+| **13 périodes** | 519,48 € | 649,48 € |
+| **Première année, avec les frais d’inscription** | 568,48 € | 698,48 € |
+
+Sans engagement, tu paies donc environ 130 € de plus par an, et tu peux arrêter avec 4 semaines de préavis. Les tarifs peuvent varier selon la salle et la catégorie de prix, donc vérifie le prix de ton club avant de t’inscrire.
+
+<h2 id="profil">Quelle formule pour toi ?</h2>
+
+| Ton profil | Ce qui te convient |
+| --- | --- |
+| Tu sais que tu vas t’entraîner toute l’année | Avec engagement : 10 € de moins par période |
+| Tu déménages ou tu changes de rythme | Sans engagement : tu arrêtes quand tu veux, avec 4 semaines de préavis |
+| Tu es étudiant | 5 € de moins par période, dans les deux formules |
+| Tu aimes les cours collectifs et les Small Groups | Les deux formules y donnent accès |
+| Tu veux un coach pour ton programme | Le coaching personnalisé est en plus |
+
 <h2 id="villes">Dans quelles villes ?</h2>
+
+<details class="lees-meer">
+<summary>Voir toutes les villes</summary>
 
 | Ville | Salles |
 | --- | --- |
@@ -59,6 +97,8 @@ Avec chaque formule, tu as accès au plateau muscu-cardio, aux cours collectifs,
 | [Bordeaux](/fr/bordeaux/) | Talence |
 | [Clermont-Ferrand](/fr/clermont-ferrand/) | Aubière |
 | [Lorient](/fr/lorient/) | Lorient |
+
+</details>
 
 Toutes les salles sont sur [lappartfitness.com](https://clubs.lappartfitness.com/fr).
 

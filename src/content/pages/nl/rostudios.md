@@ -26,6 +26,17 @@ Rostudios is een boutiquestudio met twee soorten lessen: Rocycle, indoor cycling
 
 <p class="klein">In andere steden kunnen de prijzen afwijken.</p>
 
+<h2 id="concept">Waar Rostudios voor staat</h2>
+
+Bij Rostudios draait het om hoe je je voelt als je weer buiten staat. “Your macrodose of happiness” is de belofte: even weg van je scherm, de muziek aan en 45 of 50 minuten helemaal in de les.
+
+- **Muziek voorop.** Het ritme stuurt de les en geeft je ademhaling houvast.
+- **Rocycle voor energie.** Je fietst bij gedimd licht op de maat, en de groep trekt je mee.
+- **Roform voor rust en kracht.** Op de reformer werk je langzaam aan kracht en mobiliteit, met aandacht voor je ademhaling.
+- **Makkelijk te combineren.** Lessen, pakketten en je lidmaatschap regel je in één app.
+
+Rostudios past bij wie liever een les volgt dan zelf een schema maakt, en van sfeer houdt. Niet elke stad heeft allebei de lessen.
+
 <h2 id="lessen">Rocycle en Roform</h2>
 
 <div class="kolommen">
@@ -50,6 +61,9 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 
 <h2 id="studios">De studio's in Nederland</h2>
 
+<details class="lees-meer">
+<summary>Alle studio's bekijken</summary>
+
 | Studio | Adres | Lessen |
 | --- | --- | --- |
 | **Amsterdam City** | Nieuwe Passeerdersstraat 12, bij het Leidseplein | Rocycle |
@@ -65,6 +79,8 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 | **Utrecht Moreelsepark** | Moreelsepark 11, bij het station | Roform |
 | **Groningen City** | Boterdiep 5-7 | Rocycle en Roform |
 | **Eindhoven City** | Deken van Somerenstraat 370 | Roform |
+
+</details>
 
 De studio's in Amsterdam zijn elke dag open van 6.30 tot 21.15 uur. Er komen meer studio's bij. Het actuele overzicht zie je op de site van Rostudios.
 

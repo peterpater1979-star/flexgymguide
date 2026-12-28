@@ -5,7 +5,7 @@ path: "/fr/on-air/"
 description: "Tarifs ON AIR Fitness : Essential 31,96 €, Original 39,96 € et Ultra 43,96 € toutes les 4 semaines. Plus de 120 salles, préavis et frais."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "ON AIR"
 kicker: "Fournisseur : salle de sport"
 ---
@@ -31,6 +31,20 @@ ON AIR Fitness est une chaîne de grandes salles de sport haut de gamme, avec pl
 <a class="knop knop-rand" href="https://onair-fitness.fr/">Voir le site d’ON AIR</a>
 </div>
 
+<h2 id="concept">Ce qui fait ON AIR</h2>
+
+<img class="deco-rond" src="/img/foto/on-air-rond-roeimachine.webp" alt="Femme à la machine de tirage horizontal dans une salle de sport" width="360" height="360" loading="lazy">
+
+ON AIR Fitness mise sur la simplicité : un abonnement sans engagement annuel, un accès illimité à tous les clubs du réseau, et de grandes salles où tu t’entraînes en libre-service. Le prix est donné par semaine (dès 7,99 €), ce qui rend l’abonnement facile à comparer.
+
+- **Sans engagement annuel.** Tous les abonnements s’arrêtent avec 8 semaines de préavis.
+- **Un accès à tous les clubs.** Avec ta carte, tu t’entraînes dans tout le réseau, de façon illimitée.
+- **Douches et casiers individuels gratuits.** Ils sont à ta disposition dans le club, sans supplément.
+- **Une appli pour ton suivi.** L’application mobile te donne des programmes d’entraînement et te permet de suivre tes séances.
+- **Des extras avec Original et Ultra.** Fontaine à boissons fruitées, plateforme oscillante, scanner 3D et analyse corporelle.
+- **Une carte à partager avec Ultra.** Tu peux partager ta carte avec un membre de ton domicile.
+
+ON AIR convient à ceux qui veulent s’entraîner en autonomie, sans s’engager pour un an, dans une grande salle bien équipée.
 <h2 id="formules">Les formules</h2>
 
 | Formule | Prix toutes les 4 semaines | Par semaine | En plus |
@@ -43,12 +57,19 @@ Tu paies toutes les 4 semaines, donc 13 fois par an. En plus, tu paies 50 € de
 
 <h2 id="salles">Ce que tu trouves dans les salles</h2>
 
+<img class="deco-rond" src="/img/foto/on-air-rond-halterschijf.webp" alt="Disque de musculation noir sur un rack rouge" width="360" height="360" loading="lazy">
+
 - **De grandes salles**, de 900 à 5 000 m²
 - **Force, musculation guidée, cardio, boxing et haltérophilie**
 - **Un espace réservé aux femmes**
 - **Cours collectifs** dans certains clubs : zumba, yoga, Pilates, cours Les Mills
 
+<p class="klein">Photos : Achi Murusidze et Dubtastic.</p>
+
 <h2 id="villes">Dans quelles villes ?</h2>
+
+<details class="lees-meer">
+<summary>Voir toutes les villes</summary>
 
 | Ville | Clubs |
 | --- | --- |
@@ -77,6 +98,8 @@ Tu paies toutes les 4 semaines, donc 13 fois par an. En plus, tu paies 50 € de
 | [Cannes](/fr/cannes/) | Le Cannet |
 | [Cergy](/fr/cergy/) | Pontoise |
 | [Annemasse](/fr/annemasse/) | Cranves-Sales |
+
+</details>
 
 Tous les clubs sont sur [onair-fitness.fr](https://onair-fitness.fr/club/).
 

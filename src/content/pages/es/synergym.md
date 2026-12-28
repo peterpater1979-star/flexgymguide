@@ -33,6 +33,18 @@ Synergym es una cadena española de gimnasios low cost, con clubes en toda Espa�
 <a class="knop knop-rand" href="https://synergym.es/">Ir a la web de Synergym</a>
 </div>
 
+<h2 id="concepto">Qué ofrece Synergym</h2>
+
+Synergym demuestra que un gimnasio de bajo coste no tiene por qué ser básico: clases dirigidas, app y ayuda en sala entran en todas las cuotas, y ninguna tiene permanencia.
+
+- **Cerca de casa, también fuera de las grandes capitales.** La cadena también está en muchas ciudades medianas.
+- **Clases incluidas.** No pagas aparte por las actividades dirigidas.
+- **Asesoramiento en sala.** El equipo te orienta y tienes planes de entrenamiento, algo muy útil cuando empiezas.
+- **Dos formas claras de entrenar.** Solo en tu club o en todos los clubes Synergym, según lo que te muevas.
+- **Pensado para compartir.** Con Multiclub Premium puedes traer invitados de viernes a domingo.
+
+Synergym encaja contigo si quieres un gimnasio completo a buen precio y sin atarte. Las instalaciones y la cuota cambian según el club: mira la página del tuyo.
+
 <h2 id="cuotas">Las cuotas</h2>
 
 | Cuota | Precio | Acceso | Lo que tienes además |

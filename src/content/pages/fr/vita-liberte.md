@@ -33,6 +33,19 @@ Vita Liberté est un réseau de salles de sport en franchise, avec l’envie de 
 <a class="knop knop-rand" href="https://www.vitaliberte.fr/salles-de-sport/">Voir le site de Vita Liberté</a>
 </div>
 
+<h2 id="concept">Ce qui fait Vita Liberté</h2>
+
+Vita Liberté veut proposer des salles à taille humaine, conviviales et sans jugement : tu viens pour toi, pas pour le regard des autres. Le réseau associe de larges horaires, de 6h à 23h tous les jours, à un vrai choix de cours collectifs.
+
+- **Quatre espaces par salle.** Musculation, cardio, fitness et bike : tu retrouves la même organisation d’un club à l’autre.
+- **Des machines qui s’expliquent.** Chaque machine de musculation porte un QR code vers une vidéo. Pratique quand tu débutes ou que tu t’entraînes seul.
+- **Des cours maison.** Les cours Vita Fit durent une demi-heure et se font en petit groupe, avec cinq ou huit personnes au maximum selon le cours et un coach diplômé d’État.
+- **Du plus intense au plus doux.** Tu peux passer d’un cours avec charges évolutives à un cours qui mêle relaxation, stretching, yoga et pilates.
+- **Tout le réseau.** Tu peux t’entraîner dans l’ensemble des salles Vita Liberté en France.
+- **De quoi boire.** La Yanga Sports Water, une boisson sans sucre en plusieurs goûts, est proposée dans les clubs.
+
+Vita Liberté convient bien si tu veux une salle accessible où l’on ne te laisse pas seul devant les machines. L’offre exacte dépend de la formule et du club.
+
 <h2 id="formules">Les formules</h2>
 
 | Toutes les 4 semaines | Avec engagement (52 semaines) | Sans engagement |

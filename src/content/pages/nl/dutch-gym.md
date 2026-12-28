@@ -30,6 +30,18 @@ Dutch Gym is een Utrechtse sportschool met drie clubs die 24 uur per dag open zi
 <a class="knop knop-rand" href="https://dutchgym.nl/">Naar de website van Dutch Gym</a>
 </div>
 
+<h2 id="concept">Waar Dutch Gym voor staat</h2>
+
+Dutch Gym noemt zich een “fitness & lifestyle concept”: niet alleen een zaal met apparaten, maar training, wellness en ontmoeten in één club, dag en nacht open. De nadruk ligt op hybride trainen, waarbij je kracht en conditie combineert.
+
+- **Hybride training.** Strength & conditioning en HYROX staan centraal, met een functional zone die ook ’s nachts open is.
+- **Kleine groepen.** Bij small group training sta je met maximaal tien mensen en één trainer, bijvoorbeeld voor MetCon, HYROX of Powerbuilding, een mix van powerlifting en bodybuilding.
+- **Hulp op de vloer.** Tijdens de personal fitness hours, elke ochtend en elke avond, helpt een trainer je persoonlijk. Je reserveert ze in de app.
+- **Veel wellness.** Naast de sauna vind je er onder meer een infraroodsauna, hydromassage, een koud bad en een relaxruimte. Dutch Gym XL heeft ook een PolarWave Dry Plunge.
+- **Een plek om te blijven hangen.** In de lounge zit je na je training nog even met andere leden. Met Premium zijn koffie en thee inbegrepen.
+
+Dutch Gym past bij wie in Utrecht op vrije tijden wil trainen en lessen en wellness graag onder één dak heeft. Niet elke club heeft precies dezelfde wellness.
+
 <h2 id="prijzen">Lidmaatschappen</h2>
 
 **Premium** geeft toegang tot alle clubs, groepslessen, de wellness en de personal fitness hours, waarin een trainer je helpt. Per 4 weken:

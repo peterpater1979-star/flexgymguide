@@ -11,7 +11,7 @@ kicker: "Aanbieder: sportschool"
 
 <div class="fotobanner smal foto-anytime-fitness" role="img" aria-label="Sportschool"></div>
 
-Anytime Fitness is een keten van kleine sportscholen die 24 uur per dag open zijn, met meer dan 6.000 clubs wereldwijd volgens de keten zelf. Met je sleuteltag of de app kom je op elk moment binnen, ook in clubs in het buitenland. Elke club is een franchise en bepaalt zelf de prijs. Je kiest meestal tussen een jaar- en een halfjaarabonnement.
+Anytime Fitness is een keten van kleine sportscholen die 24 uur per dag open zijn, met 5.200 clubs wereldwijd volgens de keten zelf. Met je sleuteltag of de app kom je op elk moment binnen, ook in clubs in het buitenland. Elke club is een franchise en bepaalt zelf de prijs. Je kiest meestal tussen een jaar- en een halfjaarabonnement.
 
 <h2 id="kort">In het kort</h2>
 
@@ -23,13 +23,25 @@ Anytime Fitness is een keten van kleine sportscholen die 24 uur per dag open zij
 | **Contract** | Jaar of halfjaar. Opzeggen met 4 weken opzegtermijn |
 | **Jongeren** | <span class="ja" aria-hidden="true">✓</span> Tarief tot 21 jaar in sommige clubs |
 | **Openingstijden** | <span class="ja" aria-hidden="true">✓</span> 24 uur per dag, elke dag |
-| **In het buitenland** | <span class="ja" aria-hidden="true">✓</span> Toegang tot meer dan 6.000 clubs wereldwijd |
+| **In het buitenland** | <span class="ja" aria-hidden="true">✓</span> Toegang tot 5.200 clubs wereldwijd |
 
 <p class="klein">Elke club bepaalt zelf de prijs: vraag altijd de prijs, eventuele inschrijfkosten en de looptijd bij je club.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.anytimefitness.nl/">Naar de website van Anytime Fitness</a>
 </div>
+
+<h2 id="concept">Waar Anytime Fitness voor staat</h2>
+
+Anytime Fitness is sporten in een kleinschalige, gezellige club waar de trainers weten wie je bent. Je kunt er elke dag van het jaar binnen, ook op feestdagen, en dat is de kern van het concept: je sport wanneer het jou uitkomt, niet wanneer de club open is.
+
+- **Altijd open, overal.** Met één sleutel of de app kom je in alle clubs, in Nederland en in het buitenland. Met de AF Access Pass gebruik je je telefoon als sleutel.
+- **Rustig en schoon.** De clubs zijn klein en worden schoon gehouden, dus je staat volgens Anytime Fitness nooit in de rij voor een apparaat. Je hebt een privédouche en een eigen kleedkamer, en de koffie is gratis.
+- **Begeleiding als je die wilt.** Ieder lid krijgt een trainingsschema op maat. Wil je meer houvast, dan kun je bij veel clubs terecht voor groepslessen en personal training, en voor metingen met professionele meetapparatuur.
+- **Een sterke app.** In de app staan 1.700 oefeningen met instructievideo's, je kunt er een plek in een groepsles reserveren en je trainers kunnen er persoonlijke workouts in zetten.
+- **Een community.** Doordat de clubs klein zijn en de trainers je kennen, is de sfeer persoonlijk. Je kunt na je training blijven hangen voor een praatje en een kop koffie.
+
+Anytime Fitness heeft volgens de eigen site 130 clubs in Nederland en België en 5.200 wereldwijd. Elke club is van een zelfstandig ondernemer, dus aanbod en sfeer verschillen per club: loop gerust binnen of bel om te vragen wat jouw club biedt.
 
 <h2 id="prijzen">Prijzen per club</h2>
 
@@ -123,7 +135,7 @@ Ja. Met je sleuteltag of de app kom je op elk moment binnen, elke dag. Personeel
 <details>
 <summary>Kan ik met Anytime Fitness in het buitenland trainen?</summary>
 
-Ja. Met je lidmaatschap kom je in alle Anytime Fitness-clubs wereldwijd, volgens de keten meer dan 6.000.
+Ja. Met je lidmaatschap kom je in alle Anytime Fitness-clubs wereldwijd, volgens de keten 5.200.
 
 </details>
 

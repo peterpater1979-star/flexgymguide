@@ -31,6 +31,18 @@ Virgin Active is a chain of health clubs with 31 clubs in the UK, according to t
 <a class="knop knop-rand" href="https://www.virginactive.co.uk/">Visit the Virgin Active website</a>
 </div>
 
+<h2 id="concept">What Virgin Active stands for</h2>
+
+Virgin Active sees a club as somewhere to work out and switch off. Classes, coaching, recovery and social space sit side by side, so you can come for a hard session or simply for a swim and a sauna.
+
+- **A strong class programme.** From Reformer Pilates and yoga to boxing, cycle and strength, all classes are included.
+- **Coaching when you want it.** Trainers help you move better and keep progressing.
+- **Space to relax.** Every club has a spa, and most have a pool.
+- **Fits around family life.** Many clubs have childcare and activities for juniors.
+- **Every club is different.** Some stand out for racquet sports, others for their pool or city-centre location.
+
+It suits you if classes and wellness matter as much to you as the gym floor, especially in London. Visit the club you have in mind first, because facilities differ.
+
 <h2 id="memberships">Memberships</h2>
 
 | Membership | Term |

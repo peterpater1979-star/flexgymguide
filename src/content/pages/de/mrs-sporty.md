@@ -29,6 +29,18 @@ Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit über 250 Clubs in Europa.
 | **Öffnungszeiten** | Fast alle Clubs täglich von 6 bis 22 Uhr |
 | **Startkosten** | Manche Clubs berechnen einmalig einen Initialservice |
 
+<h2 id="konzept">Wofür Mrs.Sporty steht</h2>
+
+Mrs.Sporty ist ganz auf Frauen ausgerichtet: ein Ort, an dem du dich wohl und respektiert fühlst, mit kurzen Einheiten, die in einen vollen Alltag passen. Persönliche Betreuung gehört zum Konzept.
+
+- **30 Minuten reichen.** Das Training ist als Ganzkörpereinheit aufgebaut, damit du nichts selbst zusammenstellen musst.
+- **Dein Ziel zählt.** Du bekommst einen eigenen Trainingsplan, der auf deine Bedürfnisse zugeschnitten ist.
+- **Gruppe oder allein.** Bei daily30 trainierst du gemeinsam, am Pixformance Smart Trainer mit einem Plan nur für dich.
+- **Für jedes Alter und Level.** Einsteigerinnen sind ebenso willkommen wie Fortgeschrittene.
+- **Direkt um die Ecke.** Clubs in deiner Nähe mit langen Öffnungszeiten.
+
+Mrs.Sporty ist eine gute Wahl, wenn dir ein großes Gym zu anonym ist. Für schweres Krafttraining mit freien Gewichten ist ein klassisches Studio besser geeignet.
+
 <h2 id="training">So trainierst du bei Mrs.Sporty</h2>
 
 - **daily30:** Training in einer kleinen Gruppe, 30 Minuten

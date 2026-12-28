@@ -109,6 +109,9 @@ Son precios «desde», al mes. Cada club tiene su propio precio: en DiR Gràcia 
 
 DiR tiene dos tipos de club. Los **DiR** son clubes grandes, casi todos con piscina, zona de aguas o pádel. Los **BDiR** son clubes de barrio más pequeños (unos 650 a 1.700 m²), con sala de fitness y clases, pero en general sin piscina. Cada club tiene su propio precio: los clubes grandes suelen costar más que un BDiR.
 
+<details class="lees-meer">
+<summary>Ver todos los clubes</summary>
+
 | Club (Barcelona) | Barrio | Tamaño | Piscina | Además |
 | --- | --- | --- | --- | --- |
 | **DiR Castillejos** | Sagrada Família | 13.286 m² | Interior y exterior | 6 pistas de pádel, salas de yoga y pilates |
@@ -126,6 +129,8 @@ DiR tiene dos tipos de club. Los **DiR** son clubes grandes, casi todos con pisc
 | **DiR Up&Down** | Pedralbes | 1.885 m² | No | Solo fitness, zona de aguas |
 | **BDiR Calvet, Alcúdia, Lesseps, Mallorca, Llúria, Granados** | Varios barrios | 650 a 1.700 m² | No | Fitness, clases y barre o entrenamiento funcional |
 | **BDiR Putxet** | El Putxet | 1.000 m² | Interior | SpinDiR |
+
+</details>
 
 <p class="klein">DiR Esportiu Rocafort no está en la tabla. Las instalaciones pueden cambiar; mira la página de tu club.</p>
 

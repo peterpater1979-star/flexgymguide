@@ -24,6 +24,17 @@ Drops Barre ist ein Boutique-Studio für Barre-Kurse in München, Frankfurt, Kö
 | **Einzelstunde und Karten** | Einzelstunde 20 €, Karten mit 4, 8 oder 12 Stunden |
 | **Kündigen** | Schriftlich, es gelten die gesetzlichen Regeln |
 
+<h2 id="konzept">Wofür Drops Barre steht</h2>
+
+Drops Barre holt das Training an der Ballettstange aus der Tanzschule. Tanzen musst du dafür nicht können: Es geht um kleine, präzise Bewegungen und eine Gruppe, in der alle willkommen sind.
+
+- **Klein, aber fordernd.** Die Bewegungen sehen unscheinbar aus, und genau das macht sie so anstrengend.
+- **Ein Mix aus drei Welten.** Ballett, funktionelles Training und Pilates treffen in einem Kurs zusammen.
+- **Sanft einsteigen, später steigern.** Barre Beginner erklärt die Grundlagen. Barre Cardio und Barre SWEAT bringen mehr Tempo.
+- **Auch rund um die Geburt.** Mit Barre Baby gibt es ein eigenes Format für Schwangere und neue Mütter.
+
+Drops Barre passt zu dir, wenn du an Haltung und Körperspannung arbeiten willst und Kurse lieber magst als Geräte.
+
 <h2 id="kurse">Die Kurse</h2>
 
 Drops Barre nennt sich bunt, laut und offen für alle. Auf der Website stehen zum Beispiel:

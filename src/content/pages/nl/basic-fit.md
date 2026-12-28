@@ -29,6 +29,19 @@ Basic-Fit is een voordelige sportschoolketen met clubs in heel Nederland en in B
 <a class="knop knop-rand" href="https://www.basic-fit.com/nl-nl/prijs">Naar de website van Basic-Fit</a>
 </div>
 
+<h2 id="concept">Waar Basic-Fit voor staat</h2>
+
+Basic-Fit wil sporten makkelijk en betaalbaar maken. Met meer dan 1.700 clubs is het volgens Basic-Fit zelf de grootste sportschoolketen van Europa, dus vaak zit er wel een in de buurt. Zelfstandig sporten staat centraal: je komt wanneer het jou past en bepaalt zelf wat je doet.
+
+- **Altijd een club in de buurt.** Steeds meer clubs zijn 24/7 open, en met Premium of Ultimate train je in alle clubs in Europa.
+- **Ruim en overzichtelijk.** Clubs zijn ruim opgezet en sfeervol ingericht. Douchen kost niets en je kunt je spullen gratis in een locker bewaren. Neem wel je eigen slotje mee.
+- **Veel apparaten en lessen.** Je hebt onbeperkt toegang, met live groepslessen in clubs die ze aanbieden en virtuele lessen in de club en thuis. Ook de Body Analyzer zit bij je lidmaatschap.
+- **Een app met houvast.** In de Basic-Fit app staan meer dan 1.000 workouts en trainingsschema's voor verschillende doelen en niveaus, zodat je ook zonder trainer weet wat je doet.
+- **Samen sporten.** Met Premium neem je elke week een ander mee, met Ultimate altijd iemand.
+- **Een sporttas bij je lidmaatschap.** Die haal je op in de club zodra je start.
+
+Basic-Fit past dus vooral bij wie zelf aan de slag wil, veel flexibiliteit wil en een club dichtbij zoekt. Wil je meer begeleiding of kleine groepen, kijk dan ook naar [SportCity](/nl/sportcity/) of [Trainmore](/nl/trainmore/).
+
 <h2 id="formules">De formules en prijzen</h2>
 
 | | Jaarabonnement | Flex | Wat je krijgt |

@@ -31,6 +31,17 @@ clever fit ist eine günstige Fitnesskette mit über 500 Studios in Deutschland 
 
 <p class="klein">Die Preise sind die regulären Preise, die clever fit bei seinen Angeboten nennt.</p>
 
+<h2 id="konzept">Wofür clever fit steht</h2>
+
+clever fit will, dass du so trainierst, wie es zu dir passt. Die Kette startete 2004 mit einem Studio in München und kam später auch nach Österreich. Seit 2025 gehört sie zu Basic-Fit.
+
+- **Du entscheidest.** Krafttraining, Ausdauer, Functional Training oder Kurse: Du stellst dir deinen eigenen Mix zusammen.
+- **Etwas mehr Komfort.** Je nach Tarif und Studio kommen Getränke, Massageliegen, Solarium oder Sauna dazu.
+- **Hilfe, wenn du sie brauchst.** Einsteiger werden unterstützt, Erfahrene trainieren einfach los.
+- **Vor Ort geführt.** Hinter jedem Studio stehen Franchisepartner aus der Region.
+
+clever fit passt zu dir, wenn du ein Studio in deiner Nähe suchst und nach dem Training gern kurz entspannst.
+
 <h2 id="tarife">Tarife</h2>
 
 clever fit bietet in Österreich mehrere Tarife an. Je höher der Tarif, desto mehr ist dabei, zum Beispiel Getränke, Massageliegen oder Solarium. Was genau in welchem Tarif steckt, legt jedes Studio selbst fest. In den meisten Studios gibt es monatlich kündbare Verträge und Laufzeiten von 6 bis 24 Monaten.

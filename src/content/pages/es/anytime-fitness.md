@@ -11,7 +11,7 @@ kicker: "Proveedor: gimnasio"
 
 <div class="fotobanner smal foto-anytime-fitness" role="img" aria-label="Gimnasio"></div>
 
-Anytime Fitness es una cadena de gimnasios pequeños, abiertos las 24 horas, con más de 6.000 clubes en todo el mundo según la propia cadena. En España hay unos 60, sobre todo en Madrid, Barcelona y alrededores. Con tu llave o la app entras a cualquier hora, y también en los clubes de otros países. Cada club es una franquicia y fija sus propias cuotas.
+Anytime Fitness es una cadena de gimnasios pequeños, abiertos las 24 horas, con 5.200 clubes en todo el mundo según la propia cadena. En España hay unos 60, sobre todo en Madrid, Barcelona y alrededores. Con tu llave o la app entras a cualquier hora, y también en los clubes de otros países. Cada club es una franquicia y fija sus propias cuotas.
 
 <h2 id="resumen">En resumen</h2>
 
@@ -22,7 +22,7 @@ Anytime Fitness es una cadena de gimnasios pequeños, abiertos las 24 horas, con
 | **Precio** | Según el club. De media 49,90 € al mes según Anytime Fitness; en Madrid desde 42,90 € (diciembre de 2026) |
 | **Permanencia** | Según el club; algunos ofrecen 6, 12 o 18 meses |
 | **Horario** | <span class="ja" aria-hidden="true">✓</span> 24 horas, todos los días |
-| **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Acceso a más de 6.000 clubes en todo el mundo |
+| **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Acceso a 5.200 clubes en todo el mundo |
 | **Estudiantes** | Descuento en algunos clubes |
 
 <p class="klein">Cada club fija sus precios: pregunta siempre la cuota, la matrícula y la permanencia en tu club.</p>
@@ -30,6 +30,18 @@ Anytime Fitness es una cadena de gimnasios pequeños, abiertos las 24 horas, con
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.anytimefitness.com/es-es">Ir a la web de Anytime Fitness</a>
 </div>
+
+<h2 id="concepto">Qué ofrece Anytime Fitness</h2>
+
+Anytime Fitness es entrenar en un gimnasio pequeño y cercano, donde los entrenadores saben quién eres. La idea es que entrenes cuando te venga bien: los clubes están abiertos las 24 horas, todos los días del año.
+
+- **Siempre abierto.** Con una sola llave o con la app entras en tu club a cualquier hora, y también en los clubes de otros países.
+- **Clubes pequeños y tranquilos.** Son clubes de tamaño humano, con aparatos modernos, donde según la cadena casi nunca hay cola.
+- **Ayuda cuando la quieres.** Los entrenadores pueden prepararte un plan a tu medida, y muchos clubes ofrecen clases colectivas y entrenamiento personal.
+- **Una app útil.** En la app tienes cientos de ejercicios con vídeo y puedes reservar clases.
+- **Un ambiente cercano.** Es más una comunidad que un gimnasio anónimo, y eso es lo que más destaca la cadena.
+
+Cada club es una franquicia de un empresario independiente, así que los servicios, el ambiente y los precios cambian de uno a otro: pregunta en el tuyo.
 
 <h2 id="cuotas">Cuotas</h2>
 
@@ -164,7 +176,7 @@ Sí. Con tu llave o la app entras a cualquier hora, todos los días. El personal
 <details>
 <summary>¿Puedo entrenar en Anytime Fitness en otros países?</summary>
 
-Sí. Con tu cuota entras en todos los clubes Anytime Fitness del mundo, más de 6.000 según la cadena.
+Sí. Con tu cuota entras en todos los clubes Anytime Fitness del mundo, 5.200 según la cadena.
 
 </details>
 

@@ -32,6 +32,17 @@ Jetts is a chain of 24/7 gyms that started in Australia and is growing fast in t
 <a class="knop knop-rand" href="https://jetts.co.uk/">Visit the Jetts website</a>
 </div>
 
+<h2 id="concept">What Jetts stands for</h2>
+
+Jetts keeps it simple: a good gym, open day and night, at a clear monthly price. The brand comes from Australia and aims to combine the freedom of 24-hour access with a friendly team on the floor.
+
+- **Your own schedule.** Early shift or late night: your access card lets you in at any time.
+- **Classes are part of the deal.** You don’t pay extra for group training.
+- **Quality equipment.** You’ll find cardio, weights and functional kit; there’s no pool or spa to pay for.
+- **A supportive team.** Staff are there at set hours to help you get started.
+
+It suits you if you want flexibility, classes and a well-equipped gym floor. If a pool or sauna is a must, look at a health club instead.
+
 <h2 id="gyms">Jetts in your city</h2>
 
 <ul class="stedenlijst">

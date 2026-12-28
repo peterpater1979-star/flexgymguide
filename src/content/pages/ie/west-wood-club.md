@@ -31,6 +31,18 @@ West Wood Club is a group of six health clubs in Dublin. Besides a gym, the club
 <a class="knop knop-rand" href="https://www.westwood.ie/">Visit the West Wood Club website</a>
 </div>
 
+<h2 id="concept">What West Wood Club stands for</h2>
+
+West Wood Club is a full-size health club: a place where you can swim, play, train and unwind without going anywhere else.
+
+- **Serious swimming.** The Clontarf club has a 50-metre pool.
+- **Racquet sports.** Depending on the club you can play tennis, padel or squash.
+- **A broad class programme.** Les Mills, spinning, BoxFit and aquafit sit next to yoga and Pilates.
+- **Room to relax.** Spa facilities let you finish with a sauna, steam room or jacuzzi.
+- **For the whole family.** Some clubs have a teen gym, a ladies-only gym, swimming lessons or childcare.
+
+It suits you if you will use the pool, courts and spa as well as the gym. Every club has its own mix, so choose by facilities as much as by location.
+
 <h2 id="clubs">The clubs</h2>
 
 | Club | Area |

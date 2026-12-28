@@ -100,6 +100,18 @@ Mehr zu deiner Stadt findest du unter [Flexibel trainieren in Berlin](/de/berlin
 
 <div class="fotobanner smal met-img" style="--pos: center 45%"><img src="/img/foto/beat81-hybrid-hantelbank-coaches.webp" alt="Coaches und Mitglieder wechseln die Hanteln an der Hantelbank im BEAT81 Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: BEAT81</span></div>
 
+<h2 id="konzept">Wofür BEAT81 steht</h2>
+
+BEAT81 begann 2017 als Gruppentraining im Berliner Weinbergspark. Die Idee von damals gilt bis heute: Anfangen ist leicht, Dranbleiben ist schwer, und zusammen geht es besser. Ausdrücklich willkommen sind alle, nicht nur die Fitten.
+
+- **Training nach Herzfrequenz.** Deine Werte siehst du live auf dem Bildschirm. So weißt du in jedem Block, wie intensiv es sein soll.
+- **Immer mit Coach.** Jedes Workout dauert 45 Minuten und wird vor Ort geleitet. Der Coach achtet auf deine Technik und passt Gewichte an.
+- **Vier Workouts, die sich ergänzen.** RIDE für Ausdauer, BUILD und BUILD+ für Kraft, HYBRID für beides. BUILD+ arbeitet mit Langhantel und steigenden Gewichten.
+- **Fortschritt in der App.** Nach jedem Training sammelst du Punkte und siehst, was du geschafft hast.
+- **Starke Community.** Man kennt sich, feuert sich an und merkt, wenn jemand fehlt.
+
+BEAT81 passt zu dir, wenn du Struktur und Gruppenenergie magst und nicht selbst planen willst. Nicht jedes Studio bietet alle vier Workouts an.
+
 <h2 id="preise">Monatsabos</h2>
 
 - **Neukunden:** die ersten 2 Workouts für 20 €.

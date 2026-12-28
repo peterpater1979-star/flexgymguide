@@ -31,6 +31,18 @@ EPISOD est un réseau de studios de sport boutique à Paris et à Levallois-Perr
 <a class="knop knop-rand" href="https://www.episod.com/">Voir le site d’EPISOD</a>
 </div>
 
+<h2 id="concept">Ce qui fait EPISOD</h2>
+
+EPISOD s’inspire de la préparation physique des athlètes : plusieurs sports pensés pour se compléter, dans des studios parisiens très bien équipés. Tu ne viens pas « faire de la salle », tu réserves une session de 45 à 60 minutes menée par un Trainer.
+
+- **Plusieurs disciplines, une seule logique.** Bootcamp, Boxing, Athletic Training, Lift, Cycling, Reformer, yoga et pilates se combinent selon ton objectif.
+- **Du matériel soigné.** Tapis auto-entraînés au Bootcamp, aquabags pour la boxe, sleds et Echo Bikes en Athletic Training.
+- **Tous les niveaux ensemble.** Il n’y a pas de cours par niveau : les Trainers adaptent les exercices et te proposent des options.
+- **Une énergie de groupe.** La musique et le collectif comptent beaucoup, surtout en Cycling.
+- **Des hubs confortables.** Casiers à code, serviettes, produits de soin et Energy Bar pour boire ou manger après l’effort.
+
+Chaque hub a sa propre sélection : à Bourse, c’est Bootcamp, Boxing et Yoga/Pilates, tandis que République réunit presque tout. EPISOD plaît surtout à ceux qui aiment les séances encadrées et rythmées.
+
 <h2 id="sessions">Sessions et packs, sans abonnement</h2>
 
 | | Prix | Valable |

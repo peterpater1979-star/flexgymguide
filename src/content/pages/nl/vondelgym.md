@@ -31,6 +31,19 @@ Vondelgym is een sportschool met drie gyms in Amsterdam: bij het Vondelpark, bij
 <a class="knop knop-rand" href="https://www.vondelgym.nl/">Naar de website van Vondelgym</a>
 </div>
 
+<h2 id="concept">Waar Vondelgym voor staat</h2>
+
+Vondelgym wil het gevoel van een ouderwetse sportvereniging combineren met een moderne gym. Alles gebeurt in één grote ruimte, dus je krijgt de energie van alle lessen om je heen mee, en ook het café is verbonden met de sportvloer. Je komt er om te trainen, maar ook om andere leden te ontmoeten.
+
+- **Veel disciplines onder één dak.** CrossFit, HYROX, (kick)boksen, yoga en mobility, hardlopen, krachttraining en powerliften. Zo kun je in dezelfde club van sport wisselen zonder een tweede lidmaatschap.
+- **HYROX en CrossFit als kern.** Op de locaties in Oost en Zuid staan volop HYROX-lessen, voor wie zich op een wedstrijd voorbereidt en voor wie alleen de training leuk vindt.
+- **Voor beginners en ervaren sporters.** Er zijn fundamentals-lessen voor beginners, technieklessen bij boksen en lessen voor verschillende niveaus bij yoga, zoals Mogy, een mix van mobility en yoga.
+- **Eigen lessen voor specifieke groepen.** Strongher is een krachtles voor vrouwen, er is een programma voor jongeren (Youngsters) en Sterk 60+ voor wie wat ouder is.
+- **Hardlopen onder begeleiding.** Elke dag kun je met trainers mee hardlopen.
+- **Drie karakteristieke locaties.** Aan het Vondelpark, bij het Oosterpark in het voormalige Trouw-gebouw en op de Zuidas, goed bereikbaar via de Noord/Zuidlijn.
+
+Vondelgym past dus vooral bij wie van variatie en een sterke community houdt. Je kunt vanaf 16 jaar beginnen.
+
 <h2 id="prijzen">Lidmaatschappen</h2>
 
 | Per 4 weken | Prijs | Wat je krijgt |

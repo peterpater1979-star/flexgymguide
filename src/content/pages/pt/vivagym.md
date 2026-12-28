@@ -30,6 +30,18 @@ O VivaGym é uma cadeia de ginásios espanhola com mais de 40 ginásios em Portu
 <a class="knop knop-rand" href="https://www.vivagym.com/pt-pt/">Ir para o site do VivaGym</a>
 </div>
 
+<h2 id="conceito">O que oferece o VivaGym</h2>
+
+O VivaGym quer dar-te um ginásio completo com a máxima liberdade: treinas à tua maneira e és tu que decides quando continuar ou parar. Os espaços foram renovados e têm zonas diferentes para cada objetivo.
+
+- **Treino para todos os gostos.** Cardio, força, peso livre, treino funcional e uma HIIT Box para sessões mais intensas.
+- **Aulas incluídas.** Dança, cardio, força e muito mais. O plano define com quanta antecedência podes reservar.
+- **Uma app útil.** Tens planos de treino gratuitos por nível e objetivo, desafios, sessões para fazer em casa e a gestão das tuas reservas.
+- **Uma rede ibérica.** O VivaGym fala em mais de 285 ginásios em Portugal e Espanha, acessíveis com o plano mais alto.
+- **Inscrição rápida.** Fazes tudo online, em poucos passos.
+
+O VivaGym é boa escolha se queres aulas e musculação no mesmo sítio, sem compromisso longo. As zonas e o horário mudam de ginásio para ginásio.
+
 <h2 id="planos">Os planos</h2>
 
 | | ONE | FLEX | PRIME |

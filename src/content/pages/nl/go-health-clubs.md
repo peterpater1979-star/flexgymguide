@@ -33,6 +33,18 @@ Go! Health Clubs is een Nederlandse sportschoolketen rond één idee: een circui
 <a class="knop knop-rand" href="https://gohealthclubs.nl/">Naar de website van Go! Health Clubs</a>
 </div>
 
+<h2 id="concept">Waar Go! Health Clubs voor staat</h2>
+
+Go! Health Clubs maakt sporten kort en overzichtelijk: een vast circuit van ongeveer 30 minuten, in een sfeervolle club met een coach erbij. Je hoeft zelf niets uit te zoeken, en het maakt niet uit hoe oud je bent of hoeveel ervaring je hebt.
+
+- **Kracht en conditie in één ronde.** Het circuit wisselt beide af, dus na een half uur heb je allebei gedaan.
+- **Altijd een coach in de buurt.** Die let op je houding, kijkt mee naar je doel en houdt je gemotiveerd.
+- **Apparaten die met je meedenken.** De apparatuur is volledig geautomatiseerd en houdt je resultaten bij, zodat je je vooruitgang terugziet.
+- **Een prettige club.** Go! kiest voor sfeervolle, ruim opgezette clubs die goed geventileerd zijn en vaak worden schoongemaakt.
+- **Bekroond.** Go! Health Clubs is volgens de eigen site bij de Dutch Fitness Awards uitgeroepen tot beste fitnessclub van 2025/26.
+
+Go! past goed bij een volle agenda, en bij wie een gewone sportschool te groot of te onpersoonlijk vindt. Zoek je vooral losse gewichten en lange, vrije trainingen, dan ben je in een klassieke gym beter op je plek.
+
 <h2 id="training">Zo train je</h2>
 
 Een training bestaat uit een vast circuit van kracht- en cardioapparaten. Je werkt het in ongeveer 30 minuten af, zodat je ook met een volle agenda twee of drie keer per week kunt gaan. Je polsband zet de apparaten op jouw gewicht en stand, en houdt bij wat je doet. Een coach helpt je op weg en past je schema aan.

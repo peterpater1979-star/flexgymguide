@@ -31,6 +31,18 @@ Anytime Fitness is a chain of small gyms that are open 24 hours a day, with more
 <a class="knop knop-rand" href="https://www.anytimefitness.com/en-gb">Visit the Anytime Fitness website</a>
 </div>
 
+<h2 id="concept">What Anytime Fitness stands for</h2>
+
+Anytime Fitness offers what big gyms often can’t: a smaller club where faces become familiar, with the doors open day and night. You train when it suits you, not when the timetable says so.
+
+- **Truly 24/7.** Your key fob or the app lets you in at any hour, every day of the year.
+- **Small and personal.** The clubs are compact, so it’s easier to find your way and get to know the team.
+- **Support if you want it.** You can train on your own or ask for a plan and personal training.
+- **One key, many clubs.** Your access also works at clubs abroad, which is handy if you travel.
+- **Locally run.** Each club has its own owner, and that shows in the atmosphere.
+
+It suits shift workers, frequent travellers and anyone who finds large gyms overwhelming. Classes, showers and equipment differ, so have a look around your local club first.
+
 <h2 id="prices">Prices: two examples</h2>
 
 Anytime Fitness has no national price list: each club sets its own. At Anytime Fitness Aldgate in London, these were the prices in December 2026:
