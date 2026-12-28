@@ -31,6 +31,17 @@ WellNess Sport Club est une chaîne de salles de sport tout inclus, avec 12 club
 <a class="knop knop-rand" href="https://www.wellness-sportclub.fr/">Voir le site de WellNess Sport Club</a>
 </div>
 
+<h2 id="concept">Ce qui fait WellNess Sport Club</h2>
+
+WellNess Sport Club mise sur le sport premium : de grandes salles aux espaces intimistes, un pôle bien-être avec hammam et sauna, une piscine et un studio de bike. Dans un club, l’ensemble peut atteindre 2 000 m². L’esprit est « fun et 100 % sourire », avec une team sportive toujours là pour t’accompagner.
+
+- **Plus de 160 activités par semaine.** Du cardio pur (RPM, Bodyattack) au renforcement (Grit, Pump), en passant par la danse (Zumba, Pole Dance, Bodyjam), les cours en piscine (aquagym, aquabike), le yoga, le tai-chi, le Qi-Gong et les cours de combat (Boxing, Bodycombat).
+- **Les concepts Les Mills et des cours exclusifs.** Le réseau propose les programmes Les Mills et des cours développés pour les clubs WellNess.
+- **Tu peux tout tester.** Chaque activité du planning peut être pratiquée toute l’année, donc tu n’as pas à choisir ton sport avant de t’inscrire.
+- **Un club où rester après l’entraînement.** Hammam, sauna et piscine sont dans l’espace du club, avec des équipements de dernière génération.
+
+Les activités et les installations varient d’un club à l’autre : vérifie ce que propose ta salle avant de t’inscrire.
+
 <h2 id="formules">Les formules</h2>
 
 | Formule | Hors Paris | Paris | Accès |

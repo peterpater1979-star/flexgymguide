@@ -30,6 +30,18 @@ Jims is een Belgische sportschoolketen met meer dan 80 clubs in België. Je kies
 <a class="knop knop-rand" href="https://www.jims.be/">Naar de website van Jims</a>
 </div>
 
+<h2 id="concept">Waar Jims voor staat</h2>
+
+Bij Jims kies je zelf hoeveel coaching je wilt, en dat bepaalt je abonnement. Met meer dan 80 clubs in België is er volgens Jims altijd een club in de buurt, en je kunt met één abonnement in al die clubs terecht.
+
+- **Coaching op maat.** Ben je starter, dan biedt het ALL-IN abonnement een coachingstraject op maat.
+- **Samen sporten.** Groepslessen volg je met het GROUP- of ALL-IN-plan.
+- **Je eigen ding doen.** Met FITNESS train je zelfstandig en onbeperkt in al de clubs.
+- **Sportprofiel.** Met een korte vragenlijst krijg je een persoonlijk sportprofiel met praktische trainingsschema's en tips.
+- **HYROX.** Jims heeft HYROX-experts en een eigen programma rond de sport.
+
+Jims past dus bij wie zelf wil kiezen tussen vrij trainen, lessen en begeleiding.
+
 <h2 id="abonnementen">De abonnementen</h2>
 
 | Abonnement | Per 4 weken | Onder 25 | Wat je krijgt |

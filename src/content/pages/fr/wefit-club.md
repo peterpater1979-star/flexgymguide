@@ -35,6 +35,18 @@ Wefit.club est un réseau de 57 salles de sport en franchise, surtout dans l’O
 <a class="knop knop-rand" href="https://wefit.club/nos-clubs-wefit/">Voir le site de Wefit.club</a>
 </div>
 
+<h2 id="concept">Ce qui fait Wefit.club</h2>
+
+Wefit.club mise sur la motivation : des salles modernes et conviviales, à taille humaine, avec des coachs diplômés d’État qui te guident à chaque étape. Le réseau dit vouloir te faire « bouger et sourire », que tu sois débutant ou confirmé.
+
+- **Une ambiance décontractée.** Les clubs sont accueillants et pensés pour que tu t’entraînes avec plaisir.
+- **Des coachs qualifiés.** Les coachs sportifs diplômés d’État t’accompagnent, pour la musculation comme pour les cours.
+- **Des cours variés, en live ou en studio cinéma.** Les cours collectifs s’adaptent à tous les niveaux, avec des concepts très différents. Dans un studio cinéma, tu suis un cours sur grand écran, ce qui facilite les horaires.
+- **Une appli complète.** Dans l’appli, tu trouves les horaires, les cours, les réservations, les replays, ton programme personnalisé et les événements du club.
+- **Un réseau en croissance.** Wefit.club a ouvert une nouvelle salle à Changé le 1er novembre, avec cardio, musculation, cross-training et cours collectifs en cinéma.
+
+Wefit.club convient à ceux qui préfèrent une salle de ville moyenne, où les coachs te connaissent, à un grand club impersonnel.
+
 <h2 id="formules">Les formules</h2>
 
 | | Sans engagement | Ce qui est inclus |

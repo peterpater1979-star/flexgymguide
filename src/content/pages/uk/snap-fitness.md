@@ -31,6 +31,19 @@ Snap Fitness is a chain of small 24/7 gyms with more than 100 clubs in the UK, m
 <a class="knop knop-rand" href="https://www.snapfitness.com/uk">Visit the Snap Fitness website</a>
 </div>
 
+<h2 id="concept">What Snap Fitness stands for</h2>
+
+Snap Fitness describes itself as a simple, supportive gym for real life. Most locations are open 24/7, and the idea is a welcoming, judgment-free place where you can work out on your own schedule and build consistency over time.
+
+- **24/7 access.** Most locations are open around the clock, so you can train early, late or anytime in between. Access hours vary by location.
+- **Flexible membership.** Many locations offer month-to-month memberships instead of long-term contracts. Prices are set by each gym.
+- **Quieter than big gyms.** Because of 24/7 access, Snap Fitness says its locations are typically less crowded, and some members choose off-peak times.
+- **Locally owned.** Gyms are run by local owners who are connected to their community.
+- **For every level.** The gyms are built to be welcoming to beginners, with easy-to-use equipment and optional coaching or training support.
+- **Value, not just low price.** Snap Fitness says it focuses on straightforward pricing and a modern, clean gym, without paying for amenities you don't need.
+
+Facilities and services differ per club, so check your local gym.
+
 <h2 id="gyms">Snap Fitness in your city</h2>
 
 <ul class="stedenlijst">

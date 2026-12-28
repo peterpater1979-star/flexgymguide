@@ -29,6 +29,19 @@ BigGym is een Nederlandse sportschoolketen met grote gyms, van zo'n 4.000 m², i
 <a class="knop knop-rand" href="https://biggym.com/">Naar de website van BigGym</a>
 </div>
 
+<h2 id="concept">Waar BigGym voor staat</h2>
+
+BigGym noemt zichzelf de grootste gym van Nederland, en dat is ook het idee: veel ruimte, veel apparaten en een zone voor bijna elke manier van trainen. Je hebt één lidmaatschap en je kunt in alle gyms terecht.
+
+- **Alles in één gym.** Cardio met loopbanden, fietsen en crosstrainers, een ruim assortiment krachtapparatuur en losse gewichten, voor elk niveau.
+- **Zones voor elke trainingsstijl.** Een HYROX-zone, een BigCross-zone met CrossFit-rek, een calisthenics-plek voor pull-ups en dips, en een boksring.
+- **Ladies Zone.** Een afgezonderde ruimte met het hele assortiment Booty Builder-apparatuur.
+- **Reformer Pilates.** Je kunt groepslessen volgen of zelfstandig op de reformers trainen.
+- **Groepslessen.** Van HYROX en boxing tot Pilates en Zumba, onder begeleiding van een instructeur.
+- **Alle gemakken.** Ruime kleedkamers met douches, een zonnebank en een balie voor vragen, een praatje of supplementen.
+
+BigGym past dus bij wie veel ruimte, variatie en een lage drempel zoekt in een grote club. Welke zones er zijn, verschilt per gym.
+
 <h2 id="prijzen">Lidmaatschappen</h2>
 
 **Unlimited** (één persoon, alle gyms, van 7.00 tot 23.00 uur), per 4 weken:

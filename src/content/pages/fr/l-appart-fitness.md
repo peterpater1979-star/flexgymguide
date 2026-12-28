@@ -59,6 +59,28 @@ Avec chaque formule, tu as accès au plateau muscu-cardio, aux cours collectifs,
 
 **Absent quelques semaines ?** Sans engagement d’un an, tu peux mettre ton abonnement en sommeil une fois par an, jusqu’à 4 semaines. Tu paies alors 2,50 € par semaine. Préviens ton club 2 semaines avant.
 
+<h2 id="annee">Ce que tu paies sur un an</h2>
+
+Tu paies toutes les 4 semaines, donc 13 fois par an, plus 49 € de frais d’inscription la première année.
+
+| | Avec engagement | Sans engagement |
+| --- | --- | --- |
+| **Par période de 4 semaines** | 39,96 € | 49,96 € |
+| **13 périodes** | 519,48 € | 649,48 € |
+| **Première année, avec les frais d’inscription** | 568,48 € | 698,48 € |
+
+Sans engagement, tu paies donc environ 130 € de plus par an, et tu peux arrêter avec 4 semaines de préavis. Les tarifs peuvent varier selon la salle et la catégorie de prix, donc vérifie le prix de ton club avant de t’inscrire.
+
+<h2 id="profil">Quelle formule pour toi ?</h2>
+
+| Ton profil | Ce qui te convient |
+| --- | --- |
+| Tu sais que tu vas t’entraîner toute l’année | Avec engagement : 10 € de moins par période |
+| Tu déménages ou tu changes de rythme | Sans engagement : tu arrêtes quand tu veux, avec 4 semaines de préavis |
+| Tu es étudiant | 5 € de moins par période, dans les deux formules |
+| Tu aimes les cours collectifs et les Small Groups | Les deux formules y donnent accès |
+| Tu veux un coach pour ton programme | Le coaching personnalisé est en plus |
+
 <h2 id="villes">Dans quelles villes ?</h2>
 
 | Ville | Salles |
