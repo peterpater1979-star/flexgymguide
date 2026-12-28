@@ -43,6 +43,9 @@ Den aktuellen Kursplan und die Buchung findest du auf der Website von Open Studi
 
 <h2 id="studios">Die Studios in Berlin</h2>
 
+<details class="lees-meer">
+<summary>Alle Studios anzeigen</summary>
+
 | Studio | Adresse |
 | --- | --- |
 | **Mitte** | Brunnenstraße 24, 10119 Berlin |
@@ -52,6 +55,8 @@ Den aktuellen Kursplan und die Buchung findest du auf der Website von Open Studi
 | **Sonnenallee** | Sonnenallee 90, 12045 Berlin |
 | **Kreuzberg** | Reichenberger Straße 125, 10999 Berlin |
 | **Friedrichshain** | Boxhagener Straße 77, 10245 Berlin |
+
+</details>
 
 Laut AGB gelten Karten an allen Standorten. Bei den Preisen unten ist oft ein bestimmtes Studio genannt, prüfe also beim Kauf, wo deine Karte gilt.
 

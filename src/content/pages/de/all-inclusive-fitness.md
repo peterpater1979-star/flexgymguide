@@ -145,6 +145,9 @@ Schritt für Schritt: [all inclusive Fitness kündigen](/de/all-inclusive-fitnes
 
 In diesen Städten aus unserem Ratgeber gibt es Studios:
 
+<details class="lees-meer">
+<summary>Alle Städte anzeigen</summary>
+
 | Stadt | Studios |
 | --- | --- |
 | [Augsburg](/de/augsburg/#andere) | 2: Haunstetten und Stadtbergen |
@@ -171,6 +174,8 @@ In diesen Städten aus unserem Ratgeber gibt es Studios:
 | [Stuttgart](/de/stuttgart/#andere) | 1: Degerloch |
 | [Wiesbaden](/de/wiesbaden/#andere) | 1 |
 | [Würzburg](/de/wuerzburg/#andere) | 1 |
+
+</details>
 
 Dazu kommen Studios in vielen weiteren Orten, zum Beispiel in Bielefeld, Bremen-Umland, Celle, Erfurt, Erlangen, Fürth, Göttingen, Heilbronn, Kaiserslautern, Kassel, Krefeld, Oberhausen, Osnabrück, Paderborn, Regensburg, Schwabach, Sindelfingen, Wuppertal und Würzburg. Alle Studios findest du bei [all inclusive Fitness](https://www.ai-fitness.de/studios).
 

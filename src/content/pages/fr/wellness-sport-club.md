@@ -64,6 +64,9 @@ Ce que chaque club propose exactement est indiqué sur la page du club.
 
 <h2 id="villes">Où sont les clubs ?</h2>
 
+<details class="lees-meer">
+<summary>Voir tous les clubs</summary>
+
 | Ville | Clubs |
 | --- | --- |
 | [Paris](/fr/paris/) | Porte Maillot (17e), République (11e) |
@@ -73,6 +76,8 @@ Ce que chaque club propose exactement est indiqué sur la page du club.
 | [Nantes](/fr/nantes/) | Cité des Congrès |
 | Grenoble | Rue de Stalingrad |
 | [Clermont-Ferrand](/fr/clermont-ferrand/) | Avenue de la République |
+
+</details>
 
 Les deux clubs parisiens sont ouverts 7j/7, du lundi au vendredi de 7h à 22h et le week-end de 8h à 20h. En Suisse, WellNess Sport Club a un club à Genève et un à Lausanne, avec d’autres prix, en francs suisses.
 

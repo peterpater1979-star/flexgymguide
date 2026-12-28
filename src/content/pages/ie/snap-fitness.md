@@ -34,6 +34,9 @@ Snap Fitness is an international chain of 24/7 gyms. In Ireland most gyms are in
 
 <h2 id="gyms">The gyms</h2>
 
+<details class="lees-meer">
+<summary>Show all gyms</summary>
+
 | Gym | Where |
 | --- | --- |
 | **Galway** | Citypoint, Prospect Hill |
@@ -45,6 +48,8 @@ Snap Fitness is an international chain of 24/7 gyms. In Ireland most gyms are in
 | **Longford** | Axis Retail Centre |
 | **Naas** | Naas Retail Park, Co. Kildare |
 | **Liffey Valley** | Liffey Valley Retail Park, Dublin 22; opening January 2027, with infrared sauna and a Reformer Pilates studio |
+
+</details>
 
 <h2 id="memberships">Memberships</h2>
 

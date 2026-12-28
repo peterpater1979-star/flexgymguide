@@ -69,6 +69,9 @@ Musculation, cardio, cours collectifs et des coachs. Tu as un accès libre de 6h
 
 Wefit.club est surtout présent en Anjou et dans l’Ouest. Les 57 clubs :
 
+<details class="lees-meer">
+<summary>Voir les 57 clubs</summary>
+
 - **Maine-et-Loire :** [Angers](/fr/angers/#wefit-club) (Lac de Maine et Station Foch), Trélazé, Montreuil-Juigné, Mûrs-Érigné, Verrières-en-Anjou, Cholet, Saumur, Baugé, Beaupréau, Bécon-les-Granits, Chalonnes-sur-Loire, Chemillé-en-Anjou, Doué-la-Fontaine, Le Lion-d’Angers, Le Louroux-Béconnais, Longué-Jumelles et Saint-Georges-sur-Loire
 - **Loire-Atlantique :** Blain, Chaumes-en-Retz, Guérande, Herbignac, Le Loroux-Bottereau, Ligné, Savenay et Varades
 - **Vendée :** La Roche-sur-Yon, Chantonnay, Les Essarts, Les Herbiers et Saint-Jean-de-Monts
@@ -76,6 +79,8 @@ Wefit.club est surtout présent en Anjou et dans l’Ouest. Les 57 clubs :
 - **Bretagne :** Belz, Elven, Guidel et Locmiquélic, près de [Lorient](/fr/lorient/#wefit-club), Questembert, Carhaix-Plouguer, Fougères – Lécousse, Loudéac et Romillé
 - **Touraine et Centre :** Saint-Avertin, près de [Tours](/fr/tours/#wefit-club), Loches, Neuillé-Pont-Pierre, Sainte-Maure-de-Touraine, Buzançais et La Charité-sur-Loire
 - **Ailleurs :** Audenge (Gironde), Loudun (Vienne), Pacy-sur-Eure (Eure), Serres-Castet (Pyrénées-Atlantiques) et Vire (Calvados)
+
+</details>
 
 Les clubs sont sur [wefit.club](https://wefit.club/nos-clubs-wefit/).
 

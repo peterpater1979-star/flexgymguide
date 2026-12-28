@@ -50,6 +50,9 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 
 <h2 id="studios">De studio's in Nederland</h2>
 
+<details class="lees-meer">
+<summary>Alle studio's bekijken</summary>
+
 | Studio | Adres | Lessen |
 | --- | --- | --- |
 | **Amsterdam City** | Nieuwe Passeerdersstraat 12, bij het Leidseplein | Rocycle |
@@ -65,6 +68,8 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 | **Utrecht Moreelsepark** | Moreelsepark 11, bij het station | Roform |
 | **Groningen City** | Boterdiep 5-7 | Rocycle en Roform |
 | **Eindhoven City** | Deken van Somerenstraat 370 | Roform |
+
+</details>
 
 De studio's in Amsterdam zijn elke dag open van 6.30 tot 21.15 uur. Er komen meer studio's bij. Het actuele overzicht zie je op de site van Rostudios.
 

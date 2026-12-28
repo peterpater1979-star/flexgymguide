@@ -155,6 +155,9 @@ BASIC und PLUS haben eine Mindestlaufzeit von 12 Monaten. Du kündigst mit einem
 
 XTRAFIT hat Studios in diesen Städten aus unserem Ratgeber:
 
+<details class="lees-meer">
+<summary>Alle Städte anzeigen</summary>
+
 - [Köln](/de/koeln/#xtrafit-studios): Buchheim, Ehrenfeld, Marsdorf, Ossendorf, Poll und Zentrum
 - [Frankfurt](/de/frankfurt/#xtrafit-studios): Nord und Zeil
 - [Wiesbaden](/de/wiesbaden/#xtrafit-studios): Äppelallee und Hauptbahnhof
@@ -162,6 +165,8 @@ XTRAFIT hat Studios in diesen Städten aus unserem Ratgeber:
 - [Essen](/de/essen/#xtrafit-studios): Vogelheim
 - [Hamburg](/de/hamburg/#xtrafit-studios): Wandsbek
 - [Mainz](/de/mainz/#xtrafit-studios): Bretzenheim
+
+</details>
 
 ## Häufige Fragen
 

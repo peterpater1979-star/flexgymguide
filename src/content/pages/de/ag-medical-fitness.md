@@ -45,6 +45,9 @@ Das Angebot kann je nach Studio unterschiedlich sein. Frag im Studio deiner Wahl
 
 <h2 id="studios">Die Studios</h2>
 
+<details class="lees-meer">
+<summary>Alle Studios anzeigen</summary>
+
 | Studio | Adresse | Label |
 | --- | --- | --- |
 | **Bingen** | Gaustr. 42, 55411 Bingen | Health |
@@ -64,6 +67,8 @@ Das Angebot kann je nach Studio unterschiedlich sein. Frag im Studio deiner Wahl
 | **Saulheim** | Marie-Curie-Ring 15, 55291 Saulheim | Health |
 | **Starnberg** | Gautinger Straße 9, 82319 Starnberg | Health |
 | **Fitnessloft Riedstadt by AG** | Heinrich-Hertz-Str. 11, 64560 Riedstadt-Wolfskehlen | Health |
+
+</details>
 
 Das Label bestimmt, wo du trainieren darfst: Mit Health trainierst du in allen Studios, mit Balance nur in den Balance-Studios. In Mainz liegen Finthen, Gonsenheim und Hechtsheim, mehr dazu unter [Flexibel trainieren in Mainz](/de/mainz/). Im Raum Wiesbaden liegen Delkenheim und Mainz-Kostheim. Mehr zur Stadt: [Flexibel trainieren in Wiesbaden](/de/wiesbaden/). Du wählst dein Studio beim Abschluss online.
 

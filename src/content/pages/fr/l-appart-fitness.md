@@ -83,6 +83,9 @@ Sans engagement, tu paies donc environ 130 € de plus par an, et tu peux arrêt
 
 <h2 id="villes">Dans quelles villes ?</h2>
 
+<details class="lees-meer">
+<summary>Voir toutes les villes</summary>
+
 | Ville | Salles |
 | --- | --- |
 | [Paris](/fr/paris/) | Paris 11 Bastille, Paris 13 Charléty, Paris 18, Paris 19, et Malakoff juste à côté |
@@ -94,6 +97,8 @@ Sans engagement, tu paies donc environ 130 € de plus par an, et tu peux arrêt
 | [Bordeaux](/fr/bordeaux/) | Talence |
 | [Clermont-Ferrand](/fr/clermont-ferrand/) | Aubière |
 | [Lorient](/fr/lorient/) | Lorient |
+
+</details>
 
 Toutes les salles sont sur [lappartfitness.com](https://clubs.lappartfitness.com/fr).
 

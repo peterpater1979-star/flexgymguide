@@ -62,6 +62,9 @@ Tu paies toutes les 4 semaines, donc 13 fois par an. En plus, tu paies 50 € de
 
 <h2 id="villes">Dans quelles villes ?</h2>
 
+<details class="lees-meer">
+<summary>Voir toutes les villes</summary>
+
 | Ville | Clubs |
 | --- | --- |
 | [Paris](/fr/paris/) | Six clubs : Voltaire (11e), Daumesnil (12e), BNF (13e), Montparnasse (14e), Clignancourt (18e), Flandre (19e), et beaucoup en banlieue |
@@ -89,6 +92,8 @@ Tu paies toutes les 4 semaines, donc 13 fois par an. En plus, tu paies 50 € de
 | [Cannes](/fr/cannes/) | Le Cannet |
 | [Cergy](/fr/cergy/) | Pontoise |
 | [Annemasse](/fr/annemasse/) | Cranves-Sales |
+
+</details>
 
 Tous les clubs sont sur [onair-fitness.fr](https://onair-fitness.fr/club/).
 

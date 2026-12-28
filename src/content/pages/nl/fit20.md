@@ -86,6 +86,9 @@ Wil je het eerst proberen? Op de site van fit20 vraag je een gratis kennismaking
 
 fit20 heeft ruim 100 studio's in Nederland, vaak meerdere in één stad. In de steden van deze gids:
 
+<details class="lees-meer">
+<summary>Alle studio's bekijken</summary>
+
 | Stad | Studio's |
 | --- | --- |
 | [Amsterdam](/nl/amsterdam/) | Centrum, Nieuw-West en Zuidoost, en vlakbij in Amstelveen |
@@ -100,6 +103,8 @@ fit20 heeft ruim 100 studio's in Nederland, vaak meerdere in één stad. In de s
 | [Arnhem](/nl/arnhem/) | Arnhem, en vlakbij in Velp |
 | [Nijmegen](/nl/nijmegen/) | Nijmegen |
 | [Breda](/nl/breda/) | Breda, en vlakbij in Oosterhout |
+
+</details>
 
 Verder zit fit20 onder meer in Almere, Amersfoort, Apeldoorn, Deventer, Dordrecht, Hilversum, Leeuwarden, Maastricht, Zwolle en op Schiphol. Het adres en de tijden van elke studio zie je op de site van fit20.
 
