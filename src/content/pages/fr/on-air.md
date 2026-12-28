@@ -60,6 +60,8 @@ Tu paies toutes les 4 semaines, donc 13 fois par an. En plus, tu paies 50 € de
 - **Un espace réservé aux femmes**
 - **Cours collectifs** dans certains clubs : zumba, yoga, Pilates, cours Les Mills
 
+<div class="fotobanner smal met-img h340" style="--pos: center 40%"><img src="/img/foto/on-air-vrouw-roeimachine.webp" alt="Femme à la machine de tirage horizontal dans une salle de sport" width="1000" height="667" loading="lazy"><span class="fotocredit">Photo : Achi Murusidze</span></div>
+
 <h2 id="villes">Dans quelles villes ?</h2>
 
 <details class="lees-meer">
