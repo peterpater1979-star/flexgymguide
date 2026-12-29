@@ -10,7 +10,7 @@ crumb: "David Lloyd"
 kicker: "Provider: health club"
 ---
 
-<div class="fotobanner smal foto-david-lloyd" role="img" aria-label="Health club"></div>
+<div class="fotobanner smal foto-naast foto-david-lloyd" role="img" aria-label="Health club"></div>
 
 David Lloyd is a chain of large health clubs with more than 100 clubs in the UK and clubs in eight other European countries. Every club has an indoor pool and group classes, and most also have an outdoor pool, tennis courts and a spa. Families are welcome: children can join on a parent's membership, and most clubs have a crèche and a Kids Club. Each club sets its own prices.
 

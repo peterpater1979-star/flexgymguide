@@ -10,7 +10,7 @@ crumb: "body + soul"
 kicker: "Anbieter: Fitnessclub"
 ---
 
-<div class="fotobanner smal met-img" style="--pos: center 40%"><img src="/img/foto/body-and-soul-planks-trainerin.webp" alt="Trainerin korrigiert zwei Teilnehmer bei Planks auf Matten im Fitnessclub" width="500" height="333"><span class="fotocredit">Foto: Mikhail Nilov</span></div>
+<div class="fotobanner smal foto-naast met-img" style="--pos: center 40%"><img src="/img/foto/body-and-soul-planks-trainerin.webp" alt="Trainerin korrigiert zwei Teilnehmer bei Planks auf Matten im Fitnessclub" width="500" height="333"><span class="fotocredit">Foto: Mikhail Nilov</span></div>
 
 body + soul wurde 1995 in Ottobrunn gegründet und ist ein Fitnessanbieter mit Centern in München und im Umland. Du trainierst an Kraft- und Ausdauergeräten und in Kursen, in manchen Centern gibt es auch Saunen, Sportpools und Kletterwände. Was genau es gibt, hängt vom Center ab. Das Center in der Sonnenstraße hat zum Beispiel eine große Functional-Zone für HYROX-Training.
 
@@ -64,9 +64,9 @@ Nicht jedes Münchner Center hat alles. Laut body + soul gibt es im Center Münc
 
 Das Kursprogramm pro Center siehst du auf der Website von body + soul.
 
-<div class="fotobanner smal met-img" style="--pos: center 68%"><img src="/img/foto/body-and-soul-schlingentrainer.webp" alt="Frau trainiert am Schlingentrainer im Funktionsbereich eines Fitnessclubs" width="500" height="750" loading="lazy"><span class="fotocredit">Foto: Mikhail Nilov</span></div>
-
 <h2 id="preise">Preise</h2>
+
+<div class="fotobanner smal foto-naast klein met-img" style="--pos: center 68%"><img src="/img/foto/body-and-soul-schlingentrainer.webp" alt="Frau trainiert am Schlingentrainer im Funktionsbereich eines Fitnessclubs" width="500" height="750" loading="lazy"><span class="fotocredit">Foto: Mikhail Nilov</span></div>
 
 - **Mitgliedschaft:** Den Monatsbeitrag nennt body + soul auf der Website nicht. Frag im Center nach dem aktuellen Preis. Die Laufzeit ist 1, 12 oder 18 Monate.
 - **Startgebühr:** Einmalig, die Höhe steht in deinem Vertrag. Sie wird nicht erstattet.

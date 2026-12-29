@@ -10,7 +10,7 @@ crumb: "Classy Pilates"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal foto-classy-pilates-2" role="img" aria-label="Seitstütz auf dem Reformer"></div>
+<div class="fotobanner smal foto-naast foto-classy-pilates-2" role="img" aria-label="Seitstütz auf dem Reformer"></div>
 
 Classy Pilates ist ein Boutique-Studio für Reformer-Pilates in Frankfurt am Main, mit Studios im Bahnhofsviertel, in Bornheim, in Sachsenhausen und weiteren Lagen. Du buchst Kurse online, mit einer Karte oder mit einer Mitgliedschaft. Alle Kurse dauern 50 Minuten.
 
@@ -73,9 +73,9 @@ Dazu gibt es Mat Pilates in Sachsenhausen. Im Studio Bahnhofsviertel Ladies (2nd
 
 Aktuelle Zeiten siehst du bei der Buchung auf der Website von Classy Pilates. Mehr zu den Stadtteilen findest du unter [Flexibel trainieren in Frankfurt](/de/frankfurt/).
 
-<div class="fotobanner smal foto-classy-pilates-3" role="img" aria-label="Beinübung am Reformer"><span class="fotocredit">Foto: Roxana Popovici</span></div>
-
 <h2 id="preise">Karten und Mitgliedschaft</h2>
+
+<div class="fotobanner smal foto-naast klein foto-classy-pilates-3" role="img" aria-label="Beinübung am Reformer"><span class="fotocredit">Foto: Roxana Popovici</span></div>
 
 - **1 Kurs:** 28 €, 30 Tage gültig.
 - **5 Kurse:** 119 €, 90 Tage gültig.

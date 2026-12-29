@@ -10,7 +10,7 @@ crumb: "L’Orange bleue"
 kicker: "Fournisseur : salle de sport"
 ---
 
-<div class="fotobanner smal foto-l-orange-bleue" role="img" aria-label="Homme et coach dans une salle de sport"><span class="fotocredit">Photo : Jonathan Borba</span></div>
+<div class="fotobanner smal foto-naast foto-l-orange-bleue" role="img" aria-label="Homme et coach dans une salle de sport"><span class="fotocredit">Photo : Jonathan Borba</span></div>
 
 L’Orange bleue est née à Rennes en 1996. Depuis 2006, la marque se développe en licence de marque : chaque salle est gérée par un gérant indépendant, avec les mêmes formules et le même règlement, mais avec ses propres horaires, son matériel et son équipe. D’une salle à l’autre, l’expérience peut donc beaucoup changer. Selon L’Orange bleue, il y a aujourd’hui près de 400 salles en France et en Espagne. On les trouve surtout dans les villes moyennes et en périphérie des grandes villes. Le point fort : un coach diplômé d’État est dans la salle pendant les horaires d’encadrement, et les cours collectifs sont illimités. Le point faible : les formules affichées t’engagent pour un ou deux ans.
 
@@ -82,9 +82,9 @@ Sur présentation de ta carte étudiante, tu as jusqu’à 5 € de réduction t
 
 Attention : START et BOOST ne prévoient pas de pause pour les vacances ou un stage à l’étranger ; une suspension n’est possible que si ta salle est d’accord. Si tu pars plusieurs mois, compare avec une formule sans engagement ou un pass comme ClassPass.
 
-<div class="fotobanner smal foto-l-orange-bleue-2" role="img" aria-label="Salle de musculation avec tapis de course et vélos"></div>
-
 <h2 id="salle">Comment se passe une semaine en salle</h2>
+
+<div class="fotobanner smal foto-naast klein foto-l-orange-bleue-2" role="img" aria-label="Salle de musculation avec tapis de course et vélos"></div>
 
 - **Avec coach** : pendant les horaires d’encadrement, un coach est sur le plateau cardio et musculation. Avec BOOST et PRIME, il te fait un programme sur mesure et le suit avec toi.
 - **Les cours** : selon L’Orange bleue, 30 à 50 cours collectifs par semaine, en général entre 10h et 20h, toujours avec un coach et jamais en vidéo.

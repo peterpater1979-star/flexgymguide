@@ -10,7 +10,7 @@ crumb: "Basic-Fit"
 kicker: "Aanbieder: sportschoolketen"
 ---
 
-<div class="fotobanner smal foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Krachtapparaten in een sportzaal bij Basic-Fit" width="1000" height="667"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-naast foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Krachtapparaten in een sportzaal bij Basic-Fit" width="1000" height="667"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Basic-Fit is een voordelige sportschoolketen met clubs in heel Nederland en in België, Luxemburg, Frankrijk, Spanje en Duitsland. Veel clubs zijn dag en nacht open. Je kiest een formule (Basic-Fit noemt het een lidmaatschap): Comfort, Premium of Ultimate. Daarna kies je of je een jaar vastzit of met Flex elke maand kunt stoppen.
 
@@ -30,6 +30,8 @@ Basic-Fit is een voordelige sportschoolketen met clubs in heel Nederland en in B
 </div>
 
 <h2 id="concept">Waar Basic-Fit voor staat</h2>
+
+<div class="fotobanner smal foto-naast klein foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Rekken en een liftingplatform in de vrijegewichtenruimte" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Basic-Fit wil sporten makkelijk en betaalbaar maken. Met meer dan 1.700 clubs is het volgens Basic-Fit zelf de grootste sportschoolketen van Europa, dus vaak zit er wel een in de buurt. Zelfstandig sporten staat centraal: je komt wanneer het jou past en bepaalt zelf wat je doet.
 
@@ -51,8 +53,6 @@ Basic-Fit past dus vooral bij wie zelf aan de slag wil, veel flexibiliteit wil e
 | **Ultimate** | € 34,99 | € 44,98 | Alle clubs in 6 landen, altijd een vriend(in) mee, massagestoelen, Yanga Sports Water, gratis pauzeren |
 
 Prijzen per 4 weken. Je betaalt elke 4 weken vooraf, dus 13 keer per jaar. Bij elke formule horen de Basic-Fit-app met workouts, video-workouts in de club en live groepslessen in clubs die ze geven.
-
-<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Rekken en een liftingplatform in de vrijegewichtenruimte" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="jaar-of-flex">Jaarabonnement of Flex</h2>
 
@@ -96,8 +96,6 @@ Je traint vaak met een vriend(in), wilt sportwater erbij of verwacht soms te pau
 
 </div>
 
-<div class="fotobanner smal foto-basic-fit-nl-eigen met-img" style="--pos: center 35%"><img src="/img/foto/basic-fit-nl-eigen.webp" alt="Dumbbellrek met zware dumbbells" width="1000" height="750" loading="lazy"><span class="fotocredit">Foto: Peter Pater</span></div>
-
 <h2 id="extras">Extra's en dagpas</h2>
 
 | Extra | Prijs | Bij welke formule inbegrepen |
@@ -113,6 +111,8 @@ Je traint vaak met een vriend(in), wilt sportwater erbij of verwacht soms te pau
 - **Opzeggen:** gratis via My Basic-Fit, de app of de kiosk in de club, met 4 weken opzegtermijn. Lees [Basic-Fit opzeggen](/nl/basic-fit-opzeggen/) ([in English](/nl/cancel-basic-fit/)).
 
 <h2 id="leeftijd">Vanaf welke leeftijd?</h2>
+
+<div class="fotobanner smal foto-naast klein foto-basic-fit-nl-eigen met-img" style="--pos: center 35%"><img src="/img/foto/basic-fit-nl-eigen.webp" alt="Dumbbellrek met zware dumbbells" width="1000" height="750" loading="lazy"><span class="fotocredit">Foto: Peter Pater</span></div>
 
 Vanaf 16 jaar word je zelf lid. Ben je 14 of 15, dan train je alleen samen met iemand van 16 of ouder die zelf ook lid is. In clubs die 24 uur open zijn, moet je tussen 22.30 en 7.00 uur minstens 18 zijn.
 

@@ -10,7 +10,7 @@ crumb: "YOUPILA"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal foto-youpila" role="img" aria-label="Reformer-Studio"></div>
+<div class="fotobanner smal foto-naast foto-youpila" role="img" aria-label="Reformer-Studio"></div>
 
 YOUPILA ist ein Boutique-Studio für Reformer-Pilates und Barre mit Studios in Düsseldorf und Hamburg. Die Marke begann 2016 mit Barre Workout, klassischem Pilates und Kursen für Schwangere und Mütter. Heute trainierst du auf Allegro Reformern von Balanced Body, und die Trainerinnen bildet YOUPILA über die eigene Academy aus. Du buchst Kurse mit Credits, die du als Abo oder als Karte kaufst. Das Angebot ist je nach Standort unterschiedlich.
 

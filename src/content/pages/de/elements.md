@@ -11,7 +11,7 @@ kicker: "Anbieter: Premium-Club"
 zoekwoorden: "ELEMENTS Fitness Preise, ELEMENTS Fitnessstudio München, ELEMENTS Kündigen"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Fitnessclub"></div>
+<div class="fotobanner smal foto-naast foto-gymketen" role="img" aria-label="Fitnessclub"></div>
 
 ELEMENTS ist eine Kette von Premium-Fitnessclubs mit sieben Studios in München, Frankfurt, Eschborn und Stuttgart. Neben Geräten und Kursen gibt es einen Wellnessbereich, in Stuttgart mit Hamam. Du bekommst bei der Mitgliedschaft Trainertermine, eine Geräteeinweisung und eine Getränke-Flat. ELEMENTS ist teurer als eine normale Fitnesskette; dafür sind die Studios größer ausgestattet.
 

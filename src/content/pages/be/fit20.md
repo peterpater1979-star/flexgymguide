@@ -11,7 +11,7 @@ kicker: "Aanbieder: personal training"
 noindex: google
 ---
 
-<div class="fotobanner smal met-img" style="--pos: center 30%"><img src="/img/foto/fit20-trainer-begleitet-frau-krafttraining.webp" alt="Een trainer begeleidt een lachende vrouw bij een krachttraining op een apparaat in een fit20-studio" width="1000" height="667"></div>
+<div class="fotobanner smal foto-naast met-img" style="--pos: center 30%"><img src="/img/foto/fit20-trainer-begleitet-frau-krafttraining.webp" alt="Een trainer begeleidt een lachende vrouw bij een krachttraining op een apparaat in een fit20-studio" width="1000" height="667"></div>
 
 fit20 is personal training in een kleine studio: één keer per week train je 20 minuten kracht, altijd met een trainer naast je. Je hebt een vaste wekelijkse afspraak en je traint in je gewone kleding. fit20 is een franchise: elke studio is van een eigen ondernemer, dus de prijzen kunnen per studio verschillen.
 

@@ -519,3 +519,13 @@ footer :focus-visible { outline-color: #fff; }
   .intro-foto > .intro-tekst { grid-column: 1; grid-row: 1; }
   .intro-foto .intro-tekst > p { margin: 0; }
 }
+
+/* Aanbiederpagina's, pc en tablet: foto rechts naast de tekst, zelfde maten als /de/fitness-first/. Op mobiel blijft de foto over de volle breedte. */
+@media (min-width: 641px) {
+  .prose > .fotobanner.smal.foto-naast { float: right; clear: right; width: 280px; max-width: 280px; height: 187px; margin: .3rem max(0px, calc(100% - 790px)) 1rem 1.5rem; }
+  .prose > .fotobanner.smal.foto-naast.klein { width: 230px; max-width: 230px; height: 155px; }
+  .prose > .fotoheel.foto-naast { float: right; width: 280px; margin: .3rem max(0px, calc(100% - 790px)) 1rem 1.5rem; }
+  /* Afwijkende foto's: hele foto in beeld in plaats van een uitsnede */
+  .prose > .fotobanner.smal.foto-naast.foto-fitness-park { height: 144px; }
+  .prose > .fotobanner.smal.foto-naast.klein.foto-classy-pilates-3 { height: 310px; background-position: center bottom; }
+}

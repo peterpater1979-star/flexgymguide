@@ -10,7 +10,7 @@ crumb: "Barry's"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal foto-barrys" role="img" aria-label="Gruppentraining im Studio"></div>
+<div class="fotobanner smal foto-naast foto-barrys" role="img" aria-label="Gruppentraining im Studio"></div>
 
 Barry's ist ein Boutique-Studio für HIIT-Kurse mit Laufband und Krafttraining. In Deutschland gibt es Studios in Berlin und Frankfurt. Du buchst Kurse einzeln, im Paket oder mit einer Mitgliedschaft.
 

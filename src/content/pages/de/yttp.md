@@ -10,7 +10,7 @@ crumb: "YTTP"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal foto-yttp" role="img" aria-label="Reformer Pilates"></div>
+<div class="fotobanner smal foto-naast foto-yttp" role="img" aria-label="Reformer Pilates"></div>
 
 YTTP steht für „Your Transformation to Power“ und ist eine Boutique-Studiokette. Du trainierst Reformer Pilates und Strength in kleinen, gut betreuten Kursen, in Berlin, Köln, Hamburg und Düsseldorf. Dazu gibt es Pilates- und Barre-Kurse und eine Academy für Ausbildungen. Gebucht wird flexibel: mit einer monatlich kündbaren Membership, mit Power Passes oder einzeln.
 
@@ -89,9 +89,9 @@ Weitere Studios und neue Eröffnungen siehst du auf der Website von YTTP. Die St
 
 </details>
 
-<div class="fotobanner smal foto-yttp-4" role="img" aria-label="Reformer Pilates Kurs"><span class="fotocredit">Foto: Gustavo Fring</span></div>
-
 <h2 id="preise">Memberships und Einzelstunden</h2>
+
+<div class="fotobanner smal foto-naast klein foto-yttp-4" role="img" aria-label="Reformer Pilates Kurs"><span class="fotocredit">Foto: Gustavo Fring</span></div>
 
 - **Membership S:** 4 Kurse pro Monat, 65 € pro Monat.
 - **Membership M:** 8 Kurse pro Monat, 119 € pro Monat.

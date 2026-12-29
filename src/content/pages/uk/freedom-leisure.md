@@ -11,7 +11,7 @@ crumb: "Freedom Leisure"
 kicker: "Provider: leisure centre"
 ---
 
-<div class="fotobanner smal foto-gewichten" role="img" aria-label="Gym"></div>
+<div class="fotobanner smal foto-naast foto-gewichten" role="img" aria-label="Gym"></div>
 
 Freedom Leisure is a not-for-profit charitable trust that runs more than 130 leisure and cultural venues for local councils across England and Wales. Most centres have a gym, a pool and group classes. Memberships and prices are set per area, and a membership usually covers all centres in that area.
 

@@ -10,7 +10,7 @@ crumb: "Rostudios"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal met-img" style="--pos: center 100%"><img src="/img/foto/rostudios-reformer-pilates-omgekeerde-v.webp" alt="Reformer Pilates: Frau in umgekehrter V-Haltung auf dem Reformer" width="1000" height="595"><span class="fotocredit">Foto: Maria Charizani</span></div>
+<div class="fotobanner smal foto-naast met-img" style="--pos: center 100%"><img src="/img/foto/rostudios-reformer-pilates-omgekeerde-v.webp" alt="Reformer Pilates: Frau in umgekehrter V-Haltung auf dem Reformer" width="1000" height="595"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 Rostudios ist ein Boutique-Studio mit Standorten in den Niederlanden, Belgien und Deutschland und zwei Kursarten: Rocycle, Indoor-Cycling zu Musik, und Roform, ein Kurs auf dem Reformer, ähnlich wie Pilates. In Deutschland gibt es Studios in Berlin, Köln, Hamburg, Düsseldorf, Frankfurt, München, Münster und Stuttgart. Du buchst alles in der App von Rostudios, mit einer Unlimited-Mitgliedschaft oder pro Kurs.
 
@@ -88,9 +88,9 @@ Ein Roform-Kurs dauert 50 Minuten auf dem Reformer. Du trainierst ruhig und im T
 
 </details>
 
-<div class="fotobanner smal met-img" style="--pos: center 30%"><img src="/img/foto/rostudios-indoor-cycling-rook.webp" alt="Frau auf dem Indoor-Bike in Nebel und Lichteffekten bei einer Cycling-Stunde" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: Munbaik</span></div>
-
 <h2 id="preise">Mitgliedschaft, Credits und Einzelkurse</h2>
+
+<div class="fotobanner smal foto-naast klein met-img" style="--pos: center 30%"><img src="/img/foto/rostudios-indoor-cycling-rook.webp" alt="Frau auf dem Indoor-Bike in Nebel und Lichteffekten bei einer Cycling-Stunde" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: Munbaik</span></div>
 
 Rostudios nennt die Preise pro Stadt. Das sind die Preise für Berlin und Köln, die auf beiden Preisseiten gleich sind (Dezember 2026), abgerechnet in 28-Tage-Zyklen. Die Mitgliedschaften kosten in München genauso viel, nur die Kurspakete sind dort teurer (siehe Klammern):
 
@@ -128,9 +128,9 @@ Weil Rostudios alle 28 Tage abbucht, sind es 13 Abbuchungen im Jahr, nicht 12:
 
 In Berlin und Köln kostet Unlimited so viel wie die Mitgliedschaft mit 8 Kursen. Trainierst du öfter als achtmal in 28 Tagen, ist Unlimited günstiger. Gehst du seltener, passt die Credit-Mitgliedschaft mit 4 Kursen oder ein Paket besser, weil du dich nicht 12 Monate bindest.
 
-<div class="fotobanner smal met-img" style="--pos: center bottom"><img src="/img/foto/rostudios-reformer-pilates-brug.webp" alt="Frau in der Brücke mit gestrecktem Bein auf einem Reformer" width="1300" height="539" loading="lazy"><span class="fotocredit">Foto: Maria Charizani</span></div>
-
 <h2 id="kuendigen">Kündigen</h2>
+
+<div class="fotobanner smal foto-naast klein met-img" style="--pos: center bottom"><img src="/img/foto/rostudios-reformer-pilates-brug.webp" alt="Frau in der Brücke mit gestrecktem Bein auf einem Reformer" width="1300" height="539" loading="lazy"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 Im ersten Jahr kannst du Unlimited nicht kündigen. Danach läuft die Mitgliedschaft unbefristet weiter und du kündigst jederzeit mit einem Monat Frist, in deinem Konto oder per E-Mail. Willst du dich gar nicht binden, kauf Einzelkurse oder ein Paket. Schritt für Schritt: [Rostudios kündigen](/de/rostudios-kuendigen/).
 

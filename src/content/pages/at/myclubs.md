@@ -10,7 +10,7 @@ crumb: "myClubs"
 kicker: "Anbieter: Sportpass"
 ---
 
-<div class="fotobanner smal foto-myclubs" role="img" aria-label="Training im Studio"></div>
+<div class="fotobanner smal foto-naast foto-myclubs" role="img" aria-label="Training im Studio"></div>
 
 myClubs ist ein Sportpass aus Österreich. Mit einer Mitgliedschaft buchst du Kurse und Trainings bei Partnerstudios: über 35 Sportarten, von Gym, Yoga und Pilates bis Tennis, Boxen und Bouldern, frei kombinierbar. Das meiste Angebot gibt es in Wien, dazu kommen Studios in anderen österreichischen Städten. Du kannst alle Partner in Österreich nutzen.
 

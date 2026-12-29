@@ -10,7 +10,7 @@ crumb: "Synergym"
 kicker: "Proveedor: gimnasio"
 ---
 
-<div class="fotobanner smal foto-synergym" role="img" aria-label="Mujer entrenando en una máquina de extensión de piernas"><span class="fotocredit">Foto: Vika Glitter</span></div>
+<div class="fotobanner smal foto-naast foto-synergym" role="img" aria-label="Mujer entrenando en una máquina de extensión de piernas"><span class="fotocredit">Foto: Vika Glitter</span></div>
 
 Synergym es una cadena española de gimnasios low cost, con clubes en toda España: de Madrid y Barcelona a Valencia, Sevilla, Málaga, Bilbao, [Zaragoza](/es/zaragoza/), [Murcia](/es/murcia/) y muchas ciudades medianas. Todas las cuotas son sin permanencia. Eliges entre entrenar solo en tu club o en todos los clubes Synergym.
 
@@ -72,8 +72,6 @@ El precio depende mucho del club. Así estaban en diciembre de 2026:
 
 <p class="klein">Mira el precio de tu club antes de apuntarte.</p>
 
-<div class="fotobanner smal foto-synergym-baja" role="img" aria-label="Mujer entrenando con una barra en el gimnasio"><span class="fotocredit">Foto: Vika Glitter</span></div>
-
 <h2 id="al-ano">Lo que pagas en un año</h2>
 
 | Cuota | Club barato (Hospitalet) | Club caro (Madrid Retiro) |
@@ -87,6 +85,8 @@ El precio depende mucho del club. Así estaban en diciembre de 2026:
 **¿Compensa la trimestral?** Ahorras poco: unos 2 € al trimestre en Hospitalet y unos 5 € en Madrid Retiro. A cambio pagas 3 meses de golpe y, si te das de baja, no te devuelven lo ya pagado. **¿Y Multiclub Premium?** En los clubes caros cuesta solo 2 € más al mes que Club Unlimited, y además te da todos los clubes, invitados y tres meses de excedencia gratis. En los clubes baratos la diferencia es de 12 € al mes.
 
 ### Sin cuota: bono día y bono semana
+
+<div class="fotobanner smal foto-naast klein foto-synergym-baja" role="img" aria-label="Mujer entrenando con una barra en el gimnasio"><span class="fotocredit">Foto: Vika Glitter</span></div>
 
 - **Bono día:** 8,99 € por un acceso, a usar en 2 días desde la compra.
 - **Bono semana:** 14,99 € por 7 accesos, a usar en 7 días desde la compra.

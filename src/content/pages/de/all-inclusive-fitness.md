@@ -11,7 +11,7 @@ kicker: "Anbieter: Fitnesskette"
 zoekwoorden: "AI Fitness, ai-fitness"
 ---
 
-<div class="fotobanner smal met-img" style="--pos: center 50%"><img src="/img/foto/all-inclusive-fitness-sled-kunstrasen.webp" alt="Trainingsbahn mit Kunstrasen und Schlitten im all inclusive Fitness Studio" width="900" height="600"><span class="fotocredit">© all inclusive Fitness</span></div>
+<div class="fotobanner smal foto-naast met-img" style="--pos: center 50%"><img src="/img/foto/all-inclusive-fitness-sled-kunstrasen.webp" alt="Trainingsbahn mit Kunstrasen und Schlitten im all inclusive Fitness Studio" width="900" height="600"><span class="fotocredit">© all inclusive Fitness</span></div>
 
 all inclusive Fitness, kurz AI Fitness, ist eine Fitnesskette mit über 200 Studios in Deutschland, vor allem in Nordrhein-Westfalen, Bayern, Niedersachsen und im Rhein-Main-Gebiet. Die Studios sind klassische Gyms mit Geräten, Freihanteln und Kursraum. Je nach Studio kommen zum Beispiel Sauna, Solarium und Massage dazu.
 
@@ -33,8 +33,6 @@ all inclusive Fitness, kurz AI Fitness, ist eine Fitnesskette mit über 200 Stud
 | **Im Ausland** | Nur in Deutschland |
 
 <p class="klein">Preise und Bedingungen ändern sich regelmäßig. Prüfe die aktuellen Angaben immer bei all inclusive Fitness.</p>
-
-<div class="fotobanner smal met-img" style="--pos: center 50%"><img src="/img/foto/all-inclusive-fitness-lounge-eingang.webp" alt="Lounge mit Sofas und Logo im Eingangsbereich eines all inclusive Fitness Studios" width="1000" height="666" loading="lazy"><span class="fotocredit">© all inclusive Fitness</span></div>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.ai-fitness.de/preise">Preise bei all inclusive Fitness</a>
@@ -90,6 +88,8 @@ Alle Tarife enthalten alle Leistungen, nur die Laufzeit und der Preis unterschei
 
 <h3 id="ab-wann">Ab wann lohnt sich ein Vertrag?</h3>
 
+<div class="fotobanner smal foto-naast klein met-img" style="--pos: center 50%"><img src="/img/foto/all-inclusive-fitness-lounge-eingang.webp" alt="Lounge mit Sofas und Logo im Eingangsbereich eines all inclusive Fitness Studios" width="1000" height="666" loading="lazy"><span class="fotocredit">© all inclusive Fitness</span></div>
+
 Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Flex ist günstiger, wenn du höchstens **9 Monate** bleibst. Weil bei 12 Monaten noch die Pauschale dazukommt, lohnt sich Flex oft auch noch etwas länger.
 
 <p class="klein">Rechnung FlexGymGuide: gezahlte Monatsbeiträge, Starterpaket bei beiden gleich, ohne Pauschale.</p>
@@ -125,7 +125,6 @@ Das Probetraining ist laut all inclusive Fitness kostenlos und unverbindlich. Du
 
 <details class="lees-meer">
 <summary>So kündigst du bei all inclusive Fitness</summary>
-
 
 | | So ist es bei all inclusive Fitness |
 | --- | --- |

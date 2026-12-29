@@ -10,7 +10,7 @@ crumb: "Sportfondsen"
 kicker: "Aanbieder: zwembad en sportcentrum"
 ---
 
-<div class="fotobanner smal foto-sportfondsen" role="img" aria-label="Binnenzwembad"></div>
+<div class="fotobanner smal foto-naast foto-sportfondsen" role="img" aria-label="Binnenzwembad"></div>
 
 Sportfondsen is een groep van zwembaden en sportcentra, met ongeveer 90 locaties in Nederland. Op de meeste plekken draait het om zwemmen: banenzwemmen, vrij zwemmen, aquales zoals aquajogging en aquacycling, en zwemles. Een deel van de locaties heeft ook fitness en groepslessen, soms onder de naam Feel Fit Center. Elke locatie heeft een eigen website en eigen prijzen.
 
