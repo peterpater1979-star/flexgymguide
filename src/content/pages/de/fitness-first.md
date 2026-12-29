@@ -11,13 +11,11 @@ kicker: "Anbieter: Fitnessstudiokette"
 zoekwoorden: "FIT ONE, Smile X"
 ---
 
-<div class="fotobanner smal foto-fitness-first-de" role="img" aria-label="Fitnessstudio"></div>
+<div class="fotobanner smal foto-zijfoto foto-fitness-first-de" role="img" aria-label="Fitnessstudio"></div>
 
-Fitness First ist eine Fitnessstudiokette mit 218 Clubs in Deutschland und 12 Clubs in Österreich. Auch die früheren Marken FIT ONE und Smile X gehören heute zu Fitness First. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Bevor du dich festlegst, kannst du kostenlos probetrainieren.
+Fitness First ist eine große Fitnessstudiokette mit 218 Clubs in Deutschland und 12 Clubs in Österreich und beschreibt sich selbst als einen der führenden Fitnessanbieter im deutschsprachigen Raum. Auch die früheren Marken FIT ONE und Smile X gehören heute zu Fitness First. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Fitness First selbst spricht von Premium-Geräten von EGYM, Life Fitness und Matrix. Welche Geräte genau in deinem Club stehen, kann sich unterscheiden. Bevor du dich festlegst, kannst du kostenlos probetrainieren.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="#staedte">Fitness First in deiner Stadt</a>
-</div>
+In der Servicestudie des Deutschen Instituts für Service-Qualität (DISQ) im Auftrag von ntv, veröffentlicht im Januar 2026, belegte Fitness First Rang 2 von 7 getesteten Ketten mit dem Urteil „sehr gut“. Laut DISQ hatte Fitness First dabei das beste Ergebnis bei Trainingsbedingungen und Angebot. Grundlage waren 63 verdeckte Tests vor Ort.
 
 <h2 id="kurz">Kurz und knapp</h2>
 
@@ -140,9 +138,9 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Mit 1 M
 - Nutz zuerst das Probetraining, am besten zu der Uhrzeit, zu der du später trainierst.
 - Lies die Kündigungsfrist im Vertrag, bevor du unterschreibst.
 
-<div class="fotobanner smal foto-fitness-first-de-2" role="img" aria-label="Frau trainiert mit einer Kurzhantel im Fitnessstudio"></div>
-
 <h2 id="ausstattung">Ausstattung</h2>
+
+<div class="fotobanner smal foto-zijfoto foto-fitness-first-de-2" role="img" aria-label="Frau trainiert mit einer Kurzhantel im Fitnessstudio"></div>
 
 - **Gerätetraining und Cardio:** in jedem Club. In BLACK-Clubs mit Netflix und Amazon Prime an den Cardiogeräten.
 - **Freihantel und Functional:** Olympic Squat Racks, Kurzhanteln bis 50 Kilo, Kettlebells, Sandbags und Functional Towers. Bei RED gehören dazu die PERFORMANCE, SELECT und RECOVERY AREA.
@@ -390,6 +388,13 @@ ALL-IN kostet 2 € pro Woche mehr als BASIC und enthält unter anderem Kurse un
 <summary>Bietet Fitness First ein kostenloses Probetraining an?</summary>
 
 Ja. Du kannst online ein kostenloses Probetraining buchen, einlösbar in allen Fitness First Clubs in Deutschland.
+
+</details>
+
+<details>
+<summary>Kann ich mit Fitness First in allen Clubs trainieren?</summary>
+
+Das hängt von deiner Mitgliedschaft ab. Mit BLACK kannst du in allen Clubs in Deutschland trainieren. Mit RED trainierst du in allen RED-Clubs, aber nicht in den BLACK-Clubs. Die RED Pure Clubs sind laut Fitness First ausgenommen. Österreichische Mitgliedschaften gelten nur in Österreich, deutsche nur in Deutschland. Mit einer Mitgliedschaft aus Gleisdorf, Vösendorf, Wien-Liesing, Wien-Floridsdorf oder Wien-Landstraße trainierst du in allen 12 Clubs in Österreich. Mit einer Mitgliedschaft aus Feldbach, Fürstenfeld, Graz-Webling, Hartberg, Lieboch, Oberwart oder Peggau nutzt du diese 7 Clubs. Ob ein Club RED oder BLACK ist, siehst du in der Clubliste weiter oben auf dieser Seite und bei Fitness First.
 
 </details>
 

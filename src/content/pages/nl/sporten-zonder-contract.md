@@ -123,7 +123,7 @@ Blijf je zeker een jaar, dan is een contract goedkoper. Ben je maar een paar maa
 | één of twee keer per week sport | Een klein **ClassPass**-abonnement of **Urban Sports Club Essential** |
 | wilt wisselen tussen yoga, pilates, boksen en gym | **ClassPass** of **Urban Sports Club** |
 | gym en veel groepslessen wilt | **SportCity Flex**, **BigGym Flex** of **Trainmore Flex** |
-| student bent en een jaar blijft | Een studentenabonnement, zoals bij SportCity (€ 29,99 per 4 weken, 1 jaar) |
+| student bent en een jaar blijft | Een studentenabonnement, zoals bij SportCity (€ 31,99 per 4 weken, 1 jaar) |
 
 <h2 id="letop">Waar moet je op letten?</h2>
 
