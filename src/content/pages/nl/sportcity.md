@@ -45,6 +45,8 @@ De prijs hangt af van de club, van City One of City Plus, en van hoe lang je vas
 
 City Plus kost iets meer per 4 weken; de prijs zie je bij het afrekenen voor jouw club. Het inschrijfgeld is normaal € 9,99. Andere clubs kunnen flink duurder zijn: bij Utrecht Wonderwoods was City Plus Flex € 69,99 per 4 weken. Bekijk de prijs van jouw club op de site van SportCity.
 
+**Let op: sauna of wellness.** Niet elke club is even uitgebreid. Per club verschilt welke extra's er zijn, zoals een sauna, en volgens SportCity past de prijs van je lidmaatschap bij wat jouw club te bieden heeft. Een club met sauna of wellness hoort dus meestal bij een hogere prijs dan de goedkoopste clubs. Met City Plus train je bij je thuisclub en bij andere clubs met dezelfde lidmaatschapsprijs of lager: met een goedkoper abonnement kom je dus niet in een duurdere club met sauna. Wil je die faciliteiten, kies dan een lidmaatschap van zo'n club en kijk eerst bij de club zelf wat je erbij krijgt.
+
 **Student?** Met een studentenabonnement betaal je € 29,99 per 4 weken, met een contract van 1 jaar en zonder inschrijfgeld, vanaf 16 jaar. Lees ook [Sporten als student](/nl/sporten-als-student/).
 
 <h2 id="jaarkosten">Wat betaal je in een jaar?</h2>
@@ -198,6 +200,12 @@ Bij City One in Amsterdam Lijnbaansgracht € 9,00 per 4 weken ten opzichte van 
 
 Dat verschilt per club. De clubs in Alkmaar (Bergerweg en Vondelstraat) hebben allebei een sauna. Kijk op de clubpagina van jouw club welke faciliteiten er zijn.
 
+</details>
+
+<details>
+<summary>Kan ik met een goedkoop abonnement ook naar een club met sauna?</summary>
+
+Meestal niet. Met City One train je alleen in je eigen club. Met City Plus mag je volgens SportCity naar je thuisclub en naar elke andere club met dezelfde lidmaatschapsprijs of lager. Een club met sauna of wellness is vaak duurder, dus die zit meestal niet in het bereik van een abonnement bij een goedkopere thuisclub. Wil je gebruikmaken van de sauna, kies dan een club waar die erbij zit en reken met de prijs van díe club.
 </details>
 
 <div class="knoppen">
