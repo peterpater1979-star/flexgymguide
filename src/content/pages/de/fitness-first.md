@@ -394,6 +394,13 @@ Ja. Du kannst online ein kostenloses Probetraining buchen, einlösbar in allen F
 </details>
 
 <details>
+<summary>Kann ich mit Fitness First in allen Clubs trainieren?</summary>
+
+Das hängt von deiner Mitgliedschaft ab. Mit BLACK kannst du in allen Clubs in Deutschland trainieren. Mit RED trainierst du in allen RED-Clubs, aber nicht in den BLACK-Clubs. Die RED Pure Clubs sind laut Fitness First ausgenommen. In Österreich gilt deine Mitgliedschaft nur in den österreichischen Clubs, weil die Systeme nicht mit den deutschen kompatibel sind. Ob ein Club RED oder BLACK ist, siehst du in der Clubliste weiter oben auf dieser Seite und bei Fitness First.
+
+</details>
+
+<details>
 <summary>Was ist der Unterschied zwischen RED und BLACK?</summary>
 
 Mit RED trainierst du in allen Clubs, die kein BLACK-Club sind. Mit BLACK trainierst du in allen Clubs. BLACK-Clubs haben größere Wellnessbereiche, oft mit Pool, und Extras wie Handtücher und Getränke.
