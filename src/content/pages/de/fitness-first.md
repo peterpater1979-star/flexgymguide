@@ -15,6 +15,8 @@ zoekwoorden: "FIT ONE, Smile X"
 
 Fitness First ist eine große Fitnessstudiokette mit 218 Clubs in Deutschland und 12 Clubs in Österreich und beschreibt sich selbst als einen der führenden Fitnessanbieter im deutschsprachigen Raum. Auch die früheren Marken FIT ONE und Smile X gehören heute zu Fitness First. Mit einer Mitgliedschaft trainierst du an Geräten, besuchst Kurse und nutzt den Wellnessbereich. Fitness First selbst spricht von Premium-Geräten von EGYM, Life Fitness und Matrix. Welche Geräte genau in deinem Club stehen, kann sich unterscheiden. Bevor du dich festlegst, kannst du kostenlos probetrainieren.
 
+In der Servicestudie des Deutschen Instituts für Service-Qualität (DISQ) im Auftrag von ntv, veröffentlicht im Januar 2026, belegte Fitness First Rang 2 von 7 getesteten Ketten mit dem Urteil „sehr gut“. Laut DISQ hatte Fitness First dabei das beste Ergebnis bei Trainingsbedingungen und Angebot. Grundlage waren 63 verdeckte Tests vor Ort.
+
 <h2 id="kurz">Kurz und knapp</h2>
 
 | | Fitness First |
