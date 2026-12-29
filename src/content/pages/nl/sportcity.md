@@ -47,7 +47,7 @@ City Plus kost iets meer per 4 weken; de prijs zie je bij het afrekenen voor jou
 
 **Let op: sauna of wellness.** Niet elke club is even uitgebreid. Per club verschilt welke extra's er zijn, zoals een sauna, en volgens SportCity past de prijs van je lidmaatschap bij wat jouw club te bieden heeft. Een club met sauna of wellness hoort dus meestal bij een hogere prijs dan de goedkoopste clubs. Met City Plus train je bij je thuisclub en bij andere clubs met dezelfde lidmaatschapsprijs of lager: met een goedkoper abonnement kom je dus niet in een duurdere club met sauna. Wil je die faciliteiten, kies dan een lidmaatschap van zo'n club en kijk eerst bij de club zelf wat je erbij krijgt.
 
-**Student?** Met een studentenabonnement betaal je € 29,99 per 4 weken, met een contract van 1 jaar en zonder inschrijfgeld, vanaf 16 jaar. Lees ook [Sporten als student](/nl/sporten-als-student/).
+**Student?** Met een studentenabonnement betaal je € 31,99 per 4 weken, met een contract van 1 jaar en zonder inschrijfgeld, vanaf 16 jaar. Lees ook [Sporten als student](/nl/sporten-als-student/).
 
 <h2 id="jaarkosten">Wat betaal je in een jaar?</h2>
 
@@ -59,7 +59,7 @@ Een jaar telt 13 periodes van 4 weken. Met de City One-prijzen van Amsterdam Lij
 | 3 maanden | € 533 |
 | 1 jaar | € 481 |
 | 2 jaar | € 442 |
-| Student (1 jaar) | € 390, geen inschrijfgeld |
+| Student (1 jaar) | € 416, geen inschrijfgeld |
 
 **Wat kost Flex extra?** Bij City One betaal je met Flex € 9,00 meer per 4 weken dan met een contract van 2 jaar, ongeveer € 117 per jaar. Daarvoor kun je elke maand stoppen.
 
@@ -71,7 +71,7 @@ Een jaar telt 13 periodes van 4 weken. Met de City One-prijzen van Amsterdam Lij
 | --- | --- | --- |
 | Nieuw en weet niet of het bevalt | Flex, of eerst een dagpas | Je zit nergens aan vast en zegt per maand op |
 | Zeker dat je blijft | 1 of 2 jaar | Je betaalt per 4 weken het minst |
-| Student of scholier vanaf 16 jaar | Studentenabonnement | € 29,99 per 4 weken, zonder inschrijfgeld |
+| Student of scholier vanaf 16 jaar | Studentenabonnement | € 31,99 per 4 weken, zonder inschrijfgeld |
 | Altijd in dezelfde club | City One | Goedkoper dan City Plus |
 | Soms in een andere club (werk, vakantie) | City Plus | Je mag in meerdere clubs terecht |
 
