@@ -36,7 +36,7 @@ Sommige sportscholen hebben een studentenlidmaatschap met een vaste lage prijs. 
 
 | | Studentenprijs | Voorwaarden |
 | --- | --- | --- |
-| **SportCity** | € 29,99/4 wkn | Contract van 1 jaar, geen inschrijfgeld, vanaf 16 jaar |
+| **SportCity** | € 31,99/4 wkn | Contract van 1 jaar, geen inschrijfgeld, vanaf 16 jaar |
 | **Trainmore** | € 43 (Bussum) tot € 87 (Amsterdam Koninginneweg) per 4 wkn | Studentenprijs met een contract van 1 jaar (Home, december 2026), geen opstartkosten, € 1 korting per workout |
 
 De prijs kan per club verschillen. Vraag bij de club welk bewijs je nodig hebt dat je student bent. Wil je niet een jaar vastzitten, kijk dan naar [sporten zonder contract](/nl/sporten-zonder-contract-amsterdam/).
