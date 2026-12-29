@@ -1,0 +1,129 @@
+---
+title: "INJOY: Mitgliedschaft, Laufzeit, Kündigung und Studios"
+seoTitle: "INJOY: Preise, Laufzeit und Kündigung"
+path: "/de/injoy/"
+description: "Alles über INJOY: betreutes Muskeltraining in Franchise-Clubs, Laufzeiten, Preise je Club, Kündigung und INJOY Clubs in deiner Stadt."
+lang: de
+land: de
+noindex: true
+crumb: "INJOY"
+kicker: "Anbieter: Fitnesskette"
+---
+
+INJOY ist eine Fitnesskette mit Franchise-Clubs in Deutschland und Österreich. Statt auf Masse setzt INJOY auf betreutes Training: Du bekommst einen Trainingsplan, und Trainer begleiten dich während der Öffnungszeiten auf der Trainingsfläche. Nach eigener Angabe ist INJOY seit 2010 Testsieger für Service und Beratung. Jeder Club wird von einem eigenen Partner geführt, deshalb unterscheiden sich Preise, Laufzeiten und Angebot von Club zu Club.
+
+<div class="knoppen">
+<a class="knop knop-rand" href="#staedte">INJOY in deiner Stadt</a>
+</div>
+
+<h2 id="kurz">Kurz und knapp</h2>
+
+| | INJOY |
+| --- | --- |
+| **Art** | Fitnesskette mit Franchise-Clubs, Schwerpunkt betreutes Training |
+| **Clubs** | [ANZAHL] in Deutschland, dazu Clubs in Österreich |
+| **Preis** | Je Club, nicht zentral veröffentlicht: siehe Website des Clubs oder frag nach |
+| **Vertrag** | In der Regel feste Laufzeit, häufig 12 oder 24 Monate |
+| **Betreuung** | Gesundheitscheck, Trainingsplan, Trainer auf der Fläche |
+| **Andere Clubs** | Je nach Tarif und Club möglich (Multitraining) |
+| **Probetraining** | Nicht in jedem Club, frag direkt im Club |
+
+<p class="klein">Preise und Bedingungen hängen vom Club ab. Frag den Preis immer bei deinem Club nach.</p>
+
+<h2 id="konzept">Wofür INJOY steht</h2>
+
+- **Betreutes Muskeltraining.** Die INJOY Methode stellt deine Ziele in den Mittelpunkt, zum Beispiel Rücken und Gelenke, Herz-Kreislauf, Gewichtsreduktion oder Training bei Vorerkrankungen.
+- **Start mit Plan.** Viele Clubs beginnen mit einem Gesundheitscheck und einem individuellen Trainingsplan, den die Trainer später anpassen.
+- **Mehr als Geräte.** Je nach Club gibt es Kurse, Sauna und Wellness, Personal Training, Ernährungsberatung und Reha-Sport.
+- **Krankenkasse.** Bei entsprechender Qualifikation von Club und Trainern können Präventionskurse nach § 20 oder Reha-Sport über die Krankenkasse laufen. Frag im Club nach.
+- **Verschiedene Clubarten.** Neben den klassischen INJOY Clubs gibt es zum Beispiel INJOY GYM AND SWIM (mit Schwimmbad), INJOY XPRESS und INJOY Lady. Welche Art in deiner Nähe ist, zeigt die Clubsuche.
+
+INJOY passt zu dir, wenn du lieber mit Anleitung trainierst und dir persönliche Betreuung wichtiger ist als der niedrigste Preis. Wer vor allem günstig und ohne Betreuung trainieren will, ist bei einer Discount-Kette meist besser aufgehoben.
+
+<h2 id="preise">Was kostet INJOY?</h2>
+
+Einen Einheitspreis gibt es nicht. INJOY schreibt selbst, dass nicht alle Clubs dieselben Preise haben. Der Beitrag hängt von Club, Leistungsumfang und Laufzeit ab. Viele Clubs nennen den Preis erst in der persönlichen Beratung, manche zeigen ihn auf der eigenen Clubseite.
+
+So kommst du an den Preis deines Clubs: Auf [injoy.de](https://www.injoy.de/mitgliedschaft) wählst du „Mitglied werden“, suchst deinen Club aus und trägst deine Angaben ein. Spätestens in der Beratung erfährst du die konkreten Kosten.
+
+<h3>Das solltest du vor dem Abschluss prüfen</h3>
+
+- Monatsbeitrag und Laufzeit, auch wie es nach der Mindestlaufzeit weitergeht
+- Einmalige Kosten und weitere Pauschalen, zum Beispiel für das Leistungspaket oder das Zutrittsmedium
+- Was im Beitrag enthalten ist (Kurse, Sauna, Schwimmbad, Getränke)
+- Ob Multitraining in anderen INJOY Clubs dabei ist
+- Ob du pausieren kannst und unter welchen Bedingungen
+
+<h2 id="dabei">Was ist dabei?</h2>
+
+Laut INJOY gehören in der Regel der Fitnessbereich, das Kursangebot und die Trainingsbetreuung zur Mitgliedschaft. Je nach Club kommen Gesundheitschecks, Trainertermine, Wellness und Sauna oder ein Schwimmbad hinzu. Der genaue Umfang unterscheidet sich von Club zu Club.
+
+Ob es ein Probetraining, eine 10er-Karte oder eine Tageskarte gibt, entscheidet jeder Club selbst.
+
+<h2 id="kuendigen">Vertrag und Kündigung</h2>
+
+Eine INJOY Mitgliedschaft hat in der Regel eine feste Laufzeit, häufig 12 oder 24 Monate. Wie es danach weitergeht und welche Frist gilt, steht in deinem Vertrag.
+
+Du kündigst immer bei dem Club, bei dem du den Vertrag abgeschlossen hast. In Clubs, die Mitgliedschaften online verkaufen, geht das auch über das [Kündigungsformular von INJOY](https://www.injoy.de/vertrag-kuendigen): Du wählst deinen Club, gibst Vertragsname oder Vertragsnummer und das Abschlussdatum an und wählst die Kündigungsart. Für andere Clubs kündigst du direkt beim Club, am besten per E-Mail oder Brief. Hebe die Bestätigung auf.
+
+<h2 id="staedte">INJOY in deiner Stadt</h2>
+
+Den Club in deiner Nähe findest du in der [Clubsuche von INJOY](https://www.injoy.de/fitnessstudios). In diesen Städten aus unserem Ratgeber gibt es INJOY Clubs:
+
+- [Augsburg](/de/augsburg/): INJOY Augsburg (Halderstraße)
+- [Berlin](/de/berlin/): INJOY Berlin Steglitz (Kamenzer Damm)
+- [Braunschweig](/de/braunschweig/): INJOY Braunschweig (Daimlerstraße) und INJOY Lady Braunschweig
+- [Bremen](/de/bremen/): INJOY GYM AND SWIM Bremen
+- [Dresden](/de/dresden/): INJOY Dresden-Loschwitz und INJOYmed Dresden
+- [Duisburg](/de/duisburg/): INJOY GYM AND SWIM Duisburg
+- [Köln](/de/koeln/): INJOY Köln-Wahn
+- [Mönchengladbach](/de/moenchengladbach/): INJOY GYM AND SWIM Mönchengladbach
+
+In Frankfurt gibt es keinen Club in der Stadt selbst, aber [in Offenbach](/de/frankfurt/) (Berliner Straße).
+
+<p class="klein">Clubliste nach der Clubsuche von injoy.de, Stand Dezember 2026. Clubs kommen und gehen, prüfe sie in der Clubsuche.</p>
+
+<h2 id="classpass">INJOY oder ein Sportpass?</h2>
+
+Trainierst du regelmäßig im selben Club und willst Betreuung, passt eine Mitgliedschaft. Willst du zwischen Yoga, Boxen und Spinning in verschiedenen Studios wechseln, passt ein Sportpass oft besser. Lies [Sportpass oder Mitgliedschaft?](/de/sportpass-oder-mitgliedschaft/)
+
+## Häufige Fragen
+
+<details open>
+<summary>Warum kostet INJOY nicht überall gleich viel?</summary>
+
+Die Clubs werden von Franchisepartnern geführt. Jeder Club legt Preise, Laufzeiten und Leistungen selbst fest.
+
+</details>
+
+<details>
+<summary>Kann ich bei INJOY ein Probetraining machen?</summary>
+
+Das hängt vom Club ab. Nicht alle Clubs bieten ein Probetraining an. Frag am besten direkt im Club.
+
+</details>
+
+<details>
+<summary>Kann ich in mehreren INJOY Clubs trainieren?</summary>
+
+Viele Mitgliedschaften erlauben das (Multitraining), zum Beispiel auf Reisen oder bei einem Umzug. Ob es in deinem Tarif enthalten ist, hängt von Club und Tarif ab.
+
+</details>
+
+<details>
+<summary>Kann ich meine Mitgliedschaft pausieren?</summary>
+
+Viele Clubs bieten das an, zum Beispiel bei Krankheit oder längerer Reise. Bedingungen und maximale Dauer stehen in deinem Vertrag.
+
+</details>
+
+<details>
+<summary>Ab welchem Alter kann ich bei INJOY trainieren?</summary>
+
+In vielen Clubs ab etwa 12 Jahren, mit Einwilligung der Eltern. Frag in deinem Club nach.
+
+</details>
+
+<div class="knoppen">
+<a class="knop knop-rand" href="/de/">Trainieren in Deutschland</a>
+</div>
