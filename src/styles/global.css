@@ -161,8 +161,9 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .foto-elixia { --foto: url(/img/foto/elixia.webp); }
 .foto-fitness-first-de { --foto: url(/img/foto/fitness-first-de.webp); }
 .fotobanner.smal.foto-fitness-first-de-2 { --foto: url(/img/foto/fitness-first-de-2.webp); background-position: 50% 50%; }
+.fotobanner.smal.foto-zijfoto.foto-fitness-first-de { width: 280px; max-width: 280px; height: 187px; background-position: 50% 40%; }
 .fotobanner.smal.foto-zijfoto { float: right; width: 230px; max-width: 230px; height: 155px; margin: .3rem max(0px, calc(100% - 790px)) 1rem 1.5rem; }
-@media (max-width: 640px) { .fotobanner.smal.foto-zijfoto { width: 130px; max-width: 130px; height: 100px; margin: .2rem 0 .5rem 1rem; } }
+@media (max-width: 640px) { .fotobanner.smal.foto-zijfoto.foto-fitness-first-de { width: 150px; max-width: 150px; height: 120px; } .fotobanner.smal.foto-zijfoto { width: 130px; max-width: 130px; height: 100px; margin: .2rem 0 .5rem 1rem; } }
 .foto-keepcool { --foto: url(/img/foto/keepcool.webp); }
 .foto-wellness-sport-club { --foto: url(/img/foto/wellness-sport-club.webp); }
 .fotobanner.smal.foto-l-orange-bleue-2 { --foto: url(/img/foto/l-orange-bleue-2.webp); background-position: 50% 45%; }
