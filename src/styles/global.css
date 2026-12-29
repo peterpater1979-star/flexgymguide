@@ -525,7 +525,15 @@ footer :focus-visible { outline-color: #fff; }
   .prose > .fotobanner.smal.foto-naast { float: right; clear: right; width: 280px; max-width: 280px; height: 187px; margin: .3rem max(0px, calc(100% - 790px)) 1rem 1.5rem; }
   .prose > .fotobanner.smal.foto-naast.klein { width: 230px; max-width: 230px; height: 155px; }
   .prose > .fotoheel.foto-naast { float: right; width: 280px; margin: .3rem max(0px, calc(100% - 790px)) 1rem 1.5rem; }
+  /* Variatie voor pagina's met veel foto's (zoals /uk/the-gym-group/): links, en maten middel en groot */
+  .prose > .fotobanner.smal.foto-naast.middel { width: 250px; max-width: 250px; height: 167px; margin-bottom: 2rem; }
+  .prose > .fotobanner.smal.foto-naast.groot { width: 320px; max-width: 320px; height: 213px; }
+  .prose > .fotobanner.smal.foto-naast.links { float: left; clear: left; margin: .3rem 1.75rem 1rem 0; }
+  .prose > .fotobanner.smal.foto-naast.links.klein { width: 200px; max-width: 200px; height: 134px; margin-bottom: 2.5rem; }
+  .prose .aanbieder > .fotobanner.smal.foto-naast.middel { float: right; width: 250px; max-width: 250px; height: 167px; margin: 0 0 1rem 1.5rem; }
   /* Afwijkende foto's: hele foto in beeld in plaats van een uitsnede */
   .prose > .fotobanner.smal.foto-naast.foto-fitness-park { height: 144px; }
   .prose > .fotobanner.smal.foto-naast.klein.foto-classy-pilates-3 { height: 310px; background-position: center bottom; }
 }
+.prose > .fotobanner.smal.foto-breed { max-width: 790px; height: 260px; }
+@media (max-width: 640px) { .prose > .fotobanner.smal.foto-breed { height: 190px; } .prose .fotobanner.smal.foto-naast.middel { height: 160px; } }

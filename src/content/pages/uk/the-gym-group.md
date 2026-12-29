@@ -54,7 +54,7 @@ The Gym Group has over 260 low-cost gyms across the UK. Monthly memberships have
 | **Fiit workouts and plans** | <span class="nee" aria-hidden="true">✗</span> No | <span class="nee" aria-hidden="true">✗</span> No | <span class="ja" aria-hidden="true">✓</span> Yes |
 | **Body composition tracking** | <span class="nee" aria-hidden="true">✗</span> No | <span class="nee" aria-hidden="true">✗</span> No | <span class="ja" aria-hidden="true">✓</span> Where available |
 
-<div class="fotobanner smal foto-naast klein foto-the-gym-group-pagina-5 met-img"><img src="/img/foto/the-gym-group-pagina-5.webp" alt="Open training area with sled track and racks" width="1000" height="666" loading="lazy"><span class="fotocredit">Photo: The Gym Group</span></div>
+<div class="fotobanner smal foto-naast links groot foto-the-gym-group-pagina met-img"><img src="/img/foto/the-gym-group-pagina.webp" alt="Squat racks under blue lighting" width="1000" height="666" loading="lazy"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 The Gym Group doesn't publish one set of Off-peak hours: they depend on your gym. You find them on the page of your gym, under opening hours. Off-peak is only offered at some gyms, and your PIN and app QR code only work during those hours. If you want to train at any time the gym is open, choose Standard or Ultimate.
 
@@ -81,21 +81,17 @@ The gyms focus on training: there's no pool, sauna or café. What you do get, ta
 | **Machines** | Plate-loaded stations, a Smith machine, leg press, chest and shoulder press and cable machines |
 | **HIIT zone** | Kettlebells, battle ropes, ski ergs and an assault bike |
 
-<div class="fotobanner smal foto-naast klein foto-the-gym-group-pagina met-img"><img src="/img/foto/the-gym-group-pagina.webp" alt="Squat racks under blue lighting" width="1000" height="666" loading="lazy"><span class="fotocredit">Photo: The Gym Group</span></div>
-
 Every gym has changing rooms with showers and lockers. Changing rooms close between 1 and 3 a.m. Wi-Fi is free.
 
 <p class="klein">The equipment differs per gym. Check the page of your gym on The Gym Group website.</p>
 
 <h2 id="classes">Classes</h2>
 
-<div class="fotobanner smal foto-naast klein foto-the-gym-group-pagina-2 met-img" style="--pos: center 40%"><img src="/img/foto/the-gym-group-pagina-2.webp" alt="Member training with battle ropes" width="1000" height="666" loading="lazy"><span class="fotocredit">Photo: The Gym Group</span></div>
+<div class="fotobanner smal foto-naast middel foto-the-gym-group-pagina-2 met-img" style="--pos: center 40%"><img src="/img/foto/the-gym-group-pagina-2.webp" alt="Member training with battle ropes" width="1000" height="666" loading="lazy"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 Classes are included in every membership, also in Off-peak. Depending on the gym, you can choose from HYROX training, strength and conditioning, cardio, mind and body, and Fundamentals classes for beginners. Every gym has its own timetable on the website, and you book a class in the app.
 
 <h2 id="access">Access, app and opening hours</h2>
-
-<div class="fotobanner smal foto-naast klein foto-the-gym-group-pagina-3 met-img"><img src="/img/foto/the-gym-group-pagina-3.webp" alt="Rows of benches and dumbbells under purple lighting" width="1000" height="666" loading="lazy"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 You get in with your own PIN or the QR code in the app. In the app you can also see how busy your gym is, book classes and track your workouts.
 
@@ -103,7 +99,7 @@ Most gyms are open 24 hours a day, 7 days a week. A few gyms close at night, and
 
 <h2 id="personal-training">Personal training</h2>
 
-<div class="fotobanner smal foto-naast klein foto-the-gym-group-pagina-4 met-img" style="--pos: center 35%"><img src="/img/foto/the-gym-group-pagina-4.webp" alt="Member stretching in a side plank next to a weights rack" width="1000" height="666" loading="lazy"><span class="fotocredit">Photo: The Gym Group</span></div>
+<div class="fotobanner smal foto-naast links klein foto-the-gym-group-pagina-5 met-img"><img src="/img/foto/the-gym-group-pagina-5.webp" alt="Open training area with sled track and racks" width="1000" height="666" loading="lazy"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 Many gyms have personal trainers you can hire for extra coaching. Prices are set per trainer; ask at your gym or check its page on the website.
 
@@ -132,6 +128,8 @@ You pay for 9 or 12 months up front. After the first 14 days you can't cancel ea
 Step by step: [how to cancel The Gym Group](/uk/cancel-the-gym-group/).
 
 <h2 id="who-for">Who is The Gym Group for?</h2>
+
+<div class="fotobanner smal foto-breed foto-the-gym-group-pagina-3 met-img"><img src="/img/foto/the-gym-group-pagina-3.webp" alt="Rows of benches and dumbbells under purple lighting" width="1000" height="666" loading="lazy"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 <div class="kolommen">
 
@@ -188,6 +186,8 @@ Step by step: [how to cancel The Gym Group](/uk/cancel-the-gym-group/).
 <p class="kicker">Try it</p>
 
 ## Try The Gym Group with a day pass
+
+<div class="fotobanner smal foto-naast middel foto-the-gym-group-pagina-4 met-img" style="--pos: center 35%"><img src="/img/foto/the-gym-group-pagina-4.webp" alt="Member stretching in a side plank next to a weights rack" width="1000" height="666" loading="lazy"><span class="fotocredit">Photo: The Gym Group</span></div>
 
 Not sure yet? Buy a day pass for 1, 3 or 5 days in a row, without a joining fee. You get unlimited access to the gym floor and classes at the gym you choose. At Alperton a 1-day pass costs £9.99, 3 days £16.99 and 5 days £21.99. The price differs per gym.
 
