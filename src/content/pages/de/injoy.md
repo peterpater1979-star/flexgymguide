@@ -26,65 +26,107 @@ INJOY ist eine Fitnesskette mit Franchise-Clubs in Deutschland und Österreich. 
 
 <h2 id="konzept">Wofür INJOY steht</h2>
 
-Die Idee ist einfach, sagt INJOY: Gezieltes Muskeltraining soll die Grundlage für ein aktives Leben sein. Das Konzept heißt „INJOY Methode“. Sie verbindet Muskeltraining mit persönlicher Betreuung, regelmäßigen Gesundheitschecks und einem individuellen Trainingsprogramm.
+Die Idee ist einfach, sagt INJOY: Gezieltes Muskeltraining soll die Grundlage für ein aktives Leben sein. Das Konzept heißt „INJOY Methode“ und verbindet Muskeltraining mit persönlicher Betreuung, regelmäßigen Gesundheitschecks und einem individuellen Trainingsprogramm.
 
-- **Start mit Plan.** Viele Clubs beginnen mit einem Gesundheitscheck und einem Trainingsplan. Die Trainer passen ihn später an. Auf injoy.de gibt es außerdem einen kostenlosen, unverbindlichen [Einstiegs-Check](https://www.injoy.de/einstiegs-check): Du beantwortest ein paar Fragen zu deinen Zielen und möglichen Beschwerden und bekommst eine erste Einschätzung, wie dein Training aussehen kann.
-- **Fünf Programme.** INJOY bietet Trainingsprogramme zu Rücken und Gelenken, Herz-Kreislauf, Gewichtsreduktion und Stoffwechsel, Training bei internistischen Erkrankungen und sportartenorientiertem Muskeltraining. Welche es in deinem Club gibt, klärst du dort.
-- **Elektronischer Trainingszirkel.** Viele Clubs arbeiten mit einem Zirkel, zum Beispiel von EGYM. Du wirst eingewiesen und trainierst nacheinander an mehreren Geräten.
-- **Mehr als Geräte.** Je nach Club gibt es Kurse, Sauna und Wellness, Personal Training, Ernährungsberatung und Reha-Sport.
-- **Die App.** Mit der INJOY360 App planst du dein Training, buchst Kurse, fragst Trainertermine an und sammelst Bonuspunkte.
-- **Drei Marken.** INJOY ist das klassische Konzept. INJOY GYM AND SWIM ergänzt es um ein Schwimmbad. INJOY XPRESS ist das Konzept für flexibles Training mit digitalen Services. Dazu kommen in einzelnen Städten INJOY Lady und INJOYmed. Welche Art in deiner Nähe ist, zeigt die Clubsuche.
-- **Für wen?** Auch ältere Mitglieder trainieren hier. INJOY spricht ausdrücklich Menschen ab 50 an, und in vielen Clubs ist Training schon ab etwa 12 Jahren mit Einwilligung der Eltern möglich.
+<div class="kolommen drie">
 
-INJOY passt zu dir, wenn du lieber mit Anleitung trainierst und dir Betreuung wichtiger ist als der niedrigste Preis. Wer vor allem günstig und ohne Betreuung trainieren will, ist bei einer Discount-Kette meist besser aufgehoben, zum Beispiel bei [McFit](/de/mcfit/) oder [clever fit](/de/clever-fit/).
+<div class="kolom kaart klein-blok">
+
+### Betreut starten
+
+Viele Clubs beginnen mit einem Gesundheitscheck und einem Trainingsplan, den die Trainer später anpassen. Online gibt es einen kostenlosen, unverbindlichen [Einstiegs-Check](https://www.injoy.de/einstiegs-check) mit einer ersten Einschätzung.
+
+</div>
+
+<div class="kolom kaart klein-blok">
+
+### Training
+
+Fünf Programme: Rücken und Gelenke, Herz-Kreislauf, Gewichtsreduktion und Stoffwechsel, Training bei internistischen Erkrankungen und sportartenorientiertes Muskeltraining. Viele Clubs haben einen elektronischen Trainingszirkel, zum Beispiel von EGYM. Je nach Club kommen Kurse, Sauna, Personal Training, Ernährungsberatung und Reha-Sport dazu.
+
+</div>
+
+<div class="kolom kaart klein-blok">
+
+### Marken und App
+
+INJOY ist das klassische Konzept, INJOY GYM AND SWIM ergänzt es um ein Schwimmbad, INJOY XPRESS setzt auf flexibles Training mit digitalen Services. Dazu kommen INJOY Lady und INJOYmed. Mit der INJOY360 App buchst du Kurse, fragst Trainertermine an und sammelst Bonuspunkte.
+
+</div>
+
+</div>
+
+INJOY passt zu dir, wenn du lieber mit Anleitung trainierst und dir Betreuung wichtiger ist als der niedrigste Preis. Das Angebot richtet sich auch an Menschen ab 50, und in vielen Clubs ist Training schon ab etwa 12 Jahren mit Einwilligung der Eltern möglich. Wer vor allem günstig und ohne Betreuung trainieren will, ist bei einer Discount-Kette meist besser aufgehoben, zum Beispiel bei [McFit](/de/mcfit/) oder [clever fit](/de/clever-fit/).
 
 <h2 id="auszeichnungen">Was Tests über INJOY sagen</h2>
 
-- **Deutsches Institut für Service-Qualität (DISQ), im Auftrag von ntv:** Platz 1 mit der Note „sehr gut“ in der Studie vom 28. Januar 2026. Getestet wurden sieben überregionale Fitnessstudio-Anbieter mit 63 verdeckten Tests vor Ort, bewertet wurden Beratung, Probetraining und Trainingsbedingungen. Auf Platz 2 kam Fitness First („sehr gut“), auf Platz 3 EASYFITNESS („gut“). Ebenfalls getestet wurden Basic-Fit, clever fit, FitX und McFit, die DISQ in der Pressemitteilung ohne Platzierung nennt. INJOY führt den Titel „Testsieger“ seit 2010.
-- **Deutschland Test mit ServiceValue, veröffentlicht in FOCUS 32/26:** In der Kategorie Fitnessstudios erhielt INJOY die Auszeichnung „Höchste Weiterempfehlung“ und das Zeichen „Langzeitsieger“ (seit 2022 jedes Jahr mindestens „Hohe Weiterempfehlung“). Grundlage ist eine Online-Befragung von Verbrauchern im Juni 2026: Sie geben an, ob sie einen Anbieter, bei dem sie in den letzten 24 Monaten Kunde waren, weiterempfehlen würden. In der Kategorie standen neun Anbieter: INJOY, EASYFITNESS, Kieser Training, PRIME TIME Fitness, wellyou, Mrs.Sporty, Just Fit, Holmes Place und Basic-Fit. In FOCUS erschien das als Verlagssonderveröffentlichung.
+<div class="kolommen">
+
+<div class="kolom kaart klein-blok">
+
+### DISQ mit ntv, Januar 2026
+
+Platz 1 mit „sehr gut“. Getestet wurden sieben überregionale Anbieter mit 63 verdeckten Tests vor Ort (Beratung, Probetraining, Trainingsbedingungen). Platz 2 Fitness First („sehr gut“), Platz 3 EASYFITNESS („gut“). Außerdem getestet: Basic-Fit, clever fit, FitX und McFit, ohne Platzierung in der Pressemitteilung. INJOY nennt sich „Testsieger“ seit 2010.
+
+</div>
+
+<div class="kolom kaart klein-blok">
+
+### Deutschland Test, FOCUS 32/26
+
+In der Kategorie Fitnessstudios (neun Anbieter, darunter EASYFITNESS, Kieser Training, Holmes Place und Basic-Fit) erhielt INJOY „Höchste Weiterempfehlung“ und das Zeichen „Langzeitsieger“. Grundlage ist eine Online-Befragung von Verbrauchern im Juni 2026. In FOCUS erschien das als Verlagssonderveröffentlichung.
+
+</div>
+
+</div>
 
 Die DISQ-Studie bewertet vor allem Service und Beratung, die Befragung die Weiterempfehlung. Ob dir der Club gefällt, siehst du am besten bei einem Besuch.
 
 <h2 id="preise">Was kostet INJOY?</h2>
 
-Einen Einheitspreis gibt es nicht. INJOY schreibt selbst, dass nicht alle Clubs dieselben Preise haben. Der Beitrag hängt von Club, Leistungsumfang und Laufzeit ab. Viele Clubs nennen den Preis erst in der persönlichen Beratung, manche zeigen ihn auf der eigenen Clubseite.
+Einen Einheitspreis gibt es nicht. INJOY schreibt selbst, dass nicht alle Clubs dieselben Preise haben. Der Beitrag hängt von Club, Leistungsumfang und Laufzeit ab, und viele Clubs nennen ihn erst in der persönlichen Beratung. Auf [injoy.de](https://www.injoy.de/mitgliedschaft) wählst du „Mitglied werden“ und suchst deinen Club aus. Dort füllst du ein Kontaktformular aus, und der Club meldet sich bei dir. Laut INJOY gehören in der Regel der Fitnessbereich, das Kursangebot und die Trainingsbetreuung zur Mitgliedschaft, der genaue Umfang unterscheidet sich je Club.
 
-So kommst du an den Preis deines Clubs: Auf [injoy.de](https://www.injoy.de/mitgliedschaft) wählst du „Mitglied werden“ und suchst deinen Club aus. Dort füllst du ein Kontaktformular aus, und der Club meldet sich bei dir. Die konkreten Kosten erfährst du spätestens in der persönlichen Beratung.
+<div class="kolommen">
 
-<h3>Das solltest du vor dem Abschluss prüfen</h3>
+<div class="kolom kaart klein-blok">
 
-- Monatsbeitrag und Laufzeit, auch wie es nach der Mindestlaufzeit weitergeht
-- Einmalige Kosten und weitere Pauschalen, zum Beispiel für das Leistungspaket oder das Zutrittsmedium
+### Das solltest du vor dem Abschluss prüfen
+
+- Monatsbeitrag und Laufzeit, auch wie es danach weitergeht
+- Einmalige Kosten und Pauschalen, zum Beispiel für das Leistungspaket oder das Zutrittsmedium
 - Was im Beitrag enthalten ist (Kurse, Sauna, Schwimmbad, Getränke)
 - Ob Multitraining in anderen INJOY Clubs dabei ist
 - Ob du pausieren kannst und unter welchen Bedingungen
 
-<h2 id="dabei">Was ist dabei?</h2>
+</div>
 
-Laut INJOY gehören in der Regel der Fitnessbereich, das Kursangebot und die Trainingsbetreuung zur Mitgliedschaft. Je nach Club kommen Gesundheitschecks, Trainertermine, Wellness und Sauna oder ein Schwimmbad hinzu. Der genaue Umfang unterscheidet sich von Club zu Club.
+<div class="kolom kaart klein-blok">
 
-Ob es ein Probetraining, eine 10er-Karte oder eine Tageskarte gibt, entscheidet jeder Club selbst.
-
-<h2 id="kuendigen">Vertrag und Kündigung</h2>
+### Vertrag und Kündigung
 
 Eine INJOY Mitgliedschaft hat in der Regel eine feste Laufzeit, häufig 12 oder 24 Monate. Wie es danach weitergeht und welche Frist gilt, steht in deinem Vertrag.
 
-Du kündigst immer bei dem Club, bei dem du den Vertrag abgeschlossen hast. In Clubs, die Mitgliedschaften online verkaufen, geht das auch über das [Kündigungsformular von INJOY](https://www.injoy.de/vertrag-kuendigen): Du wählst deinen Club, gibst Vertragsname oder Vertragsnummer und das Abschlussdatum an und wählst die Kündigungsart. Für andere Clubs kündigst du direkt beim Club, am besten per E-Mail oder Brief. Hebe die Bestätigung auf.
+Du kündigst bei dem Club, bei dem du den Vertrag abgeschlossen hast. In Clubs, die online verkaufen, geht das auch über das [Kündigungsformular von INJOY](https://www.injoy.de/vertrag-kuendigen). Sonst kündigst du direkt beim Club, am besten per E-Mail oder Brief, und hebst die Bestätigung auf.
+
+</div>
+
+</div>
 
 <h2 id="staedte">INJOY in deiner Stadt</h2>
 
 Den Club in deiner Nähe findest du in der [Clubsuche von INJOY](https://www.injoy.de/fitnessstudios). In diesen Städten aus unserem Ratgeber gibt es INJOY Clubs:
 
-- **Augsburg:** INJOY Augsburg (Halderstraße)
-- **Berlin:** INJOY Berlin Steglitz (Kamenzer Damm)
-- **Braunschweig:** INJOY Braunschweig (Daimlerstraße) und INJOY Lady Braunschweig
-- **Bremen:** INJOY GYM AND SWIM Bremen
-- **Dresden:** INJOY Dresden-Loschwitz und INJOYmed Dresden
-- **Duisburg:** INJOY GYM AND SWIM Duisburg
-- **Köln:** INJOY Köln-Wahn
-- **Mönchengladbach:** INJOY GYM AND SWIM Mönchengladbach
-
-Im Raum Frankfurt gibt es einen Club in Offenbach (Berliner Straße).
+| Stadt | Club |
+| --- | --- |
+| **Augsburg** | INJOY Augsburg (Halderstraße) |
+| **Berlin** | INJOY Berlin Steglitz (Kamenzer Damm) |
+| **Braunschweig** | INJOY Braunschweig (Daimlerstraße), INJOY Lady Braunschweig |
+| **Bremen** | INJOY GYM AND SWIM Bremen |
+| **Dresden** | INJOY Dresden-Loschwitz, INJOYmed Dresden |
+| **Duisburg** | INJOY GYM AND SWIM Duisburg |
+| **Köln** | INJOY Köln-Wahn |
+| **Mönchengladbach** | INJOY GYM AND SWIM Mönchengladbach |
+| **Raum Frankfurt** | INJOY Offenbach (Berliner Straße) |
 
 <p class="klein">Clubliste nach der Clubsuche von injoy.de, Stand Dezember 2026. Clubs kommen und gehen, prüfe sie in der Clubsuche.</p>
 
