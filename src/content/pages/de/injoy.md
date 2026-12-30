@@ -10,7 +10,7 @@ crumb: "INJOY"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-INJOY ist eine Fitnesskette mit Franchise-Clubs in Deutschland und Österreich. Statt auf Masse setzt INJOY auf betreutes Training: Du bekommst einen Trainingsplan, und Trainer begleiten dich während der Öffnungszeiten auf der Trainingsfläche. Nach eigener Angabe ist INJOY seit 2010 Testsieger für Service und Beratung. Jeder Club wird von einem eigenen Partner geführt, deshalb unterscheiden sich Preise, Laufzeiten und Angebot von Club zu Club.
+INJOY ist eine Fitnesskette mit Franchise-Clubs in Deutschland und Österreich. Hier geht es weniger um die größte Fläche oder den niedrigsten Preis als um betreutes Muskeltraining: Du bekommst einen Trainingsplan, und Trainerinnen und Trainer begleiten dich während der gesamten Öffnungszeit. INJOY nennt sich selbst „Testsieger für Service und Beratung“ seit 2010. Jeder Club wird von einem eigenen Partner geführt, deshalb unterscheiden sich Preise, Laufzeiten und Angebot von Club zu Club.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="#staedte">INJOY in deiner Stadt</a>
@@ -21,7 +21,7 @@ INJOY ist eine Fitnesskette mit Franchise-Clubs in Deutschland und Österreich. 
 | | INJOY |
 | --- | --- |
 | **Art** | Fitnesskette mit Franchise-Clubs, Schwerpunkt betreutes Training |
-| **Clubs** | [ANZAHL] in Deutschland, dazu Clubs in Österreich |
+| **Clubs** | Etwa 100 Standorte in Deutschland, dazu Clubs in Österreich |
 | **Preis** | Je Club, nicht zentral veröffentlicht: siehe Website des Clubs oder frag nach |
 | **Vertrag** | In der Regel feste Laufzeit, häufig 12 oder 24 Monate |
 | **Betreuung** | Gesundheitscheck, Trainingsplan, Trainer auf der Fläche |
@@ -32,13 +32,17 @@ INJOY ist eine Fitnesskette mit Franchise-Clubs in Deutschland und Österreich. 
 
 <h2 id="konzept">Wofür INJOY steht</h2>
 
-- **Betreutes Muskeltraining.** Die INJOY Methode stellt deine Ziele in den Mittelpunkt, zum Beispiel Rücken und Gelenke, Herz-Kreislauf, Gewichtsreduktion oder Training bei Vorerkrankungen.
-- **Start mit Plan.** Viele Clubs beginnen mit einem Gesundheitscheck und einem individuellen Trainingsplan, den die Trainer später anpassen.
-- **Mehr als Geräte.** Je nach Club gibt es Kurse, Sauna und Wellness, Personal Training, Ernährungsberatung und Reha-Sport.
-- **Krankenkasse.** Bei entsprechender Qualifikation von Club und Trainern können Präventionskurse nach § 20 oder Reha-Sport über die Krankenkasse laufen. Frag im Club nach.
-- **Verschiedene Clubarten.** Neben den klassischen INJOY Clubs gibt es zum Beispiel INJOY GYM AND SWIM (mit Schwimmbad), INJOY XPRESS und INJOY Lady. Welche Art in deiner Nähe ist, zeigt die Clubsuche.
+Die Idee hinter INJOY ist laut INJOY einfach: Gezieltes Muskeltraining soll die Grundlage für ein aktives Leben sein. Deshalb nennt INJOY sein Konzept „INJOY Methode“. Sie verbindet Muskeltraining mit persönlicher Betreuung, regelmäßigen Gesundheitschecks und einem individuellen Trainingsprogramm.
 
-INJOY passt zu dir, wenn du lieber mit Anleitung trainierst und dir persönliche Betreuung wichtiger ist als der niedrigste Preis. Wer vor allem günstig und ohne Betreuung trainieren will, ist bei einer Discount-Kette meist besser aufgehoben.
+- **Start mit Plan.** Viele Clubs beginnen mit einem Gesundheitscheck und einem Trainingsplan. Die Trainer passen ihn später an. Auf injoy.de gibt es außerdem einen kostenlosen, unverbindlichen [Einstiegs-Check](https://www.injoy.de/einstiegs-check): Du beantwortest ein paar Fragen zu deinen Zielen und möglichen Beschwerden und bekommst eine erste Einschätzung, wie dein Training aussehen kann.
+- **Fünf Programme.** INJOY bietet Trainingsprogramme zu Rücken und Gelenken, Herz-Kreislauf, Gewichtsreduktion und Stoffwechsel, Training bei internistischen Erkrankungen und sportartenorientiertem Muskeltraining. Welche es in deinem Club gibt, klärst du dort.
+- **Elektronischer Trainingszirkel.** Viele Clubs arbeiten mit einem Zirkel, zum Beispiel von EGYM. Du wirst eingewiesen und trainierst nacheinander an mehreren Geräten.
+- **Mehr als Geräte.** Je nach Club gibt es Kurse, Sauna und Wellness, Personal Training, Ernährungsberatung und Reha-Sport.
+- **Die App.** Mit der INJOY360 App planst du dein Training, buchst Kurse, fragst Trainertermine an und sammelst Bonuspunkte.
+- **Drei Marken.** INJOY ist das klassische Konzept. INJOY GYM AND SWIM ergänzt es um ein Schwimmbad. INJOY XPRESS ist das Konzept für flexibles Training mit digitalen Services. Dazu kommen in einzelnen Städten INJOY Lady und INJOYmed. Welche Art in deiner Nähe ist, zeigt die Clubsuche.
+- **Für wen?** Auch ältere Mitglieder trainieren hier. INJOY spricht ausdrücklich Menschen ab 50 an, und in vielen Clubs ist Training schon ab etwa 12 Jahren mit Einwilligung der Eltern möglich.
+
+INJOY passt zu dir, wenn du lieber mit Anleitung trainierst und dir Betreuung wichtiger ist als der niedrigste Preis. Wer vor allem günstig und ohne Betreuung trainieren will, ist bei einer Discount-Kette meist besser aufgehoben, zum Beispiel bei [McFit](/de/mcfit/) oder [clever fit](/de/clever-fit/).
 
 <h2 id="preise">Was kostet INJOY?</h2>
 
@@ -118,9 +122,9 @@ Viele Clubs bieten das an, zum Beispiel bei Krankheit oder längerer Reise. Bedi
 </details>
 
 <details>
-<summary>Ab welchem Alter kann ich bei INJOY trainieren?</summary>
+<summary>Kann ich INJOY über die Krankenkasse nutzen?</summary>
 
-In vielen Clubs ab etwa 12 Jahren, mit Einwilligung der Eltern. Frag in deinem Club nach.
+Bei entsprechender Qualifikation von Club und Trainern können Präventionskurse nach § 20 oder Reha-Sport über die Krankenkasse abgerechnet werden. Frag im Club nach.
 
 </details>
 
