@@ -46,12 +46,10 @@ INJOY passt zu dir, wenn du lieber mit Anleitung trainierst und dir Betreuung wi
 
 <h2 id="auszeichnungen">Was Tests über INJOY sagen</h2>
 
-INJOY verweist auf seiner Website auf zwei Auszeichnungen. Beide stammen von INJOY selbst, wir haben sie nicht geprüft:
+- **Deutsches Institut für Service-Qualität (DISQ), im Auftrag von ntv:** Platz 1 mit der Note „sehr gut“ in der Studie vom 28. Januar 2026. Getestet wurden sieben überregionale Fitnessstudio-Anbieter mit 63 verdeckten Tests vor Ort, bewertet wurden Beratung, Probetraining und Trainingsbedingungen. INJOY führt den Titel „Testsieger“ seit 2010.
+- **Deutschland Test mit FOCUS-MONEY:** „Höchste Weiterempfehlung“ in einer Kundenumfrage (FOCUS-MONEY 32/26). Diese Auszeichnung nennt INJOY selbst, wir haben sie nicht geprüft.
 
-- **Deutsches Institut für Service-Qualität (DISQ) mit ntv:** Platz 1 im Test vom Januar 2026, in dem sieben überregionale Fitnessstudio-Anbieter für Service und Angebot verglichen wurden. INJOY führt den Titel „Testsieger“ seit 2010.
-- **Deutschland Test mit FOCUS-MONEY:** „Höchste Weiterempfehlung“ in einer Kundenumfrage (FOCUS-MONEY 32/26).
-
-Die Tests bewerten vor allem Service und Beratung. Ob dir der Club gefällt, siehst du am besten bei einem Besuch.
+Die DISQ-Studie bewertet vor allem Service und Beratung. Ob dir der Club gefällt, siehst du am besten bei einem Besuch.
 
 <h2 id="preise">Was kostet INJOY?</h2>
 
