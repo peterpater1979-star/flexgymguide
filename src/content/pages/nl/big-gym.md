@@ -4,7 +4,7 @@ path: "/nl/big-gym/"
 description: "BigGym: grote gyms in onder meer Amsterdam, Rotterdam, Utrecht en Groningen, Unlimited met contract of Flex, Together, Daytime, dagpas en opzeggen."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "BigGym"
 kicker: "Aanbieder: sportschoolketen"
 ---
@@ -23,7 +23,7 @@ BigGym is een Nederlandse sportschoolketen met grote gyms, van zo'n 4.000 m², i
 | **Zonder contract** | <span class="ja" aria-hidden="true">✓</span> Flex: elke 4 weken opzegbaar |
 | **Activatie** | € 10 per persoon |
 | **Uitproberen** | <span class="ja" aria-hidden="true">✓</span> Dagpas € 10 |
-| **Openingstijden** | Van 7.00 tot 23.00 uur, niet 24/7 |
+| **Openingstijden** | Maandag tot en met vrijdag 7.00 tot 23.00 uur, zaterdag en zondag 8.30 tot 17.00 uur |
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://biggym.com/">Naar de website van BigGym</a>
@@ -44,7 +44,7 @@ BigGym past dus bij wie veel ruimte, variatie en een lage drempel zoekt in een g
 
 <h2 id="prijzen">Lidmaatschappen</h2>
 
-**Unlimited** (één persoon, alle gyms, van 7.00 tot 23.00 uur), per 4 weken:
+**Unlimited** (één persoon, alle gyms, tijdens alle openingstijden), per 4 weken:
 
 | Looptijd | Per 4 weken |
 | --- | --- |
@@ -90,7 +90,7 @@ BigGym zit ook in Almelo, Deventer, Enschede, Heerhugowaard, Hengelo, Hoogeveen,
 - **Met contract:** je zit 1, 2 of 3 jaar vast. Daarna loopt je lidmaatschap door en zeg je elke 4 weken op, met één periode opzegtermijn.
 - **Hoe:** alleen in de BigGym-app. Opzeggen per e-mail, telefoon of aan de balie telt niet.
 - **Pauzeren:** alleen bij een blessure of ziekte met een doktersverklaring, tot drie periodes. Je contract wordt dan met die tijd verlengd. Vakantie telt niet.
-- **Verhuizen:** woon je meer dan 30 km van de dichtstbijzijnde BigGym, dan kun je je contract afkopen.
+- **Verhuizen:** woon je meer dan 30 km van de dichtstbijzijnde BigGym, dan kun je je contract afkopen. Je contributie wordt daarvoor opnieuw berekend tegen het hogere Flex-tarief, en je hebt een uittreksel van de gemeente nodig.
 - **Bedenktijd:** 14 dagen na online inschrijven.
 
 <h3>Zo zeg je op</h3>
@@ -123,6 +123,69 @@ Ja, met Flex zeg je elke 4 weken op, met een opzegtermijn van 4 weken. Opzeggen 
 <summary>Kan ik BigGym eerst proberen?</summary>
 
 Ja, met een dagpas van € 10. Die is een week geldig en je kiest zelf de dag.
+
+</details>
+
+<details>
+<summary>Stopt mijn BigGym-contract vanzelf na 1, 2 of 3 jaar?</summary>
+
+Nee. Daarna loopt je lidmaatschap door zonder nieuwe vaste looptijd. Je zegt dan elke 4 weken op in de app, met één volledige betaalperiode van 4 weken als opzegtermijn.
+
+</details>
+
+<details>
+<summary>Wat betaal ik als ik eerder stop omdat ik verhuis?</summary>
+
+Je contributie wordt opnieuw berekend alsof je Flex had, en je betaalt het verschil. Dat kan veel zijn als je al lang lid bent. Eerder stoppen kan alleen als je op meer dan 30 km van de dichtstbijzijnde BigGym gaat wonen en een uittreksel van de gemeente laat zien. Vraag dus eerst om een berekening.
+
+</details>
+
+<details>
+<summary>Hoe werkt de bedenktijd bij BigGym?</summary>
+
+Schrijf je je online in, dan kun je binnen 14 dagen stoppen met het formulier op de website. Heb je nog niet gesport, dan kost dat niets. Ben je al geweest, dan betaal je voor elk bezoek de prijs van een dagpas en krijg je de administratiekosten niet terug.
+
+</details>
+
+<details>
+<summary>Wat gebeurt er als mijn betaling mislukt?</summary>
+
+Je kunt niet naar binnen tot je hebt betaald, en BigGym rekent kosten voor elke mislukte afschrijving. Bij Together kan BigGym het bedrag ook afschrijven bij de andere persoon op het lidmaatschap.
+
+</details>
+
+<details>
+<summary>Hoe werkt Together van BigGym?</summary>
+
+Together is voor twee mensen die op hetzelfde adres wonen, en dat moet je kunnen aantonen. Je mag tegelijk sporten. Woon je niet meer samen, dan stap je allebei over op Unlimited. Willen jullie allebei stoppen, dan zeg je ook allebei op.
+
+</details>
+
+<details>
+<summary>Kan ik tussendoor van lidmaatschap wisselen?</summary>
+
+Een uitgebreider lidmaatschap kan altijd en gaat meteen in. Naar een goedkoper lidmaatschap wisselen kan pas als je looptijd van 1, 2 of 3 jaar voorbij is.
+
+</details>
+
+<details>
+<summary>Vanaf welke leeftijd kun je bij BigGym sporten?</summary>
+
+Vanaf 14 jaar kun je een gewoon lidmaatschap nemen. Ben je jonger dan 18, dan moet een ouder of voogd toestemming geven.
+
+</details>
+
+<details>
+<summary>Mag ik mijn eigen slot meenemen naar BigGym?</summary>
+
+Nee. Voor de kluisjes heb je een cijferslot van BigGym nodig, dat je één keer koopt. Een ander slot mag niet.
+
+</details>
+
+<details>
+<summary>Mag ik opzeggen als BigGym duurder wordt?</summary>
+
+Meestal niet. BigGym mag de prijs één keer per jaar verhogen. Je mag daarom alleen opzeggen als dat binnen 3 maanden na je inschrijving gebeurt.
 
 </details>
 

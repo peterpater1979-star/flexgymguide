@@ -4,7 +4,7 @@ path: "/nl/anytime-fitness/"
 description: "Anytime Fitness in Nederland: sportscholen die dag en nacht open zijn, prijzen per club, jaar- of halfjaarabonnement, jongerentarief en opzeggen."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Anytime Fitness"
 kicker: "Aanbieder: sportschool"
 ---
@@ -76,7 +76,7 @@ Alle clubs in Nederland vind je op [anytimefitness.nl](https://www.anytimefitnes
 
 - **Opzeggen:** bij je eigen club, met een opzegtermijn van 4 weken. Een jaar- of halfjaarabonnement zeg je op tegen het einde van de looptijd.
 - **Pauzeren:** alleen bij ziekte of een blessure, één tot drie periodes. Vakantie telt niet.
-- **Verhuizen:** woon je meer dan 25 km van je club, dan kun je opzeggen.
+- **Verhuizen:** verhuis je naar een adres op meer dan 25 km van je club, en is daar binnen 25 km geen andere Anytime Fitness, dan kun je eerder opzeggen. Je hebt een bewijs van de gemeente nodig.
 - **Andere club:** train je vaker dan de helft van de tijd in een andere club, dan word je naar die club overgezet.
 - **Clubbijdrage:** deelnemende clubs rekenen twee keer per jaar, in mei en november, € 15 voor onderhoud.
 
@@ -136,6 +136,48 @@ Ja. Met je sleuteltag of de app kom je op elk moment binnen, elke dag. Personeel
 <summary>Kan ik met Anytime Fitness in het buitenland trainen?</summary>
 
 Ja. Met je lidmaatschap kom je in alle Anytime Fitness-clubs wereldwijd, volgens de keten 5.200.
+
+</details>
+
+<details>
+<summary>Heb ik bedenktijd bij Anytime Fitness?</summary>
+
+Ja, 14 dagen na het tekenen kun je kosteloos stoppen. Let op: volgens de voorwaarden vervalt dat zodra je in de club hebt gesport. Twijfel je nog, wacht dan met je eerste training.
+
+</details>
+
+<details>
+<summary>Mogen jongeren bij Anytime Fitness sporten?</summary>
+
+Ja, maar niet op elk moment. Van 12 tot 14 jaar alleen als er personeel is en samen met een volwassen lid. Van 14 tot 16 jaar als er personeel is, of met een volwassen lid. Van 16 tot 18 jaar tussen 8.00 en 22.00 uur, of met een volwassen lid.
+
+</details>
+
+<details>
+<summary>Mag ik opzeggen als mijn contributie omhooggaat?</summary>
+
+Meestal wel. Je krijgt minstens 2 weken van tevoren bericht en kunt daarna binnen 4 weken stoppen. Dit geldt niet voor de jaarlijkse indexering of een hogere btw, behalve als de verhoging binnen 3 maanden na je inschrijving komt.
+
+</details>
+
+<details>
+<summary>Wat als ik mijn sleutel kwijt ben?</summary>
+
+Meld het bij je club en koop een nieuwe sleutel. Zonder sleutel kom je niet binnen op tijden dat er geen personeel is. Leen je sleutel ook niet uit, want hij is persoonlijk.
+
+</details>
+
+<details>
+<summary>Wat gebeurt er als mijn club stopt of wordt verkocht?</summary>
+
+Stopt de club, dan mag je opzeggen met een opzegtermijn van 4 weken en krijg je terug wat je te veel hebt betaald. Wordt de club verkocht, dan loopt je contract door bij de nieuwe eigenaar.
+
+</details>
+
+<details>
+<summary>Kan ik opzeggen terwijl mijn abonnement gepauzeerd is?</summary>
+
+Nee, tijdens een pauze kan dat niet. De looptijd wordt ook met de pauze verlengd. Pauzeren met terugwerkende kracht kan evenmin, dus vraag het op tijd aan.
 
 </details>
 

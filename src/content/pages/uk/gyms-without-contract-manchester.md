@@ -21,7 +21,7 @@ Studying in Manchester, here for a few months, or simply not keen on a 12-month 
 | **ClassPass** | Any time, no notice period | Standard plan 36 credits for £49 a month; smaller plans in the app | Variety at studios in the city centre, Chorlton, Salford and beyond |
 | **The Gym Group** | No contract on monthly plans; cancel at least four working days before your next payment | From £19.99 a month at Manchester Old Trafford, plus a £10 joining fee | Cheap, frequent training, mostly 24/7 |
 | **Anytime Fitness** | Rolling monthly contract with one calendar month's notice | £47.95 a month at Manchester Central, plus a £30 joining fee | Training 24/7, also abroad |
-| **Virgin Active** | Rolling monthly membership with a minimum of one month; check the notice period in your contract | Set per club, for example £135 a month in Chelmsford, plus a £30 joining fee | Gym, pool, spa and classes in one place |
+| **Virgin Active** | Rolling monthly membership with a minimum of one month and one month's notice | Set per club, for example £135 a month in Chelmsford, plus a £30 joining fee | Gym, pool, spa and classes in one place |
 | **Drop-in class or class pack** | Not needed | Varies per studio | Now and then at a favourite studio |
 
 <p class="klein">Prices from October 2026. ClassPass: location Manchester (Salford). The Gym Group: Manchester Old Trafford. Always check the current price with the provider.</p>

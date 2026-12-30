@@ -22,7 +22,7 @@ Just moved to London, here for a few months, or simply not keen on a 12-month co
 | **The Gym Group** | No contract on monthly plans; cancel at least four working days before your next payment | From £29.99 a month at Oxford Street, plus a £20 joining fee | Cheap, frequent training, mostly 24/7 |
 | **Fitness First** | Minimum term; student plan 9 months, or 3 months paid up front; check Classic when you join | From £90 a month, depending on the club (students from £69) | Premium gym with classes |
 | **Anytime Fitness** | Rolling monthly contract; check the notice period with your club | £59.99 a month at Aldgate, plus a £40 key fee | Training 24/7, also abroad |
-| **Virgin Active** | Rolling monthly membership with a minimum of one month; check the notice period in your contract | Set per club, for example £135 a month in Chelmsford, plus a £30 joining fee | Gym, pool, spa and classes in one place |
+| **Virgin Active** | Rolling monthly membership with a minimum of one month and one month's notice | Set per club, for example £135 a month in Chelmsford, plus a £30 joining fee | Gym, pool, spa and classes in one place |
 | **Drop-in class or class pack** | Not needed | Varies per studio | Now and then at a favourite studio |
 
 <p class="klein">Prices from October 2026. ClassPass: location London. The Gym Group: Oxford Street. Fitness First: Thomas More Square, Fenchurch Street and London Bridge Cottons. Always check the current price with the provider.</p>

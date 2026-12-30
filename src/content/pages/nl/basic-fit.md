@@ -5,7 +5,7 @@ path: "/nl/basic-fit/"
 description: "De Basic-Fit formules op een rij: Comfort, Premium en Ultimate, met jaarabonnement of Flex. Prijzen, inschrijfkosten, extra's, pauzeren en opzeggen."
 lang: nl
 land: nl
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Basic-Fit"
 kicker: "Aanbieder: sportschoolketen"
 ---
@@ -184,6 +184,48 @@ Met een jaarabonnement vanaf € 24,99 per 4 weken (Comfort), met Flex vanaf €
 <summary>Kan ik met Basic-Fit in het buitenland trainen?</summary>
 
 Met Premium of Ultimate train je in alle clubs in Nederland, België, Luxemburg, Frankrijk, Spanje en Duitsland. Met Comfort alleen in Nederland.
+
+</details>
+
+<details>
+<summary>Heb ik bedenktijd als ik lid word van Basic-Fit?</summary>
+
+Alleen als je je online inschrijft. Dan kun je binnen 14 dagen stoppen, per e-mail, per post of met het herroepingsformulier. Heb je al gesport, dan betaal je voor de gebruikte dagen. Schrijf je je in de club of bij de kiosk in, dan heb je geen bedenktijd.
+
+</details>
+
+<details>
+<summary>Kan ik mijn jaarabonnement opzeggen als ik verhuis?</summary>
+
+Alleen als er binnen 5 km van je nieuwe adres geen Basic-Fit is. Je stuurt dan een bewijs van je nieuwe adres mee en de opzegtermijn is 4 weken. Is er wel een club, dan wordt dat je nieuwe thuisclub.
+
+</details>
+
+<details>
+<summary>Wat gebeurt er als mijn betaling mislukt?</summary>
+
+Basic-Fit probeert het bedrag opnieuw af te schrijven. Tot je hebt betaald, werkt je QR-code of pas niet en kom je de club niet in. Betaal je niet, dan kan Basic-Fit een incassobureau inschakelen.
+
+</details>
+
+<details>
+<summary>Wat gebeurt er als mijn club sluit?</summary>
+
+Sluit je club voorgoed of kun je er langer dan 14 dagen niet sporten, dan krijg je een andere thuisclub binnen 5 km. Is die er niet, dan mag je kosteloos opzeggen.
+
+</details>
+
+<details>
+<summary>Kan ik stoppen als ik lang ziek ben?</summary>
+
+Kun je volgens een medische verklaring minstens 12 maanden niet sporten, dan kan je lidmaatschap worden beëindigd. Duurt het korter, maar minstens een maand, dan kun je het met een verklaring laten pauzeren. Je contract wordt met die tijd verlengd.
+
+</details>
+
+<details>
+<summary>Hoe oud moet een vriend zijn die ik meeneem?</summary>
+
+Minstens 14 jaar. Is je vriend 14 of 15, dan moet je er als lid bij blijven en opletten. Meenemen kan met Premium en Ultimate, en je vriend moet zich eerst registreren.
 
 </details>
 

@@ -5,7 +5,7 @@ path: "/fr/l-appart-fitness/"
 description: "Tarifs L’Appart Fitness : 39,96 € toutes les 4 semaines avec engagement, 49,96 € sans. 118 salles, tarif étudiant, séance d’essai et résiliation."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "L’Appart Fitness"
 kicker: "Fournisseur : salle de sport"
 ---
@@ -171,6 +171,69 @@ Oui, si tu veux : sans engagement, tu paies 10 € de plus toutes les 4 semaines
 <summary>Y a-t-il un tarif étudiant ?</summary>
 
 Oui. Les étudiants paient 5 € de moins toutes les 4 semaines.
+
+</details>
+
+<details>
+<summary>Pourquoi suis-je encore prélevé après ma résiliation ?</summary>
+
+Le préavis de 4 semaines commence seulement après ton prochain prélèvement. Selon la date de ta demande, ça peut donc durer presque 8 semaines. Demande la date de fin à ton club d’inscription : c’est lui qui la confirme.
+
+</details>
+
+<details>
+<summary>Comment envoyer ma résiliation ?</summary>
+
+Trois façons : à l’accueil contre signature, par lettre recommandée à ton club d’inscription, ou avec le formulaire en ligne. Quelques clubs n’ont pas ce formulaire.
+
+</details>
+
+<details>
+<summary>Puis-je partir avant la fin de l’année ?</summary>
+
+Oui, pour un motif légitime : un problème de santé qui t’empêche de t’entraîner plus de 36 semaines, ou une mutation avec déménagement. Il faut un justificatif récent. S’il y a un club de la même catégorie à environ 30 km, la mutation ne suffit pas.
+
+</details>
+
+<details>
+<summary>Je suis blessé. Puis-je mettre mon abonnement en pause ?</summary>
+
+Oui, de 4 à 36 semaines, avec un certificat médical de moins de 15 jours. Donne-le vite à ton club : tu as 15 jours après la visite chez le médecin.
+
+</details>
+
+<details>
+<summary>Que se passe-t-il si un prélèvement est refusé ?</summary>
+
+Ton accès est bloqué jusqu’à ce que tu paies à l’accueil, et des frais peuvent s’ajouter. Après deux impayés de suite, le club peut résilier ton abonnement et demander le reste de l’engagement.
+
+</details>
+
+<details>
+<summary>Puis-je changer d’avis après mon inscription ?</summary>
+
+Oui, si tu t’es inscrit en ligne : tu as 14 jours. Si tu as déjà utilisé la salle, tu paies cette partie et les frais d’inscription. Pour une inscription au club, ce droit n’existe pas.
+
+</details>
+
+<details>
+<summary>Puis-je venir avec un ami ?</summary>
+
+Oui, ton ami vient avec une séance d’essai, une pièce d’identité et pendant les heures d’accueil. Mieux vaut prendre rendez-vous.
+
+</details>
+
+<details>
+<summary>À partir de quel âge peut-on s’inscrire ?</summary>
+
+À partir de 16 ans, avec une autorisation des parents et un certificat médical.
+
+</details>
+
+<details>
+<summary>Que dois-je apporter ?</summary>
+
+Des baskets, une serviette, une bouteille d’eau et un cadenas.
 
 </details>
 

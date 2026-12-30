@@ -126,6 +126,13 @@ No. Dreamfit no devuelve los meses ni los días que no usas. Sigues entrenando h
 
 </details>
 
+<details>
+<summary>¿Se cancela mi contrato si dejo de pagar?</summary>
+
+No es una buena forma de irte. Dreamfit corta tu acceso hasta que pagues. Si pasa más de un mes, pierdes la condición de socio y tu promoción, pero sigues debiendo lo pendiente. Para volver tienes que ponerte al día y hacer un alta nueva.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.dreamfit.es/">Ir a la web de Dreamfit</a>
 <a class="knop knop-rand" href="/es/gimnasio-sin-permanencia/">Gimnasio sin permanencia</a>

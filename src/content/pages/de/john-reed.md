@@ -221,6 +221,76 @@ Eine einmalige Anmeldegebühr von 50 € (in Cluster 3: 100 €). Mit 12 oder 24
 </details>
 
 <details>
+<summary>Wie kündige ich bei JOHN REED richtig?</summary>
+
+Schriftlich in der App, mit dem Kontaktformular oder im Chat. Das musst du selbst machen, sonst brauchst du eine Vollmacht. Warte auf zwei Nachrichten: die Eingangsbestätigung und die Kündigungsbestätigung. Fehlt eine davon, frag nach.
+
+</details>
+
+<details>
+<summary>Kann ich bei Krankheit oder Umzug früher raus?</summary>
+
+Nicht automatisch. Schick mit der Kündigung einen Nachweis mit, zum Beispiel ein Attest oder die Ummeldung. JOHN REED prüft dann, ob eine Lösung aus Kulanz möglich ist. Bei Krankheit kannst du sonst auch pausieren.
+
+</details>
+
+<details>
+<summary>Wie funktioniert die Ruhezeit bei JOHN REED?</summary>
+
+Du beantragst sie in der App, mindestens 5 Werktage vor Beginn des Monats. Sie gilt nur für ganze Monate, und wie lange sie höchstens dauert, steht in deinem Vertrag. Du zahlst dann keinen Monatsbeitrag, aber die Trainings- und Servicepauschale läuft weiter. Dein Vertrag verlängert sich um die Pause, und Aktionsrabatte verfallen.
+
+</details>
+
+<details>
+<summary>Kann ich JOHN REED widerrufen?</summary>
+
+Ja, wenn du online abgeschlossen hast: Dann gilt das gesetzliche Widerrufsrecht. Für Verträge, die du im Studio unterschreibst, gibt es kein Widerrufsrecht.
+
+</details>
+
+<details>
+<summary>Wann wird die Trainings- und Servicepauschale abgebucht?</summary>
+
+Zum ersten Mal am Anfang des übernächsten Monats nach Vertragsbeginn, danach alle 6 Monate. Die genauen Termine stehen im Zahlungsplan in deinem Vertrag. Schau dort nach, bevor du kündigst.
+
+</details>
+
+<details>
+<summary>Wann wird mein erster Beitrag abgebucht?</summary>
+
+Normalerweise am 1. des Monats. Startest du mitten im Monat, kann die erste Abbuchung auch in der Monatsmitte kommen. Den Betrag und das Datum findest du im Zahlungsplan.
+
+</details>
+
+<details>
+<summary>Was passiert, wenn die Abbuchung nicht klappt?</summary>
+
+JOHN REED bucht den Betrag beim nächsten Mal noch einmal ab, meist mit einer Gebühr für die Rücklastschrift. Du kannst den Rückstand auch selbst in der App bezahlen. Bei zwei offenen Monatsbeiträgen kann JOHN REED dir kündigen.
+
+</details>
+
+<details>
+<summary>Ich habe gekündigt und bekomme trotzdem eine Mahnung. Warum?</summary>
+
+Meistens ist noch ein Beitrag aus der Zeit offen, in der dein Vertrag lief. Vergleiche die Mahnung mit dem Datum in deiner Kündigungsbestätigung. Passt es nicht zusammen, melde dich beim Kundenservice.
+
+</details>
+
+<details>
+<summary>Wann darf ich jemanden mitbringen?</summary>
+
+Einmal im Monat, am Samstag ab 6 Uhr oder am Sonntag. Hol vorher beim Team im Studio eine Buddy-Karte, das geht zwischen 8 und 22 Uhr. Dein Gast ist mindestens 15 Jahre alt oder hat die Zustimmung der Eltern.
+
+</details>
+
+<details>
+<summary>Kann ich in einen anderen Vertrag wechseln?</summary>
+
+In einen teureren Vertrag jederzeit: Das regelt das Team im Studio. In einen günstigeren Aktionsvertrag kannst du erst wechseln, wenn deine Laufzeit vorbei ist.
+
+</details>
+
+<details>
 <summary>Ist JOHN REED auf ClassPass?</summary>
 
 Eine Mitgliedschaft bei JOHN REED bekommst du über ClassPass nicht. In Berlin bietet aber EZA Personal Training über ClassPass Training in drei JOHN REED Clubs an: in Prenzlauer Berg, Gesundbrunnen und am Kottbusser Tor. Welche Angebote gerade dabei sind, siehst du in der ClassPass-App.

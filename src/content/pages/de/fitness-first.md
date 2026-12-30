@@ -364,6 +364,41 @@ Fitness First rechnet pro Woche ab, nicht pro Monat. Der Preis hängt vom Club, 
 </details>
 
 <details>
+<summary>Wie kündige ich bei Fitness First?</summary>
+
+Vertragslaufzeit und Kündigungsfrist hängen von deiner Mitgliedschaft ab. Gekündigt wird online über das Kündigungsformular auf fitnessfirst.de. Mehr in [Fitness First kündigen](/de/fitness-first-kuendigen/).
+
+</details>
+
+<details>
+<summary>Bietet Fitness First ein kostenloses Probetraining an?</summary>
+
+Ja. Du kannst online ein kostenloses Probetraining buchen, einlösbar in allen Fitness First Clubs in Deutschland.
+
+</details>
+
+<details>
+<summary>Was ist der Unterschied zwischen RED und BLACK?</summary>
+
+Mit RED trainierst du in allen Clubs, die kein BLACK-Club sind. Mit BLACK trainierst du in allen Clubs. BLACK-Clubs haben größere Wellnessbereiche, oft mit Pool, und Extras wie Handtücher und Getränke.
+
+</details>
+
+<details>
+<summary>Kann ich mit Fitness First in allen Clubs trainieren?</summary>
+
+Das hängt von deiner Mitgliedschaft ab. Mit BLACK kannst du in allen Clubs in Deutschland trainieren. Mit RED trainierst du in allen RED-Clubs, aber nicht in den BLACK-Clubs. Die RED Pure Clubs sind laut Fitness First ausgenommen. Österreichische Mitgliedschaften gelten nur in Österreich, deutsche nur in Deutschland. Mit einer Mitgliedschaft aus Gleisdorf, Vösendorf, Wien-Liesing, Wien-Floridsdorf oder Wien-Landstraße trainierst du in allen 12 Clubs in Österreich. Mit einer Mitgliedschaft aus Feldbach, Fürstenfeld, Graz-Webling, Hartberg, Lieboch, Oberwart oder Peggau nutzt du diese 7 Clubs. Ob ein Club RED oder BLACK ist, siehst du in der Clubliste weiter oben auf dieser Seite und bei Fitness First.
+
+</details>
+
+<details>
+<summary>Kann ich meine Mitgliedschaft pausieren?</summary>
+
+Ja. Bei 24 Monaten Laufzeit pausierst du jederzeit kostenlos bis zu 12 Wochen. Die Pause beantragst du online. Mehr in [Fitness First kündigen](/de/fitness-first-kuendigen/).
+
+</details>
+
+<details>
 <summary>Welche einmaligen Kosten kommen bei Fitness First dazu?</summary>
 
 Eine Startgebühr von 39 € und ein Trainingspaket von 39 €, danach alle 6 Monate ein Trainingspaket-Update für 39 €. Im ersten Jahr sind das zusammen 117 €. In einigen Clubs kostet das Trainingspaket 49 €. In Aktionen entfällt manchmal die Startgebühr.
@@ -385,51 +420,9 @@ ALL-IN kostet 2 € pro Woche mehr als BASIC und enthält unter anderem Kurse un
 </details>
 
 <details>
-<summary>Bietet Fitness First ein kostenloses Probetraining an?</summary>
-
-Ja. Du kannst online ein kostenloses Probetraining buchen, einlösbar in allen Fitness First Clubs in Deutschland.
-
-</details>
-
-<details>
-<summary>Kann ich mit Fitness First in allen Clubs trainieren?</summary>
-
-Das hängt von deiner Mitgliedschaft ab. Mit BLACK kannst du in allen Clubs in Deutschland trainieren. Mit RED trainierst du in allen RED-Clubs, aber nicht in den BLACK-Clubs. Die RED Pure Clubs sind laut Fitness First ausgenommen. Österreichische Mitgliedschaften gelten nur in Österreich, deutsche nur in Deutschland. Mit einer Mitgliedschaft aus Gleisdorf, Vösendorf, Wien-Liesing, Wien-Floridsdorf oder Wien-Landstraße trainierst du in allen 12 Clubs in Österreich. Mit einer Mitgliedschaft aus Feldbach, Fürstenfeld, Graz-Webling, Hartberg, Lieboch, Oberwart oder Peggau nutzt du diese 7 Clubs. Ob ein Club RED oder BLACK ist, siehst du in der Clubliste weiter oben auf dieser Seite und bei Fitness First.
-
-</details>
-
-<details>
-<summary>Was ist der Unterschied zwischen RED und BLACK?</summary>
-
-Mit RED trainierst du in allen Clubs, die kein BLACK-Club sind. Mit BLACK trainierst du in allen Clubs. BLACK-Clubs haben größere Wellnessbereiche, oft mit Pool, und Extras wie Handtücher und Getränke.
-
-</details>
-
-<details>
 <summary>Gibt es bei Fitness First einen Studentenrabatt?</summary>
 
 Ja, für Studierende, Schüler:innen und Azubis bis einschließlich 25 Jahre: ein niedrigerer Wochenpreis und keine Anmeldegebühr.
-
-</details>
-
-<details>
-<summary>Kann ich meine Mitgliedschaft pausieren?</summary>
-
-Ja. Bei 24 Monaten Laufzeit pausierst du jederzeit kostenlos bis zu 12 Wochen. Die Pause beantragst du online. Mehr in [Fitness First kündigen](/de/fitness-first-kuendigen/).
-
-</details>
-
-<details>
-<summary>Wie kündige ich bei Fitness First?</summary>
-
-Vertragslaufzeit und Kündigungsfrist hängen von deiner Mitgliedschaft ab. Gekündigt wird online über das Kündigungsformular auf fitnessfirst.de. Mehr in [Fitness First kündigen](/de/fitness-first-kuendigen/).
-
-</details>
-
-<details>
-<summary>Kann ich in jedem Fitness First Club trainieren?</summary>
-
-Das hängt von deiner Mitgliedschaft ab: Je nach Mitgliedschaft trainierst du in allen oder in ausgewählten Clubs.
 
 </details>
 

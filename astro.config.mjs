@@ -104,6 +104,43 @@ function externeLinks() {
   return (tree) => walk(tree);
 }
 
+// Heeft een pagina meer dan 8 veelgestelde vragen, dan blijven de eerste 6 zichtbaar en
+// gaan de rest automatisch onder één knop "Meer vragen". Zet de belangrijkste vragen dus bovenaan.
+// Telt alleen losse <details> onder de laatste h2 (de vragenlijst), zonder class.
+function meerVragen() {
+  const ZICHTBAAR = 6, VANAF = 9;
+  const KOP = /^(Veelgestelde vragen|Häufige Fragen|Questions fréquentes|Preguntas frecuentes|Perguntas frequentes|Frequently asked questions)$/i;
+  const LABEL = { nl: 'Meer vragen', de: 'Weitere Fragen', fr: 'Plus de questions', es: 'Más preguntas', pt: 'Mais perguntas' };
+  const TAAL = { v: 'nl', h: 'de', q: 'fr', p: 'es', f: 'en' };
+  const tekst = (n) => n.type === 'text' ? n.value : (n.children ?? []).map(tekst).join('');
+  return (tree) => {
+    const kids = tree.children;
+    const kopIndex = kids.findIndex((n) => (n.type === 'element' && n.tagName === 'h2' && KOP.test(tekst(n).trim()))
+      || (n.type === 'raw' && /^<h2[^>]*>/.test(n.value) && KOP.test(n.value.replace(/<[^>]+>/g, '').trim())));
+    if (kopIndex < 0) return;
+    const kop = kids[kopIndex];
+    const titel = (kop.type === 'raw' ? kop.value.replace(/<[^>]+>/g, '') : tekst(kop)).trim();
+    const starts = []; let diepte = 0, eind = -1;
+    for (let i = kopIndex + 1; i < kids.length; i++) {
+      const n = kids[i];
+      if (n.type === 'element' && n.tagName === 'h2') break;
+      if (n.type !== 'raw') {
+        if (diepte === 0 && !(n.type === 'text' && !n.value.trim())) break;
+        continue;
+      }
+      if (diepte === 0 && !/^\s*<details(\s+open)?>/.test(n.value)) break;
+      const open = (n.value.match(/<details\b/g) ?? []).length, dicht = (n.value.match(/<\/details>/g) ?? []).length;
+      if (diepte === 0) starts.push(i);
+      diepte += open - dicht;
+      if (diepte === 0) eind = i;
+    }
+    if (starts.length < VANAF || diepte !== 0) return;
+    const label = titel.startsWith('Perguntas') ? LABEL.pt : LABEL[TAAL[titel[0].toLowerCase()]] ?? 'More questions';
+    kids.splice(eind + 1, 0, { type: 'raw', value: '</div></details>' });
+    kids.splice(starts[ZICHTBAAR], 0, { type: 'raw', value: `<details class="meer-vragen"><summary>${label} (${starts.length - ZICHTBAAR})</summary><div>` });
+  };
+}
+
 export default defineConfig({
   site: 'https://flexgymguide.com',
   trailingSlash: 'always',
@@ -112,5 +149,5 @@ export default defineConfig({
     filter: (url) => !url.includes('/contact/thanks/') && !zonderIndex.has(url),
     serialize: (item) => (lastmod.has(item.url) ? { ...item, lastmod: lastmod.get(item.url) } : item),
   })],
-  markdown: { rehypePlugins: [fitnessFirstActie, externeLinks, dubbeleIds] },
+  markdown: { rehypePlugins: [fitnessFirstActie, externeLinks, dubbeleIds, meerVragen] },
 });

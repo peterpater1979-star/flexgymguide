@@ -5,7 +5,7 @@ path: "/de/basic-fit/"
 description: "Basic-Fit in Deutschland: Comfort, Premium und Ultimate mit Jahresvertrag oder Flex. Preise pro 4 Wochen, Anmeldegebühr, Kündigung, Clubs in deiner Stadt."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Basic-Fit"
 kicker: "Anbieter: Fitnesskette"
 ---
@@ -146,6 +146,62 @@ Ja, mit Premium oder Ultimate trainierst du auch in den Basic-Fit-Clubs in den N
 <summary>Warum zahle ich 13-mal im Jahr?</summary>
 
 Basic-Fit bucht alle vier Wochen ab, nicht einmal pro Kalendermonat. Ein Jahr hat 52 Wochen, also 13 Zahlungen.
+
+</details>
+
+<details>
+<summary>Mein Studio war clever fit oder wellyou. Muss ich etwas tun?</summary>
+
+Nein. Basic-Fit überträgt deine Mitgliedschaft und informiert dich per E-Mail über jeden Schritt. Bis zur Umstellung gelten deine alten Bedingungen, danach kommst du mit der Basic-Fit App ins Studio. Ändert sich dein Beitrag, erfährst du das vorher. Achtung: Wechselst du später selbst die Mitgliedschaft, beginnt eine neue Laufzeit von 13 Zahlungen, also 52 Wochen.
+
+</details>
+
+<details>
+<summary>Kann ich Basic-Fit widerrufen?</summary>
+
+Ja, wenn du dich auf der Website angemeldet hast. Du hast dann 14 Tage Zeit und machst das per Formular auf der Website, über My Basic-Fit, per E-Mail oder per Brief. In der App geht es nicht. Für Anmeldungen direkt im Club nennen die AGB kein Widerrufsrecht.
+
+</details>
+
+<details>
+<summary>Was passiert, wenn meine Zahlung nicht klappt?</summary>
+
+Basic-Fit versucht die Abbuchung noch einmal. Zahlst du nicht, wird dein QR-Code gesperrt und du kommst nicht in den Club. Der offene Betrag bleibt fällig, und es können Inkassokosten dazukommen.
+
+</details>
+
+<details>
+<summary>Kann ich kündigen, wenn ich umziehe?</summary>
+
+Ja, wenn es im Umkreis von 15 km um deine neue Adresse keinen Basic-Fit gibt. Du brauchst einen Nachweis über den neuen Wohnsitz, der höchstens 3 Monate alt ist, und die Frist beträgt mindestens 4 Wochen.
+
+</details>
+
+<details>
+<summary>Was gilt, wenn ich krank oder verletzt bin?</summary>
+
+Kannst du dauerhaft nicht mehr trainieren, kündigst du mit einem ärztlichen Attest ohne Frist. Bei einer vorübergehenden Verletzung kannst du pausieren. Deine Laufzeit verschiebt sich dann um diese Zeit.
+
+</details>
+
+<details>
+<summary>Darf mein Freund unter 18 mitkommen?</summary>
+
+Ab 16 Jahren, mit schriftlicher Erlaubnis der Eltern und nur zusammen mit dir. Deine Begleitung meldet sich vorher an. Jemanden mitbringen kannst du mit Premium oder Ultimate.
+
+</details>
+
+<details>
+<summary>Was ist, wenn mein Club schließt?</summary>
+
+Schließt dein Club endgültig und gibt es im Umkreis von 5 km keinen Ersatz, kannst du kostenlos und ohne Frist kündigen. Bei einer vorübergehenden Schließung bekommst du kein Geld zurück.
+
+</details>
+
+<details>
+<summary>Darf Basic-Fit den Preis erhöhen?</summary>
+
+Nach der Mindestlaufzeit ja. Basic-Fit informiert dich 2 Monate vorher schriftlich, und du kannst dann mit der normalen Frist kündigen. Eine höhere Mehrwertsteuer darf Basic-Fit auch schon früher weitergeben.
 
 </details>
 

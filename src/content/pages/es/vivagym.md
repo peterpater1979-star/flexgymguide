@@ -46,7 +46,7 @@ VivaGym es una cadena de gimnasios española con más de 240 clubes en España y
 
 **Otro ejemplo:** en Barcelona Universitat pagas ONE 31,90 €, FLEX 34,90 € (los 3 clubes de la zona) y PRIME 37,90 € (312 clubes en España y Portugal), con la misma matrícula de 29 € (diciembre de 2026).
 
-- **Cuota con permanencia:** algunos clubes ofrecen una cuota con 12 meses de permanencia, a un precio mensual más bajo y a menudo con descuento en la matrícula. Solo se paga con tarjeta. Si te das de baja antes, pagas 40 €. Durante esos 12 meses el precio no sube.
+- **Cuota con permanencia:** algunos clubes ofrecen una cuota con 12 o 14 meses de permanencia, a un precio mensual más bajo y a menudo con descuento en la matrícula. Solo se paga con tarjeta. Si te das de baja antes, pagas 40 €. Durante la permanencia el precio no sube.
 - **Seguro de accidentes:** obligatorio en todos los clubes de Cataluña y, para altas desde el 13 de febrero de 2026, en Príncipe de Vergara, Alberto Aguilera, Cuzco, Las Rosas y El Retiro (Madrid) y en Nuredduna y Son Fuster (Mallorca). Cuesta 7 € al año, se cobra en enero; si te apuntas a partir de julio, 1 € menos cada mes. En los demás clubes es opcional.
 - **Pasaportes:** con Pasaporte Canarias entras también en los clubes de Canarias; con Pasaporte 200, si tu PRIME no incluye todos los clubes. Ambos cuestan un extra al mes.
 
@@ -162,7 +162,7 @@ Ideal si te gusta variar y entrenas de una a tres veces por semana. Cancelas cua
 <details open>
 <summary>¿VivaGym tiene permanencia?</summary>
 
-No. Las cuotas ONE, FLEX y PRIME son sin permanencia. Algunos clubes ofrecen también una cuota más barata con 12 meses de permanencia; si la dejas antes, pagas 40 €.
+No. Las cuotas ONE, FLEX y PRIME son sin permanencia. Algunos clubes ofrecen también una cuota más barata con 12 o 14 meses de permanencia; si la dejas antes, pagas 40 €.
 
 </details>
 
@@ -184,6 +184,20 @@ En el club Madrid Príncipe de Vergara: ONE 32,90 €, FLEX 35,90 € y PRIME 37
 <summary>¿Puedo entrenar en Portugal con VivaGym?</summary>
 
 Sí, con PRIME. En Portugal, VivaGym tiene más de 40 clubes, antes llamados Fitness Hut.
+
+</details>
+
+<details>
+<summary>¿Puedo cambiar de ONE a PRIME, o al revés?</summary>
+
+Sí, en el área de clientes. Si subes de cuota, pagas la diferencia en ese momento. Si bajas, pierdes las ventajas enseguida, no te devuelven la diferencia y pagas un gasto administrativo. Por eso conviene bajar de cuota cerca del final del mes.
+
+</details>
+
+<details>
+<summary>¿Dónde descargo mis facturas de VivaGym?</summary>
+
+En el área de clientes: entra en Mi perfil, abre Documentos y elige Facturas.
 
 </details>
 

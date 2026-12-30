@@ -183,6 +183,55 @@ En la recepción de tu centro o por correo electrónico al centro. El plazo de p
 
 </details>
 
+<details>
+<summary>¿Con cuánta antelación reservo una clase en GOfit?</summary>
+
+49 horas antes, en la web o en la app My GOfit. Puedes reservar 2 clases al día y tener 6 en total. Si quedan plazas, también puedes entrar sin reserva.
+
+</details>
+
+<details>
+<summary>¿Qué pasa si reservo una clase y no voy?</summary>
+
+No puedes reservar por internet durante 3 días. Pasa lo mismo si llegas tarde o no usas tu llave. Para evitarlo, cancela como muy tarde 45 minutos antes.
+
+</details>
+
+<details>
+<summary>¿Puedo ir un día antes de apuntarme?</summary>
+
+Pregunta en tu centro: un asesor te informa y te enseña las opciones. Confirma antes el precio, el horario y si tienes parking.
+
+</details>
+
+<details>
+<summary>¿Para qué sirve la llave de GOfit?</summary>
+
+Con ella pasas los tornos, cierras tu taquilla, usas el parking y confirmas que has ido a clase. La pagas al apuntarte, junto con la matrícula y el primer mes.
+
+</details>
+
+<details>
+<summary>¿Qué necesito para la piscina y el spa?</summary>
+
+Gorro, bañador y chanclas son obligatorios en la piscina; las gafas no. Para la sauna y el baño turco llevas bañador y toalla, y te duchas antes. Son mixtos.
+
+</details>
+
+<details>
+<summary>¿Hay algo para los niños mientras entreno?</summary>
+
+Sí, DIVER fit: un espacio infantil gratis durante 2 horas. Abre los viernes por la tarde (en Vallehermoso no) y los sábados y domingos por la mañana. Mira el horario de tu centro.
+
+</details>
+
+<details>
+<summary>¿Pueden ir los menores de 16 años a GOfit?</summary>
+
+A la sala fitness y a las clases normales, no: la edad mínima es de 16 años. Sí hay cursos para niños, por ejemplo de natación, si se inscriben junto con un adulto.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="https://go-fit.es/">Ir a la web de GOfit</a>
 </div>

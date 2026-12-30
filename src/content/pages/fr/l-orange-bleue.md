@@ -159,18 +159,18 @@ Toutes les salles sont sur [lorangebleue.fr](https://www.lorangebleue.fr/nos-sal
 
 - **Pendant l’engagement** : tu restes engagé jusqu’à la fin de la période d’un ou deux ans. Tu peux partir plus tôt avec un certificat médical (arrêt définitif du sport, daté de moins de 30 jours), ou si tu es muté à plus de 20 km d’une salle L’Orange bleue. Le préavis est alors de 4 semaines.
 - **Après l’engagement** : ton abonnement continue tout seul, sans nouvel engagement. Tu résilies quand tu veux, avec un préavis de 4 semaines. Tu peux déjà envoyer ta résiliation avant la fin de l’engagement : elle prend effet à la fin de la période.
-- **Comment** : par lettre recommandée avec accusé de réception, à l’adresse de ta salle.
+- **Comment** : en ligne, avec le lien « Résiliation » en bas du site lorangebleue.fr, ou par lettre recommandée avec accusé de réception à l’adresse de ta salle.
 - **Pas de délai de rétractation** si tu t’inscris en salle.
 
-<p class="klein">La FAQ de L’Orange bleue parle encore d’un préavis de 2 mois, alors que les CGV (juillet 2026) disent 4 semaines. Ce qui compte, c’est ton contrat : vérifie le préavis indiqué dessus.</p>
+<p class="klein">La FAQ de L’Orange bleue parle encore d’un préavis de 2 mois, alors que les CGV (décembre 2026) disent 4 semaines. Ce qui compte, c’est ton contrat : vérifie le préavis indiqué dessus.</p>
 
 <h3>Comment résilier</h3>
 
 1. **Vérifie la fin de ton engagement.** START et BOOST t’engagent pour un an, PRIME pour deux ans.
-2. **Envoie une lettre recommandée avec accusé de réception** à l’adresse de ta salle. Tu peux déjà l’envoyer avant la fin de l’engagement.
+2. **Envoie ta demande** en ligne (lien « Résiliation » en bas du site) ou par lettre recommandée avec accusé de réception à l’adresse de ta salle. Tu peux déjà l’envoyer avant la fin de l’engagement.
 3. **Compte le préavis.** Il est de 4 semaines selon les CGV.
 4. **Rends ta carte Pulp’** le lendemain de ton dernier jour, sinon on te facture 15 €.
-5. **Garde l’accusé de réception** jusqu’au dernier prélèvement.
+5. **Garde la confirmation** ou l’accusé de réception jusqu’au dernier prélèvement.
 
 <h3>Avant de résilier</h3>
 
@@ -234,9 +234,16 @@ START coûte 35 €, BOOST et PRIME 45 € toutes les 4 semaines, plus 60 € de
 </details>
 
 <details>
-<summary>Quelle différence entre BOOST et PRIME ?</summary>
+<summary>Peut-on résilier L’Orange bleue en ligne ?</summary>
 
-Le prix est le même, 45 € toutes les 4 semaines. PRIME t’engage pour deux ans au lieu d’un, mais tu as des programmes personnalisés illimités, 4 bilans forme par an au lieu d’un, et tu peux faire une pause de 4 semaines. Avec BOOST, tu peux inviter un ami une fois par mois.
+Oui, avec le lien « Résiliation » en bas du site lorangebleue.fr. Selon les CGV, c’est gratuit et possible même si tu as signé ton contrat en salle. Ta salle doit te confirmer par écrit qu’elle a reçu ta demande et t’indiquer la date de fin du contrat. Garde ce message.
+
+</details>
+
+<details>
+<summary>L’abonnement s’arrête-t-il tout seul à la fin de l’engagement ?</summary>
+
+Non. Après un ou deux ans, il continue sans nouvelle période d’engagement, et les prélèvements aussi. Tu peux alors résilier quand tu veux, avec un préavis de 4 semaines selon les CGV. Si tu veux partir dès la fin de l’engagement, envoie ta demande à l’avance.
 
 </details>
 
@@ -251,6 +258,13 @@ Oui. Sur présentation de ta carte étudiante, tu as jusqu’à 5 € de réduct
 <summary>Puis-je essayer L’Orange bleue gratuitement ?</summary>
 
 Oui. Choisis ta salle sur [Nos salles](https://www.lorangebleue.fr/nos-salles/) et réserve une séance d’essai gratuite et sans engagement sur la page de la salle.
+
+</details>
+
+<details>
+<summary>Quelle différence entre BOOST et PRIME ?</summary>
+
+Le prix est le même, 45 € toutes les 4 semaines. PRIME t’engage pour deux ans au lieu d’un, mais tu as des programmes personnalisés illimités, 4 bilans forme par an au lieu d’un, et tu peux faire une pause de 4 semaines. Avec BOOST, tu peux inviter un ami une fois par mois.
 
 </details>
 
@@ -279,6 +293,20 @@ Avec PRIME, une pause de 4 semaines est prévue. Avec un certificat médical, tu
 <summary>À partir de quel âge peut-on s’inscrire ?</summary>
 
 Les mineurs peuvent s’inscrire avec une autorisation parentale et un certificat médical. Ils doivent toujours être accompagnés d’un adulte dans la salle, et le libre accès sans coach leur est interdit.
+
+</details>
+
+<details>
+<summary>Puis-je résilier si je déménage ?</summary>
+
+Pendant l’engagement, un simple déménagement ne suffit pas. Les CGV acceptent une mutation professionnelle à plus de 20 km d’une salle L’Orange bleue, avec un justificatif de moins de 30 jours et un préavis de 4 semaines. Sinon, ta salle peut transférer gratuitement ton dossier vers la salle participante la plus proche de ton nouveau logement.
+
+</details>
+
+<details>
+<summary>Que se passe-t-il si un prélèvement est rejeté ?</summary>
+
+Ta salle peut suspendre ton accès jusqu’au paiement, et des pénalités de retard s’ajoutent. Ton contrat ne s’arrête pas pour autant : bloquer les prélèvements ne remplace pas une résiliation. Contacte vite ta salle pour régulariser.
 
 </details>
 

@@ -239,6 +239,55 @@ In allen klassischen EASYFITNESS-Studios in Deutschland, ja. Die Studios von The
 </details>
 
 <details>
+<summary>Verlängert sich mein Vertrag bei EASYFITNESS automatisch?</summary>
+
+Ja. Kündigst du nicht spätestens einen Monat vor dem Ende, läuft er auf unbestimmte Zeit weiter. Danach kannst du mit einem Monat Frist kündigen.
+
+</details>
+
+<details>
+<summary>Kann ich meinen Vertrag widerrufen, wenn ich im Studio unterschrieben habe?</summary>
+
+Verlass dich nicht darauf. Die 14 Tage Widerruf gelten für Verträge, die du online abschließt. Willst du erst testen, buch vorher eine Tageskarte oder ein Probetraining.
+
+</details>
+
+<details>
+<summary>Kann ich meine Mitgliedschaft pausieren?</summary>
+
+Oft ja, zum Beispiel bei Krankheit oder Schwangerschaft. EASYFITNESS nennt das Kulanz: Dein Studio entscheidet. Frag früh nach und lass dir die Pause schriftlich bestätigen.
+
+</details>
+
+<details>
+<summary>Ab welchem Alter kann ich bei EASYFITNESS trainieren?</summary>
+
+Ab 14 Jahren mit Zustimmung der Eltern, Ausnahmen sind möglich. Bis 18 brauchst du immer das Einverständnis eines Erziehungsberechtigten.
+
+</details>
+
+<details>
+<summary>Ich habe meinen Transponder oder QR-Code verloren. Was nun?</summary>
+
+Sag sofort dem Team im Studio Bescheid oder schreib eine E-Mail, dann bekommst du Ersatz. Deinen Zugang darfst du nicht weitergeben, auch nicht an Freunde.
+
+</details>
+
+<details>
+<summary>Was ist ein Smart Gym?</summary>
+
+Ein kleines, automatisiertes Studio ohne Personal. Du kommst mit Transponder oder QR-Code hinein, und Kameras überwachen das Studio. Bei Problemen schreibst du dem Studio eine E-Mail.
+
+</details>
+
+<details>
+<summary>Was muss ich zum Training mitbringen?</summary>
+
+Sportkleidung, Sportschuhe, ein Handtuch und ein eigenes Schloss für den Spind. Handtücher werden nicht verliehen, du kannst sie aber am Empfang kaufen. Duschen ist kostenlos.
+
+</details>
+
+<details>
 <summary>Ist EASYFITNESS auf ClassPass?</summary>
 
 Einige Studios ja, zum Beispiel in Brandenburg an der Havel, Hamburg-Rahlstedt, Hannover, Heppenheim (Bergstraße) und Mörfelden-Walldorf. Welche Studios gerade mitmachen, siehst du in der ClassPass-App.
