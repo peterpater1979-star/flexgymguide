@@ -39,7 +39,7 @@ Zeg je niet op, dan blijven de kosten doorlopen, ook als je niet meer komt train
 - **Contract van 2 jaar.** Na minimaal één jaar kun je onder voorwaarden stoppen of overstappen naar een contract van 1 jaar. Je betaalt dan wel het verschil bij tussen de lagere prijs van je langere contract en de prijs die je anders had betaald, plus eventuele acties zoals gratis maanden.
 - **Flex.** Maandelijks opzegbaar. Flex is duurder per 4 weken, maar je zit nergens aan vast.
 - **Eerder stoppen binnen je contract** kan alleen als je de resterende maanden in één keer betaalt.
-- **Spijt na inschrijving?** Binnen 14 dagen zeg je kosteloos op. Heb je in die tijd vaker dan één keer getraind, dan betaal je één periode tegen het Flex-tarief, of de prijs van dagpassen als dat goedkoper is. Acties vervallen dan.
+- **Spijt na inschrijving?** Binnen 14 dagen zeg je kosteloos op. Heb je in die tijd al getraind, dan betaal je één periode tegen het Flex-tarief, of de prijs van dagpassen als dat goedkoper is. Acties vervallen dan.
 
 <h2 id="bevriezen">Liever pauzeren?</h2>
 
@@ -103,7 +103,21 @@ Trainmore noemt drie redenen: je opzegtermijn van 1 maand loopt nog, je eerste c
 <details>
 <summary>Hoe zeg ik binnen de 14 dagen bedenktijd op?</summary>
 
-In de app: ga naar Studio, Self Service, Contractgegevens en kies je lidmaatschap. Zeg op en kies de 14 dagen bedenktijd als reden. Ben je nog niet of één keer geweest, dan kost het niets. Vanaf je tweede bezoek betaal je voor je trainingen.
+In de app: ga naar Studio, Self Service, Contractgegevens en kies je lidmaatschap. Zeg op en kies de 14 dagen bedenktijd als reden. Heb je nog niet getraind, dan kost het niets. Heb je al wel getraind, dan betaal je één periode tegen het Flex-tarief, of dagpassen als dat goedkoper is.
+
+</details>
+
+<details>
+<summary>Heb ik ook bedenktijd als ik telefonisch of in de club lid ben geworden?</summary>
+
+Ja. Volgens de voorwaarden van Trainmore kun je een membership binnen 14 dagen na de registratiedatum annuleren. Ze maken geen verschil tussen online, telefonisch of in de club afsluiten. De registratiedatum staat in de bevestiging die je na je inschrijving krijgt.
+
+</details>
+
+<details>
+<summary>Is mijn membership opgezegd als ik de incasso stop of terugdraai?</summary>
+
+Nee. Opzeggen kan alleen online, via de app of de contactpagina. Draai je een betaling terug, dan kan Trainmore de kosten daarvan aan jou doorrekenen. Blijft er een bedrag openstaan, dan komen er incassokosten bij en kan Trainmore een incassobureau inschakelen en je de toegang weigeren.
 
 </details>
 

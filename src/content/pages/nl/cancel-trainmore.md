@@ -40,7 +40,7 @@ If you don't cancel, you keep paying, even if you no longer go. Leaving the Neth
 - **2-year contract.** After at least one year you can, under conditions, stop or switch to a 1-year contract. You then pay the difference between the lower price of your longer contract and the price you would otherwise have paid, plus any promotions such as free months.
 - **Flex.** Cancel monthly. Flex costs more per 4 weeks, but you're not tied down.
 - **Stopping earlier within your contract** is only possible by paying the remaining months in one go.
-- **Changed your mind after signing up?** Within 14 days you can cancel free of charge. If you have trained more than once in that time, you pay one period at the Flex rate, or the price of day passes if that is cheaper. Promotions then lapse.
+- **Changed your mind after signing up?** Within 14 days you can cancel free of charge. If you have already trained in that time, you pay one period at the Flex rate, or the price of day passes if that is cheaper. Promotions then lapse.
 
 <h2 id="freeze">Rather take a break?</h2>
 
@@ -104,7 +104,21 @@ Trainmore gives three reasons: your one-month notice period is still running, yo
 <details>
 <summary>How do I cancel within the 14-day cooling-off period?</summary>
 
-In the app: go to Studio, Self Service, Contract Data and choose your membership. Cancel and select the 14-day cooling-off period as the reason. If you haven't been yet, or only once, it is free. From your second visit you pay for your workouts.
+In the app: go to Studio, Self Service, Contract Data and choose your membership. Cancel and select the 14-day cooling-off period as the reason. If you haven't trained yet, it is free. If you have, you pay one period at the Flex rate, or day passes if that is cheaper.
+
+</details>
+
+<details>
+<summary>Do I also get a cooling-off period if I signed up by phone or at the club?</summary>
+
+Yes. Under Trainmore's terms you can cancel a membership within 14 days of the registration date. They make no distinction between signing up online, by phone or at the club. You find the registration date in the confirmation you get after signing up.
+
+</details>
+
+<details>
+<summary>Is my membership cancelled if I stop or reverse the direct debit?</summary>
+
+No. You can only cancel online, in the app or through the contact page. If you reverse a payment, Trainmore can pass on the costs to you. If an amount stays unpaid, collection costs are added, and Trainmore can hand the case to a collection agency and refuse you access.
 
 </details>
 
