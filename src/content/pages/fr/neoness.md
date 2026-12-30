@@ -82,7 +82,7 @@ Le club est au 4/6 passage Louis-Philippe (11e), à côté de la place de la Bas
 - **Changer de formule :** pendant ton engagement, tu peux passer à une formule plus chère ; la durée qui reste est reprise. Pour une formule moins chère, tu attends la fin de ton engagement. Le changement se fait à l’accueil d’un club.
 - **Après l’engagement :** ton abonnement continue par mois ou par périodes de 4 semaines. Sans engagement, ou après ton engagement, tu changes ou tu arrêtes avec un préavis de 4 semaines.
 - **Comment résilier :** par lettre recommandée à ton club ou via le formulaire de résiliation sur le site de Neoness. Une demande en ligne ne met pas fin à ton engagement en cours.
-- **Arrêter pendant l’engagement :** possible si tu déménages à plus de 30 km d’un club, avec un justificatif de domicile récent à ton nom. Tu envoies ta demande en recommandé au club ou via le formulaire de résiliation sur le site.
+- **Arrêter pendant l’engagement :** possible si tu déménages à plus de 30 km d’un club, avec un justificatif de domicile récent à ton nom, ou en cas de licenciement, avec un justificatif. Tu envoies ta demande en recommandé au club ou via le formulaire de résiliation sur le site.
 
 <h2 id="resilier">Comment résilier</h2>
 
@@ -149,6 +149,41 @@ Avec engagement, Access coûte 29,99 € et Prime 34,99 € toutes les 4 semaine
 <summary>Peut-on aller dans les salles Keepcool avec Neoness ?</summary>
 
 Oui. Les trois formules (Access, Prime et Platinum) donnent accès à environ 270 clubs du réseau Neoness et Keepcool. Tu entres avec le badge virtuel dans l’appli, et cela marche aussi dans l’autre sens : un abonné Keepcool peut venir chez Neoness. Lis [Tout sur Keepcool](/fr/keepcool/).
+
+</details>
+
+<details>
+<summary>Puis-je arrêter Neoness avant la fin de mon engagement ?</summary>
+
+Oui, dans deux cas selon Neoness : un déménagement à plus de 30 km des clubs ou un licenciement. Joins un justificatif et envoie ta demande par lettre recommandée au club ou avec le formulaire en ligne.
+
+</details>
+
+<details>
+<summary>Que faire si j’ai perdu ma carte Neoness ?</summary>
+
+Demande une nouvelle carte à l’accueil de ton club : elle est payante. Tu peux aussi entrer avec la carte dématérialisée dans l’appli Neoness.
+
+</details>
+
+<details>
+<summary>Dois-je apporter quelque chose pour nettoyer les machines ?</summary>
+
+Oui, une microfibre. Elle remplace le papier dans les clubs, et tu l’apportes à chaque séance. Tu peux aussi en acheter une sur place.
+
+</details>
+
+<details>
+<summary>Comment réserver un cours collectif chez Neoness ?</summary>
+
+Dans l’appli Neoness, jusqu’à une semaine à l’avance. Tu y vois aussi le planning de tes clubs favoris.
+
+</details>
+
+<details>
+<summary>À partir de quel âge peut-on s’inscrire chez Neoness ?</summary>
+
+À partir de 16 ans. Jusqu’à 18 ans, un adulte doit t’accompagner pour l’inscription.
 
 </details>
 

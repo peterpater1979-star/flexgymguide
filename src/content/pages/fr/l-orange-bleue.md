@@ -234,9 +234,16 @@ START coûte 35 €, BOOST et PRIME 45 € toutes les 4 semaines, plus 60 € de
 </details>
 
 <details>
-<summary>Quelle différence entre BOOST et PRIME ?</summary>
+<summary>Peut-on résilier L’Orange bleue en ligne ?</summary>
 
-Le prix est le même, 45 € toutes les 4 semaines. PRIME t’engage pour deux ans au lieu d’un, mais tu as des programmes personnalisés illimités, 4 bilans forme par an au lieu d’un, et tu peux faire une pause de 4 semaines. Avec BOOST, tu peux inviter un ami une fois par mois.
+Oui, avec le lien « Résiliation » en bas du site lorangebleue.fr. Selon les CGV, c’est gratuit et possible même si tu as signé ton contrat en salle. Ta salle doit te confirmer par écrit qu’elle a reçu ta demande et t’indiquer la date de fin du contrat. Garde ce message.
+
+</details>
+
+<details>
+<summary>L’abonnement s’arrête-t-il tout seul à la fin de l’engagement ?</summary>
+
+Non. Après un ou deux ans, il continue sans nouvelle période d’engagement, et les prélèvements aussi. Tu peux alors résilier quand tu veux, avec un préavis de 4 semaines selon les CGV. Si tu veux partir dès la fin de l’engagement, envoie ta demande à l’avance.
 
 </details>
 
@@ -251,6 +258,13 @@ Oui. Sur présentation de ta carte étudiante, tu as jusqu’à 5 € de réduct
 <summary>Puis-je essayer L’Orange bleue gratuitement ?</summary>
 
 Oui. Choisis ta salle sur [Nos salles](https://www.lorangebleue.fr/nos-salles/) et réserve une séance d’essai gratuite et sans engagement sur la page de la salle.
+
+</details>
+
+<details>
+<summary>Quelle différence entre BOOST et PRIME ?</summary>
+
+Le prix est le même, 45 € toutes les 4 semaines. PRIME t’engage pour deux ans au lieu d’un, mais tu as des programmes personnalisés illimités, 4 bilans forme par an au lieu d’un, et tu peux faire une pause de 4 semaines. Avec BOOST, tu peux inviter un ami une fois par mois.
 
 </details>
 
@@ -283,27 +297,6 @@ Les mineurs peuvent s’inscrire avec une autorisation parentale et un certifica
 </details>
 
 <details>
-<summary>L’Orange bleue est-il sur ClassPass ?</summary>
-
-Certaines salles L’Orange bleue sont sur ClassPass, par exemple à Gournay-sur-Marne, Plaisir, Englos (près de Lille), Bouguenais (près de Nantes), Mâcon et Montceau-les-Mines. Les salles qui participent en ce moment sont dans l’app ClassPass.
-
-</details>
-
-<details>
-<summary>L’abonnement s’arrête-t-il tout seul à la fin de l’engagement ?</summary>
-
-Non. Après un ou deux ans, il continue sans nouvelle période d’engagement, et les prélèvements aussi. Tu peux alors résilier quand tu veux, avec un préavis de 4 semaines selon les CGV. Si tu veux partir dès la fin de l’engagement, envoie ta demande à l’avance.
-
-</details>
-
-<details>
-<summary>Peut-on résilier L’Orange bleue en ligne ?</summary>
-
-Oui, avec le lien « Résiliation » en bas du site lorangebleue.fr. Selon les CGV, c’est gratuit et possible même si tu as signé ton contrat en salle. Ta salle doit te confirmer par écrit qu’elle a reçu ta demande et t’indiquer la date de fin du contrat. Garde ce message.
-
-</details>
-
-<details>
 <summary>Puis-je résilier si je déménage ?</summary>
 
 Pendant l’engagement, un simple déménagement ne suffit pas. Les CGV acceptent une mutation professionnelle à plus de 20 km d’une salle L’Orange bleue, avec un justificatif de moins de 30 jours et un préavis de 4 semaines. Sinon, ta salle peut transférer gratuitement ton dossier vers la salle participante la plus proche de ton nouveau logement.
@@ -314,6 +307,13 @@ Pendant l’engagement, un simple déménagement ne suffit pas. Les CGV accepten
 <summary>Que se passe-t-il si un prélèvement est rejeté ?</summary>
 
 Ta salle peut suspendre ton accès jusqu’au paiement, et des pénalités de retard s’ajoutent. Ton contrat ne s’arrête pas pour autant : bloquer les prélèvements ne remplace pas une résiliation. Contacte vite ta salle pour régulariser.
+
+</details>
+
+<details>
+<summary>L’Orange bleue est-il sur ClassPass ?</summary>
+
+Certaines salles L’Orange bleue sont sur ClassPass, par exemple à Gournay-sur-Marne, Plaisir, Englos (près de Lille), Bouguenais (près de Nantes), Mâcon et Montceau-les-Mines. Les salles qui participent en ce moment sont dans l’app ClassPass.
 
 </details>
 

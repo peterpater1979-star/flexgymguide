@@ -340,6 +340,55 @@ Oui. Keepcool et Neoness font partie du même réseau, et ton abonnement te donn
 </details>
 
 <details>
+<summary>Que se passe-t-il si mon prélèvement est rejeté ?</summary>
+
+Ton accès est suspendu jusqu’au paiement. Tu as 7 jours pour régulariser auprès de ta salle, à partir du moment où ta banque t’informe du rejet. Tu changes de banque ? Donne ton nouveau RIB à un coach ou modifie-le dans ton espace adhérent.
+
+</details>
+
+<details>
+<summary>Y a-t-il un tarif étudiant chez Keepcool ?</summary>
+
+Oui. Avec un justificatif, tu as une réduction sur chaque échéance. Il existe aussi une réduction pour les membres d’un même foyer, sur les formules avec engagement. Elle ne se cumule pas avec une autre réduction.
+
+</details>
+
+<details>
+<summary>Puis-je m’entraîner chez Keepcool sans coach ?</summary>
+
+Oui, si tu es majeur. Remplis d’abord le formulaire de santé. En libre accès, vous devez être au moins deux dans la salle, et certaines zones peuvent être fermées. Les horaires des coachs sont sur la page de ta salle.
+
+</details>
+
+<details>
+<summary>Puis-je résilier Keepcool si je déménage ?</summary>
+
+Oui, si ton nouveau logement est à plus de 30 km d’une salle participante. Envoie le justificatif dans la semaine. S’il y a une salle du réseau plus près, tu peux continuer à t’y entraîner.
+
+</details>
+
+<details>
+<summary>Comment réserver un Small Group ?</summary>
+
+Dans l’appli ou par téléphone à ta salle. Les réservations ouvrent 10 jours à l’avance. Avec Prime, tu peux réserver dans toutes les salles du réseau. Annule ta place si tu ne peux pas venir.
+
+</details>
+
+<details>
+<summary>Puis-je annuler ma résiliation ?</summary>
+
+Oui, si tu contactes ta salle avant la date de fin de ton abonnement.
+
+</details>
+
+<details>
+<summary>Puis-je changer d’avis après mon inscription ?</summary>
+
+Seulement si tu t’es inscrit sur le site de Keepcool : tu as alors 14 jours pour te rétracter. Pour une inscription en salle, ce droit ne s’applique pas.
+
+</details>
+
+<details>
 <summary>Keepcool est-il sur ClassPass ?</summary>
 
 Certaines salles Keepcool sont sur ClassPass, par exemple à Puteaux, à Marseille (5e et Rabatau) et à Plan de Campagne. Les salles qui participent en ce moment sont dans l’app ClassPass. Lis [Tout sur ClassPass](/fr/classpass/).

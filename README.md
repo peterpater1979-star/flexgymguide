@@ -17,7 +17,7 @@ npm run check    # na de build: controleert interne links, ankers en /go/-links
 - `lang` (nl, de, en) bepaalt de taal van de pagina, de advertentiemelding en de footer. `land` bepaalt welk landmenu oplicht.
 - `draft: true` = concept: de pagina wordt niet gebouwd. Nieuwe pagina's gaan via een pull request; Netlify maakt daar een voorbeeldlink van. Pas na de merge staat de pagina live.
 - Plaatshouders zoals `[PRIJS]`, `[AANTAL]`, `[AUTEUR]` en `[DATUM]` blijven staan tot de cijfers gecontroleerd zijn.
-- Bouwstenen in de tekst (HTML in Markdown): `<div class="kolommen">` met `<div class="kolom">` of `kolom kaart`, `<div class="aanbieder">`, `<div class="knoppen">` met `<a class="knop knop-affiliate">` of `knop knop-rand`, `<p class="kicker">`, `<p class="klein">`, en `<details>` voor veelgestelde vragen.
+- Bouwstenen in de tekst (HTML in Markdown): `<div class="kolommen">` met `<div class="kolom">` of `kolom kaart`, `<div class="aanbieder">`, `<div class="knoppen">` met `<a class="knop knop-affiliate">` of `knop knop-rand`, `<p class="kicker">`, `<p class="klein">`, en `<details>` voor veelgestelde vragen. Bij meer dan 8 vragen gaan vraag 7 en verder automatisch onder een knop "Meer vragen" (`meerVragen` in `astro.config.mjs`), dus zet de belangrijkste vragen bovenaan.
 - Menu: `src/data/menu.json`. Vaste teksten per taal (advertentiemelding, footer): `src/data/teksten.ts`.
 
 ## Affiliatelinks (/go/)

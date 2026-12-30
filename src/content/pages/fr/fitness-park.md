@@ -5,7 +5,7 @@ path: "/fr/fitness-park/"
 description: "Tarifs Fitness Park : Classic 40 €, Access+ 55 €, Ultimate 60 € toutes les 4 semaines sans engagement, 10 € de moins avec. Frais d’adhésion et clubs."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Fitness Park"
 kicker: "Fournisseur : salle de sport"
 ---
@@ -161,6 +161,48 @@ Sans engagement : Classic 40 €, Access+ 55 € ou Ultimate 60 € toutes les 4
 <summary>Fitness Park est-il ouvert 24h/24 ?</summary>
 
 Certains clubs, oui. Les autres sont ouverts 7j/7 de 6h à 23h.
+
+</details>
+
+<details>
+<summary>Pourquoi suis-je encore prélevé après ma résiliation ?</summary>
+
+À cause du préavis. Ta résiliation prend effet 4 semaines après le prochain prélèvement, et une période de 4 semaines commencée reste due en entier. Un dernier prélèvement est donc normal. S’il y en a d’autres après la date de fin, contacte ton club avec ta confirmation.
+
+</details>
+
+<details>
+<summary>Puis-je changer de formule Fitness Park ?</summary>
+
+Oui. Pour une formule plus chère, tu paies tout de suite un supplément pour les jours qui restent. Pour une formule moins chère, le changement commence à la fin de ta période de 4 semaines en cours. Ce qui est déjà payé n’est pas remboursé.
+
+</details>
+
+<details>
+<summary>Puis-je suivre des cours dans un autre club Fitness Park ?</summary>
+
+Tu peux t’entraîner dans les autres clubs, mais tu réserves les cours collectifs seulement dans ton club de rattachement. Si tu déménages, tu peux demander un nouveau club de rattachement.
+
+</details>
+
+<details>
+<summary>Que se passe-t-il si un prélèvement est rejeté ?</summary>
+
+Fitness Park facture des frais pour chaque prélèvement rejeté et peut suspendre ta carte jusqu’au paiement. Si tu ne régularises pas, le club peut résilier ton contrat.
+
+</details>
+
+<details>
+<summary>Que devient mon abonnement si mon club ferme ?</summary>
+
+Si ton club ferme définitivement, ton abonnement peut être transféré vers un autre club Fitness Park.
+
+</details>
+
+<details>
+<summary>À partir de quel âge peut-on s’inscrire chez Fitness Park ?</summary>
+
+À partir de 16 ans. Si tu es mineur, il faut une autorisation parentale signée.
 
 </details>
 

@@ -136,16 +136,23 @@ Met City One train je in één club. Met City Plus train je ook in andere clubs.
 </details>
 
 <details>
-<summary>Waar is Fit For Free gebleven?</summary>
+<summary>Kan ik SportCity maandelijks opzeggen?</summary>
 
-Die naam bestaat niet meer: de keten valt nu onder SportCity.
+Ja, met Flex. Je zegt op met een maand opzegtermijn. Flex is wel duurder per 4 weken dan een contract.
 
 </details>
 
 <details>
-<summary>Kan ik SportCity maandelijks opzeggen?</summary>
+<summary>Stopt mijn contract vanzelf na 1 of 2 jaar?</summary>
 
-Ja, met Flex. Je zegt op met een maand opzegtermijn. Flex is wel duurder per 4 weken dan een contract.
+Nee. Na je looptijd vervalt je korting en gaat je lidmaatschap automatisch over in Flex. Je betaalt dan de hogere Flex-prijs van jouw club en kunt elke maand opzeggen. Wil je stoppen aan het einde van je looptijd, zeg dan uiterlijk een maand van tevoren op. Lees [SportCity opzeggen](/nl/sportcity-opzeggen/).
+
+</details>
+
+<details>
+<summary>Wat kost SportCity per jaar, en hoeveel duurder is Flex?</summary>
+
+Dat hangt van club en looptijd af. In Amsterdam Lijnbaansgracht kost City One ongeveer € 442 per jaar met een contract van 2 jaar en € 559 met Flex. Flex is daar dus ongeveer € 117 per jaar duurder. Bij Flex komt ook het inschrijfgeld, normaal € 9,99. Zie [wat je in een jaar betaalt](#jaarkosten).
 
 </details>
 
@@ -157,51 +164,24 @@ Ja, bij de club kun je een dagpas aanvragen. Schrijf je je in, dan heb je 14 dag
 </details>
 
 <details>
+<summary>Heeft SportCity een sauna, en mag ik er met elk abonnement in?</summary>
+
+Dat verschilt per club. In Alkmaar hebben de clubs aan de Bergerweg en de Vondelstraat een sauna. Met City One train je alleen in je eigen club. Met City Plus mag je ook naar clubs met dezelfde lidmaatschapsprijs of lager. Een club met sauna is vaak duurder, dus kies je thuisclub daarop.
+
+</details>
+
+<details>
+<summary>Waar is Fit For Free gebleven?</summary>
+
+Die naam bestaat niet meer: de keten valt nu onder SportCity.
+
+</details>
+
+<details>
 <summary>Mag ik iemand meenemen?</summary>
 
 Ja, bij City One en City Plus mag je vijf keer per maand iemand meenemen, behalve bij SportCity Amsterdam Cornelis Schuytstraat.
 
-</details>
-
-<details>
-<summary>Gaat mijn contract na een jaar of twee jaar door tegen de oude prijs?</summary>
-
-Nee, volgens SportCity vervalt na je gekozen looptijd de bijbehorende korting en gaat je lidmaatschap automatisch over in een Flex-lidmaatschap. Dat is een abonnement per 4 weken dat je met een maand opzegtermijn opzegt. Je betaalt dan dus de Flex-prijs, die hoger is dan je contractprijs. Welk bedrag dat precies is, noemt SportCity niet op de pagina; het is de Flex-prijs van jouw club. Over indexatie staat niets op de pagina. Zeg je een contract van 1 jaar niet uiterlijk een maand voor het einde op, dan loopt het door voor onbepaalde tijd en kun je het daarna elk moment met een maand opzegtermijn opzeggen.
-
-</details>
-
-<details>
-<summary>Stopt mijn lidmaatschap automatisch?</summary>
-
-Nee. Na afloop van je looptijd vervalt de korting en gaat je lidmaatschap automatisch over in Flex, dat je maandelijks opzegt. Wil je stoppen, zeg dan uiterlijk een maand voor het einde van je looptijd op. Lees [SportCity opzeggen](/nl/sportcity-opzeggen/).
-
-</details>
-
-<details>
-<summary>Wat kost SportCity per jaar?</summary>
-
-Dat hangt van club en looptijd af. In Amsterdam Lijnbaansgracht kom je bij City One ongeveer uit op € 442 per jaar met een contract van 2 jaar en op € 559 met Flex. Zie [wat je in een jaar betaalt](#jaarkosten).
-
-</details>
-
-<details>
-<summary>Hoeveel duurder is Flex?</summary>
-
-Bij City One in Amsterdam Lijnbaansgracht € 9,00 per 4 weken ten opzichte van 2 jaar, ongeveer € 117 per jaar. Daarbovenop komt bij Flex het inschrijfgeld, normaal € 9,99.
-
-</details>
-
-<details>
-<summary>Is er een sauna bij SportCity?</summary>
-
-Dat verschilt per club. De clubs in Alkmaar (Bergerweg en Vondelstraat) hebben allebei een sauna. Kijk op de clubpagina van jouw club welke faciliteiten er zijn.
-
-</details>
-
-<details>
-<summary>Kan ik met een goedkoop abonnement ook naar een club met sauna?</summary>
-
-Meestal niet. Met City One train je alleen in je eigen club. Met City Plus mag je volgens SportCity naar je thuisclub en naar elke andere club met dezelfde lidmaatschapsprijs of lager. Een club met sauna of wellness is vaak duurder, dus die zit meestal niet in het bereik van een abonnement bij een goedkopere thuisclub. Wil je gebruikmaken van de sauna, kies dan een club waar die erbij zit en reken met de prijs van díe club.
 </details>
 
 <details>

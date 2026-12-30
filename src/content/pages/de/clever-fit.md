@@ -177,6 +177,41 @@ In vielen Studios ja, mit Cross Check-in bis zu viermal im Monat. Frag in deinem
 </details>
 
 <details>
+<summary>Kann ich clever fit bei einem Umzug vorzeitig kündigen?</summary>
+
+Verlass dich nicht darauf. Das Studio in Voerde schreibt zum Beispiel, dass ein Umzug kein Sonderkündigungsgrund ist und der Vertrag bis zum Ende der Erstlaufzeit läuft. Ziehst du in die Nähe eines anderen clever fit Studios, frag nach einem Wechsel. Mehr dazu: [Fitnessstudio kündigen bei Umzug](/de/fitnessstudio-kuendigen-umzug/).
+
+</details>
+
+<details>
+<summary>Kann ich meinen Vertrag bei clever fit pausieren?</summary>
+
+Das regelt jedes Studio selbst. In Bad Camberg geht es zum Beispiel mit Nachweis bei Krankheit oder Verletzung, Schwangerschaft oder wenn du für Beruf oder Studium vorübergehend woanders bist. Manche Studios verlangen eine Bearbeitungsgebühr. Frag vorher in deinem Studio.
+
+</details>
+
+<details>
+<summary>Ab welchem Alter kann ich bei clever fit trainieren?</summary>
+
+Das hängt vom Studio ab, und du brauchst die Zustimmung deiner Eltern, solange du nicht volljährig bist. In Voerde trainierst du ab 14 mit einem erwachsenen Mitglied und ab 16 allein. In Rostock-Ost geht es ab 13 mit einem Elternteil und ab 15 allein.
+
+</details>
+
+<details>
+<summary>Kann ich einen online abgeschlossenen Vertrag widerrufen?</summary>
+
+Ja, innerhalb von 14 Tagen nach dem Abschluss und ohne Angabe von Gründen. Das geht über die Seite „Vertrag widerrufen“ auf clever-fit.com.
+
+</details>
+
+<details>
+<summary>Kann ich mit EGYM Wellpass bei clever fit trainieren?</summary>
+
+In manchen Studios, zum Beispiel in Voerde und Rostock-Ost. Die Partner sind nicht überall gleich. Schau deshalb vorher auf der Seite deines Studios nach.
+
+</details>
+
+<details>
 <summary>Ist clever fit auf ClassPass?</summary>
 
 Einige Studios ja, zum Beispiel in Berlin-Charlottenburg, Berlin-Marzahn, Erftstadt, Greifswald, Jülich, Kreuzau, Langenfeld (Rheinland), Linz am Rhein, Mechernich, Oberlungwitz, Teltow und Voerde (Niederrhein). Welche Studios gerade mitmachen, siehst du in der ClassPass-App.

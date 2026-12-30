@@ -537,3 +537,10 @@ footer :focus-visible { outline-color: #fff; }
 }
 .prose > .fotobanner.smal.foto-breed { max-width: 790px; height: 260px; }
 @media (max-width: 640px) { .prose > .fotobanner.smal.foto-breed { height: 190px; } .prose .fotobanner.smal.foto-naast.middel { height: 160px; } }
+
+/* Veelgestelde vragen: vanaf de 7e vraag onder één knop (zie meerVragen in astro.config.mjs) */
+.prose details.meer-vragen { background: none; box-shadow: none; padding: 0; margin: 1rem 0; }
+.prose details.meer-vragen > summary { display: inline-block; list-style: none; color: var(--accent); border: 2px solid var(--accent); border-radius: 999px; padding: .55rem 1.25rem; }
+.prose details.meer-vragen > summary::-webkit-details-marker { display: none; }
+.prose details.meer-vragen > summary::after { content: " +"; }
+.prose details.meer-vragen[open] > summary::after { content: " −"; }

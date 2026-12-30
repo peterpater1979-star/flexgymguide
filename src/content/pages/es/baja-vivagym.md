@@ -118,9 +118,9 @@ La cuota normal no. Algunos clubes ofrecen además una modalidad con 12 o 14 mes
 </details>
 
 <details>
-<summary>¿Me devuelven la matrícula si me doy de baja?</summary>
+<summary>¿La cuota con permanencia se renueva sola?</summary>
 
-No. Y si vuelves más tarde, pagas otra vez la matrícula al precio de ese momento. Solo con el desistimiento de 14 días recuperas lo pagado.
+Sí. VivaGym te avisa antes por email. Si no quieres seguir, comunícalo como muy tarde el día 19 del último mes de tu permanencia. La fecha exacta está en el resumen de tu contrato y en el área de clientes. Si no dices nada, empieza otro periodo de 12 meses.
 
 </details>
 
@@ -128,6 +128,20 @@ No. Y si vuelves más tarde, pagas otra vez la matrícula al precio de ese momen
 <summary>¿Cuándo recibo el email de confirmación de la baja?</summary>
 
 Normalmente en las 24 horas siguientes. Si no lo recibes, revisa la carpeta de spam y, si tampoco está, contacta con VivaGym: sin ese email la baja no está confirmada.
+
+</details>
+
+<details>
+<summary>¿Me dan de baja si no pago un recibo?</summary>
+
+Sí, pero la deuda no desaparece. Primero se bloquea tu entrada y se añaden gastos bancarios. Puedes pagar en el área de clientes o en el club. Si a final de mes sigue pendiente, VivaGym te da de baja y pierdes tus derechos de socio. Mejor pide la baja tú y guarda el email de confirmación.
+
+</details>
+
+<details>
+<summary>¿Me devuelven la matrícula si me doy de baja?</summary>
+
+No. Y si vuelves más tarde, pagas otra vez la matrícula al precio de ese momento. Solo con el desistimiento de 14 días recuperas lo pagado.
 
 </details>
 
@@ -146,23 +160,9 @@ Sí, en el área de clientes (Gestionar mi suscripción, Elige tu nueva cuota). 
 </details>
 
 <details>
-<summary>¿La cuota con permanencia se renueva sola?</summary>
-
-Sí. VivaGym te avisa antes por email. Si no quieres seguir, comunícalo como muy tarde el día 19 del último mes de tu permanencia. La fecha exacta está en el resumen de tu contrato y en el área de clientes. Si no dices nada, empieza otro periodo de 12 meses.
-
-</details>
-
-<details>
 <summary>¿Qué pasa si mi club VivaGym cierra?</summary>
 
 Si cierra del todo, o durante más de 30 días, puedes irte sin pagar la baja anticipada. Si pagaste por adelantado, te devuelven la parte que no has usado.
-
-</details>
-
-<details>
-<summary>¿Me dan de baja si no pago un recibo?</summary>
-
-Sí, pero la deuda no desaparece. Primero se bloquea tu entrada y se añaden gastos bancarios. Puedes pagar en el área de clientes o en el club. Si a final de mes sigue pendiente, VivaGym te da de baja y pierdes tus derechos de socio. Mejor pide la baja tú y guarda el email de confirmación.
 
 </details>
 

@@ -4,7 +4,7 @@ path: "/de/mcfit/"
 description: "Alles über McFit: über 230 Studios, Flex ohne feste Laufzeit oder 12 und 24 Monate, was es kostet, Live-Kurse, Ruhezeit und Kündigung."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "McFit"
 kicker: "Anbieter: Fitnesskette"
 ---
@@ -178,6 +178,48 @@ Ja, mit allen Tarifen trainierst du in über 230 McFit-Studios in Europa.
 <summary>Kann ich meine Mitgliedschaft pausieren?</summary>
 
 Du kannst eine Ruhezeit beantragen, etwa bei Krankheit. Beachte: Eine Ruhezeit verschiebt laut McFit deinen Kündigungstermin.
+
+</details>
+
+<details>
+<summary>Ab welchem Alter kann ich bei McFit trainieren?</summary>
+
+Ab 15 Jahren. Bist du noch nicht volljährig, brauchst du die Zustimmung deiner Erziehungsberechtigten. Schließt du den Vertrag im Studio ab, muss ein Elternteil dabei sein. Vor dem 15. Geburtstag geht es auch mit Erlaubnis nicht.
+
+</details>
+
+<details>
+<summary>Warum ist die erste Abbuchung bei McFit höher?</summary>
+
+Sie besteht aus drei Teilen: dem anteiligen Beitrag für den Startmonat, dem vollen Beitrag für den nächsten Monat und einmalig der Aktivierungsgebühr. Abgebucht wird am Monatsanfang oder zur Monatsmitte, je nachdem, wann dein Vertrag beginnt.
+
+</details>
+
+<details>
+<summary>Kann ich einen Freund zu McFit mitbringen?</summary>
+
+Je nach Vertrag und Treuestatus ja, samstags oder sonntags und eine Person pro Tag. Dein Freund darf noch kein Mitglied sein und muss mindestens 15 Jahre alt sein. Holt die Buddy Card vor dem Training beim Studioteam ab, zwischen 8 und 22 Uhr.
+
+</details>
+
+<details>
+<summary>Bekomme ich von McFit eine Bestätigung für die Krankenkasse?</summary>
+
+Ja. Eine Mitgliedsbestätigung forderst du über das Kontaktformular oder den Chat an. Dein Bonusheft kannst du im Studio abstempeln lassen, täglich zwischen 8 und 22 Uhr.
+
+</details>
+
+<details>
+<summary>Wo bekomme ich meine Mitgliedskarte?</summary>
+
+In deinem Studio, direkt nach dem Vertragsabschluss und täglich zwischen 8 und 22 Uhr. Bring einen gültigen Ausweis mit Foto mit. Mit der Karte checkst du ein und schließt deinen Spind ab.
+
+</details>
+
+<details>
+<summary>Kann ich mein McFit Studio wechseln?</summary>
+
+In der App kannst du jederzeit ein anderes Studio anzeigen lassen. Dein Vertragsstudio ändert sich dadurch nicht. Gilt deine Mitgliedschaft nur für ein Studio, sprich mit dem Team vor Ort.
 
 </details>
 

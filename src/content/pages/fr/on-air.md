@@ -107,6 +107,7 @@ Tous les clubs sont sur [onair-fitness.fr](https://onair-fitness.fr/club/).
 
 - **Sans engagement annuel** : tu résilies quand tu veux, avec un préavis de 8 semaines à partir du jour où ON AIR reçoit ta demande. Tu gardes l’accès jusqu’à la fin du préavis.
 - **Comment** : dans ton espace membre en ligne, ou par lettre recommandée à ton club.
+- **Caution** : ON AIR demande une caution à l’inscription. Tu la récupères à la fin, si tous tes paiements sont à jour.
 - **À savoir** : changer de formule coûte 15 €, remplacer une carte perdue aussi.
 
 <h3>Comment résilier</h3>
@@ -172,6 +173,48 @@ Essential coûte 31,96 €, Original 39,96 € et Ultra 43,96 € toutes les 4 s
 <summary>Puis-je aller dans tous les clubs ON AIR ?</summary>
 
 Oui. Avec chaque formule, tu as accès à tous les clubs ON AIR.
+
+</details>
+
+<details>
+<summary>Comment récupérer ma caution ON AIR ?</summary>
+
+À l’inscription, ON AIR demande une caution, en plus des frais d’inscription. Elle est remboursée à la fin si tous tes paiements sont à jour. Demande le formulaire de remboursement à l’accueil de ton club et garde une copie. S’il reste des impayés, la caution sert à les régler.
+
+</details>
+
+<details>
+<summary>Puis-je suspendre mon abonnement ON AIR ?</summary>
+
+Pas pour les vacances. ON AIR accepte la maternité, une incapacité physique de plus de 4 semaines avec un justificatif médical, ou une mutation temporaire de plus de 4 semaines à plus de 15 km d’un club. Tu paies alors un petit montant réduit. La suspension n’est pas rétroactive : demande-la tout de suite.
+
+</details>
+
+<details>
+<summary>Pourquoi suis-je prélevé deux fois dans le même mois ?</summary>
+
+ON AIR prélève toutes les 4 semaines, le mercredi, et pas une fois par mois. Environ une fois par an, deux prélèvements tombent donc dans le même mois.
+
+</details>
+
+<details>
+<summary>Puis-je résilier ON AIR en ligne ?</summary>
+
+Oui, si tu paies par prélèvement : dans ton espace membre ou dans l’appli. Sinon, envoie une lettre recommandée à ton club. Le préavis de 8 semaines commence quand ON AIR reçoit ta demande.
+
+</details>
+
+<details>
+<summary>Avec qui puis-je partager ma carte Ultra ?</summary>
+
+Avec une seule personne qui habite à la même adresse que toi. Il faut un justificatif de domicile de moins de 3 mois. Comme il n’y a qu’une carte, vous ne pouvez pas venir en même temps.
+
+</details>
+
+<details>
+<summary>Que se passe-t-il si un prélèvement est rejeté ?</summary>
+
+ON AIR facture des frais pour chaque rejet et suspend ton accès. Après deux prélèvements impayés de suite, le contrat est résilié automatiquement.
 
 </details>
 
