@@ -1,8 +1,8 @@
 ---
-title: "INJOY: Mitgliedschaft, Laufzeit, Kündigung und Clubs"
-seoTitle: "INJOY: Laufzeit, Kündigung und Clubs"
+title: "INJOY: Mitgliedschaft, Testergebnisse und Clubs"
+seoTitle: "INJOY: Mitgliedschaft, Tests und Clubs"
 path: "/de/injoy/"
-description: "Alles über INJOY: betreutes Muskeltraining in Franchise-Clubs, Laufzeiten, Kündigung und INJOY Clubs in Städten aus unserem Ratgeber."
+description: "Alles über INJOY: betreutes Muskeltraining in Franchise-Clubs, Testergebnisse (DISQ, Deutschland Test), Laufzeit und INJOY Clubs in Städten aus unserem Ratgeber."
 lang: de
 land: de
 noindex: true
