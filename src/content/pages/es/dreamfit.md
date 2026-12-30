@@ -185,6 +185,27 @@ Con DREAM entras solo en tu club. Con PASS entras en todos los Dreamfit de Espa�
 
 </details>
 
+<details>
+<summary>¿Cuánto pago si me apunto a mitad de mes?</summary>
+
+Al apuntarte pagas la parte proporcional del mes en curso y el mes siguiente completo. Por eso el primer pago es más alto que una cuota normal.
+
+</details>
+
+<details>
+<summary>¿Cómo reservo las clases y qué pasa si no voy?</summary>
+
+Puedes tener hasta 3 clases reservadas, como máximo con 14 días de antelación. Cancela al menos 30 minutos antes si no puedes ir. La primera vez que faltas sin avisar recibes una tarjeta amarilla; la siguiente, no puedes reservar durante 3 días. Sin reserva no entras, y tampoco cuando la clase ya ha empezado.
+
+</details>
+
+<details>
+<summary>¿Por qué hay lista de espera en algunos clubes?</summary>
+
+Dreamfit limita el número de socios de cada gimnasio. Cuando un club está completo, no entran socios nuevos hasta que otros se van. Puedes apuntarte a la lista de espera.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.dreamfit.es/">Ir a la web de Dreamfit</a>
 </div>

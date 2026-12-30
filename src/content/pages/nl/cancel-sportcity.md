@@ -41,7 +41,7 @@ Watch out for cancellation services from other companies: they don't work with S
 - **Flex.** No fixed term: you cancel any time, with one month's notice. Flex does cost more than a membership with a term.
 - **Regret after joining?** Within 14 days of joining you can withdraw with the withdrawal form, which you email as a PDF to your home club. If you have already trained, SportCity can charge a pro rata amount. SportCity also has a satisfaction guarantee: within 14 days you may stop if it isn't for you.
 
-Moving, a medical reason or freezing your membership? SportCity's cancellation page doesn't cover these. Ask your club or check the terms and conditions.
+Moving, an injury or freezing your membership? See the questions at the bottom of this page.
 
 <h2 id="alternatives">What now? Flexible alternatives</h2>
 
@@ -79,6 +79,27 @@ Your membership continues as a Flex membership, without your discount. You can t
 <summary>Can I stop if I have just joined?</summary>
 
 Yes. Within 14 days of joining you can withdraw. If you have already trained, SportCity can charge a pro rata amount.
+
+</details>
+
+<details>
+<summary>Can I freeze my SportCity membership?</summary>
+
+Yes, for an injury, an accident or a pregnancy. You need a certificate from a doctor or physiotherapist. You can freeze for 4 to 24 weeks, and your term is extended by that period. It isn't possible for a holiday or time abroad.
+
+</details>
+
+<details>
+<summary>Can I cancel early if I move away?</summary>
+
+Sometimes. SportCity uses the general terms of the Dutch trade body NL Actief. They let you cancel early if moving makes your journey to the club at least 30 minutes longer. That doesn't apply if there is an equivalent SportCity club within a reasonable distance. The notice period is one month.
+
+</details>
+
+<details>
+<summary>What if an injury means I can't train any more?</summary>
+
+If you can't train for the rest of your term, the NL Actief terms let you cancel early. You need proof, and the one-month notice period starts once you have provided it. If it's temporary, freezing is the solution.
 
 </details>
 

@@ -204,6 +204,20 @@ Dat verschilt per club. De clubs in Alkmaar (Bergerweg en Vondelstraat) hebben a
 Meestal niet. Met City One train je alleen in je eigen club. Met City Plus mag je volgens SportCity naar je thuisclub en naar elke andere club met dezelfde lidmaatschapsprijs of lager. Een club met sauna of wellness is vaak duurder, dus die zit meestal niet in het bereik van een abonnement bij een goedkopere thuisclub. Wil je gebruikmaken van de sauna, kies dan een club waar die erbij zit en reken met de prijs van díe club.
 </details>
 
+<details>
+<summary>Vanaf welke leeftijd kun je bij SportCity sporten?</summary>
+
+Vanaf 16 jaar mag je zelfstandig sporten. Ben je tussen de 12 en 16 jaar, dan tekent een ouder mee en sport je onder begeleiding van iemand van 16 jaar of ouder.
+
+</details>
+
+<details>
+<summary>Tot wanneer kan ik een groepsles afzeggen?</summary>
+
+Tot 24 uur voor de les, in de app van SportCity. Kun je niet, zeg dan op tijd af, zodat iemand anders je plek krijgt.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/">Sporten in Nederland</a>
 <a class="knop knop-rand" href="/nl/sportcity-opzeggen/">SportCity opzeggen</a>

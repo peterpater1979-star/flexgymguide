@@ -107,6 +107,20 @@ Entonces llegas tarde para el mes siguiente: el día 1 se cobra todavía una cuo
 
 </details>
 
+<details>
+<summary>¿Qué pasa si no se cobra mi recibo?</summary>
+
+Synergym cobra el día 1 en tu tarjeta. Si el pago falla, lo intenta varias veces durante el mes. Si sigue sin pagar, te da de baja automáticamente y ya no puedes entrar. La deuda queda pendiente: la pagas con tarjeta en el Área de socios.
+
+</details>
+
+<details>
+<summary>¿La excedencia termina sola?</summary>
+
+Sí. Si no la prorrogas antes de que acabe y tampoco pides la baja, Synergym vuelve a cobrar tu cuota normal. Apunta la fecha final en tu calendario.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="/es/gimnasio-sin-permanencia/">Gimnasio sin permanencia</a>
 <a class="knop knop-rand" href="/es/classpass/">Todo sobre ClassPass</a>

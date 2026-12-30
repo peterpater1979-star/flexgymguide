@@ -251,6 +251,27 @@ Desde los 16 años. Entre 16 y 18 años, te apuntas en el club con un representa
 
 </details>
 
+<details>
+<summary>¿Qué pasa con mi cuota si mi club cierra para siempre?</summary>
+
+Según las condiciones de Fitness Park, puedes elegir: pasas tu contrato a otro club con las mismas condiciones o lo terminas sin preaviso.
+
+</details>
+
+<details>
+<summary>¿Puedo darme de baja antes si me mudo?</summary>
+
+Las condiciones no incluyen la mudanza como motivo para salir antes. Sin permanencia, te das de baja con el preaviso normal de 4 semanas. Con permanencia, pagas la parte proporcional que corresponde al tiempo que falta. ¿Tu contrato es anterior al 23 de febrero de 2026? Entonces mira tus propias condiciones, porque las antiguas sí hablaban de mudanza.
+
+</details>
+
+<details>
+<summary>¿Puedo pasar mi abono a otra persona?</summary>
+
+Solo si Fitness Park lo acepta antes por escrito. El abono es personal, así que no basta con dejarle tu acceso a un amigo o familiar.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.fitnesspark.es/">Ir a la web de Fitness Park</a>
 </div>
