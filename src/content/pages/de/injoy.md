@@ -1,8 +1,8 @@
 ---
-title: "INJOY: Mitgliedschaft, Laufzeit, Kündigung und Studios"
-seoTitle: "INJOY: Preise, Laufzeit und Kündigung"
+title: "INJOY: Mitgliedschaft, Laufzeit, Kündigung und Clubs"
+seoTitle: "INJOY: Laufzeit, Kündigung und Clubs"
 path: "/de/injoy/"
-description: "Alles über INJOY: betreutes Muskeltraining in Franchise-Clubs, Laufzeiten, Preise je Club, Kündigung und INJOY Clubs in deiner Stadt."
+description: "Alles über INJOY: betreutes Muskeltraining in Franchise-Clubs, Laufzeiten, Kündigung und INJOY Clubs in Städten aus unserem Ratgeber."
 lang: de
 land: de
 noindex: true
@@ -26,7 +26,7 @@ INJOY ist eine Fitnesskette mit Franchise-Clubs in Deutschland und Österreich. 
 
 <h2 id="konzept">Wofür INJOY steht</h2>
 
-Die Idee hinter INJOY ist laut INJOY einfach: Gezieltes Muskeltraining soll die Grundlage für ein aktives Leben sein. Deshalb nennt INJOY sein Konzept „INJOY Methode“. Sie verbindet Muskeltraining mit persönlicher Betreuung, regelmäßigen Gesundheitschecks und einem individuellen Trainingsprogramm.
+Die Idee ist einfach, sagt INJOY: Gezieltes Muskeltraining soll die Grundlage für ein aktives Leben sein. Das Konzept heißt „INJOY Methode“. Sie verbindet Muskeltraining mit persönlicher Betreuung, regelmäßigen Gesundheitschecks und einem individuellen Trainingsprogramm.
 
 - **Start mit Plan.** Viele Clubs beginnen mit einem Gesundheitscheck und einem Trainingsplan. Die Trainer passen ihn später an. Auf injoy.de gibt es außerdem einen kostenlosen, unverbindlichen [Einstiegs-Check](https://www.injoy.de/einstiegs-check): Du beantwortest ein paar Fragen zu deinen Zielen und möglichen Beschwerden und bekommst eine erste Einschätzung, wie dein Training aussehen kann.
 - **Fünf Programme.** INJOY bietet Trainingsprogramme zu Rücken und Gelenken, Herz-Kreislauf, Gewichtsreduktion und Stoffwechsel, Training bei internistischen Erkrankungen und sportartenorientiertem Muskeltraining. Welche es in deinem Club gibt, klärst du dort.
@@ -41,7 +41,7 @@ INJOY passt zu dir, wenn du lieber mit Anleitung trainierst und dir Betreuung wi
 <h2 id="auszeichnungen">Was Tests über INJOY sagen</h2>
 
 - **Deutsches Institut für Service-Qualität (DISQ), im Auftrag von ntv:** Platz 1 mit der Note „sehr gut“ in der Studie vom 28. Januar 2026. Getestet wurden sieben überregionale Fitnessstudio-Anbieter mit 63 verdeckten Tests vor Ort, bewertet wurden Beratung, Probetraining und Trainingsbedingungen. Auf Platz 2 kam Fitness First („sehr gut“), auf Platz 3 EASYFITNESS („gut“). Ebenfalls getestet wurden Basic-Fit, clever fit, FitX und McFit, die DISQ in der Pressemitteilung ohne Platzierung nennt. INJOY führt den Titel „Testsieger“ seit 2010.
-- **Deutschland Test mit ServiceValue, veröffentlicht in FOCUS 32/26:** In der Kategorie Fitnessstudios erhielt INJOY die Auszeichnung „Höchste Weiterempfehlung“ und das Zeichen „Langzeitsieger“ (seit 2022 jedes Jahr mindestens „Hohe Weiterempfehlung“). Grundlage ist eine Online-Befragung von Verbrauchern im Juni 2026: Sie geben an, ob sie einen Anbieter, bei dem sie in den letzten 24 Monaten Kunde waren, weiterempfehlen würden. In der Kategorie standen neun Anbieter: INJOY, EASYFITNESS, Kieser Training, PRIME TIME Fitness, wellyou, Mrs.Sporty, Just Fit, Holmes Place und Basic-Fit. Die Veröffentlichung in FOCUS ist als Verlagssonderveröffentlichung gekennzeichnet.
+- **Deutschland Test mit ServiceValue, veröffentlicht in FOCUS 32/26:** In der Kategorie Fitnessstudios erhielt INJOY die Auszeichnung „Höchste Weiterempfehlung“ und das Zeichen „Langzeitsieger“ (seit 2022 jedes Jahr mindestens „Hohe Weiterempfehlung“). Grundlage ist eine Online-Befragung von Verbrauchern im Juni 2026: Sie geben an, ob sie einen Anbieter, bei dem sie in den letzten 24 Monaten Kunde waren, weiterempfehlen würden. In der Kategorie standen neun Anbieter: INJOY, EASYFITNESS, Kieser Training, PRIME TIME Fitness, wellyou, Mrs.Sporty, Just Fit, Holmes Place und Basic-Fit. In FOCUS erschien das als Verlagssonderveröffentlichung.
 
 Die DISQ-Studie bewertet vor allem Service und Beratung, die Befragung die Weiterempfehlung. Ob dir der Club gefällt, siehst du am besten bei einem Besuch.
 
@@ -49,7 +49,7 @@ Die DISQ-Studie bewertet vor allem Service und Beratung, die Befragung die Weite
 
 Einen Einheitspreis gibt es nicht. INJOY schreibt selbst, dass nicht alle Clubs dieselben Preise haben. Der Beitrag hängt von Club, Leistungsumfang und Laufzeit ab. Viele Clubs nennen den Preis erst in der persönlichen Beratung, manche zeigen ihn auf der eigenen Clubseite.
 
-So kommst du an den Preis deines Clubs: Auf [injoy.de](https://www.injoy.de/mitgliedschaft) wählst du „Mitglied werden“, suchst deinen Club aus und trägst deine Angaben ein. Spätestens in der Beratung erfährst du die konkreten Kosten.
+So kommst du an den Preis deines Clubs: Auf [injoy.de](https://www.injoy.de/mitgliedschaft) wählst du „Mitglied werden“ und suchst deinen Club aus. Dort füllst du ein Kontaktformular aus, und der Club meldet sich bei dir. Die konkreten Kosten erfährst du spätestens in der persönlichen Beratung.
 
 <h3>Das solltest du vor dem Abschluss prüfen</h3>
 
