@@ -34,3 +34,4 @@ De eerste acht pagina's zijn omgezet uit de WordPress-blokbestanden van 11 oktob
 ## Foto's
 
 Foto's voor tegels en pagina's staan in `public/img/foto/` als **WebP, maximaal 1000 px breed** (kwaliteit ca. 78). Een nieuwe JPG eerst omzetten, bijvoorbeeld met Python/Pillow of `npx sharp-cli`, en in `src/styles/global.css` naar het `.webp`-bestand verwijzen. Tegels met een fotokop en fotobanners worden pas opgebouwd als de bezoeker in de buurt scrolt (`content-visibility: auto`), zodat hun foto's niet allemaal bij het openen laden.
+- Aanbiederpagina's: foto rechts naast de tekst op pc en tablet met `fotobanner smal foto-naast` (bovenaan, vóór de intro) en `foto-naast klein` (verderop, direct onder een kop met genoeg tekst eronder; niet vlak boven een tabel). Op mobiel blijft de foto over de volle breedte.

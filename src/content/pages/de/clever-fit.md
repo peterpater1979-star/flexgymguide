@@ -10,13 +10,9 @@ crumb: "clever fit"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-<div class="fotobanner smal foto-clever-fit" role="img" aria-label="Fitnessstudio"></div>
+<div class="fotobanner smal foto-naast foto-clever-fit" role="img" aria-label="Fitnessstudio"></div>
 
 clever fit ist nach Zahl der Studios die größte Fitnesskette Deutschlands, mit über 500 Studios in Deutschland und Europa. Die Studios werden von Franchisepartnern geführt. Deshalb unterscheiden sich Preise, Laufzeiten und Ausstattung von Studio zu Studio.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="#staedte">clever fit in deiner Stadt</a>
-</div>
 
 <h2 id="kurz">Kurz und knapp</h2>
 

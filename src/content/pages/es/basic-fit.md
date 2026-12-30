@@ -11,7 +11,7 @@ kicker: "Proveedor: gimnasio económico"
 zoekwoorden: "basic fit sin permanencia, basic fit flex, mcfit españa"
 ---
 
-<div class="fotobanner smal foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Máquinas de fuerza en una sala de entrenamiento en Basic-Fit" width="1000" height="667"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-naast foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Máquinas de fuerza en una sala de entrenamiento en Basic-Fit" width="1000" height="667"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Basic-Fit es una cadena de gimnasios económica con clubes en toda España. Basic-Fit también tiene clubes en Francia, Bélgica, Países Bajos, Luxemburgo y Alemania. Eliges una cuota (Comfort, Premium o Ultimate), con contrato anual o con Flex, sin permanencia.
 
@@ -88,13 +88,13 @@ Precios cada 4 semanas. El contrato anual dura al menos 52 semanas; después te 
 
 <h3>Antes de apuntarte</h3>
 
+<div class="fotobanner smal foto-naast klein foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks y plataforma de levantamiento en la zona de peso libre" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
+
 - Prueba tu club con el pase de un día a la hora a la que vas a entrenar.
 - Decide si quieres permanencia: el contrato anual dura al menos 52 semanas.
 - Comprueba el precio de Flex en el resumen antes de pagar (la web muestra +4,99 € y +9,99 €).
 - Ten en cuenta la inscripción: es distinta por cuota.
 - Si vas a pausar en verano, mira si te compensa Ultimate (congelar incluido).
-
-<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks y plataforma de levantamiento en la zona de peso libre" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="pausar">Pausar y darse de baja</h2>
 
@@ -103,9 +103,9 @@ Precios cada 4 semanas. El contrato anual dura al menos 52 semanas; después te 
 
 <h2 id="ciudades">Basic-Fit en tu ciudad</h2>
 
-Lee nuestras guías de ciudad: [Madrid](/es/madrid/), [Barcelona](/es/barcelona/), [Valencia](/es/valencia/), [Sevilla](/es/sevilla/), [Málaga](/es/malaga/), [Alicante](/es/alicante/), [Bilbao](/es/bilbao/), [Palma de Mallorca](/es/palma-de-mallorca/), [Murcia](/es/murcia/) y [Zaragoza](/es/zaragoza/).
+<div class="fotobanner smal foto-naast klein foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bancos y rack de mancuernas en la zona de peso libre" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
-<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bancos y rack de mancuernas en la zona de peso libre" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
+Lee nuestras guías de ciudad: [Madrid](/es/madrid/), [Barcelona](/es/barcelona/), [Valencia](/es/valencia/), [Sevilla](/es/sevilla/), [Málaga](/es/malaga/), [Alicante](/es/alicante/), [Bilbao](/es/bilbao/), [Palma de Mallorca](/es/palma-de-mallorca/), [Murcia](/es/murcia/) y [Zaragoza](/es/zaragoza/).
 
 <h2 id="eleccion">¿Basic-Fit, Fitness Park o ClassPass?</h2>
 

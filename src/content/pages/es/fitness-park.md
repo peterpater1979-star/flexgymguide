@@ -10,7 +10,7 @@ crumb: "Fitness Park"
 kicker: "Proveedor: gimnasio"
 ---
 
-<div class="fotobanner smal foto-fitness-park" role="img" aria-label="Gimnasio"><span class="fotocredit">Foto: Scott Webb</span></div>
+<div class="fotobanner smal foto-naast foto-fitness-park" role="img" aria-label="Gimnasio"><span class="fotocredit">Foto: Scott Webb</span></div>
 
 Fitness Park es una cadena de gimnasios francesa con 170 clubes en España. En España la gestiona UPGYMS IBERIA, con sede en Barcelona, y muchos clubes son franquicias. Eliges entre dos cuotas, Classic y Ultimate, y tres formas de pago: sin permanencia, con permanencia o pago anual. Con tu cuota entras en todos los clubes de España y Francia.
 
@@ -64,6 +64,8 @@ Pagas cada 4 semanas, es decir **13 veces al año**, no 12. Con la matrícula, e
 
 <h3>¿Compensa la permanencia?</h3>
 
+<div class="fotobanner smal foto-naast klein foto-fitness-park-2" role="img" aria-label="Mujer entrenando con un disco en un gimnasio"><span class="fotocredit">Foto: Viridiana Or</span></div>
+
 Con permanencia pagas 10 € menos cada 4 semanas. Pero si te das de baja antes de las 52 semanas, pagas además la parte de la permanencia que queda. Así que el año con permanencia te cuesta como mucho 381 € (Classic), aunque dejes de ir.
 
 - **Classic**: sin permanencia sale más barato si vas a entrenar **menos de unos 8 meses**. A partir de ahí compensa la permanencia.
@@ -91,8 +93,6 @@ Con permanencia pagas 10 € menos cada 4 semanas. Pero si te das de baja antes 
 | **Horario de tu club** | Cada club decide su horario. Los cambios se avisan en la web, por correo o en las redes sociales del club |
 | **Afluencia** | Pasa por el club a la hora en que vas a entrenar, por ejemplo después de las 18 h |
 | **La app** | Sin la app y su código QR no entras |
-
-<div class="fotobanner smal foto-fitness-park-2" role="img" aria-label="Mujer entrenando con un disco en un gimnasio"><span class="fotocredit">Foto: Viridiana Or</span></div>
 
 <h2 id="ciudades">¿En qué ciudades?</h2>
 

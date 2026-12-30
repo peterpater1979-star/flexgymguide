@@ -9,7 +9,7 @@ crumb: "RITM"
 kicker: "Fournisseur : salle de sport"
 ---
 
-<figure class="fotoheel"><span class="sportfoto-beeld"><img src="/img/foto/ritm-la-motte-picquet-cardio-krachtzaal.webp" alt="La salle de RITM La Motte-Picquet, vue d’en haut : cardio et musculation sous les suspensions lumineuses" width="1400" height="933" decoding="async"><span class="fotocredit">© RITM sportclub</span></span></figure>
+<figure class="fotoheel foto-naast"><span class="sportfoto-beeld"><img src="/img/foto/ritm-la-motte-picquet-cardio-krachtzaal.webp" alt="La salle de RITM La Motte-Picquet, vue d’en haut : cardio et musculation sous les suspensions lumineuses" width="1400" height="933" decoding="async"><span class="fotocredit">© RITM sportclub</span></span></figure>
 
 RITM est une chaîne de salles de sport avec 6 clubs à Paris et Boulogne-Billancourt et 2 clubs à Nantes. Tu paies ton abonnement à la semaine, avec un engagement de 52 semaines ou sans engagement. Pas envie d’un abonnement ? Il existe aussi des pass pour un jour, une semaine ou plusieurs mois.
 
@@ -32,6 +32,8 @@ RITM est une chaîne de salles de sport avec 6 clubs à Paris et Boulogne-Billan
 
 <h2 id="essai">Essayer avant de s’inscrire</h2>
 
+<div class="fotobanner smal foto-naast klein met-img h340" style="--pos: center 60%"><img src="/img/foto/ritm-champs-elysees-sprintbaan.webp" alt="Zone fonctionnelle avec piste de sprint verte au club RITM Champs-Élysées" width="1000" height="667" loading="lazy"><span class="fotocredit">© RITM sportclub</span></div>
+
 RITM offre une séance d’essai dans chacun de ses clubs. Tu réserves ton créneau en ligne, tu visites le club avec l’équipe et tu t’entraînes gratuitement. L’équipe te conseille ensuite entre Essentiel, Liberté ou un pass. Réserve ta séance d’essai pour [Paris](https://essai-paris.ritm-sport.fr/) ou pour [Nantes](https://essai-nantes.ritm-sport.fr/).
 
 <h2 id="formules">Les abonnements</h2>
@@ -44,8 +46,6 @@ RITM offre une séance d’essai dans chacun de ses clubs. Tu réserves ton cré
 | **Option Aqua** | – | 4 € de plus par semaine | Avec ton abonnement |
 
 Avec les deux abonnements, tu as accès à tous les clubs RITM de ta ville (6 à Paris, 2 à Nantes), à tous les espaces sportifs et aux cours collectifs, sauf les cours ROD (et à Nantes les cours Aqua). Tu réserves tes cours dans l’application RITM. Tu paies chaque semaine : à Paris, Liberté revient donc à environ 130 € par mois, à Nantes à environ 69 €. En plus de l’abonnement, tu paies 90 € de frais d’inscription. Tu t’inscris directement au club.
-
-<div class="fotobanner smal met-img h340" style="--pos: center 60%"><img src="/img/foto/ritm-champs-elysees-sprintbaan.webp" alt="Zone fonctionnelle avec piste de sprint verte au club RITM Champs-Élysées" width="1000" height="667" loading="lazy"><span class="fotocredit">© RITM sportclub</span></div>
 
 <h2 id="pass">Les pass, sans abonnement</h2>
 
@@ -87,9 +87,9 @@ Pour quelques semaines seulement, un pass est plus simple. Dès que tu restes pl
 
 <h2 id="rod">Le club ROD</h2>
 
-ROD, ce sont des cours à haute intensité en petits groupes : HYROX Training, bootcamp, cross-training. Ces cours ne sont pas compris dans l’abonnement : tu prends l’option Club ROD - HYROX en plus. À Paris, les cours ROD ont lieu à Ternes, Champs-Élysées, La Motte-Picquet et Saint-Germain.
+<div class="fotobanner smal foto-naast klein met-img h340" style="--pos: center 55%"><img src="/img/foto/ritm-ternes-zone-hyrox.webp" alt="Espace HYROX Training Club au club RITM Ternes" width="1000" height="667" loading="lazy"><span class="fotocredit">© RITM sportclub</span></div>
 
-<div class="fotobanner smal met-img h340" style="--pos: center 55%"><img src="/img/foto/ritm-ternes-zone-hyrox.webp" alt="Espace HYROX Training Club au club RITM Ternes" width="1000" height="667" loading="lazy"><span class="fotocredit">© RITM sportclub</span></div>
+ROD, ce sont des cours à haute intensité en petits groupes : HYROX Training, bootcamp, cross-training. Ces cours ne sont pas compris dans l’abonnement : tu prends l’option Club ROD - HYROX en plus. À Paris, les cours ROD ont lieu à Ternes, Champs-Élysées, La Motte-Picquet et Saint-Germain.
 
 <h2 id="profil">Quelle formule pour quel profil ?</h2>
 

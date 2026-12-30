@@ -10,7 +10,7 @@ crumb: "BEAT81"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal met-img" style="--pos: center 22%"><img src="/img/foto/beat81-ride-teilnehmerin-lacht.webp" alt="Lächelnde Teilnehmerin mit Kopfhörern beim RIDE-Kurs im BEAT81 Studio" width="1000" height="667"><span class="fotocredit">Foto: BEAT81</span></div>
+<div class="fotobanner smal foto-naast met-img" style="--pos: center 22%"><img src="/img/foto/beat81-ride-teilnehmerin-lacht.webp" alt="Lächelnde Teilnehmerin mit Kopfhörern beim RIDE-Kurs im BEAT81 Studio" width="1000" height="667"><span class="fotocredit">Foto: BEAT81</span></div>
 
 BEAT81 ist ein Anbieter für Functional Training in der Gruppe. Es gibt Kurse mit RIDE (Cycling) und HYBRID (Kraft und Cardio). Du buchst mit einem Monatsabo, das in allen Studios und für alle Kurse gilt.
 
@@ -45,8 +45,6 @@ Das 20er-Paket ist nur 30 Tage gültig: Es lohnt sich, wenn du in dieser Zeit wi
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.beat81.com/">Zur Website von BEAT81</a>
 </div>
-
-<div class="fotobanner smal met-img" style="--pos: center 40%"><img src="/img/foto/beat81-ride-kurs-gruppe.webp" alt="Volle RIDE-Klasse mit Kopfhörern auf den Bikes im BEAT81 Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: BEAT81</span></div>
 
 <h2 id="studios">Die Studios</h2>
 
@@ -98,9 +96,9 @@ Das 20er-Paket ist nur 30 Tage gültig: Es lohnt sich, wenn du in dieser Zeit wi
 
 Mehr zu deiner Stadt findest du unter [Flexibel trainieren in Berlin](/de/berlin/), [Flexibel trainieren in Hamburg](/de/hamburg/), [Flexibel trainieren in Köln](/de/koeln/) und [Flexibel trainieren in München](/de/muenchen/).
 
-<div class="fotobanner smal met-img" style="--pos: center 45%"><img src="/img/foto/beat81-hybrid-hantelbank-coaches.webp" alt="Coaches und Mitglieder wechseln die Hanteln an der Hantelbank im BEAT81 Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: BEAT81</span></div>
-
 <h2 id="konzept">Wofür BEAT81 steht</h2>
+
+<div class="fotobanner smal foto-naast klein met-img" style="--pos: center 40%"><img src="/img/foto/beat81-ride-kurs-gruppe.webp" alt="Volle RIDE-Klasse mit Kopfhörern auf den Bikes im BEAT81 Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: BEAT81</span></div>
 
 BEAT81 begann 2017 als Gruppentraining im Berliner Weinbergspark. Die Idee von damals gilt bis heute: Anfangen ist leicht, Dranbleiben ist schwer, und zusammen geht es besser. Ausdrücklich willkommen sind alle, nicht nur die Fitten.
 
@@ -113,6 +111,8 @@ BEAT81 begann 2017 als Gruppentraining im Berliner Weinbergspark. Die Idee von d
 BEAT81 passt zu dir, wenn du Struktur und Gruppenenergie magst und nicht selbst planen willst. Nicht jedes Studio bietet alle vier Workouts an.
 
 <h2 id="preise">Monatsabos</h2>
+
+<div class="fotobanner smal foto-naast klein met-img" style="--pos: center 45%"><img src="/img/foto/beat81-hybrid-hantelbank-coaches.webp" alt="Coaches und Mitglieder wechseln die Hanteln an der Hantelbank im BEAT81 Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: BEAT81</span></div>
 
 - **Neukunden:** die ersten 2 Workouts für 20 €.
 - **4 Workouts:** 49 € pro Monat, das sind 12,25 € pro Workout.
@@ -139,14 +139,13 @@ BEAT81 bietet die Abos auch mit 12 Monaten Mindestlaufzeit an. Du zahlst weiter 
 | 8 Workouts | 65 € | 8,13 € | 780 € | 14 € |
 | Unbegrenzt | 79 € | 6,08 € bei 13 Workouts | 948 € | 20 € |
 
+<div class="fotobanner smal foto-naast klein met-img" style="--pos: center 45%"><img src="/img/foto/beat81-hybrid-rudergeraet-training.webp" alt="Mitglied am Rudergerät und Mitglied mit Kurzhantel beim HYBRID-Training im BEAT81 Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: BEAT81</span></div>
+
 Laut BEAT81 kannst du jederzeit im Jahr für das kommende Jahr kündigen. Die Ersparnis gilt im Vergleich zum Monatsabo; bleibst du weniger als ein Jahr, ist das Monatsabo flexibler.
 
 Rechne mit deinem Rhythmus: Einmal pro Woche trainierst du mit dem 4er-Abo. Zweimal pro Woche passt das 8er-Abo. Ab etwa 10 Workouts im Monat lohnt sich unbegrenzt, weil ein Workout dann weniger kostet als im 8er-Abo (9,88 €). Beim Monatsabo gibt es keine feste Laufzeit: Du kündigst mit einem Monat Frist.
 
-
 <p class="klein">Preise von Dezember 2026, laut BEAT81. Prüfe den aktuellen Preis immer bei BEAT81.</p>
-
-<div class="fotobanner smal met-img" style="--pos: center 45%"><img src="/img/foto/beat81-hybrid-rudergeraet-training.webp" alt="Mitglied am Rudergerät und Mitglied mit Kurzhantel beim HYBRID-Training im BEAT81 Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: BEAT81</span></div>
 
 ## Häufige Fragen
 

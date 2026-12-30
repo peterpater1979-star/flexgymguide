@@ -9,13 +9,9 @@ crumb: "McFit"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-<div class="fotobanner smal foto-mcfit met-img"><img src="/img/foto/mcfit.webp" alt="Kunstrasenbahn zum Sprinten und Schlittenschieben im Studio bei McFit" width="900" height="506"><span class="fotocredit">Foto: RSG Group</span></div>
+<div class="fotobanner smal foto-naast foto-mcfit met-img"><img src="/img/foto/mcfit.webp" alt="Kunstrasenbahn zum Sprinten und Schlittenschieben im Studio bei McFit" width="900" height="506"><span class="fotocredit">Foto: RSG Group</span></div>
 
 McFit ist nach Mitgliederzahl die größte Fitnessstudiokette Deutschlands, mit über 230 Studios in Deutschland, Österreich und Italien. Die Kette ist günstig und gehört zur RSG Group. Du wählst zwischen einem Vertrag über 12 oder 24 Monate und Flex, das du monatlich kündigst.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="#staedte">McFit in deiner Stadt</a>
-</div>
 
 <h2 id="kurz">Kurz und knapp</h2>
 
@@ -78,8 +74,6 @@ Flex ist die richtige Wahl, wenn du nur kurz bleibst. Wer höchstens etwa 7 Mona
 | trainierst langfristig und willst den niedrigsten Preis | 24 Monate |
 | ziehst bald um oder studierst nur kurz in der Stadt | Flex |
 
-<div class="fotobanner smal foto-mcfit-pagina met-img"><img src="/img/foto/mcfit-pagina.webp" alt="Freihantelbereich mit Hantelbänken und Racks" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: RSG Group</span></div>
-
 <h2 id="kuendigen">Vertrag und Kündigung</h2>
 
 <div class="kolommen">
@@ -103,6 +97,8 @@ Du kündigst zum Ende der Mindestlaufzeit, in der Regel mit einem Monat Frist. D
 </div>
 
 <h2 id="staedte">McFit in deiner Stadt</h2>
+
+<div class="fotobanner smal foto-naast klein foto-mcfit-pagina met-img"><img src="/img/foto/mcfit-pagina.webp" alt="Freihantelbereich mit Hantelbänken und Racks" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: RSG Group</span></div>
 
 Das Studio in deiner Nähe findest du auf der [McFit-Website](https://www.mcfit.com/studios).
 

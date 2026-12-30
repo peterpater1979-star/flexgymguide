@@ -10,13 +10,9 @@ crumb: "JOHN REED"
 kicker: "Anbieter: Fitnessclub"
 ---
 
-<div class="fotobanner smal foto-john-reed met-img"><img src="/img/foto/john-reed.webp" alt="Reformer-Pilates-Studio in einem Backsteingewölbe bei JOHN REED" width="900" height="601"><span class="fotocredit">Foto: JOHN REED</span></div>
+<div class="fotobanner smal foto-naast foto-john-reed met-img"><img src="/img/foto/john-reed.webp" alt="Reformer-Pilates-Studio in einem Backsteingewölbe bei JOHN REED" width="900" height="601"><span class="fotocredit">Foto: JOHN REED</span></div>
 
 JOHN REED ist eine Kette von Fitnessclubs mit auffälligem Design, Musik und Kursen. Sie gehört wie McFit zur RSG Group und hat 47 Clubs in 8 Ländern, unter anderem in Deutschland, Österreich, der Schweiz, Italien, Frankreich, Tschechien und Ungarn. Mit deiner Mitgliedschaft trainierst du je nach Kategorie auch in den McFit-Studios und bei Gold's Gym.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="#staedte">JOHN REED in deiner Stadt</a>
-</div>
 
 <h2 id="kurz">Kurz und knapp</h2>
 
@@ -46,9 +42,9 @@ JOHN REED setzt auf Design und Musik, mit Live-DJs. Je nach Club gibt es:
 
 Nicht jeder Club hat alles. Prüfe vor dem Abschluss, was dein Club bietet.
 
-<div class="fotobanner smal foto-john-reed-pagina met-img"><img src="/img/foto/john-reed-pagina.webp" alt="Backsteingang mit Graffiti-Kunst und Sitzecke im Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: JOHN REED</span></div>
-
 <h2 id="preise">Preise und Club-Kategorien</h2>
+
+<div class="fotobanner smal foto-naast klein foto-john-reed-pagina met-img"><img src="/img/foto/john-reed-pagina.webp" alt="Backsteingang mit Graffiti-Kunst und Sitzecke im Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: JOHN REED</span></div>
 
 JOHN REED teilt die Clubs in Kategorien (Cluster) ein. Mit deiner Mitgliedschaft trainierst du in allen Clubs deines Clusters und der Cluster darunter, dazu in allen McFit-Studios und bei Gold's Gym. Je höher die Kategorie, desto mehr Clubs kannst du nutzen und desto mehr zahlst du. So sehen die Preise im Dezember 2026 aus:
 

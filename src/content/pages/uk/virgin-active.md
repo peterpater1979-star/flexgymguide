@@ -9,7 +9,7 @@ crumb: "Virgin Active"
 kicker: "Provider: health club"
 ---
 
-<div class="fotobanner smal foto-virgin-active" role="img" aria-label="Reformer Pilates class"><span class="fotocredit">Photo: Gustavo Fring</span></div>
+<div class="fotobanner smal foto-naast foto-virgin-active" role="img" aria-label="Reformer Pilates class"><span class="fotocredit">Photo: Gustavo Fring</span></div>
 
 Virgin Active is a chain of health clubs with 31 clubs in the UK, according to the chain. Most are in and around London; outside London there are clubs in Salford Quays, Nottingham, Sheffield, Solihull, Northampton and Essex. Every club has a gym floor, group classes and a spa, and most clubs have a pool. Each club sets its own prices.
 
@@ -83,9 +83,9 @@ Ask your own club about:
 - Childcare at many clubs
 - Most clubs open from 6am to 10pm on weekdays and from 8am to 8pm at weekends
 
-<div class="fotobanner smal foto-virgin-active-pagina" role="img" aria-label="Pilates class with rings"><span class="fotocredit">Photo: Gustavo Fring</span></div>
-
 <h2 id="other-clubs">Training at other clubs</h2>
+
+<div class="fotobanner smal foto-naast klein foto-virgin-active-pagina" role="img" aria-label="Pilates class with rings"><span class="fotocredit">Photo: Gustavo Fring</span></div>
 
 Every club belongs to a tier, from Tier 1 (the most exclusive, such as Mayfair and Chiswick Riverside) to Tier 7. With your membership you can visit any club in your own tier or a lower one. The clubs outside London are mostly Tier 5. Access may depend on your membership type: check it in the app.
 

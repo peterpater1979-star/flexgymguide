@@ -10,13 +10,9 @@ crumb: "Basic-Fit"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-<div class="fotobanner smal foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Kraftgeräte in einer Trainingshalle bei Basic-Fit" width="1000" height="667"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-naast foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Kraftgeräte in einer Trainingshalle bei Basic-Fit" width="1000" height="667"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Basic-Fit ist eine günstige Fitnesskette aus den Niederlanden mit fast 100 Clubs in Deutschland und über 1.700 in Europa. Neben Deutschland gibt es Clubs in den Niederlanden, Belgien, Luxemburg, Frankreich und Spanien. Viele Clubs sind rund um die Uhr geöffnet. Du wählst eine Mitgliedschaft (Comfort, Premium oder Ultimate) und dann, ob du dich für ein Jahr bindest oder mit Flex jederzeit aufhören kannst.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="#staedte">Basic-Fit in deiner Stadt</a>
-</div>
 
 <h2 id="kurz">Kurz und knapp</h2>
 
@@ -65,8 +61,6 @@ Preise pro 4 Wochen. Du zahlst alle vier Wochen im Voraus, also 13-mal im Jahr.
 
 Bei allen Mitgliedschaften sind die Basic-Fit-App mit Workouts, Video-Workouts im Club und Live-Kurse in den Clubs dabei, die sie anbieten. Die Angaben auf der Preisseite von Basic-Fit sind nicht überall gleich; im Zweifel gelten die AGB.
 
-<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks und Hebebühne im Freihantelbereich" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
-
 <h2 id="jahr-oder-flex">Jahresvertrag oder Flex</h2>
 
 | | Jahresvertrag | Flex |
@@ -88,9 +82,9 @@ Bist du unsicher, ob du dranbleibst, ist Flex die sichere Wahl: Du zahlst etwas 
 | **Personal Training** | Einführung von 60 Minuten für 25 € |
 | **Kündigen** | Online-Formular, Basic-Fit-App, Terminal im Club oder per E-Mail |
 
-<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Hantelbänke und Kurzhantelständer im Freihantelbereich" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
-
 <h2 id="staedte">Basic-Fit in deiner Stadt</h2>
+
+<div class="fotobanner smal foto-naast klein foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks und Hebebühne im Freihantelbereich" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Basic-Fit hat Clubs in diesen Städten aus unserem Ratgeber:
 
@@ -117,6 +111,8 @@ Basic-Fit hat Clubs in diesen Städten aus unserem Ratgeber:
 Die meisten Clubs liegen in Nordrhein-Westfalen und Norddeutschland. Alle Clubs findest du bei [Basic-Fit](https://www.basic-fit.com/de-de/fitnessstudios-deutschland).
 
 <h2 id="classpass">Basic-Fit oder ClassPass?</h2>
+
+<div class="fotobanner smal foto-naast klein foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Hantelbänke und Kurzhantelständer im Freihantelbereich" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Gehst du oft ins Gym und brauchst keine Kurse in anderen Studios, ist Basic-Fit sehr günstig. Willst du zwischen Yoga, Boxen und Spinning wechseln, passt ein Sportpass wie ClassPass oft besser. Lies [Sportpass oder Mitgliedschaft?](/de/sportpass-oder-mitgliedschaft/)
 

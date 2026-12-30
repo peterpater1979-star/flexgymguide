@@ -10,7 +10,7 @@ crumb: "VivaGym"
 kicker: "Fornecedor: ginásio"
 ---
 
-<div class="fotobanner smal foto-vivagym" role="img" aria-label="Ginásio"></div>
+<div class="fotobanner smal foto-naast foto-vivagym" role="img" aria-label="Ginásio"></div>
 
 O VivaGym é uma cadeia de ginásios espanhola com mais de 40 ginásios em Portugal. Talvez conheças o nome Fitness Hut: o VivaGym comprou o Fitness Hut em 2018, e desde o fim de 2024 os ginásios chamam-se VivaGym. Os planos são sem fidelização. O preço depende do ginásio; vês o preço na página do teu ginásio em vivagym.com.
 
@@ -73,7 +73,6 @@ Passo a passo: [Cancelar o VivaGym](/pt/cancelar-vivagym/).
 <h2 id="cidades">Em que cidades?</h2>
 
 Lisboa tem mais de 25 ginásios, o Porto mais de 5 e o Algarve 5.
-
 
 <ul class="stedenlijst">
 <li><a href="https://www.vivagym.com/pt-pt/ginasios/lisboa/"><strong>Lisboa</strong></a> <span class="klein">mais de 25 ginásios</span></li>

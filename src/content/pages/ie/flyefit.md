@@ -10,7 +10,7 @@ crumb: "Flyefit"
 kicker: "Provider: gym chain"
 ---
 
-<div class="fotobanner smal foto-flyefit" role="img" aria-label="Gym"></div>
+<div class="fotobanner smal foto-naast foto-flyefit" role="img" aria-label="Gym"></div>
 
 Flyefit is an Irish gym chain with 22 gyms: most in Dublin, plus Cork and Galway. Membership is contract-free. You choose one gym or Flye Roaming for all gyms, and pay monthly, every three months or once a year. Classes are included.
 

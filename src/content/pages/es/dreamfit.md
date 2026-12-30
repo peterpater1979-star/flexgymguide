@@ -10,7 +10,7 @@ crumb: "Dreamfit"
 kicker: "Proveedor: gimnasio"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Gimnasio"></div>
+<div class="fotobanner smal foto-naast foto-gymketen" role="img" aria-label="Gimnasio"></div>
 
 Dreamfit es una cadena española de gimnasios grandes, con 26 clubes, casi la mitad en Madrid y alrededores. Tienes sala de musculación y cardio, zona funcional y más de 600 clases colectivas al mes incluidas en la cuota. Pagas mes a mes, sin permanencia. Cada club fija su precio.
 
@@ -82,7 +82,6 @@ Con **DREAM** entrenas en tu propio club. Algunos clubes tienen además una cuot
 - Pregunta qué tiene tu club: sauna, baño turco, piscina de agua fría, parking.
 - Lleva siempre toalla: es obligatoria en todo el gimnasio.
 - Apunta la fecha: la baja, antes del día 20, en recepción o en el área personal.
-
 
 <h2 id="ciudades">¿En qué ciudades?</h2>
 

@@ -10,7 +10,7 @@ crumb: "Club Pilates"
 kicker: "Proveedor: estudio de pilates"
 ---
 
-<div class="fotobanner smal foto-rostudios-reformer" role="img" aria-label="Pilates reformer"></div>
+<div class="fotobanner smal foto-naast foto-rostudios-reformer" role="img" aria-label="Pilates reformer"></div>
 
 Club Pilates es una cadena de estudios especializados en pilates con máquina. En España tiene más de 40 estudios, la mayoría en Madrid y alrededores y en Barcelona y su área. La base es el reformer, con otros aparatos como la silla EXO, la pelota Bosu y el TRX-trampolín. Hay nueve tipos de clase y cuatro niveles. Los precios los fija cada estudio: más abajo ves un ejemplo del estudio de Terrassa Nord.
 

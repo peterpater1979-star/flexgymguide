@@ -9,7 +9,7 @@ crumb: "PureGym"
 kicker: "Provider: gym chain"
 ---
 
-<div class="fotobanner smal foto-puregym" role="img" aria-label="Gym"></div>
+<div class="fotobanner smal foto-naast foto-puregym" role="img" aria-label="Gym"></div>
 
 PureGym is coming to Ireland. The chain has more than 700 gyms, among them in the UK, Denmark and Switzerland. Its first Irish gyms are planned for Dublin city centre in early 2027. Until then, there is no PureGym open in Ireland.
 

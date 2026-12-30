@@ -10,7 +10,7 @@ crumb: "Rostudios"
 kicker: "Aanbieder: boutique studio"
 ---
 
-<div class="fotobanner smal met-img" style="--pos: center 100%"><img src="/img/foto/rostudios-reformer-pilates-omgekeerde-v.webp" alt="Reformer pilates: vrouw in omgekeerde V-houding op de reformer" width="1000" height="595"><span class="fotocredit">Foto: Maria Charizani</span></div>
+<div class="fotobanner smal foto-naast met-img" style="--pos: center 100%"><img src="/img/foto/rostudios-reformer-pilates-omgekeerde-v.webp" alt="Reformer pilates: vrouw in omgekeerde V-houding op de reformer" width="1000" height="595"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 Rostudios is een boutiquestudio met twee soorten lessen: Rocycle, indoor cycling op muziek, en Roform, een les op de reformer die op pilates lijkt. Het merk heette eerst Rocycle en heeft studio's in Nederland, België en Duitsland. Je boekt alles in de app van Rostudios, met een Unlimited-lidmaatschap of per les.
 
@@ -27,6 +27,8 @@ Rostudios is een boutiquestudio met twee soorten lessen: Rocycle, indoor cycling
 <p class="klein">In andere steden kunnen de prijzen afwijken.</p>
 
 <h2 id="concept">Waar Rostudios voor staat</h2>
+
+<div class="fotobanner smal foto-naast klein met-img" style="--pos: center 30%"><img src="/img/foto/rostudios-indoor-cycling-rook.webp" alt="Vrouw op een spinningfiets in rook en lichteffecten tijdens een indoor cyclingles" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: Munbaik</span></div>
 
 Bij Rostudios draait het om hoe je je voelt als je weer buiten staat. “Your macrodose of happiness” is de belofte: even weg van je scherm, de muziek aan en 45 of 50 minuten helemaal in de les.
 
@@ -84,8 +86,6 @@ Een les van 50 minuten op de reformer, rustig en op je ademhaling, met veel krac
 
 De studio's in Amsterdam zijn elke dag open van 6.30 tot 21.15 uur. Er komen meer studio's bij. Het actuele overzicht zie je op de site van Rostudios.
 
-<div class="fotobanner smal met-img" style="--pos: center 30%"><img src="/img/foto/rostudios-indoor-cycling-rook.webp" alt="Vrouw op een spinningfiets in rook en lichteffecten tijdens een indoor cyclingles" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: Munbaik</span></div>
-
 <h2 id="prijzen">Lidmaatschap, credits en losse lessen</h2>
 
 Rostudios noemt de prijzen per stad. Dit zijn de prijzen voor Amsterdam (december 2026, andere steden in de tabel hieronder), gerekend in cycli van 28 dagen:
@@ -139,9 +139,9 @@ De prijzen verschillen per stad. Unlimited kost overal hetzelfde, de credits en 
 
 In Utrecht en Groningen kost het 8-lessen-lidmaatschap per jaar (13 cycli) € 936 en het 4-lessen-lidmaatschap € 520. Dat is € 9,00 en € 10,00 per les. Unlimited (€ 1.027 per jaar) loont daar pas als je meer dan 8 keer per 28 dagen gaat.
 
-<div class="fotobanner smal met-img" style="--pos: center bottom"><img src="/img/foto/rostudios-reformer-pilates-brug.webp" alt="Vrouw in brugpositie met één been omhoog op een reformer" width="1300" height="539" loading="lazy"><span class="fotocredit">Foto: Maria Charizani</span></div>
-
 <h2 id="opzeggen">Opzeggen</h2>
+
+<div class="fotobanner smal foto-naast klein met-img" style="--pos: center bottom"><img src="/img/foto/rostudios-reformer-pilates-brug.webp" alt="Vrouw in brugpositie met één been omhoog op een reformer" width="1300" height="539" loading="lazy"><span class="fotocredit">Foto: Maria Charizani</span></div>
 
 In het eerste jaar kun je Unlimited niet opzeggen. Daarna loopt het lidmaatschap door voor onbepaalde tijd en zeg je op elk moment op met 1 maand opzegtermijn, via je account of per e-mail. Wil je nergens aan vastzitten, koop dan losse lessen of een pakket. Stap voor stap: [Rostudios opzeggen](/nl/rostudios-opzeggen/).
 

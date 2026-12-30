@@ -11,7 +11,7 @@ kicker: "Fournisseur : salle de sport"
 zoekwoorden: "Liberty Gym, LibertyGym, Liberty Gym tarif, Liberty Gym prix"
 ---
 
-<div class="fotobanner smal foto-liberty-gym" role="img" aria-label="Salle de sport"></div>
+<div class="fotobanner smal foto-naast foto-liberty-gym" role="img" aria-label="Salle de sport"></div>
 
 Liberty Gym est un réseau de salles de sport à petit prix, en franchise. Les salles sont ouvertes 7 jours sur 7, de 6h à 23h, avec musculation, cardio et des coachs dans la salle. Ton abonnement te donne accès à tous les clubs du réseau. Le réseau est né dans l’Est : c’est le premier réseau de salles du Grand Est, et on le trouve aussi à Paris, en Provence et outre-mer.
 

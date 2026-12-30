@@ -10,13 +10,9 @@ crumb: "clever fit"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-<div class="fotobanner smal foto-clever-fit" role="img" aria-label="Fitnessstudio"></div>
+<div class="fotobanner smal foto-naast foto-clever-fit" role="img" aria-label="Fitnessstudio"></div>
 
 clever fit ist eine günstige Fitnesskette mit über 500 Studios in Deutschland und Europa, auch in Österreich. Die Studios werden von Franchisepartnern geführt. Deshalb unterscheiden sich Preise, Laufzeiten und Ausstattung von Studio zu Studio.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="#wien">clever fit in Wien</a>
-</div>
 
 <h2 id="kurz">Kurz und knapp</h2>
 
