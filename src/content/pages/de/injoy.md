@@ -81,16 +81,16 @@ Du kündigst immer bei dem Club, bei dem du den Vertrag abgeschlossen hast. In C
 
 Den Club in deiner Nähe findest du in der [Clubsuche von INJOY](https://www.injoy.de/fitnessstudios). In diesen Städten aus unserem Ratgeber gibt es INJOY Clubs:
 
-- [Augsburg](/de/augsburg/): INJOY Augsburg (Halderstraße)
-- [Berlin](/de/berlin/): INJOY Berlin Steglitz (Kamenzer Damm)
-- [Braunschweig](/de/braunschweig/): INJOY Braunschweig (Daimlerstraße) und INJOY Lady Braunschweig
-- [Bremen](/de/bremen/): INJOY GYM AND SWIM Bremen
-- [Dresden](/de/dresden/): INJOY Dresden-Loschwitz und INJOYmed Dresden
-- [Duisburg](/de/duisburg/): INJOY GYM AND SWIM Duisburg
-- [Köln](/de/koeln/): INJOY Köln-Wahn
-- [Mönchengladbach](/de/moenchengladbach/): INJOY GYM AND SWIM Mönchengladbach
+- **Augsburg:** INJOY Augsburg (Halderstraße)
+- **Berlin:** INJOY Berlin Steglitz (Kamenzer Damm)
+- **Braunschweig:** INJOY Braunschweig (Daimlerstraße) und INJOY Lady Braunschweig
+- **Bremen:** INJOY GYM AND SWIM Bremen
+- **Dresden:** INJOY Dresden-Loschwitz und INJOYmed Dresden
+- **Duisburg:** INJOY GYM AND SWIM Duisburg
+- **Köln:** INJOY Köln-Wahn
+- **Mönchengladbach:** INJOY GYM AND SWIM Mönchengladbach
 
-In Frankfurt gibt es keinen Club in der Stadt selbst, aber [in Offenbach](/de/frankfurt/) (Berliner Straße).
+Im Raum Frankfurt gibt es einen Club in Offenbach (Berliner Straße).
 
 <p class="klein">Clubliste nach der Clubsuche von injoy.de, Stand Dezember 2026. Clubs kommen und gehen, prüfe sie in der Clubsuche.</p>
 
