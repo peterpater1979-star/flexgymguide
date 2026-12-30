@@ -47,9 +47,9 @@ INJOY passt zu dir, wenn du lieber mit Anleitung trainierst und dir Betreuung wi
 <h2 id="auszeichnungen">Was Tests über INJOY sagen</h2>
 
 - **Deutsches Institut für Service-Qualität (DISQ), im Auftrag von ntv:** Platz 1 mit der Note „sehr gut“ in der Studie vom 28. Januar 2026. Getestet wurden sieben überregionale Fitnessstudio-Anbieter mit 63 verdeckten Tests vor Ort, bewertet wurden Beratung, Probetraining und Trainingsbedingungen. Auf Platz 2 kam Fitness First („sehr gut“), auf Platz 3 EASYFITNESS („gut“). Ebenfalls getestet wurden Basic-Fit, clever fit, FitX und McFit, die DISQ in der Pressemitteilung ohne Platzierung nennt. INJOY führt den Titel „Testsieger“ seit 2010.
-- **Deutschland Test mit FOCUS-MONEY:** „Höchste Weiterempfehlung“ in einer Kundenumfrage (FOCUS-MONEY 32/26). Diese Auszeichnung nennt INJOY selbst, wir haben sie nicht geprüft.
+- **Deutschland Test mit ServiceValue, veröffentlicht in FOCUS 32/26:** In der Kategorie Fitnessstudios erhielt INJOY die Auszeichnung „Höchste Weiterempfehlung“ und das Zeichen „Langzeitsieger“ (seit 2022 jedes Jahr mindestens „Hohe Weiterempfehlung“). Grundlage ist eine Online-Befragung von Verbrauchern im Juni 2026: Sie geben an, ob sie einen Anbieter, bei dem sie in den letzten 24 Monaten Kunde waren, weiterempfehlen würden. In der Kategorie standen neun Anbieter: INJOY, EASYFITNESS, Kieser Training, PRIME TIME Fitness, wellyou, Mrs.Sporty, Just Fit, Holmes Place und Basic-Fit. Die Veröffentlichung in FOCUS ist als Verlagssonderveröffentlichung gekennzeichnet.
 
-Die DISQ-Studie bewertet vor allem Service und Beratung. Ob dir der Club gefällt, siehst du am besten bei einem Besuch.
+Die DISQ-Studie bewertet vor allem Service und Beratung, die Befragung die Weiterempfehlung. Ob dir der Club gefällt, siehst du am besten bei einem Besuch.
 
 <h2 id="preise">Was kostet INJOY?</h2>
 
