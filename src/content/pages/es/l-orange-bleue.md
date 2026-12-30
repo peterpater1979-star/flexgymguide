@@ -242,6 +242,13 @@ Solo si el gimnasio está de acuerdo. Según las condiciones generales, la suspe
 </details>
 
 <details>
+<summary>¿Qué es el derecho de aplazamiento?</summary>
+
+Si tu contrato es de 12 meses o más, el reglamento interno te da derecho a aplazar tu cuota cuando faltas al menos 15 días seguidos. Son 4 semanas con un contrato de 12 meses y 12 semanas con uno de 24 meses o más. Antes de ausentarte tienes que ir al gimnasio a rellenar una ficha de aplazamiento.
+
+</details>
+
+<details>
 <summary>¿Puedo irme antes de que acabe la permanencia sin pagar?</summary>
 
 Sí, en dos casos: una enfermedad que te impida para siempre hacer deporte, con certificado médico, o un traslado profesional a más de 20 km de un gimnasio L’Orange bleue, con justificante. Los documentos deben estar fechados en los 30 días anteriores. En otros casos pagas las cuotas pendientes hasta el final de la permanencia.
