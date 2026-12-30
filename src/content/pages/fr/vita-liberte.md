@@ -5,7 +5,7 @@ path: "/fr/vita-liberte/"
 description: "Tarifs Vita Liberté : FULL 36,75 € toutes les 4 semaines avec engagement, FREEDOM FULL 46,75 € sans, étudiants dès 26,85 €. Welcome Pack et options."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Vita Liberté"
 kicker: "Fournisseur : salle de sport"
 zoekwoorden: "Vita Liberte, Vitaliberté, Vita Liberté tarif"
@@ -156,6 +156,48 @@ Tu paies toutes les 4 semaines : de 26,85 € (ETUDIANT, avec engagement) à 46,
 <summary>Peut-on mettre son abonnement en pause ?</summary>
 
 Oui. Avec le Welcome Pack, tu peux geler tes prélèvements 28 jours de suite par an, sans justificatif.
+
+</details>
+
+<details>
+<summary>Que se passe-t-il si mon prélèvement est refusé ?</summary>
+
+Vita Liberté représente le prélèvement le 10 du mois suivant. S’il est encore refusé, tu paies directement à ton club. Ta carte peut être suspendue dès le premier incident.
+
+</details>
+
+<details>
+<summary>Puis-je résilier si je suis malade ?</summary>
+
+Pendant les 52 semaines, seulement si une maladie ou un accident grave t’empêche définitivement d’aller à la salle. Tu envoies une lettre recommandée avec ta carte et un justificatif, et ton contrat s’arrête 4 semaines après. Pour un arrêt plus court, demande plutôt une suspension.
+
+</details>
+
+<details>
+<summary>À partir de quel âge peut-on s’inscrire ?</summary>
+
+À partir de 16 ans, avec l’autorisation des parents si tu es mineur.
+
+</details>
+
+<details>
+<summary>Faut-il un certificat médical ?</summary>
+
+Oui, les conditions générales en parlent : tu confirmes avec un certificat que tu peux faire du sport. Demande à ton club ce qu’il veut recevoir.
+
+</details>
+
+<details>
+<summary>Les cours collectifs sont-ils compris partout ?</summary>
+
+Dans tous les clubs, tu as accès au cardio, à la musculation et aux cours vidéo. Les cours avec coach, le suivi et la fontaine à boisson font partie des formules FULL.
+
+</details>
+
+<details>
+<summary>Puis-je laisser mes affaires dans un casier ?</summary>
+
+Oui, mais seulement pendant ta séance. Tu le vides avant de partir, et mieux vaut laisser tes objets de valeur chez toi.
 
 </details>
 

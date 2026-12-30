@@ -61,7 +61,7 @@ Depende de tu contrato y de tu club. Pregúntalo en tu club si no lo ves en el c
 <details>
 <summary>¿Y si me mudo?</summary>
 
-Si te mudas a más de 16 km, puedes pasar tu cuota a otro club sin coste.
+Si te mudas a más de 16 km, puedes pasar tu cuota a otro club sin coste. Pagas la cuota del club nuevo, que puede ser más alta.
 
 </details>
 

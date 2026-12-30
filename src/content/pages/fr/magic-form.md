@@ -5,7 +5,7 @@ path: "/fr/magic-form/"
 description: "Prix Magic Form : Magic One dès 30 €, Magic+ 40 € les 4 semaines avec engagement, Magic Full sans engagement 50 €. Droits d’entrée, options, 30 salles."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Magic Form"
 kicker: "Fournisseur : salle de sport"
 ---
@@ -143,6 +143,55 @@ Dès 30 € toutes les 4 semaines pour Magic One avec engagement, et 20 € pour
 <summary>Peut-on essayer Magic Form ?</summary>
 
 Oui. Tu réserves une séance d’essai en ligne pour 10 €, dans le club de ton choix. Les séances suivantes coûtent 15 € (novembre 2026).
+
+</details>
+
+<details>
+<summary>Faut-il réserver les cours collectifs ?</summary>
+
+En général non, les cours sont en accès libre. Certains clubs ont des cours sur réservation : demande à l’accueil. Les cours sont compris dans Magic+ et Magic Full.
+
+</details>
+
+<details>
+<summary>Peut-on suspendre son abonnement chez Magic Form ?</summary>
+
+Pendant une grossesse, oui : avec un certificat médical, tu peux reporter ton abonnement de quelques mois. Pour une autre raison, demande à ton club.
+
+</details>
+
+<details>
+<summary>À partir de quel âge peut-on aller chez Magic Form ?</summary>
+
+À partir de 16 ans, avec une autorisation parentale. Certains clubs ont aussi des formules Magic Kids pour les enfants.
+
+</details>
+
+<details>
+<summary>Que dois-je apporter ?</summary>
+
+Des chaussures de sport propres, une serviette (obligatoire) et un cadenas. Tu as oublié quelque chose ? Tu peux acheter une serviette ou un cadenas au club.
+
+</details>
+
+<details>
+<summary>Puis-je prêter ma carte à quelqu’un ?</summary>
+
+Non, ta carte est à ton nom. Si tu la perds, préviens l’accueil : la nouvelle carte est payante.
+
+</details>
+
+<details>
+<summary>Les salles sont-elles ouvertes le week-end ?</summary>
+
+Oui, du lundi au dimanche, sauf certains jours fériés. En général de 8h à 22h en semaine et de 9h à 18h le week-end, mais les horaires changent d’un club à l’autre.
+
+</details>
+
+<details>
+<summary>Quels moyens de paiement sont acceptés ?</summary>
+
+Carte bancaire, espèces, chèque et coupons sport ANCV. Les chèques-vacances ne sont pas acceptés.
 
 </details>
 

@@ -103,7 +103,7 @@ Todos los clubes están en [anytimefitness.com](https://www.anytimefitness.com/e
 
 - **Darse de baja:** con el formulario «Cancelar mi suscripción» en la página de tu club, o en el propio club. El preaviso y los posibles costes dependen de tu contrato.
 - **Pausar:** pide una pausa a tu club; la duración y el precio dependen del club.
-- **Mudarte:** si te mudas a más de 16 km, puedes pasar tu cuota a otro club sin coste.
+- **Mudarte:** si te mudas a más de 16 km, puedes pasar tu cuota a otro club. El cambio no cuesta nada, pero pagas la cuota del club nuevo, que puede ser más alta.
 
 Todo el detalle: [Darse de baja en Anytime Fitness](/es/baja-anytime-fitness/).
 
@@ -177,6 +177,69 @@ Sí. Con tu llave o la app entras a cualquier hora, todos los días. El personal
 <summary>¿Puedo entrenar en Anytime Fitness en otros países?</summary>
 
 Sí. Con tu cuota entras en todos los clubes Anytime Fitness del mundo, 5.200 según la cadena.
+
+</details>
+
+<details>
+<summary>¿Cuánto cuesta dejar Anytime Fitness antes de tiempo?</summary>
+
+Según las condiciones, pagas la mitad de la cuota por cada mes que te quede de permanencia. No pagas esos meses si una enfermedad grave te impide entrenar al menos 6 meses, si pierdes tu trabajo principal, o si te mudas a más de 20 km y no hay otro Anytime Fitness cerca. Necesitas un justificante.
+
+</details>
+
+<details>
+<summary>¿Mi contrato termina solo al acabar la permanencia?</summary>
+
+No, sigue mes a mes. Avisa por escrito al menos 15 días antes del mes siguiente. Las condiciones hablan también de un mes antes del final de la permanencia, así que avisa con un mes para ir sobre seguro. Dejar de pagar no cuenta como baja.
+
+</details>
+
+<details>
+<summary>¿Me devuelven el dinero de la llave?</summary>
+
+Las condiciones no hablan de ninguna devolución. La llave es del club, aunque la pagues tú. Pregunta antes de apuntarte si es un pago único o una fianza. Si la pierdes, el club puede cobrarte una nueva.
+
+</details>
+
+<details>
+<summary>¿Puedo pausar mi cuota?</summary>
+
+Según las condiciones, solo por un motivo médico y de 3 a 6 meses. Durante la pausa pagas la mitad de la cuota, y la permanencia se alarga. Avisa por escrito 15 días antes del mes siguiente.
+
+</details>
+
+<details>
+<summary>¿Puedo arrepentirme después de apuntarme?</summary>
+
+Sí, si te apuntaste por internet o por teléfono: tienes 14 días y te devuelven lo que has pagado. Si firmas en el club, las condiciones no dan este plazo.
+
+</details>
+
+<details>
+<summary>¿Puedo llevar a un amigo?</summary>
+
+Solo si el club te da permiso antes. Si entras con alguien sin avisar, el club te cobra una entrada y una multa. Tampoco puedes prestar tu llave: podrías perder tu plaza.
+
+</details>
+
+<details>
+<summary>¿Pueden entrar los menores de 18 años?</summary>
+
+Con 16 o 17 años, solo si un socio mayor de edad los acompaña todo el tiempo. Por debajo de 16 no se puede entrar.
+
+</details>
+
+<details>
+<summary>¿Qué pasa si devuelvo un recibo?</summary>
+
+El club desactiva tu llave y puede cobrarte gastos. Con dos cuotas seguidas sin pagar puede cancelar tu contrato.
+
+</details>
+
+<details>
+<summary>¿Puede subir mi cuota?</summary>
+
+Durante la permanencia, no. Después sí: el club te avisa por escrito 30 días antes, y en ese plazo puedes irte sin penalización.
 
 </details>
 

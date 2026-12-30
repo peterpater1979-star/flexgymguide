@@ -173,6 +173,62 @@ Con Premium o Ultimate entrenas en todos los clubes de España, Francia, Bélgic
 
 </details>
 
+<details>
+<summary>Me he apuntado con permanencia por error. ¿Puedo cambiarlo?</summary>
+
+Si te apuntaste en la web, tienes 14 días para desistir, siempre que no hayas entrenado todavía. Desde la app no se puede. Si te apuntaste en la pantalla del club, no tienes este derecho, así que mira bien si has elegido Flex antes de confirmar.
+
+</details>
+
+<details>
+<summary>¿Puedo irme antes si me mudo?</summary>
+
+Sí. Avisas con 4 semanas y presentas un documento oficial con tu nueva dirección. Con Flex, la baja cuenta desde el final del periodo que ya has pagado.
+
+</details>
+
+<details>
+<summary>¿Qué pasa si falla el pago de Basic-Fit?</summary>
+
+Tu código QR se bloquea hasta que pagues. Después de un aviso pueden sumarse gastos, y con dos cuotas sin pagar Basic-Fit puede cancelar tu contrato. Mientras tengas una deuda, tampoco puedes hacerte socio de nuevo.
+
+</details>
+
+<details>
+<summary>¿Y si me lesiono o me pongo enfermo?</summary>
+
+Con un justificante médico puedes congelar tu cuota hasta que vuelvas a entrenar. Si ya no vas a poder entrenar nunca más, puedes darte de baja, también con justificante.
+
+</details>
+
+<details>
+<summary>¿Qué edad hay que tener para entrenar en Basic-Fit?</summary>
+
+16 años para ser socio. En los clubes de 24 horas necesitas 18 años para entrar cuando no hay personal, normalmente de 22:30 a 7:00.
+
+</details>
+
+<details>
+<summary>¿Puede venir un amigo menor de edad?</summary>
+
+Sí, desde los 14 años. Tiene que registrarse antes en My Basic-Fit. Para traer a alguien necesitas Premium (una vez por semana) o Ultimate (siempre que quieras).
+
+</details>
+
+<details>
+<summary>¿Qué pasa si cierra mi club?</summary>
+
+Si el cierre es temporal, puedes ir a otro club o congelar tu cuota. Si cierra para siempre y no hay otro Basic-Fit a menos de 5 km, te das de baja gratis y sin preaviso.
+
+</details>
+
+<details>
+<summary>¿Puede subir el precio de mi cuota?</summary>
+
+Durante el primer año, no. Después Basic-Fit puede revisarlo una vez al año, según la subida del IPC.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.basic-fit.com/es-es/precios">Ir a la web de Basic-Fit</a>
 </div>
