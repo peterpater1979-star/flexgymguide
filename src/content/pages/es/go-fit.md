@@ -10,7 +10,7 @@ crumb: "GOfit"
 kicker: "Proveedor: centro deportivo"
 ---
 
-<div class="fotobanner smal foto-gymketen" role="img" aria-label="Centro deportivo"></div>
+<div class="fotobanner smal foto-naast foto-gymketen" role="img" aria-label="Centro deportivo"></div>
 
 GOfit es una cadena española de centros deportivos grandes, con unos 20 centros, sobre todo en Madrid y alrededores, y también en Málaga, Sevilla, Granada, Oviedo, Santander, Valladolid, Vitoria, Córdoba, Ciudad Real y Canarias. La diferencia con un gimnasio low cost: con tu cuota tienes también piscinas, spa y más de 150 clases a la semana.
 

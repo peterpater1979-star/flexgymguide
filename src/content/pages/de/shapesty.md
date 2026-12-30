@@ -10,7 +10,7 @@ crumb: "Shapesty"
 kicker: "Anbieter: Boutique-Studio"
 ---
 
-<div class="fotobanner smal foto-shapesty" role="img" aria-label="Training am Reformer"></div>
+<div class="fotobanner smal foto-naast foto-shapesty" role="img" aria-label="Training am Reformer"></div>
 
 Shapesty ist ein Boutique-Studio für Lagree in Berlin. Lagree ist ein intensives Training auf dem Megaformer mit geringer Belastung für die Gelenke. Du buchst Kurse einzeln, im Paket oder mit einer Mitgliedschaft.
 

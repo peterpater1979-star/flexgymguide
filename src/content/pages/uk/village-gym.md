@@ -10,7 +10,7 @@ crumb: "Village Gym"
 kicker: "Provider: health club"
 ---
 
-<div class="fotobanner smal foto-village-gym" role="img" aria-label="Indoor swimming pool"></div>
+<div class="fotobanner smal foto-naast foto-village-gym" role="img" aria-label="Indoor swimming pool"></div>
 
 Village Gym is a chain of 35 health clubs at Village Hotels across the UK. Every club has a gym floor, a heated indoor pool, a sauna and a steam room, and more than 100 group classes a week. You choose a Peak or Off Peak membership, with a 12-month agreement or a shorter flexible term. Each club sets its own prices.
 

@@ -11,7 +11,7 @@ kicker: "Anbieter: Fitnessclub"
 noindex: google
 ---
 
-<div class="fotobanner smal foto-john-reed met-img"><img src="/img/foto/john-reed.webp" alt="Reformer-Pilates-Studio in einem Backsteingewölbe bei JOHN REED" width="900" height="601"><span class="fotocredit">Foto: JOHN REED</span></div>
+<div class="fotobanner smal foto-naast foto-john-reed met-img"><img src="/img/foto/john-reed.webp" alt="Reformer-Pilates-Studio in einem Backsteingewölbe bei JOHN REED" width="900" height="601"><span class="fotocredit">Foto: JOHN REED</span></div>
 
 JOHN REED ist eine Kette von Fitnessclubs mit Design, Musik und Kursen. Sie gehört wie McFit zur RSG Group und hat 47 Clubs in 8 Ländern. In Österreich gibt es Clubs unter anderem in Wien, Linz und Salzburg.
 
@@ -36,9 +36,9 @@ JOHN REED ist eine Kette von Fitnessclubs mit Design, Musik und Kursen. Sie geh�
 
 JOHN REED setzt auf Design und Musik, mit Live-DJs. Je nach Club gibt es Live-Kurse und Group Workouts, eine Sauna und Relax Lounge, einen Bereich nur für Frauen und eine Getränke-Flatrate. Nicht jeder Club hat alles. Prüfe vor dem Abschluss, was dein Club bietet.
 
-<div class="fotobanner smal foto-john-reed-pagina met-img"><img src="/img/foto/john-reed-pagina.webp" alt="Backsteingang mit Graffiti-Kunst und Sitzecke im Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: JOHN REED</span></div>
-
 <h2 id="preise">Preise und Club-Kategorien</h2>
+
+<div class="fotobanner smal foto-naast klein foto-john-reed-pagina met-img"><img src="/img/foto/john-reed-pagina.webp" alt="Backsteingang mit Graffiti-Kunst und Sitzecke im Studio" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: JOHN REED</span></div>
 
 JOHN REED teilt die Clubs in Kategorien (Cluster) ein. Je höher die Kategorie, desto mehr zahlst du. In Österreich kostet Flex in Cluster 2 (zum Beispiel Linz und Salzburg) regulär 60 € im Monat. Dazu kommt ein einmaliges Starterpaket von 40 €. Nach 12 Monaten kann der Beitrag pro Vertragsjahr um 2 € steigen.
 

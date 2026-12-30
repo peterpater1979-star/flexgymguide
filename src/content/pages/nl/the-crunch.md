@@ -10,7 +10,7 @@ crumb: "The Crunch"
 kicker: "Aanbieder: sportschool"
 ---
 
-<div class="fotobanner smal foto-the-crunch" role="img" aria-label="Sportschool"></div>
+<div class="fotobanner smal foto-naast foto-the-crunch" role="img" aria-label="Sportschool"></div>
 
 The Crunch is een fitness- en healthclub met één club, aan de Vlierweg in Amsterdam-Noord. Je traint met kracht- en cardioapparaten, waaronder Technogym Kinesis, en volgt groepslessen van spinning en Zumba tot boksen en HYROX. Daarnaast zijn er een sauna en stoombad, personal training en een fysiotherapeut in het gebouw. Je parkeert er 90 minuten gratis.
 

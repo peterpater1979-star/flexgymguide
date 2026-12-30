@@ -10,7 +10,7 @@ crumb: "Snap Fitness"
 kicker: "Provider: gym"
 ---
 
-<div class="fotobanner smal foto-snap-fitness" role="img" aria-label="Gym"></div>
+<div class="fotobanner smal foto-naast foto-snap-fitness" role="img" aria-label="Gym"></div>
 
 Snap Fitness is a chain of small 24/7 gyms with more than 100 clubs in the UK, mostly in smaller towns and suburbs. Each club is a franchise and sets its own prices. Classes are included, and with a full membership you can also train at Snap Fitness clubs across the UK and abroad.
 

@@ -11,7 +11,7 @@ kicker: "Anbieter: Sportpass"
 noindex: google
 ---
 
-<div class="fotobanner smal foto-myclubs" role="img" aria-label="Training im Studio"></div>
+<div class="fotobanner smal foto-naast foto-myclubs" role="img" aria-label="Training im Studio"></div>
 
 myClubs ist ein Sportpass, mit dem du Kurse und Trainings bei Partnerstudios buchst: über 35 Sportarten, von Gym, Yoga und Pilates bis Tennis, Boxen und Cross-Training, frei kombinierbar. In der Schweiz gibt es myClubs unter anderem in Zürich und in weiteren Städten. Du wählst ein Monatsabo mit einer festen Zahl Trainings oder einen 10er-Block ohne Abo.
 

@@ -10,7 +10,7 @@ crumb: "Dutch Gym"
 kicker: "Aanbieder: sportschool"
 ---
 
-<div class="fotobanner smal foto-dutch-gym" role="img" aria-label="Sportschool"></div>
+<div class="fotobanner smal foto-naast foto-dutch-gym" role="img" aria-label="Sportschool"></div>
 
 Dutch Gym is een Utrechtse sportschool met drie clubs die 24 uur per dag open zijn. Je traint met kracht- en cardioapparaten en in een functional zone met HYROX, en met Premium volg je ook groepslessen zoals bootcamp, yoga, spinning en bokszaktraining. Daarnaast is er een wellnessdeel met onder meer sauna, infraroodsauna en hydromassage. Je komt binnen met een QR-code in de app. Met Premium of Flex train je in alle clubs.
 

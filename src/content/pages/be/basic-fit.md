@@ -9,7 +9,7 @@ crumb: "Basic-Fit"
 kicker: "Aanbieder: sportschoolketen"
 ---
 
-<div class="fotobanner smal foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Krachtapparaten in een sportzaal bij Basic-Fit" width="1000" height="667"><span class="fotocredit">Foto: Basic-Fit</span></div>
+<div class="fotobanner smal foto-naast foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Krachtapparaten in een sportzaal bij Basic-Fit" width="1000" height="667"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Basic-Fit heeft meer dan 230 clubs in België, waarvan meer dan 170 dag en nacht open. Basic-Fit zit ook in Nederland, Luxemburg, Frankrijk, Spanje en Duitsland. Je kiest een abonnement (Comfort, Premium of Ultimate) en of je een jaar vastzit of met Flex nergens aan vastzit.
 
@@ -29,6 +29,8 @@ Basic-Fit heeft meer dan 230 clubs in België, waarvan meer dan 170 dag en nacht
 </div>
 
 <h2 id="concept">Waar Basic-Fit voor staat</h2>
+
+<div class="fotobanner smal foto-naast klein foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bankjes en dumbbellrek in de vrijegewichtenruimte" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 Basic-Fit wil sporten makkelijk en betaalbaar maken. Je traint zelfstandig, op het moment dat jou past, in een van de vele clubs in België of daarbuiten.
 
@@ -70,6 +72,8 @@ Basic-Fit België heeft geen apart studententarief: op de prijzenpagina staan vo
 
 <h3 id="ziekenfonds">Een deel terug via je ziekenfonds</h3>
 
+<div class="fotobanner smal foto-naast klein foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Rekken en een liftingplatform in de vrijegewichtenruimte" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
+
 De meeste Belgische ziekenfondsen betalen elk jaar een deel van je sportabonnement terug, ook bij Basic-Fit. Je neemt het formulier van je ziekenfonds mee naar je club, Basic-Fit vult het in, en jij stuurt het naar je ziekenfonds. Dat kan één keer per jaar per lidmaatschap.
 
 | Ziekenfonds | Terugbetaling per jaar (volgens Basic-Fit) |
@@ -83,8 +87,6 @@ De meeste Belgische ziekenfondsen betalen elk jaar een deel van je sportabonneme
 <p class="klein">De bedragen en voorwaarden bepaalt je ziekenfonds, en ze kunnen elk jaar veranderen.</p>
 
 Met € 50 terug van Helan kost een jaar Comfort je in het eerste jaar dus € 294,86 in plaats van € 344,86. Als student ben je vaak nog bij je ouders aangesloten: dan vraag je de terugbetaling via hun ziekenfonds aan.
-
-<div class="fotobanner smal foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Rekken en een liftingplatform in de vrijegewichtenruimte" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="jaar">Wat je in een jaar betaalt</h2>
 
@@ -122,8 +124,6 @@ Stap voor stap: [Basic-Fit opzeggen](/be/basic-fit-opzeggen/).
 <h2 id="steden">Basic-Fit in jouw stad</h2>
 
 Lees onze stadsgidsen voor [Brussel](/be/brussel/), [Antwerpen](/be/antwerpen/) en [Gent](/be/gent/).
-
-<div class="fotobanner smal foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Bankjes en dumbbellrek in de vrijegewichtenruimte" width="1000" height="562" loading="lazy"><span class="fotocredit">Foto: Basic-Fit</span></div>
 
 <h2 id="keuze">Basic-Fit of ClassPass?</h2>
 

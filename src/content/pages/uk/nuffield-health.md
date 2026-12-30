@@ -10,7 +10,7 @@ crumb: "Nuffield Health"
 kicker: "Provider: health club"
 ---
 
-<div class="fotobanner smal foto-nuffield-health" role="img" aria-label="Trainer explaining a barbell lift"></div>
+<div class="fotobanner smal foto-naast foto-nuffield-health" role="img" aria-label="Trainer explaining a barbell lift"></div>
 
 Nuffield Health is a healthcare charity with more than 100 Fitness & Wellbeing gyms across the UK. Most gyms have a pool, and many also have a sauna and steam room. Your membership gives you access to more gyms than just your own, and the price depends on your home gym and how many gyms you can use.
 
@@ -77,9 +77,9 @@ You choose how to pay: standard monthly (you commit to one full calendar month),
 
 Use your home gym at least half of the time. Visiting a gym outside your group costs a guest fee at half the normal rate.
 
-<div class="fotobanner smal foto-nuffield-health-2" role="img" aria-label="Trainer coaching a member on a mat"></div>
-
 <h2 id="cancel">Cancelling and freezing</h2>
+
+<div class="fotobanner smal foto-naast klein foto-nuffield-health-2" role="img" aria-label="Trainer coaching a member on a mat"></div>
 
 - **Cancel:** in writing to your home gym, by email or with a form at the gym. You give a calendar month's notice. If your notice arrives on the 1st, your membership ends on the last day of that month; later in the month, it ends at the end of the next month. Keep your direct debit running until then.
 - **12-month commitment:** you can only leave early for set reasons, such as pregnancy, serious illness or injury, redundancy, or moving more than 5 miles from any Nuffield Health gym.

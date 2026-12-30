@@ -10,7 +10,7 @@ crumb: "Mrs.Sporty"
 kicker: "Anbieter: Fitnessclub für Frauen"
 ---
 
-<div class="fotobanner smal foto-mrs-sporty met-img"><img src="/img/foto/mrs-sporty.webp" alt="Frauengruppe beim Training mit Kurzhanteln im Studio bei Mrs.Sporty" width="900" height="450"><span class="fotocredit">Foto: Mrs.Sporty</span></div>
+<div class="fotobanner smal foto-naast foto-mrs-sporty met-img"><img src="/img/foto/mrs-sporty.webp" alt="Frauengruppe beim Training mit Kurzhanteln im Studio bei Mrs.Sporty" width="900" height="450"><span class="fotocredit">Foto: Mrs.Sporty</span></div>
 
 Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit über 250 Clubs in Europa. Das Training dauert 30 Minuten und ist für zwei- bis dreimal pro Woche gedacht. Die Clubs werden von Franchisepartnerinnen und -partnern geführt, deshalb hat jeder Club eigene Preise.
 
@@ -43,14 +43,14 @@ Mrs.Sporty ist eine gute Wahl, wenn dir ein großes Gym zu anonym ist. Für schw
 
 <h2 id="training">So trainierst du bei Mrs.Sporty</h2>
 
+<div class="fotobanner smal foto-naast klein foto-mrs-sporty-pagina met-img"><img src="/img/foto/mrs-sporty-pagina.webp" alt="Frauen strecken die Arme beim Gruppentraining nach oben" width="1000" height="500" loading="lazy"><span class="fotocredit">Foto: Mrs.Sporty</span></div>
+
 - **daily30:** Training in einer kleinen Gruppe, 30 Minuten
 - **Pixformance Smart Trainer:** individuelles Training an einem Smart Trainer, 30 Minuten
 - **MyPelvi:** Beckenbodentraining
 - **Online-Training:** auch von zu Hause
 
 Mrs.Sporty passt zu dir, wenn du lieber unter Frauen trainierst und kurze, feste Einheiten magst. Zum Training gehört ein individueller Trainingsplan, der auf dein Ziel zugeschnitten ist, etwa Abnehmen, Straffen oder weniger Rückenschmerzen. Außerdem gibt es täglich einen Kurs nur für Frauen.
-
-<div class="fotobanner smal foto-mrs-sporty-pagina met-img"><img src="/img/foto/mrs-sporty-pagina.webp" alt="Frauen strecken die Arme beim Gruppentraining nach oben" width="1000" height="500" loading="lazy"><span class="fotocredit">Foto: Mrs.Sporty</span></div>
 
 <h2 id="preise">Was kostet Mrs.Sporty?</h2>
 

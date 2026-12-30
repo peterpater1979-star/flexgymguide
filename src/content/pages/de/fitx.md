@@ -10,7 +10,7 @@ crumb: "FitX"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-<div class="fotobanner smal met-img" style="--pos: center 60%"><img src="/img/foto/fitx.webp" alt="Freihantelbereich im FitX Gelsenkirchen-Hessler" width="900" height="600"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
+<div class="fotobanner smal foto-naast met-img" style="--pos: center 60%"><img src="/img/foto/fitx.webp" alt="Freihantelbereich im FitX Gelsenkirchen-Hessler" width="900" height="600"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
 
 FitX ist eine günstige Fitnesskette mit 115 Studios in Deutschland. Es gibt nur eine Mitgliedschaft, und die gilt in allen Studios. Die Studios sind rund um die Uhr geöffnet, und Kurse mit Coaches sind im Preis enthalten.
 
@@ -80,12 +80,12 @@ Zum Vergleich, auch monatlich kündbar (erstes Jahr, Dezember 2026): [JOHN REED]
 
 <h3>Bevor du abschließt</h3>
 
+<div class="fotobanner smal foto-naast klein met-img" style="--pos: center 50%"><img src="/img/foto/fitx-pagina.webp" alt="Kursraum für Gruppenkurse im FitX Berlin-Spandau" width="1000" height="666" loading="lazy"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
+
 - Mach das kostenlose Probetraining, am besten zu der Uhrzeit, zu der du später trainierst.
 - Prüf, wann Personal im Studio ist (9 bis 21 Uhr) und ob dir das reicht.
 - Rechne im ersten Monat mit 58 €.
 - Unter 18? Dann schließt du den Vertrag im Studio ab, mit Zustimmung deiner Eltern.
-
-<div class="fotobanner smal met-img" style="--pos: center 50%"><img src="/img/foto/fitx-pagina.webp" alt="Kursraum für Gruppenkurse im FitX Berlin-Spandau" width="1000" height="666" loading="lazy"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
 
 <h2 id="ausprobieren">Ausprobieren, Alter und Pause</h2>
 
@@ -96,8 +96,6 @@ Zum Vergleich, auch monatlich kündbar (erstes Jahr, Dezember 2026): [JOHN REED]
 | **Mindestalter** | 14 Jahre. Online ab 18 Jahren, jünger: Vertrag im Studio mit Zustimmung der Eltern |
 | **Pause (Ruhezeit)** | Bis zu 3 Monate innerhalb von 12 Monaten ab Vertragsbeginn. Der Vertrag bleibt mit einem Monat Frist kündbar |
 | **Zugang** | Mit einem persönlichen Zutrittsmedium, das auch für den Spind gilt |
-
-<div class="fotobanner smal met-img" style="--pos: center 55%"><img src="/img/foto/fitx-duisburg-freihantelbereich.webp" alt="Racks und Hebebühnen im Freihantelbereich eines FitX Studios in Duisburg-Hafen" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
 
 <h2 id="kuendigen">Vertrag und Kündigung</h2>
 
@@ -129,6 +127,8 @@ Schritt für Schritt: [FitX kündigen](/de/fitx-kuendigen/).
 </details>
 
 <h2 id="staedte">FitX in deiner Stadt</h2>
+
+<div class="fotobanner smal foto-naast klein met-img" style="--pos: center 55%"><img src="/img/foto/fitx-duisburg-freihantelbereich.webp" alt="Racks und Hebebühnen im Freihantelbereich eines FitX Studios in Duisburg-Hafen" width="1000" height="667" loading="lazy"><span class="fotocredit">Foto: FitX Deutschland GmbH</span></div>
 
 FitX hat Studios in diesen Städten aus unserem Ratgeber:
 

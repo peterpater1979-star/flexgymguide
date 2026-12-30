@@ -11,7 +11,7 @@ kicker: "Anbieter: Fitnessstudio"
 zoekwoorden: "AG Medical Fitness, AG Pass"
 ---
 
-<div class="fotobanner smal foto-ag-medical-fitness" role="img" aria-label="Trainingsgeräte im Fitnessstudio"><span class="fotocredit">Foto: Hiroom</span></div>
+<div class="fotobanner smal foto-naast foto-ag-medical-fitness" role="img" aria-label="Trainingsgeräte im Fitnessstudio"><span class="fotocredit">Foto: Hiroom</span></div>
 
 AG Medical Fitness ist eine Studiokette mit 17 Standorten, vor allem im Raum Mainz und Rhein-Main. Du zahlst nicht pro Monat, sondern pro Woche, und du wählst zwischen einem monatlich kündbaren Pass und einer Mitgliedschaft über 12 Monate.
 

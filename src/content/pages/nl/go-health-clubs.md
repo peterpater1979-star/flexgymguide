@@ -10,7 +10,7 @@ crumb: "Go! Health Clubs"
 kicker: "Aanbieder: sportschoolketen"
 ---
 
-<div class="fotobanner smal foto-go-health-clubs" role="img" aria-label="Training met een coach"></div>
+<div class="fotobanner smal foto-naast foto-go-health-clubs" role="img" aria-label="Training met een coach"></div>
 
 Go! Health Clubs is een Nederlandse sportschoolketen rond één idee: een circuittraining van 30 minuten op apparaten die zichzelf instellen. Je draagt een polsband met je gegevens, en de apparaten passen zich aan jou aan. Er loopt altijd een coach rond. Veel clubs hebben daarnaast small group trainingen, groepslessen of een fysiotherapeut in huis. De clubs zijn vaak in handen van een eigen ondernemer, dus het aanbod verschilt per club.
 

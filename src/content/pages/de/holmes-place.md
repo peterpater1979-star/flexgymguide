@@ -10,7 +10,7 @@ crumb: "Holmes Place"
 kicker: "Anbieter: Premium-Club"
 ---
 
-<div class="fotobanner smal foto-holmes-place" role="img" aria-label="Fitnessclub"></div>
+<div class="fotobanner smal foto-naast foto-holmes-place" role="img" aria-label="Fitnessclub"></div>
 
 Holmes Place ist eine Kette von Premium-Fitnessclubs mit Standorten in mehreren europäischen Ländern. Die Clubs liegen in guten Lagen in der Stadt und setzen auf Service, Kurse und Entspannung. Das hat seinen Preis: In Deutschland zahlst du je nach Club und Laufzeit im Schnitt rund 50 bis 176 € im Monat. Die Preise pro Club stehen inzwischen auf der Website von Holmes Place.
 
@@ -102,8 +102,6 @@ Die Preise unterscheiden sich pro Club. Holmes Place nennt sie als Durchschnitts
 
 In jeder Mitgliedschaft enthalten sind Pool, Sauna und Recovery Zone (wo es sie im Club gibt), die Kurse von Holmes Place und die Gym Classes auf der Trainingsfläche.
 
-<div class="fotobanner smal foto-holmes-place-2" role="img" aria-label="Yoga im Kursraum"><span class="fotocredit">Foto: Yan Krukov</span></div>
-
 <h2 id="jahr">Was du in einem Jahr zahlst</h2>
 
 Drei Beispiele: der günstigste Club (Köln), ein typischer Berliner Club (Gendarmenmarkt) und der teuerste (Potsdamer Platz).
@@ -132,6 +130,8 @@ Flexi hat 6 Monate Mindestlaufzeit, danach kündigst du monatlich. Classic zahls
 <p class="klein">Rechnung FlexGymGuide: gezahlte Monate mit Servicepauschale und Handtuchservice, Anmeldegebühr bei beiden gleich.</p>
 
 <h2 id="nach-laufzeit">Was zahlst du nach der Mindestlaufzeit?</h2>
+
+<div class="fotobanner smal foto-naast klein foto-holmes-place-2" role="img" aria-label="Yoga im Kursraum"><span class="fotocredit">Foto: Yan Krukov</span></div>
 
 Nach der Mindestlaufzeit endet der Vertrag nicht, sondern läuft unbefristet weiter. Du kannst dann jeden Monat kündigen, mit einem Monat Frist zum Monatsende (Details bei [Vertrag und Kündigung](#kuendigen)). Auf ihrer Preisseite nennt Holmes Place für diese Zeit keinen anderen Monatsbeitrag. Die beiden regelmäßigen Zusatzbeiträge laufen laut Preisseite ohne Enddatum weiter: die Servicepauschale wird „danach alle 6 Monate“ fällig, der Handtuchservice „danach alle 12 Monate“. Frag im Club, ob das nach der Mindestlaufzeit so bleibt.
 
