@@ -168,7 +168,7 @@ In Eindhoven kost het standaardabonnement € 59 per maand voor 40 credits, en j
 
 ## Trainmore in Eindhoven
 
-Trainmore heeft 56 clubs in Nederland, waarvan 2 in Eindhoven. Met een lidmaatschap train je in de gym en doe je mee aan groepslessen. Twijfel je nog, plan dan eerst een gratis proefles. [Lees alles over Trainmore](/nl/trainmore/).
+Trainmore heeft 57 clubs in Nederland, waarvan 2 in Eindhoven. Met een lidmaatschap train je in de gym en doe je mee aan groepslessen. Twijfel je nog, plan dan eerst een gratis proefles. [Lees alles over Trainmore](/nl/trainmore/).
 
 Bij Lichttoren betaal je € 89 per 4 weken met Flex, € 69 met een contract van 1 jaar en € 62 met 2 jaar (Home, december 2026). Daarbovenop krijg je € 1 korting per workout, maximaal één per dag, ook met Flex. De prijs verschilt per club en per toegangsniveau. Met City train je voor € 99 per 4 weken (Flex) in beide clubs. Na een contract loopt je lidmaatschap door tegen je eigen prijs en is het maandelijks opzegbaar.
 

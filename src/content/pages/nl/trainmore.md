@@ -1,7 +1,7 @@
 ---
 title: "Trainmore: clubs, prijzen, korting per workout en opzeggen"
 path: "/nl/trainmore/"
-description: "Trainmore: 56 clubs, lidmaatschappen Home, Area, City en Country, prijzen per looptijd, kosten per jaar, wat er na je contract gebeurt en opzeggen."
+description: "Trainmore: 57 clubs, lidmaatschappen Home, Area, City en Country, prijzen per looptijd, kosten per jaar, wat er na je contract gebeurt en opzeggen."
 lang: nl
 land: nl
 byline: "Bijgewerkt in december 2026"
@@ -12,14 +12,14 @@ zoekwoorden: "Zeilstraat, Koninginneweg, Train More, Trainmore Zeilstraat"
 
 <div class="fotobanner smal foto-naast foto-trainmore" role="img" aria-label="Sportschool"><span class="fotocredit">Foto: Victor Freitas</span></div>
 
-Trainmore is een Nederlandse sportschoolketen met 56 eigen clubs. Met een lidmaatschap train je in de gym, doe je mee aan groepslessen en gebruik je de extra's van je club, zoals sauna of koffie. Bijzonder is de korting per workout: hoe vaker je traint, hoe minder je betaalt.
+Trainmore is een Nederlandse sportschoolketen met 57 eigen clubs. Met een lidmaatschap train je in de gym, doe je mee aan groepslessen en gebruik je de extra's van je club, zoals sauna of koffie. Bijzonder is de korting per workout: hoe vaker je traint, hoe minder je betaalt.
 
 <h2 id="kort">In het kort</h2>
 
 | | Trainmore |
 | --- | --- |
 | **Soort** | Sportschoolketen met eigen clubs |
-| **Clubs** | 56 in Nederland |
+| **Clubs** | 57 in Nederland |
 | **Prijs** | Verschilt per club, toegangsniveau (Home, Area, City, Country) en looptijd, per 4 weken. € 1 korting per workout |
 | **Groepslessen** | <span class="ja" aria-hidden="true">✓</span> Inbegrepen (sommige lessen afhankelijk van je lidmaatschap) |
 | **Contract** | 2 jaar, 1 jaar of Flex (maandelijks opzegbaar) <details class="cel"><summary>Flex of contract?</summary>Een contract van 1 jaar is € 20 per 4 weken goedkoper dan Flex, 2 jaar € 27. Bijvoorbeeld bij Koningin Wilhelminaplein in Amsterdam (Home): Flex € 104, 1 jaar € 84, 2 jaar € 77 per 4 weken. Met een jaarcontract bespaar je zo'n € 260 per jaar (13 keer 4 weken). Na je contract wordt het geen Flex: je lidmaatschap loopt door tegen je eigen tarief en is dan maandelijks opzegbaar. <a href="#jaarkosten">Wat je per jaar betaalt</a></details> |
@@ -238,7 +238,7 @@ Je zegt op per einde contract, met 1 maand opzegtermijn. Doe je niets, dan loopt
 
 </div>
 
-Er komen clubs bij. Trainmore Zeilstraat in Amsterdam en Trainmore Rijnhaven en Trainmore Vasteland in Rotterdam zijn net open. Aan het Osdorpplein in Amsterdam komt binnenkort een club.
+Er komen clubs bij. Trainmore Zeilstraat in Amsterdam en Trainmore Rijnhaven en Trainmore Vasteland in Rotterdam zijn net open. Op 4 februari 2027 opent Trainmore Osdorpplein in Amsterdam Nieuw-West, een nieuwe Black Label club. Trainmore Amstel in Amsterdam volgt binnenkort.
 
 <h3 id="zeilstraat">Trainmore Zeilstraat in Amsterdam</h3>
 
