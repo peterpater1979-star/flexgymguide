@@ -237,7 +237,7 @@ En el primer año, 455,48 € con Essential, 559,48 € con Original y 611,48 �
 <details>
 <summary>¿Puedo probar ON AIR antes de apuntarme?</summary>
 
-Sí: puedes reservar una sesión de prueba con cita previa en tu gimnasio desde la web de ON AIR.
+Sí: puedes reservar una sesión de prueba con cita previa en tu gimnasio desde la web de ON AIR. Por ejemplo, ON AIR Valencia Ruzafa ofrece una sesión de prueba de una hora para quienes viven en Valencia o alrededores y quieren apuntarse. Si no es tu caso, puedes entrar con un pase de día (15 €, diciembre de 2026). También hay una visita guiada de 15 minutos para conocer el club. Las condiciones pueden variar según el gimnasio.
 
 </details>
 
