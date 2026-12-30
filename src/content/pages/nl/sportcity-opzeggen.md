@@ -40,7 +40,7 @@ Let op voor opzegdiensten van andere bedrijven: die werken niet samen met SportC
 - **Flex.** Geen vaste looptijd: je zegt op elk moment op, met een maand opzegtermijn. Flex is wel duurder dan een lidmaatschap met looptijd.
 - **Spijt na inschrijven?** Binnen 14 dagen na inschrijving kun je herroepen met het herroepingsformulier, dat je als pdf naar je thuisclub mailt. Heb je al gesport, dan kan SportCity naar rato kosten rekenen. Daarnaast heeft SportCity een tevredenheidsgarantie: binnen 14 dagen mag je stoppen als het niet bevalt.
 
-Verhuizen, een medische reden of je lidmaatschap bevriezen? Daarover staat niets op de opzegpagina van SportCity. Vraag het je club of kijk in de algemene voorwaarden.
+Verhuizen, een blessure of je lidmaatschap bevriezen? Kijk bij de veelgestelde vragen onderaan deze pagina.
 
 <h2 id="alternatief">Wat nu? Flexibele alternatieven</h2>
 
@@ -78,6 +78,27 @@ Dan loopt je lidmaatschap door als Flex-lidmaatschap, zonder je korting. Je kunt
 <summary>Kan ik stoppen als ik net lid ben?</summary>
 
 Ja. Binnen 14 dagen na inschrijving kun je herroepen. Heb je al gesport, dan kan SportCity naar rato kosten rekenen.
+
+</details>
+
+<details>
+<summary>Kan ik mijn SportCity-lidmaatschap bevriezen?</summary>
+
+Ja, bij een blessure, een ongeluk of een zwangerschap. Je hebt een verklaring van een arts of fysiotherapeut nodig. Bevriezen kan voor 4 tot 24 weken, en je looptijd wordt met die periode verlengd. Voor een vakantie of een tijd in het buitenland kan het niet.
+
+</details>
+
+<details>
+<summary>Mag ik eerder opzeggen als ik verhuis?</summary>
+
+Soms. SportCity gebruikt de algemene voorwaarden van NL Actief. Daarin staat dat je tussentijds mag opzeggen als je reistijd naar de club door de verhuizing minstens 30 minuten langer wordt. Dat geldt niet als er op redelijke afstand een gelijkwaardige club van SportCity is. De opzegtermijn is een maand.
+
+</details>
+
+<details>
+<summary>Wat als ik door een blessure niet meer kan sporten?</summary>
+
+Kun je de rest van je looptijd niet meer sporten, dan mag je volgens de voorwaarden van NL Actief tussentijds opzeggen. Je moet dat kunnen aantonen. De opzegtermijn van een maand begint zodra je het bewijs hebt gegeven. Is het tijdelijk, dan is bevriezen de oplossing.
 
 </details>
 

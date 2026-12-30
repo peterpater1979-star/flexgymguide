@@ -86,6 +86,41 @@ Alleen om medische redenen, met bewijs, voor 1 tot 6 maanden. De pauze komt acht
 
 </details>
 
+<details>
+<summary>Hoe vaak schrijft Trainmore af?</summary>
+
+Elke 4 weken. Een jaar telt 13 periodes van 4 weken, dus je betaalt 13 keer per jaar en niet 12. Per jaar in één keer betalen kan niet.
+
+</details>
+
+<details>
+<summary>Waarom schrijft Trainmore nog af nadat ik heb opgezegd?</summary>
+
+Trainmore noemt drie redenen: je opzegtermijn van 1 maand loopt nog, je eerste contractperiode is nog niet voorbij, of er staat nog een bedrag open. In de app zie je de einddatum van je contract onder Studio, Self Service, Contractgegevens. Klopt een afschrijving volgens jou niet, neem dan contact op met Member Care van Trainmore.
+
+</details>
+
+<details>
+<summary>Hoe zeg ik binnen de 14 dagen bedenktijd op?</summary>
+
+In de app: ga naar Studio, Self Service, Contractgegevens en kies je lidmaatschap. Zeg op en kies de 14 dagen bedenktijd als reden. Heb je nog niet getraind, dan kost het niets. Heb je al wel getraind, dan betaal je één periode tegen het Flex-tarief, of dagpassen als dat goedkoper is.
+
+</details>
+
+<details>
+<summary>Heb ik ook bedenktijd als ik telefonisch of in de club lid ben geworden?</summary>
+
+Ja. Volgens de voorwaarden van Trainmore kun je een membership binnen 14 dagen na de registratiedatum annuleren. Ze maken geen verschil tussen online, telefonisch of in de club afsluiten. De registratiedatum staat in de bevestiging die je na je inschrijving krijgt.
+
+</details>
+
+<details>
+<summary>Is mijn membership opgezegd als ik de incasso stop of terugdraai?</summary>
+
+Nee. Opzeggen kan alleen online, via de app of de contactpagina. Draai je een betaling terug, dan kan Trainmore de kosten daarvan aan jou doorrekenen. Blijft er een bedrag openstaan, dan komen er incassokosten bij en kan Trainmore een incassobureau inschakelen en je de toegang weigeren.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/trainmore/">Alles over Trainmore</a>
 <a class="knop knop-rand" href="/nl/cancel-trainmore/">In English</a>

@@ -4,10 +4,9 @@ path: "/de/fitness-first-kuendigen/"
 description: "So kündigst du Fitness First online über das Kündigungsformular: Kündigungsfrist, was nach der Mindestlaufzeit gilt, Pause statt Kündigung und Widerruf."
 lang: de
 land: de
-byline: "Aktualisiert im Oktober 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "Fitness First kündigen"
 kicker: "Guide"
-noindex: true
 ---
 
 <div class="fotobanner foto-fitness-first-de" role="img" aria-label="Fitnessstudio"></div>
@@ -81,6 +80,27 @@ Nein, bei einer ordentlichen Kündigung ist der Grund freiwillig. Bei einer auß
 <summary>Kann ich meine Mitgliedschaft pausieren?</summary>
 
 Ja, für 4, 8 oder 12 Wochen, ohne Beiträge. Deine Vertragslaufzeit verlängert sich um die Pause. Bei 24 Monaten Laufzeit sind bis zu 12 Wochen Pause pro Kalenderjahr inklusive.
+
+</details>
+
+<details>
+<summary>Gilt für meinen alten Vertrag eine andere Frist?</summary>
+
+Ja, das kann sein. Hast du deinen Vertrag vor März 2022 abgeschlossen, zählen die AGB von damals. Abschluss vom 18. März 2021 bis 28. Februar 2022: Verträge mit 12 oder 24 Monaten verlängern sich um jeweils 12 Monate, und du kündigst mindestens drei Monate vor dem Ende. Abschluss vom 1. November 2019 bis 17. März 2021: Der Vertrag verlängert sich um höchstens 12 Monate, mit einem Monat Frist. Fitness First veröffentlicht die alten Fassungen auf der AGB-Seite. Hast du später einen neuen Vertrag abgeschlossen, gilt der neue.
+
+</details>
+
+<details>
+<summary>Kann ich bei Umzug oder Krankheit vorzeitig kündigen?</summary>
+
+Einen Anspruch nennt Fitness First nicht. Im Kündigungsformular kannst du „Außerordentliche Kündigung“ wählen, einen Umzug oder gesundheitliche Gründe angeben und einen Nachweis hochladen. Welche Gründe anerkannt werden, steht nicht in den AGB. Bei Verträgen vom 18. März 2021 bis 28. Februar 2022 konntest du beim Abschluss eine kostenpflichtige Umzugsregel dazubuchen. Schau in deinem Vertrag nach, ob du sie hast. Bei Krankheit gibt es auch eine Ruhezeit ab einer Woche, zum Beispiel mit ärztlichem Attest. Deine Laufzeit verlängert sich um diese Zeit.
+
+</details>
+
+<details>
+<summary>Muss ich kündigen, wenn ich schwanger bin?</summary>
+
+Nein. Fitness First bietet dafür eine Ruhezeit an, in der keine Beiträge eingezogen werden. Deine Laufzeit verlängert sich um die Dauer der Ruhezeit. Du beantragst sie in der Fitness-First-App, mit einem Schwangerschaftsnachweis.
 
 </details>
 

@@ -175,6 +175,20 @@ Sí, con el bono día: 8,99 € por un acceso. Para una semana está el bono sem
 
 </details>
 
+<details>
+<summary>¿Cuándo empiezo a pagar si mi club aún no ha abierto?</summary>
+
+El día de la apertura. Al apuntarte en la preapertura dejas una tarjeta, pero no pagas nada. El primer recibo se cobra el día en que el club abre sus puertas.
+
+</details>
+
+<details>
+<summary>¿Cómo me cambio a otro club Synergym?</summary>
+
+En el Área de socios: abre Mi cuenta, Cambio de instalación/cuota y Cambio de instalación. Elige el club, la cuota y la fecha en que empieza el cambio, y confirma. Mira bien la cuota, porque el precio depende del club.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="https://synergym.es/">Ir a la web de Synergym</a>
 </div>

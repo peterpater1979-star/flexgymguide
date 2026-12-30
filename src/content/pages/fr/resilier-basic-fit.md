@@ -5,7 +5,7 @@ path: "/fr/resilier-basic-fit/"
 description: "Comment résilier Basic-Fit via My Basic-Fit, l'appli ou la borne en club : le préavis de 4 semaines, la durée minimale et des alternatives sans engagement."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Résilier Basic-Fit"
 kicker: "Guide"
 ---
@@ -64,6 +64,20 @@ Non, via My Basic-Fit et la borne en club, c’est gratuit.
 <summary>Puis-je annuler ma résiliation ?</summary>
 
 Oui, jusqu’à la date de fin de ton contrat.
+
+</details>
+
+<details>
+<summary>Changer d’abonnement Basic-Fit, est-ce un nouveau contrat ?</summary>
+
+Oui. Selon les conditions générales de Basic-Fit, toute modification du type d’abonnement entraîne un nouveau contrat, qui commence à la date du changement. Si tu as changé en ligne, tu peux te rétracter dans les 14 jours et retrouver ton ancien abonnement.
+
+</details>
+
+<details>
+<summary>Bloquer les prélèvements, est-ce que ça résilie mon abonnement ?</summary>
+
+Non. Si un prélèvement ne passe pas, Basic-Fit bloque ton accès au club et peut, après une mise en demeure, transmettre le dossier à une société de recouvrement. Résilie plutôt via My Basic-Fit, à la borne en club ou par e-mail au service clientèle.
 
 </details>
 

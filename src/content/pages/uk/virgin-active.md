@@ -4,7 +4,7 @@ path: "/uk/virgin-active/"
 description: "Virgin Active in the UK: 31 health clubs, 21 in London, with pool, spa and unlimited classes, 12-month or monthly memberships and access by tier."
 lang: en
 land: uk
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Virgin Active"
 kicker: "Provider: health club"
 ---
@@ -93,12 +93,15 @@ According to Virgin Active's multi-club access guide, a membership with multi-cl
 
 <h2 id="cancel">Cancelling and freezing</h2>
 
-Virgin Active doesn't publish its membership contract on the website. Check the notice period, the rules for freezing and what it costs in your contract or with your club before you join. A 12-month membership runs for the full 12 months.
+- **12 months:** your membership renews for another 12 months unless you give notice at least one month before the end. You get a reminder about 44 and 35 days before.
+- **Monthly:** give at least one month's notice before the end date.
+- **Freeze:** for one or two months, up to twice a year, for a monthly fee. Ask by the 20th of the month before.
+- **Early exit:** only for reasons such as serious illness, redundancy or your club closing for 30 days or more.
 
 <h3>How to cancel</h3>
 
-1. **Check your contract** for the notice period and how to cancel.
-2. **Cancel in writing** with your club, by email or letter, with your name and membership number.
+1. **Check your membership:** 12 months or monthly, and when it ends.
+2. **Cancel in time** by email, live chat, phone or at your club, with your name and membership number.
 3. **Keep the confirmation** and check the date your membership ends.
 
 <h2 id="classpass">Virgin Active, PureGym or ClassPass?</h2>
@@ -143,7 +146,7 @@ It depends on the club and the membership. In Chelmsford, an any-time membership
 <details>
 <summary>Does Virgin Active have a contract?</summary>
 
-You choose a 12-month membership or a rolling monthly one with a minimum of one month. Check the notice period in your contract.
+You choose a 12-month membership or a rolling monthly one. The 12-month membership renews for another 12 months unless you cancel at least one month before the end.
 
 </details>
 
@@ -158,6 +161,69 @@ Yes, every club in your own tier or a lower one. Tier 1 clubs such as Mayfair ar
 <summary>Can I use Virgin Active abroad?</summary>
 
 With multi-club access, Virgin Active says you can also use its clubs in Italy, South Africa, Australia, Singapore and Thailand. Ask your club about the conditions before you travel.
+
+</details>
+
+<details>
+<summary>What happens after my 12 months at Virgin Active?</summary>
+
+Your membership renews for another 12 months, not month by month. You get a reminder about 44 and 35 days before. To stop, tell Virgin Active at least one month before the end. If you missed it, you can still cancel within 14 days of the new term starting.
+
+</details>
+
+<details>
+<summary>How do I cancel Virgin Active?</summary>
+
+At your club, by email, by live chat or by phone. A monthly membership needs at least one month's notice before the end date. Personal training is separate: you cancel that with the manager at your club.
+
+</details>
+
+<details>
+<summary>Can I leave a 12-month membership early?</summary>
+
+Only for certain reasons: a serious illness or injury of at least two months, redundancy, your club closing for 30 days or more, or a big cut in opening hours or facilities. You need proof. If you're moving far away, Virgin Active may agree, but it isn't automatic.
+
+</details>
+
+<details>
+<summary>Can Virgin Active raise my price?</summary>
+
+Not during your first 12 months. The price can go up when your membership renews, and the reminder tells you the new price. On a monthly membership you get at least 45 days' notice, and you can leave before the new price starts.
+
+</details>
+
+<details>
+<summary>Can I freeze my Virgin Active membership?</summary>
+
+Yes, for one or two months, up to twice a year. Ask by the 20th of the month before. You pay a monthly freeze fee, and a 12-month membership gets longer by the same time.
+
+</details>
+
+<details>
+<summary>Can I change my mind after joining?</summary>
+
+Yes. If you joined online or by phone, you have 14 days; if you've already been, you pay for those days. If you joined at the club, you have 7 days, and only if you haven't used your membership yet.
+
+</details>
+
+<details>
+<summary>Can I move my membership to another club?</summary>
+
+Yes, to any club in the UK where your type of membership is available. You pay a transfer fee and the price of the new club. Ask before the 17th to start there the next month.
+
+</details>
+
+<details>
+<summary>Can my children use the gym floor?</summary>
+
+From age 10 with a parent, and from 14 on their own after an induction. Under 16 it's only between 9am and 7pm. The spa, sauna and steam room are for ages 16 and over.
+
+</details>
+
+<details>
+<summary>What if I miss a class?</summary>
+
+Cancel at least 60 minutes before. If you miss three classes in 30 days, you can't book for a week.
 
 </details>
 

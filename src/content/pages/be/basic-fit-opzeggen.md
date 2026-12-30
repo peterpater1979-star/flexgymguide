@@ -5,7 +5,7 @@ path: "/be/basic-fit-opzeggen/"
 description: "Zo zeg je Basic-Fit op in België: via My Basic-Fit, met 4 weken opzegtermijn. Wat geldt bij een jaarabonnement en bij Flex, bevriezen en alternatieven."
 lang: nl
 land: be
-byline: "Bijgewerkt in november 2026"
+byline: "Bijgewerkt in december 2026"
 crumb: "Basic-Fit opzeggen"
 kicker: "Gids"
 ---
@@ -55,6 +55,20 @@ Bij Comfort en Premium kost bevriezen € 2,99 per 4 weken, maximaal 4 weken per
 <summary>Kan ik Basic-Fit maandelijks opzeggen?</summary>
 
 Met Flex wel: je betaalt € 9,99 per 4 weken meer en zegt op elk moment op met 4 weken opzegtermijn.
+
+</details>
+
+<details>
+<summary>Start een nieuw contract als ik mijn Basic-Fit-abonnement wijzig?</summary>
+
+Ja. Volgens de algemene voorwaarden van Basic-Fit België sluit je bij elke wijziging van je type lidmaatschap een nieuw contract af, met een nieuwe ingangsdatum. Heb je online gewijzigd, dan kun je dat binnen 14 dagen annuleren. Je oude lidmaatschap geldt dan weer.
+
+</details>
+
+<details>
+<summary>Is mijn lidmaatschap opgezegd als ik de betalingen stop?</summary>
+
+Nee. Basic-Fit ziet dat als een onrechtmatige verbreking van je overeenkomst. Je blijft de bijdragen verschuldigd en Basic-Fit kan een incassobureau inschakelen. Zeg dus altijd op via My Basic-Fit, aan de kiosk in de club of per e-mail aan de klantenservice.
 
 </details>
 

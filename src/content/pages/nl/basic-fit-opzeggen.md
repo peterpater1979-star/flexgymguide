@@ -85,6 +85,27 @@ Ja, tot de einddatum van je contract kan dat in My Basic-Fit.
 
 </details>
 
+<details>
+<summary>Start een nieuw contract als ik mijn Basic-Fit-abonnement wijzig?</summary>
+
+Ja. Volgens de algemene voorwaarden van Basic-Fit leidt elke wijziging van je type lidmaatschap tot een nieuw contract, met een nieuwe ingangsdatum. Lees dus goed wat je afspreekt voordat je akkoord gaat in de app of bij de kiosk. Heb je online gewijzigd, dan kun je dat binnen 14 dagen annuleren, waarna je oude lidmaatschap weer geldt.
+
+</details>
+
+<details>
+<summary>Is mijn lidmaatschap opgezegd als ik de incasso stop?</summary>
+
+Nee. Basic-Fit ziet het stopzetten van je betalingen niet als opzeggen. De contributie blijft dan verschuldigd en Basic-Fit kan een incassobureau inschakelen. Zeg dus altijd op via My Basic-Fit of per e-mail aan de klantenservice, met je naam, lidmaatschapsnummer en thuisclub.
+
+</details>
+
+<details>
+<summary>Tellen gratis weken mee in de looptijd?</summary>
+
+Bij een actie met extra weken bestaat de minimale looptijd uit 52 betaalde weken plus die extra weken. Kijk bij je inschrijving naar de exacte looptijd en einddatum van jouw contract.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/sportpas-of-abonnement/">Sportpas of abonnement?</a>
 <a class="knop knop-rand" href="/nl/classpass/">Alles over ClassPass</a>

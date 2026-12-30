@@ -196,13 +196,6 @@ Con permanencia de 52 semanas, Classic cuesta 27 € y Ultimate 47 € cada 4 se
 </details>
 
 <details>
-<summary>¿Qué incluye Ultimate?</summary>
-
-Según el club: un invitado en cada visita, clases colectivas con monitor, Burning Park, Fight Park, hidromasaje, plataforma vibratoria y un 10 % de descuento en la tienda.
-
-</details>
-
-<details>
 <summary>¿Puedo ir a otros clubes Fitness Park?</summary>
 
 Sí. Con cualquier cuota entras en todos los clubes de España y Francia, en el horario de cada club.
@@ -217,9 +210,9 @@ Solo por motivos médicos: con un certificado médico oficial que indique que no
 </details>
 
 <details>
-<summary>¿Puedo cambiar de opinión después de apuntarme?</summary>
+<summary>¿Puedo darme de baja antes si me mudo?</summary>
 
-Si te apuntas por internet, sí: tienes 14 días naturales. Escribe al correo de tu club. Si ya has entrenado, pagas la parte de los días usados. Si te apuntas en el club, no hay desistimiento.
+Las condiciones no incluyen la mudanza como motivo para salir antes. Sin permanencia, te das de baja con el preaviso normal de 4 semanas. Con permanencia, pagas la parte proporcional que corresponde al tiempo que falta. ¿Tu contrato es anterior al 23 de febrero de 2026? Entonces mira tus propias condiciones, porque las antiguas sí hablaban de mudanza.
 
 </details>
 
@@ -227,6 +220,20 @@ Si te apuntas por internet, sí: tienes 14 días naturales. Escribe al correo de
 <summary>¿Pueden subir la cuota?</summary>
 
 Sí, pero te avisan con al menos 30 días de antelación. Si no aceptas el nuevo precio, te das de baja sin penalización antes de que se aplique, también con permanencia.
+
+</details>
+
+<details>
+<summary>¿Qué incluye Ultimate?</summary>
+
+Según el club: un invitado en cada visita, clases colectivas con monitor, Burning Park, Fight Park, hidromasaje, plataforma vibratoria y un 10 % de descuento en la tienda.
+
+</details>
+
+<details>
+<summary>¿Puedo cambiar de opinión después de apuntarme?</summary>
+
+Si te apuntas por internet, sí: tienes 14 días naturales. Escribe al correo de tu club. Si ya has entrenado, pagas la parte de los días usados. Si te apuntas en el club, no hay desistimiento.
 
 </details>
 
@@ -248,6 +255,20 @@ Primero escribe al correo de tu club y guarda las respuestas. Si no se soluciona
 <summary>¿Desde qué edad puedo apuntarme?</summary>
 
 Desde los 16 años. Entre 16 y 18 años, te apuntas en el club con un representante legal, que firma y paga por ti.
+
+</details>
+
+<details>
+<summary>¿Qué pasa con mi cuota si mi club cierra para siempre?</summary>
+
+Según las condiciones de Fitness Park, puedes elegir: pasas tu contrato a otro club con las mismas condiciones o lo terminas sin preaviso.
+
+</details>
+
+<details>
+<summary>¿Puedo pasar mi abono a otra persona?</summary>
+
+Solo si Fitness Park lo acepta antes por escrito. El abono es personal, así que no basta con dejarle tu acceso a un amigo o familiar.
 
 </details>
 

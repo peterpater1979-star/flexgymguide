@@ -70,6 +70,13 @@ In the first 14 days, yes, minus the cost of any visits. After that, Saver plans
 
 </details>
 
+<details>
+<summary>How do I cancel The Gym Group if I pay by card?</summary>
+
+Members who pay by recurring card payment need to contact customer service through live chat on The Gym Group's website. If you pay by direct debit, you can cancel in the app or in the member area under 'My membership'. Do it at least 4 working days before your next collection date to avoid the next monthly payment.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/the-gym-group/">About The Gym Group</a>
 <a class="knop knop-rand" href="/uk/gyms-without-contract/">Gyms without a contract</a>

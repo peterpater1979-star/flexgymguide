@@ -137,6 +137,62 @@ Ja, met de gratis probeerpas: één dag onbeperkt fitnessen en groepslessen, é�
 
 </details>
 
+<details>
+<summary>Wanneer stopt mijn abonnement als ik opzeg?</summary>
+
+De 4 weken opzegtermijn beginnen pas als je lopende betaalperiode voorbij is. Zeg je vlak na een betaling op, dan betaal je dus nog bijna 8 weken. Zeg je meer dan 4 weken voor het einde van je eerste 52 weken op, dan stopt je abonnement gewoon na die 52 weken.
+
+</details>
+
+<details>
+<summary>Kan ik stoppen als ik ziek of geblesseerd ben?</summary>
+
+Ja, als je voor onbepaalde tijd niet meer kunt sporten. Stuur binnen 7 dagen een attest van je arts naar Jims waarin dat staat. Kun je langer dan 4 weken niet sporten maar kom je wel terug? Dan pauzeer je, ook met een attest.
+
+</details>
+
+<details>
+<summary>Wat gebeurt er als mijn betaling mislukt?</summary>
+
+Je krijgt een e-mail om snel zelf te betalen, zodat je naar binnen kunt blijven gaan. Jims probeert het bedrag hooguit nog één keer af te schrijven en rekent de bankkosten door. Mis je twee betalingen, dan kan er een incassobureau bij komen.
+
+</details>
+
+<details>
+<summary>Kan ik mijn online inschrijving nog annuleren?</summary>
+
+Ja, binnen 14 dagen. Heb je nog niet gesport, dan krijg je alles terug. Ben je al geweest, dan betaal je dat deel. Schreef je je in de club in, dan geldt dit niet.
+
+</details>
+
+<details>
+<summary>Kan ik tussendoor van abonnement wisselen?</summary>
+
+Naar een duurder abonnement kan altijd, en je minimale looptijd blijft dan hetzelfde. Naar een goedkoper abonnement kan pas als je minimale looptijd voorbij is. In beide gevallen teken je een nieuw contract.
+
+</details>
+
+<details>
+<summary>Vanaf welke leeftijd kun je bij Jims sporten?</summary>
+
+Vanaf 14 jaar. Ben je minderjarig, dan schrijf je je in de club in en tekent een ouder of voogd mee. Online kan dat niet.
+
+</details>
+
+<details>
+<summary>Mag ik iemand meenemen of mijn abonnement delen?</summary>
+
+Delen mag niet, je abonnement staat op jouw naam. Een vriend of vriendin kan wel één keer per jaar mee met de gratis probeerpas, die je online aanvraagt.
+
+</details>
+
+<details>
+<summary>Hoe kom ik een club van Jims binnen?</summary>
+
+Met de QR-code in de Jims-app. Gebruik je liever geen telefoon, dan koop je een badge of polsbandje.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.jims.be/">Naar de website van Jims</a>
 <a class="knop knop-rand" href="/be/classpass/">Alles over ClassPass</a>

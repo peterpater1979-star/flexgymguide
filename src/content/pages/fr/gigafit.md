@@ -171,6 +171,48 @@ Avec la plupart des formules, oui, selon les conditions de ton contrat. Demande 
 </details>
 
 <details>
+<summary>Puis-je changer d’avis après mon inscription chez Gigafit ?</summary>
+
+Oui, si tu t’es inscrit en ligne : tu as 14 jours, sans donner de raison. Tu remplis le formulaire sur la page de ton club, ou tu lui envoies un e-mail ou un courrier. Gigafit te rembourse dans les 14 jours. Si tu as déjà utilisé la salle, tu paies cette partie.
+
+</details>
+
+<details>
+<summary>Les hommes peuvent-ils aller dans tous les clubs Gigafit ?</summary>
+
+Non, pas partout. Le club de La Queue-en-Brie, par exemple, est 100 % Lady, donc réservé aux femmes. Regarde la page du club avant de te déplacer.
+
+</details>
+
+<details>
+<summary>Que faut-il pour s’inscrire ?</summary>
+
+Une pièce d’identité, un RIB et un moyen de paiement. Tu peux te préinscrire en ligne ; ensuite, tu finalises ton inscription à l’accueil du club.
+
+</details>
+
+<details>
+<summary>Que dois-je apporter à la salle ?</summary>
+
+Une serviette, elle est obligatoire sur les machines, et ton propre cadenas pour le casier. Tu libères ton casier à la fin de ta séance.
+
+</details>
+
+<details>
+<summary>J’ai perdu ma carte. Que faire ?</summary>
+
+Passe à l’accueil : tu as besoin de ta carte pour entrer, et la nouvelle est payante.
+
+</details>
+
+<details>
+<summary>Puis-je arriver en retard à un cours collectif ?</summary>
+
+Mieux vaut arriver un peu en avance. Après 5 minutes de retard, le coach peut te refuser l’entrée.
+
+</details>
+
+<details>
 <summary>Gigafit est-il sur ClassPass ?</summary>
 
 Oui, à Paris, dans le 18e et le 19e. Tu réserves une séance en salle avec tes crédits ClassPass, sans abonnement Gigafit et sans frais d’inscription.

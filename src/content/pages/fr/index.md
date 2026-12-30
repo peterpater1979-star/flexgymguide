@@ -269,7 +269,7 @@ Surtout en Île-de-France, avec accès à environ 270 clubs Neoness et Keepcool.
 
 ### Magic Form
 
-Cardio, musculation et cours collectifs selon la formule. Dès 30 € toutes les 4 semaines avec engagement, ou Magic Full sans engagement à 50 €.
+Cardio, musculation et cours collectifs selon la formule. Dès 30 € toutes les 4 semaines avec engagement, ou Magic One sans engagement à 40 €.
 
 <div class="infoblok">
 <p class="proef"><span aria-hidden="true">✓</span> Séance d’essai à 10 € en ligne</p>

@@ -72,6 +72,20 @@ Mit einer monatlichen Mitgliedschaft ja, insgesamt 1 bis 6 volle Monate. Mit ein
 
 </details>
 
+<details>
+<summary>Was passiert mit meiner Pause, wenn ich kündige?</summary>
+
+Kündigst du während einer Pause, wird die Kündigung zum Ende des nächsten Abrechnungszeitraums nach der Pause wirksam. Pausierst du, nachdem du bereits gekündigt hast, verschiebt sich das Vertragsende um die Dauer der Pause. Eine Pause musst du spätestens einen Werktag vor Ende des laufenden Abrechnungszeitraums beantragen. Beendest du eine Pause vorzeitig, zahlst du den gesamten bereits begonnenen Zeitraum.
+
+</details>
+
+<details>
+<summary>Kann ich Urban Sports Club widerrufen?</summary>
+
+Ja, innerhalb von 14 Tagen nach Vertragsschluss kannst du ohne Angabe von Gründen widerrufen. Beginnst du innerhalb dieser Frist bereits mit dem Training, zahlst du für die genutzten Angebote. Ein Probeabo kann in eine kostenpflichtige Mitgliedschaft übergehen, wenn du nicht kündigst. Notiere dir also das Ende der Probezeit.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/urban-sports-club/">Alles über Urban Sports Club</a>
 <a class="knop knop-rand" href="/de/urban-sports-club-und-classpass/">Urban Sports Club und ClassPass</a>
