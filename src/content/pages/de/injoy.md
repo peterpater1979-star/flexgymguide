@@ -12,10 +12,6 @@ kicker: "Anbieter: Fitnesskette"
 
 INJOY ist eine Fitnesskette mit Franchise-Clubs in Deutschland und Österreich. Hier geht es weniger um die größte Fläche oder den niedrigsten Preis als um betreutes Muskeltraining: Du bekommst einen Trainingsplan, und Trainerinnen und Trainer begleiten dich während der gesamten Öffnungszeit. INJOY nennt sich seit 2010 „Testsieger für Service und Beratung“ (siehe unten). Jeder Club wird von einem eigenen Partner geführt, deshalb unterscheiden sich Preise, Laufzeiten und Angebot von Club zu Club.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="#staedte">INJOY in deiner Stadt</a>
-</div>
-
 <h2 id="kurz">Kurz und knapp</h2>
 
 | | INJOY |
