@@ -156,6 +156,34 @@ Laut Mrs.Sporty brauchst du nur Sportkleidung und Sportschuhe.
 </details>
 
 <details>
+<summary>Was ist in der Mitgliedschaft bei Mrs.Sporty enthalten?</summary>
+
+Laut Mrs.Sporty bekommst du funktionelles Training mit Trainerin, Gruppentrainings in Kursform, ein Ernährungskonzept sowie Beratung und Expertenwissen zu Training und Ernährung. Was genau dazugehört, hängt von deinem Tarif und deinem Club ab.
+
+</details>
+
+<details>
+<summary>Bekomme ich einen individuellen Trainingsplan?</summary>
+
+Ja. Du erhältst einen Plan, der auf dein Ziel und deine Voraussetzungen zugeschnitten ist, zum Beispiel Abnehmen, den Körper straffen oder Rückenschmerzen lindern.
+
+</details>
+
+<details>
+<summary>Bietet Mrs.Sporty Kurse an?</summary>
+
+Ja, es gibt Gruppentrainings nur für Frauen, und täglich findet ein Kurs statt. Welche Kurse es gibt, siehst du im Plan deines Clubs.
+
+</details>
+
+<details>
+<summary>Bekomme ich bei Mrs.Sporty einen Ernährungsplan?</summary>
+
+Das Team vor Ort erstellt laut Mrs.Sporty einen individuellen Ernährungsplan, der deine Bedürfnisse, Ziele und Vorlieben berücksichtigt.
+
+</details>
+
+<details>
 <summary>Wann kann ich bei Mrs.Sporty trainieren?</summary>
 
 Fast alle Clubs bieten täglich von 6 bis 22 Uhr Training an. Beratung und Anmeldung haben eigene Zeiten, die im Club abweichen können. Die genauen Zeiten stehen auf der Seite deines Clubs.

@@ -143,6 +143,55 @@ Sim. No site do Holmes Place podes pedir um treino experimental de um dia. Algun
 </details>
 
 <details>
+<summary>Que documentos preciso para aderir ao Holmes Place?</summary>
+
+Um documento de identificação (cartão de cidadão ou passaporte) e um comprovativo dos teus dados bancários, como um extrato ou comprovativo eletrónico. Se tens um protocolo empresarial com o clube, leva também a identificação da empresa.
+
+</details>
+
+<details>
+<summary>Posso levar um amigo ao Holmes Place?</summary>
+
+O clube organiza ações de cortesia para convidar amigos. Também podes pedir a um consultor que contacte o teu amigo para marcar uma visita e um treino. Este tipo de convite vale uma vez em 3 meses.
+
+</details>
+
+<details>
+<summary>Qual é a idade mínima no Holmes Place?</summary>
+
+14 anos. Os menores só podem inscrever-se com autorização escrita dos pais ou do responsável.
+
+</details>
+
+<details>
+<summary>O que é a orientação inicial?</summary>
+
+É uma sessão de cerca de uma hora com um personal trainer, onde ele avalia a tua condição física, mostra as máquinas e adapta o treino aos teus objetivos. Todos os novos sócios têm direito a uma, marcada com antecedência na receção. Também tens direito a uma consulta de 30 minutos com o nutricionista.
+
+</details>
+
+<details>
+<summary>Como reservo as aulas de grupo?</summary>
+
+Na app Holmes Place Portugal (iOS e Android), onde vês o mapa de aulas do teu clube e reservas o teu lugar. Também podes pedir ajuda na receção.
+
+</details>
+
+<details>
+<summary>Posso alugar um cacifo?</summary>
+
+Sim. Nos balneários há cacifos para alugar por um período definido. Pergunta o custo na receção do clube.
+
+</details>
+
+<details>
+<summary>O que devo vestir no Holmes Place?</summary>
+
+Roupa leve e confortável que te deixe mover à vontade. Não se treina em topless e é obrigatório usar calçado desportivo.
+
+</details>
+
+<details>
 <summary>Posso treinar em todos os clubes Holmes Place?</summary>
 
 Sim, com uma adesão regional ou multi-clube. Pede uma proposta num dos clubes. Também há uma opção para clubes Holmes Place noutros países.

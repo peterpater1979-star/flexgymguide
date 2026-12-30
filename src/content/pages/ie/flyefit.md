@@ -123,6 +123,62 @@ No. All memberships are contract-free. You cancel in the MYFLYE app at least 72 
 </details>
 
 <details>
+<summary>How do I cancel Flyefit?</summary>
+
+In your MYFLYE account: go to My Account and choose Cancel Membership. Cancel at least 72 hours before your next payment is due. Your membership is only cancelled once you have followed all the steps and received a confirmation email. You keep gym access until what would have been your next payment date, but fees are not refunded.
+
+</details>
+
+<details>
+<summary>Can I pause my Flyefit membership?</summary>
+
+Yes, in MYFLYE under My Account, then Pause Membership. Access stops straight away, and a small monthly pause fee applies until you resume. Remaining days from your last payment carry over. Flyefit suggests pausing if you might come back, because rejoining after cancelling means paying the joining fee again.
+
+</details>
+
+<details>
+<summary>Can I switch to another Flyefit gym?</summary>
+
+Yes, via Transfer Membership in MYFLYE; a transfer fee applies. To use all gyms, upgrade to Flye Roaming in the same account.
+
+</details>
+
+<details>
+<summary>How do I get into the gym?</summary>
+
+With the Flyefit access app: a QR code appears and you scan it at the turnstile. There is no membership card. The app works on one device only, and you can't share your access. Members who pass it on to non-members can have their membership cancelled.
+
+</details>
+
+<details>
+<summary>Can I start my membership later?</summary>
+
+Yes, up to three months after you buy it. You pay the joining fee and first month straight away, but the membership only starts on the date you choose.
+
+</details>
+
+<details>
+<summary>What is the minimum age for Flyefit?</summary>
+
+16. Members aged 16 to 18 need parental consent, which is arranged during online sign-up.
+
+</details>
+
+<details>
+<summary>Can I try Flyefit before joining?</summary>
+
+Flyefit sells day passes of one to three days, which you can use over 30 days and which you buy on its website. There is also a gym intro you can book in the classes tab.
+
+</details>
+
+<details>
+<summary>What happens if my payment bounces?</summary>
+
+You receive an email with a payment link. Pay the outstanding amount in MYFLYE; your bank may add a fee, which Flyefit passes on. If you don't pay, the membership is cancelled automatically, and joining again means paying the joining fee.
+
+</details>
+
+<details>
 <summary>How much is Flyefit?</summary>
 
 €38 a month for one gym or €41 for all gyms with Flye Roaming, plus a joining fee of €25 unless there is an offer (December 2026).

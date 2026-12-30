@@ -172,6 +172,48 @@ It costs more per month: at Aldgate £59.99 instead of £44.99, about £180 more
 </details>
 
 <details>
+<summary>How do I cancel Anytime Fitness in the UK?</summary>
+
+The rules are in the membership agreement of your own club: how to cancel, what it costs to leave early and any other fees. Contact your club, or use the cancellation request on the Anytime Fitness website. Keep your confirmation.
+
+</details>
+
+<details>
+<summary>Can I freeze my Anytime Fitness membership?</summary>
+
+Ask your home club. Every gym is independently owned and the policy on pausing, for example after an injury or a long trip, can differ.
+
+</details>
+
+<details>
+<summary>Can I move my membership if I move house?</summary>
+
+Yes. Memberships can be transferred by usage or by relocation. Anytime Fitness says a relocation transfer must be more than 10 miles from your last home and carries no transfer fee. If you change home gym, your monthly dues can change.
+
+</details>
+
+<details>
+<summary>What if I lose or forget my key fob?</summary>
+
+If you lose it, your home club can arrange a replacement, usually for a small fee. You can also use the AF Access Pass in the app. If you forget it, other members are not allowed to let you in, and in some agreements tailgating can end a membership.
+
+</details>
+
+<details>
+<summary>Can I bring my child or a guest?</summary>
+
+Clubs have no crèche, so children may only be in the gym if they are members themselves and meet the club's minimum age. For guests, ask your club which free trial or visitor options it offers.
+
+</details>
+
+<details>
+<summary>Does Anytime Fitness have showers, lockers and a sauna?</summary>
+
+Clubs have private changing rooms and showers, but not every club has lockers. Anytime Fitness says none of its clubs has a sauna or steam room. Some have a recovery area, for example with massage chairs or compression boots. There are no pools.
+
+</details>
+
+<details>
 <summary>Is Anytime Fitness cheaper than PureGym?</summary>
 
 Usually not. PureGym starts from £18.99 a month off-peak, while the two Anytime Fitness clubs above charge £39.95 to £59.99. You pay more for small, quieter gyms open 24/7 and access to clubs worldwide.

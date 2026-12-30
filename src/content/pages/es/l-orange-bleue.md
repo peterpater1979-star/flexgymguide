@@ -200,6 +200,62 @@ La web habla de acceso a más de 400 clubes. Pregunta en tu gimnasio qué reglas
 </details>
 
 <details>
+<summary>¿Cómo me doy de baja en L’Orange bleue?</summary>
+
+Por burofax o por escrito entregado en el gimnasio con acuse de recibo. Si contrataste online, también puedes hacerlo desde tu área personal en la web. El preaviso es de cuatro semanas desde que el gimnasio recibe tu solicitud, y debe confirmarte la recepción por escrito en cinco días hábiles. Desde la fecha de efectos no se cobran más cuotas y se acaba el acceso.
+
+</details>
+
+<details>
+<summary>¿Qué documentos necesito para apuntarme a L’Orange bleue?</summary>
+
+Según su web, te apuntas en el propio gimnasio con ayuda de un entrenador. Lleva tu documento de identidad, un IBAN y una tarjeta bancaria para el primer pago. Si eres menor, hace falta una autorización de tus padres.
+
+</details>
+
+<details>
+<summary>¿Puedo desistir después de apuntarme?</summary>
+
+Si firmas en el gimnasio, según la web de L’Orange bleue no hay plazo para retractarse. Si contratas a distancia o fuera del establecimiento, por ejemplo online, tienes 14 días naturales para desistir sin motivo y sin penalización, según sus condiciones generales. Si empiezas a entrenar antes, pagas la parte proporcional.
+
+</details>
+
+<details>
+<summary>¿Qué pasa cuando termina mi permanencia?</summary>
+
+Según las condiciones generales, el contrato continúa por tiempo indefinido y sin nueva permanencia. Puedes darte de baja cuando quieras con cuatro semanas de preaviso.
+
+</details>
+
+<details>
+<summary>¿Qué hago si me mudo de ciudad?</summary>
+
+Pide en tu gimnasio la transferencia de tu expediente a la nueva ciudad. Ellos se encargan de los trámites. L’Orange bleue la propone antes que darte de baja.
+
+</details>
+
+<details>
+<summary>¿Puedo suspender mi cuota?</summary>
+
+Solo si el gimnasio está de acuerdo. Según las condiciones generales, la suspensión se pacta entre las dos partes y, al terminar, tu contrato se alarga el mismo tiempo. Pídelo en tu gimnasio y guarda la respuesta por escrito.
+
+</details>
+
+<details>
+<summary>¿Qué es el derecho de aplazamiento?</summary>
+
+Si tu contrato es de 12 meses o más, el reglamento interno te da derecho a aplazar tu cuota cuando faltas al menos 15 días seguidos. Son 4 semanas con un contrato de 12 meses y 12 semanas con uno de 24 meses o más. Antes de ausentarte tienes que ir al gimnasio a rellenar una ficha de aplazamiento.
+
+</details>
+
+<details>
+<summary>¿Puedo irme antes de que acabe la permanencia sin pagar?</summary>
+
+Sí, en dos casos: una enfermedad que te impida para siempre hacer deporte, con certificado médico, o un traslado profesional a más de 20 km de un gimnasio L’Orange bleue, con justificante. Los documentos deben estar fechados en los 30 días anteriores. En otros casos pagas las cuotas pendientes hasta el final de la permanencia.
+
+</details>
+
+<details>
 <summary>¿Puedo probar L’Orange bleue gratis?</summary>
 
 Sí. Tu primera sesión es gratis y sin compromiso.

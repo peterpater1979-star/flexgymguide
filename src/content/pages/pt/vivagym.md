@@ -59,7 +59,7 @@ O VivaGym não mostra um preço único. Cada ginásio tem o seu: na página do g
 
 | Pergunta | Resposta |
 | --- | --- |
-| Há fidelização? | Não, em ONE, FLEX e PRIME |
+| Há fidelização? | Normalmente não (alguns clubes têm planos com 12 meses) |
 | Quantas aulas? | Mais de 80 por semana, incluídas em todas as mensalidades |
 | Quando está aberto? | 363 dias por ano, a maioria dos ginásios com horário alargado |
 | Posso experimentar? | Sim: um dia grátis com convite, ou entrada avulso por 11,90 € |
@@ -122,7 +122,56 @@ Sim. O VivaGym comprou o Fitness Hut em 2018. Desde o fim de 2024, todos os gin�
 <details>
 <summary>O VivaGym tem fidelização?</summary>
 
-Não. Os planos ONE, FLEX e PRIME são sem fidelização. Cancelas até ao dia 20 para sair no fim do mês.
+Normalmente não: os planos ONE, FLEX e PRIME não têm fidelização. Mas, segundo as condições de adesão, alguns clubes têm planos com fidelização de 12 meses, que o clube anuncia. Nesse caso, sair antes custa uma taxa administrativa. Cancelas até ao dia 20 para sair no fim do mês.
+
+</details>
+
+<details>
+<summary>Como cancelo o VivaGym?</summary>
+
+Na tua área de cliente no site ou por carta registada com aviso de receção para o clube. Pede até ao dia 20 do mês e o cancelamento vale no último dia desse mês. Se pedires depois do dia 20, só vale no último dia do mês seguinte.
+
+</details>
+
+<details>
+<summary>Posso desistir nos primeiros 30 dias?</summary>
+
+Sim, tens direito ao arrependimento nos 30 dias seguintes à adesão, sem indicar motivo. Envias uma carta registada com aviso de receção para a sede ou pedes na área de cliente. Recebes de volta o que pagaste, mas se usaste o clube nesse período, paga-se um valor proporcional ao uso.
+
+</details>
+
+<details>
+<summary>Posso congelar a minha adesão?</summary>
+
+Em regra, não. As condições só preveem suspensão no Algarve, duas vezes por ano e com comprovativo de baixa prolongada ou de deslocação em trabalho.
+
+</details>
+
+<details>
+<summary>Posso mudar de ginásio?</summary>
+
+Sim. Pede em Ajuda e Contacto no site com pelo menos 14 dias de antecedência. A mudança entra em vigor no primeiro dia do mês seguinte ao fim desse prazo.
+
+</details>
+
+<details>
+<summary>Posso levar amigos ao VivaGym?</summary>
+
+Com FLEX sem cluster e PRIME recebes convites todos os meses. O convidado treina de sexta a domingo, com o código de acesso que o VivaGym lhe envia, e tem de ser acompanhado por ti. Os convites valem catorze dias e só no mês a que dizem respeito. O convidado não pode reservar aulas.
+
+</details>
+
+<details>
+<summary>Qual é a idade mínima no VivaGym?</summary>
+
+14 anos. Entre os 14 e os 18 é preciso autorização de quem tem o poder paternal ou a tutela.
+
+</details>
+
+<details>
+<summary>O que acontece se falhar um pagamento?</summary>
+
+O VivaGym cobra uma taxa de devolução por cada tentativa de débito falhada. Se a dívida continuar no mês seguinte, a adesão é cancelada.
 
 </details>
 
