@@ -5,7 +5,7 @@ path: "/fr/planete-fitness/"
 description: "Tarifs Planète Fitness : 7,50 € par semaine avec ou sans engagement, tarif étudiant, pass jour 10 €. Salles ouvertes 7j/7 de 5h à 23h."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "Planète Fitness"
 kicker: "Fournisseur : salle de sport"
 zoekwoorden: "Planete Fitness, Planet Fitness France, Planète Fitness tarif, Planete Fitness prix"
@@ -146,6 +146,48 @@ Oui : sans engagement, avec 24,50 € de frais d’inscription au lieu de 49 €
 <summary>Quels sont les horaires de Planète Fitness ?</summary>
 
 7 jours sur 7, de 5h à 23h.
+
+</details>
+
+<details>
+<summary>Puis-je aller dans les autres clubs Planète Fitness ?</summary>
+
+Oui, ta carte marche dans les clubs des autres villes. Pour les autres salles Planète Fitness de ta propre ville, il te faut l’option Multiclub.
+
+</details>
+
+<details>
+<summary>Quand demander un gel de mon abonnement ?</summary>
+
+Entre le 25 et le 30 du mois d’avant, avec le formulaire en ligne. Tu gèles un seul mois à la fois. La fin de ton contrat est repoussée d’autant. Si tu es malade, tu envoies ton certificat dans les 7 jours, en recommandé.
+
+</details>
+
+<details>
+<summary>Que dois-je apporter pour m’inscrire ?</summary>
+
+Une pièce d’identité, ton RIB et une carte bancaire ou un autre moyen de paiement. Certains clubs demandent aussi un chèque de caution.
+
+</details>
+
+<details>
+<summary>Peut-on essayer Planète Fitness ?</summary>
+
+Oui, tu paies une séance. Si tu t’abonnes dans la semaine qui suit, ce prix est déduit de ton abonnement. La visite du club est gratuite.
+
+</details>
+
+<details>
+<summary>À partir de quel âge peut-on s’inscrire ?</summary>
+
+À partir de 16 ans. Entre 16 et 18 ans, un parent vient avec toi à l’inscription et signe une autorisation.
+
+</details>
+
+<details>
+<summary>Puis-je prêter ma carte ?</summary>
+
+Non, elle est à ton nom, et la prêter peut mettre fin à ton abonnement. Si tu la perds, la nouvelle carte est payante.
 
 </details>
 

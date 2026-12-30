@@ -115,7 +115,7 @@ Es gibt keine Mindestlaufzeit von 12 Monaten. Neue Verträge laufen jeweils eine
 
 ### Kündigen
 
-Du kündigst in Textform oder in der FitX-App. Ziehst du um und gibt es kein FitX-Studio im Umkreis von 20 km, kannst du mit einem Monat Frist kündigen. Mehr in [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
+Du kündigst in Textform oder in der FitX-App. Hast du deinen Vertrag vor dem 16. November 2026 abgeschlossen und ziehst um, kannst du auch früher kündigen, wenn es kein FitX-Studio im Umkreis von 20 km gibt. Mehr in [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
 
 </div>
 
@@ -236,6 +236,69 @@ Ab 14 Jahren, das gilt auch für das kostenlose Probetraining. Online abschließ
 <summary>Kann ich in jedem FitX-Studio trainieren?</summary>
 
 Ja, mit deiner Mitgliedschaft trainierst du in allen FitX-Studios in Deutschland.
+
+</details>
+
+<details>
+<summary>Mein FitX-Vertrag ist älter. Gelten andere Regeln?</summary>
+
+Ja. Entscheidend ist, wann du abgeschlossen hast. Vom 1. März 2022 bis 15. November 2026: 12 Monate Laufzeit, danach mit einem Monat Frist kündbar. Vor dem 1. März 2022: drei Monate Frist zum Ende des Vertragsjahres, sonst läuft der Vertrag ein Jahr weiter. Erst seit dem 16. November 2026 gibt es keine Mindestlaufzeit mehr.
+
+</details>
+
+<details>
+<summary>Kann ich früher kündigen, wenn ich umziehe?</summary>
+
+Bei einem alten Vertrag ja, wenn es im Umkreis von 20 km um deine neue Adresse kein FitX gibt. Du brauchst einen Nachweis, zum Beispiel die Meldebescheinigung. Mit einem neuen Vertrag brauchst du keinen Grund: Du kündigst jederzeit mit einem Monat Frist.
+
+</details>
+
+<details>
+<summary>Was gilt, wenn ich krank bin?</summary>
+
+Kannst du dauerhaft nicht mehr trainieren, endet dein Vertrag an dem Tag, an dem FitX dein Attest bekommt. Bist du nur eine Zeit lang krank, nimmst du eine Ruhezeit. Rückwirkend geht beides nicht, also melde dich früh.
+
+</details>
+
+<details>
+<summary>Bis wann muss ich eine Ruhezeit beantragen?</summary>
+
+Spätestens 6 Tage vor Ende des Monats, damit sie im nächsten Monat beginnt. Sie gilt immer für ganze Monate. Du zahlst dann nichts, kommst aber auch nicht ins Studio.
+
+</details>
+
+<details>
+<summary>Kann ich FitX widerrufen?</summary>
+
+Ja, bis 14 Tage nach dem Abschluss, ohne Grund. Du füllst das Formular auf fitx.de aus und bekommst sofort eine Eingangsbestätigung.
+
+</details>
+
+<details>
+<summary>Was brauche ich für die Anmeldung?</summary>
+
+Deinen Ausweis im Original, eine Kopie reicht nicht. Meldest du dich online an, holst du dein Armband oder deine Karte danach zwischen 7 und 22 Uhr in einem Studio ab.
+
+</details>
+
+<details>
+<summary>Was passiert, wenn meine Abbuchung nicht klappt?</summary>
+
+Du bekommst zuerst eine Erinnerung und dann Mahnungen mit Kosten. Zahlst du nicht, wird dein Zutritt gesperrt. Mit PayPal, Kreditkarte oder direkt im Studio ist er meist in wenigen Minuten wieder frei, mit einer Überweisung dauert es ein paar Tage.
+
+</details>
+
+<details>
+<summary>Ich habe mein Armband vergessen oder verloren. Was nun?</summary>
+
+Vergessen? Dann bekommst du im Studio etwas für den Tag, bis zu dreimal in 8 Wochen. Verloren? Melde es sofort, dann wird das alte gesperrt und du bekommst ein neues. Das kann etwas kosten.
+
+</details>
+
+<details>
+<summary>Muss ich mein Armband zurückgeben, wenn ich kündige?</summary>
+
+Nein, du kannst Armband oder Karte behalten.
 
 </details>
 

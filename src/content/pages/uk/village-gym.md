@@ -5,7 +5,7 @@ path: "/uk/village-gym/"
 description: "Village Gym in the UK: 35 health clubs at Village Hotels with pool, sauna and 100+ classes a week, Peak and Off Peak, terms, freezing and cancelling."
 lang: en
 land: uk
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Village Gym"
 kicker: "Provider: health club"
 ---
@@ -152,6 +152,69 @@ Yes. Every open club has a heated indoor pool, a sauna and a steam room, include
 <summary>Can I use other Village Gym clubs?</summary>
 
 Only with an upgraded membership or by paying a guest fee. A standard membership is for your home club.
+
+</details>
+
+<details>
+<summary>What happens after my 12 months at Village Gym?</summary>
+
+Your membership carries on month by month, but the notice period is then 90 days. If you want to stop right at the end of your 12 months, tell them before your last month starts.
+
+</details>
+
+<details>
+<summary>I emailed to cancel but got no reply. What now?</summary>
+
+According to Village, your request is logged and you'll get a confirmation, so you don't need to email again. You can also cancel in your online account and check your end date there. Keep a copy of your request and the date. Only you can cancel your own membership.
+
+</details>
+
+<details>
+<summary>Do I need to cancel my child's membership separately?</summary>
+
+Yes. Every membership in the family needs its own request, for cancelling and for freezing. Check the confirmation for each name.
+
+</details>
+
+<details>
+<summary>Can I freeze for a medical reason?</summary>
+
+Yes, and then it's free. Students can also freeze for free. For any other reason you pay a fee per month. Ask by the 20th to start the next month.
+
+</details>
+
+<details>
+<summary>Can I leave Village Gym early?</summary>
+
+Only for reasons such as a long-term illness or injury, pregnancy, losing your job, or a new home or workplace. Village asks for proof and decides. If it agrees, you still pay one more month.
+
+</details>
+
+<details>
+<summary>Can Village Gym raise my price?</summary>
+
+Yes, with at least 14 days' notice. If you don't agree, you can give one month's notice within those 14 days.
+
+</details>
+
+<details>
+<summary>Is parking free for members?</summary>
+
+At most clubs you can park free for up to 4 hours per visit. Staying longer? Tell reception and check that your registration number is right. Reading has its own prices, and parking is always free in Swindon.
+
+</details>
+
+<details>
+<summary>Can I bring a guest?</summary>
+
+Yes, up to two a day if there's space. They register at the club, pay a guest fee and stay with you. You can't book guests in advance.
+
+</details>
+
+<details>
+<summary>What if I miss a class?</summary>
+
+Cancel at least 4 hours before. After three late cancellations or missed classes in 30 days, you can't book for 14 days.
 
 </details>
 

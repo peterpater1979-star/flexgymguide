@@ -205,6 +205,55 @@ Met Premium of Ultimate train je in alle clubs in België, Nederland, Luxemburg,
 
 </details>
 
+<details>
+<summary>Kan ik mijn inschrijving bij Basic-Fit nog annuleren?</summary>
+
+Ja, als je lid werd op de website: je hebt dan 14 dagen, per e-mail, brief of formulier. In de app kan het niet. Schreef je je in de club in, dan heb je geen bedenktijd. Ben je al gaan sporten, dan kan Basic-Fit dat deel aanrekenen.
+
+</details>
+
+<details>
+<summary>Kan ik stoppen als ik verhuis?</summary>
+
+Ja, als er binnen 15 km van je nieuwe adres geen Basic-Fit is. Je stuurt een bewijs van je nieuwe adres van hoogstens 3 maanden oud, en de opzegtermijn is minstens 4 weken.
+
+</details>
+
+<details>
+<summary>Wat gebeurt er als mijn betaling mislukt?</summary>
+
+Basic-Fit probeert het nog een keer. Betaal je dan nog niet, dan wordt je QR-code geblokkeerd. De eerste herinnering is gratis, daarna kunnen er kosten bij komen.
+
+</details>
+
+<details>
+<summary>Kan ik pauzeren of stoppen als ik ziek of geblesseerd ben?</summary>
+
+Met een doktersattest pauzeer je minstens één maand, vanaf de dag dat Basic-Fit het attest krijgt. Je betaalt één keer een klein bedrag. Staat er in het attest dat je minstens 12 maanden niet kunt sporten, dan mag je stoppen.
+
+</details>
+
+<details>
+<summary>Wat als mijn club sluit?</summary>
+
+Is je club langer dan 14 dagen of voorgoed dicht, dan krijg je een andere club binnen 5 km. Is die er niet, dan stop je gratis en zonder opzegtermijn.
+
+</details>
+
+<details>
+<summary>Vanaf welke leeftijd mag een vriend mee?</summary>
+
+Vanaf 14 jaar, na registratie. Tot 16 jaar blijf je er de hele tijd bij. Je hebt Premium (één keer per week) of Ultimate nodig.
+
+</details>
+
+<details>
+<summary>Mag Basic-Fit de prijs verhogen?</summary>
+
+Na je contractperiode wel. Je hoort het een maand vooraf, en je kunt dan binnen 4 weken gratis opzeggen.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.basic-fit.com/nl-be/prijzen">Naar de website van Basic-Fit</a>
 </div>

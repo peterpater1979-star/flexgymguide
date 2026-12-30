@@ -119,7 +119,7 @@ Off-Peak is the cheapest plan but limits your access hours. Core lets you train 
 <details>
 <summary>Can I use more than one gym?</summary>
 
-Only with Plus. Off-Peak and Core are for your home gym.
+Only with Plus, at gyms that cost the same as your home gym or less. Off-Peak and Core are for your home gym.
 </details>
 
 <details>
@@ -132,4 +132,53 @@ Yes, at most gyms. Off-Peak and Core members can book 8 days ahead, Plus members
 <summary>Is there a student discount?</summary>
 
 PureGym advertises up to 30% off for students. The exact discount depends on the plan and the gym, so check it when you join.
+</details>
+
+<details>
+<summary>Why doesn't my Plus membership work at every gym?</summary>
+
+Plus covers other gyms that cost the same as your home gym, or less. More expensive gyms aren't included. Check the list in the app before you travel, because your PIN won't work at a gym that isn't on it.
+
+</details>
+
+<details>
+<summary>My PIN doesn't work. What can I do?</summary>
+
+Press OK after you enter it. Still no luck? Ask for a PIN reminder online, with your email address and date of birth. Also check in the Members' Area whether a payment is open, whether your membership is frozen and whether it covers this gym.
+
+</details>
+
+<details>
+<summary>What happens if my payment fails?</summary>
+
+PureGym tries again and adds a fee, which is lower if you pay online yourself before the second try. If you still don't pay, your membership is cancelled.
+
+</details>
+
+<details>
+<summary>Can I freeze my PureGym membership?</summary>
+
+Yes, for up to 3 months in any 12 months. With Plus it's free. With other monthly memberships you pay a small fee per month.
+
+</details>
+
+<details>
+<summary>How old do you have to be to join PureGym?</summary>
+
+16. If you're 16 or 17 you can use the gym, but you can't join classes or train with a personal trainer until you're 18.
+
+</details>
+
+<details>
+<summary>What if I miss a class I booked?</summary>
+
+Cancel at least 4 hours before it starts. If you miss three classes in 28 days, you can't book for 8 days. Some gyms also have premium classes that you pay for separately; those need 24 hours' notice.
+
+</details>
+
+<details>
+<summary>How does bringing a friend work?</summary>
+
+With Plus you can bring a friend to your home gym up to 4 times a month. Your friend signs up for free in the app under “Bring a Buddy”, and you go in together.
+
 </details>

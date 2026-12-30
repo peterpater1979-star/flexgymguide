@@ -26,7 +26,7 @@ Basic-Fit est une chaîne de salles à petit prix, avec plus de 300 clubs en Fra
 | **Frais d’inscription** | Avec engagement : 19,99 € (Comfort), 9,99 € (Premium), 4,99 € (Ultimate). En Flex : 19,99 € |
 | **Day Pass** | 11,99 € pour une séance, à utiliser dans les 7 jours |
 | **À l’étranger** | <span class="ja" aria-hidden="true">✓</span> Avec Premium ou Ultimate, dans tous les clubs Basic-Fit en Europe |
-| **Âge** | Dès 16 ans ; 18 ans pour venir entre 22h30 et 6h00 dans un club 24h/24 |
+| **Âge** | Dès 16 ans ; 18 ans pour venir entre 22h30 et 8h00 dans un club 24h/24 |
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.basic-fit.com/fr-fr/prix">Voir le site de Basic-Fit</a>
@@ -202,7 +202,42 @@ Oui, si ton club propose des cours collectifs Live : ils sont compris dans toute
 <details>
 <summary>À partir de quel âge peut-on s’inscrire ?</summary>
 
-Dès 16 ans. Pour t’entraîner entre 22h30 et 6h00 dans un club ouvert 24h/24, il faut avoir 18 ans.
+Dès 16 ans. Pour t’entraîner entre 22h30 et 8h00 dans un club ouvert 24h/24, il faut avoir 18 ans.
+
+</details>
+
+<details>
+<summary>Puis-je me rétracter après mon inscription ?</summary>
+
+Oui, si tu t’es inscrit sur le site : tu as 14 jours, par e-mail, par courrier ou avec le formulaire. Dans l’appli, ce n’est pas possible. Si tu t’es inscrit au club ou à la borne, tu n’as pas ce droit : vérifie bien ta formule avant de payer.
+
+</details>
+
+<details>
+<summary>Puis-je résilier si je déménage ?</summary>
+
+Oui, même pendant la première année, s’il n’y a pas de club à moins de 2 km de ta nouvelle adresse. Il te faut un justificatif de domicile de moins de 3 mois.
+
+</details>
+
+<details>
+<summary>Que se passe-t-il si mon prélèvement est refusé ?</summary>
+
+Ton QR code est bloqué jusqu’à ce que tu paies. Sans paiement, ton dossier peut partir au recouvrement et Basic-Fit peut résilier ton contrat. Avec une dette, tu ne peux pas non plus te réinscrire.
+
+</details>
+
+<details>
+<summary>Et si je suis malade, blessée ou enceinte ?</summary>
+
+Tu peux suspendre ton abonnement avec un justificatif, à envoyer dans les 3 semaines. Si tu ne peux plus jamais t’entraîner, tu peux résilier avec un certificat médical de moins de 3 mois.
+
+</details>
+
+<details>
+<summary>Mon ami peut-il venir s’il a moins de 18 ans ?</summary>
+
+Oui, à partir de 16 ans, avec une autorisation parentale. Il s’enregistre avant et entre avec toi. Il te faut Premium (un ami par semaine) ou Ultimate.
 
 </details>
 

@@ -5,7 +5,7 @@ path: "/uk/nuffield-health/"
 description: "Nuffield Health gyms in the UK: over 100 Fitness & Wellbeing gyms, many with a pool, monthly or 12-month payment, a month's notice and freezing."
 lang: en
 land: uk
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 crumb: "Nuffield Health"
 kicker: "Provider: health club"
 ---
@@ -143,6 +143,48 @@ Yes. A freeze is free for pregnancy, serious illness or injury, redundancy or an
 <summary>Can I use other Nuffield Health gyms?</summary>
 
 Yes, depending on your membership. Connections+ covers all gyms, Connections all except four in central London, and Premier and Off-Peak the gyms in your group.
+
+</details>
+
+<details>
+<summary>Can Nuffield Health raise my price during my 12 months?</summary>
+
+Yes. Prices usually change once a year, with at least one calendar month's notice. If it goes up during your 12-month commitment, you pay the new price, but you can ask for the difference back at the end of the 12 months. Put that request in writing.
+
+</details>
+
+<details>
+<summary>What happens after my 12 months?</summary>
+
+If you pay monthly, your membership carries on month by month. To stop right at the end, your notice must arrive by the first day of your last month. If you paid the year upfront, it simply ends unless you renew.
+
+</details>
+
+<details>
+<summary>What if my gym closes for refurbishment?</summary>
+
+If the whole gym is closed for more than a month, you can leave, even during a 12-month commitment. If it closes for good, Nuffield Health offers you another gym, or your membership ends and you get back what you paid in advance.
+
+</details>
+
+<details>
+<summary>Can I switch to another home gym?</summary>
+
+Yes, at any time. You pay the price of the new gym and no new activation fee. A 12-month commitment carries on. You should use your home gym for at least half of your visits.
+
+</details>
+
+<details>
+<summary>Can I bring a guest?</summary>
+
+Yes, if you're 18 or over: up to 2 guests per visit, and they pay a guest fee. The same guest can come up to 12 times a year.
+
+</details>
+
+<details>
+<summary>What happens if I miss a payment?</summary>
+
+You can't get in until you've paid by card. If it's still open after the second month, your membership is cancelled, and the debt can go to a collection agency.
 
 </details>
 

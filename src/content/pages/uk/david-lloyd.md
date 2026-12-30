@@ -4,7 +4,7 @@ path: "/uk/david-lloyd/"
 description: "David Lloyd in the UK: health clubs with pools, classes, tennis and padel, Platinum, Club Plus and Club memberships, terms, freezing and cancelling."
 lang: en
 land: uk
-byline: "Updated November 2026"
+byline: "Updated December 2026"
 verbergByline: true
 crumb: "David Lloyd"
 kicker: "Provider: health club"
@@ -152,6 +152,41 @@ Yes, once a year for 2 to 9 months. You pay 25% of your monthly fee, or nothing 
 <summary>Can I use other David Lloyd clubs?</summary>
 
 With Platinum you can use selected other clubs. Club Plus and Club are for your home club only.
+
+</details>
+
+<details>
+<summary>When does a David Lloyd membership end?</summary>
+
+Not by itself. After the first 12 months (Standard) or 3 months (Flexible) it carries on until you give notice. Put the date in your calendar, because the notice period gets longer once your first 12 months are over.
+
+</details>
+
+<details>
+<summary>How far ahead can I book classes and courts?</summary>
+
+Up to 9 days ahead in the app, or 8 days ahead at reception. Courts open at 8am in most clubs. At busy times you may only be able to book one court a day in advance.
+
+</details>
+
+<details>
+<summary>What if I can't make my class or court?</summary>
+
+Cancel more than 24 hours ahead. After three late cancellations or missed classes in 30 days, you can't book ahead for 7 days. For courts it's three times in 90 days, and then you lose advance booking for 30 days.
+
+</details>
+
+<details>
+<summary>Can I bring a guest to David Lloyd?</summary>
+
+Yes. Platinum includes a guest pass every month, and you can buy extra passes; the price depends on the club. If your guest only comes for a drink or a meal in the Clubroom, it's free.
+
+</details>
+
+<details>
+<summary>Are all classes included?</summary>
+
+Most are. A few, such as Blaze, need a Platinum membership.
 
 </details>
 
