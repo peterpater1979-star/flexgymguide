@@ -10,7 +10,7 @@ crumb: "INJOY"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-INJOY ist eine Fitnesskette mit Franchise-Clubs in Deutschland und Österreich. Hier geht es weniger um die größte Fläche oder den niedrigsten Preis als um betreutes Muskeltraining: Du bekommst einen Trainingsplan, und Trainerinnen und Trainer begleiten dich während der gesamten Öffnungszeit. INJOY nennt sich selbst „Testsieger für Service und Beratung“ seit 2010. Jeder Club wird von einem eigenen Partner geführt, deshalb unterscheiden sich Preise, Laufzeiten und Angebot von Club zu Club.
+INJOY ist eine Fitnesskette mit Franchise-Clubs in Deutschland und Österreich. Hier geht es weniger um die größte Fläche oder den niedrigsten Preis als um betreutes Muskeltraining: Du bekommst einen Trainingsplan, und Trainerinnen und Trainer begleiten dich während der gesamten Öffnungszeit. INJOY nennt sich seit 2010 „Testsieger für Service und Beratung“ (siehe unten). Jeder Club wird von einem eigenen Partner geführt, deshalb unterscheiden sich Preise, Laufzeiten und Angebot von Club zu Club.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="#staedte">INJOY in deiner Stadt</a>
@@ -43,6 +43,15 @@ Die Idee hinter INJOY ist laut INJOY einfach: Gezieltes Muskeltraining soll die 
 - **Für wen?** Auch ältere Mitglieder trainieren hier. INJOY spricht ausdrücklich Menschen ab 50 an, und in vielen Clubs ist Training schon ab etwa 12 Jahren mit Einwilligung der Eltern möglich.
 
 INJOY passt zu dir, wenn du lieber mit Anleitung trainierst und dir Betreuung wichtiger ist als der niedrigste Preis. Wer vor allem günstig und ohne Betreuung trainieren will, ist bei einer Discount-Kette meist besser aufgehoben, zum Beispiel bei [McFit](/de/mcfit/) oder [clever fit](/de/clever-fit/).
+
+<h2 id="auszeichnungen">Was Tests über INJOY sagen</h2>
+
+INJOY verweist auf seiner Website auf zwei Auszeichnungen. Beide stammen von INJOY selbst, wir haben sie nicht geprüft:
+
+- **Deutsches Institut für Service-Qualität (DISQ) mit ntv:** Platz 1 im Test vom Januar 2026, in dem sieben überregionale Fitnessstudio-Anbieter für Service und Angebot verglichen wurden. INJOY führt den Titel „Testsieger“ seit 2010.
+- **Deutschland Test mit FOCUS-MONEY:** „Höchste Weiterempfehlung“ in einer Kundenumfrage (FOCUS-MONEY 32/26).
+
+Die Tests bewerten vor allem Service und Beratung. Ob dir der Club gefällt, siehst du am besten bei einem Besuch.
 
 <h2 id="preise">Was kostet INJOY?</h2>
 
