@@ -14,10 +14,6 @@ kicker: "Anbieter: Fitnessclub für Frauen"
 
 Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit über 250 Clubs in Europa. Das Training dauert 30 Minuten und ist für zwei- bis dreimal pro Woche gedacht. Die Clubs werden von Franchisepartnerinnen und -partnern geführt, deshalb hat jeder Club eigene Preise.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="#staedte">Mrs.Sporty in deiner Stadt</a>
-</div>
-
 <h2 id="kurz">Kurz und knapp</h2>
 
 | | Mrs.Sporty |

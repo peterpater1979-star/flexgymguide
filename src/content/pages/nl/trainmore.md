@@ -14,10 +14,6 @@ zoekwoorden: "Zeilstraat, Koninginneweg, Train More, Trainmore Zeilstraat"
 
 Trainmore is een Nederlandse sportschoolketen met 56 eigen clubs. Met een lidmaatschap train je in de gym, doe je mee aan groepslessen en gebruik je de extra's van je club, zoals sauna of koffie. Bijzonder is de korting per workout: hoe vaker je traint, hoe minder je betaalt.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="#steden">Trainmore in jouw stad</a>
-</div>
-
 <h2 id="kort">In het kort</h2>
 
 | | Trainmore |

@@ -14,10 +14,6 @@ kicker: "Anbieter: Fitnessclub"
 
 JOHN REED ist eine Kette von Fitnessclubs mit auffälligem Design, Musik und Kursen. Sie gehört wie McFit zur RSG Group und hat 47 Clubs in 8 Ländern, unter anderem in Deutschland, Österreich, der Schweiz, Italien, Frankreich, Tschechien und Ungarn. Mit deiner Mitgliedschaft trainierst du je nach Kategorie auch in den McFit-Studios und bei Gold's Gym.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="#staedte">JOHN REED in deiner Stadt</a>
-</div>
-
 <h2 id="kurz">Kurz und knapp</h2>
 
 | | JOHN REED |

@@ -14,10 +14,6 @@ zoekwoorden: "Fit For Free, FitForFree, Sport City"
 
 SportCity is een sportschoolketen met clubs in heel Nederland. Met een lidmaatschap train je in de gym en doe je mee aan alle live groepslessen. Je kiest zelf hoe lang je vastzit: met Flex zeg je elke maand op.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="#steden">SportCity in jouw stad</a>
-</div>
-
 <h2 id="kort">In het kort</h2>
 
 | | SportCity |

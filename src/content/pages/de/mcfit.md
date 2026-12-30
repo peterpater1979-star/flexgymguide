@@ -13,10 +13,6 @@ kicker: "Anbieter: Fitnesskette"
 
 McFit ist nach Mitgliederzahl die größte Fitnessstudiokette Deutschlands, mit über 230 Studios in Deutschland, Österreich und Italien. Die Kette ist günstig und gehört zur RSG Group. Du wählst zwischen einem Vertrag über 12 oder 24 Monate und Flex, das du monatlich kündigst.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="#staedte">McFit in deiner Stadt</a>
-</div>
-
 <h2 id="kurz">Kurz und knapp</h2>
 
 | | McFit |

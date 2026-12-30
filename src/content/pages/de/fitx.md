@@ -16,7 +16,6 @@ FitX ist eine günstige Fitnesskette mit 115 Studios in Deutschland. Es gibt nur
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.fitx.de/">Zur Website von FitX</a>
-<a class="knop knop-rand" href="#staedte">FitX in deiner Stadt</a>
 </div>
 
 <h2 id="kurz">Kurz und knapp</h2>

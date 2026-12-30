@@ -15,10 +15,6 @@ noindex: google
 
 Mrs.Sporty ist ein Fitnessstudio nur für Frauen, mit rund 50 Clubs in Österreich, davon viele in Wien. Das Training dauert 30 Minuten und ist für zwei- bis dreimal pro Woche gedacht. Jeder Club wird von einer Franchisepartnerin oder einem Franchisepartner geführt und hat eigene Preise.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="#wien">Mrs.Sporty in Wien</a>
-</div>
-
 <h2 id="kurz">Kurz und knapp</h2>
 
 | | Mrs.Sporty |

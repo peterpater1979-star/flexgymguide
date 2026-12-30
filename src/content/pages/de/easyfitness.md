@@ -14,10 +14,6 @@ kicker: "Anbieter: Fitnesskette"
 
 EASYFITNESS ist eine Fitnesskette mit über 200 Studios in Deutschland, viele davon in Norddeutschland. Du trainierst an Geräten, im Cardio- und im Functional-Bereich. Jedes Studio wird von einem eigenen Franchisepartner geführt und legt seine Preise selbst fest. In vielen Studios zahlst du 29,99 € im Monat mit 12 Monaten Laufzeit oder 33,99 € mit dem monatlich kündbaren Flex-Tarif.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="#staedte">EASYFITNESS in deiner Stadt</a>
-</div>
-
 <h2 id="kurz">Kurz und knapp</h2>
 
 | | EASYFITNESS |

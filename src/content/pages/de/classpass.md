@@ -17,7 +17,6 @@ ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür C
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-de/?epi=fgg-de-classpass">Teste 1 Monat gratis mit 10 Workouts</a>
-<a class="knop knop-rand" href="#staedte">ClassPass in deiner Stadt</a>
 </div>
 
 <h2 id="kurz">Kurz und knapp</h2>

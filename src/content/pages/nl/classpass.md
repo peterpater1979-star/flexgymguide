@@ -17,7 +17,6 @@ ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credi
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-nl/?epi=fgg-nl-classpass">Probeer ClassPass gratis</a>
-<a class="knop knop-rand" href="#steden">ClassPass in jouw stad</a>
 </div>
 
 <h2 id="kort">In het kort</h2>
