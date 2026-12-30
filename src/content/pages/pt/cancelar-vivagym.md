@@ -21,7 +21,7 @@ Cancelas o VivaGym na app ou na área de cliente. Se pedires até ao dia 20, o c
 | **Onde** | Na app do VivaGym ou na área de cliente |
 | **Prazo** | Até ao dia 20: sais no último dia desse mês |
 | **Depois do dia 20** | Sais no fim do mês seguinte |
-| **Fidelização** | Nenhuma nos planos ONE, FLEX e PRIME |
+| **Fidelização** | Normalmente nenhuma; alguns clubes têm planos com 12 meses |
 
 <h2 id="passos">Como cancelar</h2>
 
@@ -47,7 +47,7 @@ Até ao dia 20, para o cancelamento valer no último dia desse mês. Depois do d
 <details>
 <summary>O VivaGym tem fidelização?</summary>
 
-Não. Os planos ONE, FLEX e PRIME são sem fidelização.
+Normalmente não: os planos ONE, FLEX e PRIME não têm fidelização. Alguns clubes têm planos com fidelização de 12 meses, anunciados no clube. Confirma no teu comprovativo de adesão.
 
 </details>
 

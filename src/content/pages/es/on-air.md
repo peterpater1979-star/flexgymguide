@@ -165,6 +165,69 @@ Essential cuesta 31,96 €, Original 39,96 € y Ultra 43,96 € cada 4 semanas,
 </details>
 
 <details>
+<summary>¿Cómo me doy de baja en ON AIR?</summary>
+
+Por carta certificada o desde tu espacio de miembro en la web de ON AIR, en cualquier momento. El preaviso es de 4 semanas, desde que ON AIR recibe tu solicitud. Cuando termina el preaviso, se acaba también el acceso a los clubes.
+
+</details>
+
+<details>
+<summary>¿Puedo suspender mi cuota?</summary>
+
+Solo con un motivo legítimo: maternidad, una incapacidad física temporal de más de cuatro semanas con justificante médico, o un traslado profesional temporal de más de cuatro semanas a más de 15 km de un club ON AIR. Entregas la tarjeta en el club y el cargo se reduce durante la suspensión. No se concede con carácter retroactivo.
+
+</details>
+
+<details>
+<summary>¿Puedo darme de baja sin preaviso?</summary>
+
+En caso de fuerza mayor, sí, con documentos: incapacidad definitiva para hacer deporte, sobreendeudamiento o despido por causas económicas. La baja vale desde que ON AIR recibe los justificantes.
+
+</details>
+
+<details>
+<summary>¿Cómo entro al club?</summary>
+
+Con tu tarjeta ON AIR, que es personal e intransferible. Si no la tienes, no se puede entrar, ni siquiera con el DNI. Cambiar de modalidad o pedir una tarjeta nueva tiene un coste.
+
+</details>
+
+<details>
+<summary>¿Qué es el miembro invitado de ON AIR Ultra?</summary>
+
+Con Ultra puedes compartir la cuota con una persona que viva en tu mismo domicilio, que debe demostrarlo con un justificante. Hay una sola tarjeta, así que solo uno de los dos puede estar en el club a la vez.
+
+</details>
+
+<details>
+<summary>¿Qué pasa con la fianza y la tarjeta que piden al apuntarme?</summary>
+
+Las condiciones generales piden los datos de una tarjeta como garantía y una fianza. Si estás al corriente de pagos al terminar el contrato, puedes pedir que te devuelvan la fianza, y la recibes un mes después de que acabe el preaviso.
+
+</details>
+
+<details>
+<summary>¿Qué pasa si no pago un recibo?</summary>
+
+Si se devuelve un recibo, ON AIR te cobra unos gastos de gestión. Si no pagas dos domiciliaciones seguidas, el contrato se rescinde automáticamente.
+
+</details>
+
+<details>
+<summary>¿Pueden entrenar menores en ON AIR?</summary>
+
+A partir de 14 años. Un padre, madre o representante legal debe hacer la inscripción en persona y firmar el contrato.
+
+</details>
+
+<details>
+<summary>¿Qué es el Espacio Ladies?</summary>
+
+Una zona de entrenamiento reservada a mujeres, según las condiciones generales de ON AIR. Los hombres pueden usar todas las demás zonas del club.
+
+</details>
+
+<details>
 <summary>¿Cuánto pago al año en ON AIR?</summary>
 
 En el primer año, 455,48 € con Essential, 559,48 € con Original y 611,48 € con Ultra, incluidas 13 cuotas, la matrícula de 30 € y la garantía de 10 € (diciembre de 2026).

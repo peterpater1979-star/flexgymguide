@@ -22,7 +22,7 @@ Snap Fitness is a chain of small 24/7 gyms with more than 100 clubs in the UK, m
 | **Clubs** | Around 110 in the UK, more than 1,000 worldwide |
 | **Price** | Set per club, see your club |
 | **Contract** | Monthly rolling, or a fixed term such as 12 months |
-| **Cancelling** | 30 days' notice by email to your home club |
+| **Cancelling** | By email to your home club, 30 days' notice, ending on the last day of a month |
 | **Classes** | <span class="ja" aria-hidden="true">✓</span> Group classes included |
 | **Other clubs** | <span class="ja" aria-hidden="true">✓</span> UK and worldwide, except with a Home Gym Only membership |
 | **Minimum age** | 18; some clubs accept 16- and 17-year-olds during staffed hours |
@@ -64,7 +64,7 @@ Most other clubs are in smaller towns across England and Wales, and there is one
 
 <h2 id="cancel">Cancelling and freezing</h2>
 
-- **Cancel:** by email to your home club, with 30 days' notice from the day they receive your email.
+- **Cancel:** by email to your home club, with at least 30 days' notice. The membership ends on the last day of the month that is at least 30 days after your notice, so if you cancel on 8 October, it ends on 30 November.
 - **Fixed term:** the 30 days' notice only applies after your first term, for example 12 months. Leaving earlier costs a fee set out in your membership terms.
 - **Freeze:** up to 3 months a year according to Snap's FAQs, at up to £3 a month depending on the club. Some clubs have their own rules, so check with yours. You can't cancel while your membership is frozen.
 
@@ -110,7 +110,7 @@ No contract, good if you like switching between studios. Read [All about ClassPa
 <details open>
 <summary>How do I cancel Snap Fitness?</summary>
 
-Email your home club. On a rolling membership you give 30 days' notice, starting from the day they receive your email. On a fixed term, notice only applies after the first term.
+Email your home club. On a rolling membership you give at least 30 days' notice. It ends on the last day of the month that is at least 30 days after your notice, so cancelling on 8 October means leaving on 30 November. On a fixed term, notice only applies after the first term.
 
 </details>
 
@@ -118,6 +118,62 @@ Email your home club. On a rolling membership you give 30 days' notice, starting
 <summary>Can I use other Snap Fitness clubs?</summary>
 
 Yes, with a full membership you can train at Snap Fitness clubs across the UK and worldwide. A Home Gym Only membership is for your own club only.
+
+</details>
+
+<details>
+<summary>Can I cancel in the first 14 days?</summary>
+
+Yes. The membership terms give you a 14-day cooling-off period from the date of your agreement. Email the club in writing before midnight on day 14 and say you don't want to be bound by the agreement. The club refunds what you paid, minus the days you used at the one-day pass rate, counted per swipe of your card.
+
+</details>
+
+<details>
+<summary>Does Snap Fitness have a money-back guarantee?</summary>
+
+Yes, on a full monthly membership. If you don't feel a positive difference within 30 days, the club refunds your membership dues and access card fee. You must train at least twice a week for four weeks, attend a fitness evaluation with the club team and ask in writing by day 30. It doesn't cover programme fees, personal training, vending or merchandise.
+
+</details>
+
+<details>
+<summary>How do I freeze my Snap Fitness membership?</summary>
+
+Ask your club in writing at least five days before your next billing date. You can freeze for one to three months a year and pay no standard dues in that time. On a fixed or pre-paid term, the term is extended by the length of the freeze. You can't cancel while the membership is frozen.
+
+</details>
+
+<details>
+<summary>Can I bring a friend to Snap Fitness?</summary>
+
+Often, but the rules differ per club. A guest must ask the staff for a guest pass and sign a waiver. A guest can't use your access card, and members are charged for unauthorised visitors.
+
+</details>
+
+<details>
+<summary>Why was my membership moved to another Snap Fitness club?</summary>
+
+If you train at another Snap Fitness club more than at your own for 60 days, your membership moves to that club under the current transfer policy. Your dues then become the price of the new home club. This is why a cancellation email goes to the club that holds your membership now.
+
+</details>
+
+<details>
+<summary>Can Snap Fitness raise my price?</summary>
+
+The club owner may raise membership fees no more than once a year and must give at least 30 days' notice. During that notice period you can still cancel under your normal terms. If you don't, the new price applies.
+
+</details>
+
+<details>
+<summary>What happens when my fixed term ends?</summary>
+
+A term membership renews automatically after the term ends and billing continues, unless you give notice of cancellation. Put the end date of your term in your calendar and email your club in good time.
+
+</details>
+
+<details>
+<summary>What if I lose my access card?</summary>
+
+Contact your club straight away so the card can be blocked. Cards are not refundable, and a replacement is charged at the club's current rate. Ask for it during staffed hours.
 
 </details>
 

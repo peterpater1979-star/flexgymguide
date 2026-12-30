@@ -200,6 +200,48 @@ La web habla de acceso a más de 400 clubes. Pregunta en tu gimnasio qué reglas
 </details>
 
 <details>
+<summary>¿Qué documentos necesito para apuntarme a L’Orange bleue?</summary>
+
+Según su web, te apuntas en el propio gimnasio con ayuda de un entrenador. Lleva tu documento de identidad, un IBAN y una tarjeta bancaria para el primer pago. Si eres menor, hace falta una autorización de tus padres.
+
+</details>
+
+<details>
+<summary>¿Hay periodo de reflexión después de apuntarme?</summary>
+
+Según la web de L’Orange bleue, si te apuntas en el gimnasio no tienes plazo para retractarte. Lee bien el contrato antes de firmar.
+
+</details>
+
+<details>
+<summary>¿Qué pasa cuando termina mi permanencia?</summary>
+
+Según la web, el contrato se renueva cada mes. No necesitas llevar ningún papel para seguir.
+
+</details>
+
+<details>
+<summary>¿Qué hago si me mudo de ciudad?</summary>
+
+Pide en tu gimnasio la transferencia de tu expediente a la nueva ciudad. Ellos se encargan de los trámites. L’Orange bleue la propone antes que darte de baja.
+
+</details>
+
+<details>
+<summary>¿Pierdo tiempo de cuota si estoy de baja médica?</summary>
+
+Según la web, si no puedes volver al gimnasio por motivos médicos puedes aplazar la cuota hasta 90 días, según las condiciones de tu contrato.
+
+</details>
+
+<details>
+<summary>¿Puedo irme antes de que acabe la permanencia?</summary>
+
+En caso de fuerza mayor, como un traslado profesional, una baja médica o un cambio de ciudad, L’Orange bleue dice que puedes terminar el contrato sin cargos antes del final. Pregunta en tu gimnasio qué documentos necesitas.
+
+</details>
+
+<details>
 <summary>¿Puedo probar L’Orange bleue gratis?</summary>
 
 Sí. Tu primera sesión es gratis y sin compromiso.

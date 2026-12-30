@@ -134,6 +134,48 @@ In München mit 9 Centern, dazu in Brunnthal und Erding.
 </details>
 
 <details>
+<summary>Wie kündige ich bei body + soul?</summary>
+
+Schriftlich. Nach der Grundlaufzeit gilt eine Frist von einem Monat zum Monatsende, bei einer Grundlaufzeit von einem Monat 14 Tage zum Monatsende. Maßgeblich ist, wann deine Kündigung bei body + soul ankommt. Die Fristen gelten laut AGB für Mitgliedschaften, die ab dem 1. März 2022 abgeschlossen wurden. Für ältere Verträge gelten die AGB auf deiner Nutzungsvereinbarung.
+
+</details>
+
+<details>
+<summary>Verlängert sich die Mitgliedschaft automatisch?</summary>
+
+Ja. Kündigst du nicht spätestens einen Monat vor dem Ende der Grundlaufzeit schriftlich, läuft die Mitgliedschaft auf unbestimmte Zeit weiter. Du kannst das Ende der Grundlaufzeit schon beim Abschluss auf der Vereinbarung vermerken lassen.
+
+</details>
+
+<details>
+<summary>Kann ich während der Grundlaufzeit kündigen?</summary>
+
+Nur aus wichtigem Grund. Dazu zählt ein Umzug, wenn die Meldebehörde ihn bescheinigt und dein neuer Wohnort mehr als 20 km vom nächsten Center entfernt liegt. Ebenso zählt dazu, wenn du aus gesundheitlichen Gründen nicht mehr trainieren kannst, etwa mit fachärztlichem Attest bei dauerhafter Sportunfähigkeit.
+
+</details>
+
+<details>
+<summary>Was passiert bei Schwangerschaft?</summary>
+
+Mit Nachweis der Schwangerschaft kannst du die Mitgliedschaft für bis zu zwölf Monate stilllegen oder kündigen.
+
+</details>
+
+<details>
+<summary>Wie beantrage ich eine Stilllegung?</summary>
+
+Schriftlich, mindestens zehn Werktage vor Beginn, und immer nur für ganze Monate, nicht rückwirkend. Während der Stilllegung ruht die Mitgliedschaft und die Grundlaufzeit verlängert sich um die Dauer. Ein Anspruch darauf besteht laut AGB nicht: body + soul kann das Angebot zurückziehen.
+
+</details>
+
+<details>
+<summary>Wie lange gilt der Studententarif?</summary>
+
+Schüler-, Studenten- und Ausbildungstarife werden nach dem Ende der Ausbildung, spätestens mit 27 Jahren, automatisch auf die dann gültige Preisliste umgestellt. Den Nachweis musst du jedes Jahr zum 1. November unaufgefordert als Kopie einreichen.
+
+</details>
+
+<details>
 <summary>Kann ich die Mitgliedschaft pausieren?</summary>
 
 Ja, einmal pro Kalenderjahr für einen Monat, wenn die Grundlaufzeit mindestens 12 Monate beträgt. Es fällt eine Verwaltungsgebühr an.

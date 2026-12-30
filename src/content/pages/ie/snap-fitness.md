@@ -151,6 +151,48 @@ It differs per gym, because every gym has its own owner. In Waterford a monthly 
 </details>
 
 <details>
+<summary>How do I cancel Snap Fitness in Ireland?</summary>
+
+Cancel with your home club, by email or by visiting during staffed hours. On a rolling monthly membership the notice ends on the last day of the month that is at least 30 days after your notice. So if you cancel on 8 October, you pay the November bill and your membership ends on 30 November. On a fixed term, the 30 days' notice only applies after the first term.
+
+</details>
+
+<details>
+<summary>Can I cancel in the first 14 days?</summary>
+
+Yes. The membership terms give a 14-day cooling-off period from the date of your agreement. Email the club in writing before midnight on day 14. You get a refund of what you paid, minus the days you used at the one-day pass rate, counted per swipe of your card.
+
+</details>
+
+<details>
+<summary>How do I freeze my Snap Fitness membership?</summary>
+
+You can freeze for one to three months a year, with notice in writing at least five days before your next billing date. No standard dues are charged during the freeze, and a fixed or pre-paid term is extended by the same time. You can't cancel while frozen.
+
+</details>
+
+<details>
+<summary>Can I bring a friend?</summary>
+
+Many gyms allow it, but check with yours. Your guest must get a guest pass from the staff and sign a waiver. They can't use your access card, and members are charged for unauthorised visitors.
+
+</details>
+
+<details>
+<summary>Why was my membership moved to another gym?</summary>
+
+If you use another Snap Fitness gym more than your own for 60 days, your membership transfers there and you pay the price of the new home gym.
+
+</details>
+
+<details>
+<summary>What happens when my fixed term ends?</summary>
+
+A term membership renews automatically and billing continues unless you give notice. Note the end date and email your gym in time.
+
+</details>
+
+<details>
 <summary>Is it cheaper to pay a year upfront?</summary>
 
 Yes. In Waterford 12 months pre-paid costs €380, against €503.88 for twelve monthly payments (December 2026). But a pre-paid membership is for your home gym only, and stopping early costs a fee.
