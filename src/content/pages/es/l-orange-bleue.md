@@ -200,6 +200,13 @@ La web habla de acceso a más de 400 clubes. Pregunta en tu gimnasio qué reglas
 </details>
 
 <details>
+<summary>¿Cómo me doy de baja en L’Orange bleue?</summary>
+
+Por burofax o por escrito entregado en el gimnasio con acuse de recibo. Si contrataste online, también puedes hacerlo desde tu área personal en la web. El preaviso es de cuatro semanas desde que el gimnasio recibe tu solicitud, y debe confirmarte la recepción por escrito en cinco días hábiles. Desde la fecha de efectos no se cobran más cuotas y se acaba el acceso.
+
+</details>
+
+<details>
 <summary>¿Qué documentos necesito para apuntarme a L’Orange bleue?</summary>
 
 Según su web, te apuntas en el propio gimnasio con ayuda de un entrenador. Lleva tu documento de identidad, un IBAN y una tarjeta bancaria para el primer pago. Si eres menor, hace falta una autorización de tus padres.
@@ -207,16 +214,16 @@ Según su web, te apuntas en el propio gimnasio con ayuda de un entrenador. Llev
 </details>
 
 <details>
-<summary>¿Hay periodo de reflexión después de apuntarme?</summary>
+<summary>¿Puedo desistir después de apuntarme?</summary>
 
-Según la web de L’Orange bleue, si te apuntas en el gimnasio no tienes plazo para retractarte. Lee bien el contrato antes de firmar.
+Si firmas en el gimnasio, según la web de L’Orange bleue no hay plazo para retractarse. Si contratas a distancia o fuera del establecimiento, por ejemplo online, tienes 14 días naturales para desistir sin motivo y sin penalización, según sus condiciones generales. Si empiezas a entrenar antes, pagas la parte proporcional.
 
 </details>
 
 <details>
 <summary>¿Qué pasa cuando termina mi permanencia?</summary>
 
-Según la web, el contrato se renueva cada mes. No necesitas llevar ningún papel para seguir.
+Según las condiciones generales, el contrato continúa por tiempo indefinido y sin nueva permanencia. Puedes darte de baja cuando quieras con cuatro semanas de preaviso.
 
 </details>
 
@@ -228,16 +235,16 @@ Pide en tu gimnasio la transferencia de tu expediente a la nueva ciudad. Ellos s
 </details>
 
 <details>
-<summary>¿Pierdo tiempo de cuota si estoy de baja médica?</summary>
+<summary>¿Puedo suspender mi cuota?</summary>
 
-Según la web, si no puedes volver al gimnasio por motivos médicos puedes aplazar la cuota hasta 90 días, según las condiciones de tu contrato.
+Solo si el gimnasio está de acuerdo. Según las condiciones generales, la suspensión se pacta entre las dos partes y, al terminar, tu contrato se alarga el mismo tiempo. Pídelo en tu gimnasio y guarda la respuesta por escrito.
 
 </details>
 
 <details>
-<summary>¿Puedo irme antes de que acabe la permanencia?</summary>
+<summary>¿Puedo irme antes de que acabe la permanencia sin pagar?</summary>
 
-En caso de fuerza mayor, como un traslado profesional, una baja médica o un cambio de ciudad, L’Orange bleue dice que puedes terminar el contrato sin cargos antes del final. Pregunta en tu gimnasio qué documentos necesitas.
+Sí, en dos casos: una enfermedad que te impida para siempre hacer deporte, con certificado médico, o un traslado profesional a más de 20 km de un gimnasio L’Orange bleue, con justificante. Los documentos deben estar fechados en los 30 días anteriores. En otros casos pagas las cuotas pendientes hasta el final de la permanencia.
 
 </details>
 
