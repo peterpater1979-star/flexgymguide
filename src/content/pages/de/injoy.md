@@ -128,22 +128,6 @@ Den Club in deiner Nähe findest du in der [Clubsuche von INJOY](https://www.inj
 | **Mönchengladbach** | INJOY GYM AND SWIM Mönchengladbach |
 | **Raum Frankfurt** | INJOY Offenbach (Berliner Straße) |
 
-<details class="meer-steden">
-<summary>Alle INJOY Standorte in Deutschland anzeigen</summary>
-
-Amberg · Annaberg-Buchholz · Augsburg · Balingen · Bayreuth (GYM AND SWIM) · Berlin · Bornheim (GYM AND SWIM) · Braunschweig (Lady) · Bremen (GYM AND SWIM) · Bremervörde (GYM AND SWIM) · Cloppenburg · Damme · Dessau (XPRESS) · Dettingen · Dorsten · Dresden (med) · Duisburg (GYM AND SWIM) · Emmendingen · Engen · Erfurt (XPRESS) · Falkenstein · Furth im Wald · Garching · Gelsenkirchen · Gera (XPRESS) · Gießen (GYM AND SWIM) · Gifhorn · Greven (GYM AND SWIM) · Gröditz · Hagen (GYM AND SWIM, 2× XPRESS) · Halberstadt (GYM AND SWIM) · Hassfurt · Heidenau (XPRESS) · Herdecke (XPRESS) · Hof · Hohenstein-Ernstthal (XPRESS) · Hückeswagen · Jessen · Kempen · Kempten · Kirchheimbolanden · Köln · Königsbrunn · Köthen · Leer · Lengede (Physio) · Lingen · Lohne · Lüdenscheid · Markt Schwaben · Mönchengladbach (GYM AND SWIM) · Moosburg · Mülheim · Müllheim (med) · Neuötting · Neuruppin · Neustadt (GYM AND SWIM) · Nordhausen · Oelsnitz · Offenbach · Öhringen · Papenburg · Pirmasens (GYM AND SWIM) · Radevormwald (GYM AND SWIM) · Ratingen · Ravensburg (GYM AND SWIM) · Reichenbach · Rielasingen · Rottweil · Rudolstadt · Schalksmühle · Schifferstadt · Schöningen (GYM AND SWIM) · Schwäbisch Hall (GYM AND SWIM) · Schwandorf · Schweinfurt · Selm · Sindelfingen (GYM AND SWIM) · Soest · Stockach · Stolberg (GYM AND SWIM) · Syrau · Torgau · Uelzen · Vechta · Villingen-Schwenningen · Vreden (med) · Waldkraiburg · Weida · Weiden · Werdau (med) · Wolfsburg · Wunstorf
-
-<p class="klein">In Klammern steht, welche weitere Clubart es am Ort gibt, oft neben einem klassischen INJOY Club: GYM AND SWIM (mit Schwimmbad), XPRESS, Lady (für Frauen), med (Gesundheitsfokus). Steht nichts dabei, gibt es einen klassischen INJOY Club.</p>
-
-</details>
-
-<details class="meer-steden">
-<summary>INJOY Standorte in Österreich anzeigen</summary>
-
-Althofen · Amstetten · Bregenz · Eferding · Feldkirchen · Gmünd · Graz (3 Clubs) · Hallwang · Hopfgarten · Kaprun · Kirchdorf · Klagenfurt (XPRESS) · Knittelfeld · Köflach · Krems · Leibnitz · Liezen · Linz · Matrei (Wipptal) · Perg · Ried · Saalfelden (XPRESS) · Schwechat · St. Pölten · St. Veit an der Glan · Steyr · Tulln · Villach (Lady) · Walding · Wien · Zwettl
-
-</details>
-
 <p class="klein">Clubliste nach der Clubsuche von injoy.de, Stand Dezember 2026. Clubs kommen und gehen, prüfe sie in der Clubsuche.</p>
 
 ## Häufige Fragen
