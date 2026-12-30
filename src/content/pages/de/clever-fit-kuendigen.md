@@ -5,7 +5,7 @@ path: "/de/clever-fit-kuendigen/"
 description: "So kündigst du clever fit: bei deinem Studio, mit der Frist aus deinem Vertrag. Was bei Flex und nach der Erstlaufzeit gilt, und Alternativen."
 lang: de
 land: de
-byline: "Aktualisiert im November 2026"
+byline: "Aktualisiert im Dezember 2026"
 crumb: "clever fit kündigen"
 kicker: "Guide"
 ---
@@ -65,6 +65,13 @@ In den meisten Studios ja, mit einem Flex-Tarif. Die Kündigungsfrist ist dann m
 <summary>Was gilt nach der Erstlaufzeit?</summary>
 
 Bei Verträgen seit März 2022 kannst du nach der Erstlaufzeit jederzeit mit einem Monat Frist kündigen.
+
+</details>
+
+<details>
+<summary>Kann ich clever fit online kündigen?</summary>
+
+Auf der Seite deines Studios auf clever-fit.com findest du ganz unten den Link „Vertrag kündigen“. Achte darauf, dass du die Seite deines eigenen Studios geöffnet hast, denn jedes Studio hat seinen eigenen Link.
 
 </details>
 

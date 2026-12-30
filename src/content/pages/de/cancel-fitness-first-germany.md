@@ -85,6 +85,20 @@ Yes, for 4, 8 or 12 weeks, without fees. Your contract is extended by the pause.
 
 </details>
 
+<details>
+<summary>Does my old contract have a different notice period?</summary>
+
+It can. If you signed before March 2022, the terms from that time count. Signed from 18 March 2021 to 28 February 2022: contracts of 12 or 24 months renew for 12 months at a time, and you cancel at least three months before the end. Signed from 1 November 2019 to 17 March 2021: the contract renews for at most 12 months, with one month's notice. Fitness First publishes the old versions on its terms page (AGB, in German). If you signed a new contract later, the new one applies.
+
+</details>
+
+<details>
+<summary>Can I cancel early if I am ill or pregnant?</summary>
+
+For health reasons you can choose "Außerordentliche Kündigung" in the form and upload proof; the terms don't say which reasons are accepted. Fitness First also offers a rest period (Ruhezeit) from one week, for example with a doctor's note. If you are pregnant, you don't need to cancel: no fees are collected during the rest period. Your contract is extended by the length of the rest period.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/gyms-without-contract-berlin/">Gyms without a contract in Berlin</a>
 <a class="knop knop-rand" href="/de/fitness-first-kuendigen/">Deutsche Version</a>

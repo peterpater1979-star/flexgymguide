@@ -5,7 +5,7 @@ path: "/es/baja-basic-fit/"
 description: "Cómo darte de baja en Basic-Fit en My Basic-Fit, la app o el quiosco del club: el preaviso, la permanencia de un año, el plan Flex y alternativas."
 lang: es
 land: es
-byline: "Actualizado en noviembre de 2026"
+byline: "Actualizado en diciembre de 2026"
 crumb: "Baja en Basic-Fit"
 kicker: "Guía"
 ---
@@ -64,6 +64,20 @@ Sí, a través de My Basic-Fit en la app o en la web, o en el quiosco del club.
 <summary>¿Qué pasa después del primer año?</summary>
 
 El contrato se renueva automáticamente si no te das de baja. Después puedes darte de baja con el preaviso de un ciclo de 4 semanas.
+
+</details>
+
+<details>
+<summary>¿Empieza un contrato nuevo si cambio de plan en Basic-Fit?</summary>
+
+Tu contrato recibe una nueva fecha de inicio: el día en que contratas el nuevo plan. Según las condiciones generales, la permanencia mínima se cuenta desde la fecha de inicio. Si te arrepientes del cambio, tienes 14 días para anularlo y volver a tu plan anterior.
+
+</details>
+
+<details>
+<summary>¿Me doy de baja si dejo de pagar o devuelvo el recibo?</summary>
+
+No. Basic-Fit bloquea tu acceso y puede ceder la deuda a una agencia de cobro. Aunque Basic-Fit cancele el contrato por impago, sigues debiendo lo pendiente. Date de baja en My Basic-Fit, en el quiosco del club o por correo electrónico.
 
 </details>
 

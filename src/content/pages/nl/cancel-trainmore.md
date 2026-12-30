@@ -40,7 +40,7 @@ If you don't cancel, you keep paying, even if you no longer go. Leaving the Neth
 - **2-year contract.** After at least one year you can, under conditions, stop or switch to a 1-year contract. You then pay the difference between the lower price of your longer contract and the price you would otherwise have paid, plus any promotions such as free months.
 - **Flex.** Cancel monthly. Flex costs more per 4 weeks, but you're not tied down.
 - **Stopping earlier within your contract** is only possible by paying the remaining months in one go.
-- **Changed your mind after signing up?** Within 14 days you can cancel free of charge. If you have already trained in that time, you pay one period at the Flex rate, or the price of day passes if that is cheaper. Promotions then lapse.
+- **Changed your mind after signing up?** Within 14 days you can cancel free of charge. If you have trained more than once in that time, you pay one period at the Flex rate, or the price of day passes if that is cheaper. Promotions then lapse.
 
 <h2 id="freeze">Rather take a break?</h2>
 
@@ -84,6 +84,27 @@ Only if you pay the rest of your contract. With a 2-year contract you can stop a
 <summary>Can I freeze my Trainmore membership?</summary>
 
 Only for medical reasons, with proof, for 1 to 6 months. The break is added to the end of your contract.
+
+</details>
+
+<details>
+<summary>How often does Trainmore charge you?</summary>
+
+Every 4 weeks. A year has 13 periods of 4 weeks, so you pay 13 times a year, not 12. You can't pay for a whole year at once.
+
+</details>
+
+<details>
+<summary>Why is Trainmore still charging me after I cancelled?</summary>
+
+Trainmore gives three reasons: your one-month notice period is still running, your first contract term hasn't ended yet, or there is still an unpaid amount on your account. In the app you find the end date of your contract under Studio, Self Service, Contract Data. If you think a charge is wrong, contact Trainmore's Member Care.
+
+</details>
+
+<details>
+<summary>How do I cancel within the 14-day cooling-off period?</summary>
+
+In the app: go to Studio, Self Service, Contract Data and choose your membership. Cancel and select the 14-day cooling-off period as the reason. If you haven't been yet, or only once, it is free. From your second visit you pay for your workouts.
 
 </details>
 
