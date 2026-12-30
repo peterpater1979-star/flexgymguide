@@ -2,7 +2,7 @@
 title: "Magic Form : formules, prix et sans engagement"
 seoTitle: "Magic Form : tarifs et prix des abonnements"
 path: "/fr/magic-form/"
-description: "Prix Magic Form : Magic One dès 30 €, Magic+ 40 € les 4 semaines avec engagement, Magic Full sans engagement 50 €. Droits d’entrée, options, 30 salles."
+description: "Prix Magic Form les 4 semaines : Magic One dès 30 €, Magic+ dès 40 €, Magic Full dès 50 €. Sans engagement : 10 € de plus. Droits d’entrée, options."
 lang: fr
 land: fr
 byline: "Mis à jour en décembre 2026"
@@ -22,7 +22,7 @@ Magic Form est une chaîne de 30 salles de sport, surtout en Île-de-France, ave
 | **Clubs** | 30, dont 24 en Île-de-France |
 | **Prix** | Dès 30 € toutes les 4 semaines (Magic One avec engagement) |
 | **Engagement** | 52 semaines, ou sans engagement |
-| **Sans engagement** | <span class="ja" aria-hidden="true">✓</span> Magic One 40 €, Magic+ et Magic Full 50 € toutes les 4 semaines |
+| **Sans engagement** | <span class="ja" aria-hidden="true">✓</span> Magic One 40 €, Magic+ 50 €, Magic Full 60 € toutes les 4 semaines |
 | **Frais** | 40 € de droits d’entrée, 10 € de carte de membre, plus 9,90 € par an pour l’entretien |
 | **Jeunes** | Abo Jeune à 20 € toutes les 4 semaines pour les moins de 20 ans |
 | **Essayer** | Séance d’essai à 10 € en ligne, puis 15 € la séance |
@@ -51,14 +51,14 @@ Magic Form convient bien si c’est le groupe qui te motive. Le planning change 
 | --- | --- | --- | --- |
 | **Magic One** | 30 € | 40 € | 1 club (ton club d’inscription), cardio et musculation ; options possibles à l’unité |
 | **Magic+** | 40 € | 50 € | Plusieurs clubs, cardio et musculation, cours collectifs avec coachs, 2 options au choix |
-| **Magic Full** | – | 50 € | Plusieurs clubs, cardio et musculation, cours collectifs avec coachs, toutes les options du club |
+| **Magic Full** | 50 € | 60 € | Plusieurs clubs, cardio et musculation, cours collectifs avec coachs, toutes les options du club |
 | **Abo Jeune** | 20 € | – | Pour les moins de 20 ans : 1 club, cardio et musculation ; options possibles à l’unité |
 
 Prix toutes les 4 semaines. Pour toutes les formules, tu paies 40 € de droits d’entrée, 10 € pour la carte de membre et 9,90 € par an pour l’entretien du matériel.
 
 - **Les options :** par exemple suivi, duo, body ou secur. Avec Magic+ tu en choisis deux, avec Magic Full tu as toutes celles de ton club.
-- **Sans engagement :** Magic+ et Magic Full coûtent le même prix, 50 € toutes les 4 semaines. Magic Full te donne toutes les options du club au lieu de deux.
-- **Avec engagement :** tu économises 10 € toutes les 4 semaines sur Magic One et Magic+, en t’engageant pour 52 semaines.
+- **Sans engagement :** Magic Full coûte 60 € toutes les 4 semaines, 10 € de plus que Magic+. Tu as alors toutes les options du club au lieu de deux.
+- **Avec engagement :** tu économises 10 € toutes les 4 semaines sur Magic One, Magic+ et Magic Full, en t’engageant pour 52 semaines.
 
 <h2 id="villes">Dans quelles villes ?</h2>
 
@@ -101,7 +101,7 @@ Avec un engagement de 52 semaines, ta demande doit arriver au plus tard 8 semain
 
 ### Magic Form
 
-Idéal si tu vas souvent à la salle, dans un club près de chez toi. Magic Full existe sans engagement, avec toutes les options.
+Idéal si tu vas souvent à la salle, dans un club près de chez toi. Toutes les formules sauf l’Abo Jeune existent sans engagement.
 
 </div>
 
@@ -128,14 +128,14 @@ Tu ne veux pas t’engager ? Regarde [Salle de sport sans engagement](/fr/salle-
 <details open>
 <summary>Magic Form est-il sans engagement ?</summary>
 
-Oui. Sans engagement, Magic One coûte 40 €, Magic+ et Magic Full 50 € toutes les 4 semaines. Avec un engagement de 52 semaines, tu paies 10 € de moins pour Magic One et Magic+ (novembre 2026).
+Oui. Sans engagement, Magic One coûte 40 €, Magic+ 50 € et Magic Full 60 € toutes les 4 semaines. Avec un engagement de 52 semaines, tu paies 10 € de moins (décembre 2026).
 
 </details>
 
 <details>
 <summary>Combien coûte Magic Form ?</summary>
 
-Dès 30 € toutes les 4 semaines pour Magic One avec engagement, et 20 € pour l’Abo Jeune (moins de 20 ans). Tu ajoutes 40 € de droits d’entrée, 10 € de carte de membre et 9,90 € par an pour l’entretien (novembre 2026).
+Dès 30 € toutes les 4 semaines pour Magic One avec engagement, et 20 € pour l’Abo Jeune (moins de 20 ans). Tu ajoutes 40 € de droits d’entrée, 10 € de carte de membre et 9,90 € par an pour l’entretien (décembre 2026).
 
 </details>
 
