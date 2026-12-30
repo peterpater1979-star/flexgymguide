@@ -128,8 +128,6 @@ Den Club in deiner Nähe findest du in der [Clubsuche von INJOY](https://www.inj
 | **Mönchengladbach** | INJOY GYM AND SWIM Mönchengladbach |
 | **Raum Frankfurt** | INJOY Offenbach (Berliner Straße) |
 
-<p class="klein">Clubliste nach der Clubsuche von injoy.de, Stand Dezember 2026. Clubs kommen und gehen, prüfe sie in der Clubsuche.</p>
-
 ## Häufige Fragen
 
 <details open>
