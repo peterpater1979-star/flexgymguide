@@ -87,6 +87,41 @@ Only for medical reasons, with proof, for 1 to 6 months. The break is added to t
 
 </details>
 
+<details>
+<summary>How often does Trainmore charge you?</summary>
+
+Every 4 weeks. A year has 13 periods of 4 weeks, so you pay 13 times a year, not 12. You can't pay for a whole year at once.
+
+</details>
+
+<details>
+<summary>Why is Trainmore still charging me after I cancelled?</summary>
+
+Trainmore gives three reasons: your one-month notice period is still running, your first contract term hasn't ended yet, or there is still an unpaid amount on your account. In the app you find the end date of your contract under Studio, Self Service, Contract Data. If you think a charge is wrong, contact Trainmore's Member Care.
+
+</details>
+
+<details>
+<summary>How do I cancel within the 14-day cooling-off period?</summary>
+
+In the app: go to Studio, Self Service, Contract Data and choose your membership. Cancel and select the 14-day cooling-off period as the reason. If you haven't trained yet, it is free. If you have, you pay one period at the Flex rate, or day passes if that is cheaper.
+
+</details>
+
+<details>
+<summary>Do I also get a cooling-off period if I signed up by phone or at the club?</summary>
+
+Yes. Under Trainmore's terms you can cancel a membership within 14 days of the registration date. They make no distinction between signing up online, by phone or at the club. You find the registration date in the confirmation you get after signing up.
+
+</details>
+
+<details>
+<summary>Is my membership cancelled if I stop or reverse the direct debit?</summary>
+
+No. You can only cancel online, in the app or through the contact page. If you reverse a payment, Trainmore can pass on the costs to you. If an amount stays unpaid, collection costs are added, and Trainmore can hand the case to a collection agency and refuse you access.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/gyms-without-contract-amsterdam/">Gyms without a contract in Amsterdam</a>
 <a class="knop knop-rand" href="/nl/trainmore-opzeggen/">Nederlandse versie</a>
