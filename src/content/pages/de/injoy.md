@@ -94,10 +94,6 @@ In Frankfurt gibt es keinen Club in der Stadt selbst, aber [in Offenbach](/de/fr
 
 <p class="klein">Clubliste nach der Clubsuche von injoy.de, Stand Dezember 2026. Clubs kommen und gehen, prüfe sie in der Clubsuche.</p>
 
-<h2 id="classpass">INJOY oder ein Sportpass?</h2>
-
-Trainierst du regelmäßig im selben Club und willst Betreuung, passt eine Mitgliedschaft. Willst du zwischen Yoga, Boxen und Spinning in verschiedenen Studios wechseln, passt ein Sportpass oft besser. Lies [Sportpass oder Mitgliedschaft?](/de/sportpass-oder-mitgliedschaft/)
-
 ## Häufige Fragen
 
 <details open>
