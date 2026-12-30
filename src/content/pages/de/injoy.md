@@ -24,8 +24,6 @@ INJOY ist eine Fitnesskette mit Franchise-Clubs in Deutschland und Österreich. 
 | **Andere Clubs** | Je nach Tarif und Club möglich (Multitraining) |
 | **Probetraining** | Nicht in jedem Club, frag direkt im Club |
 
-<p class="klein">Preise und Bedingungen hängen vom Club ab. Frag den Preis immer bei deinem Club nach.</p>
-
 <h2 id="konzept">Wofür INJOY steht</h2>
 
 Die Idee hinter INJOY ist laut INJOY einfach: Gezieltes Muskeltraining soll die Grundlage für ein aktives Leben sein. Deshalb nennt INJOY sein Konzept „INJOY Methode“. Sie verbindet Muskeltraining mit persönlicher Betreuung, regelmäßigen Gesundheitschecks und einem individuellen Trainingsprogramm.
