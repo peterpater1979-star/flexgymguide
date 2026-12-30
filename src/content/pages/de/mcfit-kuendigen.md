@@ -82,6 +82,20 @@ Ja. Laut McFit verschiebt sich durch die Ruhezeit dein Kündigungstermin.
 
 </details>
 
+<details>
+<summary>Wie kann ich bei McFit kündigen, und wie bekomme ich eine Bestätigung?</summary>
+
+Laut McFIT-Hilfe kündigst du schriftlich: über die McFIT-App oder über den Kundenservice per Kontaktformular auf der Website oder im Chat. Achte darauf, dass du eine Eingangs- und Kündigungsbestätigung erhältst, und prüfe dein Kündigungsdatum in der App oder auf der Bestätigung.
+
+</details>
+
+<details>
+<summary>Warum bekomme ich eine Mahnung, obwohl ich gekündigt habe?</summary>
+
+Auch nach Vertragsende können noch offene Beiträge aus der Laufzeit bestehen. Dann kann eine Mahnung kommen, obwohl du kein Mitglied mehr bist. Prüfe zuerst dein Kündigungsdatum und folge den Hinweisen im Schreiben. Bei Fragen hilft der Kundenservice.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/mcfit/">Alles über McFit</a>
 <a class="knop knop-rand" href="/de/sportpass-oder-mitgliedschaft/">Sportpass oder Mitgliedschaft?</a>

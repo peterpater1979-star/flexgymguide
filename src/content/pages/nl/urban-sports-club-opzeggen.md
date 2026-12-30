@@ -72,6 +72,20 @@ Met een maandabonnement wel, in totaal 1 tot 6 volle maanden. Met een abonnement
 
 </details>
 
+<details>
+<summary>Wat gebeurt er met mijn pauze als ik opzeg?</summary>
+
+Zeg je op tijdens een pauze, dan gaat de opzegging in aan het einde van de eerstvolgende betaalperiode na de pauze. Pauzeer je nadat je al hebt opgezegd, dan schuift het einde van je contract op met de duur van de pauze. Een pauze aanvragen moet uiterlijk één werkdag voor het einde van je lopende betaalperiode. Beëindig je een pauze eerder, dan betaal je de hele al begonnen periode.
+
+</details>
+
+<details>
+<summary>Kan ik Urban Sports Club herroepen?</summary>
+
+Ja, binnen 14 dagen na het sluiten van je contract kun je zonder reden herroepen. Begin je binnen die termijn al met sporten, dan betaal je voor het gebruikte aanbod. Een proefabonnement kan overgaan in een betaald lidmaatschap als je niet opzegt, dus zet de einddatum in je agenda.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/urban-sports-club/">Alles over Urban Sports Club</a>
 <a class="knop knop-rand" href="/nl/urban-sports-club-en-classpass/">Urban Sports Club en ClassPass</a>

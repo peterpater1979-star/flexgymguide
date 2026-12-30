@@ -86,6 +86,20 @@ Yes, in My Basic-Fit, until the end date of your contract.
 
 </details>
 
+<details>
+<summary>Does a change to my Basic-Fit membership start a new contract?</summary>
+
+Yes. Under Basic-Fit's terms and conditions, any change of membership type results in a new contract with a new start date. Read what you agree to in the app or at the kiosk. If you changed online, you can cancel that change within 14 days and your previous membership applies again.
+
+</details>
+
+<details>
+<summary>Is my membership cancelled if I stop the direct debit?</summary>
+
+No. Basic-Fit does not treat stopping your payments as cancelling. The fees stay due and Basic-Fit can pass the debt to a collection agency. Always cancel via My Basic-Fit or by email to customer service, with your name, membership number and home club.
+
+</details>
+
 <div class="knoppen">
 <a class="knop knop-rand" href="/guides/gym-pass-or-membership/">Gym pass or membership?</a>
 <a class="knop knop-rand" href="/nl/basic-fit-opzeggen/">Nederlandse versie</a>
