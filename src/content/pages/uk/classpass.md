@@ -17,7 +17,6 @@ ClassPass is a fitness pass: you pay one monthly fee and get credits in return. 
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-uk/?epi=fgg-uk-classpass">Try ClassPass for free</a>
-<a class="knop knop-rand" href="#cities">ClassPass in your city</a>
 </div>
 
 <h2 id="summary">In short</h2>

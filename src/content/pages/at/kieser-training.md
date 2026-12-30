@@ -17,7 +17,6 @@ Kieser ist kein normales Fitnessstudio. Du trainierst nur Kraft, an eigenen Kies
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.kieser.com/at-de/">Zur Website von Kieser</a>
-<a class="knop knop-rand" href="#studios">Kieser in Wien und Österreich</a>
 </div>
 
 <h2 id="kurz">Kurz und knapp</h2>

@@ -15,10 +15,6 @@ zoekwoorden: "AI Fitness, ai-fitness"
 
 all inclusive Fitness, kurz AI Fitness, ist eine Fitnesskette mit über 200 Studios in Deutschland, vor allem in Nordrhein-Westfalen, Bayern, Niedersachsen und im Rhein-Main-Gebiet. Die Studios sind klassische Gyms mit Geräten, Freihanteln und Kursraum. Je nach Studio kommen zum Beispiel Sauna, Solarium und Massage dazu.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="#staedte">all inclusive Fitness in deiner Stadt</a>
-</div>
-
 <h2 id="kurz">Kurz und knapp</h2>
 
 | | all inclusive Fitness |

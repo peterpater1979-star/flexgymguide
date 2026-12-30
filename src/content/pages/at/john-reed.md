@@ -15,10 +15,6 @@ noindex: google
 
 JOHN REED ist eine Kette von Fitnessclubs mit Design, Musik und Kursen. Sie gehört wie McFit zur RSG Group und hat 47 Clubs in 8 Ländern. In Österreich gibt es Clubs unter anderem in Wien, Linz und Salzburg.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="#wien">JOHN REED in Wien</a>
-</div>
-
 <h2 id="kurz">Kurz und knapp</h2>
 
 | | JOHN REED |
