@@ -238,7 +238,7 @@ Je zegt op per einde contract, met 1 maand opzegtermijn. Doe je niets, dan loopt
 
 </div>
 
-Er komen clubs bij. Trainmore Zeilstraat in Amsterdam en Trainmore Rijnhaven en Trainmore Vasteland in Rotterdam zijn net open. Op 4 februari 2027 opent Trainmore Osdorpplein in Amsterdam Nieuw-West, een nieuwe Black Label club. Trainmore Amstel in Amsterdam volgt binnenkort.
+Er komen clubs bij. Trainmore Zeilstraat in Amsterdam en Trainmore Rijnhaven en Trainmore Vasteland in Rotterdam zijn net open. Op 4 februari 2027 opent Trainmore Osdorpplein in Amsterdam Nieuw-West, een nieuwe Black Label club. Trainmore Amstel in Amsterdam volgt op 25 maart 2027.
 
 <h3 id="zeilstraat">Trainmore Zeilstraat in Amsterdam</h3>
 
