@@ -207,7 +207,7 @@ In Den Haag kost het standaardabonnement € 59 per maand voor 40 credits, en je
 
 ## Trainmore in Den Haag
 
-Trainmore heeft 56 clubs in Nederland, waarvan 3 in Den Haag. Met een lidmaatschap train je in de gym en doe je mee aan groepslessen. Twijfel je nog, plan dan eerst een gratis proefles. [Lees alles over Trainmore](/nl/trainmore/).
+Trainmore heeft 57 clubs in Nederland, waarvan 3 in Den Haag. Met een lidmaatschap train je in de gym en doe je mee aan groepslessen. Twijfel je nog, plan dan eerst een gratis proefles. [Lees alles over Trainmore](/nl/trainmore/).
 
 Bij Laan van NOI betaal je € 99 per 4 weken met Flex, € 79 met een contract van 1 jaar en € 72 met 2 jaar (Home, december 2026). Daarbovenop krijg je € 1 korting per workout, maximaal één per dag, ook met Flex. De prijs verschilt per club en per toegangsniveau. Met City train je voor € 104 per 4 weken (Flex) in alle clubs in Den Haag. Na een contract loopt je lidmaatschap door tegen je eigen prijs en is het maandelijks opzegbaar.
 

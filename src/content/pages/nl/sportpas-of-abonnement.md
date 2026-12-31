@@ -57,7 +57,7 @@ Met een abonnement bij een sportschoolketen betaal je een vast bedrag per maand 
 
 - **[Basic-Fit](/nl/basic-fit/)**: voordelige keten met clubs in heel Nederland, veel clubs dag en nacht open.
 - **[SportCity](/nl/sportcity/)**: gym en live groepslessen; met Flex zeg je elke maand op.
-- **[Trainmore](/nl/trainmore/)**: 56 clubs met groepslessen en extra's zoals sauna.
+- **[Trainmore](/nl/trainmore/)**: 57 clubs met groepslessen en extra's zoals sauna.
 - **[BigGym](/nl/big-gym/)**: grote gyms met veel kracht- en cardioapparaten.
 - **[Anytime Fitness](/nl/anytime-fitness/)**: kleine sportscholen, 24 uur per dag open, ook in het buitenland.
 - **[Go! Health Clubs](/nl/go-health-clubs/)**: circuittraining van 30 minuten op apparaten die zichzelf instellen.

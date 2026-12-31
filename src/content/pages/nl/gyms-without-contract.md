@@ -38,7 +38,7 @@ With ClassPass you get credits every month for classes and gym visits at studios
 
 <h2 id="trainmore">Trainmore Flex: cancel monthly</h2>
 
-Trainmore has 56 clubs in the Netherlands. The price depends on your club and your access: Home (your own club), Area (part of Amsterdam), City (all clubs in your city) or Country (all clubs in the Netherlands). With Flex you cancel monthly; a 1-year contract is €20 per 4 weeks cheaper, 2 years €27. After a contract your membership continues at your own price and you can cancel it monthly.
+Trainmore has 57 clubs in the Netherlands. The price depends on your club and your access: Home (your own club), Area (part of Amsterdam), City (all clubs in your city) or Country (all clubs in the Netherlands). With Flex you cancel monthly; a 1-year contract is €20 per 4 weeks cheaper, 2 years €27. After a contract your membership continues at your own price and you can cancel it monthly.
 
 **A discount when you train more.** You get €1 off per workout, at most one a day and €28 per 4 weeks, with Flex, with a 1- or 2-year contract and with a student membership. You check in and out with the QR code in the Trainmore app and train for at least 30 minutes; a group class on its own doesn't count. Train three times a week and that saves about €12 per 4 weeks.
 
