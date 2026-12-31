@@ -141,6 +141,23 @@ function meerVragen() {
   };
 }
 
+// De eerste fotobanner van een pagina krijgt class "kop-banner": op /nl/ staat de foto dan in de kopzone en verdwijnt de banner op pc (CSS .kop-foto + article .kop-banner).
+function eersteBanner() {
+  return (tree) => {
+    let klaar = false;
+    const walk = (n) => {
+      if (klaar) return;
+      if (n.type === 'raw' && n.value.includes('<div class="fotobanner')) {
+        n.value = n.value.replace('<div class="fotobanner', '<div class="fotobanner kop-banner');
+        klaar = true;
+        return;
+      }
+      n.children?.forEach(walk);
+    };
+    walk(tree);
+  };
+}
+
 export default defineConfig({
   site: 'https://flexgymguide.com',
   trailingSlash: 'always',
@@ -149,5 +166,5 @@ export default defineConfig({
     filter: (url) => !url.includes('/contact/thanks/') && !zonderIndex.has(url),
     serialize: (item) => (lastmod.has(item.url) ? { ...item, lastmod: lastmod.get(item.url) } : item),
   })],
-  markdown: { rehypePlugins: [fitnessFirstActie, externeLinks, dubbeleIds, meerVragen] },
+  markdown: { rehypePlugins: [eersteBanner, fitnessFirstActie, externeLinks, dubbeleIds, meerVragen] },
 });
