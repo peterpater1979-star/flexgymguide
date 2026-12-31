@@ -8,6 +8,7 @@ land: nl
 byline: "Bijgewerkt in december 2026"
 crumb: "Amsterdam"
 kicker: "Stadsgids Amsterdam"
+kopMobiel: true
 ---
 
 <div class="fotobanner smal met-img" style="--pos: center 55%"><img src="/img/foto/amsterdam-zuiderkerk-gracht.webp" alt="Gracht in Amsterdam met brug en de toren van de Zuiderkerk" width="1000" height="667"><span class="fotocredit">Foto: Bara Art</span></div>
