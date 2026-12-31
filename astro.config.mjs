@@ -164,16 +164,17 @@ function eersteBanner() {
     kids[idx].value = blok.replace('<div class="fotobanner', '<div class="fotobanner kop-banner');
     const m = blok.match(/<div class="fotobanner[^>]*>[\s\S]*?<\/div>/);
     if (!m) return;
-    const h2s = kids.map((n, k) => (k > idx && isH2(n) ? k : -1)).filter((k) => k >= 0);
+    let h2s = kids.map((n, k) => (k > idx && isH2(n) ? k : -1)).filter((k) => k >= 0);
+    // Staat er later een tweede fotobanner, dan komt de foto alleen vóór die banner terug (anders twee foto's vlak bij elkaar).
+    const tweede = kids.findIndex((n, k) => k > idx && n.type === 'raw' && n.value.includes('<div class="fotobanner'));
+    if (tweede >= 0) h2s = h2s.filter((k) => k < tweede);
     if (!h2s.length) return;
-    // Liefst een kop waarna een flinke alinea volgt (de foto staat dan naast de tekst, niet naast een tabel).
+    // Liefst de derde kop, met een flinke alinea eronder (de foto staat dan naast de tekst, niet naast een tabel).
     const tekstLengte = (n) => (n.type === 'element' ? JSON.stringify(n).replace(/"[a-zA-Z]+":/g, '').length : 0);
     const goed = (k) => { let v = k + 1; while (kids[v]?.type === 'text' && !kids[v].value.trim()) v++; return kids[v]?.type === 'element' && kids[v].tagName === 'p' && tekstLengte(kids[v]) > 220; };
     const start = Math.min(2, h2s.length - 1);
     const volgorde = [...h2s.slice(start), ...h2s.slice(0, start).reverse()];
     const waar = volgorde.find(goed) ?? h2s[start];
-    // Staat er al een tweede fotobanner vóór die plek, dan geen herhaling; staat die verderop (bv. onderin), dan komt de foto wel terug.
-    if (kids.some((n, k) => k > idx && k < waar && n.type === 'raw' && n.value.includes('<div class="fotobanner'))) return;
     const kopie = m[0].replace('<div class="fotobanner', '<div class="fotobanner kop-terug').replace(/ loading="[a-z]+"/, '').replace('<img ', '<img loading="lazy" ');
     kids.splice(waar + 1, 0, { type: 'raw', value: kopie });
   };
