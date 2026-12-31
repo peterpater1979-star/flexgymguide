@@ -61,11 +61,11 @@ let kopFoto: { src: string; pos: string; credit: string } | null = null;
 const fmt = (date: Date) => new Intl.DateTimeFormat(d.lang === 'en' ? 'en-GB' : d.lang, { dateStyle: 'long' }).format(date);
 ---
 <Base title={d.title} seoTitle={d.seoTitle} description={d.description} lang={d.lang} land={d.land} noindex={d.noindex} alternates={alternates} jsonld={jsonld} locale={ogLocale(d.lang, d.land)}>
-  <div class={kopFoto ? 'kop kop-foto' : 'kop'}>
+  <div class={kopFoto ? (d.kopMobiel ? 'kop kop-foto kop-mobiel' : 'kop kop-foto') : 'kop'}>
     {kopFoto && (
       <picture class="kop-beeld" aria-hidden="true">
-        <source media="(min-width: 641px)" srcset={kopFoto.src} />
-        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" style={`object-position: ${kopFoto.pos}`} />
+        {!d.kopMobiel && <source media="(min-width: 641px)" srcset={kopFoto.src} />}
+        <img src={d.kopMobiel ? kopFoto.src : 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='} alt="" decoding="async" style={`object-position: ${kopFoto.pos}`} />
       </picture>
     )}
     {kopFoto?.credit && <span class="kop-credit" set:html={kopFoto.credit} />}
