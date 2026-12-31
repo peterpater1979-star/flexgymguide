@@ -43,6 +43,7 @@ Liberty Gym est un réseau de salles de sport à petit prix, en franchise. Les s
 - **Des douches et vestiaires individuels.** Un vrai plus si tu tiens à ton intimité.
 - **Des coachs diplômés.** Ils te guident et te conseillent pendant tes séances.
 - **Des espaces variés.** Cardio, machines guidées, poids libres, cross-training, étirements et du matériel dédié aux fessiers.
+- **Un abonnement valable dans tous les clubs.** Tu t’entraînes dans n’importe quel club du réseau, et Happy et Premium existent aussi sans engagement.
 - **Des cours avec coach.** Cours collectifs, biking et small group training, selon le planning de chaque club.
 
 Liberty Gym veut être un « troisième lieu » entre le travail et la maison. C’est une bonne piste si tu cherches une salle de quartier plutôt qu’un très grand complexe.
