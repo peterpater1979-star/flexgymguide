@@ -159,17 +159,22 @@ function eersteBanner() {
     const rustig = h2s.filter((k) => !kids.slice(Math.max(idx + 1, k - 4), k + 6).some(isBanner));
     if (rustig.length) h2s = rustig;
     if (!h2s.length) return;
-    // Liefst naast een flink stuk lopende tekst (alinea's achter elkaar, samen minstens 450 tekens), zodat de foto niet naast een korte zin
+    // Liefst naast een flink stuk lopende tekst (alinea's achter elkaar, samen minstens 300 tekens), zodat de foto niet naast een korte zin
     // gevolgd door een tabel, lijst of FAQ komt (dat gaf witte gaten of een foto over een vak heen). Eerst vanaf de derde kop zoeken, dan ervoor.
     const tekst = (n) => (n.type === 'text' ? n.value : (n.children ?? []).map(tekst).join(''));
     const isP = (n) => n?.type === 'element' && n.tagName === 'p';
     const leeg = (n) => n?.type === 'text' && !n.value.trim();
     const looptekst = (k) => { let len = 0; for (let v = k; v < kids.length; v++) { if (leeg(kids[v])) continue; if (!isP(kids[v])) break; len += tekst(kids[v]).length; } return len; };
     const vrij = (k) => !kids.slice(Math.max(idx + 1, k - 4), k + 6).some(isBanner);
-    const alineas = kids.map((n, k) => (k > idx && isP(n) && !isP(kids.slice(0, k).reverse().find((x) => !leeg(x))) && looptekst(k) >= 450 && vrij(k) ? k : -1)).filter((k) => k >= 0);
+    const alineas = kids.map((n, k) => (k > idx && isP(n) && !isP(kids.slice(0, k).reverse().find((x) => !leeg(x))) && looptekst(k) >= 300 && vrij(k) ? k : -1)).filter((k) => k >= 0);
     const start = Math.min(2, h2s.length - 1);
     const derde = h2s[start];
-    const voorkeur = [...alineas.filter((k) => k > derde), ...alineas.filter((k) => k < derde).reverse()];
+    const volgorde = (lijst) => [...lijst.filter((k) => k > derde), ...lijst.filter((k) => k < derde).reverse()];
+    // Tweede keus: kortere tekst, als er daarna geen tabel of kolommenblok komt (een lijst loopt gewoon langs de foto).
+    const naTekst = (k) => { let v = k; while (v < kids.length && (leeg(kids[v]) || isP(kids[v]))) v++; return kids[v]; };
+    const geenBlok = (k) => { const n = naTekst(k); return !(n?.type === 'element' && n.tagName === 'table') && !(n?.type === 'raw' && /^\s*<(table|div)[\s>]/.test(n.value)); };
+    const kortere = kids.map((n, k) => (k > idx && isP(n) && !isP(kids.slice(0, k).reverse().find((x) => !leeg(x))) && looptekst(k) >= 120 && vrij(k) && geenBlok(k) ? k : -1)).filter((k) => k >= 0);
+    const voorkeur = [...volgorde(alineas), ...volgorde(kortere)];
     // Anders zoals eerst: onder de derde kop (of de laatste bij minder dan drie).
     const waar = voorkeur.length ? voorkeur[0] - 1 : derde;
     const kopie = m[0].replace('<div class="fotobanner', '<div class="fotobanner kop-terug').replace(/ loading="[a-z]+"/, '').replace('<img ', '<img loading="lazy" ');
