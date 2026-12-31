@@ -117,7 +117,10 @@ const cfToken = 'd03672559fa34150b63595ef88767899';
         el.classList.add('vergrootbaar');
         el.tabIndex = 0;
         el.setAttribute('role', 'button');
-        el.setAttribute('aria-label', document.body.dataset.vergroot ?? 'Enlarge photo');
+        // Beschrijving van de foto (alt of aria-label) behouden voor schermlezers: "Foto vergroten: <beschrijving>".
+        const omschrijving = bron(el)?.alt;
+        const label = document.body.dataset.vergroot ?? 'Enlarge photo';
+        el.setAttribute('aria-label', omschrijving ? `${label}: ${omschrijving}` : label);
         el.addEventListener('click', (e) => { if (groot.matches && !(e.target as HTMLElement).closest('a')) open(el); });
         el.addEventListener('keydown', (e) => { if (groot.matches && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(el); } });
       });
