@@ -43,7 +43,7 @@ const keuzehulp = khLand && (d.path === `/${khLand}/` || khStad);
 const overAnker: Record<string, string> = { nl: '#nl', de: '#de', fr: '#fr', es: '#es' };
 // Foto van de eerste fotobanner in de kopzone (pc en tablet; de banner eronder verdwijnt daar, mobiel blijft zoals het was).
 let kopFoto: { src: string; pos: string; credit: string } | null = null;
-if (!d.noindex) {
+{
   const blok = (page.body ?? '').match(/<div class="fotobanner([^"]*)"([^>]*)>([\s\S]*?)<\/div>/);
   if (blok) {
     const credit = blok[3].match(/<span class="fotocredit">([\s\S]*?)<\/span>/)?.[1] ?? '';

@@ -144,9 +144,7 @@ function meerVragen() {
 // De eerste fotobanner van een pagina krijgt class "kop-banner": staat de foto dan in de kopzone en verdwijnt de banner op pc (CSS .kop-foto + article .kop-banner).
 // Een kopie ("kop-terug", alleen zichtbaar op pc) komt verderop terug, liefst niet vlak naast een andere foto, direct onder de derde h2 (of de laatste h2 bij minder dan drie); zonder h2 geen kopie.
 function eersteBanner() {
-  return (tree, file) => {
-    // Pagina's met noindex krijgen geen kopzonefoto en dus ook geen kopie.
-    if (file?.data?.astro?.frontmatter?.noindex) return;
+  return (tree) => {
     const kids = tree.children ?? [];
     const isH2 = (n) => (n.type === 'element' && n.tagName === 'h2') || (n.type === 'raw' && /^\s*<h2[\s>]/.test(n.value));
     const idx = kids.findIndex((n) => n.type === 'raw' && n.value.includes('<div class="fotobanner'));
