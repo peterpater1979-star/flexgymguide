@@ -141,6 +141,49 @@ function meerVragen() {
   };
 }
 
+// De eerste fotobanner van een pagina krijgt class "kop-banner": staat de foto dan in de kopzone en verdwijnt de banner op pc (CSS .kop-foto + article .kop-banner).
+// Een kopie ("kop-terug", alleen zichtbaar op pc) komt verderop terug, liefst niet vlak naast een andere foto en naast een flink stuk lopende tekst vanaf de derde h2; zonder h2 geen kopie.
+function eersteBanner() {
+  return (tree) => {
+    const kids = tree.children ?? [];
+    const isH2 = (n) => (n.type === 'element' && n.tagName === 'h2') || (n.type === 'raw' && /^\s*<h2[\s>]/.test(n.value));
+    const idx = kids.findIndex((n) => n.type === 'raw' && n.value.includes('<div class="fotobanner'));
+    if (idx < 0) return; // Banner niet op het hoogste niveau: geen kopie en de banner blijft staan.
+    const blok = kids[idx].value;
+    kids[idx].value = blok.replace('<div class="fotobanner', '<div class="fotobanner kop-banner');
+    const m = blok.match(/<div class="fotobanner[^>]*>[\s\S]*?<\/div>/);
+    if (!m) return;
+    let h2s = kids.map((n, k) => (k > idx && isH2(n) ? k : -1)).filter((k) => k >= 0);
+    // Altijd terug in de tekst; liefst niet vlak naast een andere foto (geen banner binnen 4 elementen eromheen).
+    const isBanner = (n) => n.type === 'raw' && n.value.includes('<div class="fotobanner');
+    const rustig = h2s.filter((k) => !kids.slice(Math.max(idx + 1, k - 4), k + 6).some(isBanner));
+    if (rustig.length) h2s = rustig;
+    if (!h2s.length) return;
+    // Liefst naast een flink stuk lopende tekst (alinea's achter elkaar, samen minstens 300 tekens), zodat de foto niet naast een korte zin
+    // gevolgd door een tabel, lijst of FAQ komt (dat gaf witte gaten of een foto over een vak heen). Eerst vanaf de derde kop zoeken, dan ervoor.
+    const tekst = (n) => (n.type === 'text' ? n.value : (n.children ?? []).map(tekst).join(''));
+    const isP = (n) => n?.type === 'element' && n.tagName === 'p';
+    const leeg = (n) => n?.type === 'text' && !n.value.trim();
+    const looptekst = (k) => { let len = 0; for (let v = k; v < kids.length; v++) { if (leeg(kids[v])) continue; if (!isP(kids[v])) break; len += tekst(kids[v]).length; } return len; };
+    // Alinea's binnen een open <details> of <div> (FAQ, uitklapblok) tellen niet: de foto zou dan in het vak komen.
+    const diepte = []; { let d = 0; kids.forEach((n, k) => { diepte[k] = d; if (n.type === 'raw') d += (n.value.match(/<(details|div|section|aside)\b/g) ?? []).length - (n.value.match(/<\/(details|div|section|aside)>/g) ?? []).length; }); }
+    const vrij = (k) => diepte[k] === 0 && !kids.slice(Math.max(idx + 1, k - 4), k + 6).some(isBanner);
+    const alineas = kids.map((n, k) => (k > idx && isP(n) && !isP(kids.slice(0, k).reverse().find((x) => !leeg(x))) && looptekst(k) >= 300 && vrij(k) ? k : -1)).filter((k) => k >= 0);
+    const start = Math.min(2, h2s.length - 1);
+    const derde = h2s[start];
+    const volgorde = (lijst) => [...lijst.filter((k) => k > derde), ...lijst.filter((k) => k < derde).reverse()];
+    // Tweede keus: kortere tekst, als er daarna geen tabel of kolommenblok komt (een lijst loopt gewoon langs de foto).
+    const naTekst = (k) => { let v = k; while (v < kids.length && (leeg(kids[v]) || isP(kids[v]))) v++; return kids[v]; };
+    const geenBlok = (k) => { const n = naTekst(k); return !(n?.type === 'element' && n.tagName === 'table') && !(n?.type === 'raw' && /^\s*<(table|div)[\s>]/.test(n.value)); };
+    const kortere = kids.map((n, k) => (k > idx && isP(n) && !isP(kids.slice(0, k).reverse().find((x) => !leeg(x))) && looptekst(k) >= 120 && vrij(k) && geenBlok(k) ? k : -1)).filter((k) => k >= 0);
+    const voorkeur = [...volgorde(alineas), ...volgorde(kortere)];
+    // Anders zoals eerst: onder de derde kop (of de laatste bij minder dan drie).
+    const waar = voorkeur.length ? voorkeur[0] - 1 : derde;
+    const kopie = m[0].replace('<div class="fotobanner', '<div class="fotobanner kop-terug').replace(/ loading="[a-z]+"/, '').replace('<img ', '<img loading="lazy" ');
+    kids.splice(waar + 1, 0, { type: 'raw', value: kopie });
+  };
+}
+
 export default defineConfig({
   site: 'https://flexgymguide.com',
   trailingSlash: 'always',
@@ -149,5 +192,5 @@ export default defineConfig({
     filter: (url) => !url.includes('/contact/thanks/') && !zonderIndex.has(url),
     serialize: (item) => (lastmod.has(item.url) ? { ...item, lastmod: lastmod.get(item.url) } : item),
   })],
-  markdown: { rehypePlugins: [fitnessFirstActie, externeLinks, dubbeleIds, meerVragen] },
+  markdown: { rehypePlugins: [eersteBanner, fitnessFirstActie, externeLinks, dubbeleIds, meerVragen] },
 });

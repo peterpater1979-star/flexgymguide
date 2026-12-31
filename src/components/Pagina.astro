@@ -6,6 +6,7 @@ import Kruimelpad from './Kruimelpad.astro';
 import Delen from './Delen.astro';
 import TipFormulier from './TipFormulier.astro';
 import Keuzehulp from './Keuzehulp.astro';
+import { readFileSync } from 'node:fs';
 import { hreflang, ogLocale, gewijzigd, organisatie, hreflangGroep } from '../data/seo';
 
 const { page } = Astro.props as { page: CollectionEntry<'pages'> };
@@ -40,10 +41,34 @@ const khStad = khLand && /^(Guía de ciudad|Guide ville|Stadtguide|Stadsgids|Gui
 const keuzehulp = khLand && (d.path === `/${khLand}/` || khStad);
 // Maker in de byline: link naar /about/, met het anker van de taal als die er een eigen alinea heeft.
 const overAnker: Record<string, string> = { nl: '#nl', de: '#de', fr: '#fr', es: '#es' };
+// Foto van de eerste fotobanner in de kopzone (pc en tablet; de banner eronder verdwijnt daar, mobiel blijft zoals het was).
+let kopFoto: { src: string; pos: string; credit: string } | null = null;
+{
+  const blok = (page.body ?? '').match(/<div class="fotobanner([^"]*)"([^>]*)>([\s\S]*?)<\/div>/);
+  if (blok) {
+    const credit = blok[3].match(/<span class="fotocredit">([\s\S]*?)<\/span>/)?.[1] ?? '';
+    const img = blok[3].match(/<img[^>]*\ssrc="([^"]+)"/);
+    if (img) kopFoto = { src: img[1], pos: blok[2].match(/--pos:\s*([^;"]+)/)?.[1]?.split(',')[0] ?? 'center', credit };
+    else {
+      const css = readFileSync('src/styles/global.css', 'utf8');
+      for (const k of blok[1].split(/\s+/).filter((c) => c.startsWith('foto-'))) {
+        const m = css.match(new RegExp('\\.' + k.replace(/[^\w-]/g, '') + '\\s*\\{([^}]*--foto:\\s*url\\(([^)]+)\\)[^}]*)\\}'));
+        if (m) { kopFoto = { src: m[2].replace(/['"]/g, ''), pos: m[1].match(/background-position:\s*([^;]+)/)?.[1] ?? 'center 40%', credit }; break; }
+      }
+    }
+  }
+}
 const fmt = (date: Date) => new Intl.DateTimeFormat(d.lang === 'en' ? 'en-GB' : d.lang, { dateStyle: 'long' }).format(date);
 ---
 <Base title={d.title} seoTitle={d.seoTitle} description={d.description} lang={d.lang} land={d.land} noindex={d.noindex} alternates={alternates} jsonld={jsonld} locale={ogLocale(d.lang, d.land)}>
-  <div class="kop">
+  <div class={kopFoto ? 'kop kop-foto' : 'kop'}>
+    {kopFoto && (
+      <picture class="kop-beeld" aria-hidden="true">
+        <source media="(min-width: 641px)" srcset={kopFoto.src} />
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" style={`object-position: ${kopFoto.pos}`} />
+      </picture>
+    )}
+    {kopFoto?.credit && <span class="kop-credit" set:html={kopFoto.credit} />}
     <div class="wrap">
       {affiliate && <Advertentiemelding lang={d.lang} />}
       {d.path !== '/' && <Kruimelpad path={d.path} lang={d.lang} />}

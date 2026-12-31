@@ -2,6 +2,10 @@
   command = "npm run build"
   publish = "dist"
 
+# Alleen voor voorbeeldlinks: Astro-cache wissen, anders pikt Netlify wijzigingen in de Markdown-plugins (astro.config.mjs) niet op. Productie blijft ongewijzigd.
+[context.deploy-preview]
+  command = "rm -rf node_modules/.astro && npm run build"
+
 [build.environment]
   NODE_VERSION = "22"
 

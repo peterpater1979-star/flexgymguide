@@ -42,6 +42,8 @@ Wefit.club mise sur la motivation : des salles modernes et conviviales, à taill
 - **Une ambiance décontractée.** Les clubs sont accueillants et pensés pour que tu t’entraînes avec plaisir.
 - **Des coachs qualifiés.** Les coachs sportifs diplômés d’État t’accompagnent, pour la musculation comme pour les cours.
 - **Des cours variés, en live ou en studio cinéma.** Les cours collectifs s’adaptent à tous les niveaux, avec des concepts très différents. Dans un studio cinéma, tu suis un cours sur grand écran, ce qui facilite les horaires.
+- **Un accès large.** Les clubs sont ouverts 7j/7 de 6h à 23h, et avec l’accès multiclub tu peux aussi t’entraîner dans les autres clubs du réseau.
+- **Trois formules, avec ou sans engagement.** Standard, Premium et VIP : tu choisis la formule qui te convient, et tu peux t’abonner sans engagement.
 - **Une appli complète.** Dans l’appli, tu trouves les horaires, les cours, les réservations, les replays, ton programme personnalisé et les événements du club.
 
 Wefit.club convient à ceux qui aiment varier les cours et préfèrent une salle à taille humaine, avec un coach à qui demander conseil.
