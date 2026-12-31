@@ -130,7 +130,7 @@ In Leiden kost het standaardabonnement € 59 per maand voor 40 credits, en je k
 
 ## Trainmore in Leiden
 
-Trainmore heeft 56 clubs in Nederland, waarvan 1 in Leiden. Met een lidmaatschap train je in de gym en doe je mee aan groepslessen. Twijfel je nog, plan dan eerst een gratis proefles. [Lees alles over Trainmore](/nl/trainmore/).
+Trainmore heeft 57 clubs in Nederland, waarvan 1 in Leiden. Met een lidmaatschap train je in de gym en doe je mee aan groepslessen. Twijfel je nog, plan dan eerst een gratis proefles. [Lees alles over Trainmore](/nl/trainmore/).
 
 Bij Trainmore Leiden Breestraat betaal je € 89 per 4 weken met Flex, € 69 met een contract van 1 jaar en € 62 met 2 jaar (Home, december 2026). Daarbovenop krijg je € 1 korting per workout, maximaal één per dag, ook met Flex. De prijs verschilt per club en per toegangsniveau. Na een contract loopt je lidmaatschap door tegen je eigen prijs en is het maandelijks opzegbaar.
 
