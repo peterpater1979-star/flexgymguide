@@ -142,7 +142,7 @@ function meerVragen() {
 }
 
 // De eerste fotobanner van een pagina krijgt class "kop-banner": op /nl/ staat de foto dan in de kopzone en verdwijnt de banner op pc (CSS .kop-foto + article .kop-banner).
-// Een kopie ("kop-terug", alleen zichtbaar op pc) komt verderop terug, alleen als de pagina geen tweede banner heeft, direct onder de derde h2 (of de laatste h2 bij minder dan drie); zonder h2 geen kopie.
+// Een kopie ("kop-terug", alleen zichtbaar op pc) komt verderop terug, tenzij er vóór die plek al een tweede banner staat, direct onder de derde h2 (of de laatste h2 bij minder dan drie); zonder h2 geen kopie.
 function eersteBanner() {
   return (tree, file) => {
     if (!/[\\/]pages[\\/]nl[\\/]/.test(String(file?.path ?? ''))) return;
@@ -164,11 +164,11 @@ function eersteBanner() {
     kids[idx].value = blok.replace('<div class="fotobanner', '<div class="fotobanner kop-banner');
     const m = blok.match(/<div class="fotobanner[^>]*>[\s\S]*?<\/div>/);
     if (!m) return;
-    // Heeft de pagina al een tweede fotobanner, dan geen herhaling.
-    if (kids.some((n, k) => k > idx && n.type === 'raw' && n.value.includes('<div class="fotobanner'))) return;
     const h2s = kids.map((n, k) => (k > idx && isH2(n) ? k : -1)).filter((k) => k >= 0);
     if (!h2s.length) return;
     const waar = h2s[Math.min(2, h2s.length - 1)];
+    // Staat er al een tweede fotobanner vóór die plek, dan geen herhaling; staat die verderop (bv. onderin), dan komt de foto wel terug.
+    if (kids.some((n, k) => k > idx && k < waar && n.type === 'raw' && n.value.includes('<div class="fotobanner'))) return;
     const kopie = m[0].replace('<div class="fotobanner', '<div class="fotobanner kop-terug').replace(/ loading="[a-z]+"/, '').replace('<img ', '<img loading="lazy" ');
     kids.splice(waar + 1, 0, { type: 'raw', value: kopie });
   };
