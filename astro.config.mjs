@@ -142,7 +142,7 @@ function meerVragen() {
 }
 
 // De eerste fotobanner van een pagina krijgt class "kop-banner": staat de foto dan in de kopzone en verdwijnt de banner op pc (CSS .kop-foto + article .kop-banner).
-// Een kopie ("kop-terug", alleen zichtbaar op pc) komt verderop terug, liefst niet vlak naast een andere foto, direct onder de derde h2 (of de laatste h2 bij minder dan drie); zonder h2 geen kopie.
+// Een kopie ("kop-terug", alleen zichtbaar op pc) komt verderop terug, liefst niet vlak naast een andere foto en naast een flink stuk lopende tekst vanaf de derde h2; zonder h2 geen kopie.
 function eersteBanner() {
   return (tree) => {
     const kids = tree.children ?? [];
@@ -159,12 +159,19 @@ function eersteBanner() {
     const rustig = h2s.filter((k) => !kids.slice(Math.max(idx + 1, k - 4), k + 6).some(isBanner));
     if (rustig.length) h2s = rustig;
     if (!h2s.length) return;
-    // Liefst de derde kop, met een flinke alinea eronder (de foto staat dan naast de tekst, niet naast een tabel).
-    const tekstLengte = (n) => (n.type === 'element' ? JSON.stringify(n).replace(/"[a-zA-Z]+":/g, '').length : 0);
-    const goed = (k) => { let v = k + 1; while (kids[v]?.type === 'text' && !kids[v].value.trim()) v++; return kids[v]?.type === 'element' && kids[v].tagName === 'p' && tekstLengte(kids[v]) > 220; };
+    // Liefst naast een flink stuk lopende tekst (alinea's achter elkaar, samen minstens 450 tekens), zodat de foto niet naast een korte zin
+    // gevolgd door een tabel, lijst of FAQ komt (dat gaf witte gaten of een foto over een vak heen). Eerst vanaf de derde kop zoeken, dan ervoor.
+    const tekst = (n) => (n.type === 'text' ? n.value : (n.children ?? []).map(tekst).join(''));
+    const isP = (n) => n?.type === 'element' && n.tagName === 'p';
+    const leeg = (n) => n?.type === 'text' && !n.value.trim();
+    const looptekst = (k) => { let len = 0; for (let v = k; v < kids.length; v++) { if (leeg(kids[v])) continue; if (!isP(kids[v])) break; len += tekst(kids[v]).length; } return len; };
+    const vrij = (k) => !kids.slice(Math.max(idx + 1, k - 4), k + 6).some(isBanner);
+    const alineas = kids.map((n, k) => (k > idx && isP(n) && !isP(kids.slice(0, k).reverse().find((x) => !leeg(x))) && looptekst(k) >= 450 && vrij(k) ? k : -1)).filter((k) => k >= 0);
     const start = Math.min(2, h2s.length - 1);
-    const volgorde = [...h2s.slice(start), ...h2s.slice(0, start).reverse()];
-    const waar = volgorde.find(goed) ?? h2s[start];
+    const derde = h2s[start];
+    const voorkeur = [...alineas.filter((k) => k > derde), ...alineas.filter((k) => k < derde).reverse()];
+    // Anders zoals eerst: onder de derde kop (of de laatste bij minder dan drie).
+    const waar = voorkeur.length ? voorkeur[0] - 1 : derde;
     const kopie = m[0].replace('<div class="fotobanner', '<div class="fotobanner kop-terug').replace(/ loading="[a-z]+"/, '').replace('<img ', '<img loading="lazy" ');
     kids.splice(waar + 1, 0, { type: 'raw', value: kopie });
   };
