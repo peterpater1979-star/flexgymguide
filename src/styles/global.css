@@ -97,6 +97,19 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
   .kop-foto + article .kop-banner { display: none; }
   .kop-foto + article .kop-terug { display: block; }
 }
+/* Mobiel (Peter 31-12): foto over de hele kopzone, de banner in de tekst verdwijnt; knop van de keuzehulp alleen een rand, zodat je de foto ziet. */
+@media (max-width: 640px) {
+  .kop-foto { position: relative; overflow: hidden; isolation: isolate; }
+  .kop-beeld { display: block; position: absolute; inset: 0; z-index: -1; opacity: .5; pointer-events: none; }
+  .kop-beeld img { filter: brightness(1.15) saturate(.9); }
+  .kop-beeld img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .kop-credit { display: block; position: absolute; right: .6rem; bottom: .35rem; font-size: .62rem; line-height: 1; color: var(--muted); }
+  .kop-credit a { color: inherit; }
+  .kop-foto .melding, .kop-foto .kruimel, .kop-foto .meta, .kop-foto .terug, .kop-foto h1, .kop-credit { text-shadow: 0 0 2px var(--surface), 0 0 4px var(--surface), 0 0 8px var(--surface); }
+  .kop-foto + article .kop-banner { display: none; }
+  .kop-foto .keuzehulp:not([open]) { background: transparent; box-shadow: none; }
+  .kop-foto .keuzehulp:not([open]) summary { background: transparent; border: 2px solid var(--cta); text-shadow: 0 0 3px #fff, 0 0 6px #fff, 0 0 10px #fff; }
+}
 .kop .meta { margin: 0; font-size: .72rem; opacity: .85; } /* zelfde maat en kleur als de advertentieregel */
 .kop .meta a { color: inherit; text-decoration: none; } /* maker in de byline: zelfde kleine grijze letter als de datum */
 .kop .meta a:hover { text-decoration: underline; }

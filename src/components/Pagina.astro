@@ -64,8 +64,7 @@ const fmt = (date: Date) => new Intl.DateTimeFormat(d.lang === 'en' ? 'en-GB' : 
   <div class={kopFoto ? 'kop kop-foto' : 'kop'}>
     {kopFoto && (
       <picture class="kop-beeld" aria-hidden="true">
-        <source media="(min-width: 641px)" srcset={kopFoto.src} />
-        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" style={`object-position: ${kopFoto.pos}`} />
+        <img src={kopFoto.src} alt="" decoding="async" style={`object-position: ${kopFoto.pos}`} />
       </picture>
     )}
     {kopFoto?.credit && <span class="kop-credit" set:html={kopFoto.credit} />}

@@ -10,6 +10,8 @@ crumb: "Amsterdam"
 kicker: "Stadsgids Amsterdam"
 ---
 
+<div class="fotobanner smal met-img" style="--pos: center 55%"><img src="/img/foto/amsterdam-zuiderkerk-gracht.webp" alt="Gracht in Amsterdam met brug en de toren van de Zuiderkerk" width="1000" height="667"><span class="fotocredit">Foto: Bara Art</span></div>
+
 Amsterdam heeft een heel groot aanbod. Met de sportpassen Urban Sports Club en ClassPass train je bij studio's in elke buurt, en daarnaast kies je uit een lange rij sportscholen: Trainmore met 31 clubs in de stad, SportCity, Basic-Fit, BigGym, Saints & Stars, Vondelgym, Go! Health Clubs aan de Overtoom, Anytime Fitness op de Zuidas, Sportfondsen met zwembad en fitness in West en The Crunch in Noord. Hieronder zie je wat elk kost en hoe flexibel je bent. Wil je helemaal nergens aan vastzitten? Lees [Sporten zonder contract in Amsterdam](/nl/sporten-zonder-contract-amsterdam/) (in English: [Gyms without a contract](/nl/gyms-without-contract-amsterdam/)).
 
 <h2 id="kort">In het kort</h2>
