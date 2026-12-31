@@ -92,6 +92,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
   .kop-beeld img { display: block; width: 100%; height: 100%; object-fit: cover; }
   .kop-credit { display: block; position: absolute; right: .75rem; bottom: .45rem; font-size: .68rem; line-height: 1; color: var(--muted); }
   .kop-credit a { color: inherit; }
+  /* Kleine grijze regels (advertentiemelding, kruimelpad, byline, credit) blijven leesbaar waar ze over de foto lopen (vooral tablet): zachte halo in de kleur van de kopzone. */
+  .kop-foto .melding, .kop-foto .kruimel, .kop-foto .meta, .kop-foto .terug, .kop-credit { text-shadow: 0 0 2px var(--surface), 0 0 4px var(--surface), 0 0 8px var(--surface); }
   .kop-foto + article .kop-banner { display: none; }
   .kop-foto + article .kop-terug { display: block; }
 }
