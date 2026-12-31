@@ -555,3 +555,12 @@ footer :focus-visible { outline-color: #fff; }
 .prose details.meer-vragen > summary::-webkit-details-marker { display: none; }
 .prose details.meer-vragen > summary::after { content: " +"; }
 .prose details.meer-vragen[open] > summary::after { content: " −"; }
+
+/* Foto vergroten (pc en tablet) */
+@media (min-width: 641px) { .vergrootbaar { cursor: zoom-in; } }
+.foto-groot { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 96vh; overflow: visible; }
+.foto-groot::backdrop { background: rgba(8, 24, 24, .85); }
+.foto-groot img { display: block; max-width: 94vw; max-height: 88vh; width: auto; height: auto; border-radius: var(--radius); cursor: zoom-out; }
+.foto-groot-credit { margin: .4rem 0 0; font-size: .8rem; color: #fff; text-align: right; }
+.foto-groot-credit:empty { display: none; }
+.foto-groot-sluit { position: absolute; top: -.6rem; right: -.6rem; width: 2.25rem; height: 2.25rem; border: 0; border-radius: 50%; background: #fff; color: #0b2b2b; font-size: 1.5rem; line-height: 1; cursor: pointer; }

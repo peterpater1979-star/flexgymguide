@@ -14,6 +14,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 // Cloudflare Web Analytics: cookieloze bezoekersteller. Leeg = uit.
 // Hint boven brede tabellen op de telefoon (zie script onderaan).
 const schuif = { nl: 'Schuif opzij voor de hele tabel →', de: 'Zur Seite wischen für die ganze Tabelle →', en: 'Swipe sideways to see the whole table →', fr: 'Faites glisser pour voir tout le tableau →', es: 'Desliza para ver toda la tabla →', pt: 'Deslize para ver a tabela toda →', da: 'Swipe til siden for at se hele tabellen →', sv: 'Svep åt sidan för att se hela tabellen →', nb: 'Sveip til siden for å se hele tabellen →', fi: 'Pyyhkäise sivulle nähdäksesi koko taulukon →' }[lang];
+const vergroot = { nl: 'Foto vergroten', de: 'Foto vergrößern', en: 'Enlarge photo', fr: 'Agrandir la photo', es: 'Ampliar la foto', pt: 'Ampliar a foto', da: 'Forstør billedet', sv: 'Förstora bilden', nb: 'Forstørr bildet', fi: 'Suurenna kuva' }[lang];
+const sluit = { nl: 'Sluiten', de: 'Schließen', en: 'Close', fr: 'Fermer', es: 'Cerrar', pt: 'Fechar', da: 'Luk', sv: 'Stäng', nb: 'Lukk', fi: 'Sulje' }[lang];
 const naarboven = { nl: 'Naar boven', de: 'Nach oben', en: 'Back to top', fr: 'Haut de page', es: 'Volver arriba', pt: 'Voltar ao topo', da: 'Til toppen', sv: 'Till toppen', nb: 'Til toppen', fi: 'Sivun alkuun' }[lang];
 // Deelafbeelding (og:image / twitter:image): standaard die van het landsectie (public/og/<land>.png, gemaakt met scripts/og-afbeeldingen.mjs).
 // Een pagina met een eigen afbeelding geeft `image` mee (pad vanaf de site-root).
@@ -59,7 +61,7 @@ const cfToken = 'd03672559fa34150b63595ef88767899';
     {gaId && <script is:inline set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaId}',{allow_google_signals:false,allow_ad_personalization_signals:false});`} />}
     {jsonld.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
   </head>
-  <body data-schuifhint={schuif}>
+  <body data-schuifhint={schuif} data-vergroot={vergroot} data-sluit={sluit}>
     <Header land={land} lang={lang} />
     <main><slot /></main>
     <Footer lang={lang} />
@@ -82,6 +84,43 @@ const cfToken = 'd03672559fa34150b63595ef88767899';
         addEventListener('scroll', () => { if (!wacht) { wacht = true; requestAnimationFrame(toon); } }, { passive: true });
         boven.addEventListener('click', () => scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
       }
+      // Foto vergroten bij een klik (pc en tablet): fotobanners en foto's in de tekst openen in een venster; sluiten met klik, kruisje of Esc.
+      const groot = matchMedia('(min-width: 641px)');
+      const kandidaten = document.querySelectorAll<HTMLElement>('.prose .fotobanner:not(.kop-banner), .prose .fotoheel, .prose .galerie img, .prose .sportfoto-beeld');
+      const bron = (el: HTMLElement): { src: string; alt: string } | null => {
+        const img = el.tagName === 'IMG' ? (el as HTMLImageElement) : el.querySelector('img');
+        if (img) return { src: img.currentSrc || img.src, alt: img.alt };
+        const url = getComputedStyle(el).backgroundImage.match(/url\(["']?([^"')]+)["']?\)/);
+        return url ? { src: url[1], alt: el.getAttribute('aria-label') ?? '' } : null;
+      };
+      let venster: HTMLDialogElement | null = null;
+      const open = (el: HTMLElement) => {
+        const b = bron(el);
+        if (!b) return;
+        if (!venster) {
+          venster = document.createElement('dialog');
+          venster.className = 'foto-groot';
+          const knop = Object.assign(document.createElement('button'), { type: 'button', className: 'foto-groot-sluit', textContent: '×' });
+          knop.setAttribute('aria-label', document.body.dataset.sluit ?? 'Close');
+          venster.append(knop, document.createElement('img'), Object.assign(document.createElement('p'), { className: 'foto-groot-credit' }));
+          venster.addEventListener('click', () => venster?.close());
+          document.body.append(venster);
+        }
+        const beeld = venster.querySelector('img')!;
+        beeld.src = b.src;
+        beeld.alt = b.alt;
+        venster.querySelector('p')!.textContent = el.querySelector('.fotocredit')?.textContent ?? '';
+        venster.showModal();
+      };
+      kandidaten.forEach((el) => {
+        if (el.closest('a') || !bron(el)) return;
+        el.classList.add('vergrootbaar');
+        el.tabIndex = 0;
+        el.setAttribute('role', 'button');
+        el.setAttribute('aria-label', document.body.dataset.vergroot ?? 'Enlarge photo');
+        el.addEventListener('click', (e) => { if (groot.matches && !(e.target as HTMLElement).closest('a')) open(el); });
+        el.addEventListener('keydown', (e) => { if (groot.matches && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(el); } });
+      });
       addEventListener('resize', zet);
       // Ook opnieuw kijken als een uitklapblok opengaat of een tegel buiten beeld wordt opgebouwd.
       document.addEventListener('toggle', zet, true);

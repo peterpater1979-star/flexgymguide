@@ -141,33 +141,25 @@ function meerVragen() {
   };
 }
 
-// De eerste fotobanner van een pagina krijgt class "kop-banner": op /nl/ staat de foto dan in de kopzone en verdwijnt de banner op pc (CSS .kop-foto + article .kop-banner).
-// Een kopie ("kop-terug", alleen zichtbaar op pc) komt verderop terug, tenzij er vóór die plek al een tweede banner staat, direct onder de derde h2 (of de laatste h2 bij minder dan drie); zonder h2 geen kopie.
+// De eerste fotobanner van een pagina krijgt class "kop-banner": staat de foto dan in de kopzone en verdwijnt de banner op pc (CSS .kop-foto + article .kop-banner).
+// Een kopie ("kop-terug", alleen zichtbaar op pc) komt verderop terug, liefst niet vlak naast een andere foto, direct onder de derde h2 (of de laatste h2 bij minder dan drie); zonder h2 geen kopie.
 function eersteBanner() {
   return (tree, file) => {
-    if (!/[\\/]pages[\\/]nl[\\/]/.test(String(file?.path ?? ''))) return;
+    // Pagina's met noindex krijgen geen kopzonefoto en dus ook geen kopie.
+    if (file?.data?.astro?.frontmatter?.noindex) return;
     const kids = tree.children ?? [];
     const isH2 = (n) => (n.type === 'element' && n.tagName === 'h2') || (n.type === 'raw' && /^\s*<h2[\s>]/.test(n.value));
     const idx = kids.findIndex((n) => n.type === 'raw' && n.value.includes('<div class="fotobanner'));
-    if (idx < 0) {
-      // Niet op het hoogste niveau: alleen markeren.
-      let klaar = false;
-      const walk = (n) => {
-        if (klaar) return;
-        if (n.type === 'raw' && n.value.includes('<div class="fotobanner')) { n.value = n.value.replace('<div class="fotobanner', '<div class="fotobanner kop-banner'); klaar = true; return; }
-        n.children?.forEach(walk);
-      };
-      walk(tree);
-      return;
-    }
+    if (idx < 0) return; // Banner niet op het hoogste niveau: geen kopie en de banner blijft staan.
     const blok = kids[idx].value;
     kids[idx].value = blok.replace('<div class="fotobanner', '<div class="fotobanner kop-banner');
     const m = blok.match(/<div class="fotobanner[^>]*>[\s\S]*?<\/div>/);
     if (!m) return;
     let h2s = kids.map((n, k) => (k > idx && isH2(n) ? k : -1)).filter((k) => k >= 0);
-    // Staat er later een tweede fotobanner, dan komt de foto alleen vóór die banner terug (anders twee foto's vlak bij elkaar).
-    const tweede = kids.findIndex((n, k) => k > idx && n.type === 'raw' && n.value.includes('<div class="fotobanner'));
-    if (tweede >= 0) h2s = h2s.filter((k) => k < tweede);
+    // Altijd terug in de tekst; liefst niet vlak naast een andere foto (geen banner binnen 4 elementen eromheen).
+    const isBanner = (n) => n.type === 'raw' && n.value.includes('<div class="fotobanner');
+    const rustig = h2s.filter((k) => !kids.slice(Math.max(idx + 1, k - 4), k + 6).some(isBanner));
+    if (rustig.length) h2s = rustig;
     if (!h2s.length) return;
     // Liefst de derde kop, met een flinke alinea eronder (de foto staat dan naast de tekst, niet naast een tabel).
     const tekstLengte = (n) => (n.type === 'element' ? JSON.stringify(n).replace(/"[a-zA-Z]+":/g, '').length : 0);
