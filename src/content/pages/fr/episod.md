@@ -41,6 +41,7 @@ EPISOD s’inspire de la préparation physique des athlètes : plusieurs sports 
 - **Du matériel soigné.** Tapis auto-entraînés au Bootcamp, aquabags pour la boxe, sleds et Echo Bikes en Athletic Training.
 - **Tous les niveaux ensemble.** Il n’y a pas de cours par niveau : les Trainers adaptent les exercices et te proposent des options.
 - **Une énergie de groupe.** La musique et le collectif comptent beaucoup, surtout en Cycling.
+- **Plusieurs façons de t’entraîner.** Une session à l’unité, un pack de 5 sessions ou un abonnement de 4, 8 sessions ou illimité : tu peux tester sans t’engager avant de t’abonner.
 - **Des hubs confortables.** Casiers à code, serviettes, produits de soin et Energy Bar pour boire ou manger après l’effort.
 
 Chaque hub a sa propre sélection : à Bourse, c’est Bootcamp, Boxing et Yoga/Pilates, tandis que République réunit presque tout. EPISOD plaît surtout à ceux qui aiment les séances encadrées et rythmées.
