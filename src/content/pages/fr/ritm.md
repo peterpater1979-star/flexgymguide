@@ -4,7 +4,7 @@ path: "/fr/ritm/"
 description: "RITM : 6 salles à Paris et Boulogne et 2 à Nantes, abonnement à la semaine avec ou sans engagement, ROD - HYROX, pass jour et résiliation."
 lang: fr
 land: fr
-byline: "Mis à jour en novembre 2026"
+byline: "Mis à jour en décembre 2026"
 crumb: "RITM"
 kicker: "Fournisseur : salle de sport"
 ---
@@ -29,6 +29,17 @@ RITM est une chaîne de salles de sport avec 6 clubs à Paris et Boulogne-Billan
 <div class="knoppen">
 <a class="knop knop-rand" href="https://ritm-sport.fr/">Voir le site de RITM</a>
 </div>
+
+<h2 id="concept">Ce qui fait RITM</h2>
+
+RITM mise sur une salle de quartier bien équipée, avec l’abonnement payé à la semaine. Tu choisis entre un engagement de 52 semaines au prix le plus bas et une formule sans engagement, et tu peux aussi t’entraîner sans abonnement avec un pass.
+
+- **Plusieurs clubs avec un seul abonnement.** À Paris, ton abonnement vaut dans les 6 clubs (dont Boulogne-Billancourt), à Nantes dans les 2 clubs : tu t’entraînes près de chez toi, de ton travail ou de ta fac.
+- **Musculation, cardio et cours collectifs.** Tu réserves tes cours dans l’application RITM, et les clubs sont ouverts 7j/7.
+- **Un format pour chaque durée.** Essentiel pour un an ou plus, Liberté avec un mois de préavis, pass jour, semaine ou plusieurs mois si tu restes peu de temps.
+- **ROD en petits groupes.** Pour HYROX Training, bootcamp ou cross-training, tu ajoutes l’option Club ROD - HYROX (à Paris à Ternes, Champs-Élysées, La Motte-Picquet et Saint-Germain).
+- **Aqua à Nantes.** Les deux clubs nantais ont une piscine, avec une option Aqua pour les cours aquatiques.
+- **Une séance d’essai offerte** dans chaque club avant de t’inscrire.
 
 <h2 id="essai">Essayer avant de s’inscrire</h2>
 
@@ -62,7 +73,7 @@ Avec un pass, tu as accès à tous les espaces sportifs, sauf les cours ROD.
 
 <h2 id="annee">Ce que tu paies en un an</h2>
 
-Les prix ci-dessous viennent des tarifs de RITM (novembre 2026) : 52 semaines d’abonnement plus 90 € de frais d’inscription la première année. Les cours ROD sont en option.
+Les prix ci-dessous viennent des tarifs de RITM (décembre 2026) : 52 semaines d’abonnement plus 90 € de frais d’inscription la première année. Les cours ROD sont en option.
 
 | Formule | Paris | Nantes |
 | --- | --- | --- |
@@ -193,7 +204,7 @@ Oui. RITM offre une séance d’essai dans chacun de ses clubs, à Paris comme �
 <details>
 <summary>Combien coûte RITM ?</summary>
 
-À Paris, Essentiel coûte 24,99 € et Liberté 29,99 € par semaine (à Nantes 12,99 € et 15,99 €), plus 90 € de frais d’inscription (novembre 2026). Sans abonnement, un pass jour coûte 30 € à Paris et 25 € à Nantes, un pass mois 179 € à Paris et 120 € à Nantes.
+À Paris, Essentiel coûte 24,99 € et Liberté 29,99 € par semaine (à Nantes 12,99 € et 15,99 €), plus 90 € de frais d’inscription (décembre 2026). Sans abonnement, un pass jour coûte 30 € à Paris et 25 € à Nantes, un pass mois 179 € à Paris et 120 € à Nantes.
 
 </details>
 
