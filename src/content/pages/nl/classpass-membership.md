@@ -18,7 +18,7 @@ ClassPass is a sports pass: you pay one monthly fee and get credits. You spend t
 <p class="klein"><a href="/nl/classpass/">Nederlands</a></p>
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-nl/?epi=fgg-nl-classpass-en">Try ClassPass for free</a>
+<a class="knop" href="https://classpass.com/">Try ClassPass for free</a>
 </div>
 
 <h2 id="short">In short</h2>
@@ -122,7 +122,7 @@ Your plan also works outside the Netherlands, in more than 2,500 cities in 31 co
 Try ClassPass for free first. If you cancel during the free trial, you pay nothing.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-nl/?epi=fgg-nl-classpass-en-trial">Try ClassPass for free</a>
+<a class="knop" href="https://classpass.com/">Try ClassPass for free</a>
 </div>
 
 <p class="klein">Cancel any time before your renewal date</p>
