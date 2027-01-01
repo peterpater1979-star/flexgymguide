@@ -17,7 +17,6 @@ Fitness First ist eine große Fitnessstudiokette mit 218 Clubs in Deutschland un
 
 In der Servicestudie des Deutschen Instituts für Service-Qualität (DISQ) im Auftrag von ntv, veröffentlicht im Januar 2026, belegte Fitness First Rang 2 von 7 getesteten Ketten mit dem Urteil „sehr gut“. Laut DISQ hatte Fitness First dabei das beste Ergebnis bei Trainingsbedingungen und Angebot. Grundlage waren 63 verdeckte Tests vor Ort.
 
-<p class="klein"><a href="/de/fitness-first-prices/">In English</a></p>
 
 <h2 id="kurz">Kurz und knapp</h2>
 

@@ -109,5 +109,4 @@ Bij een actie met extra weken bestaat de minimale looptijd uit 52 betaalde weken
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/sportpas-of-abonnement/">Sportpas of abonnement?</a>
 <a class="knop knop-rand" href="/nl/classpass/">Alles over ClassPass</a>
-<a class="knop knop-rand" href="/nl/cancel-basic-fit/">In English</a>
 </div>

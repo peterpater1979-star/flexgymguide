@@ -106,5 +106,4 @@ Nein. Fitness First bietet dafür eine Ruhezeit an, in der keine Beiträge einge
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/fitness-first/">Alles über Fitness First</a>
-<a class="knop knop-rand" href="/de/cancel-fitness-first-germany/">In English</a>
 </div>

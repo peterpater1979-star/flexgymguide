@@ -31,7 +31,6 @@ Trainmore is een Nederlandse sportschoolketen met 57 eigen clubs. Met een lidmaa
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://trainmore.com/nl-NL/">Naar de website van Trainmore</a>
-<a class="knop knop-rand" href="/nl/trainmore-membership/">In English</a>
 </div>
 
 <h2 id="prijzen">Prijzen per looptijd</h2>

@@ -123,5 +123,4 @@ Nee. Opzeggen kan alleen online, via de app of de contactpagina. Draai je een be
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/trainmore/">Alles over Trainmore</a>
-<a class="knop knop-rand" href="/nl/cancel-trainmore/">In English</a>
 </div>

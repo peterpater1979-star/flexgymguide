@@ -1,7 +1,9 @@
 ---
 import { getCollection } from 'astro:content';
 import menu from '../data/menu.json';
-const { land = 'global', lang = 'en' } = Astro.props;
+const { land = 'global', lang = 'en', wissel = [] } = Astro.props as { land?: string; lang?: string; wissel?: { lang: string; label: string; href: string; huidig: boolean }[] };
+const taalTitel = ({ nl: 'Taal', de: 'Sprache', en: 'Language', fr: 'Langue', es: 'Idioma', pt: 'Idioma' } as Record<string, string>)[lang] ?? 'Language';
+const taalNamen: Record<string, string> = { nl: 'Nederlands', de: 'Deutsch', en: 'English', fr: 'Français', es: 'Español', pt: 'Português' };
 type L = 'nl' | 'de' | 'en' | 'fr' | 'es' | 'pt' | 'da' | 'sv' | 'nb' | 'fi';
 // Geen landenlijst in de kop: bezoekers komen op hun eigen land binnen. "Andere landen" springt naar de landenlijst in de footer (de homepage zou de browser doorsturen naar het eigen land).
 const landenLabel = { nl: 'Andere landen', de: 'Andere Länder', en: 'Other countries', fr: 'Autres pays', es: 'Otros países', pt: 'Outros países', da: 'Andre lande', sv: 'Andra länder', nb: 'Andre land', fi: 'Muut maat' }[lang as L];
@@ -46,9 +48,10 @@ const verwijzingen = huidig && land !== 'guides'
   <div class="wrap bar">
     <a class="logo" href="/"><svg class="logo-icoon" xmlns="http://www.w3.org/2000/svg" viewBox="2 6 44 44" aria-hidden="true"><rect x="2" y="6" width="44" height="44" rx="11" fill="currentColor"/><g transform="rotate(-30 24 28)" fill="#fff"><rect x="9" y="21" width="4" height="14" rx="1.5"/><rect x="13.5" y="23" width="4" height="10" rx="1.5"/><rect x="17" y="26.5" width="14" height="3" rx="1.5"/><rect x="30.5" y="23" width="4" height="10" rx="1.5"/><rect x="35" y="21" width="4" height="14" rx="1.5"/></g></svg><span class="logo-tekst">Flex<span>Gym</span>Guide</span></a>
     <nav aria-label="Main">
-      <ul>
+      <ul class={wissel.length ? 'met-wissel' : undefined}>
         {huidig && <li><a href={huidig.href} aria-current="true">{kort ? <><span class="land-lang">{huidig.label}</span><span class="land-kort" aria-hidden="true">{kort}</span></> : huidig.label}</a></li>}
         <li><a class="landen" href="#landen" aria-label={landenLabel} title={landenLabel}><svg class="landen-icoon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.6 5.7 3.6 9s-1.1 6.3-3.6 9c-2.5-2.7-3.6-5.7-3.6-9S9.5 5.7 12 3z"/></svg><span class="landen-tekst">{landenLabel}</span></a></li>
+        {wissel.length > 0 && <li class="taalwissel"><ul aria-label={taalTitel}>{wissel.map((w) => <li>{w.huidig ? <span aria-current="true" class="actief">{w.label}</span> : <a href={w.href} lang={w.lang} hreflang={w.lang} title={taalNamen[w.lang]}>{w.label}</a>}</li>)}</ul></li>}
         <li><button type="button" class="zoek-knop" aria-label={zoek.knop} aria-expanded="false" aria-controls="zoeken" title={zoek.knop}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button></li>
       </ul>
     </nav>
@@ -172,6 +175,12 @@ const verwijzingen = huidig && land !== 'guides'
   ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.25rem; }
   nav a { color: var(--text); text-decoration: none; font-weight: 500; font-size: .95rem; }
   nav a:hover, nav a[aria-current] { color: var(--accent); }
+  .taalwissel ul { flex-wrap: nowrap; gap: 0; border: 1.5px solid var(--line); border-radius: 999px; overflow: hidden; }
+  .taalwissel li + li { border-left: 1.5px solid var(--line); }
+  .taalwissel a, .taalwissel .actief { display: block; padding: .15rem .6rem; font-size: .8rem; font-weight: 600; line-height: 1.5; letter-spacing: .02em; }
+  .taalwissel .actief { background: var(--accent); color: var(--white); }
+  .taalwissel a { color: var(--muted); }
+  .taalwissel a:hover, .taalwissel a:focus-visible { color: var(--accent); background: var(--surface); }
   .landen { color: var(--muted); font-weight: 400; }
   .landen-icoon { display: none; }
   .land-kort { display: none; }
@@ -185,6 +194,16 @@ const verwijzingen = huidig && land !== 'guides'
     .landen { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; margin: -.3rem 0; color: var(--text); }
     .landen-icoon { display: block; }
     .landen-tekst { display: none; }
+    /* Met taalwisselaar is er op de telefoon geen ruimte voor de landnaam; de wereldbol blijft. */
+    .met-wissel > li:first-child { display: none; }
+    .taalwissel a, .taalwissel .actief { padding: .1rem .5rem; }
+  }
+  @media (max-width: 360px) {
+    .bar { gap: .4rem; }
+    .logo { font-size: 1rem; gap: .3rem; }
+    .logo-icoon { width: 1.4rem; height: 1.4rem; }
+    nav ul { gap: .3rem; }
+    .taalwissel a, .taalwissel .actief { padding: .1rem .4rem; font-size: .75rem; }
   }
   @media (max-width: 420px) {
     .land-lang { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

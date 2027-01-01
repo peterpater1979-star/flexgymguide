@@ -106,5 +106,4 @@ Kun je de rest van je looptijd niet meer sporten, dan mag je volgens de voorwaar
 <a class="knop knop-rand" href="/nl/sportcity/">Alles over SportCity</a>
 <a class="knop knop-rand" href="/nl/sportpas-of-abonnement/">Sportpas of abonnement?</a>
 <a class="knop knop-rand" href="/nl/classpass/">Alles over ClassPass</a>
-<a class="knop knop-rand" href="/nl/cancel-sportcity/">In English</a>
 </div>
