@@ -588,3 +588,8 @@ footer :focus-visible { outline-color: #fff; }
 .prose > .inhoud details { margin: 0; padding: 0; background: none; border: 0; border-radius: 0; box-shadow: none; }
 .prose > .inhoud summary { cursor: pointer; color: var(--accent); font-weight: 600; margin: .15rem 0 0; padding: 0; list-style-position: inside; }
 .prose > .inhoud details[open] > ol { margin-top: .15rem; }
+/* Uitgeklapt: het vak wordt breder en de rest van de lijst loopt in twee kolommen (alleen op brede schermen). */
+@media (min-width: 700px) {
+  .prose > .inhoud:has(details[open]) { width: min(100%, 40rem); }
+  .prose > .inhoud details[open] > ol { columns: 2; column-gap: 2rem; }
+}
