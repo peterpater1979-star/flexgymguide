@@ -10,7 +10,7 @@ crumb: "Working out as a student"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Working out at home with a laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Working out at home with a laptop"></div>
 
 As a student you want to work out without spending much and without being tied down for long. Your timetable changes every term, you may be away in summer and you have little time during exams. These are your options.
 

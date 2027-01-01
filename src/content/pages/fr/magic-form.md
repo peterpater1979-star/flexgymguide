@@ -10,7 +10,7 @@ crumb: "Magic Form"
 kicker: "Fournisseur : salle de sport"
 ---
 
-<div class="fotobanner smal foto-naast met-img h340" style="--pos: 50% 40%"><img src="/img/foto/magic-form-vrouw-dumbbells.webp" alt="Femme souriante près d'un rack d'haltères dans une salle de sport" width="1000" height="667"><span class="fotocredit">Photo : Olly</span></div>
+<div class="fotobanner smal foto-naast met-img h340" style="--pos: 50% 40%"><img src="/img/foto/magic-form-vrouw-dumbbells.webp" alt="Femme souriante près d'un rack d'haltères dans une salle de sport" width="1000" height="667"></div>
 
 Magic Form est une chaîne de 30 salles de sport, surtout en Île-de-France, avec cardio, musculation et, selon la formule, des cours collectifs avec coachs. Tu choisis entre Magic One pour un seul club, Magic+ avec plusieurs clubs et deux options, et Magic Full avec toutes les options. Tu peux t’engager pour 52 semaines et payer 10 € de moins toutes les 4 semaines, ou rester sans engagement.
 

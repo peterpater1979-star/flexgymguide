@@ -11,7 +11,7 @@ kicker: "Fournisseur : salle de sport"
 zoekwoorden: "Planete Fitness, Planet Fitness France, Planète Fitness tarif, Planete Fitness prix"
 ---
 
-<div class="fotobanner smal foto-naast foto-planete-fitness-pagina" role="img" aria-label="Femme qui saute sur un box en salle de sport"><span class="fotocredit">Photo : cottonbro studio</span></div>
+<div class="fotobanner smal foto-naast foto-planete-fitness-pagina" role="img" aria-label="Femme qui saute sur un box en salle de sport"></div>
 
 Planète Fitness est un réseau de salles de sport à petit prix, avec 22 clubs en France. Les salles sont ouvertes 7 jours sur 7, de 5h à 23h. Tu paies à la semaine, et le prix est le même avec ou sans engagement : sans engagement, tu paies seulement des frais d’inscription.
 

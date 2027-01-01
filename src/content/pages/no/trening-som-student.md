@@ -11,7 +11,7 @@ crumb: "Trening som student"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Trening hjemme med laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Trening hjemme med laptop"></div>
 
 Som student vil du trene uten å bruke mye penger og uten å binde deg lenge. Timeplanen endrer seg hvert semester, om sommeren er du kanskje borte, og i eksamensperioden har du lite tid. Her er mulighetene dine.
 

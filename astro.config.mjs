@@ -167,7 +167,7 @@ function eersteBanner() {
     const looptekst = (k) => { let len = 0; for (let v = k; v < kids.length; v++) { if (leeg(kids[v])) continue; if (!isP(kids[v])) break; len += tekst(kids[v]).length; } return len; };
     // Alinea's binnen een open <details> of <div> (FAQ, uitklapblok) tellen niet: de foto zou dan in het vak komen.
     const diepte = []; { let d = 0; kids.forEach((n, k) => { diepte[k] = d; if (n.type === 'raw') d += (n.value.match(/<(details|div|section|aside)\b/g) ?? []).length - (n.value.match(/<\/(details|div|section|aside)>/g) ?? []).length; }); }
-    const vrij = (k) => diepte[k] === 0 && !kids.slice(Math.max(idx + 1, k - 4), k + 6).some(isBanner);
+    const vrij = (k) => k > idx + 6 && diepte[k] === 0 && !kids.slice(Math.max(idx + 1, k - 4), k + 6).some(isBanner);
     const alineas = kids.map((n, k) => (k > idx && isP(n) && !isP(kids.slice(0, k).reverse().find((x) => !leeg(x))) && looptekst(k) >= 300 && vrij(k) ? k : -1)).filter((k) => k >= 0);
     const start = Math.min(2, h2s.length - 1);
     const derde = h2s[start];

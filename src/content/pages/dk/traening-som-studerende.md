@@ -11,7 +11,7 @@ crumb: "Træning som studerende"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Træning derhjemme med laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Træning derhjemme med laptop"></div>
 
 Som studerende vil du gerne træne uden at bruge mange penge og uden at binde dig længe. Dit skema ændrer sig hvert semester, om sommeren er du måske væk, og i eksamensperioden har du ikke meget tid. Her er dine muligheder.
 

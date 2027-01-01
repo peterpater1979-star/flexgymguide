@@ -9,7 +9,7 @@ crumb: "Sport étudiant"
 kicker: "Guide"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Séance à la maison avec un ordinateur"><span class="fotocredit">Photo : Marta Wave</span></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Séance à la maison avec un ordinateur"></div>
 
 Quand tu es étudiant, tu veux faire du sport sans dépenser beaucoup et sans t’engager longtemps. Ton emploi du temps change chaque semestre, tu pars peut-être l’été et tu as peu de temps pendant les examens. Voici tes options.
 

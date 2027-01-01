@@ -11,7 +11,7 @@ kicker: "Fournisseur : salle de sport"
 zoekwoorden: "Wefit club, Wefitclub, We fit club, Wefit.club tarif"
 ---
 
-<div class="fotobanner smal foto-naast foto-wefit-club-pagina" role="img" aria-label="Cours collectif d’étirements sur des tapis"><span class="fotocredit">Photo : Pavel Danilyuk</span></div>
+<div class="fotobanner smal foto-naast foto-wefit-club-pagina" role="img" aria-label="Cours collectif d’étirements sur des tapis"></div>
 
 Wefit.club est un réseau de 57 salles de sport en franchise, surtout dans l’Ouest de la France. Ce sont des clubs à taille humaine, souvent dans des villes moyennes et petites, avec musculation, cardio, cours collectifs et des coachs. Tu choisis une formule avec ou sans engagement, et tu paies toutes les 4 semaines.
 

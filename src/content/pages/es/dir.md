@@ -10,7 +10,7 @@ crumb: "DiR"
 kicker: "Proveedor: gimnasio"
 ---
 
-<div class="fotobanner smal foto-naast foto-dir" role="img" aria-label="Dos personas descansando en el suelo de un gimnasio después de entrenar"><span class="fotocredit">Foto: Amar</span></div>
+<div class="fotobanner smal foto-naast foto-dir" role="img" aria-label="Dos personas descansando en el suelo de un gimnasio después de entrenar"></div>
 
 DiR es una cadena de gimnasios de Barcelona, con 37 clubes: 21 en la ciudad y el resto en Cataluña. Muchos clubes tienen piscina, zona termal y muchas clases colectivas. Eliges una cuota para tu club y para la franja horaria en la que entrenas: todo el día, solo por la mañana, al mediodía o el fin de semana. Con Premium All Clubs entras en todos los clubes.
 

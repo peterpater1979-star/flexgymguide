@@ -11,7 +11,7 @@ kicker: "Fournisseur : salle de sport"
 zoekwoorden: "Vita Liberte, Vitaliberté, Vita Liberté tarif"
 ---
 
-<div class="fotobanner smal foto-naast foto-vita-liberte-pagina" role="img" aria-label="Homme à la machine de musculation"><span class="fotocredit">Photo : Olly</span></div>
+<div class="fotobanner smal foto-naast foto-vita-liberte-pagina" role="img" aria-label="Homme à la machine de musculation"></div>
 
 Vita Liberté est un réseau de salles de sport en franchise, avec l’envie de rendre le sport accessible. Tu choisis entre deux formules, avec ou sans engagement, et il existe un tarif étudiant. Ton abonnement te donne accès à toutes les salles du réseau, 7 jours sur 7.
 
