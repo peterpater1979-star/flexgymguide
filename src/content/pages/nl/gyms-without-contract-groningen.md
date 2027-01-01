@@ -25,7 +25,7 @@ Groningen is a student city, and many international students would rather not si
 | **BigGym Flex** | Every 4 weeks, 4 weeks' notice | €45 per 4 weeks, plus €10 activation; day pass €10 | Big gym with group classes and HYROX, all 16 BigGyms |
 | **Drop-in class or class card** | Not needed | Varies per studio | Now and then at a favourite studio |
 
-<p class="klein">Prices from October 2026. ClassPass: location Groningen. Trainmore: December 2026, Home. Basic-Fit: national prices. Always check the current price with the provider.</p>
+<p class="klein">Prices as of December 2026. Always check the current price with the provider.</p>
 
 <h2 id="classpass">ClassPass: cancel any time</h2>
 
