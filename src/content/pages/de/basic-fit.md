@@ -14,6 +14,8 @@ kicker: "Anbieter: Fitnesskette"
 
 Basic-Fit ist eine günstige Fitnesskette aus den Niederlanden mit fast 100 Clubs in Deutschland und über 1.700 in Europa. Neben Deutschland gibt es Clubs in den Niederlanden, Belgien, Luxemburg, Frankreich und Spanien. Viele Clubs sind rund um die Uhr geöffnet. Du wählst eine Mitgliedschaft (Comfort, Premium oder Ultimate) und dann, ob du dich für ein Jahr bindest oder mit Flex jederzeit aufhören kannst.
 
+<p class="klein"><a href="/de/basic-fit-membership/">In English</a></p>
+
 <h2 id="kurz">Kurz und knapp</h2>
 
 | | Basic-Fit |

@@ -14,6 +14,8 @@ kicker: "Proveedor: pase deportivo"
 
 Urban Sports Club es un pase deportivo con un precio fijo al mes. Con tu suscripción haces check-in en gimnasios y estudios asociados: gimnasio, yoga, pilates, boxeo, natación, escalada y otras actividades. Cuanto más alto es tu plan, más visitas al mes y más centros tienes. El pase está en muchas ciudades de España y en otros países europeos.
 
+<p class="klein"><a href="/es/urban-sports-club-membership/">In English</a></p>
+
 <h2 id="resumen">En resumen</h2>
 
 | | Urban Sports Club |
