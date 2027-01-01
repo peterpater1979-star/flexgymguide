@@ -1,5 +1,5 @@
 ---
-title: "Activ Fitness: Abos, Kategorien, Preise und Kündigung"
+title: "Activ Fitness: Abos, Kategorien und Preise"
 path: "/ch/activ-fitness/"
 description: "Alles über Activ Fitness in der Schweiz: Kategorien 1 bis 3 und Swiss Fit, Jahresabo oder 1 Monat, Preise, Studierendenrabatt, Pausieren und Kündigung."
 lang: de

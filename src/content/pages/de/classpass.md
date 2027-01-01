@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in Deutschland: so funktioniert es, Kosten und Kündigung"
+title: "ClassPass in Deutschland: so funktioniert es und Kosten"
 seoTitle: "ClassPass Deutschland: Kosten, Credits und 1 Monat gratis"
 path: "/de/classpass/"
 zoekwoorden: "class pass classpass Preis Preise Kosten kostet teuer günstig Abo Mitgliedschaft Sportpass"

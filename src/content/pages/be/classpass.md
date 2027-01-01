@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in België: zo werkt het, credits en opzeggen"
+title: "ClassPass in België: zo werkt het en credits"
 path: "/be/classpass/"
 zoekwoorden: "class pass classpass prijs prijzen kosten kost duur goedkoop abonnement lidmaatschap sportpas"
 description: "Wat is ClassPass, hoe werken de credits en hoe zeg je op? Alles over de sportpas in België."

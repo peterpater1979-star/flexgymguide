@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in the UK: how it works, cost and cancelling"
+title: "ClassPass in the UK: how it works and cost"
 seoTitle: "ClassPass UK: monthly price, credits and cancelling"
 path: "/uk/classpass/"
 zoekwoorden: "class pass classpass price prices cost costs expensive cheap plan membership fitness pass"

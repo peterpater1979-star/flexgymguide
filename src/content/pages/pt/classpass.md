@@ -1,5 +1,5 @@
 ---
-title: "ClassPass em Portugal: como funciona, créditos e cancelamento"
+title: "ClassPass em Portugal: como funciona e créditos"
 seoTitle: "ClassPass em Portugal: créditos e cancelamento"
 path: "/pt/classpass/"
 zoekwoorden: "class pass classpass preço preços custo custa mensalidade barato subscrição passe"

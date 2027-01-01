@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in der Schweiz: so funktioniert es, Credits und Kündigung"
+title: "ClassPass in der Schweiz: so funktioniert es und Credits"
 seoTitle: "ClassPass Schweiz: Credits, Kosten und Kündigung"
 path: "/ch/classpass/"
 zoekwoorden: "class pass classpass Preis Preise Kosten kostet teuer günstig Abo Mitgliedschaft Sportpass"

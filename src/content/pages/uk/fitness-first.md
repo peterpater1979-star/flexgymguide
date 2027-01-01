@@ -1,5 +1,5 @@
 ---
-title: "Fitness First UK: clubs, membership prices and cancelling"
+title: "Fitness First UK: clubs and membership prices"
 path: "/uk/fitness-first/"
 description: "Everything about Fitness First in the UK: 25 clubs, memberships and minimum terms, facilities, classes, opening hours, ways to try a club and cancelling."
 lang: en

@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in Nederland: zo werkt het, prijs en opzeggen"
+title: "ClassPass in Nederland: zo werkt het en prijs"
 seoTitle: "ClassPass Nederland: prijs, credits en opzeggen"
 path: "/nl/classpass/"
 zoekwoorden: "class pass classpass prijs prijzen kosten kost duur goedkoop abonnement lidmaatschap sportpas"

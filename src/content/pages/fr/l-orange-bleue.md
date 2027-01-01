@@ -1,5 +1,5 @@
 ---
-title: "L’Orange bleue : prix, engagement et résiliation"
+title: "L’Orange bleue : prix et engagement"
 seoTitle: "L’Orange bleue : tarifs 2026, engagement et résiliation"
 path: "/fr/l-orange-bleue/"
 description: "L’Orange bleue : START 35 €, BOOST 45 € toutes les 4 semaines, 60 € d’adhésion, soit 515 € la première année. Frais, étudiants et résiliation."

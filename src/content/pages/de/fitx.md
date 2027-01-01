@@ -1,5 +1,5 @@
 ---
-title: "FitX: Preis, Laufzeit, Studios und Kündigung"
+title: "FitX: Preis, Laufzeit und Studios"
 seoTitle: "FitX Preise 2026: Laufzeit, Studios und Kündigung"
 path: "/de/fitx/"
 description: "Alles über FitX: eine Mitgliedschaft für 29 € im Monat, monatlich kündbar, 24 Stunden geöffnet, Kurse und Studios in deiner Stadt."

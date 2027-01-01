@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in Österreich: so funktioniert es, Credits und Kündigung"
+title: "ClassPass in Österreich: so funktioniert es und Credits"
 seoTitle: "ClassPass Österreich: Credits, Kosten und Kündigung"
 path: "/at/classpass/"
 zoekwoorden: "class pass classpass Preis Preise Kosten kostet teuer günstig Abo Mitgliedschaft Sportpass"

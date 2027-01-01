@@ -1,5 +1,5 @@
 ---
-title: "The Gym Group: gyms, memberships and cancelling"
+title: "The Gym Group: gyms and memberships"
 seoTitle: "The Gym Group prices: Off-peak, Standard and Ultimate"
 path: "/uk/the-gym-group/"
 description: "How much is The Gym Group? Prices for Off-peak, Standard and Ultimate, the joining fee, Saver plans, student plans, day passes and cancelling."
