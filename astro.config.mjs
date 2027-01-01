@@ -189,6 +189,7 @@ function eersteBanner() {
 function inhoudsopgave() {
   const VANAF = 6;
   const TITEL = { nl: 'Op deze pagina', de: 'Auf dieser Seite', fr: 'Sur cette page', es: 'En esta página', pt: 'Nesta página', en: 'On this page' };
+  const MEER = { nl: 'Toon alles', de: 'Alle anzeigen', fr: 'Tout afficher', es: 'Ver todo', pt: 'Ver tudo', en: 'Show all' };
   const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const tekst = (n) => (n.type === 'text' ? n.value : (n.children ?? []).map(tekst).join(''));
   return (tree, file) => {
@@ -210,8 +211,11 @@ function inhoudsopgave() {
     });
     if (koppen.length < VANAF) return;
     const titel = TITEL[lang];
-    const li = koppen.map((c) => `<li><a href="#${c.id}">${esc(c.titel)}</a></li>`).join('');
-    kids.splice(koppen[0].k, 0, { type: 'raw', value: `<nav class="inhoud" aria-label="${titel}" data-pagefind-ignore><strong>${titel}</strong><ol>${li}</ol></nav>` });
+    const item = (c) => `<li><a href="#${c.id}">${esc(c.titel)}</a></li>`;
+    // De eerste 3 regels staan open, de rest klapt uit.
+    const open = koppen.slice(0, 3), rest = koppen.slice(3);
+    const li = `<ol>${open.map(item).join('')}</ol><details><summary>${MEER[lang]} (${koppen.length})</summary><ol start="4">${rest.map(item).join('')}</ol></details>`;
+    kids.splice(koppen[0].k, 0, { type: 'raw', value: `<nav class="inhoud" aria-label="${titel}" data-pagefind-ignore><strong>${titel}</strong>${li}</nav>` });
   };
 }
 
