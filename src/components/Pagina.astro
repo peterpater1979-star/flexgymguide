@@ -61,7 +61,7 @@ let kopFoto: { src: string; pos: string; credit: string } | null = null;
 const fmt = (date: Date) => new Intl.DateTimeFormat(d.lang === 'en' ? 'en-GB' : d.lang, { dateStyle: 'long' }).format(date);
 ---
 <Base title={d.title} seoTitle={d.seoTitle} description={d.description} lang={d.lang} land={d.land} noindex={d.noindex} alternates={alternates} jsonld={jsonld} locale={ogLocale(d.lang, d.land)}>
-  <div class={kopFoto ? (d.kopMobiel ? 'kop kop-foto kop-mobiel' : 'kop kop-foto') : 'kop'}>
+  <div class={kopFoto ? (d.kopMobiel ? 'kop kop-foto kop-mobiel' : 'kop kop-foto') + (d.kopSterk ? ' kop-sterk' : '') : 'kop'}>
     {kopFoto && (
       <picture class="kop-beeld" aria-hidden="true">
         {!d.kopMobiel && <source media="(min-width: 641px)" srcset={kopFoto.src} />}

@@ -9,6 +9,7 @@ byline: "Bijgewerkt in december 2026"
 crumb: "Rotterdam"
 kicker: "Stadsgids Rotterdam"
 kopMobiel: true
+kopSterk: true
 ---
 
 <div class="fotobanner smal met-img" style="--pos: center 60%"><img src="/img/foto/rotterdam-erasmusbrug.webp" alt="De Erasmusbrug in Rotterdam met de skyline erachter, gezien vanaf de overkant van de Maas" width="1000" height="671"><span class="fotocredit">Foto: Clickerhappy</span></div>
