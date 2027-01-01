@@ -96,6 +96,8 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
   .kop-foto .melding, .kop-foto .kruimel, .kop-foto .meta, .kop-foto .terug, .kop-credit { text-shadow: 0 0 2px var(--surface), 0 0 4px var(--surface), 0 0 8px var(--surface); }
   .kop-foto + article .kop-banner { display: none; }
   .kop-foto + article .kop-terug { display: block; }
+  /* Komt de kopfoto verderop terug (met credit), dan staat de credit alleen daar en niet ook nog in de kopzone (Peter, 1-1-2027). */
+  .kop-foto:has(+ article .kop-terug .fotocredit) .kop-credit { display: none; }
 }
 /* Mobiel, alleen op pagina's met kopMobiel: true (nu /nl/amsterdam/, Peter 31-12): foto over de hele kopzone, de banner in de tekst verdwijnt; knop van de keuzehulp alleen een rand, zodat je de foto ziet. */
 @media (max-width: 640px) {
