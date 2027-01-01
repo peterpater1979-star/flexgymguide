@@ -161,6 +161,8 @@ Met de app check je in met je persoonlijke QR-code, reserveer je lessen, plan je
 
 <h2 id="student">Studentenlidmaatschap</h2>
 
+<div class="fotobanner smal foto-naast met-img"><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Trainingsvloer met sledebaan bij Trainmore Koninginneweg" width="1000" height="603" loading="lazy"></div>
+
 Studenten krijgen sinds november 2026 in elke club korting op elk toegangsniveau: Home, Area, City en Country. De € 1 korting per workout geldt ook voor studenten. Bij Koningin Wilhelminaplein kost Home voor studenten € 77 per 4 weken met een jaarcontract, € 7 minder dan normaal en zonder starterpakket (december 2026). Je levert elk jaar een geldig bewijs van inschrijving aan; doe je dat niet, dan wordt het een gewoon lidmaatschap. Wat het in jouw club kost, zie je op de studentenpagina van Trainmore. Meer tips: [sporten als student](/nl/sporten-als-student/).
 
 <h2 id="opzeggen">Contract en opzeggen</h2>
@@ -250,8 +252,7 @@ Trainmore Koninginneweg zit aan de Koninginneweg 29-31 in Amsterdam en is een Bl
 
 Koffie en sportdrank stonden klaar bij de zithoek. Bekijk de actuele faciliteiten en openingstijden op de [clubpagina van Trainmore Koninginneweg](https://trainmore.com/nl-NL/clubs/amsterdam/koninginneweg/). Op een late vrijdagmiddag was het redelijk rustig en stond de muziek niet hard, al was het net te druk voor meer foto's.
 
-<div class="sportfotos">
-<figure><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Trainingsvloer met sledebaan bij Trainmore Koninginneweg" width="1000" height="603" loading="lazy"><figcaption>Trainingsvloer</figcaption></figure>
+<div class="sportfotos twee">
 <figure><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Herstelzone met massagepistolen en fauteuils" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><figcaption>Herstelzone</figcaption></figure>
 <figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelrollers.webp" alt="Rollers in de herstelzone" width="1000" height="750" loading="lazy"><span class="fotocredit">Foto's: Peter</span></span><figcaption>Rollers</figcaption></figure>
 </div>

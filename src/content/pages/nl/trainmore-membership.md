@@ -69,6 +69,8 @@ After a 1- or 2-year contract your membership does not turn into Flex. It contin
 
 <h2 id="students">Students</h2>
 
+<div class="fotobanner smal foto-naast met-img"><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Training floor with sled track at Trainmore Koninginneweg" width="1000" height="603" loading="lazy"></div>
+
 Students get a discount at every club and every access level. At Koningin Wilhelminaplein, Home costs €77 per 4 weeks for students with a 1-year contract (December 2026), with no starter package. You need to hand in a valid proof of enrolment every year. Check the price for your club on Trainmore's student page. More tips: [working out as a student](/guides/working-out-as-a-student/).
 
 <h2 id="who">Who is Trainmore for?</h2>
@@ -98,9 +100,9 @@ Students get a discount at every club and every access level. At Koningin Wilhel
 
 </div>
 
-<div class="sportfotos">
-<figure><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Training floor with sled track at Trainmore Koninginneweg" width="1000" height="603" loading="lazy"><figcaption>Training floor, Koninginneweg (Amsterdam)</figcaption></figure>
-<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Recovery zone with massage guns and chairs" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><span class="fotocredit">Photos: Peter</span></span><figcaption>Recovery zone</figcaption></figure>
+<div class="sportfotos twee">
+<figure><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Recovery zone with massage guns and chairs" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><figcaption>Recovery zone, Koninginneweg (Amsterdam)</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelrollers.webp" alt="Rollers in the recovery zone" width="1000" height="750" loading="lazy"><span class="fotocredit">Photos: Peter</span></span><figcaption>Rollers</figcaption></figure>
 </div>
 
 <h2 id="cities">Trainmore in your city</h2>
