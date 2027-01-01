@@ -30,7 +30,7 @@ In Trier trainierst du bei Fitness First in 3 Clubs. Außerdem findest du hier U
 <div data-ff-actie></div>
 
 <div class="knoppen knoppen-compact">
-<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-trier">Mitgliedschaft abschließen</a>
+<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-trier">Fitness First besuchen</a>
 <a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-trier-probe">Kostenloses Probetraining buchen</a>
 <a class="kaartlink" href="/de/fitness-first/">Alles über Fitness First →</a>
 </div>

@@ -30,7 +30,7 @@ In Braunschweig trainierst du bei Fitness First in 1 Club. Außerdem findest du 
 <div data-ff-actie></div>
 
 <div class="knoppen knoppen-compact">
-<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-braunschweig">Mitgliedschaft abschließen</a>
+<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-braunschweig">Fitness First besuchen</a>
 <a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-braunschweig-probe">Kostenloses Probetraining buchen</a>
 <a class="kaartlink" href="/de/fitness-first/">Alles über Fitness First →</a>
 </div>

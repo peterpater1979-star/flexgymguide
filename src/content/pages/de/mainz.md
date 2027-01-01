@@ -45,7 +45,7 @@ Ein Abo auf Credit-Basis für Kurse und Gym-Besuche. In Mainz gibt es vor allem 
 <div data-ff-actie></div>
 
 <div class="knoppen knoppen-compact">
-<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-mainz">Mitgliedschaft abschließen</a>
+<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-mainz">Fitness First besuchen</a>
 <a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-mainz-probe">Kostenloses Probetraining buchen</a>
 <a class="kaartlink" href="/de/fitness-first/">Alles über Fitness First →</a>
 </div>
