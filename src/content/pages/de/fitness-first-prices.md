@@ -15,6 +15,8 @@ kicker: "Gym chain"
 
 Fitness First is a large gym chain with 218 clubs in Germany and 12 in Austria. The former brands FIT ONE and Smile X are now part of Fitness First too. With a membership you use the machines, join classes and use the wellness area. Fitness First itself mentions premium equipment from EGYM, Life Fitness and Matrix; what exactly is in your club can differ. You can try a session for free before you commit. This is a short English guide; the full German page is [Fitness First (Deutsch)](/de/fitness-first/), which also lists the clubs per city.
 
+<p class="klein"><a href="/de/fitness-first/">Deutsch</a></p>
+
 <h2 id="short">In short</h2>
 
 | | Fitness First |
