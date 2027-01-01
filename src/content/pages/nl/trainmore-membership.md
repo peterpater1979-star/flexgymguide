@@ -1,5 +1,5 @@
 ---
-title: "Trainmore: clubs, prices, €1 discount per workout and cancelling"
+title: "Trainmore: clubs, prices and €1 discount per workout"
 seoTitle: "Trainmore membership: prices, clubs and how it works"
 path: "/nl/trainmore-membership/"
 vertaling: "/nl/trainmore/"

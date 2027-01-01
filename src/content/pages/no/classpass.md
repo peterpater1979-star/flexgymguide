@@ -17,10 +17,6 @@ kicker: "Treningspass"
 
 ClassPass er et treningspass: Du betaler en månedspris og får kreditter i bytte. Dem bruker du på timer og treningssenterbesøk hos partnerstudioer og treningssentre. Slik er du ikke bundet til ett sted eller én idrett.
 
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-no/?subId1=fgg-no-classpass">Se ClassPass</a>
-</div>
-
 <h2 id="kort">Kort fortalt</h2>
 
 | | ClassPass |
@@ -102,7 +98,7 @@ Abonnementet ditt fungerer også utenfor Norge, i over 2 500 byer i 31 land. På
 Se hvilke studioer og treningssentre i nærheten som er med, og hva abonnementene koster i Norge.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-no/?subId1=fgg-no-classpass">Se ClassPass</a>
+<a class="knop" href="https://classpass.com/">Se ClassPass</a>
 </div>
 
 </div>

@@ -1,5 +1,5 @@
 ---
-title: "Snap Fitness Ireland: 24/7 gyms, memberships and cancelling"
+title: "Snap Fitness Ireland: 24/7 gyms and memberships"
 path: "/ie/snap-fitness/"
 description: "All about Snap Fitness in Ireland: 24/7 gyms in Galway, Navan, Waterford, Naas and more, access to Snap gyms worldwide, classes, freezing and cancelling."
 lang: en

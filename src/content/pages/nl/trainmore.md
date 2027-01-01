@@ -1,7 +1,7 @@
 ---
-title: "Trainmore: clubs, prijzen, korting per workout en opzeggen"
+title: "Trainmore: clubs, prijzen en korting per workout"
 path: "/nl/trainmore/"
-description: "Trainmore: 57 clubs, lidmaatschappen Home, Area, City en Country, prijzen per looptijd, kosten per jaar, wat er na je contract gebeurt en opzeggen."
+description: "Trainmore: 57 clubs, lidmaatschappen Home, Area, City en Country, prijzen per looptijd, kosten per jaar, en wat er na je contract gebeurt."
 lang: nl
 land: nl
 byline: "Bijgewerkt in december 2026"

@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in Deutschland: so funktioniert es, Kosten und Kündigung"
+title: "ClassPass in Deutschland: so funktioniert es und Kosten"
 seoTitle: "ClassPass Deutschland: Kosten, Credits und 1 Monat gratis"
 path: "/de/classpass/"
 zoekwoorden: "class pass classpass Preis Preise Kosten kostet teuer günstig Abo Mitgliedschaft Sportpass"
@@ -14,6 +14,8 @@ kicker: "Anbieter: Sportpass"
 <div class="fotobanner smal foto-naast foto-classpass-barre_02 met-img"><img src="/img/foto/classpass-barre_02.webp" alt="Barre-Kurs" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür Credits. Die löst du für Kurse und Gym-Besuche in Studios und Fitnessstudios ein, die bei ClassPass mitmachen. So bist du nicht an einen Ort oder eine Sportart gebunden. Neu bei ClassPass? In Deutschland testest du derzeit 1 Monat gratis mit 10 Workouts.
+
+<p class="klein"><a href="/de/classpass-membership/">In English</a></p>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-de/?epi=fgg-de-classpass">Teste 1 Monat gratis mit 10 Workouts</a>

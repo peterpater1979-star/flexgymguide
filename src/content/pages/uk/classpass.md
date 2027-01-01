@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in the UK: how it works, cost and cancelling"
+title: "ClassPass in the UK: how it works and cost"
 seoTitle: "ClassPass UK: monthly price, credits and cancelling"
 path: "/uk/classpass/"
 zoekwoorden: "class pass classpass price prices cost costs expensive cheap plan membership fitness pass"
@@ -14,10 +14,6 @@ kicker: "Provider: fitness pass"
 <div class="fotobanner smal foto-naast foto-classpass-reformer_04 met-img"><img src="/img/foto/classpass-reformer_04.webp" alt="Reformer Pilates class" width="1000" height="667"><span class="fotocredit">Photo: ClassPass</span></div>
 
 ClassPass is a fitness pass: you pay one monthly fee and get credits in return. You spend them on classes and gym visits at studios and gyms that partner with ClassPass. So you are not tied to one place or one type of workout.
-
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-uk/?epi=fgg-uk-classpass">Try ClassPass for free</a>
-</div>
 
 <h2 id="summary">In short</h2>
 
@@ -165,7 +161,7 @@ Your plan also works outside the UK, in more than 2,500 cities in 31 countries. 
 With the free trial you can test ClassPass first.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-uk/?epi=fgg-uk-classpass">Try ClassPass for free</a>
+<a class="knop" href="https://classpass.com/">Try ClassPass for free</a>
 </div>
 
 <p class="klein">Cancel any time after the trial</p>

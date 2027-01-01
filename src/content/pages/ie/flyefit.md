@@ -1,5 +1,5 @@
 ---
-title: "Flyefit: memberships, prices, classes and cancelling"
+title: "Flyefit: memberships, prices and classes"
 seoTitle: "Flyefit membership prices, joining fee and day pass"
 path: "/ie/flyefit/"
 description: "Flyefit in Ireland: €38 a month for one gym, €41 for all gyms, €25 joining fee (students €12.50). Day passes, pausing and how to cancel."

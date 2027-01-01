@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in Ireland: how it works, credits and cancelling"
+title: "ClassPass in Ireland: how it works and credits"
 path: "/ie/classpass/"
 zoekwoorden: "class pass classpass price prices cost costs expensive cheap plan membership fitness pass"
 description: "What is ClassPass, how do the credits work and how do you cancel? Everything about the fitness pass in Ireland."
@@ -13,10 +13,6 @@ kicker: "Fitness pass"
 <div class="fotobanner smal foto-naast foto-classpass-hiit_04 met-img"><img src="/img/foto/classpass-hiit_04.webp" alt="HIIT class" width="1000" height="667"><span class="fotocredit">Photo: ClassPass</span></div>
 
 ClassPass is a fitness pass: you pay a monthly fee and get credits in return. You use them for classes and gym visits at partner studios and gyms. That way you're not tied to one place or one sport.
-
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-ie/?subId1=fgg-ie-classpass">View ClassPass</a>
-</div>
 
 <h2 id="in-short">In short</h2>
 
@@ -102,7 +98,7 @@ Your plan also works outside Ireland, in more than 2,500 cities in 31 countries.
 See which studios and gyms near you take part and what the plans cost in Ireland.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-ie/?subId1=fgg-ie-classpass">View ClassPass</a>
+<a class="knop" href="https://classpass.com/">View ClassPass</a>
 </div>
 
 </div>

@@ -1,5 +1,5 @@
 ---
-title: "ClassPass en España: cómo funciona, créditos y baja"
+title: "ClassPass en España: cómo funciona y créditos"
 path: "/es/classpass/"
 zoekwoorden: "class pass classpass precio precios coste cuesta cuota barato suscripción pase deportivo"
 description: "¿Qué es ClassPass, cómo funcionan los créditos y cómo darse de baja? Todo sobre el pase deportivo en España."
@@ -13,6 +13,8 @@ kicker: "Pase deportivo"
 <div class="fotobanner smal foto-naast foto-classpass-hiit_01 met-img"><img src="/img/foto/classpass-hiit_01.webp" alt="Clase de HIIT" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass es un pase deportivo: pagas una cuota mensual y recibes créditos. Los usas para clases y sesiones en los estudios y gimnasios asociados. Así no dependes de un solo lugar ni de un solo deporte.
+
+<p class="klein"><a href="/es/classpass-membership/">In English</a></p>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-classpass">Prueba 1 mes gratis con 10 sesiones</a>

@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in Österreich: so funktioniert es, Credits und Kündigung"
+title: "ClassPass in Österreich: so funktioniert es und Credits"
 seoTitle: "ClassPass Österreich: Credits, Kosten und Kündigung"
 path: "/at/classpass/"
 zoekwoorden: "class pass classpass Preis Preise Kosten kostet teuer günstig Abo Mitgliedschaft Sportpass"
@@ -14,10 +14,6 @@ kicker: "Sportpass"
 <div class="fotobanner smal foto-naast foto-classpass-yoga_01 met-img"><img src="/img/foto/classpass-yoga_01.webp" alt="Yogastunde im Studio" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür Credits. Die löst du für Kurse und Gym-Besuche in Partnerstudios und Fitnessstudios ein. So bist du nicht an einen Ort oder eine Sportart gebunden.
-
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-at/?subId1=fgg-at-classpass">ClassPass ansehen</a>
-</div>
 
 <h2 id="kurz">Kurz gesagt</h2>
 
@@ -104,7 +100,7 @@ Dein Abo funktioniert auch außerhalb von Österreich, in über 2.500 Städten i
 Schau, welche Studios und Gyms in deiner Nähe mitmachen und was die Abos in Österreich kosten.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-at/?subId1=fgg-at-classpass">ClassPass ansehen</a>
+<a class="knop" href="https://classpass.com/">ClassPass ansehen</a>
 </div>
 
 </div>

@@ -1,5 +1,5 @@
 ---
-title: "McFit: Tarife, Flex ohne Laufzeit, Preise und Kündigung"
+title: "McFit: Tarife, Flex ohne Laufzeit und Preise"
 path: "/de/mcfit/"
 description: "Alles über McFit: über 230 Studios, Flex ohne feste Laufzeit oder 12 und 24 Monate, was es kostet, Live-Kurse, Ruhezeit und Kündigung."
 lang: de

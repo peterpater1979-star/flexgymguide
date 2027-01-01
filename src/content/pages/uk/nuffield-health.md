@@ -1,5 +1,5 @@
 ---
-title: "Nuffield Health: gyms with pools, contracts and cancelling in the UK"
+title: "Nuffield Health: gyms with pools and contracts in the UK"
 seoTitle: "Nuffield Health gym: membership, cancelling and freezing"
 path: "/uk/nuffield-health/"
 description: "Nuffield Health gyms in the UK: over 100 Fitness & Wellbeing gyms, many with a pool, monthly or 12-month payment, a month's notice and freezing."
