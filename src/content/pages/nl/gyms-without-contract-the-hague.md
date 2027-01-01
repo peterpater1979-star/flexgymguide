@@ -25,7 +25,7 @@ Working in The Hague for a while, perhaps at one of the international organisati
 | **SportCity Flex** | Monthly | €39.99 per 4 weeks at Hollands Spoor (City One), plus €9.99 joining fee; varies per club | Gym with group classes, day pass available |
 | **Drop-in class or class card** | Not needed | Varies per studio | Now and then at a favourite studio |
 
-<p class="klein">Prices from October 2026, Trainmore December 2026. ClassPass: location The Hague. Trainmore: clubs Dagelijkse Groenmarkt, Laan van NOI and Savornin. SportCity: club Hollands Spoor (December 2026). Basic-Fit: national prices. Always check the current price with the provider.</p>
+<p class="klein">Prices as of December 2026. Always check the current price with the provider.</p>
 
 <h2 id="classpass">ClassPass: cancel any time</h2>
 

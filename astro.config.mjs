@@ -167,7 +167,7 @@ function eersteBanner() {
     const looptekst = (k) => { let len = 0; for (let v = k; v < kids.length; v++) { if (leeg(kids[v])) continue; if (!isP(kids[v])) break; len += tekst(kids[v]).length; } return len; };
     // Alinea's binnen een open <details> of <div> (FAQ, uitklapblok) tellen niet: de foto zou dan in het vak komen.
     const diepte = []; { let d = 0; kids.forEach((n, k) => { diepte[k] = d; if (n.type === 'raw') d += (n.value.match(/<(details|div|section|aside)\b/g) ?? []).length - (n.value.match(/<\/(details|div|section|aside)>/g) ?? []).length; }); }
-    const vrij = (k) => diepte[k] === 0 && !kids.slice(Math.max(idx + 1, k - 4), k + 6).some(isBanner);
+    const vrij = (k) => k > idx + 6 && diepte[k] === 0 && !kids.slice(Math.max(idx + 1, k - 4), k + 6).some(isBanner);
     const alineas = kids.map((n, k) => (k > idx && isP(n) && !isP(kids.slice(0, k).reverse().find((x) => !leeg(x))) && looptekst(k) >= 300 && vrij(k) ? k : -1)).filter((k) => k >= 0);
     const start = Math.min(2, h2s.length - 1);
     const derde = h2s[start];
@@ -179,8 +179,45 @@ function eersteBanner() {
     const voorkeur = [...volgorde(alineas), ...volgorde(kortere)];
     // Anders zoals eerst: onder de derde kop (of de laatste bij minder dan drie).
     const waar = voorkeur.length ? voorkeur[0] - 1 : derde;
-    const kopie = m[0].replace('<div class="fotobanner', '<div class="fotobanner kop-terug').replace(/ loading="[a-z]+"/, '').replace('<img ', '<img loading="lazy" ');
+    const kopie = m[0].replace('<div class="fotobanner', '<div class="fotobanner kop-terug').replace(/ loading="[a-z]+"/, '').replace('<img ', '<img loading="lazy" ')
+      // Banner uit een intro-blok (fr/neoness) had geen zijfoto-klassen: de kopie toont dan als zijfoto, niet over de volle breedte.
+      .replace('<div class="fotobanner kop-terug met-img h340"', '<div class="fotobanner kop-terug smal foto-naast klein met-img h340"');
     kids.splice(waar + 1, 0, { type: 'raw', value: kopie });
+  };
+}
+
+// Vak "Op deze pagina" met links naar de h2-kopjes, automatisch op pagina's met minstens VANAF kopjes met een id.
+// Komt vlak voor de eerste h2, dus onder de inleiding. Pagefind slaat het vak over.
+function inhoudsopgave() {
+  const VANAF = 6;
+  const TITEL = { nl: 'Op deze pagina', de: 'Auf dieser Seite', fr: 'Sur cette page', es: 'En esta página', pt: 'Nesta página', en: 'On this page' };
+  const MEER = { nl: 'Toon alles', de: 'Alle anzeigen', fr: 'Tout afficher', es: 'Ver todo', pt: 'Ver tudo', en: 'Show all' };
+  const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const tekst = (n) => (n.type === 'text' ? n.value : (n.children ?? []).map(tekst).join(''));
+  return (tree, file) => {
+    const fm = file?.data?.astro?.frontmatter ?? {};
+    const lang = fm.lang;
+    if (!TITEL[lang]) return;
+    // Peter (1-1-2027): niet op landpagina's en stadspagina's; zonder-contract-overzichten per stad wel.
+    if (/^\/([a-z]{2}\/)?$/.test(fm.path ?? '')) return;
+    if (/^(Guía de ciudad|Guide ville|Stadtguide|Stadsgids|Guia da cidade|City guide)/.test(fm.kicker ?? '')
+      && !/(sin-permanencia|sans-engagement|ohne-vertrag|zonder-contract|sem-fidelizacao|without-contract)/.test(fm.path ?? '')) return;
+    const kids = tree.children ?? [];
+    const koppen = [];
+    kids.forEach((n, k) => {
+      if (n.type === 'element' && n.tagName === 'h2' && n.properties?.id) koppen.push({ k, id: String(n.properties.id), titel: tekst(n).trim() });
+      else if (n.type === 'raw') {
+        const m = n.value.match(/^\s*<h2[^>]*\sid="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/);
+        if (m) koppen.push({ k, id: m[1], titel: m[2].replace(/<[^>]+>/g, '').trim() });
+      }
+    });
+    if (koppen.length < VANAF) return;
+    const titel = TITEL[lang];
+    const item = (c) => `<li><a href="#${c.id}">${esc(c.titel)}</a></li>`;
+    // De eerste 3 regels staan open, de rest klapt uit.
+    const open = koppen.slice(0, 3), rest = koppen.slice(3);
+    const li = `<ol>${open.map(item).join('')}</ol><details><summary>${MEER[lang]} (${koppen.length})</summary><ol start="4">${rest.map(item).join('')}</ol></details>`;
+    kids.splice(koppen[0].k, 0, { type: 'raw', value: `<nav class="inhoud" aria-label="${titel}" data-pagefind-ignore><strong>${titel}</strong>${li}</nav>` });
   };
 }
 
@@ -192,5 +229,5 @@ export default defineConfig({
     filter: (url) => !url.includes('/contact/thanks/') && !zonderIndex.has(url),
     serialize: (item) => (lastmod.has(item.url) ? { ...item, lastmod: lastmod.get(item.url) } : item),
   })],
-  markdown: { rehypePlugins: [eersteBanner, fitnessFirstActie, externeLinks, dubbeleIds, meerVragen] },
+  markdown: { rehypePlugins: [eersteBanner, fitnessFirstActie, externeLinks, dubbeleIds, meerVragen, inhoudsopgave] },
 });

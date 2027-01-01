@@ -10,7 +10,7 @@ crumb: "EASYFITNESS"
 kicker: "Anbieter: Fitnesskette"
 ---
 
-<div class="fotobanner smal foto-naast foto-easyfitness-2" role="img" aria-label="Training mit Kurzhanteln"><span class="fotocredit">Foto: Olly</span></div>
+<div class="fotobanner smal foto-naast foto-easyfitness-2" role="img" aria-label="Training mit Kurzhanteln"></div>
 
 EASYFITNESS ist eine Fitnesskette mit über 200 Studios in Deutschland, viele davon in Norddeutschland. Du trainierst an Geräten, im Cardio- und im Functional-Bereich. Jedes Studio wird von einem eigenen Franchisepartner geführt und legt seine Preise selbst fest. In vielen Studios zahlst du 29,99 € im Monat mit 12 Monaten Laufzeit oder 33,99 € mit dem monatlich kündbaren Flex-Tarif.
 
@@ -32,7 +32,7 @@ EASYFITNESS ist eine Fitnesskette mit über 200 Studios in Deutschland, viele da
 <h2 id="studios">Was dich im Studio erwartet</h2>
 
 <div class="tabel-foto">
-<div class="foto foto-easyfitness-6" role="img" aria-label="Training mit Schlingentrainer"><span class="fotocredit">Foto: Olly</span></div>
+<div class="foto foto-easyfitness-6" role="img" aria-label="Training mit Schlingentrainer"></div>
 
 <div>
 
@@ -64,7 +64,7 @@ Jedes Studio zeigt seine Tarife auf der eigenen Studioseite. In der Online-Anmel
 | **Aufnahmegebühr** (einmalig) | 49,99 € | 49,99 € |
 
 <div class="tabel-foto foto-links">
-<div class="foto foto-easyfitness-4" role="img" aria-label="Dehnen im Kursraum"><span class="fotocredit">Foto: Olly</span></div>
+<div class="foto foto-easyfitness-4" role="img" aria-label="Dehnen im Kursraum"></div>
 
 <div>
 
@@ -110,7 +110,7 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Flex is
 | willst auch in anderen Städten trainieren | Die normale Mitgliedschaft; sie gilt in allen klassischen Studios |
 
 <div class="tabel-foto">
-<div class="foto foto-easyfitness-3" role="img" aria-label="Training mit Kurzhantel"><span class="fotocredit">Foto: Olly</span></div>
+<div class="foto foto-easyfitness-3" role="img" aria-label="Training mit Kurzhantel"></div>
 
 <div>
 

@@ -25,7 +25,7 @@ Working at one of the tech companies or studying in Eindhoven for a while? You d
 | **Basic-Fit Flex** | No minimum term, 4 weeks' notice | From €34.98 per 4 weeks, plus €19.99 joining fee | Cheap and frequent training, open 24/7 |
 | **Drop-in class or class card** | Not needed | Varies per studio | Now and then at a favourite studio |
 
-<p class="klein">Prices from October 2026. ClassPass: location Eindhoven. Trainmore: December 2026, Home. Basic-Fit: national prices. Always check the current price with the provider.</p>
+<p class="klein">Prices as of December 2026. Always check the current price with the provider.</p>
 
 <h2 id="classpass">ClassPass: cancel any time</h2>
 

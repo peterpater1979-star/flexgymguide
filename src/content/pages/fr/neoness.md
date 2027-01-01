@@ -12,7 +12,7 @@ kicker: "Fournisseur : salle de sport"
 
 <div class="intro-foto">
 
-<div class="fotobanner met-img h340" style="--pos: center 30%"><img src="/img/foto/neoness-vrouw-latrekmachine.webp" alt="Femme à la machine de tirage dans une salle de sport" width="1000" height="667"><span class="fotocredit">Photo : Alexa Popovich</span></div>
+<div class="fotobanner met-img h340" style="--pos: center 30%"><img src="/img/foto/neoness-vrouw-latrekmachine.webp" alt="Femme à la machine de tirage dans une salle de sport" width="1000" height="667"></div>
 
 <div class="intro-tekst">
 

@@ -177,7 +177,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 @media (max-width: 640px) { .fotobanner.smal.foto-fitness-park-2 { height: 300px; } }
 .foto-fitness-park { --foto: url(/img/foto/fitness-park.webp); --foto-pos: center 25%; background-position: center 25%; }
 .fotobanner.smal.foto-fitness-park { height: 360px; background-position: center 50%; }
-@media (max-width: 640px) { .fotobanner.smal.foto-fitness-park { height: 280px; } }
+@media (max-width: 640px) { .fotobanner.smal.foto-fitness-park { height: 200px; background-position: center 25%; } }
 .foto-element-gyms { --foto: url(/img/foto/element-gyms.webp); }
 .foto-flyefit { --foto: url(/img/foto/flyefit.webp); }
 .foto-bd-gyms { --foto: url(/img/foto/bd-gyms.webp); }
@@ -579,3 +579,17 @@ footer :focus-visible { outline-color: #fff; }
 .foto-groot-credit { margin: .4rem 0 0; font-size: .8rem; color: #fff; text-align: right; }
 .foto-groot-credit:empty { display: none; }
 .foto-groot-sluit { position: absolute; top: -.6rem; right: -.6rem; width: 2.25rem; height: 2.25rem; border: 0; border-radius: 50%; background: #fff; color: #0b2b2b; font-size: 1.5rem; line-height: 1; cursor: pointer; }
+
+/* Vak "Op deze pagina" (astro.config.mjs, inhoudsopgave): compact, zo breed als de inhoud; de eerste 3 regels staan open, de rest klapt uit. */
+.prose > .inhoud { display: flow-root; width: fit-content; max-width: 100%; min-width: min(100%, 17rem); border: 1px solid #c9c9c9; border-radius: 4px; background: #f8f8f8; padding: .45rem .9rem .5rem; margin: 0 0 1.25rem; }
+.prose > .inhoud strong { font-size: 1.05rem; line-height: 1.3; }
+.prose > .inhoud ol { margin: .25rem 0 0; padding-left: 1.7rem; }
+.prose > .inhoud li { margin: 0; padding: 0; line-height: 1.55; }
+.prose > .inhoud details { margin: 0; padding: 0; background: none; border: 0; border-radius: 0; box-shadow: none; }
+.prose > .inhoud summary { cursor: pointer; color: var(--accent); font-weight: 600; margin: .15rem 0 0; padding: 0; list-style-position: inside; }
+.prose > .inhoud details[open] > ol { margin-top: .15rem; }
+/* Uitgeklapt: het vak wordt breder en de rest van de lijst loopt in twee kolommen (alleen op brede schermen). */
+@media (min-width: 700px) {
+  .prose > .inhoud:has(details[open]) { width: min(100%, 40rem); }
+  .prose > .inhoud details[open] > ol { columns: 2; column-gap: 2rem; }
+}
