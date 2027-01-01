@@ -1,5 +1,5 @@
 ---
-title: "BD Gyms: memberships, prices, classes and cancelling"
+title: "BD Gyms: memberships, prices and classes"
 path: "/ie/bd-gyms/"
 description: "All about BD Gyms in Ireland: €36 a month without a contract or joining fee, 6- and 12-month memberships, free classes, guest passes and cancelling."
 lang: en

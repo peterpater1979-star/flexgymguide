@@ -162,7 +162,3 @@ Sim. A tua subscrição funciona nos locais parceiros de outras cidades e dos ou
 - [Tudo sobre o ClassPass](/pt/classpass/)
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://urbansportsclub.com/en/prices/lisbon?duration=monthly">Preços atuais em urbansportsclub.com</a>
-</div>

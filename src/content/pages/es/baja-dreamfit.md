@@ -134,6 +134,5 @@ No es una buena forma de irte. Dreamfit corta tu acceso hasta que pagues. Si pas
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.dreamfit.es/">Ir a la web de Dreamfit</a>
 <a class="knop knop-rand" href="/es/gimnasio-sin-permanencia/">Gimnasio sin permanencia</a>
 </div>

@@ -183,5 +183,4 @@ Nee, tijdens een pauze kan dat niet. De looptijd wordt ook met de pauze verlengd
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/">Sporten in Nederland</a>
-<a class="knop knop-rand" href="https://www.anytimefitness.nl/">Naar de website van Anytime Fitness</a>
 </div>

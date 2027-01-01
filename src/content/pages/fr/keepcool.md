@@ -394,7 +394,3 @@ Seulement si tu t’es inscrit sur le site de Keepcool : tu as alors 14 jours po
 Certaines salles Keepcool sont sur ClassPass, par exemple à Puteaux, à Marseille (5e et Rabatau) et à Plan de Campagne. Les salles qui participent en ce moment sont dans l’app ClassPass. Lis [Tout sur ClassPass](/fr/classpass/).
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.keepcool.fr/">Voir le site de Keepcool</a>
-</div>

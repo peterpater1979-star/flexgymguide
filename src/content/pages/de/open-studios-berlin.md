@@ -158,5 +158,4 @@ Ja. Open Studios nennt in der Bestätigungsmail, dass du auch über ClassPass, U
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/berlin/">Training in Berlin</a>
-<a class="knop knop-rand" href="https://openstudiosberlin.com/">Zur Website von Open Studios Berlin</a>
 </div>

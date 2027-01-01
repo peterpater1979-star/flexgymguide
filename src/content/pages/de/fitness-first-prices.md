@@ -3,10 +3,10 @@ title: "Fitness First Germany: clubs, membership, prices and free trial"
 seoTitle: "Fitness First Germany prices: RED and BLACK, contract, cancelling"
 path: "/de/fitness-first-prices/"
 vertaling: "/de/fitness-first/"
-description: "Fitness First in Germany in English: what RED and BLACK cost per week and per year, start fee, 24-, 12- or 1-month contracts, student discount, free trial and cancelling."
+description: "Fitness First in Germany in English: what RED and BLACK cost per week and per year, start fee, contract lengths, student discount and free trial."
 lang: en
 land: de
-byline: "Updated December 2026"
+byline: "Updated January 2027"
 crumb: "Fitness First (English)"
 kicker: "Gym chain"
 ---
@@ -15,7 +15,11 @@ kicker: "Gym chain"
 
 Fitness First is a large gym chain with 218 clubs in Germany and 12 in Austria. The former brands FIT ONE and Smile X are now part of Fitness First too. With a membership you use the machines, join classes and use the wellness area. Fitness First itself mentions premium equipment from EGYM, Life Fitness and Matrix; what exactly is in your club can differ. You can try a session for free before you commit. This is a short English guide; the full German page is [Fitness First (Deutsch)](/de/fitness-first/), which also lists the clubs per city.
 
-<p class="klein"><a href="/de/fitness-first/">Deutsch</a></p>
+<p class="klein">Visit the Fitness First website (in German) to see the current price for your club:</p>
+
+<div class="knoppen">
+<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first-prices">Visit Fitness First</a>
+</div>
 
 <h2 id="short">In short</h2>
 
@@ -35,10 +39,6 @@ Fitness First is a large gym chain with 218 clubs in Germany and 12 in Austria. 
 
 <p class="klein">Prices and terms change regularly. Always check the current situation with Fitness First.</p>
 
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first-prices">Join Fitness First</a>
-</div>
-
 <h2 id="membership">RED or BLACK</h2>
 
 Every Fitness First club is either a RED or a BLACK club, and your membership decides where you can train. You see the exact price on the website for the club you choose.
@@ -56,7 +56,7 @@ In Berlin, for example, Gendarmenmarkt, Steglitz and Zehlendorfer Welle are BLAC
 
 <h2 id="prices">Prices</h2>
 
-Fitness First charges per week. An example: at the BLACK club Berlin Gendarmenmarkt a membership cost this per week in November 2026:
+Fitness First charges per week. An example: at the BLACK club Berlin Gendarmenmarkt a membership cost this per week in January 2027:
 
 | Contract | BLACK Gendarmenmarkt | Students up to 25 |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ Fitness First charges per week. An example: at the BLACK club Berlin Gendarmenma
 | **12 months** | €20.90 | €17.90 |
 | **24 months** | €18.90 | €15.90 |
 
-At the RED club Berlin Schöneberg students pay €12.90 per week on a 1-month contract, €9.90 on 12 months and €7.90 on 24 months (October 2026). RED is clearly cheaper than BLACK. A second example from Frankfurt, with all three variants (December 2026, without promotions):
+At the RED club Berlin Schöneberg students pay €12.90 per week on a 1-month contract, €9.90 on 12 months and €7.90 on 24 months (October 2026). RED is clearly cheaper than BLACK. A second example from Frankfurt, with all three variants (January 2027, without promotions):
 
 | Contract | RED BASIC (Bockenheim) | RED ALL-IN (Bockenheim) | BLACK (Westend) |
 | --- | --- | --- | --- |
@@ -72,9 +72,9 @@ At the RED club Berlin Schöneberg students pay €12.90 per week on a 1-month c
 | **12 months** | €10.90 | €12.90 | €19.90 |
 | **24 months** | €8.90 | €10.90 | €17.90 |
 
-<p class="klein">Prices per week, clubs Frankfurt Bockenheim and Frankfurt Westend, December 2026. Check the current price for your club on the Fitness First website.</p>
+<p class="klein">Prices per week, clubs Frankfurt Bockenheim and Frankfurt Westend, January 2027. Check the current price for your club on the Fitness First website.</p>
 
-The shorter the contract, the higher the weekly price. With 24 months you can pause your contract for free for up to 12 weeks. On top of the weekly fee there are one-off costs: a start fee of €39, a training package of €39 at the start and a training package update of €39 every 6 months (€49 instead of €39 in some clubs). The training package covers a health check and body analysis twice a year. In promotions Fitness First sometimes waives the start fee, but the training package stays. With RED BASIC you can add extras for €2 per week each: EGYM, PERFORMANCE (free weights), drinks flat rate and massage flat rate.
+The shorter the contract, the higher the weekly price. With 24 months you can pause your contract for free for up to 12 weeks. On top of the weekly fee there are one-off costs: a start fee of €39, a training package of €39 at the start and a training package update of €39 every 6 months (€49 instead of €39 in some clubs: Leipzig Messehof, Dresden Prager Straße, Düsseldorf Im Lighthouse and, in Munich, Laim, Schwabing, Am Marienplatz, Haidhausen, Sendling, Hofstatt and Der Bogen, as of January 2027). The training package covers a health check and body analysis twice a year. In promotions Fitness First sometimes waives the start fee, but the training package stays. With RED BASIC you can add extras for €2 per week each: EGYM, PERFORMANCE (free weights), drinks flat rate and massage flat rate.
 
 <h2 id="year">What you pay in a year</h2>
 
@@ -86,7 +86,7 @@ The first year is 52 weekly fees plus the start fee, training package and one up
 | **12 months** | €684 | €788 | €1,152 |
 | **24 months** | €580 | €684 | €1,048 |
 
-<p class="klein">Calculation by FlexGymGuide with the Frankfurt prices of December 2026 (Bockenheim and Westend), without promotions and extras, rounded. With 24 months you are tied for two years: over the full term RED BASIC costs about €1,120.</p>
+<p class="klein">Calculation by FlexGymGuide with the Frankfurt prices of January 2027 (Bockenheim and Westend), without promotions and extras, rounded. With 24 months you are tied for two years: over the full term RED BASIC costs about €1,120.</p>
 
 Freedom costs extra: a 1-month contract costs about €156 a year more than 12 months at RED and about €312 at BLACK. With the Frankfurt prices the 1-month contract is cheaper if you train for at most about 9 months (around 40 weeks). If you stay longer, the 12-month contract saves money.
 
@@ -103,9 +103,13 @@ Freedom costs extra: a 1-month contract costs about €156 a year more than 12 m
 
 Before you sign, check whether your club is RED or BLACK, add the start fee and training package (€117 in the first year, €137 in clubs with the €49 package), look at the opening hours, and read the notice period in the contract. Use the free trial first, ideally at the time of day you'll actually train.
 
+<div class="knoppen">
+<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first-prices">Visit Fitness First</a>
+</div>
+
 <h2 id="students">Student discount</h2>
 
-Students, school pupils and trainees up to and including 25 pay a lower weekly price, at RED and BLACK clubs, and no registration fee. As proof you upload your enrolment certificate, training contract or school ID in the app or the member area. More tips: [working out as a student](/guides/working-out-as-a-student/).
+Students, school pupils and trainees up to and including 25 pay a lower weekly price, at RED and BLACK clubs, and no registration fee. Example Frankfurt Bockenheim (RED, January 2027): students get the ALL-IN scope at the BASIC price, so €13.90, €10.90 and €8.90 per week on 1, 12 and 24 months. At the BLACK club Frankfurt Westend students pay €22.90, €16.90 and €14.90 per week. As proof you upload your enrolment certificate, training contract or school ID in the app or the member area. More tips: [working out as a student](/guides/working-out-as-a-student/).
 
 <h2 id="classes">Classes and facilities</h2>
 
@@ -168,7 +172,7 @@ Not sure yet? Book a free trial session online, valid in all Fitness First clubs
 <details open>
 <summary>How much is Fitness First per month?</summary>
 
-Fitness First charges per week, not per month. In Frankfurt, RED BASIC costs €8.90 to €13.90 per week in December 2026 and BLACK €17.90 to €25.90. Per month that is roughly €39 to €60 for RED BASIC and €78 to €112 for BLACK, plus the start fee and training package.
+Fitness First charges per week, not per month. In Frankfurt, RED BASIC costs €8.90 to €13.90 per week in January 2027 and BLACK €17.90 to €25.90. Per month that is roughly €39 to €60 for RED BASIC and €78 to €112 for BLACK, plus the start fee and training package.
 
 </details>
 

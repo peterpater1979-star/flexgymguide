@@ -1,5 +1,5 @@
 ---
-title: "Snap Fitness: 24/7 gyms, contracts and cancelling in the UK"
+title: "Snap Fitness: 24/7 gyms and contracts in the UK"
 seoTitle: "Snap Fitness UK: contract, cancelling and freezing"
 path: "/uk/snap-fitness/"
 description: "Snap Fitness in the UK: around 110 small 24/7 gyms, classes included, clubs worldwide, monthly rolling or fixed term, 30 days' notice and freezing."
@@ -193,5 +193,4 @@ Yes, some Snap Fitness clubs are on ClassPass, such as Hove near Brighton, Dover
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.snapfitness.com/uk">Visit the Snap Fitness website</a>
 </div>

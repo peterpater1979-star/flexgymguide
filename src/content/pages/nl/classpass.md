@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in Nederland: zo werkt het, prijs en opzeggen"
+title: "ClassPass in Nederland: zo werkt het en prijs"
 seoTitle: "ClassPass Nederland: prijs, credits en opzeggen"
 path: "/nl/classpass/"
 zoekwoorden: "class pass classpass prijs prijzen kosten kost duur goedkoop abonnement lidmaatschap sportpas"
@@ -11,13 +11,9 @@ crumb: "ClassPass"
 kicker: "Aanbieder: sportpas"
 ---
 
-<div class="fotobanner smal foto-naast foto-classpass-mat-pilates_03 met-img"><img src="/img/foto/classpass-mat-pilates_03.webp" alt="Matpilates-les" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
+<div class="fotobanner smal foto-naast foto-classpass-aerial-yoga_03 met-img"><img src="/img/foto/classpass-aerial-yoga_03.webp" alt="Aerial-yogales" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credits. Die wissel je in voor lessen en gymbezoeken bij studio's en sportscholen die bij ClassPass zijn aangesloten. Je zit dus niet vast aan één locatie of één sport.
-
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-nl/?epi=fgg-nl-classpass">Probeer ClassPass gratis</a>
-</div>
 
 <h2 id="kort">In het kort</h2>
 
@@ -166,7 +162,7 @@ Je abonnement werkt ook buiten Nederland, in meer dan 2.500 steden in 31 landen.
 Met de gratis proefperiode kun je ClassPass eerst testen. Zeg je in die periode op, dan betaal je niets.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-nl/?epi=fgg-nl-classpass">Probeer ClassPass gratis</a>
+<a class="knop" href="https://classpass.com/">Probeer ClassPass gratis</a>
 </div>
 
 <p class="klein">Daarna op elk moment op te zeggen</p>

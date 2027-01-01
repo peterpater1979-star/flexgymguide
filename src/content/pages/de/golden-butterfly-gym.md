@@ -180,5 +180,4 @@ Auf ClassPass haben wir alle 3 Standorte gefunden: Haunstetten, Pfersee und Gers
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/augsburg/">Training in Augsburg</a>
-<a class="knop knop-rand" href="https://zentaoyogamiddleway.com/">Zur Website von Golden Butterfly Gym</a>
 </div>

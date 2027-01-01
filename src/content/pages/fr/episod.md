@@ -168,6 +168,5 @@ Oui, tu trouves les hubs EPISOD sur ClassPass : Place de Clichy, Pigalle, Répub
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.episod.com/">Voir le site d’EPISOD</a>
 <a class="knop knop-rand" href="/fr/">Le sport en France</a>
 </div>

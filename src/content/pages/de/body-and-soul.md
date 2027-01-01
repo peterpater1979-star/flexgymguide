@@ -205,5 +205,4 @@ Ja, wir haben sechs Center bei ClassPass gefunden: Englischer Garten, Hirschgart
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/muenchen/">Training in München</a>
-<a class="knop knop-rand" href="https://www.bodyandsoul.de/">Zur Website von body + soul</a>
 </div>

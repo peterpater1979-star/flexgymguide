@@ -5,8 +5,8 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import type { Lang } from '../data/teksten';
 
-interface Props { title: string; seoTitle?: string; description?: string; lang?: Lang; land?: string; noindex?: boolean | 'google'; alternates?: { hreflang: string; href: string }[]; jsonld?: object[]; locale?: string; image?: string; }
-const { title, seoTitle, description = 'An independent guide to fitness passes and gyms with flexible memberships, country by country.', lang = 'en', land = 'global', noindex = false, alternates = [], jsonld = [], locale, image } = Astro.props;
+interface Props { title: string; seoTitle?: string; description?: string; lang?: Lang; land?: string; noindex?: boolean | 'google'; alternates?: { hreflang: string; href: string }[]; jsonld?: object[]; locale?: string; image?: string; wissel?: { lang: string; label: string; href: string; huidig: boolean }[]; }
+const { title, seoTitle, description = 'An independent guide to fitness passes and gyms with flexible memberships, country by country.', lang = 'en', land = 'global', noindex = false, alternates = [], jsonld = [], locale, image, wissel = [] } = Astro.props;
 // Google toont ongeveer 60 tekens. De merknaam komt er alleen achter als het past; anders telt de zoekterm meer.
 const kaal = seoTitle ?? title;
 const fullTitle = kaal.includes('FlexGymGuide') || kaal.length + 15 > 60 ? kaal : `${kaal} | FlexGymGuide`;
@@ -62,7 +62,7 @@ const cfToken = 'd03672559fa34150b63595ef88767899';
     {jsonld.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
   </head>
   <body data-schuifhint={schuif} data-vergroot={vergroot} data-sluit={sluit}>
-    <Header land={land} lang={lang} />
+    <Header land={land} lang={lang} wissel={wissel} />
     <main><slot /></main>
     <Footer lang={lang} />
     <button type="button" class="naar-boven" aria-label={naarboven} title={naarboven} hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7" /></svg></button>

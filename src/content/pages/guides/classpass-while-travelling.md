@@ -36,7 +36,7 @@ Your ClassPass plan doesn't only work in your own city. On holiday, on a work tr
 
 In Europe, ClassPass works in 14 countries:
 
-[Netherlands](/nl/classpass/) · [Belgium](/be/classpass/) · [Germany](/de/classpass/) · [Austria](/at/classpass/) · [Switzerland](/ch/classpass/) · [United Kingdom](/uk/classpass/) · [Ireland](/ie/classpass/) · [France](/fr/classpass/) · [Spain](/es/classpass/) · [Portugal](/pt/classpass/) · [Denmark](/dk/classpass/) · [Sweden](/se/classpass/) · [Norway](/no/classpass/) · [Finland](/fi/classpass/)
+[Netherlands](/nl/classpass-membership/) · [Belgium](/be/classpass/) · [Germany](/de/classpass-membership/) · [Austria](/at/classpass/) · [Switzerland](/ch/classpass/) · [United Kingdom](/uk/classpass/) · [Ireland](/ie/classpass/) · [France](/fr/classpass-membership/) · [Spain](/es/classpass-membership/) · [Portugal](/pt/classpass/) · [Denmark](/dk/classpass/) · [Sweden](/se/classpass/) · [Norway](/no/classpass/) · [Finland](/fi/classpass/)
 
 Outside Europe it works in the United States, Canada, Australia, New Zealand, Japan, Singapore, Hong Kong, Thailand, Malaysia, the Philippines, Indonesia, India, the United Arab Emirates, Brazil and Chile, among others. ClassPass keeps growing; you'll find the latest list in the app.
 
@@ -106,3 +106,14 @@ Yes, including the United States, Japan, Australia and Singapore. The full list 
 <a class="knop knop-rand" href="/guides/classpass-free-trial/">ClassPass free trial</a>
 <a class="knop knop-rand" href="/guides/how-classpass-works/">How ClassPass works</a>
 </div>
+
+## ClassPass in your country
+
+Want to see prices, the free trial and studios for a specific country? These pages are in English:
+
+- [ClassPass in Germany](/de/classpass-membership/)
+- [ClassPass in France](/fr/classpass-membership/)
+- [ClassPass in Spain](/es/classpass-membership/)
+- [ClassPass in the Netherlands](/nl/classpass-membership/)
+- [ClassPass in the UK](/uk/classpass/)
+- [ClassPass in Ireland](/ie/classpass/)

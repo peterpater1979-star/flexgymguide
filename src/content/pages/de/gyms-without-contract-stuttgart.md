@@ -58,7 +58,7 @@ Without a minimum term you also pay a startup fee and a training package; how RE
 <p class="klein">Cancelling: see <a href="/de/cancel-fitness-first-germany/">Cancelling Fitness First</a>.</p>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/fitness-first/">All about Fitness First (in German)</a>
+<a class="knop knop-rand" href="/de/fitness-first-prices/">All about Fitness First</a>
 </div>
 
 <h2 id="urban-sports-club">Urban Sports Club: cancel monthly</h2>
@@ -66,7 +66,7 @@ Without a minimum term you also pay a startup fee and a training package; how RE
 Urban Sports Club is also available in Stuttgart. You pay a fixed price per month and check in at partner venues, for the gym, classes or other sports depending on your membership. The monthly membership can be cancelled monthly.
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/urban-sports-club/">All about Urban Sports Club (in German)</a>
+<a class="knop knop-rand" href="/de/urban-sports-club-membership/">All about Urban Sports Club</a>
 </div>
 
 <h2 id="mcfit">McFit Flex: cancel monthly</h2>

@@ -203,5 +203,4 @@ Yes, some Jetts gyms are on ClassPass, such as Portsmouth and Farnborough. With 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://jetts.co.uk/">Visit the Jetts website</a>
 </div>

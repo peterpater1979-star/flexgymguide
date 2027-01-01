@@ -192,6 +192,5 @@ Non, elle est à ton nom, et la prêter peut mettre fin à ton abonnement. Si tu
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.planetefitness.com/">Voir le site de Planète Fitness</a>
 <a class="knop knop-rand" href="/fr/">Le sport en France</a>
 </div>

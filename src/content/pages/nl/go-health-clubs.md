@@ -147,5 +147,4 @@ Op ClassPass vonden we de club in Amsterdam, aan de Overtoom. Meer over ClassPas
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/">Sporten in Nederland</a>
-<a class="knop knop-rand" href="https://gohealthclubs.nl/">Naar de website van Go! Health Clubs</a>
 </div>

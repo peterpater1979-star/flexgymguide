@@ -158,6 +158,5 @@ Par lettre recommandée avec accusé de réception à ton club, avec un préavis
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://wefit.club/nos-clubs-wefit/">Voir le site de Wefit.club</a>
 <a class="knop knop-rand" href="/fr/">Le sport en France</a>
 </div>

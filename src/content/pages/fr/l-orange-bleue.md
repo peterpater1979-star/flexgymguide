@@ -1,5 +1,5 @@
 ---
-title: "L’Orange bleue : prix, engagement et résiliation"
+title: "L’Orange bleue : prix et engagement"
 seoTitle: "L’Orange bleue : tarifs 2026, engagement et résiliation"
 path: "/fr/l-orange-bleue/"
 description: "L’Orange bleue : START 35 €, BOOST 45 € toutes les 4 semaines, 60 € d’adhésion, soit 515 € la première année. Frais, étudiants et résiliation."
@@ -316,7 +316,3 @@ Ta salle peut suspendre ton accès jusqu’au paiement, et des pénalités de re
 Certaines salles L’Orange bleue sont sur ClassPass, par exemple à Gournay-sur-Marne, Plaisir, Englos (près de Lille), Bouguenais (près de Nantes), Mâcon et Montceau-les-Mines. Les salles qui participent en ce moment sont dans l’app ClassPass.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.lorangebleue.fr/">Voir le site de L’Orange bleue</a>
-</div>

@@ -17,10 +17,6 @@ kicker: "Treenipassi"
 
 ClassPass on treenipassi: maksat kuukausimaksun ja saat sen vastineeksi krediittejä. Niillä varaat tunteja ja kuntosalikäyntejä yhteistyöstudioissa ja -kuntosaleilla. Näin et ole sidottu yhteen paikkaan tai lajiin.
 
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fi/?subId1=fgg-fi-classpass">Tutustu ClassPassiin</a>
-</div>
-
 <h2 id="kort">Lyhyesti</h2>
 
 | | ClassPass |
@@ -104,7 +100,7 @@ Jäsenyytesi toimii myös Suomen ulkopuolella, yli 2 500 kaupungissa 31 maassa. 
 Katso, mitkä lähistön studiot ja kuntosalit ovat mukana ja mitä jäsenyydet maksavat Suomessa.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-fi/?subId1=fgg-fi-classpass">Tutustu ClassPassiin</a>
+<a class="knop" href="https://classpass.com/">Tutustu ClassPassiin</a>
 </div>
 
 </div>

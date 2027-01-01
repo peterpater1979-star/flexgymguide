@@ -1,5 +1,5 @@
 ---
-title: "Element Gyms: planos, preços por semana e cancelamento"
+title: "Element Gyms: planos e preços por semana"
 seoTitle: "Planos Element Gyms 2026: preços por semana"
 path: "/pt/element-gyms/"
 description: "Planos Element Gyms: Basic OP, Basic, Classic e Premium sem fidelização, desde 2,99 € até 6,99 € por semana. Taxa de inscrição, horário e cancelamento."
@@ -144,6 +144,5 @@ Não. Na Element Gyms treinas sozinho ou com um personal trainer.
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://elementgyms.pt/">Ir para o site da Element Gyms</a>
 <a class="knop knop-rand" href="/pt/classpass/">Tudo sobre o ClassPass</a>
 </div>

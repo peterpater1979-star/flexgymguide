@@ -1,5 +1,5 @@
 ---
-title: "AG Medical Fitness: Studios, Preise und Kündigung"
+title: "AG Medical Fitness: Studios und Preise"
 seoTitle: "AG Medical Fitness: Studios im Raum Mainz, Preise und Kündigung"
 path: "/de/ag-medical-fitness/"
 description: "AG Medical Fitness im Raum Mainz und Rhein-Main: Studios, Wochenpreise für den monatlich kündbaren AG Pass und 12 Monate, Kündigung, Probetraining."
@@ -97,10 +97,6 @@ Mit dem AG Pass trainierst du flexibel, ohne dich fest zu binden. Die 12-Monats-
 Mehr zum Kündigen bei einem Umzug: [Fitnessstudio kündigen wegen Umzug](/de/fitnessstudio-kuendigen-umzug/).
 
 <p class="klein">Für Verträge im Studio können andere Regeln gelten.</p>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.agmedicalfitness.de/">Zur Website von AG Medical Fitness</a>
-</div>
 
 <h2 id="alternativen">Flexibel trainieren in der Region</h2>
 

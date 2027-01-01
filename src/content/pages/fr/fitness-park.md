@@ -212,7 +212,3 @@ Si ton club ferme définitivement, ton abonnement peut être transféré vers un
 Certains clubs Fitness Park sont sur ClassPass, par exemple à Courbevoie, à Aix-en-Provence (centre) et à Lille. Les clubs qui participent en ce moment sont dans l’app ClassPass.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.fitnesspark.fr/">Voir le site de Fitness Park</a>
-</div>

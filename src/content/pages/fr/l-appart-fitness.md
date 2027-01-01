@@ -243,7 +243,3 @@ Des baskets, une serviette, une bouteille d’eau et un cadenas.
 Certains clubs L’Appart Fitness sont sur ClassPass, par exemple à Lyon, à Paris (13e Charléty, 18e Jules Joffrin, 19e Bellevue), à Malakoff, à Saint-Germain-en-Laye et à Orgeval. Les clubs qui participent en ce moment sont dans l’app ClassPass.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.lappartfitness.com/">Voir le site de L’Appart Fitness</a>
-</div>

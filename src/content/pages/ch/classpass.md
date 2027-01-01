@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in der Schweiz: so funktioniert es, Credits und Kündigung"
+title: "ClassPass in der Schweiz: so funktioniert es und Credits"
 seoTitle: "ClassPass Schweiz: Credits, Kosten und Kündigung"
 path: "/ch/classpass/"
 zoekwoorden: "class pass classpass Preis Preise Kosten kostet teuer günstig Abo Mitgliedschaft Sportpass"
@@ -15,10 +15,6 @@ noindex: google
 <div class="fotobanner smal foto-naast foto-classpass-reformer_01 met-img"><img src="/img/foto/classpass-reformer_01.webp" alt="Reformer-Pilates-Kurs" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür Credits. Die löst du für Kurse und Gym-Besuche in Partnerstudios und Fitnessstudios ein. So bist du nicht an einen Ort oder eine Sportart gebunden.
-
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-ch/?subId1=fgg-ch-classpass">ClassPass ansehen</a>
-</div>
 
 <h2 id="kurz">Kurz gesagt</h2>
 
@@ -125,7 +121,7 @@ Dein Abo funktioniert auch ausserhalb der Schweiz, in über 2.500 Städten in 31
 Schau, welche Studios und Gyms in deiner Nähe mitmachen und was die Abos in der Schweiz kosten.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-ch/?subId1=fgg-ch-classpass">ClassPass ansehen</a>
+<a class="knop" href="https://classpass.com/">ClassPass ansehen</a>
 </div>
 
 </div>

@@ -86,5 +86,4 @@ Sim. Muita gente treina no seu ginásio e faz de vez em quando, com o ClassPass,
 <div class="knoppen">
 <a class="knop knop-rand" href="/pt/">Treinar em Portugal</a>
 <a class="knop knop-rand" href="/pt/passe-ou-ginasio/">Passe desportivo ou ginásio?</a>
-<a class="knop knop-rand" href="/pt/gyms-without-contract-lisbon/">In English</a>
 </div>

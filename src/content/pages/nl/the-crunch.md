@@ -119,6 +119,5 @@ Op ClassPass vonden we The Crunch Fitness & Health Club in Amsterdam. Meer over 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/amsterdam/">Sporten in Amsterdam</a>
-<a class="knop knop-rand" href="https://www.thecrunch.nl/gratis-proefles/">Gratis proefles</a>
 <a class="knop knop-rand" href="https://www.thecrunch.nl/">The Crunch</a>
 </div>

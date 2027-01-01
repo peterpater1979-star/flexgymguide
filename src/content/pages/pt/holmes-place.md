@@ -218,7 +218,3 @@ Sim, o Holmes Place é uma cadeia premium. Quanto pagas, ficas a saber no clube.
 Alguns estúdios do Holmes Place estão no ClassPass: Pilat3s em Lisboa (Palácio Sottomayor), Cascais e Vila Nova de Gaia, e Trib3 em Oeiras. Que estúdios participam neste momento vês na app do ClassPass.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.holmesplace.com/pt/pt">Ir para o site do Holmes Place</a>
-</div>

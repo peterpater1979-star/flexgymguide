@@ -1,5 +1,5 @@
 ---
-title: "Activ Fitness: Abos, Kategorien, Preise und Kündigung"
+title: "Activ Fitness: Abos, Kategorien und Preise"
 path: "/ch/activ-fitness/"
 description: "Alles über Activ Fitness in der Schweiz: Kategorien 1 bis 3 und Swiss Fit, Jahresabo oder 1 Monat, Preise, Studierendenrabatt, Pausieren und Kündigung."
 lang: de
@@ -120,6 +120,5 @@ CHF 24 in Kategorie 1, CHF 29 in Kategorie 2, CHF 34 in Kategorie 3 und CHF 39 b
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.activfitness.ch/">Zur Website von Activ Fitness</a>
 <a class="knop knop-rand" href="/ch/classpass/">Alles über ClassPass</a>
 </div>

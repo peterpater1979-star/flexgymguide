@@ -200,7 +200,3 @@ Sí, Club Pilates tiene la clase Teen para jóvenes de 14 a 19 años, pero solo 
 Sobre todo el reformer, además de la silla EXO, la pelota Bosu y el TRX-trampolín.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.clubpilates.es/">Ir a la web de Club Pilates</a>
-</div>

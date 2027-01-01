@@ -44,7 +44,7 @@ Ein Abo auf Credit-Basis für Yoga, Reformer-Pilates und Aerial in der Region, u
 <div data-ff-actie></div>
 
 <div class="knoppen knoppen-compact">
-<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-darmstadt">Mitgliedschaft abschließen</a>
+<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-darmstadt">Fitness First besuchen</a>
 <a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-darmstadt-probe">Kostenloses Probetraining buchen</a>
 <a class="kaartlink" href="/de/fitness-first/">Fitness First ansehen →</a>
 </div>

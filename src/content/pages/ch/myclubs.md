@@ -123,7 +123,3 @@ Nein, nur in dem Land, in dem du das Abo gekauft hast. Für Reisen in viele Län
 - [Fitnessstudio ohne Vertrag in Zürich](/ch/fitnessstudio-ohne-vertrag-zuerich/)
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.myclubs.com/ch/de/prices/">Aktuelle Preise auf myclubs.com</a>
-</div>

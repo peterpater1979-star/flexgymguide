@@ -1,5 +1,5 @@
 ---
-title: "ClassPass in België: zo werkt het, credits en opzeggen"
+title: "ClassPass in België: zo werkt het en credits"
 path: "/be/classpass/"
 zoekwoorden: "class pass classpass prijs prijzen kosten kost duur goedkoop abonnement lidmaatschap sportpas"
 description: "Wat is ClassPass, hoe werken de credits en hoe zeg je op? Alles over de sportpas in België."
@@ -14,10 +14,6 @@ noindex: google
 <div class="fotobanner smal foto-naast foto-classpass-cycling_02 met-img"><img src="/img/foto/classpass-cycling_02.webp" alt="Spinningles" width="1000" height="667"><span class="fotocredit">Foto: ClassPass</span></div>
 
 ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credits. Die wissel je in voor lessen en gymbezoeken bij aangesloten studio's en sportscholen. Je zit dus niet vast aan één locatie of één sport.
-
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-be/?subId1=fgg-be-classpass">Bekijk ClassPass</a>
-</div>
 
 <h2 id="kort">In het kort</h2>
 
@@ -121,7 +117,7 @@ Je abonnement werkt ook buiten België, in meer dan 2.500 steden in 31 landen. O
 Kijk welke studio's en gyms bij jou in de buurt meedoen en wat de abonnementen in België kosten.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-be/?subId1=fgg-be-classpass">Bekijk ClassPass</a>
+<a class="knop" href="https://classpass.com/">Bekijk ClassPass</a>
 </div>
 
 </div>

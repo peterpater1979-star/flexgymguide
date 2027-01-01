@@ -42,7 +42,7 @@ Ein Abo auf Credit-Basis für Barre, Yoga, Kampfsport und Tanz, vom Belgischen V
 <div data-ff-actie></div>
 
 <div class="knoppen knoppen-compact">
-<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-koeln">Mitgliedschaft abschließen</a>
+<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-koeln">Fitness First besuchen</a>
 <a class="knop knop-rand" href="/go/fitness-first-de-probetraining/?clickref=fgg-de-koeln-probe">Kostenloses Probetraining buchen</a>
 <a class="kaartlink" href="/de/fitness-first/">Fitness First ansehen →</a>
 </div>

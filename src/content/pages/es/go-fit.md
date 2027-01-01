@@ -231,7 +231,3 @@ Sí, DIVER fit: un espacio infantil gratis durante 2 horas. Abre los viernes por
 A la sala fitness y a las clases normales, no: la edad mínima es de 16 años. Sí hay cursos para niños, por ejemplo de natación, si se inscriben junto con un adulto.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://go-fit.es/">Ir a la web de GOfit</a>
-</div>

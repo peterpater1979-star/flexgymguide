@@ -205,7 +205,3 @@ Puedes tener hasta 3 clases reservadas, como máximo con 14 días de antelación
 Dreamfit limita el número de socios de cada gimnasio. Cuando un club está completo, no entran socios nuevos hasta que otros se van. Puedes apuntarte a la lista de espera.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.dreamfit.es/">Ir a la web de Dreamfit</a>
-</div>

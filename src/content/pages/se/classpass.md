@@ -17,10 +17,6 @@ kicker: "Träningspass"
 
 ClassPass är ett träningspass: du betalar en månadsavgift och får krediter i gengäld. Dem använder du för pass och gymbesök hos partnerstudior och gym. På så sätt är du inte bunden till ett ställe eller en sport.
 
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-se/?subId1=fgg-se-classpass">Se ClassPass</a>
-</div>
-
 <h2 id="kort">I korthet</h2>
 
 | | ClassPass |
@@ -104,7 +100,7 @@ Ditt abonnemang fungerar även utanför Sverige, i över 2 500 städer i 31 län
 Se vilka studior och gym i närheten som är med och vad abonnemangen kostar i Sverige.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-se/?subId1=fgg-se-classpass">Se ClassPass</a>
+<a class="knop" href="https://classpass.com/">Se ClassPass</a>
 </div>
 
 </div>

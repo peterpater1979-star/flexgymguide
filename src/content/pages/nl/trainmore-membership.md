@@ -1,9 +1,9 @@
 ---
-title: "Trainmore: clubs, prices, €1 discount per workout and cancelling"
+title: "Trainmore: clubs, prices and €1 discount per workout"
 seoTitle: "Trainmore membership: prices, clubs and how it works"
 path: "/nl/trainmore-membership/"
 vertaling: "/nl/trainmore/"
-description: "Trainmore in English: 57 gyms in the Netherlands, access levels Home, Area, City and Country, prices per contract length, €1 off per workout, and what happens after your contract."
+description: "Trainmore in English: 57 gyms in the Netherlands, Home, Area, City and Country memberships, prices per contract length and €1 off per workout."
 lang: en
 land: nl
 byline: "Updated December 2026"
@@ -11,7 +11,7 @@ crumb: "Trainmore (English)"
 kicker: "Gym chain"
 ---
 
-<div class="fotobanner smal foto-naast foto-trainmore" role="img" aria-label="Gym"><span class="fotocredit">Foto: Victor Freitas</span></div>
+<div class="fotobanner smal foto-naast foto-trainmore" role="img" aria-label="Gym"><span class="fotocredit">Photo: Victor Freitas</span></div>
 
 Trainmore is a Dutch gym chain with 57 of its own clubs, most of them in Amsterdam. Your membership covers the gym floor, group classes and the extras of your club, such as sauna or coffee. Its special feature is the discount per workout: the more often you train, the less you pay. This page is a short English guide. The full Dutch page is [Trainmore (Nederlands)](/nl/trainmore/).
 
@@ -69,6 +69,8 @@ After a 1- or 2-year contract your membership does not turn into Flex. It contin
 
 <h2 id="students">Students</h2>
 
+<div class="fotobanner smal foto-naast met-img"><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Training floor with sled track at Trainmore Koninginneweg" width="1000" height="603" loading="lazy"></div>
+
 Students get a discount at every club and every access level. At Koningin Wilhelminaplein, Home costs €77 per 4 weeks for students with a 1-year contract (December 2026), with no starter package. You need to hand in a valid proof of enrolment every year. Check the price for your club on Trainmore's student page. More tips: [working out as a student](/guides/working-out-as-a-student/).
 
 <h2 id="who">Who is Trainmore for?</h2>
@@ -98,9 +100,9 @@ Students get a discount at every club and every access level. At Koningin Wilhel
 
 </div>
 
-<div class="sportfotos">
-<figure><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Training floor with sled track at Trainmore Koninginneweg" width="1000" height="603" loading="lazy"><figcaption>Training floor, Koninginneweg (Amsterdam)</figcaption></figure>
-<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Recovery zone with massage guns and chairs" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><span class="fotocredit">Foto's: Peter</span></span><figcaption>Recovery zone</figcaption></figure>
+<div class="sportfotos twee">
+<figure><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Recovery zone with massage guns and chairs" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><figcaption>Recovery zone, Koninginneweg (Amsterdam)</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelrollers.webp" alt="Rollers in the recovery zone" width="1000" height="750" loading="lazy"><span class="fotocredit">Photos: Peter</span></span><figcaption>Rollers</figcaption></figure>
 </div>
 
 <h2 id="cities">Trainmore in your city</h2>
@@ -114,10 +116,6 @@ Amsterdam (31 clubs) is the biggest, followed by Rotterdam (8). There are also c
 ## Free trial class at Trainmore
 
 Not sure yet? Book a free trial class online at a club near you.
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://trainmore.com/nl-NL/">Go to the Trainmore website</a>
-</div>
 
 </div>
 

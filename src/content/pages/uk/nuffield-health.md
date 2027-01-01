@@ -1,5 +1,5 @@
 ---
-title: "Nuffield Health: gyms with pools, contracts and cancelling in the UK"
+title: "Nuffield Health: gyms with pools and contracts in the UK"
 seoTitle: "Nuffield Health gym: membership, cancelling and freezing"
 path: "/uk/nuffield-health/"
 description: "Nuffield Health gyms in the UK: over 100 Fitness & Wellbeing gyms, many with a pool, monthly or 12-month payment, a month's notice and freezing."
@@ -197,5 +197,4 @@ Yes, some Nuffield Health gyms are on ClassPass, such as Bromley and Chislehurst
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.nuffieldhealth.com/gyms">Visit the Nuffield Health website</a>
 </div>

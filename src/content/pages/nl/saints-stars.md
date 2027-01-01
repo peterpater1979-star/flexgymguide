@@ -137,5 +137,4 @@ Er is geen gratis proefperiode. Nieuwe klanten kunnen wel 3 lessen voor € 30 k
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/amsterdam/">Sporten in Amsterdam</a>
-<a class="knop knop-rand" href="https://www.saints-stars.com/nl">Naar de website van Saints & Stars</a>
 </div>

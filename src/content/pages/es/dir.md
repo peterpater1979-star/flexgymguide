@@ -298,7 +298,3 @@ Puedes volver a darte de alta a los 3 meses. DiR explica que seguir siendo socio
 En algunos clubes, sí. ClassPass tiene, por ejemplo, DiR Esportiu Rocafort (Barcelona), con clases como Hiit Fury, Body Pump, Bootcamp y Zumba (algunas Exprés de 30 minutos), y DiR Metasports Polinyà. Mira en la app de ClassPass qué clases hay y a qué horas: la oferta cambia.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.dir.cat/es/">Ir a la web de DiR</a>
-</div>

@@ -1,5 +1,5 @@
 ---
-import { render, type CollectionEntry } from 'astro:content';
+import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Advertentiemelding from './Advertentiemelding.astro';
 import Kruimelpad from './Kruimelpad.astro';
@@ -22,6 +22,16 @@ const zoekAttr = zoek ? { 'data-pagefind-body': '' } : {};
 const groep = d.noindex ? [] : await hreflangGroep(d.path);
 const alternates = groep.length > 1
   ? [...groep.map((x) => ({ hreflang: hreflang(x.lang, x.land), href: x.path })), ...(groep.some((x) => x.path === '/') ? [{ hreflang: 'x-default', href: '/' }] : [])]
+  : [];
+// Taalwisselaar in de kop: alleen als dezelfde pagina in dezelfde landmap ook in een andere taal bestaat (bijv. DE | EN).
+const taalNaam: Record<string, string> = { nl: 'NL', de: 'DE', en: 'EN', fr: 'FR', es: 'ES', pt: 'PT' };
+// Ook pagina's met noindex (die niet in hreflang zitten) die via `vertaling` aan deze pagina hangen, zodat bezoekers ze wel vinden.
+const via = (await getCollection('pages', (p) => !p.data.draft)).map((p) => p.data).filter((p) => p.vertaling === d.path || (d.vertaling && d.vertaling === p.path));
+const kandidaten = [...groep, ...via.filter((p) => !groep.some((g) => g.path === p.path))];
+const anderen = kandidaten.filter((x) => x.path !== d.path && x.lang !== d.lang && x.land === d.land && x.lang in taalNaam);
+const wissel = anderen.length
+  ? [{ lang: d.lang, label: taalNaam[d.lang] ?? d.lang.toUpperCase(), href: d.path, huidig: true }, ...anderen.map((x) => ({ lang: x.lang, label: taalNaam[x.lang], href: x.path, huidig: false }))]
+      .sort((a, b) => Number(a.lang === 'en') - Number(b.lang === 'en'))
   : [];
 // Structured data: website en organisatie op de homepage, artikel met datum op gidsen en aanbiederpagina's.
 const url = new URL(d.path, 'https://flexgymguide.com').href;
@@ -60,8 +70,8 @@ let kopFoto: { src: string; pos: string; credit: string } | null = null;
 }
 const fmt = (date: Date) => new Intl.DateTimeFormat(d.lang === 'en' ? 'en-GB' : d.lang, { dateStyle: 'long' }).format(date);
 ---
-<Base title={d.title} seoTitle={d.seoTitle} description={d.description} lang={d.lang} land={d.land} noindex={d.noindex} alternates={alternates} jsonld={jsonld} locale={ogLocale(d.lang, d.land)}>
-  <div class={kopFoto ? (d.kopMobiel ? 'kop kop-foto kop-mobiel' : 'kop kop-foto') : 'kop'}>
+<Base title={d.title} seoTitle={d.seoTitle} description={d.description} lang={d.lang} land={d.land} noindex={d.noindex} alternates={alternates} wissel={wissel} jsonld={jsonld} locale={ogLocale(d.lang, d.land)}>
+  <div class={kopFoto ? (d.kopMobiel ? 'kop kop-foto kop-mobiel' : 'kop kop-foto') + (d.kopSterk ? ' kop-sterk' : '') : 'kop'}>
     {kopFoto && (
       <picture class="kop-beeld" aria-hidden="true">
         {!d.kopMobiel && <source media="(min-width: 641px)" srcset={kopFoto.src} />}

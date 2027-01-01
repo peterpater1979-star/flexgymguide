@@ -29,6 +29,7 @@ main { padding-top: 0; }
 .prose h3 { font-size: 1.15rem; font-weight: 600; margin: 1.5rem 0 .5rem; }
 .prose > p, .prose > ul, .prose > ol { max-width: 72ch; }
 .prose li { margin: .25rem 0; }
+.prose p, .prose li { overflow-wrap: break-word; }
 .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; font-weight: 600; color: var(--muted); margin: 0; }
 .klein { font-size: .88rem; color: var(--muted); }
 .commissie { font-size: .75rem; line-height: 1.45; opacity: .75; }
@@ -96,7 +97,13 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
   .kop-foto .melding, .kop-foto .kruimel, .kop-foto .meta, .kop-foto .terug, .kop-credit { text-shadow: 0 0 2px var(--surface), 0 0 4px var(--surface), 0 0 8px var(--surface); }
   .kop-foto + article .kop-banner { display: none; }
   .kop-foto + article .kop-terug { display: block; }
+  /* Komt de kopfoto verderop terug (met credit), dan staat de credit alleen daar en niet ook nog in de kopzone (Peter, 1-1-2027). */
+  .kop-foto:has(+ article .kop-terug .fotocredit) .kop-credit { display: none; }
 }
+/* Sterkere kopzonefoto (kopSterk: true, Peter 1-1: Rotterdam) */
+.kop-sterk .kop-beeld { opacity: .7; }
+.kop-sterk .kop-beeld img { filter: contrast(1.1) saturate(1.15); }
+@media (max-width: 640px) { .kop-sterk.kop-mobiel .kop-beeld { opacity: .8; } .kop-sterk.kop-mobiel .kop-beeld img { filter: contrast(1.1) saturate(1.15); } }
 /* Mobiel, alleen op pagina's met kopMobiel: true (nu /nl/amsterdam/, Peter 31-12): foto over de hele kopzone, de banner in de tekst verdwijnt; knop van de keuzehulp alleen een rand, zodat je de foto ziet. */
 @media (max-width: 640px) {
   .kop-mobiel { position: relative; overflow: hidden; isolation: isolate; }
@@ -446,6 +453,7 @@ form button { margin-top: 1rem; font: inherit; cursor: pointer; }
 .sportfotos img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; }
 .sportfotos figcaption { margin-top: .3rem; font-size: .9rem; font-weight: 600; }
 @media (max-width: 640px) { .sportfotos { grid-template-columns: repeat(2, 1fr); } }
+.sportfotos.twee { grid-template-columns: repeat(2, 1fr); }
 /* Fotocredit klein in de foto, rechtsonder */
 .fotobanner:has(.fotocredit), .sportfoto-beeld { position: relative; }
 .sportfoto-beeld { display: block; }

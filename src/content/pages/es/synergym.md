@@ -188,7 +188,3 @@ El día de la apertura. Al apuntarte en la preapertura dejas una tarjeta, pero n
 En el Área de socios: abre Mi cuenta, Cambio de instalación/cuota y Cambio de instalación. Elige el club, la cuota y la fecha en que empieza el cambio, y confirma. Mira bien la cuota, porque el precio depende del club.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://synergym.es/">Ir a la web de Synergym</a>
-</div>

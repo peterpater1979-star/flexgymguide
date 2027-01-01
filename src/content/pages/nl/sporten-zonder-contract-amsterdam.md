@@ -123,5 +123,4 @@ Ja. Veel mensen trainen in de gym bij een sportschool en doen af en toe een les 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/amsterdam/">Flexibel sporten in Amsterdam</a>
 <a class="knop knop-rand" href="/nl/sporten-zonder-contract/">Zonder contract in Nederland</a>
-<a class="knop knop-rand" href="/nl/gyms-without-contract-amsterdam/">In English</a>
 </div>

@@ -84,5 +84,4 @@ Ja. Veel mensen trainen in de gym bij een sportschool en doen af en toe een les 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/eindhoven/">Flexibel sporten in Eindhoven</a>
 <a class="knop knop-rand" href="/nl/sporten-zonder-contract/">Zonder contract in Nederland</a>
-<a class="knop knop-rand" href="/nl/gyms-without-contract-eindhoven/">In English</a>
 </div>

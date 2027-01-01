@@ -27,7 +27,7 @@ VivaGym es una cadena de gimnasios española con más de 240 clubes en España y
 | **Menores de 26** | 2 € de descuento al mes (ONE Student) |
 | **En el extranjero** | <span class="ja" aria-hidden="true">✓</span> Con PRIME también en Portugal |
 
-<p class="klein">Precios del club Madrid Príncipe de Vergara (diciembre de 2026). Pueden variar según el club. Fuente: <a href="https://www.vivagym.com/es-es/cuotas/">vivagym.com</a> y sus <a href="https://www.vivagym.com/es-es/preguntas-frecuentes/">preguntas frecuentes</a> (diciembre de 2026). Comprueba siempre la información actual con VivaGym.</p>
+<p class="klein">Precios del club Madrid Príncipe de Vergara (diciembre de 2026). Pueden variar según el club. Comprueba siempre la información actual con VivaGym.</p>
 
 <div class="knoppen">
 <a class="knop knop-rand" href="https://www.vivagym.com/es-es/">Ir a la web de VivaGym</a>
@@ -200,7 +200,3 @@ Sí, en el área de clientes. Si subes de cuota, pagas la diferencia en ese mome
 En el área de clientes: entra en Mi perfil, abre Documentos y elige Facturas.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.vivagym.com/es-es/">Ir a la web de VivaGym</a>
-</div>

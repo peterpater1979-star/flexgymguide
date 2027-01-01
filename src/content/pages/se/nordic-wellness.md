@@ -33,6 +33,5 @@ Nordic Wellness är en svensk gymkedja med över 400 klubbar, från norr till s�
 Tränar du tre gånger i veckan eller mer på samma ställe? Då är ett gymkort ofta billigast. Vill du byta mellan yoga, pilates, boxning och spinning i olika studior, eller tränar du en till tre gånger i veckan? Då passar ClassPass ofta bättre. Läs [Träningspass eller gym?](/se/traningspass-eller-gym/)
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.nordicwellness.se/">Gå till webbplatsen för Nordic Wellness</a>
 <a class="knop knop-rand" href="/se/classpass/">Allt om ClassPass</a>
 </div>

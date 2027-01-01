@@ -202,6 +202,5 @@ Oui, mais seulement pendant ta séance. Tu le vides avant de partir, et mieux va
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.vitaliberte.fr/salles-de-sport/">Voir le site de Vita Liberté</a>
 <a class="knop knop-rand" href="/fr/">Le sport en France</a>
 </div>

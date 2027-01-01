@@ -164,6 +164,5 @@ Oui, ton abonnement te donne accès à tous les clubs du réseau.
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://libertygym.fr/clubs/">Voir le site de Liberty Gym</a>
 <a class="knop knop-rand" href="/fr/">Le sport en France</a>
 </div>

@@ -135,7 +135,3 @@ Nein, nur in dem Land, in dem du die Mitgliedschaft gekauft hast. myClubs gibt e
 - [Wien](/at/wien/)
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.myclubs.com/at/de/prices/">Aktuelle Preise auf myclubs.com</a>
-</div>

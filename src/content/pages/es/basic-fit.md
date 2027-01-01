@@ -228,7 +228,3 @@ Si el cierre es temporal, puedes ir a otro club o congelar tu cuota. Si cierra p
 Durante el primer año, no. Después Basic-Fit puede revisarlo una vez al año, según la subida del IPC.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.basic-fit.com/es-es/precios">Ir a la web de Basic-Fit</a>
-</div>
