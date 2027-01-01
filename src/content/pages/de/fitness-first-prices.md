@@ -17,15 +17,7 @@ Fitness First is a large gym chain with 218 clubs in Germany and 12 in Austria. 
 
 <p class="klein"><a href="/de/fitness-first/">Deutsch</a></p>
 
-| On this page | What you'll find |
-| --- | --- |
-| [RED or BLACK](#membership) | The two memberships and what's included |
-| [Prices](#prices) | Weekly prices by contract length, start fee and extras |
-| [What you pay in a year](#year) | First-year cost and when a longer contract pays off |
-| [What suits you?](#choose) | Which option fits whom |
-| [Classes and facilities](#classes) | Wellness, pool and class offer |
-| [Student discount](#students) | Rate for students and trainees up to 25 |
-| [Free trial](#trial) | Try it for free |
+<nav aria-label="On this page" style="display:inline-block;min-width:16rem;max-width:100%;border:1px solid #c9c9c9;border-radius:4px;background:#f8f8f8;padding:.6rem 1rem;margin:0 0 1.5rem"><strong style="font-size:1.15rem">On this page</strong><ol style="margin:.4rem 0 0;padding-left:1.4rem"><li><a href="#membership">RED or BLACK</a></li><li><a href="#prices">Prices</a></li><li><a href="#year">What you pay in a year</a></li><li><a href="#choose">What suits you?</a></li><li><a href="#classes">Classes and facilities</a></li><li><a href="#students">Student discount</a></li><li><a href="#trial">Free trial</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></nav>
 
 <h2 id="short">In short</h2>
 
@@ -173,7 +165,7 @@ Not sure yet? Book a free trial session online, valid in all Fitness First clubs
 
 </div>
 
-## Frequently asked questions
+<h2 id="faq">Frequently asked questions</h2>
 
 <details open>
 <summary>How much is Fitness First per month?</summary>

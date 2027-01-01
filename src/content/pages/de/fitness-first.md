@@ -19,15 +19,7 @@ In der Servicestudie des Deutschen Instituts für Service-Qualität (DISQ) im Au
 
 <p class="klein"><a href="/de/fitness-first-prices/">In English</a></p>
 
-| Auf dieser Seite | Das findest du |
-| --- | --- |
-| [Mitgliedschaft](#mitgliedschaft) | RED oder BLACK, Preise pro Woche, Laufzeit und Extras |
-| [Was du in einem Jahr zahlst](#jahr) | Kosten im ersten Jahr und ab wann sich eine längere Laufzeit lohnt |
-| [Was passt zu dir?](#wahl) | Welche Variante zu wem passt |
-| [Ausstattung](#ausstattung) und [Kurse](#kurse) | Geräte, Wellness, Pool und Kursangebot |
-| [Studentenrabatt](#studenten) | Tarif für Studierende, Schüler:innen und Azubis bis 25 |
-| [Fitness First in deiner Stadt](#staedte) | Clubs nach Stadt |
-| [Probetraining](#probetraining) | Kostenlos ausprobieren |
+<nav aria-label="Auf dieser Seite" style="display:inline-block;min-width:16rem;max-width:100%;border:1px solid #c9c9c9;border-radius:4px;background:#f8f8f8;padding:.6rem 1rem;margin:0 0 1.5rem"><strong style="font-size:1.15rem">Auf dieser Seite</strong><ol style="margin:.4rem 0 0;padding-left:1.4rem"><li><a href="#mitgliedschaft">Mitgliedschaft und Preise</a></li><li><a href="#jahr">Was du in einem Jahr zahlst</a></li><li><a href="#wahl">Was passt zu dir?</a></li><li><a href="#ausstattung">Ausstattung und Kurse</a></li><li><a href="#studenten">Studentenrabatt</a></li><li><a href="#staedte">Fitness First in deiner Stadt</a></li><li><a href="#probetraining">Probetraining</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li></ol></nav>
 
 <h2 id="kurz">Kurz und knapp</h2>
 
@@ -366,7 +358,7 @@ Noch unsicher? Buch online ein kostenloses Probetraining, einlösbar in allen Fi
 
 </div>
 
-## Häufige Fragen
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
 
 <details open>
 <summary>Was kostet Fitness First im Monat?</summary>
