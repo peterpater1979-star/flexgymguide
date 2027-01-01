@@ -1,5 +1,5 @@
 ---
-title: "Fitness First Germany: clubs, prices, trial session and cancelling"
+title: "Fitness First Germany: clubs, membership, prices and free trial"
 seoTitle: "Fitness First Germany prices: RED and BLACK, contract, cancelling"
 path: "/de/fitness-first-prices/"
 vertaling: "/de/fitness-first/"
@@ -16,6 +16,16 @@ kicker: "Gym chain"
 Fitness First is a large gym chain with 218 clubs in Germany and 12 in Austria. The former brands FIT ONE and Smile X are now part of Fitness First too. With a membership you use the machines, join classes and use the wellness area. Fitness First itself mentions premium equipment from EGYM, Life Fitness and Matrix; what exactly is in your club can differ. You can try a session for free before you commit. This is a short English guide; the full German page is [Fitness First (Deutsch)](/de/fitness-first/), which also lists the clubs per city.
 
 <p class="klein"><a href="/de/fitness-first/">Deutsch</a></p>
+
+| On this page | What you'll find |
+| --- | --- |
+| [RED or BLACK](#membership) | The two memberships and what's included |
+| [Prices](#prices) | Weekly prices by contract length, start fee and extras |
+| [What you pay in a year](#year) | First-year cost and when a longer contract pays off |
+| [What suits you?](#choose) | Which option fits whom |
+| [Classes and facilities](#classes) | Wellness, pool and class offer |
+| [Student discount](#students) | Rate for students and trainees up to 25 |
+| [Free trial](#trial) | Try it for free |
 
 <h2 id="short">In short</h2>
 
@@ -149,7 +159,7 @@ Everything about it is in [Cancelling Fitness First in Germany](/de/cancel-fitne
 
 </div>
 
-<div class="aanbieder">
+<div class="aanbieder" id="trial">
 
 <p class="kicker">Try it</p>
 

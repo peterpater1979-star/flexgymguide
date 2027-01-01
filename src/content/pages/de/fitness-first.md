@@ -1,5 +1,5 @@
 ---
-title: "Fitness First: Clubs, Mitgliedschaft, Probetraining und Kündigung"
+title: "Fitness First: Clubs, Mitgliedschaft, Preise und Probetraining"
 seoTitle: "Fitness First Preise: RED und BLACK, Laufzeit, Kündigung"
 path: "/de/fitness-first/"
 description: "Fitness First Preise: was RED und BLACK pro Woche und im Jahr kosten, Startgebühr, Laufzeit 24, 12 oder 1 Monat, Studentenrabatt und Kündigung."
@@ -18,6 +18,16 @@ Fitness First ist eine große Fitnessstudiokette mit 218 Clubs in Deutschland un
 In der Servicestudie des Deutschen Instituts für Service-Qualität (DISQ) im Auftrag von ntv, veröffentlicht im Januar 2026, belegte Fitness First Rang 2 von 7 getesteten Ketten mit dem Urteil „sehr gut“. Laut DISQ hatte Fitness First dabei das beste Ergebnis bei Trainingsbedingungen und Angebot. Grundlage waren 63 verdeckte Tests vor Ort.
 
 <p class="klein"><a href="/de/fitness-first-prices/">In English</a></p>
+
+| Auf dieser Seite | Das findest du |
+| --- | --- |
+| [Mitgliedschaft](#mitgliedschaft) | RED oder BLACK, Preise pro Woche, Laufzeit und Extras |
+| [Was du in einem Jahr zahlst](#jahr) | Kosten im ersten Jahr und ab wann sich eine längere Laufzeit lohnt |
+| [Was passt zu dir?](#wahl) | Welche Variante zu wem passt |
+| [Ausstattung](#ausstattung) und [Kurse](#kurse) | Geräte, Wellness, Pool und Kursangebot |
+| [Studentenrabatt](#studenten) | Tarif für Studierende, Schüler:innen und Azubis bis 25 |
+| [Fitness First in deiner Stadt](#staedte) | Clubs nach Stadt |
+| [Probetraining](#probetraining) | Kostenlos ausprobieren |
 
 <h2 id="kurz">Kurz und knapp</h2>
 
@@ -335,7 +345,7 @@ Alles dazu in [Fitness First kündigen](/de/fitness-first-kuendigen/).
 
 <div class="met-banner">
 
-<div class="aanbieder">
+<div class="aanbieder" id="probetraining">
 
 <p class="kicker">Ausprobieren</p>
 
