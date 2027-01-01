@@ -17,10 +17,6 @@ kicker: "Træningspas"
 
 ClassPass er et træningspas: Du betaler et månedligt beløb og får credits til gengæld. Dem bruger du på hold og fitnessbesøg i partnerstudier og fitnesscentre. Så er du ikke bundet til ét sted eller én sportsgren.
 
-<div class="knoppen">
-<a class="knop" href="https://classpass.com/">Se ClassPass</a>
-</div>
-
 <h2 id="kort">Kort fortalt</h2>
 
 | | ClassPass |

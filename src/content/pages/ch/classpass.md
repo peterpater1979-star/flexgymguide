@@ -16,10 +16,6 @@ noindex: google
 
 ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür Credits. Die löst du für Kurse und Gym-Besuche in Partnerstudios und Fitnessstudios ein. So bist du nicht an einen Ort oder eine Sportart gebunden.
 
-<div class="knoppen">
-<a class="knop" href="https://classpass.com/">ClassPass ansehen</a>
-</div>
-
 <h2 id="kurz">Kurz gesagt</h2>
 
 | | ClassPass |

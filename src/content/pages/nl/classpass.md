@@ -17,10 +17,6 @@ ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credi
 
 <p class="klein"><a href="/nl/classpass-membership/">In English</a></p>
 
-<div class="knoppen">
-<a class="knop" href="https://classpass.com/">Probeer ClassPass gratis</a>
-</div>
-
 <h2 id="kort">In het kort</h2>
 
 | | ClassPass |

@@ -17,10 +17,6 @@ kicker: "Treenipassi"
 
 ClassPass on treenipassi: maksat kuukausimaksun ja saat sen vastineeksi krediittejä. Niillä varaat tunteja ja kuntosalikäyntejä yhteistyöstudioissa ja -kuntosaleilla. Näin et ole sidottu yhteen paikkaan tai lajiin.
 
-<div class="knoppen">
-<a class="knop" href="https://classpass.com/">Tutustu ClassPassiin</a>
-</div>
-
 <h2 id="kort">Lyhyesti</h2>
 
 | | ClassPass |

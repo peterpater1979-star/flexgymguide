@@ -14,10 +14,6 @@ kicker: "Fitness pass"
 
 ClassPass is a fitness pass: you pay a monthly fee and get credits in return. You use them for classes and gym visits at partner studios and gyms. That way you're not tied to one place or one sport.
 
-<div class="knoppen">
-<a class="knop" href="https://classpass.com/">View ClassPass</a>
-</div>
-
 <h2 id="in-short">In short</h2>
 
 | | ClassPass |

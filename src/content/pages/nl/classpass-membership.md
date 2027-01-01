@@ -17,10 +17,6 @@ ClassPass is a sports pass: you pay one monthly fee and get credits. You spend t
 
 <p class="klein"><a href="/nl/classpass/">Nederlands</a></p>
 
-<div class="knoppen">
-<a class="knop" href="https://classpass.com/">Try ClassPass for free</a>
-</div>
-
 <h2 id="short">In short</h2>
 
 | | ClassPass in the Netherlands |
