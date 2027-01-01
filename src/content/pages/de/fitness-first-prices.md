@@ -56,7 +56,7 @@ In Berlin, for example, Gendarmenmarkt, Steglitz and Zehlendorfer Welle are BLAC
 
 <h2 id="prices">Prices</h2>
 
-Fitness First charges per week. An example: at the BLACK club Berlin Gendarmenmarkt a membership cost this per week in November 2026:
+Fitness First charges per week. An example: at the BLACK club Berlin Gendarmenmarkt a membership cost this per week in January 2027:
 
 | Contract | BLACK Gendarmenmarkt | Students up to 25 |
 | --- | --- | --- |

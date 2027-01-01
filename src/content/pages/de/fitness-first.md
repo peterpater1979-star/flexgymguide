@@ -54,7 +54,7 @@ In Berlin sind zum Beispiel Gendarmenmarkt, Steglitz und Zehlendorfer Welle BLAC
 
 <h3 id="preise">Preise</h3>
 
-Fitness First rechnet pro Woche ab. Der Preis hängt vom Club (RED oder BLACK), von der Variante und von der Laufzeit ab. Ein Beispiel: Im BLACK-Club Berlin Gendarmenmarkt kostete eine Mitgliedschaft im November 2026 pro Woche:
+Fitness First rechnet pro Woche ab. Der Preis hängt vom Club (RED oder BLACK), von der Variante und von der Laufzeit ab. Ein Beispiel: Im BLACK-Club Berlin Gendarmenmarkt kostete eine Mitgliedschaft im Januar 2027 pro Woche:
 
 | Laufzeit | BLACK Gendarmenmarkt | Studierende bis 25 |
 | --- | --- | --- |
