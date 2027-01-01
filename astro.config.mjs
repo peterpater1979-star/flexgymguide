@@ -192,8 +192,13 @@ function inhoudsopgave() {
   const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const tekst = (n) => (n.type === 'text' ? n.value : (n.children ?? []).map(tekst).join(''));
   return (tree, file) => {
-    const lang = file?.data?.astro?.frontmatter?.lang;
+    const fm = file?.data?.astro?.frontmatter ?? {};
+    const lang = fm.lang;
     if (!TITEL[lang]) return;
+    // Peter (1-1-2027): niet op landpagina's en stadspagina's; zonder-contract-overzichten per stad wel.
+    if (/^\/([a-z]{2}\/)?$/.test(fm.path ?? '')) return;
+    if (/^(Guía de ciudad|Guide ville|Stadtguide|Stadsgids|Guia da cidade|City guide)/.test(fm.kicker ?? '')
+      && !/(sin-permanencia|sans-engagement|ohne-vertrag|zonder-contract|sem-fidelizacao|without-contract)/.test(fm.path ?? '')) return;
     const kids = tree.children ?? [];
     const koppen = [];
     kids.forEach((n, k) => {
