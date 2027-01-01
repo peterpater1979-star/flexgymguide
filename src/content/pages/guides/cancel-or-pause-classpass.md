@@ -108,3 +108,14 @@ Yes. You can reactivate your membership in your account later. You then start ag
 <a class="knop knop-rand" href="/guides/how-classpass-works/">How ClassPass works</a>
 <a class="knop knop-rand" href="/guides/classpass-free-trial/">ClassPass free trial</a>
 </div>
+
+## ClassPass in your country
+
+Want to see prices, the free trial and studios for a specific country? These pages are in English:
+
+- [ClassPass in Germany](/de/classpass-membership/)
+- [ClassPass in France](/fr/classpass-membership/)
+- [ClassPass in Spain](/es/classpass-membership/)
+- [ClassPass in the Netherlands](/nl/classpass-membership/)
+- [ClassPass in the UK](/uk/classpass/)
+- [ClassPass in Ireland](/ie/classpass/)

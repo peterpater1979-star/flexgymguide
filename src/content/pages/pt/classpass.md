@@ -16,7 +16,7 @@ kicker: "Passe desportivo"
 O ClassPass é um passe desportivo: pagas uma mensalidade e recebes créditos. Usas esses créditos em aulas e sessões nos estúdios e ginásios parceiros. Assim não ficas preso a um só sítio nem a um só desporto.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-pt/?subId1=fgg-pt-classpass">Ver o ClassPass</a>
+<a class="knop" href="https://classpass.com/">Ver o ClassPass</a>
 </div>
 
 <h2 id="resumo">Em resumo</h2>
@@ -120,7 +120,7 @@ A tua subscrição também funciona fora de Portugal, em mais de 2.500 cidades d
 Vê que estúdios e ginásios participam perto de ti e quanto custam os planos em Portugal.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-pt/?subId1=fgg-pt-classpass">Ver o ClassPass</a>
+<a class="knop" href="https://classpass.com/">Ver o ClassPass</a>
 </div>
 
 </div>

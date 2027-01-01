@@ -16,7 +16,7 @@ noindex: google
 ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credits. Die wissel je in voor lessen en gymbezoeken bij aangesloten studio's en sportscholen. Je zit dus niet vast aan één locatie of één sport.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-be/?subId1=fgg-be-classpass">Bekijk ClassPass</a>
+<a class="knop" href="https://classpass.com/">Bekijk ClassPass</a>
 </div>
 
 <h2 id="kort">In het kort</h2>
@@ -121,7 +121,7 @@ Je abonnement werkt ook buiten België, in meer dan 2.500 steden in 31 landen. O
 Kijk welke studio's en gyms bij jou in de buurt meedoen en wat de abonnementen in België kosten.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-be/?subId1=fgg-be-classpass">Bekijk ClassPass</a>
+<a class="knop" href="https://classpass.com/">Bekijk ClassPass</a>
 </div>
 
 </div>

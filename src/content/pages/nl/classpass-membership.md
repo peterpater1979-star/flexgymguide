@@ -36,12 +36,7 @@ ClassPass is a sports pass: you pay one monthly fee and get credits. You spend t
 
 <h2 id="how">How it works</h2>
 
-1. You choose a plan with a fixed number of credits per month.
-2. In the app or on the website you look for a class or gym near you.
-3. You book with your credits. You see how many credits a class costs before you book.
-4. Each month you get new credits. Unused credits roll over up to the number of credits in your plan; anything above that expires.
-
-For a full explanation see [How ClassPass works](/guides/how-classpass-works/) and [ClassPass credits explained](/guides/classpass-credits/).
+You choose a plan with a fixed number of credits per month and book classes and gym visits with them. Unused credits roll over up to the number of credits in your plan. For the full explanation see [How ClassPass works](/guides/how-classpass-works/), [ClassPass credits explained](/guides/classpass-credits/) and [how to cancel or pause ClassPass](/guides/cancel-or-pause-classpass/).
 
 <p>A few examples of what you can book with ClassPass:</p>
 
@@ -125,8 +120,6 @@ Try ClassPass for free first. If you cancel during the free trial, you pay nothi
 <a class="knop" href="https://classpass.com/">Try ClassPass for free</a>
 </div>
 
-<p class="klein">Cancel any time before your renewal date</p>
-
 </div>
 
 ## Frequently asked questions
@@ -135,27 +128,6 @@ Try ClassPass for free first. If you cancel during the free trial, you pay nothi
 <summary>How much does ClassPass cost in the Netherlands?</summary>
 
 In Amsterdam the standard plan costs €69 a month for 47 credits. There are also plans of €19 (11 credits), €45 (30), €99 (68), €115 (80) and €199 (140) a month (December 2026). There is no joining fee.
-
-</details>
-
-<details>
-<summary>Can I cancel ClassPass at any time?</summary>
-
-Yes. ClassPass has no notice period: cancel before your next renewal date and you do not pay for another month. With a paid plan you can keep using it until the end of that month, and remaining credits then expire. If you cancel during the free trial, your access stops right away. For the steps, see [cancel or pause ClassPass](/guides/cancel-or-pause-classpass/).
-
-</details>
-
-<details>
-<summary>What happens to credits I do not use?</summary>
-
-Unused credits roll over to the next month, up to the number of credits in your plan. You cannot build up a larger balance: anything above that expires.
-
-</details>
-
-<details>
-<summary>Does the free trial renew automatically?</summary>
-
-Yes. After the trial you move to a monthly plan unless you cancel before the trial ends. ClassPass sends you a reminder by email. More in [the ClassPass free trial explained](/guides/classpass-free-trial/).
 
 </details>
 

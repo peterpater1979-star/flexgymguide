@@ -16,7 +16,7 @@ kicker: "Provider: fitness pass"
 ClassPass is a fitness pass: you pay one monthly fee and get credits in return. You spend them on classes and gym visits at studios and gyms that partner with ClassPass. So you are not tied to one place or one type of workout.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-uk/?epi=fgg-uk-classpass">Try ClassPass for free</a>
+<a class="knop" href="https://classpass.com/">Try ClassPass for free</a>
 </div>
 
 <h2 id="summary">In short</h2>
@@ -165,7 +165,7 @@ Your plan also works outside the UK, in more than 2,500 cities in 31 countries. 
 With the free trial you can test ClassPass first.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-uk/?epi=fgg-uk-classpass">Try ClassPass for free</a>
+<a class="knop" href="https://classpass.com/">Try ClassPass for free</a>
 </div>
 
 <p class="klein">Cancel any time after the trial</p>

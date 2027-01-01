@@ -255,3 +255,14 @@ You're never locked in: you can change or cancel your plan at any time ([how to 
 We'll take you to the ClassPass offer for your country.
 
 [Start your free trial](/go/classpass/?epi=fgg-guides-how-classpass-works&subId1=fgg-guides-how-classpass-works)
+
+## ClassPass in your country
+
+Want to see prices, the free trial and studios for a specific country? These pages are in English:
+
+- [ClassPass in Germany](/de/classpass-membership/)
+- [ClassPass in France](/fr/classpass-membership/)
+- [ClassPass in Spain](/es/classpass-membership/)
+- [ClassPass in the Netherlands](/nl/classpass-membership/)
+- [ClassPass in the UK](/uk/classpass/)
+- [ClassPass in Ireland](/ie/classpass/)

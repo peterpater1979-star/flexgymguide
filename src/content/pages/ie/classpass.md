@@ -15,7 +15,7 @@ kicker: "Fitness pass"
 ClassPass is a fitness pass: you pay a monthly fee and get credits in return. You use them for classes and gym visits at partner studios and gyms. That way you're not tied to one place or one sport.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-ie/?subId1=fgg-ie-classpass">View ClassPass</a>
+<a class="knop" href="https://classpass.com/">View ClassPass</a>
 </div>
 
 <h2 id="in-short">In short</h2>
@@ -102,7 +102,7 @@ Your plan also works outside Ireland, in more than 2,500 cities in 31 countries.
 See which studios and gyms near you take part and what the plans cost in Ireland.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-ie/?subId1=fgg-ie-classpass">View ClassPass</a>
+<a class="knop" href="https://classpass.com/">View ClassPass</a>
 </div>
 
 </div>

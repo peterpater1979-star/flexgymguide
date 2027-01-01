@@ -18,7 +18,7 @@ kicker: "Træningspas"
 ClassPass er et træningspas: Du betaler et månedligt beløb og får credits til gengæld. Dem bruger du på hold og fitnessbesøg i partnerstudier og fitnesscentre. Så er du ikke bundet til ét sted eller én sportsgren.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-dk/?subId1=fgg-dk-classpass">Se ClassPass</a>
+<a class="knop" href="https://classpass.com/">Se ClassPass</a>
 </div>
 
 <h2 id="kort">Kort fortalt</h2>
@@ -103,7 +103,7 @@ Dit abonnement virker også uden for Danmark, i over 2.500 byer i 31 lande. På 
 Se, hvilke studier og fitnesscentre i nærheden der er med, og hvad abonnementerne koster i Danmark.
 
 <div class="knoppen">
-<a class="knop knop-affiliate" href="/go/classpass-dk/?subId1=fgg-dk-classpass">Se ClassPass</a>
+<a class="knop" href="https://classpass.com/">Se ClassPass</a>
 </div>
 
 </div>

@@ -36,12 +36,7 @@ ClassPass is a sports pass: you pay one monthly fee and get credits. You spend t
 
 <h2 id="how">How it works</h2>
 
-1. You choose a plan with a fixed number of credits per month.
-2. In the app or on the website you look for a class or gym near you.
-3. You book with your credits. You see how many credits a class costs before you book.
-4. Each month you get new credits. Unused credits roll over up to the number of credits in your plan; anything above that expires.
-
-For a full explanation see [How ClassPass works](/guides/how-classpass-works/) and [ClassPass credits explained](/guides/classpass-credits/).
+You choose a plan with a fixed number of credits per month and book classes and gym visits with them. Unused credits roll over up to the number of credits in your plan. For the full explanation see [How ClassPass works](/guides/how-classpass-works/), [ClassPass credits explained](/guides/classpass-credits/) and [how to cancel or pause ClassPass](/guides/cancel-or-pause-classpass/).
 
 <p>A few examples of what you can book with ClassPass:</p>
 
@@ -118,8 +113,6 @@ New to ClassPass? In Spain you currently start with a free month and 10 workouts
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-classpass-en-trial">Try 1 month free with 10 workouts</a>
 </div>
 
-<p class="klein">Cancel any time before your renewal date</p>
-
 </div>
 
 ## Frequently asked questions
@@ -128,27 +121,6 @@ New to ClassPass? In Spain you currently start with a free month and 10 workouts
 <summary>How much does ClassPass cost in Spain?</summary>
 
 It depends on your city and the number of credits per month. In Madrid and Barcelona the standard plan is €59 for 37 credits; in Valencia and Murcia it is €49 for 30 credits. Plans run from €19 to €199.
-
-</details>
-
-<details>
-<summary>Can I cancel ClassPass at any time?</summary>
-
-Yes. Cancel before your next renewal date and you do not pay for the next month. For the steps, see [cancel or pause ClassPass](/guides/cancel-or-pause-classpass/).
-
-</details>
-
-<details>
-<summary>What happens to credits I do not use?</summary>
-
-Unused credits roll over to the next month, up to the number of credits in your plan. You cannot build up a larger balance: anything above that expires.
-
-</details>
-
-<details>
-<summary>Does the free trial renew automatically?</summary>
-
-Yes. After the trial you move to a monthly plan unless you cancel before the trial ends. ClassPass sends you a reminder by email. More in [the ClassPass free trial explained](/guides/classpass-free-trial/).
 
 </details>
 
