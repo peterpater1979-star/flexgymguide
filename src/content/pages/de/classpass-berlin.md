@@ -12,6 +12,8 @@ kicker: "Anbieter: Sportpass"
 
 Berlin hat auf ClassPass ein sehr großes Angebot, verteilt über die ganze Stadt. Hier findest du eine kleine Auswahl nach Bezirk und nach Sportart, damit du schnell siehst, was in deiner Nähe ist. Die vollständige, aktuelle Liste findest du immer direkt bei ClassPass.
 
+<p class="klein"><a href="/de/classpass-berlin-guide/">In English</a></p>
+
 <h2 id="kurz">Kurz gesagt</h2>
 
 <div class="tabel-foto">
