@@ -17,8 +17,6 @@ Fitness First is a large gym chain with 218 clubs in Germany and 12 in Austria. 
 
 <p class="klein"><a href="/de/fitness-first/">Deutsch</a></p>
 
-<nav aria-label="On this page" style="display:block;border:1px solid #c9c9c9;border-radius:4px;background:#f8f8f8;padding:.6rem 1rem;margin:0 0 1.5rem"><strong style="font-size:1.15rem">On this page</strong><ol style="margin:.4rem 0 0;padding-left:1.4rem;columns:2 16rem;column-gap:2rem"><li><a href="#membership">RED or BLACK</a></li><li><a href="#prices">Prices</a></li><li><a href="#year">What you pay in a year</a></li><li><a href="#choose">What suits you?</a></li><li><a href="#classes">Classes and facilities</a></li><li><a href="#students">Student discount</a></li><li><a href="#trial">Free trial</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></nav>
-
 <h2 id="short">In short</h2>
 
 | | Fitness First |

@@ -184,6 +184,32 @@ function eersteBanner() {
   };
 }
 
+// Vak "Op deze pagina" met links naar de h2-kopjes, automatisch op pagina's met minstens VANAF kopjes met een id.
+// Komt vlak voor de eerste h2, dus onder de inleiding. Pagefind slaat het vak over.
+function inhoudsopgave() {
+  const VANAF = 6;
+  const TITEL = { nl: 'Op deze pagina', de: 'Auf dieser Seite', fr: 'Sur cette page', es: 'En esta página', pt: 'Nesta página', en: 'On this page' };
+  const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const tekst = (n) => (n.type === 'text' ? n.value : (n.children ?? []).map(tekst).join(''));
+  return (tree, file) => {
+    const lang = file?.data?.astro?.frontmatter?.lang;
+    if (!TITEL[lang]) return;
+    const kids = tree.children ?? [];
+    const koppen = [];
+    kids.forEach((n, k) => {
+      if (n.type === 'element' && n.tagName === 'h2' && n.properties?.id) koppen.push({ k, id: String(n.properties.id), titel: tekst(n).trim() });
+      else if (n.type === 'raw') {
+        const m = n.value.match(/^\s*<h2[^>]*\sid="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/);
+        if (m) koppen.push({ k, id: m[1], titel: m[2].replace(/<[^>]+>/g, '').trim() });
+      }
+    });
+    if (koppen.length < VANAF) return;
+    const titel = TITEL[lang];
+    const li = koppen.map((c) => `<li><a href="#${c.id}">${esc(c.titel)}</a></li>`).join('');
+    kids.splice(koppen[0].k, 0, { type: 'raw', value: `<nav class="inhoud" aria-label="${titel}" data-pagefind-ignore><strong>${titel}</strong><ol>${li}</ol></nav>` });
+  };
+}
+
 export default defineConfig({
   site: 'https://flexgymguide.com',
   trailingSlash: 'always',
@@ -192,5 +218,5 @@ export default defineConfig({
     filter: (url) => !url.includes('/contact/thanks/') && !zonderIndex.has(url),
     serialize: (item) => (lastmod.has(item.url) ? { ...item, lastmod: lastmod.get(item.url) } : item),
   })],
-  markdown: { rehypePlugins: [eersteBanner, fitnessFirstActie, externeLinks, dubbeleIds, meerVragen] },
+  markdown: { rehypePlugins: [eersteBanner, fitnessFirstActie, externeLinks, dubbeleIds, meerVragen, inhoudsopgave] },
 });
