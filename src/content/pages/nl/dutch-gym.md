@@ -126,5 +126,4 @@ Op ClassPass vonden we Dutch Gym Utrecht en Dutch Gym Oost. Meer over ClassPass 
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/utrecht/">Sporten in Utrecht</a>
-<a class="knop knop-rand" href="https://dutchgym.nl/">Naar de website van Dutch Gym</a>
 </div>

@@ -192,5 +192,4 @@ Most are. A few, such as Blaze, need a Platinum membership.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.davidlloyd.co.uk/">Visit the David Lloyd website</a>
 </div>

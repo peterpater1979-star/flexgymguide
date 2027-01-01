@@ -191,5 +191,4 @@ Meestal niet. BigGym mag de prijs één keer per jaar verhogen. Je mag daarom al
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/">Sporten in Nederland</a>
-<a class="knop knop-rand" href="https://biggym.com/">Naar de website van BigGym</a>
 </div>

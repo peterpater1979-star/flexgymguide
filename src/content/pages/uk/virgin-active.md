@@ -229,5 +229,4 @@ Cancel at least 60 minutes before. If you miss three classes in 30 days, you can
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.virginactive.co.uk/">Visit the Virgin Active website</a>
 </div>

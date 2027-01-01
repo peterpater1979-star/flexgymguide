@@ -261,7 +261,3 @@ Sí, en dos casos: una enfermedad que te impida para siempre hacer deporte, con 
 Sí. Tu primera sesión es gratis y sin compromiso.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.lorangebleue.es/">Ir a la web de L’Orange bleue</a>
-</div>

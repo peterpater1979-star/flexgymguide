@@ -194,6 +194,5 @@ Met de QR-code in de Jims-app. Gebruik je liever geen telefoon, dan koop je een 
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.jims.be/">Naar de website van Jims</a>
 <a class="knop knop-rand" href="/be/classpass/">Alles over ClassPass</a>
 </div>

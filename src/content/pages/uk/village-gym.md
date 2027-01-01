@@ -220,5 +220,4 @@ Cancel at least 4 hours before. After three late cancellations or missed classes
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.villagegym.co.uk/">Visit the Village Gym website</a>
 </div>

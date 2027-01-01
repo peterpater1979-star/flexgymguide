@@ -249,7 +249,3 @@ Ja. Deine Mitgliedschaft gilt bei Partnerstudios in anderen deutschen Städten u
 - [Urban Sports Club und ClassPass: die Unterschiede](/de/urban-sports-club-und-classpass/)
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://urbansportsclub.com/de/prices/berlin?duration=monthly">Aktuelle Preise auf urbansportsclub.com</a>
-</div>

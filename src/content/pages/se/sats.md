@@ -76,6 +76,5 @@ Priset beror på var du tränar och vad som ingår. Kolla aktuellt pris och bind
 Tränar du tre gånger i veckan eller mer, på samma gym? Då är SATS ofta billigare. Vill du variera mellan yoga, pilates, boxning och spinning hos olika studior? Då passar ClassPass bättre. Läs [Träningspass eller gym?](/se/traningspass-eller-gym/)
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.sats.se/gym">Gå till webbplatsen för SATS</a>
 <a class="knop knop-rand" href="/se/classpass/">Allt om ClassPass</a>
 </div>

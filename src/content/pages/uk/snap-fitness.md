@@ -193,5 +193,4 @@ Yes, some Snap Fitness clubs are on ClassPass, such as Hove near Brighton, Dover
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.snapfitness.com/uk">Visit the Snap Fitness website</a>
 </div>

@@ -240,7 +240,3 @@ Tu peux suspendre ton abonnement avec un justificatif, à envoyer dans les 3 sem
 Oui, à partir de 16 ans, avec une autorisation parentale. Il s’enregistre avant et entre avec toi. Il te faut Premium (un ami par semaine) ou Ultimate.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.basic-fit.com/fr-fr/prix">Voir le site de Basic-Fit</a>
-</div>

@@ -66,10 +66,6 @@ Alle Tarife enthalten alle Leistungen, nur die Laufzeit und der Preis unterschei
 
 <p class="klein">Preise und Bedingungen können je nach Studio abweichen.</p>
 
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.ai-fitness.de/preise">Preise bei all inclusive Fitness</a>
-</div>
-
 <h2 id="jahr">Was du in einem Jahr zahlst</h2>
 
 | Tarif | Erstes Jahr | Dazu kommt |

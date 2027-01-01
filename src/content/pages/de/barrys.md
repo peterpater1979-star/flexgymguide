@@ -115,5 +115,4 @@ Auf ClassPass haben wir Barry's in Berlin und in Frankfurt gefunden. Mehr dazu i
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/berlin/">Training in Berlin</a>
 <a class="knop knop-rand" href="/de/frankfurt/">Training in Frankfurt</a>
-<a class="knop knop-rand" href="https://www.barrys.com/">Zur Website von Barry's</a>
 </div>

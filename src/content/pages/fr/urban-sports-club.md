@@ -206,7 +206,3 @@ Oui. Ton abonnement fonctionne dans les lieux partenaires d’autres villes fran
 - [Urban Sports Club et ClassPass : les différences](/fr/urban-sports-club-et-classpass/)
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://urbansportsclub.com/fr/prices/paris?duration=monthly">Tarifs actuels sur urbansportsclub.com</a>
-</div>

@@ -36,6 +36,5 @@ EVO Fitness er en treningskjede med sentre over hele Norge. Medlemskapet har ing
 Trener du tre ganger i uken eller mer på samme sted? Da er EVO ofte billigst. Vil du bytte mellom yoga, pilates, boksing og spinning i forskjellige studioer, eller trener du én til tre ganger i uken? Da passer ClassPass ofte bedre. Les [Treningspass eller treningssenter?](/no/treningspass-eller-treningssenter/)
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://evofitness.no/">Gå til EVO sin nettside</a>
 <a class="knop knop-rand" href="/no/classpass/">Alt om ClassPass</a>
 </div>

@@ -271,7 +271,3 @@ Según las condiciones de Fitness Park, puedes elegir: pasas tu contrato a otro 
 Solo si Fitness Park lo acepta antes por escrito. El abono es personal, así que no basta con dejarle tu acceso a un amigo o familiar.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.fitnesspark.es/">Ir a la web de Fitness Park</a>
-</div>

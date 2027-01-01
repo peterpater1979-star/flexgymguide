@@ -228,7 +228,3 @@ Kun je volgens een medische verklaring minstens 12 maanden niet sporten, dan kan
 Minstens 14 jaar. Is je vriend 14 of 15, dan moet je er als lid bij blijven en opletten. Meenemen kan met Premium en Ultimate, en je vriend moet zich eerst registreren.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.basic-fit.com/nl-nl/prijs">Naar de website van Basic-Fit</a>
-</div>

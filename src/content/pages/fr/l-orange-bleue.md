@@ -316,7 +316,3 @@ Ta salle peut suspendre ton accès jusqu’au paiement, et des pénalités de re
 Certaines salles L’Orange bleue sont sur ClassPass, par exemple à Gournay-sur-Marne, Plaisir, Englos (près de Lille), Bouguenais (près de Nantes), Mâcon et Montceau-les-Mines. Les salles qui participent en ce moment sont dans l’app ClassPass.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.lorangebleue.fr/">Voir le site de L’Orange bleue</a>
-</div>

@@ -115,10 +115,6 @@ Amsterdam (31 clubs) is the biggest, followed by Rotterdam (8). There are also c
 
 Not sure yet? Book a free trial class online at a club near you.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="https://trainmore.com/nl-NL/">Go to the Trainmore website</a>
-</div>
-
 </div>
 
 ## Frequently asked questions

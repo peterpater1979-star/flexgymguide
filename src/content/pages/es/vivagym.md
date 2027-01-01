@@ -200,7 +200,3 @@ Sí, en el área de clientes. Si subes de cuota, pagas la diferencia en ese mome
 En el área de clientes: entra en Mi perfil, abre Documentos y elige Facturas.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.vivagym.com/es-es/">Ir a la web de VivaGym</a>
-</div>

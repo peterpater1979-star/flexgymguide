@@ -236,5 +236,4 @@ Yes. Your membership gives you access to all Anytime Fitness clubs worldwide, mo
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.anytimefitness.com/en-gb">Visit the Anytime Fitness website</a>
 </div>

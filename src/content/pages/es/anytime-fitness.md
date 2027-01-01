@@ -242,7 +242,3 @@ El club desactiva tu llave y puede cobrarte gastos. Con dos cuotas seguidas sin 
 Durante la permanencia, no. Después sí: el club te avisa por escrito 30 días antes, y en ese plazo puedes irte sin penalización.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.anytimefitness.com/es-es">Ir a la web de Anytime Fitness</a>
-</div>

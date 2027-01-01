@@ -53,6 +53,5 @@ Oprettelse koster 99 kr. Vil du først prøve et center, kan du købe prepaid fr
 Træner du tre gange om ugen eller mere, og vil du betale så lidt som muligt? Så er PureGym ofte det billigste. Vil du skifte mellem yoga, pilates, boksning og spinning i forskellige studier? Så passer ClassPass bedre. Læs [Træningspas eller fitness?](/dk/traeningspas-eller-fitness/)
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.puregym.dk/find-center/koebenhavn">Gå til hjemmesiden for PureGym</a>
 <a class="knop knop-rand" href="/dk/classpass/">Alt om ClassPass</a>
 </div>

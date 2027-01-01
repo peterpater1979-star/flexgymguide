@@ -111,5 +111,4 @@ Yes, some Freedom Leisure centres are on ClassPass, such as Withdean, Moulsecoom
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.freedom-leisure.co.uk/">Visit the Freedom Leisure website</a>
 </div>

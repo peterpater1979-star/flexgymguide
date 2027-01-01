@@ -203,7 +203,3 @@ Sí. Tu suscripción funciona en los centros asociados de otras ciudades españo
 - [Todo sobre ClassPass](/es/classpass/)
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://urbansportsclub.com/es/prices/madrid?duration=monthly">Precios actuales en urbansportsclub.com</a>
-</div>

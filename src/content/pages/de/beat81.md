@@ -196,5 +196,4 @@ Auf ClassPass haben wir BEAT81 in Berlin, Hamburg, Köln und München gefunden. 
 <a class="knop knop-rand" href="/de/hamburg/">Training in Hamburg</a>
 <a class="knop knop-rand" href="/de/koeln/">Training in Köln</a>
 <a class="knop knop-rand" href="/de/muenchen/">Training in München</a>
-<a class="knop knop-rand" href="https://www.beat81.com/">Zur Website von BEAT81</a>
 </div>

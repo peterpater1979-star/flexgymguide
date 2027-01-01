@@ -120,6 +120,5 @@ CHF 24 in Kategorie 1, CHF 29 in Kategorie 2, CHF 34 in Kategorie 3 und CHF 39 b
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.activfitness.ch/">Zur Website von Activ Fitness</a>
 <a class="knop knop-rand" href="/ch/classpass/">Alles über ClassPass</a>
 </div>

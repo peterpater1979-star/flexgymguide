@@ -193,7 +193,3 @@ Für 24 und 14 Monate nicht: Die Monatspreise sind in allen Studios gleich. Vert
 Mit 24 Monaten Laufzeit 1.317 € (12 × 104 € plus 69 € Startpaket Basic), mit 14 Monaten 1.437 €. Spind und Handtuchservice kommen dazu, wenn du sie buchst.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.elements.com/">Zur Website von ELEMENTS</a>
-</div>

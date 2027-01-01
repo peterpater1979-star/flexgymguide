@@ -256,7 +256,3 @@ Non. Pour les cours ROD (HYROX Training, bootcamp, cross-training), tu prends l�
 Oui, à Paris : à Saint-Germain, aux Champs-Élysées, à Ternes et à Boulogne-Billancourt. Tu réserves une séance en salle ou un cours collectif avec tes crédits ClassPass, sans abonnement RITM.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://ritm-sport.fr/">Voir le site de RITM</a>
-</div>

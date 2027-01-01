@@ -181,7 +181,3 @@ Ja. Je abonnement werkt bij partnerlocaties in andere steden en in de andere lan
 - [Urban Sports Club en ClassPass: de verschillen](/nl/urban-sports-club-en-classpass/)
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://urbansportsclub.com/nl/prices/amsterdam?duration=monthly">Actuele prijzen op urbansportsclub.com</a>
-</div>

@@ -186,7 +186,3 @@ Dans l’appli Neoness, jusqu’à une semaine à l’avance. Tu y vois aussi le
 À partir de 16 ans. Jusqu’à 18 ans, un adulte doit t’accompagner pour l’inscription.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.neoness.fr/">Voir le site de Neoness</a>
-</div>

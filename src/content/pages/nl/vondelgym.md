@@ -144,5 +144,4 @@ Ja, met een dagpas van € 19,50. Schrijf je je binnen 24 uur in, dan krijg je d
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/amsterdam/">Sporten in Amsterdam</a>
-<a class="knop knop-rand" href="https://www.vondelgym.nl/">Naar de website van Vondelgym</a>
 </div>

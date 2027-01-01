@@ -195,7 +195,3 @@ Com ONE e FLEX, uma aula por dia. Com PRIME, duas. Todas as mensalidades incluem
 Depende do ginásio. O VivaGym mostra o preço na página de cada ginásio. Uma entrada avulso custa 11,90 €.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.vivagym.com/pt-pt/">Ir para o site do VivaGym</a>
-</div>

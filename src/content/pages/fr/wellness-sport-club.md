@@ -158,7 +158,3 @@ Oui, pour les étudiants de moins de 26 ans : 49 € par mois hors Paris et 69 �
 Avec Liberté, tu viens quand le club est ouvert. Avec Express, tu ne peux pas venir du lundi au jeudi de 11h45 à 13h30 et de 16h45 à 19h30. Le reste du temps, l’accès est le même.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.wellness-sportclub.fr/">Voir le site de WellNess Sport Club</a>
-</div>

@@ -218,7 +218,3 @@ Mieux vaut arriver un peu en avance. Après 5 minutes de retard, le coach peut t
 Oui, à Paris, dans le 18e et le 19e. Tu réserves une séance en salle avec tes crédits ClassPass, sans abonnement Gigafit et sans frais d’inscription.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.gigafit.fr/">Voir le site de Gigafit</a>
-</div>

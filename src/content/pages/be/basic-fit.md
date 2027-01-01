@@ -253,7 +253,3 @@ Vanaf 14 jaar, na registratie. Tot 16 jaar blijf je er de hele tijd bij. Je hebt
 Na je contractperiode wel. Je hoort het een maand vooraf, en je kunt dan binnen 4 weken gratis opzeggen.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.basic-fit.com/nl-be/prijzen">Naar de website van Basic-Fit</a>
-</div>

@@ -98,7 +98,6 @@ PureGym has gyms in Northern Ireland too, which is part of the UK: prices are in
 Do you go to the same gym three times a week or more and want to pay as little as possible? Then PureGym is often the cheaper choice. Want to switch between yoga, Pilates, boxing and spinning in different studios, or do you work out one to three times a week? Then ClassPass often suits you better. Read [Gym pass or membership?](/guides/gym-pass-or-membership/)
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://www.puregym.com/">Visit the PureGym website</a>
 <a class="knop knop-rand" href="/uk/classpass/">All about ClassPass</a>
 </div>
 

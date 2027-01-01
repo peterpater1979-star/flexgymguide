@@ -254,7 +254,3 @@ Sí. Con la tarjeta tienes acceso ilimitado a todos los clubes ON AIR.
 Algunos gimnasios ofrecen clases como zumba, yoga, pilates, body pump y RPM, pero no todos. Pregunta en el tuyo.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.onairfitness.es/">Ir a la web de ON AIR</a>
-</div>

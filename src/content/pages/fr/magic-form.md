@@ -201,7 +201,3 @@ Carte bancaire, espèces, chèque et coupons sport ANCV. Les chèques-vacances n
 Certaines salles Magic Form sont sur ClassPass, par exemple à Dijon et à Troyes. Les salles qui participent en ce moment sont dans l’app ClassPass.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://magic-form.fr/">Voir le site de Magic Form</a>
-</div>

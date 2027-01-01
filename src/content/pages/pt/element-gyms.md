@@ -144,6 +144,5 @@ Não. Na Element Gyms treinas sozinho ou com um personal trainer.
 </details>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="https://elementgyms.pt/">Ir para o site da Element Gyms</a>
 <a class="knop knop-rand" href="/pt/classpass/">Tudo sobre o ClassPass</a>
 </div>

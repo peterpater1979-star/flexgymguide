@@ -197,5 +197,4 @@ Yes, some Nuffield Health gyms are on ClassPass, such as Bromley and Chislehurst
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/uk/">Flexible fitness in the UK</a>
-<a class="knop knop-rand" href="https://www.nuffieldhealth.com/gyms">Visit the Nuffield Health website</a>
 </div>

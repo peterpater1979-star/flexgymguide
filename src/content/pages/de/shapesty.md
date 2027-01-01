@@ -124,5 +124,4 @@ Auf ClassPass haben wir Shapesty in Berlin gefunden. Mehr dazu in unserem [Über
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/berlin/">Training in Berlin</a>
-<a class="knop knop-rand" href="https://shapesty.com/">Zur Website von Shapesty</a>
 </div>

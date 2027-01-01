@@ -224,7 +224,3 @@ ON AIR facture des frais pour chaque rejet et suspend ton accès. Après deux pr
 On trouve ON AIR sur ClassPass à Malakoff, près de Paris, et à Bordeaux, avec des séances encadrées par un « expert sportif » ON AIR. Les salles qui participent en ce moment sont dans l’app ClassPass.
 
 </details>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="https://onair-fitness.fr/">Voir le site d’ON AIR</a>
-</div>

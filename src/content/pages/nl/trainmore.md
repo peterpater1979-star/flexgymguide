@@ -264,10 +264,6 @@ Koffie en sportdrank stonden klaar bij de zithoek. Bekijk de actuele faciliteite
 
 Twijfel je nog? Plan online een gratis proefles in een club bij jou in de buurt.
 
-<div class="knoppen">
-<a class="knop knop-rand" href="https://trainmore.com/nl-NL/">Naar de website van Trainmore</a>
-</div>
-
 </div>
 
 ## Veelgestelde vragen

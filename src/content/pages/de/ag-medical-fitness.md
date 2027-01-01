@@ -98,10 +98,6 @@ Mehr zum Kündigen bei einem Umzug: [Fitnessstudio kündigen wegen Umzug](/de/fi
 
 <p class="klein">Für Verträge im Studio können andere Regeln gelten.</p>
 
-<div class="knoppen">
-<a class="knop knop-rand" href="https://www.agmedicalfitness.de/">Zur Website von AG Medical Fitness</a>
-</div>
-
 <h2 id="alternativen">Flexibel trainieren in der Region</h2>
 
 Willst du zwischen mehreren Studios wechseln, schau dir [Sportpass oder Mitgliedschaft?](/de/sportpass-oder-mitgliedschaft/) an. In Wiesbaden, direkt gegenüber von Mainz, findest du Ketten und Sportpässe im Überblick unter [Flexibel trainieren in Wiesbaden](/de/wiesbaden/).
