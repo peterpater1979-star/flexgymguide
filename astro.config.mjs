@@ -179,7 +179,9 @@ function eersteBanner() {
     const voorkeur = [...volgorde(alineas), ...volgorde(kortere)];
     // Anders zoals eerst: onder de derde kop (of de laatste bij minder dan drie).
     const waar = voorkeur.length ? voorkeur[0] - 1 : derde;
-    const kopie = m[0].replace('<div class="fotobanner', '<div class="fotobanner kop-terug').replace(/ loading="[a-z]+"/, '').replace('<img ', '<img loading="lazy" ');
+    const kopie = m[0].replace('<div class="fotobanner', '<div class="fotobanner kop-terug').replace(/ loading="[a-z]+"/, '').replace('<img ', '<img loading="lazy" ')
+      // Banner uit een intro-blok (fr/neoness) had geen zijfoto-klassen: de kopie toont dan als zijfoto, niet over de volle breedte.
+      .replace('<div class="fotobanner kop-terug met-img h340"', '<div class="fotobanner kop-terug smal foto-naast klein met-img h340"');
     kids.splice(waar + 1, 0, { type: 'raw', value: kopie });
   };
 }
