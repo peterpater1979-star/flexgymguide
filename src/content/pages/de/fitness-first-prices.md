@@ -6,7 +6,7 @@ vertaling: "/de/fitness-first/"
 description: "Fitness First in Germany in English: what RED and BLACK cost per week and per year, start fee, 24-, 12- or 1-month contracts, student discount, free trial and cancelling."
 lang: en
 land: de
-byline: "Updated January 2027"
+byline: "Updated December 2026"
 crumb: "Fitness First (English)"
 kicker: "Gym chain"
 ---

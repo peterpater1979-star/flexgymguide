@@ -6,7 +6,7 @@ vertaling: "/nl/trainmore/"
 description: "Trainmore in English: 57 gyms in the Netherlands, access levels Home, Area, City and Country, prices per contract length, €1 off per workout, and what happens after your contract."
 lang: en
 land: nl
-byline: "Updated January 2027"
+byline: "Updated December 2026"
 crumb: "Trainmore (English)"
 kicker: "Gym chain"
 ---
