@@ -5,7 +5,7 @@ path: "/de/fitness-first/"
 description: "Fitness First Preise: was RED und BLACK pro Woche und im Jahr kosten, Startgebühr, Laufzeit 24, 12 oder 1 Monat, Studentenrabatt und Kündigung."
 lang: de
 land: de
-byline: "Aktualisiert im Dezember 2026"
+byline: "Aktualisiert im Januar 2027"
 crumb: "Fitness First"
 kicker: "Anbieter: Fitnessstudiokette"
 zoekwoorden: "FIT ONE, Smile X"
