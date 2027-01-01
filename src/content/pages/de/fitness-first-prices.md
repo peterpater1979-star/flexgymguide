@@ -21,8 +21,6 @@ Fitness First is a large gym chain with 218 clubs in Germany and 12 in Austria. 
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first-prices">Visit Fitness First</a>
 </div>
 
-<p class="klein"><a href="/de/fitness-first/">Deutsch</a></p>
-
 <h2 id="short">In short</h2>
 
 | | Fitness First |

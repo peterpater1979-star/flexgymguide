@@ -23,8 +23,6 @@ In der Servicestudie des Deutschen Instituts für Service-Qualität (DISQ) im Au
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first">Fitness First besuchen</a>
 </div>
 
-<p class="klein"><a href="/de/fitness-first-prices/">In English</a></p>
-
 <h2 id="kurz">Kurz und knapp</h2>
 
 | | Fitness First |

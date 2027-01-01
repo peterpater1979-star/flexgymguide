@@ -87,5 +87,4 @@ Ja. Veel mensen trainen in de gym bij een sportschool en doen af en toe een les 
 <div class="knoppen">
 <a class="knop knop-rand" href="/nl/haarlem/">Flexibel sporten in Haarlem</a>
 <a class="knop knop-rand" href="/nl/sporten-zonder-contract/">Zonder contract in Nederland</a>
-<a class="knop knop-rand" href="/nl/gyms-without-contract-haarlem/">In English</a>
 </div>
