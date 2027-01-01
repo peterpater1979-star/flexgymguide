@@ -10,7 +10,7 @@ crumb: "body + soul"
 kicker: "Anbieter: Fitnessclub"
 ---
 
-<div class="fotobanner smal foto-naast met-img" style="--pos: center 40%"><img src="/img/foto/body-and-soul-planks-trainerin.webp" alt="Trainerin korrigiert zwei Teilnehmer bei Planks auf Matten im Fitnessclub" width="500" height="333"><span class="fotocredit">Foto: Mikhail Nilov</span></div>
+<div class="fotobanner smal foto-naast met-img" style="--pos: center 40%"><img src="/img/foto/body-and-soul-planks-trainerin.webp" alt="Trainerin korrigiert zwei Teilnehmer bei Planks auf Matten im Fitnessclub" width="500" height="333"></div>
 
 body + soul wurde 1995 in Ottobrunn gegründet und ist ein Fitnessanbieter mit Centern in München und im Umland. Du trainierst an Kraft- und Ausdauergeräten und in Kursen, in manchen Centern gibt es auch Saunen, Sportpools und Kletterwände. Was genau es gibt, hängt vom Center ab. Das Center in der Sonnenstraße hat zum Beispiel eine große Functional-Zone für HYROX-Training.
 

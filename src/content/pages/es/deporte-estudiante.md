@@ -10,7 +10,7 @@ crumb: "Deporte para estudiantes"
 kicker: "Guía"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Entrenar en casa con el portátil"><span class="fotocredit">Foto: Marta Wave</span></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Entrenar en casa con el portátil"></div>
 
 Como estudiante quieres hacer deporte sin gastar mucho y sin atarte durante mucho tiempo. Tu horario cambia cada cuatrimestre, en verano quizá te vas y en época de exámenes tienes poco tiempo. Estas son tus opciones.
 

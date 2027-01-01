@@ -9,7 +9,7 @@ crumb: "Sport im Studium"
 kicker: "Ratgeber"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Zu Hause trainieren mit Laptop"><span class="fotocredit">Foto: Marta Wave</span></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Zu Hause trainieren mit Laptop"></div>
 
 Im Studium willst du Sport machen, ohne viel Geld auszugeben und ohne dich lange zu binden. Dein Stundenplan ändert sich jedes Semester, im Sommer bist du vielleicht weg, und in der Prüfungszeit hast du wenig Zeit. Das sind deine Möglichkeiten.
 

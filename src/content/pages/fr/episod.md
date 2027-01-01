@@ -11,7 +11,7 @@ kicker: "Fournisseur : studio boutique"
 zoekwoorden: "Episod, Episod Paris, Episod tarif, Episod abonnement"
 ---
 
-<div class="fotobanner smal foto-naast foto-episod-pagina" role="img" aria-label="Femme en équilibre à la barre avec un ballon"><span class="fotocredit">Photo : Ali Alcantara</span></div>
+<div class="fotobanner smal foto-naast foto-episod-pagina" role="img" aria-label="Femme en équilibre à la barre avec un ballon"></div>
 
 EPISOD est un réseau de studios de sport boutique à Paris et à Levallois-Perret. Pas de salle de musculation classique : tu réserves des cours collectifs, du Bootcamp au Reformer en passant par le Boxing et le Cycling. Tu peux acheter des sessions à l’unité ou en pack, ou prendre un abonnement de 4 ou 8 sessions par mois, ou illimité.
 

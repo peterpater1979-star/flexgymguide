@@ -11,7 +11,7 @@ kicker: "Guia"
 noindex: google
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Treino em casa com o portátil"><span class="fotocredit">Foto: Marta Wave</span></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Treino em casa com o portátil"></div>
 
 Como estudante queres fazer desporto sem gastar muito e sem ficar preso durante muito tempo. O teu horário muda a cada semestre, no verão talvez vás embora e na época de exames tens pouco tempo. Estas são as tuas opções.
 

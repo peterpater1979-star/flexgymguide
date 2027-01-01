@@ -11,7 +11,7 @@ crumb: "Liikunta opiskelijana"
 kicker: "Opas"
 ---
 
-<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Kotitreeni kannettavan kanssa"><span class="fotocredit">Foto: Marta Wave</span></div>
+<div class="fotobanner smal foto-gids-student-1" role="img" aria-label="Kotitreeni kannettavan kanssa"></div>
 
 Opiskelijana haluat liikkua kuluttamatta paljon rahaa ja sitoutumatta pitkäksi aikaa. Lukujärjestys vaihtuu joka periodi, kesällä olet ehkä poissa ja tenttiviikoilla aikaa on vähän. Nämä ovat vaihtoehtosi.
 
