@@ -15,8 +15,6 @@ kicker: "Sports pass"
 
 ClassPass is a sports pass: you pay one monthly fee and get credits. You spend them on classes and gym visits at studios and gyms that take part in ClassPass, so you are not tied to one location or one sport. New to ClassPass? In Germany you can currently try it for 1 month free with 10 workouts.
 
-<p class="klein"><a href="/de/classpass/">Deutsch</a></p>
-
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-de/?epi=fgg-de-classpass-en">Try 1 month free with 10 workouts</a>
 </div>
@@ -93,10 +91,10 @@ In Munich and Frankfurt there are also three plans with unlimited off-peak gym a
 
 <h2 id="cities">ClassPass in Germany: where to use it</h2>
 
-These are the German cities with the most ClassPass choice. The city guides are in German.
+These are the German cities with the most ClassPass choice. The Berlin guide is in English, the other city guides are in German.
 
 <ul class="stedenlijst">
-<li><a href="/de/classpass-berlin/"><strong>Berlin</strong></a> <span class="klein">Kreuzberg, Charlottenburg, Mitte, Prenzlauer Berg and Friedrichshain (in German)</span></li>
+<li><a href="/de/classpass-berlin-guide/"><strong>Berlin</strong></a> <span class="klein">Kreuzberg, Charlottenburg, Mitte, Prenzlauer Berg and Friedrichshain (in English)</span></li>
 <li><a href="/de/classpass-hamburg/"><strong>Hamburg</strong></a> <span class="klein">Eimsbüttel, Ottensen, St. Pauli, Winterhude and Eppendorf (in German)</span></li>
 <li><a href="/de/frankfurt/#classpass"><strong>Frankfurt</strong></a> <span class="klein">Innenstadt, Sachsenhausen, Bornheim and Westend, lots of pilates (in German)</span></li>
 <li><a href="/de/classpass-koeln/"><strong>Cologne</strong></a> <span class="klein">Innenstadt, Belgisches Viertel, Ehrenfeld and Nippes (in German)</span></li>

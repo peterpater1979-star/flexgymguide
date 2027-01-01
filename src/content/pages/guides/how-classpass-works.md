@@ -94,7 +94,7 @@ There is no single ClassPass price. Every city has its own standard plan, and ar
 | **[Brighton](/uk/classpass-brighton/)** | £55 for 41 credits | £15 (9 credits) to £149 (115 credits) |
 | **[Ireland](/ie/classpass/)** | €49 for 33 credits | €13 (7 credits) to €169 (125 credits) |
 | **[Amsterdam](/nl/classpass-amsterdam/)** | €69 for 47 credits | €19 (11 credits) to €199 (140 credits) |
-| **[Berlin](/de/classpass-berlin/)** | €59 for 42 credits | €19 to €199 |
+| **[Berlin](/de/classpass-berlin-guide/)** | €59 for 42 credits | €19 to €199 |
 | **[Vienna](/at/classpass-wien/)** | €49 for 35 credits | €15 to €89 |
 | **[Paris](/fr/classpass-paris/)** | €79 for 52 credits | €19 to €199 |
 | **[Lyon](/fr/classpass-lyon/), [Toulouse](/fr/classpass-toulouse/), [Nice](/fr/classpass-nice/)** | €59 for 37 credits | €19 to €199 |

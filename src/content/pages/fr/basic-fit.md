@@ -14,8 +14,6 @@ kicker: "Fournisseur : salle à petit prix"
 
 Basic-Fit est une chaîne de salles à petit prix, avec plus de 300 clubs en France, souvent ouverts 24h/24. Basic-Fit a aussi des clubs en Belgique, au Luxembourg, aux Pays-Bas, en Espagne et en Allemagne. Tu choisis une formule (Comfort, Premium ou Ultimate), avec un engagement d’un an ou en Flex, sans engagement.
 
-<p class="klein"><a href="/fr/basic-fit-membership/">In English</a></p>
-
 <h2 id="resume">En bref</h2>
 
 | | Basic-Fit |

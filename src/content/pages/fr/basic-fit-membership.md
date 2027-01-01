@@ -22,7 +22,7 @@ Basic-Fit is a low-price gym chain. More than 300 clubs in France, plus Belgium,
 | **Type** | Low-price gym chain |
 | **Memberships** | Comfort, Premium and Ultimate |
 | **Price** | From €24.99 per 4 weeks with an annual contract |
-| **Without a long contract** | <span class="ja" aria-hidden="true">✓</span> Flex: €9.99 more per 4 weeks, 4 weeks notice |
+| **Without a long contract** | <span class="ja" aria-hidden="true">✓</span> Flex: €9.99 more per 4 weeks, 4 weeks' notice |
 | **Start fee** | Annual contract: €19.99 (Comfort), €9.99 (Premium) or €4.99 (Ultimate); Flex: €19.99 |
 | **Day pass** | €11.99 for one visit |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> With Premium or Ultimate, in all clubs in the six countries |
@@ -104,7 +104,7 @@ Read our city guides: [Paris](/fr/paris/), [Lyon](/fr/lyon/), [Marseille](/fr/ma
 
 <h2 id="choice">Basic-Fit or ClassPass?</h2>
 
-Basic-Fit is very cheap if you go to the gym often and do not need classes at other studios. If you want to switch between yoga, boxing and cycling, a sports pass such as ClassPass often fits better. See [ClassPass in France](/fr/classpass/) (local language).
+Basic-Fit is very cheap if you go to the gym often and do not need classes at other studios. If you want to switch between yoga, boxing and cycling, a sports pass such as ClassPass often fits better. See [ClassPass in France](/fr/classpass-membership/).
 
 ## Frequently asked questions
 
@@ -125,7 +125,7 @@ Yes, Flex. You pay about €9.99 more per 4 weeks than with an annual contract a
 <details>
 <summary>Can I train abroad with Basic-Fit?</summary>
 
-With Premium or Ultimate you can train in all clubs in Germany, the Netherlands, Belgium, Luxembourg, France and Spain. Comfort covers clubs in france only.
+With Premium or Ultimate you can train in all clubs in Germany, the Netherlands, Belgium, Luxembourg, France and Spain. Comfort covers clubs in France only.
 
 </details>
 

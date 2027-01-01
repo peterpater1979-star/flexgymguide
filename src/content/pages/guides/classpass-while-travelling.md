@@ -36,7 +36,7 @@ Your ClassPass plan doesn't only work in your own city. On holiday, on a work tr
 
 In Europe, ClassPass works in 14 countries:
 
-[Netherlands](/nl/classpass/) · [Belgium](/be/classpass/) · [Germany](/de/classpass/) · [Austria](/at/classpass/) · [Switzerland](/ch/classpass/) · [United Kingdom](/uk/classpass/) · [Ireland](/ie/classpass/) · [France](/fr/classpass/) · [Spain](/es/classpass/) · [Portugal](/pt/classpass/) · [Denmark](/dk/classpass/) · [Sweden](/se/classpass/) · [Norway](/no/classpass/) · [Finland](/fi/classpass/)
+[Netherlands](/nl/classpass-membership/) · [Belgium](/be/classpass/) · [Germany](/de/classpass-membership/) · [Austria](/at/classpass/) · [Switzerland](/ch/classpass/) · [United Kingdom](/uk/classpass/) · [Ireland](/ie/classpass/) · [France](/fr/classpass-membership/) · [Spain](/es/classpass-membership/) · [Portugal](/pt/classpass/) · [Denmark](/dk/classpass/) · [Sweden](/se/classpass/) · [Norway](/no/classpass/) · [Finland](/fi/classpass/)
 
 Outside Europe it works in the United States, Canada, Australia, New Zealand, Japan, Singapore, Hong Kong, Thailand, Malaysia, the Philippines, Indonesia, India, the United Arab Emirates, Brazil and Chile, among others. ClassPass keeps growing; you'll find the latest list in the app.
 

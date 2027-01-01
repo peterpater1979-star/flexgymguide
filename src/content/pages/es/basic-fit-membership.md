@@ -22,7 +22,7 @@ Basic-Fit is a low-price gym chain. Clubs across Spain, plus France, Belgium, th
 | **Type** | Low-price gym chain |
 | **Memberships** | Comfort, Premium and Ultimate |
 | **Price** | From €24.99 per 4 weeks with an annual contract |
-| **Without a long contract** | <span class="ja" aria-hidden="true">✓</span> Flex: no minimum term, 4 weeks notice, a bit more per 4 weeks |
+| **Without a long contract** | <span class="ja" aria-hidden="true">✓</span> Flex: no minimum term, 4 weeks' notice, a bit more per 4 weeks |
 | **Start fee** | Annual contract: €19.99 (Comfort), €9.99 (Premium) or €4.99 (Ultimate); Flex: €19.99 |
 | **Day pass** | €11.99 for one visit |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> With Premium or Ultimate, in all clubs in the six countries |
@@ -104,7 +104,7 @@ Read our city guides: [Madrid](/es/madrid/), [Barcelona](/es/barcelona/), [Valen
 
 <h2 id="choice">Basic-Fit or ClassPass?</h2>
 
-Basic-Fit is very cheap if you go to the gym often and do not need classes at other studios. If you want to switch between yoga, boxing and cycling, a sports pass such as ClassPass often fits better. See [ClassPass in Spain](/es/classpass/) (local language).
+Basic-Fit is very cheap if you go to the gym often and do not need classes at other studios. If you want to switch between yoga, boxing and cycling, a sports pass such as ClassPass often fits better. See [ClassPass in Spain](/es/classpass-membership/).
 
 ## Frequently asked questions
 
@@ -125,7 +125,7 @@ Yes, Flex, with no minimum term and 4 weeks' notice. It costs a bit more per 4 w
 <details>
 <summary>Can I train abroad with Basic-Fit?</summary>
 
-With Premium or Ultimate you can train in all clubs in Germany, the Netherlands, Belgium, Luxembourg, France and Spain. Comfort covers clubs in spain only.
+With Premium or Ultimate you can train in all clubs in Germany, the Netherlands, Belgium, Luxembourg, France and Spain. Comfort covers clubs in Spain only.
 
 </details>
 

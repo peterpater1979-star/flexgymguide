@@ -14,8 +14,6 @@ kicker: "Aanbieder: sportschoolketen"
 
 Basic-Fit is een voordelige sportschoolketen met clubs in heel Nederland en in België, Luxemburg, Frankrijk, Spanje en Duitsland. Veel clubs zijn dag en nacht open. Je kiest een formule (Basic-Fit noemt het een lidmaatschap): Comfort, Premium of Ultimate. Daarna kies je of je een jaar vastzit of met Flex elke maand kunt stoppen.
 
-<p class="klein"><a href="/nl/basic-fit-membership/">In English</a></p>
-
 <h2 id="kort">In het kort</h2>
 
 | | Basic-Fit |

@@ -14,8 +14,6 @@ kicker: "Anbieter: Sportpass"
 
 Urban Sports Club ist ein Sportpass mit einem festen Preis pro Monat. Mit deiner Mitgliedschaft checkst du bei Partnerstudios ein: Gym, Yoga, Pilates, Boxen, Schwimmen, Klettern und vieles mehr. Je höher deine Mitgliedschaft, desto mehr Besuche und Studios hast du. Der Pass ist in vielen deutschen Städten vertreten und auch in anderen europäischen Ländern.
 
-<p class="klein"><a href="/de/urban-sports-club-membership/">In English</a></p>
-
 <h2 id="kurz">Kurz gesagt</h2>
 
 | | Urban Sports Club |

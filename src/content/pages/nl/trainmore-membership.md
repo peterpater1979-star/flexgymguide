@@ -3,7 +3,7 @@ title: "Trainmore: clubs, prices and €1 discount per workout"
 seoTitle: "Trainmore membership: prices, clubs and how it works"
 path: "/nl/trainmore-membership/"
 vertaling: "/nl/trainmore/"
-description: "Trainmore in English: 57 gyms in the Netherlands, access levels Home, Area, City and Country, prices per contract length, €1 off per workout, and what happens after your contract."
+description: "Trainmore in English: 57 gyms in the Netherlands, Home, Area, City and Country memberships, prices per contract length and €1 off per workout."
 lang: en
 land: nl
 byline: "Updated December 2026"
@@ -11,7 +11,7 @@ crumb: "Trainmore (English)"
 kicker: "Gym chain"
 ---
 
-<div class="fotobanner smal foto-naast foto-trainmore" role="img" aria-label="Gym"><span class="fotocredit">Foto: Victor Freitas</span></div>
+<div class="fotobanner smal foto-naast foto-trainmore" role="img" aria-label="Gym"><span class="fotocredit">Photo: Victor Freitas</span></div>
 
 Trainmore is a Dutch gym chain with 57 of its own clubs, most of them in Amsterdam. Your membership covers the gym floor, group classes and the extras of your club, such as sauna or coffee. Its special feature is the discount per workout: the more often you train, the less you pay. This page is a short English guide. The full Dutch page is [Trainmore (Nederlands)](/nl/trainmore/).
 
@@ -100,7 +100,7 @@ Students get a discount at every club and every access level. At Koningin Wilhel
 
 <div class="sportfotos">
 <figure><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Training floor with sled track at Trainmore Koninginneweg" width="1000" height="603" loading="lazy"><figcaption>Training floor, Koninginneweg (Amsterdam)</figcaption></figure>
-<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Recovery zone with massage guns and chairs" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><span class="fotocredit">Foto's: Peter</span></span><figcaption>Recovery zone</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Recovery zone with massage guns and chairs" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><span class="fotocredit">Photos: Peter</span></span><figcaption>Recovery zone</figcaption></figure>
 </div>
 
 <h2 id="cities">Trainmore in your city</h2>

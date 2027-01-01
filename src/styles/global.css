@@ -29,6 +29,7 @@ main { padding-top: 0; }
 .prose h3 { font-size: 1.15rem; font-weight: 600; margin: 1.5rem 0 .5rem; }
 .prose > p, .prose > ul, .prose > ol { max-width: 72ch; }
 .prose li { margin: .25rem 0; }
+.prose p, .prose li { overflow-wrap: break-word; }
 .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; font-weight: 600; color: var(--muted); margin: 0; }
 .klein { font-size: .88rem; color: var(--muted); }
 .commissie { font-size: .75rem; line-height: 1.45; opacity: .75; }

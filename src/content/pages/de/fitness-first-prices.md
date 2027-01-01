@@ -3,7 +3,7 @@ title: "Fitness First Germany: clubs, membership, prices and free trial"
 seoTitle: "Fitness First Germany prices: RED and BLACK, contract, cancelling"
 path: "/de/fitness-first-prices/"
 vertaling: "/de/fitness-first/"
-description: "Fitness First in Germany in English: what RED and BLACK cost per week and per year, start fee, 24-, 12- or 1-month contracts, student discount, free trial and cancelling."
+description: "Fitness First in Germany in English: what RED and BLACK cost per week and per year, start fee, contract lengths, student discount and free trial."
 lang: en
 land: de
 byline: "Updated January 2027"

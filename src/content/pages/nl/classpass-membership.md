@@ -13,9 +13,7 @@ kicker: "Sports pass"
 
 <div class="fotobanner smal foto-naast foto-classpass-mat-pilates_03 met-img"><img src="/img/foto/classpass-mat-pilates_03.webp" alt="Mat pilates class" width="1000" height="667"><span class="fotocredit">Photo: ClassPass</span></div>
 
-ClassPass is a sports pass: you pay one monthly fee and get credits. You spend them on classes and gym visits at studios and gyms that take part in ClassPass, so you are not tied to one location or one sport. 
-
-<p class="klein"><a href="/nl/classpass/">Nederlands</a></p>
+ClassPass is a sports pass: you pay one monthly fee and get credits. You spend them on classes and gym visits at studios and gyms that take part in ClassPass, so you are not tied to one location or one sport.
 
 <h2 id="short">In short</h2>
 

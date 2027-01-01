@@ -60,7 +60,7 @@ Without a minimum term you also pay a startup fee (€39) and a training package
 
 With ClassPass you get credits every month for classes and gym visits at studios all over Berlin, from Kreuzberg to Charlottenburg. You are not tied down: you cancel whenever you want and keep training until the end of your month.
 
-Most studios are in Mitte, Prenzlauer Berg, Kreuzberg, Friedrichshain and Charlottenburg, from Lagree and reformer Pilates to boxing, rowing and indoor cycling. A selection per district is on [ClassPass in Berlin](/de/classpass-berlin/) (in German).
+Most studios are in Mitte, Prenzlauer Berg, Kreuzberg, Friedrichshain and Charlottenburg, from Lagree and reformer Pilates to boxing, rowing and indoor cycling. A selection per district is on [ClassPass in Berlin](/de/classpass-berlin-guide/).
 
 - **Plans in Berlin:** the standard plan is 42 credits for €59 a month. There are smaller and bigger plans in the app. See [ClassPass credits explained](/guides/classpass-credits/).
 - **Try it first:** one month free with 10 workouts. Read [Trying ClassPass for free](/guides/classpass-free-trial/).
@@ -87,7 +87,7 @@ Without a minimum term you also pay a startup fee and a training package; how RE
 <p class="klein">Cancelling: see <a href="/de/cancel-fitness-first-germany/">Cancelling Fitness First</a>.</p>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/fitness-first/">All about Fitness First (in German)</a>
+<a class="knop knop-rand" href="/de/fitness-first-prices/">All about Fitness First</a>
 </div>
 
 <h2 id="urban-sports-club">Urban Sports Club: cancel monthly</h2>
@@ -104,7 +104,7 @@ Urban Sports Club is also available in Berlin. You pay a fixed price per month a
 <p class="klein">Monthly membership, December 2026. The higher the membership, the more venues are included; you see which ones in the app.</p>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/urban-sports-club/">All about Urban Sports Club (in German)</a>
+<a class="knop knop-rand" href="/de/urban-sports-club-membership/">All about Urban Sports Club</a>
 </div>
 
 <h2 id="mcfit">McFit Flex: cancel monthly</h2>

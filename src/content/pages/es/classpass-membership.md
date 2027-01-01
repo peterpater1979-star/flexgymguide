@@ -15,8 +15,6 @@ kicker: "Sports pass"
 
 ClassPass is a sports pass: you pay one monthly fee and get credits. You spend them on classes and gym visits at studios and gyms that take part in ClassPass, so you are not tied to one location or one sport. New to ClassPass? In Spain you can currently start with a free month and 10 workouts.
 
-<p class="klein"><a href="/es/classpass/">Español</a></p>
-
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-classpass-en">Try 1 month free with 10 workouts</a>
 </div>

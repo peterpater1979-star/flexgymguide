@@ -14,8 +14,6 @@ kicker: "Pass sport"
 
 ClassPass est un pass sport : tu paies un abonnement mensuel et tu reçois des crédits. Tu les utilises pour des cours et des séances dans les studios et salles de sport partenaires. Tu n’es donc pas lié à un seul lieu ni à un seul sport.
 
-<p class="klein"><a href="/fr/classpass-membership/">In English</a></p>
-
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-fr/?epi=fgg-fr-classpass">Profite d’un mois gratuit avec 10 séances</a>
 </div>

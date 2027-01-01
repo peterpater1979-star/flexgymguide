@@ -3,7 +3,7 @@ title: "Urban Sports Club in the Netherlands: memberships, prices and cities"
 seoTitle: "Urban Sports Club the Netherlands: prices, memberships, how it works"
 path: "/nl/urban-sports-club-membership/"
 vertaling: "/nl/urban-sports-club/"
-description: "Urban Sports Club in the Netherlands, in English: Essential, Classic, Premium and Max with monthly prices in Amsterdam and Rotterdam, check-in limits, online classes and the cities covered."
+description: "Urban Sports Club in the Netherlands, in English: Essential, Classic, Premium and Max, monthly prices, check-in limits and online classes."
 lang: en
 land: nl
 byline: "Updated December 2026"
@@ -11,7 +11,7 @@ crumb: "Urban Sports Club (English)"
 kicker: "Sports pass"
 ---
 
-<div class="fotobanner smal foto-naast foto-urban-sports" role="img" aria-label="Climber in a bouldering gym"></div>
+<div class="fotobanner smal foto-naast foto-urban-sports" role="img" aria-label="Climber in a bouldering gym"><span class="fotocredit">Photo: Pavel Danilyuk</span></div>
 
 Urban Sports Club is a sports pass with one fixed price per month. With your membership you check in at partner gyms and studios: gym, yoga, Pilates, boxing, swimming, climbing and more. The higher your membership, the more visits and venues you get. The pass works in Amsterdam, Rotterdam, The Hague and Utrecht, and in other European countries. This is a short English guide; the full Dutch page is [Urban Sports Club (Nederlands)](/nl/urban-sports-club/).
 
@@ -135,7 +135,7 @@ Yes. The pass has partner venues in Germany, Austria, Belgium, Spain, France, th
 <summary>Also worth reading</summary>
 
 - [Flexible training in the Netherlands](/nl/) (local language)
-- [Everything about ClassPass](/nl/classpass/) (local language)
+- [Everything about ClassPass](/nl/classpass-membership/)
 - [Urban Sports Club and ClassPass: the differences](/nl/urban-sports-club-en-classpass/) (local language)
 
 </details>

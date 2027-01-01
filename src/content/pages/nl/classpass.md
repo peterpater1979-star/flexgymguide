@@ -15,8 +15,6 @@ kicker: "Aanbieder: sportpas"
 
 ClassPass is een sportpas: je betaalt één maandbedrag en krijgt daarvoor credits. Die wissel je in voor lessen en gymbezoeken bij studio's en sportscholen die bij ClassPass zijn aangesloten. Je zit dus niet vast aan één locatie of één sport.
 
-<p class="klein"><a href="/nl/classpass-membership/">In English</a></p>
-
 <h2 id="kort">In het kort</h2>
 
 | | ClassPass |

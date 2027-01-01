@@ -1,7 +1,7 @@
 ---
 title: "Trainmore: clubs, prijzen en korting per workout"
 path: "/nl/trainmore/"
-description: "Trainmore: 57 clubs, lidmaatschappen Home, Area, City en Country, prijzen per looptijd, kosten per jaar, en wat er na je contract gebeurt."
+description: "Trainmore: 57 clubs, lidmaatschappen Home, Area, City en Country, prijzen per looptijd, kosten per jaar en wat er na je contract gebeurt."
 lang: nl
 land: nl
 byline: "Bijgewerkt in december 2026"
@@ -54,7 +54,7 @@ Een voorbeeld: bij Trainmore Koningin Wilhelminaplein in Amsterdam, een Black La
 | 1 jaar | € 84 | € 109 | € 29 eenmalig (bij City geen) |
 | Flex (maandelijks opzegbaar) | € 104 | € 129 | € 29 eenmalig |
 
-<p class="klein">Prijzen per 4 weken, vóór de korting per workout en zonder tijdelijke acties. Bron: inschrijfpagina van Trainmore (december 2026). Bekijk de prijs van jouw club op de site van Trainmore.</p>
+<p class="klein">Prijzen per 4 weken, vóór de korting per workout en zonder tijdelijke acties. Prijzen van december 2026. Bekijk de prijs van jouw club op de site van Trainmore.</p>
 
 Ben je vóór november 2026 lid geworden? Dan blijven je lidmaatschap en je prijs zoals ze zijn. Pas als je verlengt, van club wisselt of je toegang wijzigt, stap je over op Home, Area, City of Country.
 

@@ -3,7 +3,7 @@ title: "Urban Sports Club in France: memberships, prices and cities"
 seoTitle: "Urban Sports Club France: prices, memberships, how it works"
 path: "/fr/urban-sports-club-membership/"
 vertaling: "/fr/urban-sports-club/"
-description: "Urban Sports Club in France, in English: Essential, Classic, Premium and Max with monthly prices in Paris, check-in limits, online classes and the cities covered."
+description: "Urban Sports Club in France, in English: Essential, Classic, Premium and Max, monthly prices in Paris, check-in limits and online classes."
 lang: en
 land: fr
 byline: "Updated December 2026"
@@ -11,7 +11,7 @@ crumb: "Urban Sports Club (English)"
 kicker: "Sports pass"
 ---
 
-<div class="fotobanner smal foto-naast foto-urban-sports" role="img" aria-label="Climber in a bouldering gym"></div>
+<div class="fotobanner smal foto-naast foto-urban-sports" role="img" aria-label="Climber in a bouldering gym"><span class="fotocredit">Photo: Pavel Danilyuk</span></div>
 
 Urban Sports Club is a sports pass with one fixed price per month. With your membership you check in at partner gyms and studios: gym, yoga, Pilates, boxing, swimming, climbing and more. The higher your membership, the more visits and venues you get. The pass works in Paris and many other cities in France, and in other European countries. This is a short English guide; the full French page is [Urban Sports Club (Français)](/fr/urban-sports-club/).
 
@@ -135,7 +135,7 @@ Yes. The pass has partner venues in Germany, Austria, Belgium, Spain, France, th
 <summary>Also worth reading</summary>
 
 - [Flexible training in France](/fr/) (local language)
-- [Everything about ClassPass](/fr/classpass/) (local language)
+- [Everything about ClassPass](/fr/classpass-membership/)
 - [Urban Sports Club and ClassPass: the differences](/fr/urban-sports-club-et-classpass/) (local language)
 
 </details>

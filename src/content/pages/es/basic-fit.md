@@ -17,8 +17,6 @@ Basic-Fit es una cadena de gimnasios económica con clubes en toda España. Basi
 
 Los antiguos gimnasios McFit en España ahora son de Basic-Fit. Si eras socio de McFit, consulta en tu club qué cuota de Basic-Fit tienes ahora.
 
-<p class="klein"><a href="/es/basic-fit-membership/">In English</a></p>
-
 <h2 id="resumen">En resumen</h2>
 
 | | Basic-Fit |

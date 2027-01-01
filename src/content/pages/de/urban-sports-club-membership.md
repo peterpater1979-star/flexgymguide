@@ -3,7 +3,7 @@ title: "Urban Sports Club in Germany: memberships, prices and cities"
 seoTitle: "Urban Sports Club Germany: prices, memberships, how it works"
 path: "/de/urban-sports-club-membership/"
 vertaling: "/de/urban-sports-club/"
-description: "Urban Sports Club in Germany, in English: Essential, Classic, Premium and Max with monthly prices in Berlin, check-in limits, online classes and the cities covered."
+description: "Urban Sports Club in Germany, in English: Essential, Classic, Premium and Max, monthly prices in Berlin, check-in limits and online classes."
 lang: en
 land: de
 byline: "Updated December 2026"
@@ -11,7 +11,7 @@ crumb: "Urban Sports Club (English)"
 kicker: "Sports pass"
 ---
 
-<div class="fotobanner smal foto-naast foto-urban-sports" role="img" aria-label="Climber in a bouldering gym"></div>
+<div class="fotobanner smal foto-naast foto-urban-sports" role="img" aria-label="Climber in a bouldering gym"><span class="fotocredit">Photo: Pavel Danilyuk</span></div>
 
 Urban Sports Club is a sports pass with one fixed price per month. With your membership you check in at partner gyms and studios: gym, yoga, Pilates, boxing, swimming, climbing and more. The higher your membership, the more visits and venues you get. The pass works in Berlin, Hamburg, Munich, Cologne, Frankfurt, Stuttgart, Düsseldorf, Leipzig and more, and in other European countries. This is a short English guide; the full German page is [Urban Sports Club (Deutsch)](/de/urban-sports-club/).
 
@@ -53,7 +53,7 @@ Besides the monthly membership there are 1-year and 2-year contracts. You get th
 | --- | --- |
 | About once or twice a week | **Essential** |
 | Several times a week, with variety | **Classic**, the most chosen membership |
-| Also at venues with a wider choice | **Premium** or **Max**: more venues, plus massages |
+| Also at venues with a wider choice | **Premium** or **Max**: more venues and Plus check-ins |
 
 <h2 id="how">How it works</h2>
 
@@ -135,7 +135,7 @@ Yes. The pass has partner venues in Germany, Austria, Belgium, Spain, France, th
 <summary>Also worth reading</summary>
 
 - [Flexible training in Germany](/de/) (local language)
-- [Everything about ClassPass](/de/classpass/) (local language)
+- [Everything about ClassPass](/de/classpass-membership/)
 - [Urban Sports Club and ClassPass: the differences](/de/urban-sports-club-und-classpass/) (local language)
 
 </details>

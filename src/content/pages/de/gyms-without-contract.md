@@ -47,7 +47,7 @@ Without a minimum term you pay a one-off startup fee of €39. On top of that co
 <p class="klein">Cancelling: see <a href="/de/cancel-fitness-first-germany/">Cancelling Fitness First</a>.</p>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/fitness-first/">All about Fitness First (in German)</a>
+<a class="knop knop-rand" href="/de/fitness-first-prices/">All about Fitness First</a>
 </div>
 
 <h2 id="urban-sports-club">Urban Sports Club: cancel monthly</h2>
@@ -55,7 +55,7 @@ Without a minimum term you pay a one-off startup fee of €39. On top of that co
 With Urban Sports Club you pay a fixed price per month and check in at partner venues, for the gym, classes or other sports depending on your membership. The monthly membership can be cancelled monthly.
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/urban-sports-club/">All about Urban Sports Club (in German)</a>
+<a class="knop knop-rand" href="/de/urban-sports-club-membership/">All about Urban Sports Club</a>
 </div>
 
 <h2 id="mcfit">McFit Flex: no fixed term</h2>
@@ -79,7 +79,7 @@ In the first month you pay €88.90 in total with Flex (total price according to
 With Flex you pay €9.99 more per 4 weeks at Basic-Fit than with the yearly contract, and you cancel any time with 4 weeks' notice.
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/basic-fit/">All about Basic-Fit (in German)</a>
+<a class="knop knop-rand" href="/de/basic-fit-membership/">All about Basic-Fit</a>
 </div>
 
 <h2 id="john-reed">JOHN REED Flex: cancel monthly</h2>

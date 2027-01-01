@@ -3,7 +3,7 @@ title: "Urban Sports Club in Spain: memberships, prices and cities"
 seoTitle: "Urban Sports Club Spain: prices, memberships, how it works"
 path: "/es/urban-sports-club-membership/"
 vertaling: "/es/urban-sports-club/"
-description: "Urban Sports Club in Spain, in English: Essential, Classic, Premium and Max with monthly prices in Madrid and Barcelona, check-in limits, online classes and the cities covered."
+description: "Urban Sports Club in Spain, in English: Essential, Classic, Premium and Max, monthly prices in Madrid, check-in limits and online classes."
 lang: en
 land: es
 byline: "Updated December 2026"
@@ -11,7 +11,7 @@ crumb: "Urban Sports Club (English)"
 kicker: "Sports pass"
 ---
 
-<div class="fotobanner smal foto-naast foto-urban-sports" role="img" aria-label="Climber in a bouldering gym"></div>
+<div class="fotobanner smal foto-naast foto-urban-sports" role="img" aria-label="Climber in a bouldering gym"><span class="fotocredit">Photo: Pavel Danilyuk</span></div>
 
 Urban Sports Club is a sports pass with one fixed price per month. With your membership you check in at partner gyms and studios: gym, yoga, Pilates, boxing, swimming, climbing and more. The higher your membership, the more visits and venues you get. The pass works in Madrid, Barcelona and many other cities in Spain, and in other European countries. This is a short English guide; the full Spanish page is [Urban Sports Club (Español)](/es/urban-sports-club/).
 
@@ -135,6 +135,6 @@ Yes. The pass has partner venues in Germany, Austria, Belgium, Spain, France, th
 <summary>Also worth reading</summary>
 
 - [Flexible training in Spain](/es/) (local language)
-- [Everything about ClassPass](/es/classpass/) (local language)
+- [Everything about ClassPass](/es/classpass-membership/)
 
 </details>

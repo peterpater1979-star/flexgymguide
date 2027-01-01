@@ -22,15 +22,15 @@ Basic-Fit is a low-price gym chain. Almost 100 clubs in Germany (over 30 open 24
 | **Type** | Low-price gym chain |
 | **Memberships** | Comfort, Premium and Ultimate |
 | **Price** | From €24.99 per 4 weeks with an annual contract |
-| **Without a long contract** | <span class="ja" aria-hidden="true">✓</span> Flex: €9.99 more per 4 weeks, 4 weeks notice |
-| **Start fee** | Annual contract: €19.99 (Comfort), €9.99 (Premium) or €4.99 (Ultimate); Flex: €19.99 |
+| **Without a long contract** | <span class="ja" aria-hidden="true">✓</span> Flex: €9.99 more per 4 weeks, 4 weeks' notice |
+| **Start fee** | Annual contract: up to €19.99, depending on the membership; Flex: €19.99 |
 | **Day pass** | €11.99 for one visit |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> With Premium or Ultimate, in all clubs in the six countries |
 
 <p class="klein">Prices and terms change regularly. Always check the current situation with Basic-Fit.</p>
 
 <div class="knoppen">
-<a class="knop knop-rand" href="/de/classpass/">Go to the Basic-Fit website</a>
+<a class="knop knop-rand" href="https://www.basic-fit.com/de-de/preise">Go to the Basic-Fit website</a>
 </div>
 
 <h2 id="memberships">Memberships and prices</h2>
@@ -38,8 +38,8 @@ Basic-Fit is a low-price gym chain. Almost 100 clubs in Germany (over 30 open 24
 | Membership | Annual contract | Flex | What you get |
 | --- | --- | --- | --- |
 | **Comfort** | €24.99 | €34.98 | All clubs in Germany |
-| **Premium** | €29.99 | €39.98 | All clubs in 6 countries, one friend per week, massage chairs |
-| **Ultimate** | €34.99 | €44.98 | All clubs in 6 countries, friends without limit, Yanga Sports Water, freezing included |
+| **Premium** | €29.99 | €39.98 | All clubs in 6 countries, one friend per week |
+| **Ultimate** | €34.99 | €44.98 | All clubs in 6 countries, friends without limit, massage chairs, Yanga Sports Water, freezing included |
 
 Prices per 4 weeks (December 2026), paid in advance, so 13 times a year. Flex costs €9.99 more per 4 weeks than the annual contract and has no minimum term. Every membership includes the Basic-Fit app with workouts, video workouts in the club and live classes in clubs that offer them.
 
@@ -49,7 +49,7 @@ Prices per 4 weeks (December 2026), paid in advance, so 13 times a year. Flex co
 | --- | --- | --- |
 | **Minimum term** | 52 weeks | None |
 | **Cancelling** | After 52 weeks, with 4 weeks' notice | Any time, with 4 weeks' notice |
-| **Start fee** | €19.99 (Comfort), €9.99 (Premium), €4.99 (Ultimate) | €19.99 |
+| **Start fee** | Up to €19.99, depending on the membership | €19.99 |
 
 Not sure you will keep going? Flex is the safe choice: you pay a little more but you are not tied. If you will train for at least a year, the annual contract is cheaper.
 
@@ -77,7 +77,7 @@ You travel to other countries, or sometimes bring a friend along.
 
 ### Ultimate
 
-You often train with a friend, want sports water, or expect to freeze your membership. Ultimate also has the lowest start fee on an annual contract.
+You often train with a friend, want sports water, or expect to freeze your membership.
 
 </div>
 
@@ -87,7 +87,6 @@ You often train with a friend, want sports water, or expect to freeze your membe
 
 | Extra | Price | Included in |
 | --- | --- | --- |
-| **Massage chairs** | €1.99 per 4 weeks | Premium and Ultimate |
 | **Yanga Sports Water** | €4.99 per 4 weeks | Ultimate |
 | **Freezing your membership** | €2.99 per 4 weeks | Ultimate |
 | **Day pass** | €11.99 per visit | For non-members |
@@ -104,7 +103,7 @@ Read our city guides: [Berlin](/de/berlin/), [Hamburg](/de/hamburg/), [Munich](/
 
 <h2 id="choice">Basic-Fit or ClassPass?</h2>
 
-Basic-Fit is very cheap if you go to the gym often and do not need classes at other studios. If you want to switch between yoga, boxing and cycling, a sports pass such as ClassPass often fits better. See [ClassPass in Germany](/de/classpass/) (local language).
+Basic-Fit is very cheap if you go to the gym often and do not need classes at other studios. If you want to switch between yoga, boxing and cycling, a sports pass such as ClassPass often fits better. See [ClassPass in Germany](/de/classpass-membership/).
 
 ## Frequently asked questions
 
@@ -125,7 +124,7 @@ Yes, Flex. You pay about €9.99 more per 4 weeks than with an annual contract a
 <details>
 <summary>Can I train abroad with Basic-Fit?</summary>
 
-With Premium or Ultimate you can train in all clubs in Germany, the Netherlands, Belgium, Luxembourg, France and Spain. Comfort covers clubs in germany only.
+With Premium or Ultimate you can train in all clubs in Germany, the Netherlands, Belgium, Luxembourg, France and Spain. Comfort covers clubs in Germany only.
 
 </details>
 

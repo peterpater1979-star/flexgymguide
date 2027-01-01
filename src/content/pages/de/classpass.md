@@ -15,8 +15,6 @@ kicker: "Anbieter: Sportpass"
 
 ClassPass ist ein Sportpass: Du zahlst einen Monatsbeitrag und bekommst dafür Credits. Die löst du für Kurse und Gym-Besuche in Studios und Fitnessstudios ein, die bei ClassPass mitmachen. So bist du nicht an einen Ort oder eine Sportart gebunden. Neu bei ClassPass? In Deutschland testest du derzeit 1 Monat gratis mit 10 Workouts.
 
-<p class="klein"><a href="/de/classpass-membership/">In English</a></p>
-
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-de/?epi=fgg-de-classpass">Teste 1 Monat gratis mit 10 Workouts</a>
 </div>

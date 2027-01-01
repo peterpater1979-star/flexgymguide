@@ -14,8 +14,6 @@ kicker: "Aanbieder: sportpas"
 
 Urban Sports Club is een sportpas met een vaste prijs per maand. Met je abonnement check je in bij partnerlocaties: gym, yoga, pilates, boksen, zwemmen, klimmen en meer. Hoe hoger je abonnement, hoe meer bezoeken per maand en hoe meer locaties. De pas zit in grote Nederlandse steden en in andere Europese landen.
 
-<p class="klein"><a href="/nl/urban-sports-club-membership/">In English</a></p>
-
 <h2 id="kort">In het kort</h2>
 
 | | Urban Sports Club |
