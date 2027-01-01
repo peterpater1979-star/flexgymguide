@@ -100,7 +100,8 @@ Students get a discount at every club and every access level. At Koningin Wilhel
 
 <div class="sportfotos">
 <figure><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Training floor with sled track at Trainmore Koninginneweg" width="1000" height="603" loading="lazy"><figcaption>Training floor, Koninginneweg (Amsterdam)</figcaption></figure>
-<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Recovery zone with massage guns and chairs" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><span class="fotocredit">Foto's: Peter</span></span><figcaption>Recovery zone</figcaption></figure>
+<figure><img src="/img/foto/trainmore-koninginneweg/herstelzone.webp" alt="Recovery zone with massage guns and chairs" width="750" height="1000" loading="lazy" style="object-position:50% 15%"><figcaption>Recovery zone</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/trainmore-koninginneweg/herstelrollers.webp" alt="Rollers in the recovery zone" width="1000" height="750" loading="lazy"><span class="fotocredit">Photos: Peter</span></span><figcaption>Rollers</figcaption></figure>
 </div>
 
 <h2 id="cities">Trainmore in your city</h2>
