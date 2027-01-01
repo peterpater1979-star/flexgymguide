@@ -5,7 +5,7 @@ path: "/de/fitness-first/"
 description: "Fitness First Preise: was RED und BLACK pro Woche und im Jahr kosten, Startgebühr, Laufzeit 24, 12 oder 1 Monat, Studentenrabatt und Kündigung."
 lang: de
 land: de
-byline: "Aktualisiert im Dezember 2026"
+byline: "Aktualisiert im Januar 2027"
 crumb: "Fitness First"
 kicker: "Anbieter: Fitnessstudiokette"
 zoekwoorden: "FIT ONE, Smile X"
@@ -64,7 +64,7 @@ Fitness First rechnet pro Woche ab. Der Preis hängt vom Club (RED oder BLACK), 
 
 Im RED-Club Berlin Schöneberg zahlen Studierende 12,90 € pro Woche bei 1 Monat Laufzeit, 9,90 € bei 12 Monaten und 7,90 € bei 24 Monaten (Oktober 2026). RED ist also deutlich günstiger als BLACK.
 
-Ein zweites Beispiel aus Frankfurt, mit allen drei Varianten (Dezember 2026, ohne Aktionen):
+Ein zweites Beispiel aus Frankfurt, mit allen drei Varianten (Januar 2027, ohne Aktionen):
 
 | Laufzeit | RED BASIC (Bockenheim) | RED ALL-IN (Bockenheim) | BLACK (Westend) |
 | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Ein zweites Beispiel aus Frankfurt, mit allen drei Varianten (Dezember 2026, ohn
 | **12 Monate** | 10,90 € | 12,90 € | 19,90 € |
 | **24 Monate** | 8,90 € | 10,90 € | 17,90 € |
 
-<p class="klein">Preise pro Woche, Clubs Frankfurt Bockenheim und Frankfurt Westend, Stand Dezember 2026. Den aktuellen Preis für deinen Club siehst du auf der Website von Fitness First.</p>
+<p class="klein">Preise pro Woche, Clubs Frankfurt Bockenheim und Frankfurt Westend, Stand Januar 2027. Den aktuellen Preis für deinen Club siehst du auf der Website von Fitness First.</p>
 
 <h3>Laufzeit und Extras</h3>
 
@@ -86,7 +86,7 @@ Zum Wochenbeitrag kommen bei jeder Laufzeit einmalige Kosten und Pauschalen dazu
 | **Trainingspaket** | 39 € zum Start |
 | **Trainingspaket Update** | 39 € alle 6 Monate |
 
-In einigen Clubs kostet das Trainingspaket 49 € statt 39 €.
+In einigen Clubs kostet das Trainingspaket 49 € statt 39 €. Laut Fitness First sind das (Stand Januar 2027) Leipzig Messehof, Dresden Prager Straße, Düsseldorf Im Lighthouse und in München Laim, Schwabing, Am Marienplatz, Haidhausen, Sendling, Hofstatt und Der Bogen.
 
 Das Trainingspaket umfasst zweimal im Jahr eine Anamnese und eine Körperanalyse. Fitness First verzichtet in Aktionen manchmal auf die Startgebühr, das Trainingspaket bleibt aber.
 
@@ -110,7 +110,7 @@ Rechnen wir das erste Jahr durch: 52 Wochenbeiträge plus Startgebühr, Training
 | **12 Monate** | 684 € | 788 € | 1.152 € |
 | **24 Monate** | 580 € | 684 € | 1.048 € |
 
-<p class="klein">Rechnung FlexGymGuide mit den Frankfurter Preisen vom Dezember 2026 (Bockenheim und Westend), ohne Aktionen und ohne Extras, gerundet. Mit 24 Monaten bist du zwei Jahre gebunden: Über die ganze Laufzeit zahlst du bei RED BASIC etwa 1.120 €.</p>
+<p class="klein">Rechnung FlexGymGuide mit den Frankfurter Preisen vom Januar 2027 (Bockenheim und Westend), ohne Aktionen und ohne Extras, gerundet. Mit 24 Monaten bist du zwei Jahre gebunden: Über die ganze Laufzeit zahlst du bei RED BASIC etwa 1.120 €.</p>
 
 **Was kostet die Freiheit ohne Vertrag?** Mit 1 Monat Laufzeit zahlst du bei RED etwa 156 € im Jahr mehr als mit 12 Monaten, bei BLACK etwa 312 €. Gegenüber 24 Monaten sind es bei RED BASIC sogar 260 € im Jahr.
 
@@ -159,7 +159,7 @@ Kurse sind bei RED ALL-IN und BLACK inklusive. Das Angebot ist groß: LES MILLS,
 
 <h2 id="studenten">Studentenrabatt</h2>
 
-Studierende, Schüler:innen und Azubis bis einschließlich 25 Jahre zahlen einen niedrigeren Wochenpreis, in RED- und in BLACK-Clubs, und keine Anmeldegebühr. Als Nachweis lädst du deine Immatrikulationsbescheinigung, deinen Ausbildungsvertrag oder deinen Schülerausweis in der App oder im Mitgliederbereich hoch. Mehr Tipps: [Sport im Studium](/de/sport-im-studium/).
+Studierende, Schüler:innen und Azubis bis einschließlich 25 Jahre zahlen einen niedrigeren Wochenpreis, in RED- und in BLACK-Clubs, und keine Anmeldegebühr. Beispiel Frankfurt Bockenheim (RED, Januar 2027): Studierende bekommen den ALL-IN-Umfang zum BASIC-Preis, also 13,90 €, 10,90 € und 8,90 € pro Woche bei 1, 12 und 24 Monaten. Im BLACK-Club Frankfurt Westend zahlen Studierende 22,90 €, 16,90 € und 14,90 € pro Woche. Als Nachweis lädst du deine Immatrikulationsbescheinigung, deinen Ausbildungsvertrag oder deinen Schülerausweis in der App oder im Mitgliederbereich hoch. Mehr Tipps: [Sport im Studium](/de/sport-im-studium/).
 
 <h2 id="freunde">Freunde mitbringen</h2>
 
@@ -331,7 +331,7 @@ Alles dazu in [Fitness First kündigen](/de/fitness-first-kuendigen/).
 
 </details>
 
-<p class="klein">Österreich: 3 Clubs in Wien und 1 in Vösendorf, dazu Clubs in der Steiermark (Graz, Gleisdorf, Lieboch, Peggau, Feldbach, Fürstenfeld, Hartberg) und in Oberwart im Burgenland. Insgesamt 230 Clubs. Stand: Dezember 2026.</p>
+<p class="klein">Österreich: 3 Clubs in Wien und 1 in Vösendorf, dazu Clubs in der Steiermark (Graz, Gleisdorf, Lieboch, Peggau, Feldbach, Fürstenfeld, Hartberg) und in Oberwart im Burgenland. Insgesamt 230 Clubs. Stand: Januar 2027.</p>
 
 <div class="met-banner">
 
@@ -361,7 +361,7 @@ Noch unsicher? Buch online ein kostenloses Probetraining, einlösbar in allen Fi
 <details open>
 <summary>Was kostet Fitness First im Monat?</summary>
 
-Fitness First rechnet pro Woche ab, nicht pro Monat. Der Preis hängt vom Club, von der Mitgliedschaft (RED oder BLACK) und von der Laufzeit ab. In Frankfurt kostet RED BASIC im Dezember 2026 zum Beispiel 8,90 bis 13,90 € pro Woche, BLACK 17,90 bis 25,90 €. Pro Monat sind das etwa 39 bis 60 € bei RED BASIC und 78 bis 112 € bei BLACK, plus Startgebühr und Trainingspaket. Den aktuellen Preis siehst du auf der Website von Fitness First beim Club deiner Wahl.
+Fitness First rechnet pro Woche ab, nicht pro Monat. Der Preis hängt vom Club, von der Mitgliedschaft (RED oder BLACK) und von der Laufzeit ab. In Frankfurt kostet RED BASIC im Januar 2027 zum Beispiel 8,90 bis 13,90 € pro Woche, BLACK 17,90 bis 25,90 €. Pro Monat sind das etwa 39 bis 60 € bei RED BASIC und 78 bis 112 € bei BLACK, plus Startgebühr und Trainingspaket. Den aktuellen Preis siehst du auf der Website von Fitness First beim Club deiner Wahl.
 
 </details>
 
@@ -410,7 +410,7 @@ Eine Startgebühr von 39 € und ein Trainingspaket von 39 €, danach alle 6 Mo
 <details>
 <summary>Was kostet Fitness First im Jahr?</summary>
 
-In Frankfurt zahlst du im ersten Jahr mit RED BASIC etwa 580 € (24 Monate) bis 840 € (1 Monat Laufzeit), mit BLACK etwa 1.048 € bis 1.464 €, jeweils inklusive Startgebühr und Trainingspaket (Dezember 2026). In anderen Clubs kann es etwas mehr oder weniger sein.
+In Frankfurt zahlst du im ersten Jahr mit RED BASIC etwa 580 € (24 Monate) bis 840 € (1 Monat Laufzeit), mit BLACK etwa 1.048 € bis 1.464 €, jeweils inklusive Startgebühr und Trainingspaket (Januar 2027). In anderen Clubs kann es etwas mehr oder weniger sein.
 
 </details>
 
