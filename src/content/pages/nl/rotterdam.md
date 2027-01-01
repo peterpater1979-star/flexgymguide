@@ -8,7 +8,11 @@ land: nl
 byline: "Bijgewerkt in december 2026"
 crumb: "Rotterdam"
 kicker: "Stadsgids Rotterdam"
+kopMobiel: true
+kopSterk: true
 ---
+
+<div class="fotobanner smal met-img" style="--pos: center 60%"><img src="/img/foto/rotterdam-erasmusbrug.webp" alt="De Erasmusbrug in Rotterdam met de skyline erachter, gezien vanaf de overkant van de Maas" width="1000" height="671"><span class="fotocredit">Foto: Clickerhappy</span></div>
 
 In Rotterdam kies je tussen twee sportpassen, Urban Sports Club en ClassPass, met studio's van Kralingen tot Zuid, of een vaste club bij Trainmore, SportCity, Basic-Fit, BigGym, Anytime Fitness of Go! Health Clubs. Zwem je liever, dan heeft Sportfondsen vier zwembaden in de stad. Hieronder zie je wat elk kost en hoe flexibel je bent. Wil je helemaal nergens aan vastzitten? Lees [Sporten zonder contract in Rotterdam](/nl/sporten-zonder-contract-rotterdam/).
 

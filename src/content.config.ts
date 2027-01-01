@@ -13,6 +13,7 @@ const pages = defineCollection({
     land: z.enum(['global', 'nl', 'de', 'at', 'ch', 'uk', 'be', 'fr', 'es', 'pt', 'ie', 'lu', 'dk', 'se', 'no', 'fi', 'guides']).default('global'),
     crumb: z.string().optional(), // korte naam in het kruimelpad
     kicker: z.string().optional(), // regel boven de titel
+    kopSterk: z.boolean().optional(), // kopzonefoto duidelijker (meer contrast) op pagina's die Peter kiest, nu /nl/rotterdam/
     kopMobiel: z.boolean().optional(), // kopzonefoto ook op mobiel, met open keuzehulpknop (stads- en landpagina's die Peter kiest)
     byline: z.string().optional(), // "Door [AUTEUR] · Bijgewerkt op [DATUM]"
     verbergByline: z.boolean().optional(), // alleen de zichtbare regel verbergen; de Article-schema blijft
