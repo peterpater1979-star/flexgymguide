@@ -94,6 +94,8 @@ Mit RED BASIC kannst du Extras für je 2 € pro Woche dazubuchen: EGYM (chipges
 
 <div data-ff-actie="pagina"></div>
 
+<p class="klein">Den aktuellen Preis für deinen Club siehst du auf der Website von Fitness First:</p>
+
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first">Mitgliedschaft abschließen</a>
 </div>
