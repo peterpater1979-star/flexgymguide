@@ -100,6 +100,10 @@ Mit RED BASIC kannst du Extras für je 2 € pro Woche dazubuchen: EGYM (chipges
 
 <div data-ff-actie="pagina"></div>
 
+<div class="knoppen">
+<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first">Mitgliedschaft abschließen</a>
+</div>
+
 <div data-ff-banner></div>
 
 <h2 id="jahr">Was du in einem Jahr zahlst</h2>
@@ -141,6 +145,10 @@ Mit 12 Monaten zahlst du das ganze Jahr, auch wenn du früher aufhörst. Mit 1 M
 - Prüf die Öffnungszeiten und ob dein Club Sauna, Pool oder Kinderbetreuung hat.
 - Nutz zuerst das Probetraining, am besten zu der Uhrzeit, zu der du später trainierst.
 - Lies die Kündigungsfrist im Vertrag, bevor du unterschreibst.
+
+<div class="knoppen">
+<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first">Zu Fitness First</a>
+</div>
 
 <h2 id="ausstattung">Ausstattung</h2>
 

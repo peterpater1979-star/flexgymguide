@@ -105,6 +105,10 @@ Freedom costs extra: a 1-month contract costs about €156 a year more than 12 m
 
 Before you sign, check whether your club is RED or BLACK, add the start fee and training package (€117 in the first year, €137 in clubs with the €49 package), look at the opening hours, and read the notice period in the contract. Use the free trial first, ideally at the time of day you'll actually train.
 
+<div class="knoppen">
+<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first-prices">Join Fitness First</a>
+</div>
+
 <h2 id="students">Student discount</h2>
 
 Students, school pupils and trainees up to and including 25 pay a lower weekly price, at RED and BLACK clubs, and no registration fee. Example Frankfurt Bockenheim (RED, January 2027): students get the ALL-IN scope at the BASIC price, so €13.90, €10.90 and €8.90 per week on 1, 12 and 24 months. At the BLACK club Frankfurt Westend students pay €22.90, €16.90 and €14.90 per week. As proof you upload your enrolment certificate, training contract or school ID in the app or the member area. More tips: [working out as a student](/guides/working-out-as-a-student/).
