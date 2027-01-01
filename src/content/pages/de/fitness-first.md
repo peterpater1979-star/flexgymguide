@@ -17,6 +17,12 @@ Fitness First ist eine große Fitnessstudiokette mit 218 Clubs in Deutschland un
 
 In der Servicestudie des Deutschen Instituts für Service-Qualität (DISQ) im Auftrag von ntv, veröffentlicht im Januar 2026, belegte Fitness First Rang 2 von 7 getesteten Ketten mit dem Urteil „sehr gut“. Laut DISQ hatte Fitness First dabei das beste Ergebnis bei Trainingsbedingungen und Angebot. Grundlage waren 63 verdeckte Tests vor Ort.
 
+<p class="klein">Den aktuellen Preis für deinen Club siehst du auf der Website von Fitness First:</p>
+
+<div class="knoppen">
+<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first">Fitness First besuchen</a>
+</div>
+
 <p class="klein"><a href="/de/fitness-first-prices/">In English</a></p>
 
 <h2 id="kurz">Kurz und knapp</h2>
@@ -93,12 +99,6 @@ Das Trainingspaket umfasst zweimal im Jahr eine Anamnese und eine Körperanalyse
 Mit RED BASIC kannst du Extras für je 2 € pro Woche dazubuchen: EGYM (chipgesteuerte Kraftgeräte), PERFORMANCE (Freihantel und Plate Loaded), Getränke-Flat und Massage-Flat. Bei RED ALL-IN und BLACK ist mehr inklusive, etwa Kurse und die Getränke-Flat. Ein einziges Extra kostet schon so viel wie der Aufpreis von BASIC auf ALL-IN (2 € pro Woche).
 
 <div data-ff-actie="pagina"></div>
-
-<p class="klein">Den aktuellen Preis für deinen Club siehst du auf der Website von Fitness First:</p>
-
-<div class="knoppen">
-<a class="knop knop-affiliate" href="/go/fitness-first-de/?clickref=fgg-de-fitness-first">Mitgliedschaft abschließen</a>
-</div>
 
 <div data-ff-banner></div>
 
