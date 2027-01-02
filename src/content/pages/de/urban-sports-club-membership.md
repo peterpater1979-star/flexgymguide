@@ -41,7 +41,7 @@ Urban Sports Club is a sports pass with one fixed price per month. With your mem
 | **Premium** | €115 | 1 per day, more venues and 4 Plus check-ins | Up to 30 | <span class="ja" aria-hidden="true">✓</span> Unlimited |
 | **Max** | €165 | 1 per day, the most venues and 8 Plus check-ins | Up to 30 | <span class="ja" aria-hidden="true">✓</span> Unlimited |
 
-Urban Sports Club says Classic is its most popular membership. Prices are for the monthly membership (cancel every month) in Berlin, December 2026. In Germany, Classic, Premium and Max allow 1 check-in per day, Essential 8 per month. Every venue can also set its own limits, so check the venue profile in the app. Video on demand never counts towards your limit.
+Urban Sports Club says Classic is its most popular membership. Prices are for the monthly membership (cancel every month) in Berlin, December 2026. In Germany, Classic, Premium and Max allow 1 check-in per day, and Essential allows 8 per month. Every venue can also set its own limits, so check the venue profile in the app. Video on demand never counts towards your limit.
 
 <h2 id="longer">Cheaper with a 1- or 2-year contract</h2>
 
@@ -52,8 +52,8 @@ Besides the monthly membership there are 1-year and 2-year contracts. You get th
 | You train | Often fits |
 | --- | --- |
 | About once or twice a week | **Essential** |
-| Several times a week, with variety | **Classic**, the most chosen membership |
-| Also at venues with a wider choice | **Premium** or **Max**: more venues and Plus check-ins |
+| Several times a week, with variety | **Classic**, the most popular membership |
+| At a wider choice of venues | **Premium** or **Max**: more venues and Plus check-ins |
 
 <h2 id="how">How it works</h2>
 
@@ -92,28 +92,28 @@ Besides the monthly membership there are 1-year and 2-year contracts. You get th
 - **1 or 2 years:** you pay until the end of the contract. To stop it renewing monthly, cancel at least 3 days before the end.
 - **Right of withdrawal:** 14 days after signing up, without giving a reason.
 
-Step by step: [cancel Urban Sports Club](/de/urban-sports-club-kuendigen/) (local language).
+Step by step: [cancel Urban Sports Club](/de/urban-sports-club-kuendigen/) (in German).
 
 ## Frequently asked questions
 
 <details open>
 <summary>How much does Urban Sports Club cost in Germany?</summary>
 
-In Berlin the monthly membership costs €45 (Essential), €75 (Classic), €115 (Premium) or €165 (Max) per month (December 2026). Other cities can differ, so check the price for your city on their website.
+In Berlin the monthly membership costs €45 (Essential), €75 (Classic), €115 (Premium) or €165 (Max) per month (December 2026). Prices in other cities can differ, so check the price for your city on the Urban Sports Club website.
 
 </details>
 
 <details>
 <summary>Can I cancel Urban Sports Club every month?</summary>
 
-Yes, with the monthly membership: cancel 3 days before the renewal. The 1- and 2-year contracts are cheaper per month but tie you for 12 or 24 months.
+Yes, with the monthly membership: cancel 3 days before the renewal. The 1- and 2-year contracts are cheaper per month but tie you in for 12 or 24 months.
 
 </details>
 
 <details>
 <summary>How often can I go to the same venue?</summary>
 
-In Germany, Classic, Premium and Max allow 1 check-in per day, Essential 8 per month. Every venue can also set its own limits, so check the venue profile in the app.
+In Germany, Classic, Premium and Max allow 1 check-in per day, and Essential allows 8 per month. Every venue can also set its own limits, so check the venue profile in the app.
 
 </details>
 
@@ -127,15 +127,15 @@ According to Urban Sports Club there is no sign-up fee. Watch the cancellation d
 <details>
 <summary>Can I use Urban Sports Club in another country?</summary>
 
-Yes. The pass has partner venues in Germany, Austria, Belgium, Spain, France, the Netherlands and Portugal. While travelling you use your membership on the spot, depending on your membership. Prices and offer differ per country and city.
+Yes. The pass has partner venues in Germany, Austria, Belgium, Spain, France, the Netherlands and Portugal. Which venues you can use there depends on your membership. Prices and the choice of venues differ per country and city.
 
 </details>
 
 <details class="verder">
 <summary>Also worth reading</summary>
 
-- [Flexible training in Germany](/de/) (local language)
+- [Flexible training in Germany](/de/) (in German)
 - [Everything about ClassPass](/de/classpass-membership/)
-- [Urban Sports Club and ClassPass: the differences](/de/urban-sports-club-und-classpass/) (local language)
+- [Urban Sports Club and ClassPass: the differences](/de/urban-sports-club-und-classpass/) (in German)
 
 </details>

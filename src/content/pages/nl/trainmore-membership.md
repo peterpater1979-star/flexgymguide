@@ -1,5 +1,5 @@
 ---
-title: "Trainmore: clubs, prices and €1 discount per workout"
+title: "Trainmore: clubs, prices and €1 off per workout"
 seoTitle: "Trainmore membership: prices, clubs and how it works"
 path: "/nl/trainmore-membership/"
 vertaling: "/nl/trainmore/"
@@ -13,7 +13,7 @@ kicker: "Gym chain"
 
 <div class="fotobanner smal foto-naast foto-trainmore" role="img" aria-label="Gym"><span class="fotocredit">Photo: Victor Freitas</span></div>
 
-Trainmore is a Dutch gym chain with 57 of its own clubs, most of them in Amsterdam. Your membership covers the gym floor, group classes and the extras of your club, such as sauna or coffee. Its special feature is the discount per workout: the more often you train, the less you pay. This page is a short English guide. The full Dutch page is [Trainmore (Nederlands)](/nl/trainmore/).
+Trainmore is a Dutch gym chain with 57 clubs of its own, most of them in Amsterdam. Your membership covers the gym floor, group classes and the extras of your club, such as sauna or coffee. Its special feature is the discount per workout: the more often you train, the less you pay. This page is a short English guide. The full Dutch page is [Trainmore (Nederlands)](/nl/trainmore/).
 
 <h2 id="short">In short</h2>
 
@@ -65,13 +65,13 @@ You get €1 off for every workout of at least 30 minutes, with a maximum of 1 p
 
 <h2 id="after">After your contract</h2>
 
-After a 1- or 2-year contract your membership does not turn into Flex. It continues for an indefinite period at your own rate (with a yearly inflation-based indexation) and you can cancel at any time with one month's notice. If you change club or access level after your contract, a new contract period starts. Cancelling is only possible online, in the app or through the contact form. Everything about notice periods, stopping early and freezing is in [Cancelling Trainmore](/nl/cancel-trainmore/).
+After a 1- or 2-year contract your membership does not turn into Flex. It continues for an indefinite period at your own rate (adjusted for inflation every year) and you can cancel at any time with one month's notice. If you change club or access level after your contract, a new contract period starts. Cancelling is only possible online, in the app or through the contact form. Read all about notice periods, stopping early and freezing in [Cancelling Trainmore](/nl/cancel-trainmore/).
 
 <h2 id="students">Students</h2>
 
 <div class="fotobanner smal foto-naast met-img"><img src="/img/foto/trainmore-koninginneweg/trainingsvloer.webp" alt="Training floor with sled track at Trainmore Koninginneweg" width="1000" height="603" loading="lazy"></div>
 
-Students get a discount at every club and every access level. At Koningin Wilhelminaplein, Home costs €77 per 4 weeks for students with a 1-year contract (December 2026), with no starter package. You need to hand in a valid proof of enrolment every year. Check the price for your club on Trainmore's student page. More tips: [working out as a student](/guides/working-out-as-a-student/).
+Students get a discount at every club and every access level. At Koningin Wilhelminaplein, Home costs €77 per 4 weeks for students with a 1-year contract (December 2026), with no starter package. You need to hand in valid proof of enrolment every year. Check the price for your club on Trainmore's student page. More tips: [working out as a student](/guides/working-out-as-a-student/).
 
 <h2 id="who">Who is Trainmore for?</h2>
 
@@ -83,7 +83,7 @@ Students get a discount at every club and every access level. At Koningin Wilhel
 
 - Anyone who trains three times a week or more
 - Strength and cardio at a club close to home or work
-- Group classes such as reformer pilates or boxing
+- Group classes such as reformer Pilates or boxing
 - Extras like sauna, coffee and shakes
 
 </div>

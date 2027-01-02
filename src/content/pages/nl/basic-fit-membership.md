@@ -3,7 +3,7 @@ title: "Basic-Fit in the Netherlands: memberships, prices and Flex"
 seoTitle: "Basic-Fit the Netherlands: Comfort, Premium, Ultimate and Flex prices"
 path: "/nl/basic-fit-membership/"
 vertaling: "/nl/basic-fit/"
-description: "Basic-Fit in the Netherlands, in English: Comfort, Premium and Ultimate, annual contract or Flex, prices per 4 weeks, start fee, day pass and extras."
+description: "Basic-Fit in the Netherlands, in English: Comfort, Premium and Ultimate, annual contract or Flex, prices per 4 weeks, joining fee, day pass and extras."
 lang: en
 land: nl
 byline: "Updated December 2026"
@@ -13,7 +13,7 @@ kicker: "Gym chain"
 
 <div class="fotobanner smal foto-naast foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Strength machines in a Basic-Fit gym" width="1000" height="667"><span class="fotocredit">Photo: Basic-Fit</span></div>
 
-Basic-Fit is a low-price gym chain. Clubs across the Netherlands, plus Belgium, Luxembourg, France, Spain and Germany. You choose a membership (Comfort, Premium or Ultimate) and then whether you sign for a year or take Flex, which you can stop whenever you want. This is a short English guide; the full Dutch page is [Basic-Fit (Nederlands)](/nl/basic-fit/).
+Basic-Fit is a low-price gym chain with clubs across the Netherlands, plus Belgium, Luxembourg, France, Spain and Germany. You choose a membership (Comfort, Premium or Ultimate) and then whether you sign for a year or take Flex, which you can cancel at any time. This is a short English guide; the full Dutch page is [Basic-Fit (Nederlands)](/nl/basic-fit/).
 
 <h2 id="short">In short</h2>
 
@@ -23,7 +23,7 @@ Basic-Fit is a low-price gym chain. Clubs across the Netherlands, plus Belgium, 
 | **Memberships** | Comfort, Premium and Ultimate |
 | **Price** | From €24.99 per 4 weeks with an annual contract |
 | **Without a long contract** | <span class="ja" aria-hidden="true">✓</span> Flex: €9.99 more per 4 weeks, 4 weeks' notice |
-| **Start fee** | Annual contract: €19.99 (Comfort), €9.99 (Premium) or €4.99 (Ultimate); Flex: €19.99 |
+| **Joining fee** | Annual contract: €19.99 (Comfort), €9.99 (Premium) or €4.99 (Ultimate); Flex: €19.99 |
 | **Day pass** | €11.99 for one visit |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> With Premium or Ultimate, in all clubs in the six countries |
 
@@ -39,9 +39,9 @@ Basic-Fit is a low-price gym chain. Clubs across the Netherlands, plus Belgium, 
 | --- | --- | --- | --- |
 | **Comfort** | €24.99 | €34.98 | All clubs in the Netherlands |
 | **Premium** | €29.99 | €39.98 | All clubs in 6 countries, one friend per week, massage chairs |
-| **Ultimate** | €34.99 | €44.98 | All clubs in 6 countries, friends without limit, Yanga Sports Water, freezing included |
+| **Ultimate** | €34.99 | €44.98 | All clubs in 6 countries, unlimited friends, massage chairs, Yanga Sports Water, freezing included |
 
-Prices per 4 weeks (December 2026), paid in advance, so 13 times a year. Flex costs €9.99 more per 4 weeks than the annual contract and has no minimum term. Every membership includes the Basic-Fit app with workouts, video workouts in the club and live classes in clubs that offer them.
+Prices per 4 weeks (December 2026), paid in advance, so you pay 13 times a year. Flex costs €9.99 more per 4 weeks than the annual contract and has no minimum term. Every membership includes the Basic-Fit app with workouts, video workouts in the club and live classes in clubs that offer them.
 
 <h2 id="contract">Annual contract or Flex</h2>
 
@@ -49,9 +49,9 @@ Prices per 4 weeks (December 2026), paid in advance, so 13 times a year. Flex co
 | --- | --- | --- |
 | **Minimum term** | 52 weeks | None |
 | **Cancelling** | After 52 weeks, with 4 weeks' notice | Any time, with 4 weeks' notice |
-| **Start fee** | €19.99 (Comfort), €9.99 (Premium), €4.99 (Ultimate) | €19.99 |
+| **Joining fee** | €19.99 (Comfort), €9.99 (Premium), €4.99 (Ultimate) | €19.99 |
 
-Not sure you will keep going? Flex is the safe choice: you pay a little more but you are not tied. If you will train for at least a year, the annual contract is cheaper.
+Not sure you will keep going? Flex is the safe choice: you pay a little more, but you are not tied down. If you know you will train for at least a year, the annual contract is cheaper.
 
 <h2 id="which">Which membership suits you?</h2>
 
@@ -77,7 +77,7 @@ You travel to other countries, or sometimes bring a friend along.
 
 ### Ultimate
 
-You often train with a friend, want sports water, or expect to freeze your membership. Ultimate also has the lowest start fee on an annual contract.
+You often train with a friend, want sports water, or expect to freeze your membership. Ultimate also has the lowest joining fee on an annual contract.
 
 </div>
 
@@ -100,11 +100,11 @@ Cancel via the Basic-Fit app, your online account or the kiosk in the club, with
 
 <h2 id="cities">Basic-Fit in your city</h2>
 
-Read our city guides: [Amsterdam](/nl/amsterdam/), [Rotterdam](/nl/rotterdam/), [The Hague](/nl/den-haag/) and [Utrecht](/nl/utrecht/) (local language).
+Read our city guides: [Amsterdam](/nl/amsterdam/), [Rotterdam](/nl/rotterdam/), [The Hague](/nl/den-haag/) and [Utrecht](/nl/utrecht/) (in Dutch).
 
 <h2 id="choice">Basic-Fit or ClassPass?</h2>
 
-Basic-Fit is very cheap if you go to the gym often and do not need classes at other studios. If you want to switch between yoga, boxing and cycling, a sports pass such as ClassPass often fits better. See [ClassPass in the Netherlands](/nl/classpass-membership/).
+Basic-Fit is very good value if you go to the gym often and do not need classes at other studios. If you want to switch between yoga, boxing and cycling, a sports pass such as ClassPass often fits better. See [ClassPass in the Netherlands](/nl/classpass-membership/).
 
 ## Frequently asked questions
 
@@ -118,7 +118,7 @@ Three: Comfort, Premium and Ultimate. Each one is available as an annual contrac
 <details>
 <summary>Is there a Basic-Fit membership without a contract?</summary>
 
-Yes, Flex. You pay about €9.99 more per 4 weeks than with an annual contract and cancel with 4 weeks' notice.
+Yes, Flex. You pay €9.99 more per 4 weeks than with an annual contract and can cancel with 4 weeks' notice.
 
 </details>
 
@@ -132,7 +132,7 @@ With Premium or Ultimate you can train in all clubs in Germany, the Netherlands,
 <details>
 <summary>How old do I have to be?</summary>
 
-From 16 years. If you are 14 or 15 you can only train together with a member of 16 or older. In 24-hour clubs you must be at least 18 between 22:30 and 7:00.
+You must be at least 16. If you are 14 or 15, you can only train together with a member aged 16 or over. In 24-hour clubs you must be at least 18 between 22:30 and 7:00.
 
 </details>
 

@@ -11,7 +11,7 @@ crumb: "ClassPass Berlin (English)"
 kicker: "Sports pass"
 ---
 
-Berlin has a very large ClassPass offer, spread over the whole city. ClassPass is a sports pass that works with credits: you pick a monthly plan and book studio classes and gym visits with those credits. This is a short English guide with a selection of studios by district and by type of workout. The full German page is [ClassPass Berlin (Deutsch)](/de/classpass-berlin/). The complete, current list is always on ClassPass itself.
+Berlin has a huge choice on ClassPass, spread across the whole city. ClassPass is a sports pass that works with credits: you pick a monthly plan and book studio classes and gym visits with those credits. This is a short English guide with a selection of studios by district and by type of workout. The full German page is [ClassPass Berlin (Deutsch)](/de/classpass-berlin/). The complete, current list is always on ClassPass itself.
 
 <h2 id="short">In short</h2>
 
@@ -27,7 +27,7 @@ Berlin has a very large ClassPass offer, spread over the whole city. ClassPass i
 
 </div>
 
-<p class="klein">Prices and terms change regularly. Always check the current situation with ClassPass.</p>
+<p class="klein">Prices and terms change regularly. Always check the current details with ClassPass.</p>
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-de/?epi=fgg-de-classpass-berlin-guide">Try 1 month free with 10 workouts</a>
@@ -35,7 +35,7 @@ Berlin has a very large ClassPass offer, spread over the whole city. ClassPass i
 
 <h2 id="plans">Plans and prices in Berlin</h2>
 
-You choose how many credits you get per month. From the standard plan up, a credit costs about the same; only the small plans are more expensive per credit.
+You choose how many credits you get per month. From the standard plan upwards, a credit costs about the same; only the small plans are more expensive per credit.
 
 | Plan | Price per month | Price per credit |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ The number of credits a class costs depends on the studio, the type of class and
 | **6 credits** | 7 | about €8.45 |
 | **8 credits** | 5 | about €11.25 |
 
-There is no sign-up fee. The app shows how many credits a class costs before you book. More in our guide [how ClassPass credits work](/guides/classpass-credits/).
+There is no sign-up fee. The app shows how many credits a class costs before you book. Read more in our guide [how ClassPass credits work](/guides/classpass-credits/).
 
 <h2 id="districts">Studios by district</h2>
 
@@ -66,7 +66,7 @@ A few examples per district. There are many more studios than listed here.
 
 ### Mitte
 
-HIIT at Barry's, indoor cycling at BECYCLE & BEYOND, Rocycle and ride.bln, yoga at ŌHIA, strength training at HAGIUS, lagree at Shapesty, barre at barrio barré, yoga at YOGA REBELLION, CrossFit at Win Club and mat Pilates at HALE.NOW.
+HIIT at Barry's, indoor cycling at BECYCLE & BEYOND, Rocycle and ride.bln, yoga at ŌHIA, strength training at HAGIUS, Lagree at Shapesty, barre at barrio barré, yoga at YOGA REBELLION, CrossFit at Win Club and mat Pilates at HALE.NOW.
 
 ### Prenzlauer Berg
 
@@ -82,7 +82,7 @@ OPEN, mat Pilates at HALE.NOW, barre at FEEL THE BARRE, reformer Pilates and cyc
 
 ### Charlottenburg and Wilmersdorf
 
-BEYOND BLN, lagree at Shapesty, Rocycle and Roform at Rostudios on Ku'damm, mat Pilates at HALE.NOW, indoor cycling at ride.bln, the boutique gym NOIR and boxing at Brooklyn Fitboxing.
+BEYOND BLN, Lagree at Shapesty, Rocycle and Roform at Rostudios on Ku'damm, mat Pilates at HALE.NOW, indoor cycling at ride.bln, the boutique gym NOIR and boxing at Brooklyn Fitboxing.
 
 ### Schöneberg, Moabit and Wedding
 
@@ -105,9 +105,9 @@ A selection of studios per type of workout.
 <h2 id="tips">Tips</h2>
 
 - Berlin is big, so look for studios along your daily routes. Many providers have several locations, for example ride.bln, HALE.NOW, STORM, OPEN, Brooklyn Fitboxing and Rostudios.
-- In Mitte and Prenzlauer Berg, lagree, reformer and cycling classes early in the morning and after work are often full first. Book these a few days ahead.
+- In Mitte and Prenzlauer Berg, Lagree, reformer and cycling classes early in the morning and after work are often the first to fill up. Book these a few days ahead.
 - Some classes are women-only, such as YOU GLOW and Pink Frauen Fitness. This is shown in the class description.
-- In summer many classes are outdoors. Check in the app shortly before whether the class is on.
+- In summer many classes are outdoors. Check in the app shortly beforehand that the class is going ahead.
 
 <div class="knoppen">
 <a class="knop knop-rand" href="/de/berlin/">Flexible training in Berlin (German)</a>

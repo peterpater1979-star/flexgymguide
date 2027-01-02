@@ -24,7 +24,7 @@ Amsterdam gives you plenty of choice if you want to train without a yearly contr
 | **Basic-Fit Flex** | No minimum term, 4 weeks' notice | From €34.98 per 4 weeks, plus €19.99 joining fee | Cheap and frequent training, open 24/7 |
 | **SportCity Flex** | Monthly | €42.99 per 4 weeks at Lijnbaansgracht (City One), plus €9.99 joining fee; varies per club | Gym with group classes, day pass available |
 | **Saints & Stars Flex** | 4 weeks' notice | Gold €169 per 4 weeks, Premium €229; credits €15 to €20 per class | Boutique studio with small-group classes, four studios |
-| **Vondelgym** | Per 4 weeks, one period notice | Regular €84.50 per 4 weeks, gym only €61.50, students €46.50, plus €15 joining fee; day pass €19.50 | Gym with boxing and group classes, three gyms |
+| **Vondelgym** | Per 4 weeks, one period's notice | Regular €84.50 per 4 weeks, gym only €61.50, students €46.50, plus €15 joining fee; day pass €19.50 | Gym with boxing and group classes, three gyms |
 | **BigGym Flex** | Every 4 weeks, 4 weeks' notice | €45 per 4 weeks, plus €10 activation; day pass €10 | Big gym with group classes and HYROX, all 16 BigGyms |
 | **Drop-in class or class card** | Not needed | Varies per studio | Now and then at a favourite studio |
 

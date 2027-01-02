@@ -41,7 +41,7 @@ Urban Sports Club is a sports pass with one fixed price per month. With your mem
 | **Premium** | €115 | 14 per month, more venues (one massage included) | Up to 8 | <span class="ja" aria-hidden="true">✓</span> Unlimited |
 | **Max** | €165 | 18 per month, the most venues (two massages included) | Up to 8 | <span class="ja" aria-hidden="true">✓</span> Unlimited |
 
-Urban Sports Club says Classic is its most popular membership. Prices are for the monthly membership (cancel every month) in Amsterdam and Rotterdam, December 2026. Each venue sets how often you can go; you can check in once a day per venue. Every venue can also have its own limits, so check the venue profile in the app. Video on demand never counts towards your limit.
+Urban Sports Club says Classic is its most popular membership. Prices are for the monthly membership (cancel every month) in Amsterdam and Rotterdam, November 2026. Each venue sets its own limit on how often you can go, and you can check in once a day per venue. You can find the limit in the venue profile in the app. Video on demand never counts towards your limit.
 
 <h2 id="longer">Cheaper with a 1- or 2-year contract</h2>
 
@@ -52,8 +52,8 @@ Besides the monthly membership there are 1-year and 2-year contracts. You get th
 | You train | Often fits |
 | --- | --- |
 | About once or twice a week | **Essential** |
-| Several times a week, with variety | **Classic**, the most chosen membership |
-| Also at venues with a wider choice | **Premium** or **Max**: more venues, plus massages |
+| Several times a week, with variety | **Classic**, the most popular membership |
+| At a wider choice of venues | **Premium** or **Max**: more venues, plus massages |
 
 <h2 id="how">How it works</h2>
 
@@ -92,28 +92,28 @@ Besides the monthly membership there are 1-year and 2-year contracts. You get th
 - **1 or 2 years:** you pay until the end of the contract. To stop it renewing monthly, cancel at least 3 days before the end.
 - **Right of withdrawal:** 14 days after signing up, without giving a reason.
 
-Step by step: [cancel Urban Sports Club](/nl/urban-sports-club-opzeggen/) (local language).
+Step by step: [cancel Urban Sports Club](/nl/urban-sports-club-opzeggen/) (in Dutch).
 
 ## Frequently asked questions
 
 <details open>
 <summary>How much does Urban Sports Club cost in the Netherlands?</summary>
 
-In Amsterdam and Rotterdam the monthly membership costs €35 (Essential), €75 (Classic), €115 (Premium) or €165 (Max) per month (December 2026). Other cities can differ, so check the price for your city on their website.
+In Amsterdam and Rotterdam the monthly membership costs €35 (Essential), €75 (Classic), €115 (Premium) or €165 (Max) per month (November 2026). Prices in other cities can differ, so check the price for your city on the Urban Sports Club website.
 
 </details>
 
 <details>
 <summary>Can I cancel Urban Sports Club every month?</summary>
 
-Yes, with the monthly membership: cancel 3 days before the renewal. The 1- and 2-year contracts are cheaper per month but tie you for 12 or 24 months.
+Yes, with the monthly membership: cancel 3 days before the renewal. The 1- and 2-year contracts are cheaper per month but tie you in for 12 or 24 months.
 
 </details>
 
 <details>
 <summary>How often can I go to the same venue?</summary>
 
-Each venue sets how often you can go; you can check in once a day per venue. Every venue can also have its own limits, so check the venue profile in the app.
+Each venue sets its own limit on how often you can go, and you can check in once a day per venue. You can find the limit in the venue profile in the app.
 
 </details>
 
@@ -127,15 +127,15 @@ According to Urban Sports Club there is no sign-up fee. Watch the cancellation d
 <details>
 <summary>Can I use Urban Sports Club in another country?</summary>
 
-Yes. The pass has partner venues in Germany, Austria, Belgium, Spain, France, the Netherlands and Portugal. While travelling you use your membership on the spot, depending on your membership. Prices and offer differ per country and city.
+Yes. The pass has partner venues in Germany, Austria, Belgium, Spain, France, the Netherlands and Portugal. Which venues you can use there depends on your membership. Prices and the choice of venues differ per country and city.
 
 </details>
 
 <details class="verder">
 <summary>Also worth reading</summary>
 
-- [Flexible training in the Netherlands](/nl/) (local language)
+- [Flexible training in the Netherlands](/nl/) (in Dutch)
 - [Everything about ClassPass](/nl/classpass-membership/)
-- [Urban Sports Club and ClassPass: the differences](/nl/urban-sports-club-en-classpass/) (local language)
+- [Urban Sports Club and ClassPass: the differences](/nl/urban-sports-club-en-classpass/) (in Dutch)
 
 </details>

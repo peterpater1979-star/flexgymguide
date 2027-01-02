@@ -25,7 +25,7 @@ ClassPass is a sports pass: you pay one monthly fee and get credits. You spend t
 | --- | --- |
 | **Type** | Sports pass with credits |
 | **Price per month** | Standard plan €59 (37 credits) in Madrid and Barcelona, €49 (30 credits) in Valencia and Murcia; plans from €19 to €199 |
-| **What you can do** | Yoga, pilates, boxing, cycling, strength training, gym visits and more |
+| **What you can do** | Yoga, Pilates, boxing, cycling, strength training, gym visits and more |
 | **Free trial** | <span class="ja" aria-hidden="true">✓</span> 1 month free with 10 workouts, for new members |
 | **Cancelling** | Any time, before your renewal date |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> Yes, in more than 2,500 cities in 31 countries |
@@ -34,16 +34,16 @@ ClassPass is a sports pass: you pay one monthly fee and get credits. You spend t
 
 <h2 id="how">How it works</h2>
 
-You choose a plan with a fixed number of credits per month and book classes and gym visits with them. Unused credits roll over up to the number of credits in your plan. For the full explanation see [How ClassPass works](/guides/how-classpass-works/), [ClassPass credits explained](/guides/classpass-credits/) and [how to cancel or pause ClassPass](/guides/cancel-or-pause-classpass/).
+You choose a plan with a fixed number of credits per month and book classes and gym visits with them. Unused credits roll over up to the number of credits in your plan. For the full explanation, see [How ClassPass works](/guides/how-classpass-works/), [ClassPass credits explained](/guides/classpass-credits/) and [how to cancel or pause ClassPass](/guides/cancel-or-pause-classpass/).
 
 <p>A few examples of what you can book with ClassPass:</p>
 
 <div class="sportfotos">
 <figure><img src="/img/foto/classpass-sport/yoga_01.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
-<figure><img src="/img/foto/classpass-sport/reformer_01.jpg" alt="Reformer pilates" width="640" height="427" loading="lazy"><figcaption>Reformer pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_01.jpg" alt="Reformer Pilates" width="640" height="427" loading="lazy"><figcaption>Reformer Pilates</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/cycling_02.jpg" alt="Indoor cycling" width="640" height="427" loading="lazy"><figcaption>Indoor cycling</figcaption></figure>
 <figure><img src="/img/foto/classpass-sport/boxing_01.jpg" alt="Boxing" width="640" height="427" loading="lazy"><figcaption>Boxing</figcaption></figure>
-<figure><img src="/img/foto/classpass-sport/mat-pilates_02.jpg" alt="Mat pilates" width="640" height="427" loading="lazy"><figcaption>Mat pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_02.jpg" alt="Mat Pilates" width="640" height="427" loading="lazy"><figcaption>Mat Pilates</figcaption></figure>
 <figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_05.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Photos: ClassPass</span></span><figcaption>Gym</figcaption></figure>
 </div>
 
@@ -58,7 +58,7 @@ The price depends on your city and on the number of credits per month:
 
 Other plans run from €19 to €199 a month. You see the plans for your own city when you sign up.
 
-<p class="klein">Prices of November 2026.</p>
+<p class="klein">Prices of December 2026.</p>
 
 <h2 id="who">Who is ClassPass for?</h2>
 
@@ -97,7 +97,7 @@ The city guides are in Spanish.
 
 <h2 id="abroad">ClassPass abroad</h2>
 
-Your plan also works outside Spain, in more than 2,500 cities in 31 countries. When you travel you simply book a class with your credits. Prices and what is on offer differ per country. See [ClassPass while travelling](/guides/classpass-while-travelling/).
+Your plan also works outside Spain, in more than 2,500 cities in 31 countries. When you travel, you simply book a class with your credits. Prices and the choice of classes differ per country. See [ClassPass while travelling](/guides/classpass-while-travelling/).
 
 <div class="aanbieder">
 
@@ -105,7 +105,7 @@ Your plan also works outside Spain, in more than 2,500 cities in 31 countries. W
 
 ## Try ClassPass
 
-New to ClassPass? In Spain you currently start with a free month and 10 workouts. If you cancel a class too late or do not show up, the usual fee applies, even during the trial. At the end you get an email reminder; if you do not cancel you move to a monthly plan automatically. The offer is for new members only, once per person.
+New to ClassPass? In Spain you currently start with a free month and 10 workouts. If you cancel a class too late or do not show up, the usual fee applies, even during the trial. At the end you get an email reminder; if you do not cancel, you move to a monthly plan automatically. The offer is for new members only, once per person.
 
 <div class="knoppen">
 <a class="knop knop-affiliate" href="/go/classpass-es/?epi=fgg-es-classpass-en-trial">Try 1 month free with 10 workouts</a>

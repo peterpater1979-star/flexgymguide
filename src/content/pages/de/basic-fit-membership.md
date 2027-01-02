@@ -3,7 +3,7 @@ title: "Basic-Fit in Germany: memberships, prices and Flex"
 seoTitle: "Basic-Fit Germany: Comfort, Premium, Ultimate and Flex prices"
 path: "/de/basic-fit-membership/"
 vertaling: "/de/basic-fit/"
-description: "Basic-Fit in Germany, in English: Comfort, Premium and Ultimate, annual contract or Flex, prices per 4 weeks, start fee, day pass and extras."
+description: "Basic-Fit in Germany, in English: Comfort, Premium and Ultimate, annual contract or Flex, prices per 4 weeks, joining fee, day pass and extras."
 lang: en
 land: de
 byline: "Updated December 2026"
@@ -13,7 +13,7 @@ kicker: "Gym chain"
 
 <div class="fotobanner smal foto-naast foto-basic-fit met-img"><img src="/img/foto/basic-fit.webp" alt="Strength machines in a Basic-Fit gym" width="1000" height="667"><span class="fotocredit">Photo: Basic-Fit</span></div>
 
-Basic-Fit is a low-price gym chain. Almost 100 clubs in Germany (over 30 open 24/7), plus the Netherlands, Belgium, Luxembourg, France and Spain. You choose a membership (Comfort, Premium or Ultimate) and then whether you sign for a year or take Flex, which you can stop whenever you want. This is a short English guide; the full German page is [Basic-Fit (Deutsch)](/de/basic-fit/).
+Basic-Fit is a low-price gym chain with almost 100 clubs in Germany (over 30 open 24/7), plus the Netherlands, Belgium, Luxembourg, France and Spain. You choose a membership (Comfort, Premium or Ultimate) and then whether you sign for a year or take Flex, which you can cancel at any time. This is a short English guide; the full German page is [Basic-Fit (Deutsch)](/de/basic-fit/).
 
 <h2 id="short">In short</h2>
 
@@ -23,7 +23,7 @@ Basic-Fit is a low-price gym chain. Almost 100 clubs in Germany (over 30 open 24
 | **Memberships** | Comfort, Premium and Ultimate |
 | **Price** | From €24.99 per 4 weeks with an annual contract |
 | **Without a long contract** | <span class="ja" aria-hidden="true">✓</span> Flex: €9.99 more per 4 weeks, 4 weeks' notice |
-| **Start fee** | Annual contract: up to €19.99, depending on the membership; Flex: €19.99 |
+| **Joining fee** | Annual contract: up to €19.99, depending on the membership; Flex: €19.99 |
 | **Day pass** | €11.99 for one visit |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> With Premium or Ultimate, in all clubs in the six countries |
 
@@ -39,9 +39,9 @@ Basic-Fit is a low-price gym chain. Almost 100 clubs in Germany (over 30 open 24
 | --- | --- | --- | --- |
 | **Comfort** | €24.99 | €34.98 | All clubs in Germany |
 | **Premium** | €29.99 | €39.98 | All clubs in 6 countries, one friend per week |
-| **Ultimate** | €34.99 | €44.98 | All clubs in 6 countries, friends without limit, massage chairs, Yanga Sports Water, freezing included |
+| **Ultimate** | €34.99 | €44.98 | All clubs in 6 countries, unlimited friends, massage chairs, Yanga Sports Water, freezing included |
 
-Prices per 4 weeks (December 2026), paid in advance, so 13 times a year. Flex costs €9.99 more per 4 weeks than the annual contract and has no minimum term. Every membership includes the Basic-Fit app with workouts, video workouts in the club and live classes in clubs that offer them.
+Prices per 4 weeks (December 2026), paid in advance, so you pay 13 times a year. Flex costs €9.99 more per 4 weeks than the annual contract and has no minimum term. Every membership includes the Basic-Fit app with workouts, video workouts in the club and live classes in clubs that offer them.
 
 <h2 id="contract">Annual contract or Flex</h2>
 
@@ -49,9 +49,9 @@ Prices per 4 weeks (December 2026), paid in advance, so 13 times a year. Flex co
 | --- | --- | --- |
 | **Minimum term** | 52 weeks | None |
 | **Cancelling** | After 52 weeks, with 4 weeks' notice | Any time, with 4 weeks' notice |
-| **Start fee** | Up to €19.99, depending on the membership | €19.99 |
+| **Joining fee** | Up to €19.99, depending on the membership | €19.99 |
 
-Not sure you will keep going? Flex is the safe choice: you pay a little more but you are not tied. If you will train for at least a year, the annual contract is cheaper.
+Not sure you will keep going? Flex is the safe choice: you pay a little more, but you are not tied down. If you know you will train for at least a year, the annual contract is cheaper.
 
 <h2 id="which">Which membership suits you?</h2>
 
@@ -95,15 +95,15 @@ You can freeze your membership up to twice a year, for a maximum of 4 weeks each
 
 <h2 id="cancel">Cancelling</h2>
 
-Cancel via the Basic-Fit app, your online account or the kiosk in the club, with 4 weeks' notice. Step by step: [cancel Basic-Fit](/de/basic-fit-kuendigen/) (German).
+Cancel via the Basic-Fit app, your online account or the kiosk in the club, with 4 weeks' notice. Step by step: [cancel Basic-Fit](/de/basic-fit-kuendigen/) (in German).
 
 <h2 id="cities">Basic-Fit in your city</h2>
 
-Read our city guides: [Berlin](/de/berlin/), [Hamburg](/de/hamburg/), [Munich](/de/muenchen/), [Cologne](/de/koeln/), [Frankfurt](/de/frankfurt/) and [Stuttgart](/de/stuttgart/) (local language).
+Read our city guides: [Berlin](/de/berlin/), [Hamburg](/de/hamburg/), [Munich](/de/muenchen/), [Cologne](/de/koeln/), [Frankfurt](/de/frankfurt/) and [Stuttgart](/de/stuttgart/) (in German).
 
 <h2 id="choice">Basic-Fit or ClassPass?</h2>
 
-Basic-Fit is very cheap if you go to the gym often and do not need classes at other studios. If you want to switch between yoga, boxing and cycling, a sports pass such as ClassPass often fits better. See [ClassPass in Germany](/de/classpass-membership/).
+Basic-Fit is very good value if you go to the gym often and do not need classes at other studios. If you want to switch between yoga, boxing and cycling, a sports pass such as ClassPass often fits better. See [ClassPass in Germany](/de/classpass-membership/).
 
 ## Frequently asked questions
 
@@ -117,7 +117,7 @@ Three: Comfort, Premium and Ultimate. Each one is available as an annual contrac
 <details>
 <summary>Is there a Basic-Fit membership without a contract?</summary>
 
-Yes, Flex. You pay about €9.99 more per 4 weeks than with an annual contract and cancel with 4 weeks' notice.
+Yes, Flex. You pay €9.99 more per 4 weeks than with an annual contract and can cancel with 4 weeks' notice.
 
 </details>
 
@@ -131,7 +131,7 @@ With Premium or Ultimate you can train in all clubs in Germany, the Netherlands,
 <details>
 <summary>How old do I have to be?</summary>
 
-From 16 years, under 18 with parental permission. In 24/7 clubs at night (22:30 to 8:00) only from 18.
+You must be at least 16, and under 18 you need your parents' permission. In 24/7 clubs you must be at least 18 at night (22:30 to 8:00).
 
 </details>
 
