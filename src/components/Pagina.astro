@@ -7,7 +7,7 @@ import Delen from './Delen.astro';
 import TipFormulier from './TipFormulier.astro';
 import Keuzehulp from './Keuzehulp.astro';
 import { readFileSync } from 'node:fs';
-import { hreflang, ogLocale, gewijzigd, organisatie, hreflangGroep } from '../data/seo';
+import { hreflang, ogLocale, gewijzigd, organisatie, organisatieVolledig, hreflangGroep } from '../data/seo';
 
 const { page } = Astro.props as { page: CollectionEntry<'pages'> };
 const { Content } = await render(page);
@@ -37,9 +37,9 @@ const wissel = anderen.length
 const url = new URL(d.path, 'https://flexgymguide.com').href;
 const datum = gewijzigd(page.filePath);
 const jsonld: object[] = d.noindex === true ? [] : d.path === '/'
-  ? [{ '@context': 'https://schema.org', ...organisatie }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'FlexGymGuide', url, inLanguage: 'en', publisher: { '@id': organisatie['@id'] } }]
+  ? [{ '@context': 'https://schema.org', ...organisatieVolledig }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'FlexGymGuide', url, inLanguage: 'en', publisher: { '@id': organisatie['@id'] } }]
   : d.path === '/about/'
-    ? [{ '@context': 'https://schema.org', '@type': 'ProfilePage', url, mainEntity: { '@type': 'Person', '@id': 'https://flexgymguide.com/about/#peter-pater', name: 'Peter Pater', url, image: 'https://flexgymguide.com/img/peter-pater.webp', homeLocation: { '@type': 'Place', name: 'Amsterdam' }, worksFor: organisatie } }]
+    ? [{ '@context': 'https://schema.org', '@type': 'ProfilePage', url, mainEntity: { '@type': 'Person', '@id': 'https://flexgymguide.com/about/#peter-pater', name: 'Peter Pater', url, image: 'https://flexgymguide.com/img/peter-pater.webp', homeLocation: { '@type': 'Place', name: 'Amsterdam' }, worksFor: organisatieVolledig } }]
   : d.byline
     ? [{ '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.description, inLanguage: d.lang, url, mainEntityOfPage: url, ...(datum && { dateModified: datum }), author: { '@type': 'Person', '@id': 'https://flexgymguide.com/about/#peter-pater', name: 'Peter Pater', url: 'https://flexgymguide.com/about/' }, publisher: organisatie, image: 'https://flexgymguide.com/og-image.png' }]
     : [];
