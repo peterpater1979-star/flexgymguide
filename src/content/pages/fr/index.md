@@ -337,28 +337,6 @@ Salle à petit prix, ouverte de 6h à 23h tous les jours. Happy dès 24,95 € e
 
 <div class="kolom kaart aanbiederkaart">
 
-<div class="fotokop foto-episod"><span>Studio boutique</span></div>
-
-### EPISOD
-
-Studios boutique à Paris et Levallois : Bootcamp, Boxing, Cycling, Reformer et plus. Session à 30 €, ou abonnement dès 90 € par mois pour 4 sessions.
-
-<div class="infoblok">
-<ul>
-<li>Idéal si tu aimes les cours collectifs intenses</li>
-<li>Sessions à l’unité, sans abonnement</li>
-<li>9 hubs à Paris et Levallois-Perret</li>
-</ul>
-</div>
-
-<div class="knoppen">
-<a class="knop knop-rand" href="/fr/episod/">Tout sur EPISOD</a>
-</div>
-
-</div>
-
-<div class="kolom kaart aanbiederkaart">
-
 <div class="fotokop foto-planete-fitness"><span>Salle à petit prix</span></div>
 
 ### Planète Fitness
@@ -521,7 +499,6 @@ Ces liens t’emmènent directement sur Traininn, la boutique de fitness de Trad
 - **[Résilier L’Appart Fitness](/fr/l-appart-fitness/#resilier)** · préavis et alternatives
 - **[Résilier Magic Form](/fr/magic-form/#resilier)** · préavis et alternatives
 - **[Résilier Vita Liberté](/fr/resilier-vita-liberte/)** · préavis et alternatives
-- **[Résilier EPISOD](/fr/resilier-episod/)** · préavis et alternatives
 - **[Résilier Liberty Gym](/fr/resilier-liberty-gym/)** · préavis et alternatives
 - **[Résilier Wefit.club](/fr/resilier-wefit-club/)** · préavis et alternatives
 - **[Résilier Planète Fitness](/fr/resilier-planete-fitness/)** · préavis et alternatives
