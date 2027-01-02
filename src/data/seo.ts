@@ -21,6 +21,14 @@ export function gewijzigd(bestand?: string): string | undefined {
 
 export const organisatie = { '@type': 'Organization', '@id': 'https://flexgymguide.com/#organisatie', name: 'FlexGymGuide', url: 'https://flexgymguide.com/', logo: 'https://flexgymguide.com/favicon.svg' };
 
+/** Volledige gegevens voor de homepage en Over ons: contactadres, maker en de eigen profielen van FlexGymGuide. */
+export const organisatieVolledig = {
+  ...organisatie,
+  email: 'info@flexgymguide.com',
+  founder: { '@type': 'Person', '@id': 'https://flexgymguide.com/about/#peter-pater', name: 'Peter Pater', url: 'https://flexgymguide.com/about/' },
+  sameAs: ['https://www.linkedin.com/company/flexgymguide/', 'https://www.instagram.com/flexgymguide/', 'https://www.pinterest.com/flexgymguide/', 'https://x.com/flexgymguide'],
+};
+
 /** Alle pagina's die dezelfde pagina zijn in een andere taal of ander land (inclusief de pagina zelf), voor hreflang.
  *  Bronnen: src/data/vertalingen.ts, dezelfde slug in verschillende landmappen, en `vertaling` in de frontmatter. */
 type Taalpagina = { path: string; lang: string; land: string };
