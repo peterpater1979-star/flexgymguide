@@ -183,7 +183,9 @@ function eersteBanner() {
     const waar = voorkeur.length ? voorkeur[0] - 1 : derde;
     const kopie = m[0].replace('<div class="fotobanner', '<div class="fotobanner kop-terug').replace(/ loading="[a-z]+"/, '').replace('<img ', '<img loading="lazy" ')
       // Banner uit een intro-blok (fr/neoness) had geen zijfoto-klassen: de kopie toont dan als zijfoto, niet over de volle breedte.
-      .replace('<div class="fotobanner kop-terug met-img h340"', '<div class="fotobanner kop-terug smal foto-naast klein met-img h340"');
+      .replace('<div class="fotobanner kop-terug met-img h340"', '<div class="fotobanner kop-terug smal foto-naast klein met-img h340"')
+      // Marker data-terug-zij in het bronbestand (Peter, 2-1-2027: /de/xtrafit/): de kopie toont ook als kleinere zijfoto.
+      .replace(/<div class="fotobanner kop-terug met-img"([^>]*) data-terug-zij/, '<div class="fotobanner kop-terug smal foto-naast klein met-img"$1');
     kids.splice(waar + 1, 0, { type: 'raw', value: kopie });
   };
 }

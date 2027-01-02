@@ -12,7 +12,7 @@ kicker: "Anbieter: Fitnesskette"
 
 <div class="intro-foto">
 
-<div class="fotobanner met-img"><img src="/img/foto/gewichten.webp" alt="Bunte Hantelscheiben an einem Ständer im Fitnessstudio" width="1000" height="667"></div>
+<div class="fotobanner met-img" data-terug-zij><img src="/img/foto/gewichten.webp" alt="Bunte Hantelscheiben an einem Ständer im Fitnessstudio" width="1000" height="667"></div>
 
 <div class="intro-tekst">
 
