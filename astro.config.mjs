@@ -33,22 +33,23 @@ function noindexPaden() {
 }
 const zonderIndex = noindexPaden();
 
-// Actie van Fitness First DE: src/data/fitness-first-actie.json (tekst, korte tekst voor tegels, einddatum). Vervangt <div data-ff-actie></div> door een infoblok (tegels), <div data-ff-actie="pagina"></div> door infoblok + banner,
+// Actie van Fitness First DE: src/data/fitness-first-actie.json (tekst, korte tekst voor tegels, einddatum). Vervangt <div data-ff-actie></div> door een infoblok (tegels), <div data-ff-actie="pagina"></div> door infoblok + banner ("pagina-en" = Engelse versie),
 // of haalt de marker weg als er geen actie is of de einddatum (laatste dag, Europe/Berlin) voorbij is. Werkt bij elke build.
 function fitnessFirstActie() {
-  const { tekst = '', tegel = '', einddatum = '' } = JSON.parse(readFileSync('src/data/fitness-first-actie.json', 'utf8'));
+  const { tekst = '', tegel = '', tekstEn = '', einddatum = '' } = JSON.parse(readFileSync('src/data/fitness-first-actie.json', 'utf8'));
   const vandaag = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(new Date());
   const actief = tekst.trim() && (!einddatum || vandaag <= einddatum);
   const esc = (x) => x.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const blok = (t) => `<div class="infoblok kort actie"><p class="proef"><span aria-hidden="true">✓</span> ${esc(t.trim())}</p></div>`;
   const info = actief ? blok(tekst) : '';
-  const banner = actief ? `<figure class="banner-pub banner-pub-336"><figcaption>Anzeige</figcaption><a href="/go/fitness-first-de-actie-banner/?clickref=fgg-de-fitness-first-actie" rel="sponsored nofollow noopener" target="_blank"><img src="https://www.awin1.com/cshow.php?s=4534363&v=15968&q=376982&r=371173" width="336" height="280" loading="lazy" onerror="this.closest('figure').hidden=true" alt="Fitness First Aktion"></a></figure>` : '';
+  const banner = (label, ref, alt) => `<figure class="banner-pub banner-pub-336"><figcaption>${label}</figcaption><a href="/go/fitness-first-de-actie-banner/?clickref=${ref}" rel="sponsored nofollow noopener" target="_blank"><img src="https://www.awin1.com/cshow.php?s=4534363&v=15968&q=376982&r=371173" width="336" height="280" loading="lazy" onerror="this.closest('figure').hidden=true" alt="${alt}"></a></figure>`;
   // Infoblok en banner staan naast elkaar (pc) of onder elkaar (mobiel).
   // Op de tegels (/de/ en stadspagina's) alleen het infoblok; de banner staat alleen op /de/fitness-first/ (marker met "pagina").
-  const html = actief ? `<div class="met-banner">${info}${banner}</div>` : '';
+  const html = actief ? `<div class="met-banner">${info}${banner('Anzeige', 'fgg-de-fitness-first-actie', 'Fitness First Aktion')}</div>` : '';
+  const htmlEn = actief && tekstEn.trim() ? `<div class="met-banner">${blok(tekstEn)}${banner('Ad', 'fgg-de-fitness-first-prices-actie', 'Fitness First offer')}</div>` : ''; // Engelse pagina /de/fitness-first-prices/
   const htmlTegel = actief ? blok(tegel.trim() || tekst) : ''; // korte tekst, anders worden de tegels ernaast veel te hoog
   const walk = (node) => {
-    if (node.type === 'raw') node.value = node.value.replaceAll('<div data-ff-actie="pagina"></div>', html).replaceAll('<div data-ff-actie></div>', htmlTegel).replaceAll('<div data-ff-banner></div>', '');
+    if (node.type === 'raw') node.value = node.value.replaceAll('<div data-ff-actie="pagina"></div>', html).replaceAll('<div data-ff-actie="pagina-en"></div>', htmlEn).replaceAll('<div data-ff-actie></div>', htmlTegel).replaceAll('<div data-ff-banner></div>', '');
     node.children?.forEach(walk);
   };
   return (tree) => walk(tree);

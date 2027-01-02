@@ -13,7 +13,7 @@ kicker: "Sports pass"
 
 <div class="fotobanner smal foto-naast foto-urban-sports" role="img" aria-label="Climber in a bouldering gym"><span class="fotocredit">Photo: Pavel Danilyuk</span></div>
 
-Urban Sports Club is a sports pass with one fixed price per month. With your membership you check in at partner gyms and studios: gym, yoga, Pilates, boxing, swimming, climbing and more. The higher your membership, the more visits and venues you get. The pass works in Amsterdam, Rotterdam, The Hague and Utrecht, and in other European countries. This is a short English guide; the full Dutch page is [Urban Sports Club (Nederlands)](/nl/urban-sports-club/).
+Urban Sports Club is a sports pass with one fixed price per month. With your membership you check in at partner gyms and studios: gym, yoga, Pilates, boxing, swimming, climbing and more. The higher your membership, the more visits and venues you get. The pass works in Amsterdam, Rotterdam, The Hague and Utrecht, and in other European countries.
 
 <h2 id="short">In short</h2>
 
@@ -32,6 +32,18 @@ Urban Sports Club is a sports pass with one fixed price per month. With your mem
 <a class="knop knop-rand" href="https://urbansportsclub.com/nl/prices/amsterdam?duration=monthly">Current prices on urbansportsclub.com</a>
 </div>
 
+<h2 id="concept">What Urban Sports Club stands for</h2>
+
+Urban Sports Club is for people who do not want to choose. Instead of one gym, one membership gives you access to many different gyms, studios and pools, and you decide each time what you feel like.
+
+- **Variety.** Yoga on Monday, strength training on Wednesday and swimming or climbing at the weekend: it is all covered by the same membership.
+- **Four levels.** You choose how often and how widely you want to train, from Essential to Max.
+- **Clear costs.** You pay a fixed amount per month and do not pay per class in credits.
+- **At home too.** Live online classes and videos are included, for days when you would rather stay in.
+- **Take it with you.** You can also check in at partner venues in other European countries.
+
+Urban Sports Club works best in a big city, where you have many partners nearby. If you always go to the same gym, a normal membership there is often cheaper.
+
 <h2 id="memberships">Memberships and monthly prices in Amsterdam and Rotterdam</h2>
 
 | Membership | Price per month | Visits | Live online classes | Videos on demand |
@@ -45,7 +57,24 @@ Urban Sports Club says Classic is its most popular membership. Prices are for th
 
 <h2 id="longer">Cheaper with a 1- or 2-year contract</h2>
 
-Besides the monthly membership there are 1-year and 2-year contracts. You get the same check-ins and pay less per month, but you pay until the end of the 12 or 24 months even if you stop going, and you cannot pause. Afterwards it continues as a monthly membership. With Classic, for example, you pay €75 a month, €64 with a 1-year contract or €59 with a 2-year contract. Not sure yet? Start monthly; you can switch to a longer contract later.
+Besides the monthly membership there are 1-year and 2-year contracts. You get the same check-ins but pay less per month. You still pay every month, not everything at once.
+
+| Membership | Monthly | 1 year (per month) | 2 years (per month) |
+| --- | --- | --- | --- |
+| **Essential** | €35 | €29 | €24 |
+| **Classic** | €75 | €64 | €59 |
+| **Premium** | €115 | €104 | €99 |
+| **Max** | €165 | €154 | €149 |
+
+With Classic you pay €900 a year on the monthly membership, €768 with a 1-year contract (€132 less) and €708 a year with a 2-year contract (€192 less per year).
+
+**Before you commit:**
+
+- You pay until the end of the 12 or 24 months, even if you stop going.
+- You cannot pause, and you cannot switch to a cheaper membership during the contract.
+- Afterwards it continues automatically as a monthly membership, at the normal monthly price. You can then cancel up to 3 days before the renewal.
+
+Not sure you will keep it up? Start monthly. You can always switch to a longer contract later.
 
 <h2 id="which">Which membership suits you?</h2>
 
@@ -86,6 +115,25 @@ Besides the monthly membership there are 1-year and 2-year contracts. You get th
 
 </div>
 
+<h2 id="cities">In which cities?</h2>
+
+The pass has partner venues in these cities, among others. The city pages are in Dutch.
+
+<ul class="stedenlijst">
+<li><a href="/nl/amsterdam/"><strong>Amsterdam</strong></a></li>
+<li><a href="/nl/rotterdam/"><strong>Rotterdam</strong></a></li>
+<li><a href="/nl/den-haag/"><strong>The Hague</strong></a></li>
+<li><a href="/nl/utrecht/"><strong>Utrecht</strong></a></li>
+</ul>
+
+You can find all cities and venues on urbansportsclub.com.
+
+<h2 id="countries">In which countries?</h2>
+
+Urban Sports Club has partner venues in 7 European countries: Germany, Austria, Belgium, Spain, France, the Netherlands and Portugal. When you travel, you use your membership on the spot. Which venues you can use depends on your membership. Prices and the choice of venues differ per country and city.
+
+<p class="klein">The choice can change.</p>
+
 <h2 id="cancel">Cancelling</h2>
 
 - **Monthly membership:** cancel 3 days before the end of your membership month.
@@ -111,23 +159,30 @@ Yes, with the monthly membership: cancel 3 days before the renewal. The 1- and 2
 </details>
 
 <details>
+<summary>Monthly or a 1-year contract: which is better?</summary>
+
+A 1-year contract is cheaper if you are sure you will train all year: with Classic you pay €64 instead of €75 per month. But you are tied in for 12 months, without a pause. If you stop after 6 months, you still pay the remaining 6 months: with Classic that is €384 for nothing. Not sure yet, moving soon or only here for a semester? Take the monthly membership. See [Cheaper with a 1- or 2-year contract](#longer).
+
+</details>
+
+<details>
 <summary>How often can I go to the same venue?</summary>
 
-Each venue sets its own limit on how often you can go, and you can check in once a day per venue. You can find the limit in the venue profile in the app.
+Each venue decides that itself. You can check in once a day per venue. The limit of your membership (for example 10 visits with Classic) counts per membership month. All check-ins count, including live online classes, but video on demand does not. Every venue also has its own limit per calendar month, separate from your membership. Some partners have one shared limit for all their venues. You can find the limit in the venue profile, in the app or on the website.
 
 </details>
 
 <details>
-<summary>Is there a sign-up fee?</summary>
+<summary>Is there a joining fee?</summary>
 
-According to Urban Sports Club there is no sign-up fee. Watch the cancellation deadlines of the venues: cancelling a booked class too late can have consequences.
+According to Urban Sports Club there is no joining fee. Watch the cancellation deadlines of the venues: cancelling a booked class too late can have consequences.
 
 </details>
 
 <details>
-<summary>Can I use Urban Sports Club in another country?</summary>
+<summary>Can I use Urban Sports Club in another city or country?</summary>
 
-Yes. The pass has partner venues in Germany, Austria, Belgium, Spain, France, the Netherlands and Portugal. Which venues you can use there depends on your membership. Prices and the choice of venues differ per country and city.
+Yes. Your membership works at partner venues in other Dutch cities and in the other six countries where the pass is active: Germany, Austria, Belgium, Spain, France and Portugal. Which venues you can use there depends on your membership.
 
 </details>
 

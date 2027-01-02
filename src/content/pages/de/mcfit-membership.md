@@ -13,7 +13,7 @@ kicker: "Gym chain"
 
 <div class="fotobanner smal foto-naast foto-mcfit met-img"><img src="/img/foto/mcfit.webp" alt="Turf track for sprints and sled pushes in a McFit gym" width="900" height="506"><span class="fotocredit">Photo: RSG Group</span></div>
 
-McFit is the largest gym chain in Germany by number of members, with over 230 gyms in Germany, Austria and Italy. It is cheap and part of the RSG Group. You choose between a contract of 12 or 24 months and Flex, which you cancel monthly. This is a short English guide; the full German page is [McFit (Deutsch)](/de/mcfit/), which also lists the cities.
+McFit is the largest gym chain in Germany by number of members, with over 230 gyms in Germany, Austria and Italy. It is cheap and part of the RSG Group. You choose between a contract of 12 or 24 months and Flex, which you cancel monthly.
 
 <h2 id="short">In short</h2>
 
@@ -23,26 +23,26 @@ McFit is the largest gym chain in Germany by number of members, with over 230 gy
 | **Gyms** | Over 230 in Germany, Austria and Italy |
 | **Price** | Flex €49.90, 12 months €29.90, 24 months €24.90 per month |
 | **Contract** | Flex (cancel monthly), 12 or 24 months |
-| **Classes** | <span class="ja" aria-hidden="true">✓</span> Live classes in the taking-part gyms |
+| **Classes** | <span class="ja" aria-hidden="true">✓</span> Live classes in participating gyms |
 | **Abroad** | <span class="ja" aria-hidden="true">✓</span> Over 230 McFit gyms in Europe |
 
 <p class="klein">Prices and terms change regularly. Always check the current situation with McFit.</p>
 
 <h2 id="concept">What McFit stands for</h2>
 
-McFit stands for uncomplicated training at a low price, with plenty of iron and a wink. Its slogan is a play on words about iron deficiency, and it is meant literally: around 40 tonnes of dumbbells and weights per gym.
+McFit stands for uncomplicated training at a low price, with plenty of iron and a sense of humour. Its slogan is a play on words about iron deficiency, and it is meant literally: around 40 tonnes of dumbbells and weights per gym.
 
 - **Strong in strength training.** Free weights are the heart of it, plus machines from gym80, made in Germany.
 - **Variety.** Cardio, functional training with kettlebells, sandbags and battle ropes, and a separate area for women.
-- **Many classes.** From boxing, HIIT and cycling to yoga, pilates and back training, in the taking-part gyms.
+- **Many classes.** From boxing, HIIT and cycling to yoga, Pilates and back training, in participating gyms.
 - **Coaches when you need them.** You can book a session with a coach or choose a personal trainer.
 - **Gyms being refurbished.** McFit is updating its locations one by one, with new design and new machines.
 
-McFit suits you if you train on your own, like moving weights and watch the price. Look at your gym first, because the facilities are not the same everywhere.
+McFit suits you if you train on your own, like lifting weights and keep an eye on the price. Look at your gym first, because the facilities are not the same everywhere.
 
 <h2 id="prices">Plans and prices</h2>
 
-This is what the prices looked like in December 2026, per month:
+These were the prices per month in December 2026:
 
 | Plan | Price | Term |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ This is what the prices looked like in December 2026, per month:
 | 12 months Premium | €39.90 | 12 months |
 | 24 months Standard | €24.90 | 24 months |
 
-In the first month you pay €88.90 in total with Flex (total price according to McFit). So Flex costs almost double a 24-month contract, but you are not tied. With every plan you train in over 230 McFit gyms in Europe. Premium also includes all JOHN REED clubs in cluster 1 and all Gold's Gyms in category 1, plus one friend per month at the weekend.
+In the first month you pay €88.90 in total with Flex (total price according to McFit). So Flex costs almost double a 24-month contract, but you are not tied down. With every plan you train in over 230 McFit gyms in Europe. Premium also includes all JOHN REED clubs in cluster 1 and all Gold's Gyms in category 1, plus one friend per month at the weekend.
 
 Total prices according to McFit for the minimum term: 12 months Standard €427.80 (average €35.65 per month), 12 months Premium €547.80 (€45.65), 24 months Standard €696.60 (€29.03). These include one-off costs for activation and card.
 
@@ -65,16 +65,16 @@ Based on McFit's total prices (including one-off costs):
 | 12 months | €29.90 | €427.80 | about €79 more |
 | 24 months | €24.90 | €348.30 (€696.60 over 24 months, average per year) | — |
 
-Flex is the right choice if you stay only briefly. If you train for about 7 months at most, Flex costs less than 12 months. Compared with a 24-month contract, Flex pays off for up to about 13 months. If you stay longer, a fixed-term contract is cheaper.
+Flex is the right choice if you are only staying for a short time. If you train for about 7 months at most, Flex costs less than 12 months. Compared with a 24-month contract, Flex pays off for up to about 13 months. If you stay longer, a fixed-term contract is cheaper.
 
 <h3>What suits you?</h3>
 
 | You … | Then |
 | --- | --- |
-| do not know if you will keep going | Flex |
+| do not know if you will keep it up | Flex |
 | will certainly go regularly for a year | 12 months |
 | train long term and want the lowest price | 24 months |
-| are moving soon or study in the city only briefly | Flex |
+| are moving soon or only studying in the city for a short time | Flex |
 
 <h2 id="cancel">Contract and cancelling</h2>
 
@@ -84,7 +84,7 @@ Flex is the right choice if you stay only briefly. If you train for about 7 mont
 
 ### Flex
 
-No fixed term: you cancel monthly. You pay the highest amount per month, but you are not tied to anything.
+No fixed term: you cancel monthly. You pay the highest amount per month, but you are not tied down.
 
 </div>
 
@@ -92,7 +92,7 @@ No fixed term: you cancel monthly. You pay the highest amount per month, but you
 
 ### 12 or 24 months
 
-You cancel at the end of the minimum term, usually with one month's notice. After that, contracts signed since March 2022 can be cancelled monthly. All of it in [cancel McFit](/de/mcfit-kuendigen/) (German).
+You cancel at the end of the minimum term, usually with one month's notice. After that, contracts signed since March 2022 can be cancelled monthly. Read more in [cancel McFit](/de/mcfit-kuendigen/) (German).
 
 </div>
 
@@ -106,9 +106,40 @@ Find the gym near you on the [McFit website](https://www.mcfit.com/studios).
 
 McFit prices and other options without a long contract are in our guides (pages in German): [Berlin](/de/fitnessstudio-ohne-vertrag-berlin/), [Hamburg](/de/fitnessstudio-ohne-vertrag-hamburg/), [Munich](/de/fitnessstudio-ohne-vertrag-muenchen/), [Frankfurt](/de/fitnessstudio-ohne-vertrag-frankfurt/), [Cologne](/de/fitnessstudio-ohne-vertrag-koeln/), [Düsseldorf](/de/fitnessstudio-ohne-vertrag-duesseldorf/), [Stuttgart](/de/fitnessstudio-ohne-vertrag-stuttgart/), [Leipzig](/de/fitnessstudio-ohne-vertrag-leipzig/), [Dortmund](/de/fitnessstudio-ohne-vertrag-dortmund/) and [Darmstadt](/de/fitnessstudio-ohne-vertrag-darmstadt/).
 
+<details class="meer-steden">
+<summary>Show McFit in 25 more cities (pages in German)</summary>
+
+- [Augsburg](/de/augsburg/#mcfit): Göggingen and Innenstadt
+- [Bielefeld](/de/bielefeld/#mcfit): Bielefeld and Stieghorst
+- [Bochum](/de/bochum/#mcfit): Grumme, Hofstede, Innenstadt and Wattenscheid
+- [Bonn](/de/bonn/#mcfit)
+- [Braunschweig](/de/braunschweig/#mcfit)
+- [Bremen](/de/bremen/#mcfit): Altstadt, Bahnhofsvorstadt, Kattenturm and Vahr
+- [Dresden](/de/dresden/#mcfit)
+- [Duisburg](/de/duisburg/#mcfit): Hamborn and Wanheimerort
+- [Essen](/de/essen/#mcfit): Bergerhausen, Nordviertel and Westviertel
+- [Freiburg](/de/freiburg/#mcfit)
+- [Hannover](/de/hannover/#mcfit): Südstadt, Vahrenheide and Wülfel
+- [Kassel](/de/kassel/#mcfit): Kassel and Kassel Nord
+- [Magdeburg](/de/magdeburg/#mcfit): Magdeburg and Altstadt
+- [Mainz](/de/mainz/#mcfit): Mainz and Neustadt
+- [Mannheim](/de/mannheim/#mcfit): Almenhof and Käfertal
+- [Mönchengladbach](/de/moenchengladbach/#mcfit)
+- [Münster](/de/muenster/#mcfit)
+- [Nuremberg](/de/nuernberg/#mcfit): Doos, Gibitzenhof, Gostenhof and Mögeldorf
+- [Paderborn](/de/paderborn/#mcfit)
+- [Regensburg](/de/regensburg/#mcfit): Reinhausen
+- [Rostock](/de/rostock/#mcfit)
+- [Saarbrücken](/de/saarbruecken/#mcfit)
+- [Trier](/de/trier/#mcfit)
+- [Wiesbaden](/de/wiesbaden/#mcfit)
+- [Würzburg](/de/wuerzburg/#mcfit): Würzburg and Lengfeld
+
+</details>
+
 <h2 id="classpass">McFit or ClassPass?</h2>
 
-If you go to the same gym three times a week or more, a gym like McFit is usually cheaper. If you want to switch between yoga, boxing and spinning in different studios, or you train one to three times a week, a sports pass such as ClassPass often fits better. Read [gym pass or membership?](/guides/gym-pass-or-membership/)
+If you go to the same gym three times a week or more, a gym like McFit is usually cheaper. If you want to switch between yoga, boxing and spinning at different studios, or you train one to three times a week, a sports pass such as ClassPass often fits better. Read [gym pass or membership?](/guides/gym-pass-or-membership/)
 
 You can try ClassPass for 1 month free with 10 workouts. More in [Everything about ClassPass](/de/classpass-membership/).
 
@@ -131,14 +162,14 @@ Yes, with every plan you train in over 230 McFit gyms in Europe.
 <details>
 <summary>Can I pause my membership?</summary>
 
-You can request a pause, for example because of illness. Note: according to McFit a pause moves your cancellation date.
+You can request a pause, for example because of illness. Note: according to McFit a pause pushes back your cancellation date.
 
 </details>
 
 <details>
 <summary>How old do I have to be at McFit?</summary>
 
-From 15. If you are under 18 you need the consent of your legal guardians. If you sign in the gym, a parent has to be there. Before your 15th birthday it is not possible, even with permission.
+From 15. If you are under 18 you need the consent of your legal guardians. If you sign in the gym, a parent has to be there. You cannot join before your 15th birthday, even with permission.
 
 </details>
 
@@ -173,7 +204,7 @@ In your gym, right after you sign and daily between 8 am and 10 pm. Bring a vali
 <details>
 <summary>Can I change my McFit gym?</summary>
 
-In the app you can show another gym at any time. Your contract gym does not change because of that. If your membership only applies to one gym, talk to the team on site.
+In the app you can display a different gym at any time. This does not change the gym in your contract. If your membership is only valid at one gym, talk to the team on site.
 
 </details>
 
