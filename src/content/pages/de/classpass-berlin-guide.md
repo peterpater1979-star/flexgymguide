@@ -90,6 +90,17 @@ Barre and dance at AURA Berlin, yoga at Yoga on the Move, the DEEN Fitness Club,
 
 <h2 id="types">By type of workout</h2>
 
+<p>A few examples of what you can book with ClassPass in Berlin:</p>
+
+<div class="sportfotos">
+<figure><img src="/img/foto/classpass-sport/yoga_01.jpg" alt="Yoga" width="640" height="427" loading="lazy"><figcaption>Yoga</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/reformer_01.jpg" alt="Reformer Pilates" width="640" height="427" loading="lazy"><figcaption>Reformer Pilates</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/cycling_02.jpg" alt="Indoor cycling" width="640" height="427" loading="lazy"><figcaption>Indoor cycling</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/boxing_01.jpg" alt="Boxing" width="640" height="427" loading="lazy"><figcaption>Boxing</figcaption></figure>
+<figure><img src="/img/foto/classpass-sport/mat-pilates_02.jpg" alt="Mat Pilates" width="640" height="427" loading="lazy"><figcaption>Mat Pilates</figcaption></figure>
+<figure><span class="sportfoto-beeld"><img src="/img/foto/classpass-sport/gym_05.jpg" alt="Gym" width="640" height="427" loading="lazy"><span class="fotocredit">Photos: ClassPass</span></span><figcaption>Gym</figcaption></figure>
+</div>
+
 A selection of studios per type of workout.
 
 - **Lagree and reformer Pilates:** among others Framework, Shapesty, PILATES4all, Rostudios (Roform) and BEYOND BLN

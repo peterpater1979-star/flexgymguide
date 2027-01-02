@@ -41,6 +41,8 @@ Basic-Fit is a low-price gym chain with almost 100 clubs in Germany (over 30 ope
 | **Premium** | €29.99 | €39.98 | All clubs in 6 countries, one friend per week |
 | **Ultimate** | €34.99 | €44.98 | All clubs in 6 countries, unlimited friends, massage chairs, Yanga Sports Water, freezing included |
 
+<div class="fotobanner smal foto-naast klein foto-basic-fit-pagina met-img"><img src="/img/foto/basic-fit-pagina.webp" alt="Racks and a lifting platform in the free weights area" width="1000" height="562" loading="lazy"><span class="fotocredit">Photo: Basic-Fit</span></div>
+
 Prices per 4 weeks (December 2026), paid in advance, so you pay 13 times a year. Flex costs €9.99 more per 4 weeks than the annual contract and has no minimum term. Every membership includes the Basic-Fit app with workouts, video workouts in the club and live classes in clubs that offer them.
 
 <h2 id="contract">Annual contract or Flex</h2>
@@ -102,6 +104,8 @@ Cancel via the Basic-Fit app, your online account or the kiosk in the club, with
 Read our city guides: [Berlin](/de/berlin/), [Hamburg](/de/hamburg/), [Munich](/de/muenchen/), [Cologne](/de/koeln/), [Frankfurt](/de/frankfurt/) and [Stuttgart](/de/stuttgart/) (in German).
 
 <h2 id="choice">Basic-Fit or ClassPass?</h2>
+
+<div class="fotobanner smal foto-naast klein foto-basic-fit-pagina-2 met-img"><img src="/img/foto/basic-fit-pagina-2.webp" alt="Benches and a dumbbell rack in the free weights area" width="1000" height="562" loading="lazy"><span class="fotocredit">Photo: Basic-Fit</span></div>
 
 Basic-Fit is very good value if you go to the gym often and do not need classes at other studios. If you want to switch between yoga, boxing and cycling, a sports pass such as ClassPass often fits better. See [ClassPass in Germany](/de/classpass-membership/).
 
